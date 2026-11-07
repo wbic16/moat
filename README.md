@@ -4,9 +4,9 @@ Seeded 2026-11-05 in side chat 882e61bb-bc22-4eeb-9e7b-69defff15c8e.
 Will posts random arXiv links; Emise weaves each into research.phext —
 one de-duplicated scientific world-model.
 
-- `research.phext` — the world-model (150 scrolls after Paper 005 +
-  level-zero build + Singular rewrite, 2026-11-06;
-  sha256 6f85cc2179f63a2ec620f18df858ade3ad0a6b82414c2f0d12d90031c5cfb9fd)
+- `research.phext` — the world-model (170 scrolls after Paper 005 + level-zero build + Singular rewrite +
+  Study S001, 2026-11-06;
+  sha256 63a229ce62638945595e988c65d85c8d410cbdc795b6721cee12a25479038313)
 - SINGULAR (charter rule 10, Will 2026-11-06): every word passes the
   Singular checker as (a) an archive word, (b) a declared name
   (singular-names.txt), or (c) a coined word with a Singular-written
@@ -41,3 +41,9 @@ revised, NI 0.18.
 Paper 005: arXiv:2611.06949 'Braided Multisections and Akhmedov's Fake
 Quadrics' (Akhmedov, math.GT) — delta: 6 new concepts (1.2.34–1.2.39,
 topology annex), 0 scrolls revised, NI 0.15, axis-opening (new field).
+
+- SOURCE STUDIES (charter rule 12): a book/site Will directs Emise to
+  study is distilled as a study chapter (Ch.7 = S001, MiniLean4), not a
+  paper: concepts join §2 (cluster F, 1.2.40–1.2.47), foundations and
+  coinages extend §3 (1.3.73–1.3.80), and the Research Oracle does not
+  move (no NI for studies).
