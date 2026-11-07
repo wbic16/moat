@@ -2303,6 +2303,27 @@ names of the tenant are in the same store as those of every other
 tenant, and the rules of the system keep them apart. To say a
 system is safe for its tenants is to say no tenant can reach into
 the region of another.
+# Foundation: state machine
+A STATE MACHINE is a thing whose behavior depends on which of a
+set of named states it is in. It starts in one of the states.
+When an input arrives — a signal, a request, a step of work —
+rules say what it does and which state it moves to next. The
+same input does different things in different states: a door
+that is locked stays shut when pushed, and a door that is open
+swings. What the thing does is never fixed by the input alone;
+it is fixed by the input together with the state it is in.
+
+A state machine is EXPLICIT when its states and its rules are
+named outright, where they can be read and checked. It is
+IMPLICIT when no such naming exists but the machine is present
+anyway, carried in how the thing is built: a kept value that
+picks which behavior runs, several kept marks that are read in
+combination, or the place a running program has reached in its
+flow — each of these is a state that was never given a name.
+Making an implicit machine explicit means finding the states
+it already has and writing the rules down. Charter rule 13
+(1.1.1) sends this tracker looking for them.
+Builds on: state (1.3.33), computation steps and still forms (1.3.75).
 # Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
 Alex Imas (Google DeepMind; also U. Chicago), Andrew Koh (Google DeepMind;
