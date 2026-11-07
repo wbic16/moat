@@ -415,6 +415,16 @@ Addendum 2026-11-06 (level-zero build, charter rule 9): the
   cluster C (1.2.24-1.2.28) -> 1.3.37-1.3.40, 1.3.5, 1.3.8;
   cluster D (1.2.29-1.2.33) -> 1.3.40-1.3.45; cluster E
   (1.2.34-1.2.39) -> the mathematics kit 1.3.4-1.3.6, 1.3.9-1.3.27.
+Addendum 2026-11-06 (Singular pass, charter rules 10-11): the whole
+  phext was rewritten to pass the Singular check. Words of the
+  archive pass as they stand; names stand as addresses (the declared
+  list is kept with the tracker); 26 words are coined in the Defined
+  Words register (1.3.46-1.3.72), each defined by a scroll written in
+  Singular words alone — all 26 checked one by one. All other words
+  that failed were expanded or written around: 988 flagged words at
+  the start of the pass, 0 left outside the three ways at its end.
+  From this pass on, the build checks every word and makes one git
+  commit per iteration of the phext.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
