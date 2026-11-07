@@ -1983,7 +1983,7 @@ Builds on: 1.3.2 (function, input, output), 1.3.3 (set).
 A CONTEXT is an ordered list of givens: names, each with its type,
 where a later type may use the names before it. A JUDGMENT is a
 claim made under a context: 'under these givens, this term has
-this type'. The typing rules (1.2.42) say which judgments hold.
+this type'. The typing rules (1.2.42) say which judgment claims hold.
 A judgment with an empty context is a claim that stands on its
 own, with nothing given.
 Builds on: 1.3.73 (types and terms).
