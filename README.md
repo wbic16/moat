@@ -4,9 +4,9 @@ Seeded 2026-11-05 in side chat 882e61bb-bc22-4eeb-9e7b-69defff15c8e.
 Will posts random arXiv links; Emise weaves each into research.phext —
 one de-duplicated scientific world-model.
 
-- `research.phext` — the world-model (170 scrolls after Paper 005 + level-zero build + Singular rewrite +
-  Study S001, 2026-11-06;
-  sha256 63a229ce62638945595e988c65d85c8d410cbdc795b6721cee12a25479038313)
+- `research.phext` — the world-model (191 scrolls after Paper 005 + level-zero build + Singular rewrite +
+  Studies S001-S003, 2026-11-06;
+  sha256 d80330314d4185da934cbe341efa6c836ba4ef8ec984bdeb0499251cd1b73ccc)
 - SINGULAR (charter rule 10, Will 2026-11-06): every word passes the
   Singular checker as (a) an archive word, (b) a declared name
   (singular-names.txt), or (c) a coined word with a Singular-written
@@ -47,3 +47,10 @@ topology annex), 0 scrolls revised, NI 0.15, axis-opening (new field).
   paper: concepts join §2 (cluster F, 1.2.40–1.2.47), foundations and
   coinages extend §3 (1.3.73–1.3.80), and the Research Oracle does not
   move (no NI for studies).
+- S002 = Aeneas (Ch.8; cluster G, 1.2.48–1.2.52: verification by
+  translation, backward functions, LLBC, failure as a value, symbolic
+  borrow-checking). S003 = h5i (Ch.9; cluster H, 1.2.53–1.2.56:
+  framework kernel/shell, receipt-before-bytes, mutation-tested
+  proofs, fail-closed boxes). Studies: ~/workspace/aeneas-study/STUDY.md,
+  ~/workspace/h5i-repo-study/STUDY.md. 56 canonical concepts — the
+  60-concept restructuring trigger (rule 8) is 4 away.

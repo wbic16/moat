@@ -38,3 +38,4 @@ recursor
 recursors
 impredicative
 tenant
+tenants

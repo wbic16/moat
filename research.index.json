@@ -1,17 +1,17 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 7198,
+  "chars": 7466,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 9889,
-  "title": "World-model narrative \u2014 v6 (after Paper 005 + Study S001, 2026-11-06)"
+  "chars": 10878,
+  "title": "World-model narrative \u2014 v7 (after Paper 005 + Studies S001-S003, 2026-11-06)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 3093,
+  "chars": 4384,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 4304,
+  "chars": 5394,
   "title": "Concept map and restructuring log"
  },
  {
@@ -260,8 +260,53 @@
   "title": "Concept: Consistency \u2014 the empty claim stays empty"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.48",
+  "chars": 1067,
+  "title": "Concept: Verification by translation \u2014 prove the model, and the translator is trusted"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.49",
+  "chars": 1007,
+  "title": "Concept: Backward functions \u2014 a borrow handed back is a value plus a put-back"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.50",
+  "chars": 926,
+  "title": "Concept: LLBC \u2014 a borrow calculus with no memory in it"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.51",
+  "chars": 780,
+  "title": "Concept: Failure as a value \u2014 ok, fail, div"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.52",
+  "chars": 896,
+  "title": "Concept: Symbolic execution as a borrow checker"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.53",
+  "chars": 984,
+  "title": "Concept: The verified kernel and its untrusted shell, at framework scale"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.54",
+  "chars": 913,
+  "title": "Concept: Receipt before bytes \u2014 the record is written before the act"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.55",
+  "chars": 823,
+  "title": "Concept: Mutation-tested proofs and the assumption ledger"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.56",
+  "chars": 695,
+  "title": "Concept: Fail-closed boxes for agents"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 1637,
+  "chars": 1802,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -626,7 +671,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.74",
-  "chars": 418,
+  "chars": 424,
   "title": "Foundation: context and judgment"
  },
  {
@@ -658,6 +703,26 @@
   "coordinate": "1.1.1/1.1.1/1.3.80",
   "chars": 380,
   "title": "Defined word: impredicative"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.81",
+  "chars": 651,
+  "title": "Foundation: ownership and borrowing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.82",
+  "chars": 579,
+  "title": "Foundation: symbolic execution \u2014 running on stand-ins"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.83",
+  "chars": 470,
+  "title": "Foundation: a tenant"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.84",
+  "chars": 382,
+  "title": "Defined word: tenant (also: tenants)"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.1",
@@ -821,7 +886,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/6.2.2",
-  "chars": 1434,
+  "chars": 2211,
   "title": "Open questions carried forward (after Paper 005)"
  },
  {
@@ -848,5 +913,45 @@
   "coordinate": "1.1.1/1.1.1/7.3.1",
   "chars": 491,
   "title": "Standoff references for Chapter 7 (Study S001)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/8.1.1",
+  "chars": 1293,
+  "title": "Study S002 \u2014 source record: Aeneas (a toolchain)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/8.1.2",
+  "chars": 1582,
+  "title": "Study S002 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/8.2.1",
+  "chars": 1461,
+  "title": "Study S002 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/8.3.1",
+  "chars": 350,
+  "title": "Standoff references for Chapter 8 (Study S002)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/9.1.1",
+  "chars": 1368,
+  "title": "Study S003 \u2014 source record: h5i (a project)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/9.1.2",
+  "chars": 1675,
+  "title": "Study S003 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/9.2.1",
+  "chars": 1302,
+  "title": "Study S003 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/9.3.1",
+  "chars": 330,
+  "title": "Standoff references for Chapter 9 (Study S003)"
  }
 ]
