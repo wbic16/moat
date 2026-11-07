@@ -120,20 +120,27 @@ Rules:
    unknown, or fiction — and its standing is given by a ground that
    limits which standing it may hold. What we define, and what a
    checked receipt backs, may stand true. A refutation receipt
-   makes a claim stand false. A source's say-so, an open question,
-   synthesis, and weighed estimates stand unknown. Examples made
-   for show stand fiction. The standing of every scroll lives in a
-   record rendered in Chapter 1, Section 4, and that record is
-   checked by a Lean model: the model proves every scroll stands
-   in the record exactly once, every standing fits its ground, and
-   a standing changes only by a legal move, and only when a new
-   receipt arrives. The proof covers the keeping of the record,
-   not the world — a true here is only as good as the receipt
-   under it. When new information comes to light, re-shape this
-   phext into the smallest form that still holds all of this
-   faithfully: the Minimum Viable Oracle for what we know, so far.
-   The restructuring passes of rule 8 run under this discipline
-   from now on.
+   makes a claim stand false. The say-so of a source, an open
+   question, synthesis, and weighed estimates stand unknown.
+   Examples made for show stand fiction. The standing of every
+   scroll lives in a record rendered in Chapter 1, Section 4, and
+   that record is checked by a Lean model: the model proves every
+   scroll stands in the record exactly once, every standing fits
+   its ground, and a standing changes only by a legal move, and
+   only when a new receipt arrives. The proof covers the keeping
+   of the record, not the world — a true here is only as good as
+   the receipt under it. When new information comes to light,
+   re-shape this phext into the smallest organization that still
+   holds all of it, faithfully: the Minimum Viable Oracle for
+   what we know, so far. Smallest names the organization, never
+   the content: this system prunes nothing. Re-shaping organizes
+   — it takes out duplicates, links what belongs together, and
+   splits a scroll whose claims no longer share one standing —
+   and a claim that is retired is relocated, with a pointer left
+   where it stood, and stays reachable. In the eyes of research
+   all knowledge has a purpose, for we might be wrong. The
+   restructuring passes of rule 8 run under this discipline from
+   now on.
 
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
