@@ -1,0 +1,617 @@
+[
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.1",
+  "chars": 5357,
+  "title": "research.phext \u2014 R&D Tracker world-model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.2",
+  "chars": 8934,
+  "title": "World-model narrative \u2014 v5 (after Paper 005, 2026-11-06)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.3",
+  "chars": 2564,
+  "title": "Source index"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.4",
+  "chars": 4759,
+  "title": "Research Oracle \u2014 definition, metric, ledger"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.5",
+  "chars": 2950,
+  "title": "Concept map and restructuring log"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1",
+  "chars": 444,
+  "title": "Concept: Intelligence (economic definition)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.2",
+  "chars": 976,
+  "title": "Concept: Competence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.3",
+  "chars": 1099,
+  "title": "Concept: Coordination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.4",
+  "chars": 2591,
+  "title": "Concept: Capability profile, capability envelope, mosaic intelligence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.5",
+  "chars": 665,
+  "title": "Concept: Reproducibility vs fixed supply (scarcity rents)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.6",
+  "chars": 677,
+  "title": "Concept: Preferred size and the Coasean ceiling"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.7",
+  "chars": 1089,
+  "title": "Concept: Supercooperation threshold and the concentration phase transition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.8",
+  "chars": 828,
+  "title": "Concept: The size amplifier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.9",
+  "chars": 847,
+  "title": "Concept: Firm composition regimes \u2014 mixed vs separate, human vs AI-only"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.10",
+  "chars": 1347,
+  "title": "Concept: Gradual vs sudden displacement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.11",
+  "chars": 1183,
+  "title": "Concept: Wages as bids \u2014 shadow value and sorting"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.12",
+  "chars": 1066,
+  "title": "Concept: Technology effect vs reorganization effect (wage decomposition)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.13",
+  "chars": 1453,
+  "title": "Concept: AI capability regimes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.14",
+  "chars": 2305,
+  "title": "Concept: Measurement agenda \u2014 what to track instead of benchmark scores"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.15",
+  "chars": 833,
+  "title": "Concept: Harness and harness policy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.16",
+  "chars": 982,
+  "title": "Concept: Runtime self-improvement \u2014 the collapsed optimization loop"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.17",
+  "chars": 887,
+  "title": "Concept: Optimizer symmetry and homoiconicity (enabling properties)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.18",
+  "chars": 1046,
+  "title": "Concept: Policy/mechanism partition (protected mechanism layer)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.19",
+  "chars": 1286,
+  "title": "Concept: State and replacement contracts; the guardian; independent rollback"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.20",
+  "chars": 890,
+  "title": "Concept: Internal legibility (cost-annotated history as reward signal)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.21",
+  "chars": 906,
+  "title": "Concept: Specialization cost and amortization by reuse"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.22",
+  "chars": 812,
+  "title": "Concept: Intelligence floor for self-improvement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.23",
+  "chars": 1598,
+  "title": "Concept: Transfer of learned policy (specialization as portable artifact)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.24",
+  "chars": 1115,
+  "title": "Concept: Discourse-level narrative features vs surface style"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.25",
+  "chars": 1038,
+  "title": "Concept: Narrative space, AI convergence, human dispersion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.26",
+  "chars": 1240,
+  "title": "Concept: Core features vs fingerprint features"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.27",
+  "chars": 1011,
+  "title": "Concept: Rarity as an originality proxy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.28",
+  "chars": 1797,
+  "title": "Concept: Induced interpretable feature space (comparative induction on a parallel corpus)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.29",
+  "chars": 1139,
+  "title": "Concept: Mixture of experts \u2014 gating as learned routing over specialists"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.30",
+  "chars": 1327,
+  "title": "Concept: Hierarchical (multi-granularity) mixture of experts"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.31",
+  "chars": 1530,
+  "title": "Concept: Expert polarization (mode collapse of a mixture) and its countermeasures"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.32",
+  "chars": 1378,
+  "title": "Concept: Domain generalization via shared substructures (routing, not invariance)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.33",
+  "chars": 1046,
+  "title": "Concept: Surrogate prediction for expensive design spaces"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.34",
+  "chars": 1203,
+  "title": "Concept: Fake quadrics \u2014 same rational invariants, different manifold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.35",
+  "chars": 1148,
+  "title": "Concept: Cyclic (braided) multisection of a ruled surface"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.36",
+  "chars": 1113,
+  "title": "Concept: Multisection complement and its handlebody decomposition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.37",
+  "chars": 1367,
+  "title": "Concept: Symplectic sum along a surface, and gluing data as real data"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.38",
+  "chars": 1269,
+  "title": "Concept: Integral homology and torsion as the distinguishing invariants"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.39",
+  "chars": 1282,
+  "title": "Concept: Aspherical sums and automatic symplectic minimality"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.1",
+  "chars": 1066,
+  "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.2",
+  "chars": 583,
+  "title": "Foundation: function, variable, input, output"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.3",
+  "chars": 449,
+  "title": "Foundation: set and element"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.4",
+  "chars": 860,
+  "title": "Foundation: 'the same' \u2014 equal, isomorphic, homeomorphic, diffeomorphic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.5",
+  "chars": 554,
+  "title": "Foundation: invariant"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.6",
+  "chars": 729,
+  "title": "Foundation: integers, rationals, finite, infinite"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.7",
+  "chars": 619,
+  "title": "Foundation: vector and distance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.8",
+  "chars": 623,
+  "title": "Foundation: average, spread, percentile, distribution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.9",
+  "chars": 757,
+  "title": "Foundation: dimension and manifold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.10",
+  "chars": 618,
+  "title": "Foundation: sphere, surface, genus, torus"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.11",
+  "chars": 770,
+  "title": "Foundation: group"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.12",
+  "chars": 991,
+  "title": "Foundation: loops, fundamental group, universal cover, contractible"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.13",
+  "chars": 953,
+  "title": "Foundation: homology \u2014 holes, counted by algebra; torsion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.14",
+  "chars": 803,
+  "title": "Foundation: cohomology and ring"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.15",
+  "chars": 875,
+  "title": "Foundation: Euler characteristic and signature (two summary numbers)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.16",
+  "chars": 881,
+  "title": "Foundation: maps between spaces \u2014 continuous, embedding, diffeomorphism, orientation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.17",
+  "chars": 864,
+  "title": "Foundation: neighborhood, tubular neighborhood, normal direction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.18",
+  "chars": 767,
+  "title": "Foundation: bundle, fiber, section"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.19",
+  "chars": 799,
+  "title": "Foundation: covering space and sheets"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.20",
+  "chars": 799,
+  "title": "Foundation: handle and handlebody decomposition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.21",
+  "chars": 896,
+  "title": "Foundation: chain complex \u2014 the arithmetic under homology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.22",
+  "chars": 996,
+  "title": "Foundation: symplectic \u2014 geometry with an area rule; the symplectic sum"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.23",
+  "chars": 836,
+  "title": "Foundation: boundary of a manifold; gluing along a boundary"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.24",
+  "chars": 822,
+  "title": "Foundation: aspherical; exceptional spheres and minimality"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.25",
+  "chars": 854,
+  "title": "Foundation: gluing groups \u2014 amalgamated product and trees of spaces"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.26",
+  "chars": 766,
+  "title": "Foundation: two computing tools \u2014 Mayer-Vietoris and Poincare duality"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.27",
+  "chars": 781,
+  "title": "Foundation: contact manifold and Stein filling (brief)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.28",
+  "chars": 656,
+  "title": "Foundation: firm, worker, wage, outside option"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.29",
+  "chars": 684,
+  "title": "Foundation: equilibrium"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.30",
+  "chars": 718,
+  "title": "Foundation: mixing and the convex hull"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.31",
+  "chars": 808,
+  "title": "Foundation: scarcity, rent, and the cost of a copy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.32",
+  "chars": 672,
+  "title": "Foundation: threshold and phase transition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.33",
+  "chars": 603,
+  "title": "Foundation: program, runtime, state"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.34",
+  "chars": 620,
+  "title": "Foundation: policy and mechanism"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.35",
+  "chars": 673,
+  "title": "Foundation: sandbox, version, rollback, append-only"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.36",
+  "chars": 826,
+  "title": "Foundation: token, context, cache (how a language model reads)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.37",
+  "chars": 659,
+  "title": "Foundation: corpus, prompt, feature"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.38",
+  "chars": 736,
+  "title": "Foundation: classifier and its report card (accuracy, F1)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.39",
+  "chars": 654,
+  "title": "Foundation: nearest neighbors, distance, rarity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.40",
+  "chars": 807,
+  "title": "Foundation: neural network, weights, training"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.41",
+  "chars": 713,
+  "title": "Foundation: graph \u2014 nodes, edges, and program graphs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.42",
+  "chars": 766,
+  "title": "Foundation: generalization and domain shift"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.43",
+  "chars": 727,
+  "title": "Foundation: surrogate model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.44",
+  "chars": 939,
+  "title": "Foundation: FPGA, kernel, pragma, latency (the HLS stage, plainly)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.45",
+  "chars": 741,
+  "title": "Foundation: regularization and fine-tuning (two training habits)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.1",
+  "chars": 1015,
+  "title": "Paper 001 \u2014 Organizing Intelligence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.2",
+  "chars": 1054,
+  "title": "Paper 001 \u2014 Formal core"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.3",
+  "chars": 1492,
+  "title": "Paper 001 \u2014 Worked example (\u00a72), the numbers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.4",
+  "chars": 1308,
+  "title": "Paper 001 \u2014 Results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.5",
+  "chars": 1002,
+  "title": "Paper 001 \u2014 Caveats and scope (as stated by the paper)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.1.6",
+  "chars": 2138,
+  "title": "Paper 001 \u2014 Early empirical evidence (\u00a77.2), as presented by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.2.1",
+  "chars": 1673,
+  "title": "[synthesis] Paper 001 x Will's stack \u2014 Emise's links, not the paper's claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.2.2",
+  "chars": 1127,
+  "title": "Open questions carried forward (after Paper 001)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/2.3.1",
+  "chars": 486,
+  "title": "Standoff references \u2014 Paper 001 (charter rule 9)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.1.1",
+  "chars": 1148,
+  "title": "Paper 002 \u2014 DELTA: Exo, a harness architecture for runtime self-improvement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.1.2",
+  "chars": 950,
+  "title": "Paper 002 \u2014 DELTA: the machinery in one scroll"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.1.3",
+  "chars": 1591,
+  "title": "Paper 002 \u2014 DELTA: evidence (all figures as reported; abstract, body and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.1.4",
+  "chars": 1327,
+  "title": "Paper 002 \u2014 DELTA: revisions, tensions, limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.2.1",
+  "chars": 1587,
+  "title": "[synthesis] Paper 002 x Will's stack \u2014 Emise's links, not the paper's claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.2.2",
+  "chars": 1578,
+  "title": "Open questions carried forward (after Paper 002)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/3.3.1",
+  "chars": 448,
+  "title": "Standoff references \u2014 Paper 002 (charter rule 9)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.1.1",
+  "chars": 1069,
+  "title": "Paper 003 \u2014 DELTA: StoryScope, idiosyncrasies in AI fiction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.1.2",
+  "chars": 1894,
+  "title": "Paper 003 \u2014 DELTA: evidence (all figures as reported; abstract, body"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.1.3",
+  "chars": 1515,
+  "title": "Paper 003 \u2014 DELTA: revisions, tensions, limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.2.1",
+  "chars": 1608,
+  "title": "[synthesis] Paper 003 x the model so far \u2014 Emise's links, not the paper's claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.2.2",
+  "chars": 1269,
+  "title": "Open questions carried forward (after Paper 003)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/4.3.1",
+  "chars": 449,
+  "title": "Standoff references \u2014 Paper 003 (charter rule 9)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.1.1",
+  "chars": 1033,
+  "title": "Paper 004 \u2014 DELTA: Hierarchical Mixture of Experts for high-level synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.1.2",
+  "chars": 2020,
+  "title": "Paper 004 \u2014 DELTA: evidence (all figures as reported; abstract, body"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.1.3",
+  "chars": 1476,
+  "title": "Paper 004 \u2014 DELTA: revisions, tensions, limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.2.1",
+  "chars": 1865,
+  "title": "[synthesis] Paper 004 x the model so far \u2014 Emise's links, not the paper's claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.2.2",
+  "chars": 1106,
+  "title": "Open questions carried forward (after Paper 004)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/5.3.1",
+  "chars": 527,
+  "title": "Standoff references \u2014 Paper 004 (charter rule 9)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.1.1",
+  "chars": 1204,
+  "title": "Paper 005 \u2014 DELTA: Braided multisections and Akhmedov's fake quadrics"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.1.2",
+  "chars": 1993,
+  "title": "Paper 005 \u2014 DELTA: results (all statements as reported in the paper;"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.1.3",
+  "chars": 1113,
+  "title": "Paper 005 \u2014 DELTA: tensions, limits, scope"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.2.1",
+  "chars": 1658,
+  "title": "[synthesis] Paper 005 x the model so far \u2014 Emise's links, not the paper's claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.2.2",
+  "chars": 1093,
+  "title": "Open questions carried forward (after Paper 005)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/6.3.1",
+  "chars": 922,
+  "title": "Standoff references \u2014 Paper 005 (charter rule 9)"
+ }
+]
