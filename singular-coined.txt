@@ -34,3 +34,6 @@ substructures
 supercooperation
 symplectic
 symplectically
+recursor
+recursors
+impredicative

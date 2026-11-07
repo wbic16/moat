@@ -82,6 +82,16 @@ Rules:
    research.phext is a new commit in the git repo of the tracker itself. The
    build makes the commit itself when the file changes, so no state
    of this phext is ever without a commit that holds it.
+12. SOURCE STUDIES (Will, 2026-11-06): a book, a site, or other work
+   that is not a paper, which Will directs Emise to study, may be
+   distilled into this phext as a SOURCE STUDY. A study takes the
+   next chapter, marked as a study and not a paper; its new concepts
+   join Section 2 like any other, in a cluster of their own; its base
+   terms are sucked into the foundations like the base terms of a
+   paper. The Research Oracle does not move on a study and no Novelty
+   Index is taken: the Oracle prices the paper stream, and a study
+   is not sampled from it. All other rules — delta form, level zero,
+   Singular — bind a study as they bind a paper.
 8. RESTRUCTURE / COMPRESSION (Will, 2026-11-06): periodically, as more
    information is added, restructure and compress the canonical concept
    layer: merge near-duplicate concepts into one canonical scroll, split
@@ -109,6 +119,8 @@ Layout:
 - 1.1.1/1.1.1/5.2.x  Paper 004 — synthesis and open questions
 - 1.1.1/1.1.1/6.1.x  Paper 005 — Fake Quadrics (arXiv:2611.06949), delta record
 - 1.1.1/1.1.1/6.2.x  Paper 005 — synthesis and open questions
+- 1.1.1/1.1.1/7.1.x  Study S001 — MiniLean4 (learn.h5i.dev), study record
+- 1.1.1/1.1.1/7.2.x  Study S001 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.3.x  FOUNDATIONS — level-zero definitions (rule 9);
   Defined Words register from 1.3.46 on (rule 10)
@@ -118,7 +130,7 @@ Restructuring log (rule 8): PASS #1 executed with Paper 005
 0 splits, 0 endings; concept map added at 1.1.5. Full record in
 that scroll. Next pass due at Paper 010 or 60 canonical concepts.
 """),
-    ("scroll", """# World-model narrative — v5 (after Paper 005, 2026-11-06)
+    ("scroll", """# World-model narrative — v6 (after Paper 005 + Study S001, 2026-11-06)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -260,6 +272,18 @@ handed (the quadrics are rational twins and integral strangers), and
 never mistake a matrix of the gluing for the gluing. Whether those
 echoes that ring are deep or merely rhyming is itself an open question,
 and the tracker records it as one (Q16) rather than deciding it.
+
+Added by Study S001 (a book, not a paper): a third continent joins —
+CHECKED claims. MiniLean4 (Study S001, Chapter 7) builds the machine
+the other continents keep assuming: a checker small enough to trust,
+in which a proof is a program and a claim is a type (1.2.40-1.2.47).
+It touches Paper 002 at one real point — the kernel is the guardian
+pattern (1.2.19) with the guard moved from state to claims — and
+Paper 005 at the level of taste: both are about telling apart things
+that look the same at coarse measure (the two equalities of 1.2.43
+are the quadric lesson, told in logic). The tracker holds the honesty
+of the study as part of the model: its guarantee is proved for the
+core system only, and says so (1.2.47).
 """),
     ("scroll", """# Source index
 
@@ -311,6 +335,17 @@ Paper 005 — arXiv:2611.06949
   First paper outside the AI domain entirely (pure mathematics:
   symplectic / geometric topology of 4-manifolds).
   Chapter: 1.1.1/1.1.1/6.1.x (synthesis at 6.2.x)
+
+Study S001 — learn.h5i.dev (a book, not a paper)
+  'MiniLean4: Implementing an Interactive Theorem Prover from
+  Scratch' — Hideaki Takahashi. A free book on the web; its code is
+  open (github.com/h5i-dev/MiniLean4, Apache 2.0). Read in full
+  2026-11-06 (cover and 20 pages); the code built and run the
+  same day.
+  Taken in 2026-11-06 as a SOURCE STUDY (charter rule 12): 8 new
+  canonical concepts (1.2.40-1.2.47), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/7.1.x (synthesis at 7.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -396,7 +431,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (39 canonical concepts after Paper 005)
+CLUSTERS (47 canonical concepts after Paper 005 and Study S001)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -418,6 +453,13 @@ E. Symplectic topology annex (Paper 005) — 1.2.34-1.2.39: fake
    aspherical being minimal. NOTE: cluster E currently connects to
    A-D only at the meta-level (invariant granularity, gluing data);
    that thin reach is recorded, not papered over.
+F. Proof kernels (Study S001) — 1.2.40-1.2.47: propositions as
+   types, the proof kernel, typing rules and the judgment, the two
+   equalities, inductive types and recursors, strict positivity,
+   universes and imax, consistency as the empty claim staying
+   empty. NOTE: cluster F connects to cluster B at one real point:
+   a kernel is the guardian pattern (1.2.19) with the guard moved
+   from state changes to claims.
 
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
@@ -451,6 +493,10 @@ Addendum 2026-11-06 (Singular pass, charter rules 10-11): the whole
   the start of the pass, 0 left outside the three ways at its end.
   From this pass on, the build checks every word and makes one git
   commit per iteration of the phext.
+Addendum 2026-11-06 (Study S001, charter rule 12): the first source
+  study was taken in. 8 concepts added (cluster F, 47 in all); no
+  restructuring triggered (a study is not a paper; the next pass
+  still stands due at Paper 010 or 60 canonical concepts).
 """),
     # ---- Section 2: canonical concepts ----
     ("section", """# Concept: Intelligence (economic definition)
@@ -1244,6 +1290,143 @@ symplectically minimal in one line. The fake quadrics of Theorem 1.1 are
 thus aspherical, minimal, rationally S^2 x S^2, and in whole numbers an
 infinite family — all four properties from one construction.
 """),
+    ("scroll", """# Concept: Propositions as types — proofs are programs
+Source: Study S001, Ch.1 and Ch.4. NEW in Study S001.
+
+A proposition is a type; a proof of it is a term of that type. 't has
+type A' and 't proves A' are one claim read two ways (the Curry-Howard
+correspondence). Saying 'for all' is a function type whose result may
+depend on the input (the Pi type); saying 'if, then' is a plain
+function type. A logic is then a reading of a type system: the rules
+of the logic and the typing rules pair off, rule for rule (the book
+proves the pairing in full, in its Appendix A). What this buys:
+checking a proof is the same job as type checking a program, so one
+small checker serves both.
+"""),
+    ("scroll", """# Concept: The proof kernel — one small trusted checker
+Source: Study S001, Ch.1, Ch.5, Ch.10, Appendix E. NEW in Study S001.
+
+The kernel is the part of a proof system that checks finished proof
+terms against the typing rules. Everything else — tactics, notation,
+automation, even a language model proposing steps — only PRODUCES
+terms; if the kernel is right, a bug anywhere else can fail to prove
+a true thing but can never make the system accept a false one. So
+the whole trust of the system is priced into one small part, and the
+part is kept small enough to read: in MiniLean4 the kernel is 1,398
+lines of Rust with no outside code at all (measured from the open
+code, 2026-11-06). Kinship: the guardian of Paper 002 (1.2.19) plays
+this role for a running system — a small checker at the gate, all
+else untrusted. The difference: the guardian guards state changes;
+the kernel guards claims.
+"""),
+    ("scroll", """# Concept: Typing rules and the judgment
+Source: Study S001, Ch.3 and Ch.5. NEW in Study S001.
+
+A judgment is a claim of the form: under this context (an ordered
+list of named givens, each with its type), this term has this type.
+Eight rules define every judgment: two for contexts (the empty
+context; add a name whose type checks), and six for terms (a universe
+lives in the next universe; a name has its given type; a Pi type
+lands where the imax function puts it (1.2.46); a lambda has the Pi
+type of its body; an application puts the input into the result
+type in place of the bound name; and conversion — a term may be
+read at any type equal to its own by computation (1.2.43)). Seven
+of the rules are fixed by the shape of the term; conversion is not,
+so the checking algorithm splits in two — Infer computes a type by
+shape, Check compares — and conversion is used in exactly one
+place. That split is what makes the rules a program.
+"""),
+    ("scroll", """# Concept: The two equalities — by computation, and as a claim
+Source: Study S001, Ch.9 and Ch.12. NEW in Study S001.
+
+Two things are equal in two unlike ways. The first way is by
+computation: their terms compute to the same still form (1.3.75) —
+the checker decides it by running the computation steps (beta: a
+function applied steps into its body with the input put in; delta:
+a defined name opens up; iota: a recursor (1.2.44) runs on a built
+value). The second way is as a claim: 'a equals b' is itself a
+type, Eq, and a proof of it is a term that may need real work
+(induction, 1.2.44). Eq is not built in: it is an inductive type
+like any other, with one way to build it (refl, when the two sides
+are already the same by computation) — and because it has that
+shape, its recursor carries a fact about a to a fact about b:
+transport, which is how rewriting by an equation works. The example
+of the book: n + 0 = n holds by computation (the definition of +
+runs on its second input); 0 + n = n does not, and needs induction.
+"""),
+    ("scroll", """# Concept: Inductive types and recursors
+Source: Study S001, Ch.7 and Ch.8. NEW in Study S001.
+
+An inductive type is declared by its ways of being built (its
+constructors): Nat is built by zero, or by succ of a Nat. For each
+such type the system generates one recursor: a function that takes
+a motive (what is to be shown or built for each value), one small
+case per constructor, and the value itself — and serves both
+recursion (computing a value) and induction (proving a claim) with
+the same shape; the case for a built value carries the answers for
+its parts (the induction steps for the parts). MiniLean4 gives the
+general recipe for any single inductive type (parameters, indices,
+many constructors) and the checks a declaration must pass: the
+result of each constructor is the type itself, applied to its
+parameters in order and to index terms; fields pass strict
+positivity (1.2.45); the floors of the fields fit the floor of the
+type (1.2.46); and a type living in Sort 0 gives its recursor to
+all floors only when it has at most one constructor and every field
+is a proof or an index — the rule that lets the recursor of Eq
+work everywhere and the recursor of Or only inside propositions.
+"""),
+    ("scroll", """# Concept: Strict positivity — a type may not eat itself
+Source: Study S001, Ch.8. NEW in Study S001.
+
+In a declaration, a field of a constructor may use the type being
+declared only in a safe place: either not at all, or as the result
+of a function type whose inputs do not use the type. A field that
+is a function FROM the type — the type in a negative place — is
+refused. The refusal is what keeps out a declaration like 'Bad,
+built from a function Bad -> False': that field would let a value
+be fed to itself as an input, and the system would prove false
+things (the self-eating shape of 1.3.76, one level down). The
+check is small (80 lines, measured) because the rule is stated on
+the shape of the field types alone.
+"""),
+    ("scroll", """# Concept: Universes and imax — every type lives one floor up
+Source: Study S001, Ch.13. NEW in Study S001.
+
+Sort 0 (propositions) is itself a type, so it must live somewhere:
+Sort 0 : Sort 1 : Sort 2, one floor up each time, no floor holding
+itself — a single self-holding universe ('Type : Type') proves
+every claim (the paradox of Girard, in the form of Hurkens;
+1.3.76). A function type takes its floor from the imax function:
+if its result is a proposition (floor 0), the whole is a
+proposition, no matter what it ranges over — floor 0 is
+impredicative, the one floor allowed to range over itself, safe
+because proofs there can not be looked inside for data (kin of the
+rule of 1.2.44 for when the recursor of a proposition may work at
+every floor). Any other result puts the function type at the higher
+of the two floors. Real Lean shares this design; MiniLean4 differs
+in two stated ways: floors are plain numbers here (one statement
+is not made for all floors at once), and proofs are not made equal
+by computation.
+"""),
+    ("scroll", """# Concept: Consistency — the empty claim stays empty
+Source: Study S001, Ch.14 and Appendix D. NEW in Study S001.
+
+A logic is consistent when the claim 'for every proposition P, P'
+has no closed proof term: a term of that type would prove anything
+at all. The book proves it for the core system (the eight rules
+with universes, without inductive types) in three moves:
+computation keeps types (subject reduction); every well typed term
+stops computing (the hard step, taken from the work of others and
+named as such); so a closed proof of the empty claim would have to
+sit still as a still term, and the shapes a still term can take
+leave it nowhere to sit (under the single given P, nothing still
+has type P). The honesty of the study is part of the record: the
+proof does NOT cover the shipped system with inductive types; for
+that the book points to the known results for the calculus of
+inductive constructions (Werner 1994). The guarantee of a model is
+worth only what its stated scope is — stated here in the canonical
+scroll, not in the fine print.
+"""),
     # ---- Section 3: FOUNDATIONS (level-zero definitions, rule 9) ----
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
@@ -1266,7 +1449,11 @@ Language & measurement: 1.3.37-1.3.39. Machine learning & hardware:
 word this phext coins — each scroll written in Singular words alone,
 so the word it defines is the only word in it that is not already
 Will's. All other scrolls may use a coined word once its scroll
-stands here.
+stands here. Added with Study S001 (2026-11-06): foundations
+1.3.73-1.3.78 — types and terms; context and judgment; computation
+steps and still forms; paradox; universes; tactics and goals. The
+Defined Words register grows by use: words coined after the first
+register stand at 1.3.79 on (recursor, impredicative).
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -1927,6 +2114,99 @@ Ricardian names the line of thought from Ricardo: a thing that can not be copied
 """),
     ("scroll", """# Defined word: amalgamated
 An amalgamated product is a group built by joining two groups along a shared part: the two copies of the shared part are made into one, and nothing else is forced. It is how the loop group of a joined space is built from the loop groups of the pieces.
+"""),
+    ("scroll", """# Foundation: types and terms
+A TYPE is a kind label: 'a whole number', 'a true-or-false claim',
+'a function from numbers to numbers'. A TERM is a thing that
+carries one: the number 3, a proof, a function. One set of building
+rules makes both — a term is itself a type when its own label is a
+universe (1.3.77). The whole language of terms of MiniLean4 has
+five kinds: a universe Sort u; a name; a Pi type (for each input of
+one type, a result of a type that may depend on the input); a
+lambda (a function built from a bound name); and an application
+(one term put to another). Paper chapters add one more kind: a
+constant, a name declared once for the whole system.
+Builds on: 1.3.2 (function, input, output), 1.3.3 (set).
+"""),
+    ("scroll", """# Foundation: context and judgment
+A CONTEXT is an ordered list of givens: names, each with its type,
+where a later type may use the names before it. A JUDGMENT is a
+claim made under a context: 'under these givens, this term has
+this type'. The typing rules (1.2.42) say which judgments hold.
+A judgment with an empty context is a claim that stands on its
+own, with nothing given.
+Builds on: 1.3.73 (types and terms).
+"""),
+    ("scroll", """# Foundation: computation steps and still forms
+A term COMPUTES by steps of three kinds: beta (a function applied
+to an input steps to its body, with the input put in place of the
+bound name — putting in must not let a name be caught by a binder
+of the same name inside; the system renames first, and getting
+this wrong is where checker bugs hide); delta (a name with a
+definition opens up to its definition); iota (a recursor (1.2.44)
+applied to a built value runs the case for that builder). A term
+to which no step applies is STILL (a normal form). Two terms are
+equal by computation when both compute to the same still form,
+up to renaming of bound names. A working checker puts a cap on
+the steps (its fuel; MiniLean4: 20,000) so a bad term stops with
+an error in place of running forever.
+Builds on: 1.3.73 (types and terms), 1.3.4 ('the same').
+"""),
+    ("scroll", """# Foundation: paradox
+A PARADOX is a build inside a system that makes the system prove
+a claim and its opposite — after which the system proves anything
+and is worth nothing. The paradox of this study: if one universe
+held itself ('Type : Type'), a term can be built (Girard, made
+smaller by Hurkens) that proves 'for every proposition P, P' —
+the empty claim of 1.2.47 filled. The shape of the trick: a
+collection that ranges over all types while being one lets it
+hold a copy of its own double power set, a thing no set can do;
+the load is carried by well-founded families that are, all of
+them, below a family that is itself one of them.
+Builds on: 1.3.3 (set), 1.3.77 (universes).
+"""),
+    ("scroll", """# Foundation: universes (floors of types)
+A UNIVERSE is a type whose terms are types: Sort 0 holds the
+propositions, Sort 1 holds Sort 0 and the small types (Nat lives
+here), Sort 2 holds Sort 1, and so on — floors of a building, each
+holding the one below, no floor holding itself (a floor that held
+itself is the paradox of 1.3.76). To say which floor a function
+type lives on, the imax rule: if the result lives on floor 0, the
+function type lives on floor 0 too, whatever its input ranges
+over; else it lives on the higher of the two floors.
+Builds on: 1.3.73 (types and terms).
+"""),
+    ("scroll", """# Foundation: tactics and goals
+A GOAL is a judgment still to be proved: a context, a target type,
+and a hole where the proof term will go. A TACTIC is a step that
+fills a hole with a term — possibly a term with new holes, which
+become new goals. In MiniLean4 the tactics are: intro (the target
+is a function type; take its input as a given and prove the rest),
+exact (put in a finished term), apply (put in a function and leave
+its inputs as goals), change (restate the target as one equal to
+it by computation), rfl (close a goal of Eq when its sides compute
+the same), induction (run the recursor of a given on the goal),
+rw (rewrite the goal by an equation), and qed (send the whole
+built term to the kernel). The soundness of the system rests on
+qed alone: tactics only propose, the kernel decides.
+Builds on: 1.3.74 (context and judgment), 1.3.75 (computation
+steps).
+"""),
+    ("scroll", """# Defined word: recursor (also: recursors)
+A recursor is the one function a system like MiniLean4 builds for
+each inductive type: it takes what is to be shown or built for
+each value of the type, one small case for each way of building a
+value, and the value itself, and it walks the value by its
+building steps. With a claim as its aim it is induction; with a
+value as its aim it is recursion. One shape serves both.
+"""),
+    ("scroll", """# Defined word: impredicative
+A floor of types is impredicative when a type on that floor may
+range over the whole floor, itself counted in, and stay on the
+floor. In MiniLean4 only floor 0, the propositions, is
+impredicative: 'for every proposition P' is itself a proposition.
+One such floor is safe; two would let the paradox in, for a type
+could then be looked inside as data.
 """),
     # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
@@ -2637,6 +2917,11 @@ Q16. [synthesis — about this tracker] The Novelty Index counts
   whether they link to any existing scroll — and would that have
   priced Paper 002 (axis-opening, connected) vs Paper 005
   (axis-opening, disconnected) correctly in opposite directions?
+Study S001 (2026-11-06, MiniLean4 book): NOT A PAPER — no Novelty
+  Index taken and the Oracle does not move (charter rule 12). The
+  study added 8 canonical concepts (1.2.40-1.2.47; 47 after) in a
+  field the paper stream has not sampled (proof kernels).
+  OP after Study S001: ~25% (range 15-35%), unchanged.
 """),
     ("section", """# Standoff references — Paper 005 (charter rule 9)
 This chapter needs the mathematics kit; read in this order and every
@@ -2652,6 +2937,99 @@ covering space (1.3.19), handlebody (1.3.20), boundary and gluing
 (1.3.23), symplectic and the sum (1.3.22). Conclusions: aspherical and
 minimal (1.3.24), amalgamated products (1.3.25), Mayer-Vietoris and
 Poincare duality (1.3.26), contact/Stein background (1.3.27).
+"""),
+    # ---- Chapter 7: Study S001 — MiniLean4 ----
+    ("chapter", """# Study S001 — source record: MiniLean4 (a book)
+Source: learn.h5i.dev — 'Implementing an Interactive Theorem
+Prover from Scratch' by Hideaki Takahashi. A free book on the
+web; the code is open (github.com/h5i-dev/MiniLean4, Apache 2.0),
+in Rust. Read in full 2026-11-06: the cover and 20 pages (14
+chapters, appendices A-F, and its list of works), in the English
+text (the book also stands in Japanese and in Chinese). Method:
+every page read; the code taken down, built, its tests run, its
+examples run — the same day. This is a SOURCE STUDY (charter rule
+12), not a paper: no arXiv, no Novelty Index, the Oracle does not
+move.
+What the book is: a Lean 4-style proof kernel built from nothing,
+in the open, at teaching scale — five kinds of terms and eight
+typing rules at the start; inductive types, a tactic language, and
+the universe hierarchy by the end. The kernel runs live inside the
+pages (the same code, in the form the browser runs), so every
+example is checked by the thing itself, not by a picture of it.
+The pages carry four kinds of live parts: playgrounds (scripts the
+reader edits and runs), explorers (the view of the kernel itself
+of a term — its tree, its derivation rule by rule, its steps of
+computation), step walkers (an algorithm walked one step at a
+time), and trace trees (the calls of the checker on a term, each
+call marked with its typing rule).
+"""),
+    ("scroll", """# Study S001 — the delta: what the study adds, and what was checked
+ADDS (8 canonical concepts, cluster F, concept map 1.1.5):
+propositions as types (1.2.40); the proof kernel (1.2.41); typing
+rules and the judgment (1.2.42); the two equalities (1.2.43);
+inductive types and recursors (1.2.44); strict positivity
+(1.2.45); universes and imax (1.2.46); consistency as the empty
+claim staying empty (1.2.47).
+CHANGES TO CANONICAL SCROLLS: none. CONFIRMS: nothing in the
+papers — the study shares no claim with Papers 001-005; its one
+recorded link to them is at the level of shape (kernel and
+guardian, 1.2.41).
+CHECKS RUN (from the study, measured 2026-11-06, not taken from
+the book): the kernel is 1,398 lines of Rust (the book claims
+under 1,500); the whole thing — kernel with tactics and the reader
+of the script language — is 2,219 lines outside its tests, with no
+outside code named in its build file (the book claims under 3,000
+lines and no outside code); the positivity check is 80 lines, as
+its chapter says; the computation fuel is 20,000 steps, as its
+chapter says; 25 tests stand in the code and all 25 pass; the 5
+example scripts all run. The universe design in the code is the
+one the book states (Sort u to Sort (u+1); the Pi case as 1.2.46).
+TENSIONS AND LIMITS (from the study): the consistency proof
+covers the core system only (1.2.47); the built-in Eq is fixed at
+one floor (types at Sort 1), though its chapter gives the general
+form; the shipped checker compares by full computation where
+working kernels compare in the lazy way; the tactic layer is small
+on purpose — no unification, the dependent form of apply is
+refused — and the book states each limit where it stands.
+"""),
+    ("section", """# Study S001 — synthesis [synthesis]
+[synthesis] Three links to the work of Will, stated as the reading
+of Emise, not as the claims of the book.
+(1) The pattern of the kernel is the shape SQ wants at its gate: a
+small checker that trusts nothing (1.2.41) — every other tool an
+untrusted producer. The book is a working proof that the trusted
+part can stay at ~1,400 lines with no outside code, and that it
+can run in a browser.
+(2) Chapter 4 of the book is a method, not just a fact: fix a tiny
+logic, carry a body of rules into it rule by rule, and let
+'consistent' mean one thing a checker can decide (1.2.47). That is
+a way to ask, with a machine at the end of it, whether a body of
+written rules fights itself — SBOR is the standing candidate body.
+(3) The book meets the standard of charter rule 9 from the other
+side: every notion from zero, every simplification named where it
+stands. The tracker can hold it to that standard because the study
+checked the claims against the code (7.1.2).
+What the study does NOT give: a working proof tool for real use
+(the book is a teaching kernel; for real proving, real Lean), and
+nothing about storing, sharing, or running a corpus — the transfer
+is the shape of trust, not a part to drop in.
+Open question added: Q17 — does the corpus of the phext have a
+small set of claims the rest stands on, worth a kernel check of
+the MiniLean4 kind?
+"""),
+    ("section", """# Standoff references for Chapter 7 (Study S001)
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this
+chapter, in this order:
+- 1.3.33 program, runtime, state (a checker is a program)
+- 1.3.2 function (input, output, rule)
+- 1.3.73 types and terms
+- 1.3.74 context and judgment
+- 1.3.75 computation steps and still forms
+- 1.3.4 'the same' — levels of being the same (for the two
+  equalities)
+- 1.3.77 universes (floors of types)
+- 1.3.76 paradox
+- 1.3.78 tactics and goals
 """),
 ]
 

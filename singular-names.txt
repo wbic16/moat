@@ -81,3 +81,10 @@ goodhart
 kruskal
 wallis
 cpi
+minilean
+takahashi
+hurkens
+werner
+refl
+rfl
+succ
