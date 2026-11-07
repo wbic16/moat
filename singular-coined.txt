@@ -37,3 +37,4 @@ symplectically
 recursor
 recursors
 impredicative
+tenant
