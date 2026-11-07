@@ -118,10 +118,10 @@ def heading_of(text):
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
     "1.1.1/1.1.1/1.1.2": "World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003",
-    "1.1.1/1.1.1/1.1.3": "Source index: bibliographic record of Papers 001-005 and Studies S001-S003, checked at ingestion",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-005 and Studies S001-S003, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005)",
     "1.1.1/1.1.1/1.1.5": "Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log",
-    "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains bottoming out at everyday notions (structural)",
+    "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
     "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
     "1.1.1/1.1.1/2.1.3": "Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper",
@@ -150,8 +150,8 @@ def claim_of(coord, text):
     chapter = int(coord.split("/")[2].split(".")[0])
     if h.startswith("Standoff references"):
         return ("Standoff references for its chapter: the foundation "
-                "coordinates the chapter's claims depend on (pointers only, "
-                "no claim of their own)")
+                "coordinates that the claims of the chapter depend on "
+                "(pointers only, no claim of their own)")
     if "Open questions carried forward" in h:
         return "Open questions carried forward at this point of the tracker (the Q-register)"
     return h

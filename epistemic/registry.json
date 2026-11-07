@@ -22,7 +22,7 @@
   {
    "id": 3,
    "coordinate": "1.1.1/1.1.1/1.1.3",
-   "claim": "Source index: bibliographic record of Papers 001-005 and Studies S001-S003, checked at ingestion",
+   "claim": "Source index: the record of Papers 001-005 and Studies S001-S003, checked at ingestion",
    "status": "True",
    "basis": "verified",
    "evidence": "checked against the arXiv records at ingestion, 2026-11-05/06"
@@ -494,7 +494,7 @@
   {
    "id": 62,
    "coordinate": "1.1.1/1.1.1/1.3.1",
-   "claim": "The foundations layer exists: every base term is defined at level zero, chains bottoming out at everyday notions (structural)",
+   "claim": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1238,7 +1238,7 @@
   {
    "id": 155,
    "coordinate": "1.1.1/1.1.1/2.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1294,7 +1294,7 @@
   {
    "id": 162,
    "coordinate": "1.1.1/1.1.1/3.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1342,7 +1342,7 @@
   {
    "id": 168,
    "coordinate": "1.1.1/1.1.1/4.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1390,7 +1390,7 @@
   {
    "id": 174,
    "coordinate": "1.1.1/1.1.1/5.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1438,7 +1438,7 @@
   {
    "id": 180,
    "coordinate": "1.1.1/1.1.1/6.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1470,7 +1470,7 @@
   {
    "id": 184,
    "coordinate": "1.1.1/1.1.1/7.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1502,7 +1502,7 @@
   {
    "id": 188,
    "coordinate": "1.1.1/1.1.1/8.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1534,7 +1534,7 @@
   {
    "id": 192,
    "coordinate": "1.1.1/1.1.1/9.3.1",
-   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"

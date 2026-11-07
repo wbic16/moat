@@ -1,7 +1,7 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 7466,
+  "chars": 9749,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
@@ -723,6 +723,16 @@
   "coordinate": "1.1.1/1.1.1/1.3.84",
   "chars": 382,
   "title": "Defined word: tenant (also: tenants)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.85",
+  "chars": 1191,
+  "title": "Foundation: state machine"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.86",
+  "chars": 325,
+  "title": "Defined word: refuted"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.1",
