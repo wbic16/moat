@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "06ad79c6adbc019fc5741f492a3a34bfcc679586454bcb11a34f07c8d28886e0"
+EXPECTED_SHA = "4eb59d8f83c81b856a4f1b74d5ab19c22abfa8ad21a9a93126960b4844b1066a"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -186,6 +186,13 @@ def classify(coord, text):
     # Chapter 1, Section 3: foundations + defined words.
     if chapter == 1 and section == 3:
         return ("True", "stipulation", "—")
+
+    # Chapter 1, Section 4: the registry's own pages (rule 14). Entered in
+    # the living registry as stipulations; not listed in their own lists.
+    if chapter == 1 and section == 4:
+        return ("True", "stipulation",
+                "the registry's own pages: Section 4 is the record rendered "
+                "(charter rule 14); entered here, not listed in its own lists")
 
     # Chapters 2-9: paper and study chapters.
     src = CHAPTER_SOURCE[chapter]

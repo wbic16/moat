@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "06ad79c6adbc019fc5741f492a3a34bfcc679586454bcb11a34f07c8d28886e0",
+ "phext_sha256": "4eb59d8f83c81b856a4f1b74d5ab19c22abfa8ad21a9a93126960b4844b1066a",
  "extracted": "2026-11-07",
  "entries": [
   {
@@ -1173,6 +1173,62 @@
   },
   {
    "id": 147,
+   "coordinate": "1.1.1/1.1.1/1.3.86",
+   "claim": "Defined word: refuted",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 148,
+   "coordinate": "1.1.1/1.1.1/1.4.1",
+   "claim": "The epistemic registry — what this phext holds, and how surely",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 149,
+   "coordinate": "1.1.1/1.1.1/1.4.2",
+   "claim": "Registry: True",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 150,
+   "coordinate": "1.1.1/1.1.1/1.4.3",
+   "claim": "Registry: False",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 151,
+   "coordinate": "1.1.1/1.1.1/1.4.4",
+   "claim": "Registry: Unknown",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 152,
+   "coordinate": "1.1.1/1.1.1/1.4.5",
+   "claim": "Registry: Fiction",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 153,
+   "coordinate": "1.1.1/1.1.1/1.4.6",
+   "claim": "Registry: transitions and receipts",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
+  },
+  {
+   "id": 154,
    "coordinate": "1.1.1/1.1.1/2.1.1",
    "claim": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
    "status": "Unknown",
@@ -1180,7 +1236,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 148,
+   "id": 155,
    "coordinate": "1.1.1/1.1.1/2.1.2",
    "claim": "Paper 001 — Formal core",
    "status": "Unknown",
@@ -1188,7 +1244,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 149,
+   "id": 156,
    "coordinate": "1.1.1/1.1.1/2.1.3",
    "claim": "Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper",
    "status": "Unknown",
@@ -1196,7 +1252,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 150,
+   "id": 157,
    "coordinate": "1.1.1/1.1.1/2.1.4",
    "claim": "Paper 001 — Results map",
    "status": "Unknown",
@@ -1204,7 +1260,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 151,
+   "id": 158,
    "coordinate": "1.1.1/1.1.1/2.1.5",
    "claim": "Paper 001 — Caveats and scope (as stated by the paper)",
    "status": "Unknown",
@@ -1212,7 +1268,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 152,
+   "id": 159,
    "coordinate": "1.1.1/1.1.1/2.1.6",
    "claim": "Paper 001 early empirical evidence (its section 7.2), as presented by the paper",
    "status": "Unknown",
@@ -1220,7 +1276,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 153,
+   "id": 160,
    "coordinate": "1.1.1/1.1.1/2.2.1",
    "claim": "[synthesis] Paper 001 x Will's stack — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1228,7 +1284,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 154,
+   "id": 161,
    "coordinate": "1.1.1/1.1.1/2.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1236,7 +1292,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 155,
+   "id": 162,
    "coordinate": "1.1.1/1.1.1/2.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1244,7 +1300,7 @@
    "evidence": "—"
   },
   {
-   "id": 156,
+   "id": 163,
    "coordinate": "1.1.1/1.1.1/3.1.1",
    "claim": "Paper 002 delta: Exo, a harness architecture for runtime self-improvement",
    "status": "Unknown",
@@ -1252,7 +1308,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 157,
+   "id": 164,
    "coordinate": "1.1.1/1.1.1/3.1.2",
    "claim": "Paper 002 — DELTA: the machinery in one scroll",
    "status": "Unknown",
@@ -1260,7 +1316,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 158,
+   "id": 165,
    "coordinate": "1.1.1/1.1.1/3.1.3",
    "claim": "Paper 002 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1268,7 +1324,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 159,
+   "id": 166,
    "coordinate": "1.1.1/1.1.1/3.1.4",
    "claim": "Paper 002 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1276,7 +1332,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 160,
+   "id": 167,
    "coordinate": "1.1.1/1.1.1/3.2.1",
    "claim": "[synthesis] Paper 002 x Will's stack — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1284,7 +1340,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 161,
+   "id": 168,
    "coordinate": "1.1.1/1.1.1/3.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1292,7 +1348,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 162,
+   "id": 169,
    "coordinate": "1.1.1/1.1.1/3.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1300,7 +1356,7 @@
    "evidence": "—"
   },
   {
-   "id": 163,
+   "id": 170,
    "coordinate": "1.1.1/1.1.1/4.1.1",
    "claim": "Paper 003 delta: StoryScope, odd habits in AI fiction",
    "status": "Unknown",
@@ -1308,7 +1364,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 164,
+   "id": 171,
    "coordinate": "1.1.1/1.1.1/4.1.2",
    "claim": "Paper 003 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1316,7 +1372,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 165,
+   "id": 172,
    "coordinate": "1.1.1/1.1.1/4.1.3",
    "claim": "Paper 003 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1324,7 +1380,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 166,
+   "id": 173,
    "coordinate": "1.1.1/1.1.1/4.2.1",
    "claim": "[synthesis] Paper 003 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1332,7 +1388,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 167,
+   "id": 174,
    "coordinate": "1.1.1/1.1.1/4.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1340,7 +1396,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 168,
+   "id": 175,
    "coordinate": "1.1.1/1.1.1/4.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1348,7 +1404,7 @@
    "evidence": "—"
   },
   {
-   "id": 169,
+   "id": 176,
    "coordinate": "1.1.1/1.1.1/5.1.1",
    "claim": "Paper 004 delta: hierarchical mixture of experts for high-level synthesis",
    "status": "Unknown",
@@ -1356,7 +1412,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 170,
+   "id": 177,
    "coordinate": "1.1.1/1.1.1/5.1.2",
    "claim": "Paper 004 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1364,7 +1420,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 171,
+   "id": 178,
    "coordinate": "1.1.1/1.1.1/5.1.3",
    "claim": "Paper 004 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1372,7 +1428,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 172,
+   "id": 179,
    "coordinate": "1.1.1/1.1.1/5.2.1",
    "claim": "[synthesis] Paper 004 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1380,7 +1436,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 173,
+   "id": 180,
    "coordinate": "1.1.1/1.1.1/5.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1388,7 +1444,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 174,
+   "id": 181,
    "coordinate": "1.1.1/1.1.1/5.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1396,7 +1452,7 @@
    "evidence": "—"
   },
   {
-   "id": 175,
+   "id": 182,
    "coordinate": "1.1.1/1.1.1/6.1.1",
    "claim": "Paper 005 delta: braided multisections and Akhmedov's fake quadrics",
    "status": "Unknown",
@@ -1404,7 +1460,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 176,
+   "id": 183,
    "coordinate": "1.1.1/1.1.1/6.1.2",
    "claim": "Paper 005 results: all statements as reported by the paper",
    "status": "Unknown",
@@ -1412,7 +1468,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 177,
+   "id": 184,
    "coordinate": "1.1.1/1.1.1/6.1.3",
    "claim": "Paper 005 — DELTA: tensions, limits, scope",
    "status": "Unknown",
@@ -1420,7 +1476,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 178,
+   "id": 185,
    "coordinate": "1.1.1/1.1.1/6.2.1",
    "claim": "[synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1428,7 +1484,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 179,
+   "id": 186,
    "coordinate": "1.1.1/1.1.1/6.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1436,7 +1492,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 180,
+   "id": 187,
    "coordinate": "1.1.1/1.1.1/6.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1444,7 +1500,7 @@
    "evidence": "—"
   },
   {
-   "id": 181,
+   "id": 188,
    "coordinate": "1.1.1/1.1.1/7.1.1",
    "claim": "Study S001 source record: MiniLean4, a book and its code, read in full and run 2026-11-06",
    "status": "True",
@@ -1452,7 +1508,7 @@
    "evidence": "Study S001 (MiniLean4 book and code, learn.h5i.dev / github.com/h5i-dev/MiniLean4); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 182,
+   "id": 189,
    "coordinate": "1.1.1/1.1.1/7.1.2",
    "claim": "Study S001 delta: 8 concepts added (cluster F), plus Emise's own checks of the book's claims against its code",
    "status": "True",
@@ -1460,7 +1516,7 @@
    "evidence": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied"
   },
   {
-   "id": 183,
+   "id": 190,
    "coordinate": "1.1.1/1.1.1/7.2.1",
    "claim": "Study S001 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1468,7 +1524,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 184,
+   "id": 191,
    "coordinate": "1.1.1/1.1.1/7.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1476,7 +1532,7 @@
    "evidence": "—"
   },
   {
-   "id": 185,
+   "id": 192,
    "coordinate": "1.1.1/1.1.1/8.1.1",
    "claim": "Study S002 source record: Aeneas, a Rust-verification toolchain, read and measured 2026-11-06",
    "status": "True",
@@ -1484,7 +1540,7 @@
    "evidence": "Study S002 (Aeneas repo; ICFP 2022 arXiv:2206.07185; ICFP 2024 arXiv:2404.02680); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 186,
+   "id": 193,
    "coordinate": "1.1.1/1.1.1/8.1.2",
    "claim": "Study S002 delta: 5 concepts added (cluster G), plus Emise's own measurements of the repo",
    "status": "True",
@@ -1492,7 +1548,7 @@
    "evidence": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)"
   },
   {
-   "id": 187,
+   "id": 194,
    "coordinate": "1.1.1/1.1.1/8.2.1",
    "claim": "Study S002 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1500,7 +1556,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 188,
+   "id": 195,
    "coordinate": "1.1.1/1.1.1/8.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1508,7 +1564,7 @@
    "evidence": "—"
   },
   {
-   "id": 189,
+   "id": 196,
    "coordinate": "1.1.1/1.1.1/9.1.1",
    "claim": "Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06",
    "status": "True",
@@ -1516,7 +1572,7 @@
    "evidence": "Study S003 (h5i repo, github.com/h5i-dev); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 190,
+   "id": 197,
    "coordinate": "1.1.1/1.1.1/9.1.2",
    "claim": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
    "status": "True",
@@ -1524,7 +1580,7 @@
    "evidence": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)"
   },
   {
-   "id": 191,
+   "id": 198,
    "coordinate": "1.1.1/1.1.1/9.2.1",
    "claim": "Study S003 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1532,7 +1588,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 192,
+   "id": 199,
    "coordinate": "1.1.1/1.1.1/9.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
