@@ -83,6 +83,16 @@ Rules:
    (date, before/after concept counts, merges and splits), and the
    narrative and Oracle ledger are updated to match. Restructuring is
    upkeep, not a paper: it does not enter the NI ledger.
+13. STATE MACHINE REVIEW (Will, 2026-11-07): every paper and every
+   source study receives a state machine pass as part of its
+   distillation. The machines the work contains or assumes are named
+   in its chapter, as part of the delta record. A machine that is a
+   reusable concept becomes a canonical concept scroll, or links to
+   the one that holds it. A machine Emise infers, rather than finds
+   stated in the work, is marked [synthesis] like any other inference.
+   A paper that reveals a machine the world-model held only implicitly
+   counts as a revision of the concepts it touches, and the revision
+   is applied and dated like any other under rule 6.
 
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
