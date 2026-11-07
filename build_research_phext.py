@@ -79,7 +79,7 @@ Rules:
    expanded — written around, in words that pass. The check runs on
    every build; a build with words outside the three ways is a defect.
 11. ONE COMMIT PER ITERATION (Will, 2026-11-06): every iteration of
-   research.phext is a new commit in the tracker's own git repo. The
+   research.phext is a new commit in the git repo of the tracker itself. The
    build makes the commit itself when the file changes, so no state
    of this phext is ever without a commit that holds it.
 8. RESTRUCTURE / COMPRESSION (Will, 2026-11-06): periodically, as more
