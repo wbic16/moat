@@ -2520,6 +2520,13 @@ it already has and writing the rules down. Charter rule 13
 (1.1.1) sends this tracker looking for them.
 Builds on: state (1.3.33), computation steps and still forms (1.3.75).
 """),
+    ("scroll", """# Defined word: refuted
+A claim stands refuted when a receipt speaks against it: a
+recorded clash, a check that failed, a counter-case. The word
+names the ground on which a claim stands False in this phext
+(charter rule 14, at 1.1.1): the claim is kept, with the receipt
+that speaks against it, and is never quietly dropped.
+"""),
     # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
