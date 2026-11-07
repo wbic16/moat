@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Extract the epistemic registry of research.phext (MOAT Minimum Viable Oracle).
+
+Parses the BUILT research.phext (never the builder source), asserts its
+SHA-256, enumerates every scroll in order, and classifies each claim-bearing
+scroll with exactly one status (True/False/Unknown/Fiction) and one basis
+code, per the minimum-viable-oracle skill:
+
+  stipulation -> True     verified -> True      refuted   -> False
+  attributed  -> Unknown  open     -> Unknown   synthesis -> Unknown
+  estimate    -> Unknown  construction -> Fiction
+
+Classification = kind defaults (from the scroll's coordinate class and
+heading) + the OVERRIDES table below, where judgement overrides a default.
+Emits registry.json and RegistryData.lean next to this script, and prints
+the totality check (scrolls == entries) and counts by status and basis.
+
+Run: python3 extract_registry.py [path-to-research.phext]
+"""
+import hashlib
+import json
+import os
+import sys
+
+sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
+from parse_phext import parse  # noqa: E402
+
+EXPECTED_SHA = "06ad79c6adbc019fc5741f492a3a34bfcc679586454bcb11a34f07c8d28886e0"
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+STATUS_OF_BASIS = {
+    "stipulation": "True",
+    "verified": "True",
+    "refuted": "False",
+    "attributed": "Unknown",
+    "open": "Unknown",
+    "synthesis": "Unknown",
+    "estimate": "Unknown",
+    "construction": "Fiction",
+}
+
+# ---------------------------------------------------------------------------
+# OVERRIDES: coordinate -> (status, basis, reason).
+# This table is where judgement lives; it is reviewed at every MVO pass.
+# Each entry here differs from the kind default the scroll would otherwise
+# take. (Judgement calls that CONFIRM a default after reading the content --
+# paper lead scrolls, the Paper 001 worked example, cluster F concepts --
+# are documented in the extraction report, not here, because the default
+# already gives the right answer for them.)
+# ---------------------------------------------------------------------------
+OVERRIDES = {
+    "1.1.1/1.1.1/7.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "Emise's own measurements of MiniLean4 (kernel 1,398 lines of Rust; "
+        "whole system 2,219 lines; 25/25 tests pass; 5 example scripts run), "
+        "run 2026-11-06, not taken from the book.",
+    ),
+    "1.1.1/1.1.1/8.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "Emise's own measurements of the Aeneas repo (translator 77,012 lines "
+        "of OCaml; Lean backend 275 files / 49,782 lines; Charon pin), "
+        "measured 2026-11-06, not taken from the repo's docs.",
+    ),
+    "1.1.1/1.1.1/9.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "Emise's own measurements of the h5i workspace (26 crates; 150,666 "
+        "Rust lines; 47,083 Lean lines; h5i-error + h5i-wire built locally, "
+        "46/46 tests pass), measured 2026-11-06.",
+    ),
+}
+
+# Evidence pointers for attributed material, by chapter of the phext.
+CHAPTER_SOURCE = {
+    2: "arXiv:2611.05417",
+    3: "arXiv:2611.00463",
+    4: "arXiv:2604.03136",
+    5: "arXiv:2410.19225",
+    6: "arXiv:2611.06949",
+    7: "Study S001 (MiniLean4 book and code, learn.h5i.dev / github.com/h5i-dev/MiniLean4)",
+    8: "Study S002 (Aeneas repo; ICFP 2022 arXiv:2206.07185; ICFP 2024 arXiv:2404.02680)",
+    9: "Study S003 (h5i repo, github.com/h5i-dev)",
+}
+
+# Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
+def concept_source(scroll_no):
+    if scroll_no <= 14:
+        return "arXiv:2611.05417"
+    if scroll_no <= 23:
+        return "arXiv:2611.00463"
+    if scroll_no <= 28:
+        return "arXiv:2604.03136"
+    if scroll_no <= 33:
+        return "arXiv:2410.19225"
+    if scroll_no <= 39:
+        return "arXiv:2611.06949"
+    if scroll_no <= 47:
+        return "Study S001 (MiniLean4 book and code)"
+    if scroll_no <= 52:
+        return "Study S002 (Aeneas repo and its two design papers)"
+    return "Study S003 (h5i repo design files)"
+
+
+def heading_of(text):
+    for line in text.strip().splitlines():
+        line = line.strip()
+        if line:
+            return line.lstrip("#").strip()
+    return "(empty scroll)"
+
+
+# One-line claims, tightened by hand where the heading alone is vague.
+CLAIM_TIGHTEN = {
+    "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003",
+    "1.1.1/1.1.1/1.1.3": "Source index: bibliographic record of Papers 001-005 and Studies S001-S003, checked at ingestion",
+    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005)",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log",
+    "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains bottoming out at everyday notions (structural)",
+    "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
+    "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
+    "1.1.1/1.1.1/2.1.3": "Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper",
+    "1.1.1/1.1.1/2.1.6": "Paper 001 early empirical evidence (its section 7.2), as presented by the paper",
+    "1.1.1/1.1.1/3.1.1": "Paper 002 delta: Exo, a harness architecture for runtime self-improvement",
+    "1.1.1/1.1.1/3.1.3": "Paper 002 evidence: all figures as reported by the paper",
+    "1.1.1/1.1.1/4.1.2": "Paper 003 evidence: all figures as reported by the paper",
+    "1.1.1/1.1.1/5.1.2": "Paper 004 evidence: all figures as reported by the paper",
+    "1.1.1/1.1.1/6.1.2": "Paper 005 results: all statements as reported by the paper",
+    "1.1.1/1.1.1/4.1.1": "Paper 003 delta: StoryScope, odd habits in AI fiction",
+    "1.1.1/1.1.1/5.1.1": "Paper 004 delta: hierarchical mixture of experts for high-level synthesis",
+    "1.1.1/1.1.1/6.1.1": "Paper 005 delta: braided multisections and Akhmedov's fake quadrics",
+    "1.1.1/1.1.1/7.1.1": "Study S001 source record: MiniLean4, a book and its code, read in full and run 2026-11-06",
+    "1.1.1/1.1.1/7.1.2": "Study S001 delta: 8 concepts added (cluster F), plus Emise's own checks of the book's claims against its code",
+    "1.1.1/1.1.1/8.1.1": "Study S002 source record: Aeneas, a Rust-verification toolchain, read and measured 2026-11-06",
+    "1.1.1/1.1.1/8.1.2": "Study S002 delta: 5 concepts added (cluster G), plus Emise's own measurements of the repo",
+    "1.1.1/1.1.1/9.1.1": "Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06",
+    "1.1.1/1.1.1/9.1.2": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
+}
+
+
+def claim_of(coord, text):
+    if coord in CLAIM_TIGHTEN:
+        return CLAIM_TIGHTEN[coord]
+    h = heading_of(text)
+    chapter = int(coord.split("/")[2].split(".")[0])
+    if h.startswith("Standoff references"):
+        return ("Standoff references for its chapter: the foundation "
+                "coordinates the chapter's claims depend on (pointers only, "
+                "no claim of their own)")
+    if "Open questions carried forward" in h:
+        return "Open questions carried forward at this point of the tracker (the Q-register)"
+    return h
+
+
+def classify(coord, text):
+    """Return (status, basis, evidence). Kind defaults; content decides."""
+    parts = coord.split("/")
+    section = int(parts[2].split(".")[1])
+    scroll_no = int(parts[2].split(".")[2])
+    chapter = int(parts[2].split(".")[0])
+    h = heading_of(text)
+
+    if coord in OVERRIDES:
+        status, basis, _reason = OVERRIDES[coord]
+        return status, basis, override_evidence(coord)
+
+    # Chapter 1, Section 1: meta scrolls.
+    if chapter == 1 and section == 1:
+        return {
+            1: ("True", "stipulation", "—"),
+            2: ("Unknown", "synthesis", "the narrative scroll itself (1.1.1/1.1.1/1.1.2), labelled synthesis by charter rule 4"),
+            3: ("True", "verified", "checked against the arXiv records at ingestion, 2026-11-05/06"),
+            4: ("Unknown", "estimate", "the ledger itself (1.1.1/1.1.1/1.1.4); Novelty Index computed per ingestion"),
+            5: ("True", "stipulation", "—"),
+        }[scroll_no]
+
+    # Chapter 1, Section 2: canonical concepts.
+    if chapter == 1 and section == 2:
+        return ("Unknown", "attributed", concept_source(scroll_no))
+
+    # Chapter 1, Section 3: foundations + defined words.
+    if chapter == 1 and section == 3:
+        return ("True", "stipulation", "—")
+
+    # Chapters 2-9: paper and study chapters.
+    src = CHAPTER_SOURCE[chapter]
+    if h.startswith("Standoff references"):
+        return ("True", "stipulation", "—")
+    if "[synthesis]" in h or "— synthesis" in h:
+        return ("Unknown", "synthesis", "the scroll itself, labelled [synthesis] in its heading")
+    if "Open questions" in h:
+        return ("Unknown", "open", "the scroll itself (the tracker's Q-register)")
+    if "source record" in h:
+        return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
+    return ("Unknown", "attributed", src)
+
+
+def override_evidence(coord):
+    return {
+        "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
+        "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
+        "1.1.1/1.1.1/9.1.2": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)",
+    }[coord]
+
+
+def main():
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.expanduser(
+        "~/workspace/research-tracker/research.phext")
+    raw = open(path, "rb").read()
+    sha = hashlib.sha256(raw).hexdigest()
+    assert sha == EXPECTED_SHA, f"phext sha mismatch: {sha} != {EXPECTED_SHA}"
+
+    scrolls = parse(path)
+    entries = []
+    for i, (coord, text) in enumerate(scrolls, 1):
+        status, basis, evidence = classify(coord, text)
+        assert STATUS_OF_BASIS[basis] == status, (coord, status, basis)
+        entries.append({
+            "id": i,
+            "coordinate": coord,
+            "claim": claim_of(coord, text),
+            "status": status,
+            "basis": basis,
+            "evidence": evidence,
+        })
+
+    # Totality: one entry per scroll, ids exactly 1..N, coordinates unique.
+    assert len(entries) == len(scrolls)
+    assert [e["id"] for e in entries] == list(range(1, len(scrolls) + 1))
+    assert len({e["coordinate"] for e in entries}) == len(entries)
+
+    with open(os.path.join(HERE, "registry.json"), "w") as f:
+        json.dump({
+            "phext": "research.phext",
+            "phext_sha256": sha,
+            "extracted": "2026-11-07",
+            "entries": entries,
+        }, f, indent=1, ensure_ascii=False)
+
+    lines = [
+        "-- Generated by extract_registry.py -- do not edit by hand.",
+        f"-- Source: research.phext, sha256 {sha}",
+        f"-- Entries: {len(entries)} (one per scroll; ids 1..{len(entries)})",
+        "",
+        "def currentRegistry : List Entry := [",
+    ]
+    for e in entries:
+        lines.append(
+            f"  {{ id := {e['id']}, status := Status.{e['status'].lower()}, "
+            f"basis := Basis.{e['basis']} }},")
+    lines.append("]")
+    with open(os.path.join(HERE, "RegistryData.lean"), "w") as f:
+        f.write("\n".join(lines) + "\n")
+
+    from collections import Counter
+    by_status = Counter(e["status"] for e in entries)
+    by_basis = Counter(e["basis"] for e in entries)
+    print(f"scrolls: {len(scrolls)}")
+    print(f"entries: {len(entries)}")
+    assert len(scrolls) == len(entries), "TOTALITY FAILURE"
+    print("totality: OK (scrolls == entries)")
+    print("by status:", dict(by_status))
+    print("by basis:", dict(by_basis))
+
+
+if __name__ == "__main__":
+    main()

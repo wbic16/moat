@@ -1,0 +1,1543 @@
+{
+ "phext": "research.phext",
+ "phext_sha256": "06ad79c6adbc019fc5741f492a3a34bfcc679586454bcb11a34f07c8d28886e0",
+ "extracted": "2026-11-07",
+ "entries": [
+  {
+   "id": 1,
+   "coordinate": "1.1.1/1.1.1/1.1.1",
+   "claim": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 2,
+   "coordinate": "1.1.1/1.1.1/1.1.2",
+   "claim": "World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the narrative scroll itself (1.1.1/1.1.1/1.1.2), labelled synthesis by charter rule 4"
+  },
+  {
+   "id": 3,
+   "coordinate": "1.1.1/1.1.1/1.1.3",
+   "claim": "Source index: bibliographic record of Papers 001-005 and Studies S001-S003, checked at ingestion",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "checked against the arXiv records at ingestion, 2026-11-05/06"
+  },
+  {
+   "id": 4,
+   "coordinate": "1.1.1/1.1.1/1.1.4",
+   "claim": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005)",
+   "status": "Unknown",
+   "basis": "estimate",
+   "evidence": "the ledger itself (1.1.1/1.1.1/1.1.4); Novelty Index computed per ingestion"
+  },
+  {
+   "id": 5,
+   "coordinate": "1.1.1/1.1.1/1.1.5",
+   "claim": "Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 6,
+   "coordinate": "1.1.1/1.1.1/1.2.1",
+   "claim": "Concept: Intelligence (economic definition)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 7,
+   "coordinate": "1.1.1/1.1.1/1.2.2",
+   "claim": "Concept: Competence",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 8,
+   "coordinate": "1.1.1/1.1.1/1.2.3",
+   "claim": "Concept: Coordination",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 9,
+   "coordinate": "1.1.1/1.1.1/1.2.4",
+   "claim": "Concept: Capability profile, capability envelope, mosaic intelligence",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 10,
+   "coordinate": "1.1.1/1.1.1/1.2.5",
+   "claim": "Concept: Being able to be copied again vs fixed supply (scarcity rents)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 11,
+   "coordinate": "1.1.1/1.1.1/1.2.6",
+   "claim": "Concept: Preferred size and the Coasean ceiling",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 12,
+   "coordinate": "1.1.1/1.1.1/1.2.7",
+   "claim": "Concept: Supercooperation threshold and the concentration phase transition",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 13,
+   "coordinate": "1.1.1/1.1.1/1.2.8",
+   "claim": "Concept: The size amplifier",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 14,
+   "coordinate": "1.1.1/1.1.1/1.2.9",
+   "claim": "Concept: Firm composition patterns — mixed vs separate, human vs AI-only",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 15,
+   "coordinate": "1.1.1/1.1.1/1.2.10",
+   "claim": "Concept: Step by step vs sudden displacement",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 16,
+   "coordinate": "1.1.1/1.1.1/1.2.11",
+   "claim": "Concept: Wages as bids — shadow value and sorting",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 17,
+   "coordinate": "1.1.1/1.1.1/1.2.12",
+   "claim": "Concept: Technology effect vs re-organization effect (wage decomposition)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 18,
+   "coordinate": "1.1.1/1.1.1/1.2.13",
+   "claim": "Concept: AI capability patterns",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 19,
+   "coordinate": "1.1.1/1.1.1/1.2.14",
+   "claim": "Concept: Measurement agenda — what to track instead of benchmark scores",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 20,
+   "coordinate": "1.1.1/1.1.1/1.2.15",
+   "claim": "Concept: Harness and harness policy",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 21,
+   "coordinate": "1.1.1/1.1.1/1.2.16",
+   "claim": "Concept: Runtime self-improvement — the collapsed optimization loop",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 22,
+   "coordinate": "1.1.1/1.1.1/1.2.17",
+   "claim": "Concept: Optimizer symmetry and being written in the same stuff it works on (enabling properties)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 23,
+   "coordinate": "1.1.1/1.1.1/1.2.18",
+   "claim": "Concept: Policy/mechanism partition (protected mechanism layer)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 24,
+   "coordinate": "1.1.1/1.1.1/1.2.19",
+   "claim": "Concept: State and replacement contracts; the guardian; independent rollback",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 25,
+   "coordinate": "1.1.1/1.1.1/1.2.20",
+   "claim": "Concept: Internal legibility (cost-annotated history as reward signal)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 26,
+   "coordinate": "1.1.1/1.1.1/1.2.21",
+   "claim": "Concept: Specialization cost and spreading of the cost by reuse",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 27,
+   "coordinate": "1.1.1/1.1.1/1.2.22",
+   "claim": "Concept: Intelligence floor for self-improvement",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 28,
+   "coordinate": "1.1.1/1.1.1/1.2.23",
+   "claim": "Concept: Transfer of learned policy (specialization as portable artifact)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 29,
+   "coordinate": "1.1.1/1.1.1/1.2.24",
+   "claim": "Concept: Discourse-level narrative features vs surface style",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 30,
+   "coordinate": "1.1.1/1.1.1/1.2.25",
+   "claim": "Concept: Narrative space, AI convergence, human dispersion",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 31,
+   "coordinate": "1.1.1/1.1.1/1.2.26",
+   "claim": "Concept: Core features vs fingerprint features",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 32,
+   "coordinate": "1.1.1/1.1.1/1.2.27",
+   "claim": "Concept: Rarity as an originality proxy",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 33,
+   "coordinate": "1.1.1/1.1.1/1.2.28",
+   "claim": "Concept: Induced that can be read with sense feature space (comparative induction on a parallel corpus)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 34,
+   "coordinate": "1.1.1/1.1.1/1.2.29",
+   "claim": "Concept: Mixture of experts — gating as learned routing over specialists",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 35,
+   "coordinate": "1.1.1/1.1.1/1.2.30",
+   "claim": "Concept: Hierarchical (multi-granularity) mixture of experts",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 36,
+   "coordinate": "1.1.1/1.1.1/1.2.31",
+   "claim": "Concept: Expert polarization (mode collapse of a mixture) and its steps taken against it",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 37,
+   "coordinate": "1.1.1/1.1.1/1.2.32",
+   "claim": "Concept: Domain generalization via shared substructures (routing, not invariance)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 38,
+   "coordinate": "1.1.1/1.1.1/1.2.33",
+   "claim": "Concept: Surrogate prediction for expensive design spaces",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 39,
+   "coordinate": "1.1.1/1.1.1/1.2.34",
+   "claim": "Concept: Fake quadrics — same rational invariants, different manifold",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 40,
+   "coordinate": "1.1.1/1.1.1/1.2.35",
+   "claim": "Concept: Cyclic (braided) multisection of a ruled surface",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 41,
+   "coordinate": "1.1.1/1.1.1/1.2.36",
+   "claim": "Concept: Multisection complement and its handlebody decomposition",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 42,
+   "coordinate": "1.1.1/1.1.1/1.2.37",
+   "claim": "Concept: Symplectic sum along a surface, and gluing data as real data",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 43,
+   "coordinate": "1.1.1/1.1.1/1.2.38",
+   "claim": "Concept: Integral homology and torsion as the distinguishing invariants",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 44,
+   "coordinate": "1.1.1/1.1.1/1.2.39",
+   "claim": "Concept: Aspherical sums and automatic symplectic being minimal",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 45,
+   "coordinate": "1.1.1/1.1.1/1.2.40",
+   "claim": "Concept: Propositions as types — proofs are programs",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 46,
+   "coordinate": "1.1.1/1.1.1/1.2.41",
+   "claim": "Concept: The proof kernel — one small trusted checker",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 47,
+   "coordinate": "1.1.1/1.1.1/1.2.42",
+   "claim": "Concept: Typing rules and the judgment",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 48,
+   "coordinate": "1.1.1/1.1.1/1.2.43",
+   "claim": "Concept: The two equalities — by computation, and as a claim",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 49,
+   "coordinate": "1.1.1/1.1.1/1.2.44",
+   "claim": "Concept: Inductive types and recursors",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 50,
+   "coordinate": "1.1.1/1.1.1/1.2.45",
+   "claim": "Concept: Strict positivity — a type may not eat itself",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 51,
+   "coordinate": "1.1.1/1.1.1/1.2.46",
+   "claim": "Concept: Universes and imax — every type lives one floor up",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 52,
+   "coordinate": "1.1.1/1.1.1/1.2.47",
+   "claim": "Concept: Consistency — the empty claim stays empty",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S001 (MiniLean4 book and code)"
+  },
+  {
+   "id": 53,
+   "coordinate": "1.1.1/1.1.1/1.2.48",
+   "claim": "Concept: Verification by translation — prove the model, and the translator is trusted",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S002 (Aeneas repo and its two design papers)"
+  },
+  {
+   "id": 54,
+   "coordinate": "1.1.1/1.1.1/1.2.49",
+   "claim": "Concept: Backward functions — a borrow handed back is a value plus a put-back",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S002 (Aeneas repo and its two design papers)"
+  },
+  {
+   "id": 55,
+   "coordinate": "1.1.1/1.1.1/1.2.50",
+   "claim": "Concept: LLBC — a borrow calculus with no memory in it",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S002 (Aeneas repo and its two design papers)"
+  },
+  {
+   "id": 56,
+   "coordinate": "1.1.1/1.1.1/1.2.51",
+   "claim": "Concept: Failure as a value — ok, fail, div",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S002 (Aeneas repo and its two design papers)"
+  },
+  {
+   "id": 57,
+   "coordinate": "1.1.1/1.1.1/1.2.52",
+   "claim": "Concept: Symbolic execution as a borrow checker",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S002 (Aeneas repo and its two design papers)"
+  },
+  {
+   "id": 58,
+   "coordinate": "1.1.1/1.1.1/1.2.53",
+   "claim": "Concept: The verified kernel and its untrusted shell, at framework scale",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S003 (h5i repo design files)"
+  },
+  {
+   "id": 59,
+   "coordinate": "1.1.1/1.1.1/1.2.54",
+   "claim": "Concept: Receipt before bytes — the record is written before the act",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S003 (h5i repo design files)"
+  },
+  {
+   "id": 60,
+   "coordinate": "1.1.1/1.1.1/1.2.55",
+   "claim": "Concept: Mutation-tested proofs and the assumption ledger",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S003 (h5i repo design files)"
+  },
+  {
+   "id": 61,
+   "coordinate": "1.1.1/1.1.1/1.2.56",
+   "claim": "Concept: Fail-closed boxes for agents",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "Study S003 (h5i repo design files)"
+  },
+  {
+   "id": 62,
+   "coordinate": "1.1.1/1.1.1/1.3.1",
+   "claim": "The foundations layer exists: every base term is defined at level zero, chains bottoming out at everyday notions (structural)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 63,
+   "coordinate": "1.1.1/1.1.1/1.3.2",
+   "claim": "Foundation: function, variable, input, output",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 64,
+   "coordinate": "1.1.1/1.1.1/1.3.3",
+   "claim": "Foundation: set and element",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 65,
+   "coordinate": "1.1.1/1.1.1/1.3.4",
+   "claim": "Foundation: 'the same' — equal, isomorphic, homeomorphic, diffeomorphic",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 66,
+   "coordinate": "1.1.1/1.1.1/1.3.5",
+   "claim": "Foundation: invariant",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 67,
+   "coordinate": "1.1.1/1.1.1/1.3.6",
+   "claim": "Foundation: integers, fractions, finite, infinite",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 68,
+   "coordinate": "1.1.1/1.1.1/1.3.7",
+   "claim": "Foundation: vector and distance",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 69,
+   "coordinate": "1.1.1/1.1.1/1.3.8",
+   "claim": "Foundation: average, spread, percentile, distribution",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 70,
+   "coordinate": "1.1.1/1.1.1/1.3.9",
+   "claim": "Foundation: dimension and manifold",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 71,
+   "coordinate": "1.1.1/1.1.1/1.3.10",
+   "claim": "Foundation: sphere, surface, genus, torus",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 72,
+   "coordinate": "1.1.1/1.1.1/1.3.11",
+   "claim": "Foundation: group",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 73,
+   "coordinate": "1.1.1/1.1.1/1.3.12",
+   "claim": "Foundation: loops, fundamental group, universal cover, contractible",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 74,
+   "coordinate": "1.1.1/1.1.1/1.3.13",
+   "claim": "Foundation: homology — holes, counted by algebra; torsion",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 75,
+   "coordinate": "1.1.1/1.1.1/1.3.14",
+   "claim": "Foundation: cohomology and ring",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 76,
+   "coordinate": "1.1.1/1.1.1/1.3.15",
+   "claim": "Foundation: Euler characteristic and signature (two summary numbers)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 77,
+   "coordinate": "1.1.1/1.1.1/1.3.16",
+   "claim": "Foundation: maps between spaces — continuous, embedding, diffeomorphism, orientation",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 78,
+   "coordinate": "1.1.1/1.1.1/1.3.17",
+   "claim": "Foundation: neighborhood, tubular neighborhood, normal direction",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 79,
+   "coordinate": "1.1.1/1.1.1/1.3.18",
+   "claim": "Foundation: bundle, fiber, section",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 80,
+   "coordinate": "1.1.1/1.1.1/1.3.19",
+   "claim": "Foundation: covering space and sheets",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 81,
+   "coordinate": "1.1.1/1.1.1/1.3.20",
+   "claim": "Foundation: handle and handlebody decomposition",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 82,
+   "coordinate": "1.1.1/1.1.1/1.3.21",
+   "claim": "Foundation: chain complex — the arithmetic under homology",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 83,
+   "coordinate": "1.1.1/1.1.1/1.3.22",
+   "claim": "Foundation: symplectic — geometry with an area rule; the symplectic sum",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 84,
+   "coordinate": "1.1.1/1.1.1/1.3.23",
+   "claim": "Foundation: boundary of a manifold; gluing along a boundary",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 85,
+   "coordinate": "1.1.1/1.1.1/1.3.24",
+   "claim": "Foundation: aspherical; exceptional spheres and being minimal",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 86,
+   "coordinate": "1.1.1/1.1.1/1.3.25",
+   "claim": "Foundation: gluing groups — amalgamated product and trees of spaces",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 87,
+   "coordinate": "1.1.1/1.1.1/1.3.26",
+   "claim": "Foundation: two computing tools — Mayer-Vietoris and Poincare duality",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 88,
+   "coordinate": "1.1.1/1.1.1/1.3.27",
+   "claim": "Foundation: contact manifold and Stein filling (brief)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 89,
+   "coordinate": "1.1.1/1.1.1/1.3.28",
+   "claim": "Foundation: firm, worker, wage, outside option",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 90,
+   "coordinate": "1.1.1/1.1.1/1.3.29",
+   "claim": "Foundation: equilibrium",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 91,
+   "coordinate": "1.1.1/1.1.1/1.3.30",
+   "claim": "Foundation: mixing and the convex hull",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 92,
+   "coordinate": "1.1.1/1.1.1/1.3.31",
+   "claim": "Foundation: scarcity, rent, and the cost of a copy",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 93,
+   "coordinate": "1.1.1/1.1.1/1.3.32",
+   "claim": "Foundation: threshold and phase transition",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 94,
+   "coordinate": "1.1.1/1.1.1/1.3.33",
+   "claim": "Foundation: program, runtime, state",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 95,
+   "coordinate": "1.1.1/1.1.1/1.3.34",
+   "claim": "Foundation: policy and mechanism",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 96,
+   "coordinate": "1.1.1/1.1.1/1.3.35",
+   "claim": "Foundation: sandbox, version, rollback, append-only",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 97,
+   "coordinate": "1.1.1/1.1.1/1.3.36",
+   "claim": "Foundation: token, context, cache (how a language model reads)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 98,
+   "coordinate": "1.1.1/1.1.1/1.3.37",
+   "claim": "Foundation: corpus, prompt, feature",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 99,
+   "coordinate": "1.1.1/1.1.1/1.3.38",
+   "claim": "Foundation: classifier and its report card (accuracy, F1)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 100,
+   "coordinate": "1.1.1/1.1.1/1.3.39",
+   "claim": "Foundation: nearest neighbors, distance, rarity",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 101,
+   "coordinate": "1.1.1/1.1.1/1.3.40",
+   "claim": "Foundation: neural network, weights, training",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 102,
+   "coordinate": "1.1.1/1.1.1/1.3.41",
+   "claim": "Foundation: graph — nodes, edges, and program graphs",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 103,
+   "coordinate": "1.1.1/1.1.1/1.3.42",
+   "claim": "Foundation: generalization and domain shift",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 104,
+   "coordinate": "1.1.1/1.1.1/1.3.43",
+   "claim": "Foundation: surrogate model",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 105,
+   "coordinate": "1.1.1/1.1.1/1.3.44",
+   "claim": "Foundation: FPGA, kernel, pragma, latency (the high level synthesis stage, plainly)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 106,
+   "coordinate": "1.1.1/1.1.1/1.3.45",
+   "claim": "Foundation: regularization and fine-tuning (two training habits)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 107,
+   "coordinate": "1.1.1/1.1.1/1.3.46",
+   "claim": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 108,
+   "coordinate": "1.1.1/1.1.1/1.3.47",
+   "claim": "Defined word: homology",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 109,
+   "coordinate": "1.1.1/1.1.1/1.3.48",
+   "claim": "Defined word: cohomology",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 110,
+   "coordinate": "1.1.1/1.1.1/1.3.49",
+   "claim": "Defined word: symplectic (also: symplectically)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 111,
+   "coordinate": "1.1.1/1.1.1/1.3.50",
+   "claim": "Defined word: aspherical",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 112,
+   "coordinate": "1.1.1/1.1.1/1.3.51",
+   "claim": "Defined word: genus",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 113,
+   "coordinate": "1.1.1/1.1.1/1.3.52",
+   "claim": "Defined word: quadric (also: quadrics)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 114,
+   "coordinate": "1.1.1/1.1.1/1.3.53",
+   "claim": "Defined word: multisection (also: multisections)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 115,
+   "coordinate": "1.1.1/1.1.1/1.3.54",
+   "claim": "Defined word: handlebody (also: handlebodies)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 116,
+   "coordinate": "1.1.1/1.1.1/1.3.55",
+   "claim": "Defined word: gluing (also: gluings)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 117,
+   "coordinate": "1.1.1/1.1.1/1.3.56",
+   "claim": "Defined word: diffeomorphism (also: diffeomorphisms)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 118,
+   "coordinate": "1.1.1/1.1.1/1.3.57",
+   "claim": "Defined word: diffeomorphic",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 119,
+   "coordinate": "1.1.1/1.1.1/1.3.58",
+   "claim": "Defined word: homeomorphic",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 120,
+   "coordinate": "1.1.1/1.1.1/1.3.59",
+   "claim": "Defined word: contractible",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 121,
+   "coordinate": "1.1.1/1.1.1/1.3.60",
+   "claim": "Defined word: hull",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 122,
+   "coordinate": "1.1.1/1.1.1/1.3.61",
+   "claim": "Defined word: centroid",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 123,
+   "coordinate": "1.1.1/1.1.1/1.3.62",
+   "claim": "Defined word: seam",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 124,
+   "coordinate": "1.1.1/1.1.1/1.3.63",
+   "claim": "Defined word: framing (also: framings)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 125,
+   "coordinate": "1.1.1/1.1.1/1.3.64",
+   "claim": "Defined word: gating",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 126,
+   "coordinate": "1.1.1/1.1.1/1.3.65",
+   "claim": "Defined word: polarization",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 127,
+   "coordinate": "1.1.1/1.1.1/1.3.66",
+   "claim": "Defined word: supercooperation",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 128,
+   "coordinate": "1.1.1/1.1.1/1.3.67",
+   "claim": "Defined word: substructure (also: substructures)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 129,
+   "coordinate": "1.1.1/1.1.1/1.3.68",
+   "claim": "Defined word: granularity (also: granularities)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 130,
+   "coordinate": "1.1.1/1.1.1/1.3.69",
+   "claim": "Defined word: jagged (also: jaggedness)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 131,
+   "coordinate": "1.1.1/1.1.1/1.3.70",
+   "claim": "Defined word: coasean",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 132,
+   "coordinate": "1.1.1/1.1.1/1.3.71",
+   "claim": "Defined word: ricardian",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 133,
+   "coordinate": "1.1.1/1.1.1/1.3.72",
+   "claim": "Defined word: amalgamated",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 134,
+   "coordinate": "1.1.1/1.1.1/1.3.73",
+   "claim": "Foundation: types and terms",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 135,
+   "coordinate": "1.1.1/1.1.1/1.3.74",
+   "claim": "Foundation: context and judgment",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 136,
+   "coordinate": "1.1.1/1.1.1/1.3.75",
+   "claim": "Foundation: computation steps and still forms",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 137,
+   "coordinate": "1.1.1/1.1.1/1.3.76",
+   "claim": "Foundation: paradox",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 138,
+   "coordinate": "1.1.1/1.1.1/1.3.77",
+   "claim": "Foundation: universes (floors of types)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 139,
+   "coordinate": "1.1.1/1.1.1/1.3.78",
+   "claim": "Foundation: tactics and goals",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 140,
+   "coordinate": "1.1.1/1.1.1/1.3.79",
+   "claim": "Defined word: recursor (also: recursors)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 141,
+   "coordinate": "1.1.1/1.1.1/1.3.80",
+   "claim": "Defined word: impredicative",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 142,
+   "coordinate": "1.1.1/1.1.1/1.3.81",
+   "claim": "Foundation: ownership and borrowing",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 143,
+   "coordinate": "1.1.1/1.1.1/1.3.82",
+   "claim": "Foundation: symbolic execution — running on stand-ins",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 144,
+   "coordinate": "1.1.1/1.1.1/1.3.83",
+   "claim": "Foundation: a tenant",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 145,
+   "coordinate": "1.1.1/1.1.1/1.3.84",
+   "claim": "Defined word: tenant (also: tenants)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 146,
+   "coordinate": "1.1.1/1.1.1/1.3.85",
+   "claim": "Foundation: state machine",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 147,
+   "coordinate": "1.1.1/1.1.1/2.1.1",
+   "claim": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 148,
+   "coordinate": "1.1.1/1.1.1/2.1.2",
+   "claim": "Paper 001 — Formal core",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 149,
+   "coordinate": "1.1.1/1.1.1/2.1.3",
+   "claim": "Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 150,
+   "coordinate": "1.1.1/1.1.1/2.1.4",
+   "claim": "Paper 001 — Results map",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 151,
+   "coordinate": "1.1.1/1.1.1/2.1.5",
+   "claim": "Paper 001 — Caveats and scope (as stated by the paper)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 152,
+   "coordinate": "1.1.1/1.1.1/2.1.6",
+   "claim": "Paper 001 early empirical evidence (its section 7.2), as presented by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.05417"
+  },
+  {
+   "id": 153,
+   "coordinate": "1.1.1/1.1.1/2.2.1",
+   "claim": "[synthesis] Paper 001 x Will's stack — Emise's links, not the claims of the paper",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 154,
+   "coordinate": "1.1.1/1.1.1/2.2.2",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
+   "status": "Unknown",
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
+  },
+  {
+   "id": 155,
+   "coordinate": "1.1.1/1.1.1/2.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 156,
+   "coordinate": "1.1.1/1.1.1/3.1.1",
+   "claim": "Paper 002 delta: Exo, a harness architecture for runtime self-improvement",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 157,
+   "coordinate": "1.1.1/1.1.1/3.1.2",
+   "claim": "Paper 002 — DELTA: the machinery in one scroll",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 158,
+   "coordinate": "1.1.1/1.1.1/3.1.3",
+   "claim": "Paper 002 evidence: all figures as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 159,
+   "coordinate": "1.1.1/1.1.1/3.1.4",
+   "claim": "Paper 002 — DELTA: revisions, tensions, limits",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.00463"
+  },
+  {
+   "id": 160,
+   "coordinate": "1.1.1/1.1.1/3.2.1",
+   "claim": "[synthesis] Paper 002 x Will's stack — Emise's links, not the claims of the paper",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 161,
+   "coordinate": "1.1.1/1.1.1/3.2.2",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
+   "status": "Unknown",
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
+  },
+  {
+   "id": 162,
+   "coordinate": "1.1.1/1.1.1/3.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 163,
+   "coordinate": "1.1.1/1.1.1/4.1.1",
+   "claim": "Paper 003 delta: StoryScope, odd habits in AI fiction",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 164,
+   "coordinate": "1.1.1/1.1.1/4.1.2",
+   "claim": "Paper 003 evidence: all figures as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 165,
+   "coordinate": "1.1.1/1.1.1/4.1.3",
+   "claim": "Paper 003 — DELTA: revisions, tensions, limits",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2604.03136"
+  },
+  {
+   "id": 166,
+   "coordinate": "1.1.1/1.1.1/4.2.1",
+   "claim": "[synthesis] Paper 003 x the model so far — Emise's links, not the claims of the paper",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 167,
+   "coordinate": "1.1.1/1.1.1/4.2.2",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
+   "status": "Unknown",
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
+  },
+  {
+   "id": 168,
+   "coordinate": "1.1.1/1.1.1/4.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 169,
+   "coordinate": "1.1.1/1.1.1/5.1.1",
+   "claim": "Paper 004 delta: hierarchical mixture of experts for high-level synthesis",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 170,
+   "coordinate": "1.1.1/1.1.1/5.1.2",
+   "claim": "Paper 004 evidence: all figures as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 171,
+   "coordinate": "1.1.1/1.1.1/5.1.3",
+   "claim": "Paper 004 — DELTA: revisions, tensions, limits",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2410.19225"
+  },
+  {
+   "id": 172,
+   "coordinate": "1.1.1/1.1.1/5.2.1",
+   "claim": "[synthesis] Paper 004 x the model so far — Emise's links, not the claims of the paper",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 173,
+   "coordinate": "1.1.1/1.1.1/5.2.2",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
+   "status": "Unknown",
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
+  },
+  {
+   "id": 174,
+   "coordinate": "1.1.1/1.1.1/5.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 175,
+   "coordinate": "1.1.1/1.1.1/6.1.1",
+   "claim": "Paper 005 delta: braided multisections and Akhmedov's fake quadrics",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 176,
+   "coordinate": "1.1.1/1.1.1/6.1.2",
+   "claim": "Paper 005 results: all statements as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 177,
+   "coordinate": "1.1.1/1.1.1/6.1.3",
+   "claim": "Paper 005 — DELTA: tensions, limits, scope",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2611.06949"
+  },
+  {
+   "id": 178,
+   "coordinate": "1.1.1/1.1.1/6.2.1",
+   "claim": "[synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 179,
+   "coordinate": "1.1.1/1.1.1/6.2.2",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
+   "status": "Unknown",
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
+  },
+  {
+   "id": 180,
+   "coordinate": "1.1.1/1.1.1/6.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 181,
+   "coordinate": "1.1.1/1.1.1/7.1.1",
+   "claim": "Study S001 source record: MiniLean4, a book and its code, read in full and run 2026-11-06",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "Study S001 (MiniLean4 book and code, learn.h5i.dev / github.com/h5i-dev/MiniLean4); read and measured by Emise at the study, 2026-11-06"
+  },
+  {
+   "id": 182,
+   "coordinate": "1.1.1/1.1.1/7.1.2",
+   "claim": "Study S001 delta: 8 concepts added (cluster F), plus Emise's own checks of the book's claims against its code",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied"
+  },
+  {
+   "id": 183,
+   "coordinate": "1.1.1/1.1.1/7.2.1",
+   "claim": "Study S001 — synthesis [synthesis]",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 184,
+   "coordinate": "1.1.1/1.1.1/7.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 185,
+   "coordinate": "1.1.1/1.1.1/8.1.1",
+   "claim": "Study S002 source record: Aeneas, a Rust-verification toolchain, read and measured 2026-11-06",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "Study S002 (Aeneas repo; ICFP 2022 arXiv:2206.07185; ICFP 2024 arXiv:2404.02680); read and measured by Emise at the study, 2026-11-06"
+  },
+  {
+   "id": 186,
+   "coordinate": "1.1.1/1.1.1/8.1.2",
+   "claim": "Study S002 delta: 5 concepts added (cluster G), plus Emise's own measurements of the repo",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)"
+  },
+  {
+   "id": 187,
+   "coordinate": "1.1.1/1.1.1/8.2.1",
+   "claim": "Study S002 — synthesis [synthesis]",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 188,
+   "coordinate": "1.1.1/1.1.1/8.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 189,
+   "coordinate": "1.1.1/1.1.1/9.1.1",
+   "claim": "Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "Study S003 (h5i repo, github.com/h5i-dev); read and measured by Emise at the study, 2026-11-06"
+  },
+  {
+   "id": 190,
+   "coordinate": "1.1.1/1.1.1/9.1.2",
+   "claim": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)"
+  },
+  {
+   "id": 191,
+   "coordinate": "1.1.1/1.1.1/9.2.1",
+   "claim": "Study S003 — synthesis [synthesis]",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 192,
+   "coordinate": "1.1.1/1.1.1/9.3.1",
+   "claim": "Standoff references for its chapter: the foundation coordinates the chapter's claims depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  }
+ ]
+}

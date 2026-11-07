@@ -115,6 +115,25 @@ Rules:
    A paper that reveals a machine the world-model held only implicitly
    counts as a revision of the concepts it touches, and the revision
    is applied and dated like any other under rule 6.
+14. MINIMUM VIABLE ORACLE (Will, 2026-11-07): every claim-bearing
+   scroll of this phext holds exactly one standing — true, false,
+   unknown, or fiction — and its standing is given by a ground that
+   limits which standing it may hold. What we define, and what a
+   checked receipt backs, may stand true. A refutation receipt
+   makes a claim stand false. A source's say-so, an open question,
+   synthesis, and weighed estimates stand unknown. Examples made
+   for show stand fiction. The standing of every scroll lives in a
+   record rendered in Chapter 1, Section 4, and that record is
+   checked by a Lean model: the model proves every scroll stands
+   in the record exactly once, every standing fits its ground, and
+   a standing changes only by a legal move, and only when a new
+   receipt arrives. The proof covers the keeping of the record,
+   not the world — a true here is only as good as the receipt
+   under it. When new information comes to light, re-shape this
+   phext into the smallest form that still holds all of this
+   faithfully: the Minimum Viable Oracle for what we know, so far.
+   The restructuring passes of rule 8 run under this discipline
+   from now on.
 
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
