@@ -4,9 +4,17 @@ Seeded 2026-11-05 in side chat 882e61bb-bc22-4eeb-9e7b-69defff15c8e.
 Will posts random arXiv links; Emise weaves each into research.phext —
 one de-duplicated scientific world-model.
 
-- `research.phext` — the world-model (123 scrolls after Paper 005 +
-  level-zero build, 2026-11-06;
-  sha256 383ffce4b268144d13fe1c5b50fe5f38c0738d7aaabcba26e2f18ee8e826151d)
+- `research.phext` — the world-model (150 scrolls after Paper 005 +
+  level-zero build + Singular rewrite, 2026-11-06;
+  sha256 6f85cc2179f63a2ec620f18df858ade3ad0a6b82414c2f0d12d90031c5cfb9fd)
+- SINGULAR (charter rule 10, Will 2026-11-06): every word passes the
+  Singular checker as (a) an archive word, (b) a declared name
+  (singular-names.txt), or (c) a coined word with a Singular-written
+  definition scroll in the Defined Words register (1.3.46–1.3.72;
+  26 words, each verified pure). Audit: `python3 audit_singular.py`
+  → residual must be 0. All other words are expanded / written around.
+- COMMITS (charter rule 11, Will 2026-11-06): this directory is a git
+  repo; the builder auto-commits every iteration of research.phext.
 - LEVEL-ZERO (charter rule 9, Will 2026-11-06): all knowledge at idiot
   level — Foundations layer at 1.3.x (44 plain definitions, dependency-
   ordered, bottoming out at everyday language); definitions never
