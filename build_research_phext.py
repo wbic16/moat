@@ -649,7 +649,7 @@ the marginal of the worker contribution to firm surplus (a bid function of their
 full capability profile, evaluated at the size of the firm, mix and scale).
 Consequences: (a) pay can rise without the worker changing at all, when
 complementary teammates or scale raise their marginal contribution
-(coders' pay near-grew to three times the size when writers arrived); (b) standalone-weak
+(coders' pay grew to near three times the size when writers arrived); (b) standalone-weak
 coordinator profiles can be among the highest paid, because value of the coordination
 scales with the whole team; (c) workers SORT — each type is won by the firm
 type whose bid for their particular jagged profile is highest, so sorting
