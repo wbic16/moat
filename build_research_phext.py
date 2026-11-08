@@ -2953,26 +2953,39 @@ the paper's, and stands Unknown on the say-so of the paper. Most of what
 the model holds as claims about the world is Unknown, and the counts
 saying so is the fidelity working, not failing.
 
-How this section covers itself. The lists that follow show the registry
-as it was first drawn — from the phext as it stood at the drawing: the 192
-scrolls counted above, this section not among them. A record does not
-list itself on its own pages. The one defined word this section needed,
-refuted (1.3.86), was coined on the same day to name a ground it uses, and
-it is not in these lists either. In the living registry — the registry
-file kept with the tracker, the one the Lean check runs over — the six
-scrolls of this section, and that defined word, stand entered like any
-other scroll: True, on the ground of stipulation, pages of the record
-itself, set down under the rules of the tracker. The counts above are the
-counts of the first drawing, kept as they were made.
-"""),
+The counts at the second drawing (2026-11-07, after Paper 006): 215
+entries in the lists that follow. True 110 (102 by definition, 8 by
+receipt). Unknown 105 (88 by the say-so of a source, 10 reasoned
+links, 6 open questions, 1 weighed estimate). False 0. Fiction 0.
+The one new receipt is the first author check (10.1.6), standing
+True on Emise's own checking, run at the paper's intake under
+charter rule 15. The living registry holds 221 entries — the 215
+listed here and this section's own six pages. Nothing the model
+carries has yet been found against, and it still holds no worked
+example of its own making.
+
+How this section covers itself. The lists that follow show the
+registry as drawn the second time, from the phext as it stood after
+Paper 006 (sha256 14243719...): every scroll the phext holds but
+this section's own six pages. A record does not list itself on its
+own pages. The first drawing (192 entries, its counts kept above)
+also left out the defined word refuted (1.3.86), coined the same
+day to name a ground this section uses; this drawing carries it
+like any other scroll. In the living registry — the registry file
+kept with the tracker, the one the Lean check runs over — the six
+scrolls of this section stand entered like any other scroll: True,
+on the ground of stipulation, pages of the record itself, set down
+under the rules of the tracker. The counts of the first drawing
+are kept above as they were made; the counts of this drawing stand
+with them."""),
     ("scroll", """# Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-005 and Studies S001-S003, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-006 and Studies S001-S003, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 64 canonical concepts grouped in clusters A-I, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -3058,6 +3071,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.83 — Foundation: a tenant [stipulation]
 - 1.1.1/1.1.1/1.3.84 — Defined word: tenant (also: tenants) [stipulation]
 - 1.1.1/1.1.1/1.3.85 — Foundation: state machine [stipulation]
+- 1.1.1/1.1.1/1.3.86 — Defined word: refuted [stipulation]
+- 1.1.1/1.1.1/1.3.87 — Foundation: specification and test [stipulation]
+- 1.1.1/1.1.1/1.3.88 — Foundation: candidate class and goal set [stipulation]
+- 1.1.1/1.1.1/1.3.89 — Foundation: prior and conditioning [stipulation]
+- 1.1.1/1.1.1/1.3.90 — Foundation: contract — promises at a boundary [stipulation]
+- 1.1.1/1.1.1/1.3.91 — Foundation: interface and observability [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/3.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/4.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -3072,7 +3091,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/9.1.1 — Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06 [verified]
 - 1.1.1/1.1.1/9.1.2 — Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace [verified]
 - 1.1.1/1.1.1/9.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
-"""),
+- 1.1.1/1.1.1/10.1.6 — Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/10.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]"""),
     ("scroll", """# Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -3086,8 +3106,8 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003 [synthesis]
-- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005) [estimate]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v8: Emise's one-story synthesis of Papers 001-006 and Studies S001-S003 [synthesis]
+- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 006) [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
 - 1.1.1/1.1.1/1.2.3 — Concept: Coordination [attributed]
@@ -3144,6 +3164,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.54 — Concept: Receipt before bytes — the record is written before the act [attributed]
 - 1.1.1/1.1.1/1.2.55 — Concept: Mutation-tested proofs and the assumption ledger [attributed]
 - 1.1.1/1.1.1/1.2.56 — Concept: Fail-closed boxes for agents [attributed]
+- 1.1.1/1.1.1/1.2.57 — Concept: Skeleton — program structure given as a specification [attributed]
+- 1.1.1/1.1.1/1.2.58 — Concept: How many tests are needed is a property of the structure, not the task [attributed]
+- 1.1.1/1.1.1/1.2.59 — Concept: Interfaces make the middle of a program visible to tests [attributed]
+- 1.1.1/1.1.1/1.2.60 — Concept: Some requirements no output test can see [attributed]
+- 1.1.1/1.1.1/1.2.61 — Concept: The cost of pinning a program down splits three ways [attributed]
+- 1.1.1/1.1.1/1.2.62 — Concept: Prompting is not conditioning [attributed]
+- 1.1.1/1.1.1/1.2.63 — Concept: Checking part by part turns a product into a sum [attributed]
+- 1.1.1/1.1.1/1.2.64 — Concept: Code erosion — complexity mass piling into the hardest functions [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -3173,10 +3201,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/6.1.3 — Paper 005 — DELTA: tensions, limits, scope [attributed]
 - 1.1.1/1.1.1/6.2.1 — [synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper [synthesis]
 - 1.1.1/1.1.1/6.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
-- 1.1.1/1.1.1/7.2.1 — Study S001 — synthesis [synthesis]
-- 1.1.1/1.1.1/8.2.1 — Study S002 — synthesis [synthesis]
-- 1.1.1/1.1.1/9.2.1 — Study S003 — synthesis [synthesis]
-"""),
+- 1.1.1/1.1.1/7.2.1 — Study S001 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/8.2.1 — Study S002 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/9.2.1 — Study S003 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/10.1.1 — Paper 006 delta: Skeleton Coding -- program structure as a specification for agents [attributed]
+- 1.1.1/1.1.1/10.1.2 — Paper 006 — DELTA: the formal core — specification as a control problem [attributed]
+- 1.1.1/1.1.1/10.1.3 — Paper 006's own worked examples (the parity pair of Theorem 2.1, the view over a shared buffer, the hidden chain of Theorem 2.2), as reported by the paper [attributed]
+- 1.1.1/1.1.1/10.1.4 — Paper 006 — DELTA: the measured results [attributed]
+- 1.1.1/1.1.1/10.1.5 — Paper 006 — DELTA: revisions, tensions, and limits [attributed]
+- 1.1.1/1.1.1/10.2.1 — Paper 006 — [synthesis] specification as control, and the bridge [synthesis]
+- 1.1.1/1.1.1/10.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]"""),
     ("scroll", """# Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -3203,7 +3237,23 @@ pass: 102 True, 90 Unknown, 0 False, 0 Fiction. This is a first standing,
 not a change of standing: no claim moved, because no claim had stood
 anywhere before. The pass is recorded here so that every later step has a
 clean floor to step from.
-"""),
+
+2026-11-07 — the registry is drawn a second time, after Paper 006
+(research.phext sha256 14243719...). 221 entries, one for each of
+the phext's 221 scrolls: True 116 (108 by definition, 8 by
+receipt), Unknown 105, False 0, Fiction 0. 22 entries are first
+entries, for the scrolls Paper 006 added: its chapter
+(10.1.1-10.3.1), the concepts 1.2.57-1.2.64, and the foundations
+1.3.87-1.3.91. No standing changed: the one revision Paper 006
+applied (to 1.2.14) widened a claim that stands Unknown on the
+say-so of its sources, and it stands so still. Restructure Pass
+#2 ran with the same taking-in (rule 8, 60-concept trigger): no
+scroll was merged, split, or retired, so no entry moved between
+lists. Among the new entries, one is the first author check
+(charter rule 15, scroll 10.1.6): it stands True on the ground of
+a checking receipt — Emise's own checks, run at intake and
+recorded in the scroll. The Lean model was re-checked over the
+new registry the same day; its instance theorem holds."""),
     # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.

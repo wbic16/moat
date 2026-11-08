@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "452cb75dfa71f61b27f2f34a0cf71aa78e76a5e62ece42d6c05eb8252a5d903d",
+ "phext_sha256": "14243719cad66b6efe79edf1c1c71e54eed08b2ffe46842771e1024e7e994504",
  "extracted": "2026-11-07",
  "entries": [
   {
@@ -1758,18 +1758,18 @@
   {
    "id": 220,
    "coordinate": "1.1.1/1.1.1/10.2.2",
-   "claim": "Paper 006 — open questions Q16-Q17 informed; NEW Q20-Q23",
+   "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "arXiv:2610.38214"
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
    "id": 221,
    "coordinate": "1.1.1/1.1.1/10.3.1",
-   "claim": "Paper 006 — Standoff reference companion (rule 9)",
-   "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "arXiv:2610.38214"
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
   }
  ]
 }
