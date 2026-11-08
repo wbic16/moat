@@ -1,7 +1,7 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 13597,
+  "chars": 13604,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 12786,
+  "chars": 12797,
   "title": "Concept map and restructuring log"
  },
  {
@@ -956,12 +956,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 6496,
+  "chars": 7515,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 12565,
+  "chars": 14081,
   "title": "Registry: True"
  },
  {
@@ -981,28 +981,28 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 4025,
+  "chars": 5145,
   "title": "Registry: transitions and receipts"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.1",
-  "chars": 1962,
+  "chars": 1968,
   "title": "Areas \u2014 the map of this phext (charter rule 16)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 11373,
+  "chars": 11423,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3107,
+  "chars": 3114,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 2770,
-  "title": "Area: Reference material \u2014 foundations, defined words, standoffs"
+  "chars": 2791,
+  "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
@@ -1011,17 +1011,17 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 4379,
+  "chars": 4384,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.7",
-  "chars": 2556,
+  "chars": 2568,
   "title": "How this Oracle was built \u2014 the structure, plainly (1 of 2)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.8",
-  "chars": 3272,
+  "chars": 3292,
   "title": "How this Oracle was built \u2014 the structure, plainly (2 of 2)"
  },
  {
