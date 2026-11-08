@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "3f7c7f4e1f10da5c7cffcf8c05f65b09c5348f851631d7672a315820b9843101"
+EXPECTED_SHA = "e644ceb750c86d58929c3165e2f57fd6adb1951513c2d910f69ecd89b9fad0ab"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -104,6 +104,29 @@ OVERRIDES = {
         "0x41414141 return address of example2; the +8 skip of example3; "
         "offset 1564 in the printed exploit2 run; first-try success of "
         "the 612-byte exploit3 string against the 512-byte buffer).",
+    ),
+    "1.1.1/1.1.1/1.5.5": (
+        "True",
+        "verified",
+        "The path area (charter rule 16): every entry was checked line "
+        "by line in Restructure Pass #4 (2026-11-08) against this "
+        "phext's own records — the source index (1.1.3) for order, "
+        "dates, titles and chapters, the Oracle ledger (1.1.4) for "
+        "Novelty Index, axis flags and Oracle progress, and the "
+        "concept map (1.1.5) for the passes. The Oracle progress "
+        "figures it carries are the ledger's estimates, quoted as such.",
+    ),
+    "1.1.1/1.1.1/1.5.6": (
+        "True",
+        "verified",
+        "The researchers area (charter rule 16): every name and work "
+        "was checked in Restructure Pass #4 (2026-11-08) against the "
+        "source index (1.1.3) and the chapter source records, and "
+        "every author-check standing against the check scrolls "
+        "themselves (10.1.6, 11.1.6, 12.1.3). Entries for works taken "
+        "in before charter rule 15 stood are marked not checked, as "
+        "the record holds them; no verdict is carried for a check "
+        "that was never run.",
     ),
     "1.1.1/1.1.1/12.1.3": (
         "True",
@@ -201,6 +224,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/11.1.6": "Paper 007 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/12.1.1": "Study S004 source record: Smashing The Stack For Fun And Profit (Aleph One, Phrack 49, 1996), read in full 2026-11-08",
     "1.1.1/1.1.1/12.1.3": "Study S004 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
+    "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work predating the rule, 2 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four standings, the grounds, the legal steps, and the counts of the fifth drawing",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 71 foundations, the Defined Words register (33 coined words), and the 11 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 44 named researchers behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standings",
+    "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
 
 
@@ -255,6 +286,13 @@ def classify(coord, text):
                 "the registry's own pages: Section 4 is the record rendered "
                 "(charter rule 14); entered here, not listed in its own lists")
 
+    # Chapter 1, Section 5: the Areas (charter rule 16) and the plain
+    # account of the making. Structural scrolls of the tracker's own
+    # organization: stipulation. Two carry checked facts and are
+    # overridden above (1.5.5 the path, 1.5.6 the researchers).
+    if chapter == 1 and section == 5:
+        return ("True", "stipulation", "—")
+
     # Chapters 2-9: paper and study chapters.
     src = CHAPTER_SOURCE[chapter]
     if h.startswith("Standoff references"):
@@ -277,6 +315,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/9.1.2": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)",
         "1.1.1/1.1.1/10.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)",
         "1.1.1/1.1.1/11.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list of 49 read in full; full-text signature scan, zero hits; web searched for the authors and for Zyphra with phext, no tie; ~/workspace/twitter-archive searched for all six surnames, no author found — the only string hits were 'dawes' inside @rockhardawesome)",
+        "1.1.1/1.1.1/1.5.5": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3), the Oracle ledger (1.1.4) and the concept map and restructuring log (1.1.5) of this phext; every date, title, chapter, Novelty Index, axis flag, Oracle estimate and pass placement compared line by line",
+        "1.1.1/1.1.1/1.5.6": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3) and the chapter source records (2.1.1, 3.1.1, 4.1.1, 5.1.1, 6.1.1, 7.1.1, 8.1.1, 9.1.1, 10.1.1, 11.1.1, 12.1.1) for names and works, and against the author-check scrolls (10.1.6, 11.1.6, 12.1.3) for the three checks that stand run",
         "1.1.1/1.1.1/12.1.2": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (the article read in full at phrack.org; the shellcode byte string counted from the printed text — 45 characters, 46 bytes with the ending zero byte, matching the article's own assembly listing; the printed runs of examples 2-3 and exploits 2-3 read against the mechanics they are said to show)",
         "1.1.1/1.1.1/12.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (issue date verified on the title page of Phrack 49: 8 November 1996, ISSN 1068-1035; full-text signature scan of the article, zero hits for all nine terms; web searched for Aleph One with phext, no tie; ~/workspace/twitter-archive searched for the handle and for 'phrack', no Phrack and no Aleph One — the only 'aleph' hits are a LaTeX \\aleph_0 in a liked post, @mraleph and @alephnaught2tog)",
     }[coord]
