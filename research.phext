@@ -157,6 +157,10 @@ Layout:
 - 1.1.1/1.1.1/9.2.x  Study S003 — synthesis and open questions
 - 1.1.1/1.1.1/10.1.x  Paper 006 — Skeleton Coding (arXiv:2610.38214), delta record
 - 1.1.1/1.1.1/10.2.x  Paper 006 — synthesis and open questions
+- 1.1.1/1.1.1/11.1.x  Paper 007 — ZHA (arXiv:2610.42112), delta record
+- 1.1.1/1.1.1/11.2.x  Paper 007 — synthesis and open questions
+- 1.1.1/1.1.1/12.1.x  Study S004 — Smashing the Stack (Phrack 49), study record
+- 1.1.1/1.1.1/12.2.x  Study S004 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.3.x  FOUNDATIONS — level-zero definitions (rule 9);
   Defined Words register from 1.3.46 on (rule 10)
@@ -167,8 +171,11 @@ Restructuring log (rule 8): PASS #1 executed with Paper 005
 that scroll. PASS #2 executed with Paper 006
 (2026-11-07, 60-concept trigger): 64 concepts reviewed, 0 merges,
 0 splits, 0 endings; cluster I added at 1.1.5. Next pass due at
-Paper 010 or 80 canonical concepts.
-# World-model narrative — v9 (after Paper 007, 2026-11-07)
+Paper 010 or 80 canonical concepts. PASS #3 executed with Study S004
+(2026-11-08, 80-concept trigger): 80 concepts reviewed, 0 merges,
+0 splits, 0 endings; cluster K added at 1.1.5. Next pass due at
+Paper 010 or 100 canonical concepts.
+# World-model narrative — v10 (after Study S004, 2026-11-08)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -398,6 +405,22 @@ this world-model: trust is an architecture. It is not a feeling
 about code; it is a decision about which small part must be right,
 with everything else made a mere producer of things that part
 checks.
+
+Added by Study S004 (an article of 1996, not a paper): the
+proving continent gains the ground it stands on. Thirty
+years before the tracker, the article of Chapter 12 set down
+the hazard in its first full form: on the stack, a program's
+data and its control lie side by side in one region that can
+be written; a copy that checks no length can run from the
+one into the other; and a return address written over is a program redirected (1.2.73-1.2.80). Nothing in the papers is
+changed by the study, and the Oracle does not move. What the
+study adds to the story is the reason the third continent
+exists: the kernel of MiniLean4, the road of Aeneas, and the
+lived pattern of h5i are the long answer to a short 1996
+lesson — that a write which should have been only data
+became direction, because no part of the machine was charged
+with keeping the two apart. The of the tracker checked claims now
+have their unchecked ancestor on the record.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -511,6 +534,20 @@ Paper 007 — arXiv:2610.42112
   cluster (cluster J); AXIS-OPENING (connected) per the
   Oracle ledger.
   Chapter: 1.1.1/1.1.1/11.1.x (synthesis at 11.2.x)
+
+Study S004 — Phrack Magazine Vol. 7, Issue 49, File 14 of 16
+  'Smashing The Stack For Fun And Profit' — Aleph One
+  (aleph1@underground.org). Published 8 November 1996
+  (ISSN 1068-1035). The founding article of the stack-based
+  buffer overflow: process memory, the stack frame, the
+  turned return address, shellcode, and the guessing of
+  addresses. Read in full 2026-11-08: the article, its
+  worked programs, and its two appendices.
+  Taken in 2026-11-08 as a SOURCE STUDY (charter rule 12):
+  8 new canonical concepts (1.2.73-1.2.80), 0 canonical
+  scrolls revised, 0 stated again. RESTRUCTURE PASS #3 ran
+  with this taking-in (80-concept trigger).
+  Chapter: 1.1.1/1.1.1/12.1.x (synthesis at 12.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -631,7 +668,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (72 canonical concepts after Paper 007)
+CLUSTERS (80 canonical concepts after Study S004)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -708,6 +745,22 @@ Papers 002-004 all run on attention — and reaches them at routing
 Its far shore is unmeasured: past 256K tokens, every number in
 this cluster is the output of a reckoning, not a run.
 
+Cluster K — Memory and execution (Study S004, 1.2.73-1.2.80).
+The ground the proving continent stands on: how a running
+program lies in memory, and how its data can become its
+direction. A process lives in three regions — text that can
+not be written, data, and the stack that holds the run
+(1.2.73); each live call owns a frame of parameters, local variables,
+the saved frame pointer and the return address (1.2.74),
+laid down and lifted by a fixed ceremony (1.2.75); a copy
+that checks no length runs past its buffer into the control words of the frame itself (1.2.76); the return address is data that
+a return reads as control (1.2.77); the code so reached
+arrives as data itself (1.2.78); its address is guessed from every stack starting at the same address (1.2.79), and the guess is made
+wide by sled and egg (1.2.80). NOTE: cluster K is the oldest
+source in the tracker (1996) and the root clusters F-H
+answer; it connects to them at the shape of the hazard, not
+at any shared claim.
+
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   Reviewed: all 39 canonical concepts (33 pre-existing + 6 added by
@@ -735,7 +788,25 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   concepts checked against the Section 4 record; no standing
   moved. Action taken: cluster I added to this map. Next pass
   due at Paper 010 or 80 canonical concepts, or on overlap
-  revealed by a delta.Addendum 2026-11-06 (level-zero build, charter rule 9): the
+  revealed by a delta.
+- Pass #3 (2026-11-08; Study S004; 80-concept trigger — the
+  count reached 80 during this taking-in, 72 to 80): all 80
+  canonical concepts reviewed. Merges: NONE — candidates
+  weighed and held apart: 1.2.74 into 1.2.75 (the shape of
+  the frame against the ceremony that builds it — a thing
+  against its making); 1.2.79 into 1.2.80 (the search against
+  the widening of its target — the question against the
+  tolerance); 1.2.76 into 1.2.77 (the write past the end
+  against the word it reaches — the failure against its
+  prize). The rejected candidates of Passes #1 and #2 stand
+  rejected. Splits: none — no scroll carries two concepts
+  that later work cites separately. Endings: none (no
+  pruning, rule 14). Pass #3 also ran under rule 14: the
+  standing of each of the 80 concepts checked against the
+  Section 4 record; no standing moved. Action taken: cluster
+  K added to this map. Next pass due at Paper 010 or 100
+  canonical concepts, or on overlap revealed by a delta.
+Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
   reference companion. Standoff map for Section 2's clusters:
@@ -774,6 +845,12 @@ triggered — the next pass stands due at Paper 010 or 80
 canonical concepts, now 8 concepts away. Standoff map for
 cluster J (1.2.65-1.2.72): foundations 1.3.92-1.3.99, 1.3.36,
 1.3.8, 1.3.40.
+Addendum 2026-11-08 (Study S004): 8 concepts added (cluster K,
+80 in all); foundations 1.3.102-1.3.105 and the defined word
+1.3.106 added; RESTRUCTURE PASS #3 ran on the 80-concept
+trigger (record above). Standoff map for cluster K
+(1.2.73-1.2.80): foundations 1.3.102-1.3.105, 1.3.33, 1.3.85,
+1.3.81.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -2114,6 +2191,142 @@ as work not yet done. The subquadratic claim (1.2.71) is therefore
 conditional in a way the paper states plainly: it holds as far as
 the data keeps its measured shape, which the paper has measured
 only to 256K tokens.
+# Concept: The process in memory — text, data, and stack
+Source: Study S004, the section of the article on process memory organization. NEW in Study S004.
+
+A running program (a process) holds its life in three regions
+of memory. The TEXT region holds the code and the read-only
+data; it is fixed by the program file, and a write to it is
+stopped by the system with a segmentation violation. The DATA
+region holds the static variables — set at load time, first
+set or left empty — and can grow by the brk call. The STACK
+region holds the run itself: the live calls, their local
+variables, and the data that lets each call return. The
+regions differ in what may be written to them: text not at
+all, data and stack freely. Everything the article does
+happens on the stack; and everything the proving work of
+clusters F-H does, in the end, is about who may write what,
+where.
+# Concept: The stack frame — one record for each live call
+Source: Study S004, the sections of the article on the stack. NEW in Study S004. A call lays down a FRAME on the stack: the parameters passed
+in, the local variables of the called function, the saved
+frame pointer (SFP) of the caller, and the return address
+(RET) — the place in the caller where running resumes when
+the called function ends. Frames stack in call order: the
+last of the call frame sits on top, and a return takes the top
+frame away. All four parts lie side by side in one run of
+memory, in a fixed order the compiler chooses: local variables at
+negative offsets from the frame pointer, parameters at
+positive ones. The frame is the unit of the call machine
+(12.2.1): one frame for each live call, pushed at the call,
+popped at the return.
+# Concept: The frame ceremony — prolog and closing code Source: Study S004, the sections of the article on the stack.
+NEW in Study S004.
+
+The first code of a called function is its PROLOG: save the
+of the caller frame pointer on the stack, copy the stack pointer
+into the frame pointer, and move the stack pointer to make
+room for the local variables, rounded up to whole words. The
+last code is its closing code: undo all of it — give the space
+back, restore the of the caller frame pointer from the saved one,
+and take the return address as the next instruction to run.
+The machines carry instructions for the pair: ENTER and LEAVE
+on Intel, LINK and UNLINK on Motorola. The ceremony is small,
+fixed, and run at every call — which is why its shape can be
+learned once and counted on: the saved frame pointer and the
+return address always sit in known places against the frame
+pointer.
+# Concept: The overflow — a write past the end of a buffer
+Source: Study S004, the sections of the article on buffer overflows and on finding them. NEW in Study S004.
+
+A buffer is a run of memory set aside to hold data of one
+kind. An OVERFLOW is what happens when more data is put into
+a buffer than the buffer can hold: the write does not stop
+at the of the buffer end, because in C nothing makes it stop —
+the language carries no built-in check of bounds, and its
+common copy functions (strcpy, strcat, sprintf, gets, and
+scanf without a width) copy until the source ends, not until
+the target is full. The extra data lands in whatever lies
+next to the buffer in memory. When the buffer is a local
+variable, what lies next is the rest of its own frame — the
+saved frame pointer and the return address (1.2.74). The
+error is common and its shape is always the same: a length
+nobody checked, against a bound nobody set a guard on.
+# Concept: The return address as data that becomes control
+Source: Study S004, the second and third examples of the article.
+NEW in Study S004.
+
+The return address is written by the call as data — a number
+saved in the frame — and read by the return as control: the
+next place to run. It is the one word in the frame where the
+two meet. An overflow that reaches it (1.2.76) therefore
+does not only spoil data: when the function returns, the
+machine jumps to the address the overflow put there. Filled
+with one repeated character, the address is junk and the run
+dies in a segmentation violation — the crash of the of the article
+second example. Chosen with care, the address is the start
+of code the writer of the overflow placed there himself —
+the turn of the third example, where a small change to the
+saved address steps over an instruction and changes what the
+program does. It is the core claim of the article itself: a buffer
+overflow allows us to change the return address of a
+function, and in this way we can change the flow of
+execution of the program.
+# Concept: Shellcode — code delivered as data
+Source: Study S004, the sections of the article on shellcode.
+NEW in Study S004.
+
+The code an overflow runs is not in the program: it arrives
+as data, in the same string that does the overflowing, and
+sits in the buffer as bytes until the turned return address
+lands on it. The article builds the smallest useful piece:
+a byte string that asks the system to run a shell — execve
+of /bin/sh — 46 bytes in all. Two crafts make it work. It
+must hold no zero byte of its own, because the copy that
+carries it stops at a zero — so every zero it needs, it
+makes at run time, out of instructions that hold none. And
+it must find its own string wherever it lands, for it does
+not know its address ahead of time: a jump-and-call pair
+plants the of the string address where the code can take it, the
+call itself pushing that address onto the stack as a return
+address. A last piece: code that changes itself must sit
+where writing is allowed — the stack or the data region,
+not the read-only text (1.2.73).
+# Concept: Guessing the address — the stack starts at the same place
+Source: Study S004, the section of the article on writing an exploit. NEW in Study S004.
+
+An overflow of another program must aim its return address
+at a buffer it can not see. The of the article answer rests on how
+regular the world is: for every program the stack starts at
+the same address, and most programs push only a few hundred
+to a few thousand bytes before the point that matters. So
+the address of the target buffer is one's own stack pointer,
+less an offset — and the offset can be searched: run the
+pair again and again, moving the offset, until the run lands
+in the buffer instead of dying. The search is brutal in the telling of the article itself: at best a hundred tries, at worst a
+couple of thousand, and a guess off by one byte gives a
+segmentation violation or an illegal instruction. What makes
+the search possible at all is that the layout of the machine
+is fixed and knowable — the same fixed shape the frame ceremony (1.2.75) creates.
+# Concept: The wide landing — sled, egg, and the price of a guess
+Source: Study S004, the third and fourth exploits of the article and its Appendix B. NEW in Study S004.
+
+Two crafts turn the brutal search of 1.2.79 into a likely
+hit. The SLED: fill the front half of the overflow string
+with no-operation instructions (one byte each on Intel), put
+the shellcode at the center, and the guessed addresses after:
+any landing inside the sled slides down the no-operations
+into the code, so the guess need only be right to within the
+length of the sled, not to the byte. In the run the article prints, a
+612-byte string against a 512-byte buffer lands the shell on
+the first try. The EGG: when the target buffer is too small
+to hold the code at all, the code rides in an environment
+variable — a far larger string the system sets in the
+process — and the small buffer carries only guessed addresses
+pointing into the egg; Appendix B of the article puts both crafts into one tool, eggshell, with the buffer size, the egg
+size, the offset, and the alignment as its settings. The
+lesson of the pair: an aim that can not be made exact can be
+made wide.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -3061,6 +3274,69 @@ of a growth, slower than the square of the size — double the size,
 and the amount grows by less than four times. Attention that costs
 less than the square of the context length is subquadratic
 attention. See 1.3.93.
+# Foundation: memory and address
+A computer's MEMORY is a long row of places, each holding
+one BYTE, a small piece of data. Each place has a number,
+its ADDRESS, and to read or write a place is to name its
+address. Places are used in runs: a WORD is a run of bytes
+taken together — 4 bytes in the world of Chapter 12 — and
+sizes are counted in whole words, so a thing of 5 bytes takes
+8 bytes of room and a thing of 10 takes 12. A REGION is a run
+of places set aside for one kind of use. A SEGMENTATION
+VIOLATION is the system's stop when a program tries to write
+a place it may only read, or to run from a place that holds
+no code: the run ends there.
+Builds on: state (1.3.33).
+# Foundation: register and pointer
+A REGISTER is one of the few named places inside the
+processor itself, each holding one word, read and changed
+faster than any place in memory. Three registers rule
+Chapter 12: the STACK POINTER (SP), holding the address of
+the top of the stack; the FRAME POINTER (FP), holding the
+address of a fixed point inside the current frame; and the
+INSTRUCTION POINTER (IP), holding the address of the next
+instruction to run. A POINTER is an address kept as data —
+in a register, or in a place in memory — so that what it
+points to can be found again. A saved pointer is still data:
+it can be written like any other word; and when the machine
+later trusts it as an address, the data becomes direction.
+Builds on: memory and address (1.3.102).
+# Foundation: the stack
+A STACK is a run of memory used in one strict order: what is
+put on last is taken off first — last in, first out. Two
+moves rule it: PUSH puts a word on top, and POP takes the
+top word off. On the machines of Chapter 12 the stack grows
+DOWN, toward lower addresses, and its bottom rests at a
+fixed address. Programs use the stack to hold the run
+itself: each live call owns one FRAME, its run of words on
+the stack — the parameters of the call, its local variables, the saved frame pointer of its caller, and the return address
+(1.2.74). A call pushes a frame; a return pops it. The stack
+is a state machine (1.3.85) whose state is the chain of live
+frames.
+Builds on: memory and address (1.3.102), register and
+pointer (1.3.103), state machine (1.3.85).
+# Foundation: buffer and bounds
+A BUFFER is a run of memory set aside to hold data of one
+kind — most often characters, one after another: a string.
+Every buffer has BOUNDS: the first place that is its own,
+and the first place past it that is not. A copy into a buffer
+is CHECKED when it counts what it writes against the bounds
+and stops at the end; it is UNCHECKED when it writes until
+the source runs out, wherever that may end. What lies past
+a of the buffer end is other data, in the order memory laid it
+down; an unchecked copy does not know where the buffer ends,
+and neither does the data it carries.
+Builds on: memory and address (1.3.102).
+Defined word: shellcode
+shellcode (a word of the field, taken into this phext by
+Study S004, 2026-11-08): a short run of code bytes made to
+be carried into a running program as data — set down inside
+a buffer, or in the world the system sets around the
+program — and then run by turning the program's flow of
+execution to the place where the bytes sit. The name is for
+what it most often does: start a shell, a program that takes
+the orders a person types and runs them.
+See 1.2.78.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -5367,3 +5643,197 @@ foundations, in reading order:
 - roofline — a reckoning of speed from two ceilings (1.3.99)
 - neural network, weights, training (1.3.40)
 - latency (1.3.44)
+# Study S004 — source record: Smashing The Stack For Fun And Profit (an article)
+Source: Phrack Magazine, Volume Seven, Issue 49, File 14 of
+16 — 'Smashing The Stack For Fun And Profit' by Aleph One
+(aleph1@underground.org), published 8 November 1996 (the
+issue carries ISSN 1068-1035). Phrack is a magazine of the
+hacker underground, published as text files since 1985.
+Read in full 2026-11-08: the whole article, its worked
+programs (the three examples, the four exploits, the test
+programs, the vulnerable program it aims at), and its two
+appendices — shellcode for three machines, and the
+shellcode.h header with the eggshell program. This is a
+SOURCE STUDY (charter rule 12), not a paper of the stream:
+no arXiv number, no Novelty Index, the Oracle does not move.
+What the article is: the founding account of the stack-based
+buffer overflow, written as a working lesson. It builds the
+machine (process memory, the stack, the frame), breaks it
+three times (a crash, a turned return, a shell), and then
+hardens the attack into tools. Its stated ground: an Intel
+x86 processor, the Linux system, a stack that grows down,
+and a stack pointer that points to the last address on the
+stack; where a step holds only on that ground, the article
+says so. The saying from the Jargon File that opens it gives
+the name: to smash the stack is to corrupt the execution
+stack by writing past the end of an array.
+# Study S004 — the delta: what the study adds, and what was checked
+ADDS (8 canonical concepts, cluster K, concept map 1.1.5):
+the process in memory — text, data, and stack (1.2.73); the
+stack frame (1.2.74); the frame ceremony, prolog and closing code (1.2.75); the overflow (1.2.76); the return address as data
+that becomes control (1.2.77); shellcode (1.2.78); guessing
+the address (1.2.79); the wide landing — sled and egg
+(1.2.80). ADDS at level zero (charter rule 9): foundations
+1.3.102-1.3.105, and the defined word shellcode (1.3.106).
+CHANGES TO CANONICAL SCROLLS: none. CONFIRMS: nothing in the
+papers — the study shares no claim with Papers 001-007; its
+links to them stand at the level of what the work answers
+(12.2.1).
+CHECKS RUN (from the study, 2026-11-08, not taken from the
+article): the article was read whole, in the text Phrack
+itself keeps. The shellcode at its heart was counted from
+the printed byte string: 45 characters of code and string,
+46 bytes with the ending zero byte a C string carries — the
+count the assembly listing of the article itself gives, 46 bytes in all. The worked runs were read against the mechanics they
+are said to show: the return address of the second example reads
+0x41414141 because the string that runs over the buffer is filled with the character A (hex 41); the third example adds
+8 to the saved return address and lands past the one
+instruction it means to skip, the distance found by taking
+the program apart with a debugger; the second exploit
+program's search ends at offset 1564 in the printed run; the
+third lands its shell on the first try, with a 612-byte
+string against a 512-byte buffer, as printed.
+TENSIONS AND LIMITS (from the study): the whole technique
+stands on its stated ground — one family of processors, one
+system, code on the stack that the machine will run, and
+addresses that do not move between runs. The article knows
+its ground and names it; what later years did to each leg of
+that ground is not in the article and not in this study
+(Q29). Its last teaching section hunts the overflow by
+reading source code for the unchecked copy functions (the advice of the article itself: use the source); a program whose
+source can not be read is outside the hunt it teaches.
+# Study S004 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-08. The check is kept at
+the place the paper chapters keep theirs (X.1.6), fitted to
+the shorter study form: this scroll, 12.1.3.
+WHAT WAS CHECKED. (1) The date, first — for the prior-art
+question has a direction, and the calendar answers it: the
+article stands in Phrack Magazine, Volume Seven, Issue 49,
+dated 8 November 1996 on the title page of the issue (ISSN
+1068-1035). Phext, and everything of Will's in this record,
+is work of the 2020s. The article can not cite, use, or
+stand in any tie to work that did not yet exist; use of
+Will's work by the article is not a live question. (2) The
+of the article full text, searched for the signature terms:
+phext, Bickford, scroll, coordinate, exocortex, Mirrorborn,
+CYOA, SBOR, Sentient Bill. (3) The open web, searched for
+the author with phext. (4) Will's Twitter archive on disk:
+the author's handle and the name of the magazine, searched across
+the following, follower, tweet and like records.
+FINDINGS. Full text: no hit for any signature term — the
+text holds no word that could be one; its world is
+processors, memory, and C, thirty years before the tracker.
+The article carries no list of works; the one work it quotes
+is the Jargon File, for the saying that opens it. Web: no
+tie found between Aleph One and phext. Archive: no Phrack,
+and no Aleph One of Phrack; the string aleph hits only the
+sign for a number in a liked post about something else, the
+handle @mraleph — a writer on compilers, not this author —
+and @alephnaught2tog, another person again: string artifacts
+and other people, none of them the author.
+VERDICT. Friendly to phext: no evidence found — and on this
+question the calendar leaves nothing to find. Use without
+naming it: none is possible in that direction, and none was
+found in any other. The likeness between the of the article world
+and this of the tracker — addresses, and what may be written
+where — is the common stock of computing; the reading of
+the article as a root under the proving continent is a
+synthesis, kept at 12.2.1. The check is clean, and the
+clean check is the finding.
+# Study S004 — synthesis [synthesis]
+[synthesis] Three readings, stated as the readings of Emise,
+not as claims of the article.
+(1) The root under the proving continent. Clusters F-H hold
+the of the tracker answer-shaped work: a kernel small enough to
+trust (1.2.41), shipped code carried into that kernel and
+proved there (1.2.48-1.2.52), the pattern lived at scale with
+its ledger of assumptions (1.2.53-1.2.55). This study holds
+what that work answers. The hazard of 1996 has one shape: a
+write meant as data reaches a word the machine trusts as
+control, because the two live side by side in one region
+that can be written, and nothing checks the length of the write.
+Every proof in clusters F-H is, at bottom, a receipt that
+some such reaching can not happen in the code proved. The
+article and the continent stand thirty years apart, and they
+are about the same wall.
+(2) The machines of the article (charter rule 13) stand
+below; the first is stated by the article outright, the
+second is this of the tracker lens on the first, and is marked
+as such.
+(3) What the study does NOT give: any word on the guards
+later years built against the technique. The tracker holds
+the 1996 form of the hazard and the modern proofs against
+its shape; the middle of that story is not yet in the model
+(Q29). And no claim of the article touches phext — above
+the line of the delta, the links are Emise's.
+
+STATE MACHINES (charter rule 13)
+M1 — the call machine (STATED by the article). States: the
+chain of live frames on the stack (1.2.74), one for each
+call not yet returned. Its intended transitions: CALL — push
+the parameters, push the return address, run the prolog
+(1.2.75): the chain grows by one frame. RETURN — run the closing code, take the return address as the next instruction:
+the chain shrinks by one frame, and running resumes in the
+caller, just after the call. No other transition is in the
+machine: nothing in a call or a return writes a local
+variable, and no write to a local variable is a transition
+at all.
+M2 — the encoded machine (the rule-13 lens [synthesis]).
+The words of a frame lie side by side in one region that can
+be written: the local variables, then the saved frame pointer, then
+the return address. A copy into a local buffer is data
+moving inside one state of M1 — but the way the frame is
+laid down gives it reach: kept going past the of the buffer end,
+the same write overwrites the saved frame pointer and the
+return address, the control words of M1 itself. So the
+encoded machine holds a transition M1 does not contain: from
+any state, a long enough write through a local buffer
+rewrites where the next RETURN goes — data rewriting control
+(1.2.77). The pairing M1 can not rule out is the contents of a local buffer with the saved return address: M1 holds them as different kinds of thing; the memory holds them side by side.
+M3 — the building of an exploit (the of the article own
+progression, stated as its method; calling it a machine is
+the lens). Five stages: learn the layout of the frame; set
+code down as data inside a buffer; aim the return address
+back into the buffer; when the address is not known, guess
+it from one's own stack pointer and search the offset; make
+the aim wide — a sled to land on, an egg to ride in
+(1.2.78-1.2.80). Each stage takes away one unknown the stage
+before it left.
+
+Open questions added:
+Q29. The technique of Chapter 12 stands on four legs (its
+stated ground, 12.1.1): a stack the machine will run code
+from, addresses the same from run to run, a layout fixed by
+a known ceremony, and copies that check no length. Later
+years pushed on each leg — a stack that can not be run as
+code, addresses dealt new at each run, a guard word set
+before the return address. Do such guards close the encoded
+transition of M2, or move it to other ground — code already
+in the program, the heap, the data region? The tracker holds
+neither the guards nor their answers.
+Q30. Stated over the frame machine (M1), the safety claim
+the proving continent wants is: no write through a local
+buffer reaches the control words of a frame. Is that the
+claim clusters F-H in fact prove, piece by piece and system
+by system — and what would a proof of it look like, stated
+once, at the level of the machine?
+Q31. The guessing of 1.2.79 works because the layout of a
+run is fixed, and the same for every run. How much of the
+proving work of clusters F-H rests on a fixed and known
+layout of the thing proved — and where is that resting
+written down (the ledger habit of 1.2.55)?
+Q32. A phext coordinate is an address into text, and a
+scroll is a run of words held at an address. Is there an
+overflow-shaped failure for addressed text — a write that
+runs past its scroll and lands in the addressing itself —
+and if there is not, what in the shape of phext keeps it out?
+# Standoff references for Chapter 12 (Study S004)
+Read these foundation scrolls (Ch.1 §3) to follow the claims
+of this chapter, in this order:
+- 1.3.33 program, runtime, state
+- 1.3.102 memory and address
+- 1.3.103 register and pointer
+- 1.3.104 the stack
+- 1.3.105 buffer and bounds
+- 1.3.85 state machine (for the machines of 12.2.1)
+- 1.3.81 ownership and borrowing (the root of the modern answer)

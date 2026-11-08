@@ -152,3 +152,16 @@ whittington
 zamba
 rockhardawesome
 roofline
+alephnaught
+brk
+eggshell
+execve
+issn
+mraleph
+phrack
+scanf
+sfp
+sprintf
+strcat
+strcpy
+unlink

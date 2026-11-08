@@ -6,22 +6,22 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 13117,
-  "title": "World-model narrative \u2014 v8 (after Paper 006, 2026-11-07)"
+  "chars": 14359,
+  "title": "World-model narrative \u2014 v9 (after Paper 007, 2026-11-07)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 5061,
+  "chars": 5678,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 5855,
+  "chars": 6966,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 7447,
+  "chars": 8906,
   "title": "Concept map and restructuring log"
  },
  {
@@ -166,7 +166,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.29",
-  "chars": 1169,
+  "chars": 1954,
   "title": "Concept: Mixture of experts \u2014 gating as learned routing over specialists"
  },
  {
@@ -345,8 +345,48 @@
   "title": "Concept: Code erosion \u2014 complexity mass piling into the hardest functions"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.65",
+  "chars": 989,
+  "title": "Concept: The keys a query needs grow slower than the context"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.66",
+  "chars": 914,
+  "title": "Concept: Sparse for one query, whole over all queries \u2014 so nothing can be thrown away"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.67",
+  "chars": 901,
+  "title": "Concept: A tree of summaries over the cache (the hierarchical indexer)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.68",
+  "chars": 1077,
+  "title": "Concept: A summary built from tangents at reference queries"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.69",
+  "chars": 1091,
+  "title": "Concept: Reference queries \u2014 the only trained part, distilled into a frozen model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.70",
+  "chars": 1049,
+  "title": "Concept: Top-p at every level \u2014 the budget follows the mass"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.71",
+  "chars": 1120,
+  "title": "Concept: Growing the depth is what makes the cost grow slower than the square"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.72",
+  "chars": 996,
+  "title": "Concept: The effective-p trap \u2014 depth taxes the threshold"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 1982,
+  "chars": 2259,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -800,13 +840,63 @@
   "title": "Foundation: interface and observability"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.92",
+  "chars": 1115,
+  "title": "Foundation: attention \u2014 how a model weighs what it has read"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.93",
+  "chars": 791,
+  "title": "Foundation: growth rates \u2014 straight line, square, and power laws"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.94",
+  "chars": 657,
+  "title": "Foundation: the top-p set \u2014 the few keys that carry the mass"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.95",
+  "chars": 666,
+  "title": "Foundation: tree \u2014 groups inside groups"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.96",
+  "chars": 569,
+  "title": "Foundation: a summary that stands for a group"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.97",
+  "chars": 802,
+  "title": "Foundation: the tangent \u2014 a straight line that touches a curve"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.98",
+  "chars": 704,
+  "title": "Foundation: distillation \u2014 teaching a part to copy a whole"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.99",
+  "chars": 839,
+  "title": "Foundation: roofline \u2014 a reckoning of speed from two ceilings"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.100",
+  "chars": 294,
+  "title": "Defined word: sublinear"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.101",
+  "chars": 308,
+  "title": "Defined word: subquadratic"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 4933,
+  "chars": 5554,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 10397,
+  "chars": 11609,
   "title": "Registry: True"
  },
  {
@@ -816,7 +906,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 10548,
+  "chars": 12290,
   "title": "Registry: Unknown"
  },
  {
@@ -826,7 +916,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 2023,
+  "chars": 3023,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1103,5 +1193,50 @@
   "coordinate": "1.1.1/1.1.1/10.3.1",
   "chars": 502,
   "title": "Standoff references for Chapter 10 (Paper 006)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.1",
+  "chars": 4353,
+  "title": "Paper 007 \u2014 Subquadratic Attention with a Hierarchical Tree-Structured Indexer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.2",
+  "chars": 4856,
+  "title": "Paper 007 \u2014 DELTA: the formal core \u2014 an index for the cache, and where the slower-than-square cost comes from"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.3",
+  "chars": 2123,
+  "title": "Paper 007's own worked examples, as reported by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.4",
+  "chars": 2326,
+  "title": "Paper 007 \u2014 DELTA: the measured results"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.5",
+  "chars": 2801,
+  "title": "Paper 007 \u2014 DELTA: revisions, tensions, and limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.1.6",
+  "chars": 1906,
+  "title": "Paper 007 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.2.1",
+  "chars": 3940,
+  "title": "Paper 007 \u2014 [synthesis] the index under everything, and two ways to keep one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.2.2",
+  "chars": 2381,
+  "title": "Open questions carried forward (after Paper 007)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/11.3.1",
+  "chars": 791,
+  "title": "Standoff references for Chapter 11 (Paper 007)"
  }
 ]
