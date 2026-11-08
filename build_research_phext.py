@@ -166,7 +166,7 @@ Rules:
    marked as found and not drawn out. STATEMENTS
    (1.5.3): the standing record of Section 4 made easy
    to walk — what a statement is here, the four
-   standings, the grounds that give them, the steps by
+   ways of standing, the grounds that give them, the steps by
    which a standing may change, and the counts as they
    stand. REFERENCE (1.5.4): the foundations and defined
    words of Section 3 and the standoff companions of the
@@ -885,11 +885,11 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   standing record of Section 4; 1.5.4 the reference
   area — 71 foundations, 33 coined words, 11 standoff
   companions, presented as one area; 1.5.5 the path —
-  all 11 takings-in in the order they were submitted,
+  all 11 works taken in, in the order they were submitted,
   with the passes where they fell; 1.5.6 the
   researchers — 44 named, with the standing of the
   author check for each (3 checks run and clean; the
-  rest marked not checked, predating rule 15); 1.5.7
+  rest marked not checked, all from before rule 15); 1.5.7
   and 1.5.8 the plain account of how this Oracle was
   built. Merges: NONE. Splits: none. Endings: none (no
   pruning, rule 14). Pass #4 also ran under rule 14:
@@ -4068,7 +4068,7 @@ THE FIVE AREAS
   have drawn out of the works taken in, and the machines
   found in work taken in before rule 13 stood.
 - STATEMENTS (1.5.3): what a statement is in this phext,
-  the four standings, the grounds that give them, and the
+  the four ways of standing, the grounds that give them, and the
   steps by which a standing may change — the record itself
   stands at 1.4.x.
 - REFERENCE (1.5.4): the foundations and defined words of
@@ -4082,7 +4082,7 @@ THE FIVE AREAS
   check of rule 15 for each.
 
 THE MAKING, PLAINLY: how this Oracle was built — intake,
-delta, standings, proof, reshaping — is set out at 1.5.7
+delta, standing, proof, reshaping — is set out at 1.5.7
 and 1.5.8, in level-zero words, as this phext's own map of
 itself.
 
@@ -4151,7 +4151,8 @@ open nodes, keep the smallest set whose weighed mass
 reaches the share p, open the children of the kept set;
 at the leaves, attend over the keys that lived. The same
 machine runs at every level with the same p. Gap: that
-sameness sets the trap of concept 1.2.72. Home: 11.1.2;
+running one p at every level is what sets the trap
+of concept 1.2.72. Home: 11.1.2;
 concept 1.2.70.
 M2 — the tree keeps itself. State: a stack of open
 buffers, one per level. Move: a token arrives; when C new
@@ -4183,9 +4184,10 @@ instruction: the chain shrinks by one frame, and running
 resumes in the caller. No other move is in the machine,
 and no write to a local variable is a move at all. Home:
 12.2.1; concepts 1.2.74 and 1.2.75.
-M3 — the building of an exploit, the article's own
-progression stated as its method; calling it a machine
-is the tracker's lens, and the chapter says so. Five
+M3 — the building of an exploit, the progression the
+article itself states as its method; calling it a
+machine is the lens of this tracker, and the chapter
+says so. Five
 stages: learn the layout of the frame; set code down as
 data inside a buffer; aim the return address back into
 the buffer; guess the address from one's own stack
@@ -4200,7 +4202,7 @@ base. States: code bases mixing what was meant with what
 happened by accident. Each patch move keeps the accidents
 — the tests guard them — and piles new structure on top;
 a standing skeleton changes the moves, letting a feature
-be remade against stated choices. Erosion (1.2.64) is the
+be made again against stated choices. Erosion (1.2.64) is the
 drift measure. Home: 10.2.1. [synthesis]
 M6 (Paper 006) — the developer's blind machine. The agent
 runs the two-step machine of M1, but its structure state
@@ -4230,8 +4232,8 @@ M2 (Study S004) — the encoded machine: the rule-13 lens
 on M1 of the same chapter. The words of a frame lie side
 by side in one region that can be written: the local
 variables, the saved frame pointer, the return address.
-A copy into a local buffer, kept going past the buffer's
-end, writes over the control words of M1 itself — a move
+A copy into a local buffer, kept going past the end of
+the buffer, writes over the control words of M1 itself — a move
 M1 does not hold: from any state, a long enough write
 through a local buffer rewrites where the next RETURN
 goes. Data rewriting control (1.2.77). Home: 12.2.1.
@@ -4239,8 +4241,8 @@ goes. Data rewriting control (1.2.77). Home: 12.2.1.
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
-the threshold. States: the patterns a firm's making can
-take — mixed or separate, human or AI-only (1.2.9). Move:
+the threshold. States: the patterns the making of a firm
+can take — mixed or separate, human or AI-only (1.2.9). Move:
 cross the supercooperation threshold (1.2.7) and the sign
 of returns to scale flips — the paper's own name for the
 move is a phase transition — and displacement then runs
@@ -4255,8 +4257,8 @@ candidate policy; the guardian — standing outside the
 policy it judges — answers 0 or 1; only a 1 makes the
 candidate active. Running back is independent for each of
 the three parts of the state, and the history is
-append-only: no move erases what has already been
-written. Home: concept 1.2.19; the assembly at 3.1.2.
+append-only: what has been written
+stays written. Home: concept 1.2.19; the assembly at 3.1.2.
 Paper 002 (Chapter 3) — the loop that closes on itself.
 The worker runs under its harness; the cost-annotated
 history grows; the worker rewrites the policy of the
@@ -4279,7 +4281,8 @@ them compounds: an early lead earns more weight, more
 weight earns more training. The guards the paper builds:
 a balance pressure on the spread of the weights, and
 two-stage training — each expert made able alone before
-any gating stands, and rehearsed alone while it stands.
+any gating stands, and kept rehearsing alone while it
+stands.
 Home: concept 1.2.31.
 Study S001 (Chapter 7) — the two small machines of
 MiniLean4. The checker: a term is judged by computation
@@ -4321,13 +4324,13 @@ chooses later behavior; no machine was found."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
-standing, and the record of the standings — scroll by
+standing, and the record of standing — scroll by
 scroll, with the ground of each and a pointer to its
 evidence — is Chapter 1, Section 4 (1.4.1-1.4.6). This
 scroll is the area's door: it says what the record is and
 how to walk it. The record itself is not copied here.
 
-THE FOUR STANDINGS (rule 14)
+THE FOUR WAYS OF STANDING (rule 14)
 TRUE — settled: set so by our own definition, or backed
 by a checking receipt we can point to.
 FALSE — found against, and kept: a refutation receipt
@@ -4349,7 +4352,8 @@ say-so of a source (attributed), by being an open
 question (open), by being a reasoned link (synthesis),
 and by being a weighed estimate (estimate) stand Unknown;
 by being made for show (construction) stands Fiction.
-A standing that breaks its ground's row is a defect by
+A standing that breaks the row of its ground is a defect
+by
 the meaning of the words — that is what accurate means
 here.
 
@@ -4383,14 +4387,14 @@ scrolls of the whole phext except Section 4's own six
 pages — a record does not list itself on its own pages;
 in the living registry those six stand entered like any
 other scroll."""),
-    ("scroll", """# Area: Reference material — foundations, defined words, standoffs
+    ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
 (1.3.x) together with the standoff companion of every
 chapter: the layer a reader walks when a claim uses a
 term they do not yet hold.
 
-FOUNDATIONS (the layer's own door stands at 1.3.1). A
+FOUNDATIONS (the door of the layer stands at 1.3.1). A
 foundation scroll defines one base term, or one tight
 family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
@@ -4409,7 +4413,7 @@ register, stack, and buffer with Study S004
 (1.3.102-1.3.105). The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
-DEFINED WORDS (the register's door stands at 1.3.46;
+DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
 A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
@@ -4431,7 +4435,8 @@ The coordinates are the hyperlinks of this format: follow
 them to walk from any claim down to level zero.
 
 HOW A READER USES THE AREA. Meet a term you do not hold:
-the chapter's standoff companion names the foundation
+the standoff companion of the chapter names the
+foundation
 that defines it; the foundation names what it builds on;
 follow the chain until it bottoms out at everyday words.
 Meet a word that is not everyday and not defined in a
@@ -4591,7 +4596,8 @@ Jonathan Protzenko — not checked.
 Fromherz — named with Ho and Protzenko on the second of
 the two papers the source record points to (ICFP 2024);
 the record does not carry the given name. Not checked.
-And the toolchain's other makers, whom the source record
+And the other makers of the toolchain, whom the source
+record
 names only as 'and others' (8.1.1): they stand here as
 the record holds them — present, and not named.
 STUDY S004 (Chapter 12; 'Smashing The Stack For Fun And
@@ -4624,7 +4630,7 @@ record at 1.5.5 (the path).
 
 ONLY THE DELTA IS WRITTEN (rule 6). A new work is not
 summarized whole. It is compressed into its delta — only
-what is new in it, what it revises, what it confirms, and
+what is new in it, what it changes, what it confirms, and
 what it stands against, measured against the model as it
 already stands. What the model already holds is pointed
 to by coordinate, never written again.
@@ -4643,8 +4649,8 @@ work, the narrative scroll (1.1.2) is rewritten so the
 model reads as one account, not a pile of summaries. What
 is Emise's own — cross-work links, readings, guesses — is
 marked [synthesis] and kept out of the works' scrolls. A
-work's claims are never quietly merged with the tracker's
-inferences.
+The claims of a work are never quietly merged with the
+inferences of the tracker.
 
 EVERY WORD RESTS SOMEWHERE (rules 9-10). No claim needs
 knowledge the reader does not already hold: every base
@@ -4678,8 +4684,8 @@ not prove, the change is not done. What the proof does
 not do is prove a claim of the world true: a True here is
 only as good as the receipt under it — a test run, a
 count made, a source checked. The proof keeps the
-bookkeeping from rotting; the receipts are what make the
-bookkeeping worth trusting.
+keeping of the record from rotting; the receipts are
+what make that keeping worth trusting.
 
 RESHAPING WITHOUT PRUNING (rules 8 and 14). As works
 arrive, the phext is periodically reshaped into the
@@ -4711,7 +4717,8 @@ do not move the estimate.
 THE AUTHORS ARE CHECKED (rule 15). Since 2026-11-07,
 each work taken in is checked for its authors' ties to
 phext and for use of Will's earlier work without naming;
-the findings stand in the work's chapter, and the people
+the findings stand in the chapter of the work, and the
+people
 stand gathered at 1.5.6 (the researchers).
 
 THE AREAS (rule 16). Over this making stand the five
@@ -4727,8 +4734,8 @@ The concept map and the log of passes: 1.1.5. Concepts:
 1.2.x. Foundations and coined words: 1.3.x. The standing
 record: 1.4.x. The areas and this account: 1.5.x. The
 phext is built by a script kept with the tracker, and
-every iteration of it is a commit in the tracker's own
-record (rule 11): no state of the phext stands without
+every iteration of it is a commit in the record of the
+tracker itself (rule 11): no state of the phext stands without
 the commit that holds it."""),
     # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
