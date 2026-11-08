@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "c4a1d2661eeb4028eb8e264fb9d63037e24fb4fd9b97bebec0436378755d5bea"
+EXPECTED_SHA = "018df83a1172146c8d3fc4f5ae90407faa57e8c64f4d23d5274d957eb4698cc9"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -93,6 +93,30 @@ OVERRIDES = {
         "Rust lines; 47,083 Lean lines; h5i-error + h5i-wire built locally, "
         "46/46 tests pass), measured 2026-11-06.",
     ),
+    "1.1.1/1.1.1/12.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "the article read in full (2026-11-08); the shellcode byte string "
+        "counted from the printed text (45 characters of code and string, "
+        "46 bytes with the C string's ending zero byte — the article's own "
+        "stated total); the worked runs read against the mechanics (the "
+        "0x41414141 return address of example2; the +8 skip of example3; "
+        "offset 1564 in the printed exploit2 run; first-try success of "
+        "the 612-byte exploit3 string against the 512-byte buffer).",
+    ),
+    "1.1.1/1.1.1/12.1.3": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-08: the issue date verified against the "
+        "title page of Phrack 49 (8 November 1996, ISSN 1068-1035), which "
+        "settles the prior-art direction by the calendar; full text scanned "
+        "for the phext signature terms (no hits); web searched for the "
+        "author with phext (no tie); Will's Twitter archive searched for "
+        "the handle and the magazine's name (no Phrack and no Aleph One; "
+        "the only 'aleph' hits are string artifacts and other people).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -107,6 +131,7 @@ CHAPTER_SOURCE = {
     9: "Study S003 (h5i repo, github.com/h5i-dev)",
     10: "arXiv:2610.38214",
     11: "arXiv:2610.42112",
+    12: "Study S004 (Phrack 49 file 14, Aleph One, 1996)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -129,7 +154,9 @@ def concept_source(scroll_no):
         return "Study S003 (h5i repo design files)"
     if scroll_no <= 64:
         return "arXiv:2610.38214"
-    return "arXiv:2610.42112"
+    if scroll_no <= 72:
+        return "arXiv:2610.42112"
+    return "Study S004 (Phrack 49 file 14, Aleph One, 1996)"
 
 
 def heading_of(text):
@@ -143,10 +170,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v9: Emise's one-story synthesis of Papers 001-007 and Studies S001-S003",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-007 and Studies S001-S003, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v10: Emise's one-story synthesis of Papers 001-007 and Studies S001-S004",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-007 and Studies S001-S004, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 007)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 72 canonical concepts grouped in clusters A-J, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 80 canonical concepts grouped in clusters A-K, with the restructuring log",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
     "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
@@ -172,6 +199,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/11.1.1": "Paper 007 delta: Subquadratic Attention with a Hierarchical Tree-Structured Indexer (ZHA) -- a tree of key summaries over the cache, routed by mass",
     "1.1.1/1.1.1/11.1.3": "Paper 007's own worked examples (the premise measured on six fiction books, the two printed router walks, sparsity by task), as reported by the paper",
     "1.1.1/1.1.1/11.1.6": "Paper 007 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/12.1.1": "Study S004 source record: Smashing The Stack For Fun And Profit (Aleph One, Phrack 49, 1996), read in full 2026-11-08",
+    "1.1.1/1.1.1/12.1.3": "Study S004 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
 }
 
 
@@ -235,6 +264,8 @@ def classify(coord, text):
     if "Open questions" in h:
         return ("Unknown", "open", "the scroll itself (the tracker's Q-register)")
     if "source record" in h:
+        if chapter == 12:
+            return ("True", "verified", src + "; read in full by Emise at the study, 2026-11-08")
         return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
     return ("Unknown", "attributed", src)
 
@@ -246,6 +277,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/9.1.2": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)",
         "1.1.1/1.1.1/10.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)",
         "1.1.1/1.1.1/11.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list of 49 read in full; full-text signature scan, zero hits; web searched for the authors and for Zyphra with phext, no tie; ~/workspace/twitter-archive searched for all six surnames, no author found — the only string hits were 'dawes' inside @rockhardawesome)",
+        "1.1.1/1.1.1/12.1.2": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (the article read in full at phrack.org; the shellcode byte string counted from the printed text — 45 characters, 46 bytes with the ending zero byte, matching the article's own assembly listing; the printed runs of examples 2-3 and exploits 2-3 read against the mechanics they are said to show)",
+        "1.1.1/1.1.1/12.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (issue date verified on the title page of Phrack 49: 8 November 1996, ISSN 1068-1035; full-text signature scan of the article, zero hits for all nine terms; web searched for Aleph One with phext, no tie; ~/workspace/twitter-archive searched for the handle and for 'phrack', no Phrack and no Aleph One — the only 'aleph' hits are a LaTeX \\aleph_0 in a liked post, @mraleph and @alephnaught2tog)",
     }[coord]
 
 
@@ -279,7 +312,7 @@ def main():
         json.dump({
             "phext": "research.phext",
             "phext_sha256": sha,
-            "extracted": "2026-11-07",
+            "extracted": "2026-11-08",
             "entries": entries,
         }, f, indent=1, ensure_ascii=False)
 

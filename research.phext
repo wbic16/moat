@@ -2208,7 +2208,10 @@ happens on the stack; and everything the proving work of
 clusters F-H does, in the end, is about who may write what,
 where.
 # Concept: The stack frame — one record for each live call
-Source: Study S004, the sections of the article on the stack. NEW in Study S004. A call lays down a FRAME on the stack: the parameters passed
+Source: Study S004, the sections of the article on the stack.
+NEW in Study S004.
+
+A call lays down a FRAME on the stack: the parameters passed
 in, the local variables of the called function, the saved
 frame pointer (SFP) of the caller, and the return address
 (RET) — the place in the caller where running resumes when
@@ -2220,7 +2223,8 @@ negative offsets from the frame pointer, parameters at
 positive ones. The frame is the unit of the call machine
 (12.2.1): one frame for each live call, pushed at the call,
 popped at the return.
-# Concept: The frame ceremony — prolog and closing code Source: Study S004, the sections of the article on the stack.
+# Concept: The frame ceremony — prolog and closing code
+Source: Study S004, the sections of the article on the stack.
 NEW in Study S004.
 
 The first code of a called function is its PROLOG: save the
@@ -5789,7 +5793,10 @@ return address, the control words of M1 itself. So the
 encoded machine holds a transition M1 does not contain: from
 any state, a long enough write through a local buffer
 rewrites where the next RETURN goes — data rewriting control
-(1.2.77). The pairing M1 can not rule out is the contents of a local buffer with the saved return address: M1 holds them as different kinds of thing; the memory holds them side by side.
+(1.2.77). The pairing M1 can not rule out is the contents of
+a local buffer with the saved return address: M1 holds them
+as different kinds of thing; the memory holds them side by
+side.
 M3 — the building of an exploit (the of the article own
 progression, stated as its method; calling it a machine is
 the lens). Five stages: learn the layout of the frame; set
