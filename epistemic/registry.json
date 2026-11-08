@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "018df83a1172146c8d3fc4f5ae90407faa57e8c64f4d23d5274d957eb4698cc9",
+ "phext_sha256": "2390e6c0ed264378b95610243c3378301ceb6b078209e410117e4aa92dd7e475",
  "extracted": "2026-11-08",
  "entries": [
   {
@@ -638,7 +638,7 @@
   {
    "id": 80,
    "coordinate": "1.1.1/1.1.1/1.2.75",
-   "claim": "Concept: The frame ceremony — prolog and closing code Source: Study S004, the sections of the article on the stack.",
+   "claim": "Concept: The frame ceremony — prolog and closing code",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "Study S004 (Phrack 49 file 14, Aleph One, 1996)"
