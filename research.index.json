@@ -1,17 +1,17 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 10950,
+  "chars": 11428,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 14359,
-  "title": "World-model narrative \u2014 v9 (after Paper 007, 2026-11-07)"
+  "chars": 15302,
+  "title": "World-model narrative \u2014 v10 (after Study S004, 2026-11-08)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 5678,
+  "chars": 6388,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 8906,
+  "chars": 11189,
   "title": "Concept map and restructuring log"
  },
  {
@@ -383,6 +383,46 @@
   "coordinate": "1.1.1/1.1.1/1.2.72",
   "chars": 996,
   "title": "Concept: The effective-p trap \u2014 depth taxes the threshold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.73",
+  "chars": 872,
+  "title": "Concept: The process in memory \u2014 text, data, and stack"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.74",
+  "chars": 816,
+  "title": "Concept: The stack frame \u2014 one record for each live call"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.75",
+  "chars": 887,
+  "title": "Concept: The frame ceremony \u2014 prolog and closing code"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.76",
+  "chars": 932,
+  "title": "Concept: The overflow \u2014 a write past the end of a buffer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.77",
+  "chars": 1064,
+  "title": "Concept: The return address as data that becomes control"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.78",
+  "chars": 1043,
+  "title": "Concept: Shellcode \u2014 code delivered as data"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.79",
+  "chars": 1029,
+  "title": "Concept: Guessing the address \u2014 the stack starts at the same place"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.80",
+  "chars": 1144,
+  "title": "Concept: The wide landing \u2014 sled, egg, and the price of a guess"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -890,13 +930,38 @@
   "title": "Defined word: subquadratic"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.102",
+  "chars": 680,
+  "title": "Foundation: memory and address"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.103",
+  "chars": 771,
+  "title": "Foundation: register and pointer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.104",
+  "chars": 779,
+  "title": "Foundation: the stack"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.105",
+  "chars": 650,
+  "title": "Foundation: buffer and bounds"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.106",
+  "chars": 483,
+  "title": "Defined word: shellcode"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 5554,
+  "chars": 6496,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 11609,
+  "chars": 12565,
   "title": "Registry: True"
  },
  {
@@ -906,7 +971,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 12290,
+  "chars": 13104,
   "title": "Registry: Unknown"
  },
  {
@@ -916,7 +981,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 3023,
+  "chars": 4025,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1238,5 +1303,30 @@
   "coordinate": "1.1.1/1.1.1/11.3.1",
   "chars": 791,
   "title": "Standoff references for Chapter 11 (Paper 007)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/12.1.1",
+  "chars": 1402,
+  "title": "Study S004 \u2014 source record: Smashing The Stack For Fun And Profit (an article)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/12.1.2",
+  "chars": 2249,
+  "title": "Study S004 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/12.1.3",
+  "chars": 2170,
+  "title": "Study S004 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/12.2.1",
+  "chars": 4813,
+  "title": "Study S004 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/12.3.1",
+  "chars": 401,
+  "title": "Standoff references for Chapter 12 (Study S004)"
  }
 ]
