@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "e644ceb750c86d58929c3165e2f57fd6adb1951513c2d910f69ecd89b9fad0ab",
+ "phext_sha256": "2a7c623df9080a81c192ec4ff59e9ff4b8a81a79fce1dd29b18c5d3ad6a6417a",
  "extracted": "2026-11-08",
  "entries": [
   {
@@ -1590,7 +1590,7 @@
   {
    "id": 199,
    "coordinate": "1.1.1/1.1.1/1.5.2",
-   "claim": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work predating the rule, 2 chapters swept with none found",
+   "claim": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1598,7 +1598,7 @@
   {
    "id": 200,
    "coordinate": "1.1.1/1.1.1/1.5.3",
-   "claim": "Area: Statements — the door to the standing record of Section 4: the four standings, the grounds, the legal steps, and the counts of the fifth drawing",
+   "claim": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the fifth drawing",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -1630,7 +1630,7 @@
   {
    "id": 204,
    "coordinate": "1.1.1/1.1.1/1.5.7",
-   "claim": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standings",
+   "claim": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"

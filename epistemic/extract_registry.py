@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "e644ceb750c86d58929c3165e2f57fd6adb1951513c2d910f69ecd89b9fad0ab"
+EXPECTED_SHA = "2a7c623df9080a81c192ec4ff59e9ff4b8a81a79fce1dd29b18c5d3ad6a6417a"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -225,12 +225,12 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/12.1.1": "Study S004 source record: Smashing The Stack For Fun And Profit (Aleph One, Phrack 49, 1996), read in full 2026-11-08",
     "1.1.1/1.1.1/12.1.3": "Study S004 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work predating the rule, 2 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four standings, the grounds, the legal steps, and the counts of the fifth drawing",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the fifth drawing",
     "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 71 foundations, the Defined Words register (33 coined words), and the 11 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
     "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 44 named researchers behind the works taken in, each with their work here and the standing of their author check",
-    "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standings",
+    "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
 

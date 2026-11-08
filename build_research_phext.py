@@ -3704,7 +3704,7 @@ of its own making.
 
 How this section covers itself. The lists that follow show the
 registry as drawn the fifth time, from the phext as it stood after
-Restructure Pass #4 (sha256 e644ceb7...): every scroll the phext holds but
+Restructure Pass #4 (sha256 e644c...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
@@ -3831,12 +3831,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.105 — Foundation: buffer and bounds [stipulation]
 - 1.1.1/1.1.1/1.3.106 — Defined word: shellcode [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work predating the rule, 2 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four standings, the grounds, the legal steps, and the counts of the fifth drawing [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the fifth drawing [stipulation]
 - 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 71 foundations, the Defined Words register (33 coined words), and the 11 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
 - 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 44 named researchers behind the works taken in, each with their work here and the standing of their author check [verified]
-- 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standings [stipulation]
+- 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/3.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -4081,7 +4081,7 @@ recorded in the scroll. The Lean model was re-checked over the
 new registry the same day; its instance theorem holds.
 
 2026-11-08 — the registry is drawn a fifth time, at
-Restructure Pass #4 (research.phext sha256 e644ceb7...).
+Restructure Pass #4 (research.phext sha256 e644c...).
 274 entries, one for each of the phext's 274 scrolls:
 True 145 (131 by definition, 14 by receipt), Unknown
 129, False 0, Fiction 0. 8 entries are first entries,
