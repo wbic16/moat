@@ -142,6 +142,22 @@ Rules:
    restructuring passes of rule 8 run under this discipline from
    now on.
 
+15. AUTHOR CHECK (Will, 2026-11-07): every paper taken into
+   this tracker receives an author check at intake, and the
+   check is kept in the paper's chapter. The check asks two
+   questions. Are the authors friendly to phext — do they cite
+   it, use it, or stand in any recorded tie to it or to Will's
+   work? And does the paper use Will's earlier published
+   work — phext, Choose Your Own Adventure, the Sentient
+   Bill of Rights, the Mirrorborn and Exocortex writings —
+   without naming it? The findings rest on what was actually
+   checked: the paper's reference list and full text, searched
+   for the names and the signature terms; the open web; and
+   Will's own archive. Finding nothing is itself a finding,
+   and is written as one: a clean check is a record, not a gap
+   where a record should be. A likeness of stance is not use —
+   only the text itself using the prior work counts as use.
+
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
 - 1.1.1/1.1.1/1.2.x  canonical concepts
@@ -161,6 +177,8 @@ Layout:
 - 1.1.1/1.1.1/8.2.x  Study S002 — synthesis and open questions
 - 1.1.1/1.1.1/9.1.x  Study S003 — h5i (h5i-dev/h5i), study record
 - 1.1.1/1.1.1/9.2.x  Study S003 — synthesis and open questions
+- 1.1.1/1.1.1/10.1.x  Paper 006 — Skeleton Coding (arXiv:2610.38214), delta record
+- 1.1.1/1.1.1/10.2.x  Paper 006 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.3.x  FOUNDATIONS — level-zero definitions (rule 9);
   Defined Words register from 1.3.46 on (rule 10)
@@ -168,9 +186,12 @@ Layout:
 Restructuring log (rule 8): PASS #1 executed with Paper 005
 (2026-11-06, every-5-papers trigger): 39 concepts reviewed, 0 merges,
 0 splits, 0 endings; concept map added at 1.1.5. Full record in
-that scroll. Next pass due at Paper 010 or 60 canonical concepts.
+that scroll. PASS #2 executed with Paper 006
+(2026-11-07, 60-concept trigger): 64 concepts reviewed, 0 merges,
+0 splits, 0 endings; cluster I added at 1.1.5. Next pass due at
+Paper 010 or 80 canonical concepts.
 """),
-    ("scroll", """# World-model narrative — v7 (after Paper 005 + Studies S001-S003, 2026-11-06)
+    ("scroll", """# World-model narrative — v8 (after Paper 006, 2026-11-07)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -311,7 +332,46 @@ echoes that ring — measure at more fine granularity than the summary you are
 handed (the quadrics are rational twins and integral strangers), and
 never mistake a matrix of the gluing for the gluing. Whether those
 echoes that ring are deep or merely rhyming is itself an open question,
-and the tracker records it as one (Q16) rather than deciding it.
+and the tracker records it as one (Q16) rather than deciding it. (5) New with Paper 006: the territory gains a bridge — the
+developer's specification of structure is a control surface
+over agents, priced in tests — and the open edge is whether
+that pricing survives contact with real prompted agents,
+whose spread does not condition the way the theorems suppose
+(Q20), and who should hold the skeleton when the agent edits
+its own harness (Q23).
+
+Paper 006 (Golatkar et al., 'Skeleton Coding') turns to the
+one seat the model had not yet sat in: the developer's.
+Papers 001-005 and the studies look at agents, their outputs,
+what is inside them, and the checkers over their claims; this paper
+asks what the human on the other side should hand the agent
+in the first place. Its answer: structure. An agent first
+chooses a structure — data types, parts, boundaries,
+signatures — and that choice fixes the class of programs it
+can still produce; tests then only choose inside the class.
+So the number of tests a developer must write is not a
+property of the task but of a structure the agent chose and
+the developer cannot see: a test set that pins one structure down
+can leave another wide open, the same test can be worth a
+full bit or almost nothing, and some requirements — how the
+code is built, not what it returns — no output test can see
+at all. Give the structure yourself, as a skeleton of
+signatures, contracts and invariants, and the cost of
+steering falls, in the paper's cases by orders of magnitude;
+make the contracts able to be checked and the loop closes, part by
+part, at a cost that adds in place of multiplying. The weave
+tightens: this is Paper 002's harness seen from the other
+side of the glass — in the harness, structure is settled by
+the agent's own rewrites; the skeleton is that same settled
+structure, handed over by the developer from outside — and
+it is the studies' checker pattern
+promoted to a design method: contracts small enough to check,
+parts independent enough to check separately (1.2.57-1.2.64).
+The measured shadow: code written under behavioral
+specification alone erodes faster — complexity piling into
+the hardest functions — while code written under a standing
+skeleton erodes slower, because the skeleton records which
+decisions are requirements and which behavior is accident.
 
 Added by Study S001 (a book, not a paper): a third continent joins —
 CHECKED claims. MiniLean4 (Study S001, Chapter 7) builds the machine
@@ -428,6 +488,20 @@ Study S003 — github.com/h5i-dev/h5i (a project, not a paper)
   canonical concepts (1.2.53-1.2.56), 0 canonical scrolls revised,
   0 stated again.
   Chapter: 1.1.1/1.1.1/9.1.x (synthesis at 9.2.x)
+
+Paper 006 — arXiv:2610.38214
+  'Skeleton Coding: Program Structure as a Specification for
+  Agents' — Aditya Golatkar, Alessandro Achille, Renos
+  Zabounidis, Vlad Sobal, Yangruibo Ding, Baishakhi Ray,
+  Jonathan Buck, Guy Van den Broeck, Maryam Fazel, Pietro
+  Perona, Wei Xia, Stefano Soatto (AWS Agentic AI). Submitted
+  28 Oct 2026, v1 [cs.SE].
+  Taken in 2026-11-07 as a DELTA (charter rule 6): 8 new
+  canonical concepts (1.2.57-1.2.64), 1 canonical scroll
+  revised, 0 stated again. First paper taken in under charter
+  rules 13, 14 and 15 in full; RESTRUCTURE PASS #2 ran with
+  this ingestion (60-concept trigger).
+  Chapter: 1.1.1/1.1.1/10.1.x (synthesis at 10.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -507,13 +581,31 @@ Paper 005 (2026-11-06, arXiv:2611.06949): NI (count) = (6 + 0) / 39
   small count but a total domain break. NI measures delta SIZE, not
   delta DISTANCE; a connectivity term (does the paper link to any
   existing scroll?) is the missing factor — see open question Q16.
+Paper 006 (2026-11-07, arXiv:2610.38214): NI = (8 + 0.5x1) / 64
+  = ~0.13. AXIS-OPENING: no — a bridge: specification as control
+  is a new field on the map (cluster I), but it lands between
+  Paper 002's harness layer and the proving clusters F-H, which
+  already touched at 1.2.19/1.2.41; the frontier filled in
+  rather than moving outward. Questions: +4 new (Q20-Q23);
+  Q7, Q16, Q17 informed, none closed.
+  OP after Paper 006: ~35% (range 25-45%), UP from ~25%. Basis:
+  NI under 0.20 with no new axis follows the +~10 band; most of
+  what this paper found was already framed by the model (a
+  bridge, not new wilderness). Held back from higher by the
+  paper's own gap — its theorems are priced on exact
+  conditioning, its practice runs on prompting — and by the
+  model's False count still standing at zero, which is youth,
+  not virtue. Q16 NOTE: Paper 005's NI of 0.15 stated too low
+  that paper's novelty, its concepts arriving at total
+  distance; Paper 006's 0.13 reads fair at short range. The
+  connectivity term Q16 asks for now has its two points.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (56 canonical concepts after Paper 005 and Studies S001-S003)
+CLUSTERS (64 canonical concepts after Paper 006)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -555,6 +647,23 @@ H. The kernel pattern at work (Study S003) — 1.2.53-1.2.56: the
    1.2.41 and 1.2.53's own source holding both at once: h5i drives
    Aeneas (cluster G) as a tool under its own command line.
 
+Cluster I — Specification as control (Paper 006; 1.2.57-1.2.64):
+what the developer hands the agent, and what each piece of it
+removes. A skeleton (1.2.57) fixes the candidate class; the
+test count is a property of that class, with exponential gaps
+between classes (1.2.58); interfaces make middle state visible
+to tests (1.2.59); some requirements no output test can see
+(1.2.60); pinning costs split local-plus-compatibility, and
+complete contracts zero the second term (1.2.61); prompting is
+not the conditioning the counting assumes (1.2.62); checked
+part by part, a cost that multiplies becomes a cost that adds,
+and an informal check has an error floor set by its own words
+(1.2.63); erosion is the quality axis the specification type
+moves (1.2.64). The cluster bridges Paper 002's harness layer
+(cluster B) and the proving work (clusters F-H): the harness
+is where structure is settled, the skeleton is structure given,
+and contracts are where specification becomes checking.
+
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   Reviewed: all 39 canonical concepts (33 pre-existing + 6 added by
@@ -568,7 +677,21 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   are dense but each paragraph is cited by a paper chapter.
   Action taken: this map scroll created. Next pass due at Paper 010
   or 60 canonical concepts, or on overlap revealed by a delta.
-Addendum 2026-11-06 (level-zero build, charter rule 9): the
+- Pass #2 (2026-11-07; Paper 006; 60-concept trigger — the
+  count crossed 60 during this ingestion, 56 to 64): all 64
+  canonical concepts reviewed. Merges: NONE — candidates
+  weighed and held apart: 1.2.57 into 1.2.58 (the artifact
+  against a theorem about every test set); 1.2.62 into 1.2.15
+  (an interface claim against the architecture of Exo);
+  1.2.59 with 1.2.60 (a designed pair, kept apart). Pass #1's
+  rejected candidates stand rejected. Splits: none — no
+  scroll carries two concepts that later work cites
+  separately. Endings: none (no pruning, rule 14). Pass #2
+  also ran under rule 14: the standing of each of the 64
+  concepts checked against the Section 4 record; no standing
+  moved. Action taken: cluster I added to this map. Next pass
+  due at Paper 010 or 80 canonical concepts, or on overlap
+  revealed by a delta.Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
   reference companion. Standoff map for Section 2's clusters:
@@ -596,6 +719,10 @@ Addendum 2026-11-06 (Studies S002 and S003, charter rule 12): two
   concepts added (clusters G and H, 56 in all); no restructuring
   triggered (studies are not papers; the next pass still stands
   due at Paper 010 or 60 canonical concepts — now 4 away).
+Addendum 2026-11-07 (Paper 006): 8 concepts added (cluster I,
+  64 in all); RESTRUCTURE PASS #2 ran on the 60-concept trigger
+  (record above). Standoff map for cluster I (1.2.57-1.2.64):
+  foundations 1.3.87-1.3.91, 1.3.33, 1.3.85, 1.3.5, 1.3.8.
 """),
     # ---- Section 2: canonical concepts ----
     ("section", """# Concept: Intelligence (economic definition)
@@ -889,6 +1016,21 @@ Measurement lesson for this agenda: prefer variables that are expensive
 for the measured system to fake — the same property Paper 001 wants
 from scale curves and sorting panels, and Paper 002 gets from
 cost-annotated histories (scroll 1.2.20).
+
+Revision 2026-11-07 (Paper 006): a third way a score leads its reader wrong,
+from the specification side. A pass rate is won under a
+structure the agent settled on and no one measuring can see:
+Paper 006 proves the same test set can leave nearly every
+candidate standing under one structure and settle the question
+under another (1.2.58), and that quality axes no test can see
+(1.2.60) move with the type of specification alone — code
+erodes faster under behavioral specification than under a
+standing skeleton (1.2.64), at equal pass rates. A score that
+does not fix or report the structure measures a bundle — task,
+tests, and a hidden structure — just as the Paper 002 revision
+showed it measures a bundle of model and harness. Add to the
+agenda: report the structure the score was won under, and at
+least one measure on an axis tests are blind to.
 """),
     ("scroll", """# Concept: Harness and harness policy
 Source: Paper 002, §§1-2. NEW in Paper 002; no counterpart in Paper 001.
@@ -1673,6 +1815,164 @@ the purpose of holding agents, which makes the box the mirror of
 the kernel pattern: the agent is an untrusted producer (1.2.41),
 the box is the checked boundary it can not talk its way out of.
 """),
+    ("scroll", """# Concept: Skeleton — program structure given as a specification
+Source: Paper 006, §§1-2 and App. A. NEW in Paper 006.
+
+A skeleton S is a partial abstraction of a program: its data types,
+module boundaries, permitted calls and data flow, and function
+declarations with signatures — the implementation bodies left out.
+A skeleton may carry more: the notes inside the signatures, local
+contracts at each function (1.3.90), and global invariants across
+functions. To give a skeleton is to give part of the program — the
+structural part — and leave the rest to the agent. In the paper's
+model a skeleton fixes the class H_S of programs that share it
+(1.2.58), and every other thing the developer gives then works
+inside that class. A skeleton is code-like on purpose, and can be
+kept, compared and revised like code; the paper's experiments find
+that code-like structural specifications beat prose design
+documents carrying the same content (results at 10.1.4)."""),
+    ("scroll", """# Concept: How many tests are needed is a property of the structure, not the task
+Source: Paper 006, §§2-2.1, Theorem 2.1, App. E.1. NEW in Paper 006.
+
+Let H be the programs an agent can produce, G the ones the
+developer would accept, D a set of tests, and the agent's spread
+over programs conditioned exactly on what it is given. N (with the
+paper's delta for the allowed failure share) is the smallest
+number of tests after which the agent lands in G with the asked
+probability. Fix a skeleton S and the count inside its class is
+N(S). Theorem 2.1: the count is not fixed by the target. There are
+two skeletons for one target, each admitting 2^d programs with
+distinct behaviors, where the weak skeleton needs 2^d - 1 tests and
+the strong one needs d: under the weak skeleton each test rules
+out at most one wrong program, under the strong one each test
+rules out half of what is wrong. A test set that is exactly right
+under the strong skeleton leaves success probability 1/(2^d - d)
+under the weak one. Worse, left to choose, the agent's spread over
+skeletons is itself shifted by the tests toward the skeleton under
+which the tests say least (its eq. 3: success is an average over
+the agent's own choice of skeleton, weighted by surviving mass).
+So no developer can know whether a test set is enough without
+knowing the structure — and structure is the one thing end-to-end
+tests cannot say. That is the paper's central claim, and its
+reason for giving the structure itself (1.2.57)."""),
+    ("scroll", """# Concept: Interfaces make the middle of a program visible to tests
+Source: Paper 006, §2.2, Theorem 2.2, App. E.2. NEW in Paper 006.
+
+An end-to-end test sees only a program's final output. A fault
+inside is caught only if the faulty part runs, the fault damages
+the state, and the damage survives to the output; later steps can
+hide all three. Naming the interfaces of a skeleton names the
+middle values (1.3.91), so each part can be tested where it
+stands. Theorem 2.2 prices the hiding: a chain of n stages, each
+carrying one bit of state, with the zero function as the goal —
+there is a prior over the stages' tables under which end-to-end
+tests need 2^n tests to pin the program down exactly, while 4n
+local tests (the full table of each stage, four cases a stage)
+settle every stage. The unknown content is only 4n bits; it is
+the hiding, not the size, that costs. The theorem is stated for
+exact pinning under a named prior — the paper's appendix says it
+does not give a bound for every prior, or for prediction at a
+fixed error share — so it prices visibility, not all testing."""),
+    ("scroll", """# Concept: Some requirements no output test can see
+Source: Paper 006, §2.3, Proposition 2.3, App. E.4. NEW in Paper 006.
+
+Programs that agree on every input and every output form a
+behavior class. Proposition 2.3: conditioning on any set of
+output tests leaves the odds among the members of a behavior
+class exactly as they were — every member passes every test the
+reference passes, so tests cannot favor the acceptable members
+over the rest. If the goal set takes only part of a behavior
+class — the rest compute the same function in ways the developer
+rejects, too costly to run or too tangled to keep up — then the
+number of tests needed is infinite whenever the asked certainty
+passes the prior share of the acceptable part. For such
+requirements the one lever the developer holds is the skeleton
+itself: say the structure, since no test can. The paper's
+measured case is code erosion (1.2.64)."""),
+    ("scroll", """# Concept: The cost of pinning a program down splits three ways
+Source: Paper 006, §2.4, Theorem 2.4, App. E.3. NEW in Paper 006.
+
+For a skeleton with parts h_1 to h_k, the tests needed for
+certainty split into: the cost of describing the skeleton itself;
+the local tests that pin the own behavior of each part; and the
+end-to-end tests — J_S in the paper — that rule out combinations
+of locally good parts whose composition is not acceptable.
+Theorem 2.4: the total is the minimum, over choices of the local
+goal sets, of (sum of local costs + J_S); and J_S is zero exactly
+when every combination of locally acceptable parts is acceptable.
+Complete contracts — the asked and promised conditions of each part
+strong enough that keeping every promise is enough — drive J_S
+to zero, and then the parts are independent: independent agents
+can build them side by side with no risk of clash. What makes a
+good skeleton, in the paper's terms: short; parts with narrow
+interfaces that a few tests or a short contract can pin; and
+parts whose separate correctness adds up to whole correctness.
+The trade is length: stronger contracts cost more words up front
+and buy fewer tests and fewer clashes after."""),
+    ("scroll", """# Concept: Prompting is not conditioning
+Source: Paper 006, §3. NEW in Paper 006.
+
+The counting of 1.2.58 assumes the agent's spread over programs
+is cut by exact conditioning on the specification: keep only the
+programs that fit it, re-share the rest. A prompted model does
+not do that. The spread the prompt in fact produces is not the
+conditioned spread, and a program drawn from it can break the
+very specification it was given. Under true conditioning, added
+specifications can only hold or lower the entropy of the spread in
+expectation; under prompting there is no such promise. The
+paper's experiments catch the failure in the wild: correct but
+overly detailed contracts lower the pass rate, worst on the
+small models (10.1.4). This gap is why the paper moves from
+giving specifications to checking them: a specification that
+can be checked can close the loop by drawing again what fails
+(1.2.63); one that cannot be checked is only a hope about the
+spread. (The paper grounds the gap in work arguing that
+in-context learning is not the conditioning it resembles; that
+work is cited here, not taken in.)"""),
+    ("scroll", """# Concept: Checking part by part turns a product into a sum
+Source: Paper 006, §3, Propositions 3.1-3.2, App. E.5-E.6. NEW in Paper 006.
+
+Let each part of a skeleton carry a contract, and let alpha_i be
+the share of draws of part i that pass its own contract.
+Proposition 3.1 (formal checks): drawing whole programs again
+until every check passes takes 1/(alpha_1 x ... x alpha_k)
+programs in expectation; drawing each part again until its own
+check passes takes (1/alpha_1 + ... + 1/alpha_k) part-draws.
+Both roads return programs spread as the conditioned spread
+over the acceptable set — where the check sits turns a cost
+that multiplies into a cost that adds. Proposition 3.2
+(informal checks): when the contract is words in the signature
+notes and a judge — the agent itself, or a judge model — does
+the accepting, a part the judge accepts is truly good with
+probability alpha_i / (alpha_i + (1 - alpha_i) x epsilon_i),
+where epsilon_i, the false-accept rate, splits into beta_i, the
+share of broken contracts the words read literally still
+allow, plus the error of the judge on the rest. Beta is a floor
+no judge removes; only tighter contract words lower it. A check
+earns its keep only when it goes wrong far less often than the agent
+fails: epsilon_i much smaller than alpha_i. The paper's
+experiments run the informal kind; the formal kind is its
+stated future work (10.1.5)."""),
+    ("scroll", """# Concept: Code erosion — complexity mass piling into the hardest functions
+Source: Paper 006, §4 (measures) and Fig. 7; the measure itself is
+taken from the SCBench work the paper builds on. NEW in Paper 006.
+
+Erosion measures how much of the complexity of a code base sits in
+its hardest functions: each function carries weight equal to its
+cyclomatic complexity times the square root of its length in
+lines, and erosion is the share of the total weight held by
+functions whose complexity passes 10. It is a quality axis no
+output test can see (1.2.60): two programs pass the same set of
+tests while one piles its work into a few tangled functions and
+the other spreads it along stated boundaries. Paper 006 measures
+erosion as a thing the type of specification moves: signature
+specifications lower it against the task-only starting point
+(0.66 to 0.56 on SCBench; 0.41 to 0.24 on SDDBench), behavioral
+specifications raise it (to as much as 0.73 and 0.43), and the
+structural forms cut it by 24.7% against task-only. The paper's
+stated mechanism: a standing skeleton records which decisions
+are requirements, so an agent adding a feature can rewrite
+cleanly in place of piling patches onto accidental behavior."""),
     # ---- Section 3: FOUNDATIONS (level-zero definitions, rule 9) ----
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
@@ -1702,7 +2002,10 @@ Defined Words register grows by use: words coined after the first
 register stand at 1.3.79 on (recursor, impredicative). Added with Studies
 S002-S003 (2026-11-06): foundations 1.3.81-1.3.83 — ownership and
 borrowing; symbolic execution; a tenant — and the coined word
-tenant at 1.3.84.
+tenant at 1.3.84. Added with Paper 006
+(2026-11-07): foundations 1.3.87-1.3.91 — specification and
+test; candidate class and goal set; prior and conditioning;
+contract; interface and observability.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -2527,6 +2830,67 @@ names the ground on which a claim stands False in this phext
 (charter rule 14, at 1.1.1): the claim is kept, with the receipt
 that speaks against it, and is never quietly dropped.
 """),
+    ("scroll", """# Foundation: specification and test
+A SPECIFICATION is a written statement of what would count as
+acceptable: what a thing must do, or be, for the one asking to
+take it. A TEST is a specification cut down to one case that
+can be checked with no room between pass and fail: give this
+input, expect that output. A set of tests is a specification
+made of cases, and it is silent about every case it does not
+name. A specification can also take other shapes — rules over
+whole classes of cases, or statements about the inside of a
+thing (1.3.90, 1.3.91) — and the shapes differ in what they can
+say and in what they leave open.
+Builds on: function, variable, input, output (1.3.2)."""),
+    ("scroll", """# Foundation: candidate class and goal set
+Name all the programs an agent could in principle produce: that
+whole set is the field of CANDIDATES. Inside it sits the GOAL
+SET: the programs the one asking would accept. When part of the
+answer is fixed in advance — this shape of data, these parts,
+these boundaries — only the programs sharing the fixed part
+remain in play; that smaller set is a CANDIDATE CLASS. Questions
+of the form 'how much more must be said to land inside the goal
+set?' are always asked inside one candidate class, and their
+answers can change completely from one class to the next.
+Builds on: set and element (1.3.3), program (1.3.33)."""),
+    ("scroll", """# Foundation: prior and conditioning
+A PRIOR is a spread of belief over a set of candidates before
+new evidence: each candidate carries a share, the shares add
+to one, and a bigger share means more expected. CONDITIONING
+is what evidence does to the spread: cross out every candidate
+the evidence rules out, and re-share what is left among the
+survivors in the same proportions as before. The spread after
+the evidence is the POSTERIOR. Conditioning only ever removes
+candidates; it cannot move belief back to a crossed-out
+candidate, and among the survivors it never changes who stood
+ahead of whom.
+Builds on: set and element (1.3.3), average, spread, distribution (1.3.8)."""),
+    ("scroll", """# Foundation: contract — promises at a boundary
+A CONTRACT, at the boundary of one part of a program, states
+what the part asks and what it promises. What it asks: what
+must hold when the part is called — the inputs it can take,
+the state it expects to find. What it promises: what will hold
+when it returns — the result it gives, the state it leaves
+behind. A contract is LOCAL when it binds one part. An
+INVARIANT (1.3.5) is a promise of the wider kind, binding many
+parts at once. A part that keeps its contract can be relied on
+by those who call it and never look inside it, and in the best cases
+whether a contract is kept can be checked by machine.
+Builds on: function, variable, input, output (1.3.2),
+invariant (1.3.5), program, runtime, state (1.3.33)."""),
+    ("scroll", """# Foundation: interface and observability
+The INTERFACE of a part is the named surface where the rest of
+the world touches it: the values it takes in, the values it
+gives back, and the middle values it lets others name. A value
+that lives inside a running program but is named at no
+interface is HIDDEN STATE. A computation is OBSERVABLE at a
+point when the values there can be read from outside — by a
+test, say — before later steps cover them up. What no interface
+names cannot be tested directly; it shows itself only by what
+it does to the final output, if anything it does survives that
+far.
+Builds on: program, runtime, state (1.3.33),
+function, variable, input, output (1.3.2)."""),
     # ---- Chapter 1, Section 4: the epistemic registry (rule 14) ----
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
@@ -3854,6 +4218,491 @@ this chapter, in this order:
 - 1.3.73 types and terms
 - 1.3.78 tactics and goals
 """),
+    ("chapter", """# Paper 006 — Skeleton Coding: Program Structure as a Specification for Agents
+Source: arXiv:2610.38214 [cs.SE], v1, submitted 28 October 2026.
+Authors: Aditya Golatkar, Alessandro Achille, Renos Zabounidis,
+Vlad Sobal, Yangruibo Ding, Baishakhi Ray, Jonathan Buck,
+Guy Van den Broeck, Maryam Fazel, Pietro Perona, Wei Xia,
+Stefano Soatto — all at AWS Agentic AI, per the paper.
+(A paper study, not a directed study: DELTA and ORACLE apply.
+First paper taken in under charter rules 13, 14 and 15 in full.)
+
+DELTA STATEMENT. SETTING: a coding agent is given specifications
+and returns a program; how many specifications suffice depends
+on the structure the agent itself chooses. The developer can
+instead give the structure — a skeleton (1.2.57) — plus the
+behavioral specifications. RESULTS: (a) how many tests are
+needed is a property of the structure, not the task, with an
+exponential gap between two skeletons of one target (1.2.58);
+(b) interfaces make the middle of a program visible to tests,
+and hiding costs exponentially while the local cost stays
+small (1.2.59); (c) some requirements no output test can see
+at any count (1.2.60); (d) the cost of pinning down a part
+splits into local tests plus an end-to-end compatibility
+cost that complete contracts drive to zero, making the parts
+independent (1.2.61); (e) prompting is not the conditioning the
+counting assumes, and the loop only closes when specifications
+are checked (1.2.62); (f) checking part by part turns a cost
+that multiplies into a cost that adds, and the false-accept rate of an informal check
+false-accept rate has a floor set by the contract words
+themselves (1.2.63); (g) measured on four models and three
+benchmarks, skeleton specifications cut mean test error by
+48.4% against the best end-to-end behavioral specifications,
+narrow the small/large model gap by about half, and reduce
+code erosion by 24.7% (10.1.4). DELTA OVER THIS MODEL:
+8 new concepts (1.2.57-1.2.64), 1 revision (1.2.14: a score also
+hides the structure it was won under), 5 new foundations
+(1.3.87-1.3.91), and a bridge: specification-as-structure
+lands between Paper 002's harness layer and the proving work
+of Studies S001-S003, which until now touched at one point —
+the kernel as guardian (1.2.19, 1.2.41). RESTRUCTURE: this
+ingestion crosses the 60-concept line (56 to 64), so Pass #2
+ran with it; record at 1.1.5. STATE MACHINES (rule 13): the
+paper states a two-step generation process — structure first,
+then selection inside the class — and a chain machine of its
+own construction for its visibility theorem; the full account
+is at 10.1.2 and 10.2.1. AUTHOR CHECK (rule 15): kept at
+10.1.6 — clean on every surface checked."""),
+    ("scroll", """# Paper 006 — DELTA: the formal core — specification as a control problem
+The paper models AI-assisted coding as a control problem. The
+developer wants the agent to produce a program the developer
+would accept; the developer's only lever is what to
+communicate, and the paper asks how much uncertainty each
+communication removes.
+
+THE CONTROL PROBLEM (§2, 1.3.88-1.3.89). H is the set of
+programs the agent can produce, G the goal set, D a set of
+labeled input-output observations, p0 the agent's prior spread
+over H. The agent succeeds when conditioning on D puts
+probability over 1 - delta on G; N is the smallest count of
+observations at which that holds. A skeleton S treats only the
+programs that share it, H_S, with the spread cut to that class;
+N(S) is the count inside the class. If no skeleton is given,
+the success probability is an average over the agent's own
+choice of skeleton, weighted by the spread each skeleton keeps
+in the goal set under the tests (eq. 3). The tests act on both
+parts of that average, and they push the agent toward the
+skeleton under which they say least — the one that loses
+fewest programs. A developer who gives only tests is therefore
+steering with a lever whose effect depends on a choice the
+developer does not make and cannot see.
+
+SEPARATION BETWEEN SKELETONS (§2.1, Theorem 2.1; 1.2.58). For
+every d, one and the same target function admits a weak skeleton
+and a strong one, each holding 2^d programs with distinct
+behaviors, where the weak needs 2^d - 1 tests and the strong
+needs d, at any failure share under one half. The paper's
+worked pair is built on parity (1.3.11) and is walked in full
+at 10.1.3. The information form: under the strong skeleton
+every test carries one full bit toward the answer; under the
+weak one each test carries a share of a bit that halves with
+every added input dimension (eq. 4).
+
+STATE MACHINES (rule 13). The paper states, as the frame of
+its whole theory, a two-step generation machine: state one —
+no structure committed, the agent spread over all programs it
+can produce; transition — a structure is committed, by the
+agent's own choice or by a skeleton the developer gives, and
+the state becomes 'inside one class'; state two — tests select
+within the class until the spread over the goal set passes the
+asked certainty, or the tests run out. The gap between the
+intended and the actual machine: a developer writing only
+tests assumes the machine runs under the developer's own
+structure, but the agent runs its own first transition, and
+the tests bend even that transition toward the least
+informative structure — under the wrong skeleton, a suite that
+should settle the question leaves 2^d - d programs standing
+(§2.1). The reusable form of this machine is the canonical
+concept 1.2.58. A second machine is the paper's own
+construction for Theorem 2.2 (10.1.3): a chain of n stages,
+each a function of a fresh input and one bit of carried state,
+z_i = h_i(x_i, z_(i-1)) with z_0 = 0 and the program's output
+the last state — stated by the paper so that the hiding of
+middle values (1.2.59) can be priced exactly. It is a state
+machine in exactly the sense of 1.3.85: named states, named
+transitions, and a composition rule the paper then reasons
+about. The third machine is the loop of §3 itself: an open
+loop (specification as a starting condition, draw once) becomes
+a closed loop when a checker guards the accept transition —
+draw, check, accept or draw again — and the guard's
+false-accept rate prices the loop (1.2.63). The repair loop
+the paper measures (rounds of failing tests handed to a
+fresh conversation) is the same closed loop with tests as the
+checker; its drift is erosion (1.2.64).
+
+VISIBILITY, INVISIBLE REQUIREMENTS, AND THE COST SPLIT
+(§§2.2-2.4; 1.2.59-1.2.61). Theorem 2.2: in the chain machine,
+under a stated prior, exact end-to-end pinning takes 2^n tests
+while 4n local tests — the full table of each stage, checked at its
+interface — settle the same unknowns; the appendix bounds the
+claim to exact identification under the stated prior. Formally,
+the paper prices a mask: the fault of a stage must run, damage the
+carried state, and survive to the output, or the end test
+notices nothing. Proposition 2.3: within a class of programs
+with one and the same behavior, conditioning on tests never
+moves the odds; requirements that cut across behavior classes
+— quality, resource use, shape — need infinitely many tests,
+and only the statement of structure can carry them.
+Theorem 2.4: the total test cost is the minimum over the
+local goal sets of (the sum of the local pinning costs +
+J_S, the end-to-end tests that rule out bad combinations of
+locally good parts); J_S = 0 exactly when local correctness
+composes, and complete contracts achieve it — parts then
+independent, agents in parallel.
+
+FROM STATEMENTS TO CHECKS (§3; 1.2.62-1.2.63). The counted
+theory assumes exact conditioning; a prompted model
+conditions only in likeness (p against q, the paper's §3
+notation). What closes the gap is a checker: draw again until
+the check passes, and the result spreads as the conditioned
+spread. Proposition 3.1 prices the placement: whole-program
+drawing whole programs again multiplies the cost (1 over the
+product of the parts' pass shares); drawing each part again
+adds (the sum of the parts' inverse
+pass shares). Proposition 3.2 prices informal checks — words
+in the signature notes, accepted by a judge: the false-accept
+rate epsilon splits into beta, the share of broken contracts
+the words still allow when read literally, and the error of
+the judge
+on the remainder; beta does not move with a better judge, and
+a check earns its keep only when epsilon is far under the
+the own failure share of the part. The paper names these Propositions
+in §3; its §1 calls the same two results Theorems 3.1 and 3.2
+(recorded at 10.1.5)."""),
+    ("scroll", """# Paper 006 — DELTA: the paper's own worked examples
+THE PARITY PAIR (Theorem 2.1 at d = 4, the paper's Fig. 4).
+The target is the parity of four input bits: f*(x) = the
+xor-sum of the bits. Skeleton A allows the programs h_a(x) =
+f*(x) with a single point flipped — the value at one named
+input a reversed — for each of the 16 choices of a (a = 0 gives
+the target itself). Each test names one input; it can rule out
+at most the one flipped program that disagrees there, and only
+when the test lands on the flip. After four tests: 16, 15, 14,
+13, 12 programs still standing, and the spread has barely
+moved — the tests were spent against programs that differ from
+the target in exactly the place the developer did not probe.
+Skeleton B allows h_a(x) = the product over the bits of
+(1 - a_i) x_i, which is parity xor the inner product of a and
+x: each test outcome says whether the inner product at the
+test input is 0 or 1 — a linear equation over the unknown a —
+and halves the standing programs: 16, 8, 4, 2, 1. Four tests
+settle it. Same target, same count of candidates, same tests;
+the structure under them is the whole difference.
+
+THE VIEW OVER A SHARED BUFFER (§1, Fig. 1c). The paper's motivating example
+is an array library: arrays as views over a shared memory
+buffer, where a view is a buffer, an offset, a stride and a
+size, and slicing a view returns a new view over the same
+buffer with the offset advanced by lo times the stride. Handed
+as a skeleton — the data type stated, the slicing function
+named with its signature, a local contract at the function
+(the caller keeps 0 <= lo <= hi <= size; the return shares the
+buffer, keeps the stride, advances the offset, and has size
+hi - lo; the input is not changed) — the indexing edge cases,
+which no test names one by one, follow from the one structural
+choice. Given as behavior, the same library takes a test for
+every edge case the developer thinks to name, and the agent's
+own structure quietly decides the rest.
+
+THE HIDDEN CHAIN (Theorem 2.2 at n = 10). Ten stages carry one
+bit forward; the goal is the program that always returns 0.
+The paper's construction makes each wrong program differ from
+the always-0 program at exactly one input, so end-to-end tests
+rule out one candidate at a time and exact pinning takes
+2^10 = 1,024 tests — while the table of each stage is four cases,
+and checking the stages at their interfaces takes 40 local
+tests in all. The example is a construction under a stated
+prior, not a claim about natural code; its appendix adds that
+with smooth stage families the same chain can be pinned from
+the endpoints with n + 1 queries — it is the hiding, priced
+exactly, not depth alone, that costs."""),
+    ("scroll", """# Paper 006 — DELTA: the measured results
+How the experiments were run (methods shape every number
+below): four models — GPT-5.6 Sol, GPT-5.6 Luna, Qwen3.8-27B,
+GLM 5.2. Three benchmarks: SCBench (35 sequential problems),
+SDDBench (13 real Python libraries with their names hidden,
+several hundred tests each), ProgramBench (20 tasks; the agent queries a
+reference executable and is scored on hidden tests). Every
+specification the agent receives was GENERATED FROM a
+reference implementation the agent never sees — the setup is
+reconstruction: rebuild the program from the task plus the
+specification. One framework (AI Functions) runs the agents;
+costs are token counts at fixed rates, and Appendix D states
+they leave out the cost of generating the specifications and
+of evaluation.
+
+WHAT TESTS ALONE BUY. With full query access to the working
+reference program (ProgramBench), the models pass 61.5% of the
+hidden tests — perfect behavioral access does not identify
+the program. Handing over growing shares of the test pool
+(33.3%, 66.7%, 100%) raises the pass rate but on average never
+reaches a full pass.
+
+SPECIFICATION TYPE. Every behavioral format (concrete or
+generalized requirement statements, or handed-over tests)
+gains at most 9.4 points over the task alone. Structural
+specifications do the work: mean pass rate rises from 71.7% to
+89.2% on SCBench and from 29.0% to 74.2% on SDDBench; function
+signatures alone lift SDDBench from 53% to 66.4%. The best
+skeleton specifications against the best end-to-end behavioral
+ones, across the benchmarks: mean test error falls 48.4%
+(relative error 40.7% down to 21.0%).
+
+UNDER A WORKING ORACLE. With reference access held constant,
+local contracts lift ProgramBench pass rate from 64.0% to 70.9%
+(+10.9% relative); the best structural form (global invariants)
+cuts mean error from 36.0% to 26.3% — a 27.0%
+relative cut, as the abstract states. A skeleton plus 20 oracle queries beats any
+number of curated observations up to 160.
+
+SMALL MODELS. Detailed global invariants lift Luna from 67% to
+90% on SCBench and from 21.1% to 79.5% on SDDBench, within
+5.0-8.2 points of the best Sol reaches at roughly 15x and 26x lower cost;
+the paper's abstract: the small/large gap narrows by about
+52.4% on average, at implementation cost 15-26x lower. The
+Pareto frontier over cost and error is mostly small models
+with structural specifications.
+
+PROSE, COVERAGE, AND OVER-DETAIL. Architecture prose, grown
+section by section (input up 4-7x), lifts SCBench from 61% to
+71% and SDDBench from 40.1% to 52.8% — better, and still below
+the best code-like specification on the same repositories.
+More contract coverage (contracts chosen by function
+complexity, five repositories per benchmark) lifts the pass
+rate steadily; the best-skeleton mean sits at 94.62% on
+SCBench and 92.09% on SDDBench. And the reverse edge: the
+best skeleton PLUS extra correct-but-detailed contracts lowers
+the pass rate, worst on the small models — over-specification
+is a measured cost, not a caution (1.2.62).
+
+QUALITY. Signature specifications lower code erosion (1.2.64)
+against the task-only starting point, 0.66 to 0.56 on SCBench
+and 0.41 to 0.24 on SDDBench; behavioral specifications raise
+it (to as much as 0.73 and 0.43). The structural forms cut
+erosion by 24.7% against task-only (abstract: 'on average';
+Fig. 7 caption: 'up to'). Over eight rounds of iterative
+repair on 20 ProgramBench task pairs (Sol; failing tests
+handed over each round), the skeleton workflow matches the
+skeleton-free error with 32% fewer reference calls (1,587
+against 2,341 in total) and lower cost (at least $661.71
+against at least $823.19), and its final code erodes less
+(0.84 against 0.89) with a higher common score for ease of
+upkeep (4.22 against 3.12)."""),
+    ("scroll", """# Paper 006 — DELTA: revisions, tensions, and limits
+REVISION APPLIED. Concept 1.2.14 (the measurement agenda)
+gains a third reason a score leads its reader wrong, from the
+side: a pass rate passes judgment on a task plus a test set
+plus a structure no one measuring can see — Paper 006 shows the
+same suite can leave 12 of 16 programs standing under one
+structure and settle the question under another, and that the
+axes of quality no test can see (1.2.60) move with the type of
+specification alone. The revision is appended to 1.2.14 in
+place, dated and sourced. CONFIRMATIONS, not revisions: the
+paper confirms, from the control side, the premise the proving
+work of Studies S001-S003 stands on — specifications that can
+be checked close the loop — and prices it (1.2.63). Its checker
+outside the producing loop is the guardian shape of 1.2.19 in
+another seat: there a checker gates a model's claims, here a
+check gates the acceptance of code. P003's lesson — a record
+of what was measured and how carries the knowledge (1.2.17) —
+is the same lesson as this paper's methods section, where the
+setup below shapes every number.
+
+LIMITS, in the paper's own terms where it states them.
+(1) The theory prices exact conditioning; the practice runs
+prompting, and the paper is explicit that the two differ
+(1.2.62). What survives the gap is measured, not derived.
+(2) Theorem 2.2 is stated for exact identification — find the
+program, not predict its outputs — under a stated prior; its
+appendix says it does not promise a bound for every prior or
+for prediction at a fixed error share, and names stage
+families where the chain is pinned from the endpoints with
+n + 1 queries. (3) The exponential gaps are existence results over
+stated constructions (a target, two skeletons, a prior); they
+price what structure CAN cost, not what natural code costs.
+(4) Every skeleton specimen in the experiments was generated
+from a reference implementation, so the cost of a developer
+writing a skeleton cold is unmeasured — and Appendix D leaves
+the cost of generating the specifications out of the cost
+accounting altogether. The 15-26x saving is an implementation
+saving. (5) The contracts in the experiments are informal
+requirement statements, not machine-checked; the paper's own
+closing note for its §3: 'evaluating the formal checks
+discussed in Section 3 remains a direction for future
+experiments.' The epsilon floor of Proposition 3.2 (beta) is
+therefore the live term in everything measured here.
+(6) Passing a finite suite does not place a program in the
+goal set — the paper says it in §4's own words: membership in
+G is behavior AND source-level properties together.
+(7) App. B adds that hiding the names in SDDBench does not
+completely rule out the chance that its libraries sat in
+the training data of the models. (8) The experiments are
+one shape of task — reconstruction from specifications,
+Python libraries at toy-to-library scale, one framework — and
+the quality scores lean on automated measures plus one common
+upkeep score. (9) Numbering: §1 names the §3 results
+'Theorem 3.1' and 'Theorem 3.2'; §3 states them as
+Propositions 3.1 and 3.2. The tracker follows §3."""),
+    ("scroll", """# Paper 006 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-07 — the first author
+check under rule 15, which this paper's intake added to the
+charter (1.1.1).
+WHAT WAS CHECKED. (1) The paper's reference list, read in
+full: 51 references. (2) The paper's full text, searched for
+the signature terms: phext, Bickford, scroll, coordinate,
+exocortex, Mirrorborn, Choose Your Own Adventure, Sentient
+Bill of Rights, SBOR. (3) The open web, searched for the lead
+authors (Golatkar, Achille, Soatto) with phext. (4) Will's
+Twitter archive on disk: the family names of all twelve authors
+searched across the following, follower, tweet and like
+records.
+FINDINGS. Reference list: no entry names phext, Will, Choose
+Your Own Adventure, the Sentient Bill of Rights, or any
+Mirrorborn writing; the list is the line the field itself keeps —
+Dijkstra and Parnas on structure, Hoare and Meyer on
+contracts, Gold and the teaching-dimension line on
+identification, Astrom and Kalman on control, Solar-Lezama on
+sketching. Full text: no hit for any signature term; the word
+scroll does not appear, and no coordinate addressing appears.
+Web: no tie found between any author and phext. Archive: no
+author appears as a follower, a follow, or in the tweets; the
+one string hit for 'achille' is the Greek Achilles in two
+liked tweets, not the author.
+VERDICT. Friendly to phext: no evidence found. No author is
+recorded as citing, using, or engaging phext or Will's work.
+Use without naming it: none found. The paper's stance — give the
+structure, and behavior gets cheaper to pin down — stands
+near phext's structure-first stance in spirit; under rule 15
+that likeness is a synthesis observation, not an attribution
+claim, and it is kept in the synthesis scroll (10.2.1). The
+check is clean, and the clean check is the finding."""),
+    ("section", """# Paper 006 — [synthesis] specification as control, and the bridge
+This section is Emise's synthesis, not the paper's claims.
+
+THE BRIDGE. Paper 002 said the harness is where an agent's
+effective policy gets settled, and priced harness rewrites in
+behavior. Paper 006 prices the same question from the other
+side: a skeleton is a harness commitment made by the developer
+instead of discovered by the agent, and the price is paid in
+tests. Studies S001-S003 built the checking side — kernels,
+translation roads, receipt-before-bytes — and Paper 006 is the
+first work in this tracker to price the specifying side with
+theorems: what a specification removes, per part, per check,
+per word of contract. The clusters touched at one point
+before (1.2.19's guardian, 1.2.41's kernel); the bridge now
+has theorems on it (1.2.61, 1.2.63).
+
+THE SHAPE OF THIS TRACKER. The marks recorded in this phext's Section 4
+(1.4.x) are, in Proposition 2.3's sense, behavior-invisible
+requirements: no set of output tests over the phext's words
+could sort a true-by-definition scroll from a true-by-receipt
+one, or either from a fiction. They can only be STATED,
+structurally — carried in a skeleton-like register, checked
+by a model. The tracker has been running the paper's method
+on itself since rules 13 and 14; Paper 006 is the first
+outside statement of why that shape is forced, not chosen.
+
+TWO MORE MACHINES (rule 13; both inferred, and marked as
+such). [synthesis] (a) The drift machine of a long-lived code
+base: states are code bases whose behavior mixes the intended
+requirements with accident; each patch transition preserves
+the accidents (tests guard them) and piles new structure on
+top; a standing skeleton changes the transitions — a feature
+can be rewritten against stated decisions — and erosion
+(1.2.64) is the drift measure. The paper states the mechanism
+in prose; the machine reading is mine. [synthesis] (b) The
+developer's blind machine: in task-only specification the
+agent still runs the two-step machine of 10.1.2, but its
+structure state is hidden from the developer, who watches
+only the test outcomes at the end. It is the pipeline machine
+of Theorem 2.2 with the developer on the wrong side of the
+interface: specification completeness fails exactly in the
+hidden state, and the remedy of §2.2 — name the interfaces —
+is the remedy of §1 — give the skeleton.
+
+CROSS-LINKS. Theorem 2.4's compatibility cost J_S is Paper
+001's coordination question inside one code base: parts that
+are each locally right can still fail together, and the price
+of ruling that out is a coordination price (Q13's
+neighborhood). Observability cuts both ways in this model:
+1.2.20's legibility is an agent reading its own cost-carrying
+history; Paper 006's interfaces are a developer reading the
+agent's middle state — the same move, one seat apart. And
+Q17 — which of the claims of this tracker bear load — gains a shape
+from Theorem 2.4: the load-bearing claims are the ones sitting
+at interfaces, where a local failure propagates; a skeleton
+of this tracker would name them first."""),
+    ("scroll", """# Paper 006 — open questions Q16-Q17 informed; NEW Q20-Q23
+QUESTIONS THE PAPER INFORMS (not closed):
+Q16 (novelty needs a connectivity term): Paper 006 is the
+contrasting case to Paper 005. Paper 005 brought 6 concepts
+from a field at total distance and NI of 0.15 felt low; Paper
+006 brings 8 concepts from a field one bridge away and NI of
+0.13 reads fair — the same number, reading low there and
+fair here, with the difference living entirely in how far the new
+work sits from the old. The connectivity term Q16 asks for is
+still not designed; the tracker now holds the two points it must
+fit (distance is doing the work NI cannot).
+Q17 (kernel-check the claims that bear load): the checked
+contracts of Section 3 are a candidate shape for the
+load-bearing claims of this tracker — a claim at an interface
+(10.2.1), stated so a machine can check it, priced by the
+floor of Proposition 3.2: the check earns its keep only when
+its error rate sits far under the rate at which the claim fails.
+Q7 (guardian width against validation cost): the paper prices
+checker quality directly — epsilon against alpha (1.2.63) —
+and shows that where the checker sits changes the shape of the cost
+from product to sum. A pricing frame for Q7, not an answer.
+
+NEW QUESTIONS:
+Q20. Do the exponential gaps (Theorems 2.1-2.2)
+survive under the prompted spread? The counting assumes the
+agent conditions; §3 admits it only resembles conditioning,
+and the experiments show skeleton gains far under the theorems'
+orders of magnitude. What replaces N when the agent can
+ignore the specification — and does over-specification
+(1.2.62) mark the point where the prompted spread stops
+tracking the conditioned one?
+Q21. What does writing the skeleton cost? Every specimen in
+the paper derives from a reference implementation, and
+specification generation sits outside the cost accounting.
+Does the 15-26x implementation saving survive paying for the
+skeleton cold — and who, developer or agent, should draft it?
+Q22. Can machine-checked contracts — the road of clusters F
+and G (Dafny, Verus, Lean) — drive the informal
+floor beta toward zero at a cost agents can pay? Section 3's
+formal case is the paper's stated future work; the clusters
+hold the tools it would need.
+Q23. Who owns the skeleton when the agent edits its own
+harness (Paper 002) — the developer's given structure, or the
+agent's settled one? Paper 006 prices developer-given
+structure; Paper 002 showed agents keep whatever structure
+their rewrites settle on. A collision the model has not yet
+priced."""),
+    ("section", """# Paper 006 — Standoff reference companion (rule 9)
+# READ THESE FIRST, in this reading order
+Concepts cited: 1.2.57-1.2.64 (cluster I), 1.2.14 (revised),
+1.2.19, 1.2.20, 1.2.41.
+- Pre-formal phext stance: 1.3.33 system, substrate, program,
+  runtime, state — read first.
+- State machines (rule 13): 1.3.85 state machine.
+- What a specification says about a function: 1.3.2 function,
+  variable, input, output.
+- Sets, candidates, goal sets: 1.3.3 set and element; NEW
+  1.3.88 candidate class and goal set.
+- Priors and conditioning: NEW 1.3.89 prior and conditioning,
+  on 1.3.3 and 1.3.8 (average, spread, distribution).
+- Invariants: 1.3.5 entropy, invariant.
+- Contracts at boundaries: NEW 1.3.90 contract; NEW 1.3.91
+  interface and observability.
+- Specification and test: NEW 1.3.87 specification and test.
+- Parity (worked example): 1.3.11 parity.
+- Papers: 10.1.1 (delta record), 10.1.2 (formal core),
+  10.1.3 (worked examples), 10.1.4 (results), 10.1.5 (limits),
+  10.1.6 (author check, rule 15).
+- Studies S001-S003: 7.x, 8.x, 9.x; Paper 002: 3.x; Paper 001:
+  2.x.
+Serve as a map, not a verdict."""),
 ]
 
 def main():
