@@ -158,6 +158,34 @@ Rules:
    where a record should be. A likeness of stance is not use —
    only the text itself using the prior work counts as use.
 
+16. AREAS (Will, 2026-11-08): this phext is organized
+   into AREAS, kept in Chapter 1, Section 5 (1.5.x).
+   STATE MACHINES (1.5.2): every machine a pass under
+   rule 13 has drawn out of a work taken in, and the
+   machines found in work taken in before rule 13 stood,
+   marked as found and not drawn out. STATEMENTS
+   (1.5.3): the standing record of Section 4 made easy
+   to walk — what a statement is here, the four
+   standings, the grounds that give them, the steps by
+   which a standing may change, and the counts as they
+   stand. REFERENCE (1.5.4): the foundations and defined
+   words of Section 3 and the standoff companions of the
+   chapters, presented as one area. THE PATH (1.5.5):
+   every paper and study in the order it was submitted,
+   with its Novelty Index and the Oracle estimate after
+   it, and the restructuring passes where they fell.
+   RESEARCHERS (1.5.6): the people behind the works
+   taken in, their works here, and the standing of the
+   author check of rule 15 for each. How the whole was
+   built is set out plainly at 1.5.7-1.5.8. DUTY: every
+   taking-in and every restructuring pass updates the
+   areas it touches in the same pass: new machines join
+   the machines area, new names join the researchers,
+   the path gains its entry, the counts of the
+   statements area are made fresh. An area fallen behind
+   the phext is a defect, audited at each restructuring
+   pass.
+
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
 - 1.1.1/1.1.1/1.2.x  canonical concepts
@@ -186,6 +214,11 @@ Layout:
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.3.x  FOUNDATIONS — level-zero definitions (rule 9);
   Defined Words register from 1.3.46 on (rule 10)
+- 1.1.1/1.1.1/1.4.x  the standing record (rule 14): the standing of
+  every scroll, its ground, and the record of every change
+- 1.1.1/1.1.1/1.5.x  AREAS (rule 16): 1.5.1 the map of the areas;
+  1.5.2 state machines; 1.5.3 statements; 1.5.4 reference; 1.5.5 the
+  path; 1.5.6 researchers; 1.5.7-1.5.8 how this Oracle was built
 - x.3.1 in each paper chapter: standoff references (rule 9)
 Restructuring log (rule 8): PASS #1 executed with Paper 005
 (2026-11-06, every-5-papers trigger): 39 concepts reviewed, 0 merges,
@@ -196,7 +229,14 @@ that scroll. PASS #2 executed with Paper 006
 Paper 010 or 80 canonical concepts. PASS #3 executed with Study S004
 (2026-11-08, 80-concept trigger): 80 concepts reviewed, 0 merges,
 0 splits, 0 endings; cluster K added at 1.1.5. Next pass due at
-Paper 010 or 100 canonical concepts.
+Paper 010 or 100 canonical concepts. PASS #4 executed at Will's
+direction (2026-11-08, organization): the AREAS section built at
+Chapter 1, Section 5 (1.5.1-1.5.8) under new rule 16 — state
+machines, statements, reference, the path, researchers — with the
+plain account of the making at 1.5.7-1.5.8; the standing record
+drawn a fifth time (274 entries); 0 merges, 0 splits, 0 endings.
+Full record at 1.1.5. Next pass due at Paper 010 or 100 canonical
+concepts.
 """),
     ("scroll", """# World-model narrative — v10 (after Study S004, 2026-11-08)
 
@@ -831,6 +871,36 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   standing of each of the 80 concepts checked against the
   Section 4 record; no standing moved. Action taken: cluster
   K added to this map. Next pass due at Paper 010 or 100
+  canonical concepts, or on overlap revealed by a delta.
+- Pass #4 (2026-11-08; at the direction of Will;
+  organization, on no trigger of count): the AREAS of
+  charter rule 16 were built as a new Chapter 1, Section 5
+  (1.5.1-1.5.8): 1.5.1 the map of the areas; 1.5.2 the
+  state machines — 14 machines drawn out under rule 13
+  (9 stated by their works, 5 inferred and marked
+  [synthesis]) and 9 entries found in work taken in
+  before rule 13 stood, noted as found and not drawn
+  out, with Chapters 4 and 6 swept and no machine found
+  in them; 1.5.3 the statements area, the door to the
+  standing record of Section 4; 1.5.4 the reference
+  area — 71 foundations, 33 coined words, 11 standoff
+  companions, presented as one area; 1.5.5 the path —
+  all 11 takings-in in the order they were submitted,
+  with the passes where they fell; 1.5.6 the
+  researchers — 44 named, with the standing of the
+  author check for each (3 checks run and clean; the
+  rest marked not checked, predating rule 15); 1.5.7
+  and 1.5.8 the plain account of how this Oracle was
+  built. Merges: NONE. Splits: none. Endings: none (no
+  pruning, rule 14). Pass #4 also ran under rule 14:
+  the standing record drawn a fifth time over the 274
+  scrolls; the 8 new scrolls entered — 6 on the ground
+  of stipulation, the path and the researchers on the
+  ground of checks run against this phext's own records
+  in this pass — and no standing moved. Action taken:
+  Section 5 created; charter rule 16 laid down; the
+  areas named a standing duty of every taking-in and
+  every pass. Next pass due at Paper 010 or 100
   canonical concepts, or on overlap revealed by a delta.
 Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
@@ -3981,6 +4051,685 @@ one is the third author check and the first run for a study
 a checking receipt — the own checks of Emise, run at intake and
 recorded in the scroll. The Lean model was re-checked over the
 new registry the same day; its instance theorem holds."""),
+    ("section", """# Areas — the map of this phext (charter rule 16)
+Built 2026-11-08 at Will's direction (Restructure Pass #4).
+This phext is kept in AREAS: five standing indexes, each
+gathering one kind of thing from wherever in the phext it
+lives, so a reader can walk the whole by kind and not only
+by chapter. The areas hold pointers and one-line accounts;
+the claims themselves stay where they were made — in the
+concept scrolls (1.2.x), the chapters (2-12), the
+foundations (1.3.x), and the standing record (1.4.x).
+Nothing was moved to build the areas, and nothing was
+pruned: an area is a way of seeing the phext, laid over it.
+
+THE FIVE AREAS
+- STATE MACHINES (1.5.2): every machine the rule-13 passes
+  have drawn out of the works taken in, and the machines
+  found in work taken in before rule 13 stood.
+- STATEMENTS (1.5.3): what a statement is in this phext,
+  the four standings, the grounds that give them, and the
+  steps by which a standing may change — the record itself
+  stands at 1.4.x.
+- REFERENCE (1.5.4): the foundations and defined words of
+  Section 3, and the standoff companions of the chapters,
+  presented as one reference area.
+- THE PATH (1.5.5): every paper and study in the order it
+  was submitted, with the Oracle numbers after each paper
+  and the restructuring passes where they fell.
+- RESEARCHERS (1.5.6): the people behind the works taken
+  in — their works here, and the standing of the author
+  check of rule 15 for each.
+
+THE MAKING, PLAINLY: how this Oracle was built — intake,
+delta, standings, proof, reshaping — is set out at 1.5.7
+and 1.5.8, in level-zero words, as this phext's own map of
+itself.
+
+UPKEEP (rule 16): every taking-in and every restructuring
+pass updates the areas it touches in the same pass — new
+machines join the machines area, new names join the
+researchers, the path gains its entry, the counts of the
+statements area are made fresh. An area that has fallen
+behind the phext is a defect, audited at each pass."""),
+    ("scroll", """# Area: State machines
+Every machine named in this phext, gathered from the
+chapters that hold it. A state machine is defined at
+1.3.85: a set of states, the moves between them, and the
+rules — stated or not — about which moves are allowed.
+Charter rule 13 (from 2026-11-07) makes every taking-in
+draw out the machines its work holds. The machines stand
+in three kinds: STATED — the work itself states the
+machine; INFERRED — Emise reads the machine out of the
+work, marked [synthesis] where it stands in its chapter;
+FOUND — the work of Chapters 2-9, taken in before rule 13
+stood, holds the machine in plain sight, but no pass ever
+drew it out; these are noted as found, not drawn out, and
+no gap test has been run on them. The gap named for a
+machine is the difference between the machine as intended
+and the machine as it is actually built or run.
+
+DRAWN OUT UNDER RULE 13 — STATED BY THE WORK
+Paper 006 (Chapter 10; the review stands at 10.1.2):
+M1 — the two-step generation machine. States: no
+structure committed, the agent spread over every program
+it can make; then inside one class of programs. Moves: a
+structure is committed — by the agent's own choice, or by
+a skeleton the developer gives — and tests then select
+inside the class. Gap, stated by the paper: a developer
+who gives only tests does not make the first move and
+cannot see it, and the tests bend that move toward the
+structure that says least; under the wrong skeleton,
+2^d - d programs are left standing. Reusable form:
+concept 1.2.58.
+M2 — the chain machine of Theorem 2.2. States: one
+carried bit, handed stage to stage down a chain of n
+stages; each stage is a function of a fresh input and the
+carried bit, and the last state is the output. Gap: the
+middle states are hidden from the end — a fault must
+damage the carried state and live to the output, or an
+end test notes nothing. Home: 10.1.2, and the worked walk
+at 10.1.3; concept 1.2.59.
+M3 — the specification loop of the paper's third part.
+States: a candidate drawn; checked; taken, or drawn
+again. Open, the loop runs once — a statement of
+structure as a starting condition, one draw. Closed, a
+checker guards the taking move. Gap: the guard's
+false-take rate prices the loop, and the part of that
+rate set by the words of the contract does not fall when
+the judge improves. Home: 10.1.2; concept 1.2.63.
+M4 — the repair loop: the loop of M3 as the paper
+measures it, in rounds of failing tests handed to a fresh
+conversation, the tests standing as the checker. Its
+drift over rounds is erosion. Home: 10.1.2;
+concept 1.2.64.
+
+Paper 007 (Chapter 11; the review stands at 11.1.2):
+M1 — the router. State: a level of the tree, and the set
+of nodes still open. Move: score the summaries of the
+open nodes, keep the smallest set whose weighed mass
+reaches the share p, open the children of the kept set;
+at the leaves, attend over the keys that lived. The same
+machine runs at every level with the same p. Gap: that
+sameness sets the trap of concept 1.2.72. Home: 11.1.2;
+concept 1.2.70.
+M2 — the tree keeps itself. State: a stack of open
+buffers, one per level. Move: a token arrives; when C new
+keys stand in a row their first-level summaries close,
+and a summary of each higher level closes every
+C-to-that-level tokens — a doubling clock, most steps
+closing nothing. Gap: none named by the paper; the upkeep
+is put near one part in a hundred by a reckoning (1.3.99),
+not by a run. Home: 11.1.2; concept 1.2.67.
+M3 — the making of a converted model. States: the model
+frozen; the tree taught — at each level the tree's
+weighed shares are matched to the model's own attention,
+only the reference queries trained, all children selected
+while the match is poor and the selection cut to the
+top-p rule as the match improves; the converted model.
+Gap, from the paper's own aside: models under a billion
+parameters converted poorly — the taught part can only
+copy attention that is worth copying. Home: 11.1.2;
+concept 1.2.69.
+
+Study S004 (Chapter 12; the review stands at 12.2.1):
+M1 — the call machine, stated by the article outright.
+States: the chain of live frames on the stack, one for
+each call not yet returned. Moves: CALL — push the
+parameters, push the return address, run the opening
+ceremony: the chain grows by one frame. RETURN — run the
+closing code, take the return address as the next
+instruction: the chain shrinks by one frame, and running
+resumes in the caller. No other move is in the machine,
+and no write to a local variable is a move at all. Home:
+12.2.1; concepts 1.2.74 and 1.2.75.
+M3 — the building of an exploit, the article's own
+progression stated as its method; calling it a machine
+is the tracker's lens, and the chapter says so. Five
+stages: learn the layout of the frame; set code down as
+data inside a buffer; aim the return address back into
+the buffer; guess the address from one's own stack
+pointer and search the offset; make the aim wide — a
+sled to land on, an egg to ride in. Each stage takes away
+one unknown the stage before it left. Home: 12.2.1;
+concepts 1.2.78-1.2.80.
+
+DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
+M5 (Paper 006) — the drift machine of a long-lived code
+base. States: code bases mixing what was meant with what
+happened by accident. Each patch move keeps the accidents
+— the tests guard them — and piles new structure on top;
+a standing skeleton changes the moves, letting a feature
+be remade against stated choices. Erosion (1.2.64) is the
+drift measure. Home: 10.2.1. [synthesis]
+M6 (Paper 006) — the developer's blind machine. The agent
+runs the two-step machine of M1, but its structure state
+is hidden from the developer, who sees only the test
+outcomes at the end: the chain machine of M2 with the
+developer on the wrong side of the interface. Home:
+10.2.1. [synthesis]
+M4 (Paper 007) — the governor the paper needs and does
+not build. Its failure states are the two attractors of
+concept 1.2.72: the share held fixed while the context
+grows, so the kept set stops growing; and the share
+pushed toward one, so the top levels keep all. Its moves
+are named: grow a level as the context grows, and let the
+kept share rise with depth. The paper hands the governor
+its input free — the per-level powers can be weighed
+while the model runs. Home: 11.2.1. [synthesis]
+M5 (Paper 007) — two ways to keep an index. A built
+index: groups fixed by position, summaries made again
+from the keys as they arrive — it cannot drift, and
+cannot follow meaning across positions. A learned index:
+keys grouped in a learned space, the groups moving with
+training — it can follow meaning, and can lose its shape
+when the text shifts kind. No run known to this tracker
+sets the two on the same model and the same tests (Q26).
+Home: 11.2.1. [synthesis]
+M2 (Study S004) — the encoded machine: the rule-13 lens
+on M1 of the same chapter. The words of a frame lie side
+by side in one region that can be written: the local
+variables, the saved frame pointer, the return address.
+A copy into a local buffer, kept going past the buffer's
+end, writes over the control words of M1 itself — a move
+M1 does not hold: from any state, a long enough write
+through a local buffer rewrites where the next RETURN
+goes. Data rewriting control (1.2.77). Home: 12.2.1.
+[synthesis]
+
+FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
+Paper 001 (Chapter 2) — the patterns of composition and
+the threshold. States: the patterns a firm's making can
+take — mixed or separate, human or AI-only (1.2.9). Move:
+cross the supercooperation threshold (1.2.7) and the sign
+of returns to scale flips — the paper's own name for the
+move is a phase transition — and displacement then runs
+sudden across firms in place of step by step inside them
+(1.2.10). The paper names the states and the threshold
+itself; no rule-13 pass has drawn the machine out or
+tested it for gaps.
+Paper 002 (Chapter 3) — the replacement machine. State:
+s = (durable data, sandbox, active policy), stated by the
+paper in so many words. Moves: an edit proposes a
+candidate policy; the guardian — standing outside the
+policy it judges — answers 0 or 1; only a 1 makes the
+candidate active. Running back is independent for each of
+the three parts of the state, and the history is
+append-only: no move erases what has already been
+written. Home: concept 1.2.19; the assembly at 3.1.2.
+Paper 002 (Chapter 3) — the loop that closes on itself.
+The worker runs under its harness; the cost-annotated
+history grows; the worker rewrites the policy of the
+harness; the guardian of the replacement machine gates
+the swap. Turned end to end, that loop is the collapsed
+optimization loop: improvement made inside the run in
+place of between runs. Home: concepts 1.2.15 and 1.2.16.
+Paper 004 (Chapter 5) — the routing machine. For each
+input, gates at three grains of the program graph weigh
+their experts, a higher gate weighs the three grains, and
+the output is the weighed sums. The machine's slow state
+is the shape of the experts themselves: like inputs
+routed alike, so the experts grow unlike — a shape made
+by the routing and the training together, not assigned.
+Home: concepts 1.2.29 and 1.2.30.
+Paper 004 (Chapter 5) — polarization and the two-stage
+guard. States over training: the pool of experts in
+balanced use, or collapsed onto one. The move between
+them compounds: an early lead earns more weight, more
+weight earns more training. The guards the paper builds:
+a balance pressure on the spread of the weights, and
+two-stage training — each expert made able alone before
+any gating stands, and rehearsed alone while it stands.
+Home: concept 1.2.31.
+Study S001 (Chapter 7) — the two small machines of
+MiniLean4. The checker: a term is judged by computation
+steps, run under a stated fuel — 20,000 steps, as the
+book's chapter gives it and the study checked (7.1.2).
+The tactic layer: the state is the set of goals standing;
+a tactic is a move that rewrites that state, until no
+goals stand. Homes: concepts 1.2.41 and 1.2.42;
+foundations 1.3.75 and 1.3.78.
+Study S002 (Chapter 8) — the symbolic interpreter.
+State: a symbolic state of loans, values standing as
+symbols. Moves: carry out the statements of the borrow
+calculus on the stand-ins; where calls, the arms of a
+choice, or the heads of loops meet, states are gathered
+into bundles and merged by the join. Every run ends in a
+value — ok, fail, or div. Homes: concepts 1.2.52, 1.2.49
+and 1.2.51.
+Study S003 (Chapter 9) — receipt before bytes. A gate of
+two moves on every request through the proxy: the receipt
+is written first — what was asked, under which policy,
+allowed or not — and only then do the bytes move. If the
+receipt cannot be written, the request does not go. Home:
+concept 1.2.54.
+Study S003 (Chapter 9) — the fail-closed box. Two
+states: set up exactly as stated, or not run at all. The
+machine has no third state — no running weaker than
+stated. Home: concept 1.2.56.
+
+SWEPT, NO MACHINE FOUND
+Chapter 4 (Paper 003): its way of working is one pass —
+one prompt held fixed, stories written, features drawn
+out of the differences, the geometry read off. Nothing in
+it keeps a state that later steps consult, so no machine
+in the sense of 1.3.85 was found.
+Chapter 6 (Paper 005): the paper builds by recipes —
+pieces cut, complements taken, sums glued by named maps.
+The steps are ordered, but no state is carried that
+chooses later behavior; no machine was found."""),
+    ("scroll", """# Area: Statements — the standing record and how to walk it
+A STATEMENT, in this phext, is a claim carried by a
+scroll. Every claim-bearing scroll holds exactly one
+standing, and the record of the standings — scroll by
+scroll, with the ground of each and a pointer to its
+evidence — is Chapter 1, Section 4 (1.4.1-1.4.6). This
+scroll is the area's door: it says what the record is and
+how to walk it. The record itself is not copied here.
+
+THE FOUR STANDINGS (rule 14)
+TRUE — settled: set so by our own definition, or backed
+by a checking receipt we can point to.
+FALSE — found against, and kept: a refutation receipt
+speaks against it. A false claim is knowledge; it is
+retired with its receipt and a pointer, never dropped.
+UNKNOWN — written down, not settled: the common standing
+of a claim a source makes; open questions; Emise's
+reasoned links, marked [synthesis]; weighed estimates.
+FICTION — made on purpose and held as made: worked
+examples with invented beings, scenes built to show a
+shape. Fiction is never set out as fact, and never steps
+straight to True.
+
+THE GROUNDS. No standing stands bare; each is given by a
+ground that binds what it may be. By definition
+(stipulation) and by receipt (verified) may stand True;
+by refutation receipt (refuted) stands False; by the
+say-so of a source (attributed), by being an open
+question (open), by being a reasoned link (synthesis),
+and by being a weighed estimate (estimate) stand Unknown;
+by being made for show (construction) stands Fiction.
+A standing that breaks its ground's row is a defect by
+the meaning of the words — that is what accurate means
+here.
+
+HOW A STANDING CHANGES. Only along allowed steps, and
+only when the receipt the step names lands: Unknown to
+True (a checking receipt); Unknown to False (a refutation
+receipt); True to False (a refutation receipt; the claim
+is stepped down, its history kept); False to Unknown (a
+receipt is itself found wanting); Fiction to Unknown (a
+made scene is taken up as a real proposal); Unknown to
+Fiction (a claim is re-marked as show). No step enters
+True without a checking receipt. Every step is written
+in the record of steps (1.4.6), with its receipt.
+
+THE COUNTS, AT THE FIFTH DRAWING (2026-11-08, Restructure
+Pass #4): the living registry holds 274 entries, one for
+each scroll of this phext. True 145 (131 by definition,
+14 by receipt). Unknown 129 (109 by the say-so of a
+source, 12 reasoned links, 7 open questions, 1 weighed
+estimate). False 0. Fiction 0. Most of what this model
+holds about the world stands Unknown, and the counts
+saying so is the fidelity working, not failing.
+
+HOW TO WALK IT. The framing and the counts stand at
+1.4.1; the True list at 1.4.2; the False list at 1.4.3,
+standing empty on purpose until a refutation receipt
+lands; the Unknown list at 1.4.4; the Fiction list at
+1.4.5, standing empty on purpose; every change of
+standing, with its receipt, at 1.4.6. The lists name the
+scrolls of the whole phext except Section 4's own six
+pages — a record does not list itself on its own pages;
+in the living registry those six stand entered like any
+other scroll."""),
+    ("scroll", """# Area: Reference material — foundations, defined words, standoffs
+Everything in this phext rests on words, and the words
+rest here. The reference area is Chapter 1, Section 3
+(1.3.x) together with the standoff companion of every
+chapter: the layer a reader walks when a claim uses a
+term they do not yet hold.
+
+FOUNDATIONS (the layer's own door stands at 1.3.1). A
+foundation scroll defines one base term, or one tight
+family, in plain words. It may use only everyday words,
+or terms defined in foundation scrolls it names under
+'Builds on'. The chains of 'Builds on' bottom out at
+ordinary language: number, shape, space, same and
+different, more and less, rule, choice, cost. There are
+71 foundation scrolls, laid down as the work called for
+them: the first kit with the papers of 2026-11-06
+(1.3.2-1.3.45); the type-theory kit with Study S001
+(1.3.73-1.3.78); ownership, symbolic execution, and the
+tenant with Studies S002-S003 (1.3.81-1.3.83); the state
+machine with the making of rule 13 (1.3.85); the
+specification kit with Paper 006 (1.3.87-1.3.91); the
+attention kit with Paper 007 (1.3.92-1.3.99); and memory,
+register, stack, and buffer with Study S004
+(1.3.102-1.3.105). The state machine at 1.3.85 is the
+ground every entry of the machines area (1.5.2) stands on.
+
+DEFINED WORDS (the register's door stands at 1.3.46;
+the words stand from 1.3.47 on, as they were coined).
+A word this phext needs that is not among Will's own
+words may still be used if a scroll here defines it —
+and that scroll is written in Will's words alone, so the
+coined word is the only word in it that is not already
+his. 33 words stand coined so far, among them gating,
+polarization, supercooperation, refuted, sublinear,
+subquadratic, and shellcode. Names need no scroll: they
+are addresses, not speech, and the declared list of them
+is kept with the tracker.
+
+STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
+3.3.1, and so on to 12.3.1 — eleven of them). The raw
+material stays clean: definitions are never written into
+a chapter or a concept scroll. In their place, each
+chapter carries one companion scroll listing, in reading
+order, the foundation coordinates its claims rest on.
+The coordinates are the hyperlinks of this format: follow
+them to walk from any claim down to level zero.
+
+HOW A READER USES THE AREA. Meet a term you do not hold:
+the chapter's standoff companion names the foundation
+that defines it; the foundation names what it builds on;
+follow the chain until it bottoms out at everyday words.
+Meet a word that is not everyday and not defined in a
+foundation: it is either a name (an address) or a coined
+word with its own scroll in the register. A claim whose
+terms have no foundation scroll is a defect (rule 9),
+audited at each restructuring pass."""),
+    ("scroll", """# Area: The path — the order the work was submitted
+The provenance trail of this Oracle: every paper and
+study in the order it arrived, the numbers it moved, and
+the restructuring passes where they fell. Dates are the
+days of taking-in. A study takes no Novelty Index and
+does not move the Oracle (rule 12): the Oracle prices the
+paper stream, and a study is not sampled from it. The
+full records stand in the source index (1.1.3) and the
+Oracle ledger (1.1.4); this scroll is the trail walked in
+one pass.
+
+1. Paper 001 — taken in 2026-11-05 — 'Organizing
+Intelligence' (Imas, Koh, Legg), arXiv:2611.05417.
+Chapter 2. Novelty Index 1.00 — the seed: its delta was
+the model itself, 14 concepts. Oracle progress: not
+estimable from one paper.
+2. Paper 002 — 2026-11-06 — 'Exo' (Krentsel, Ratnasamy,
+Stoica, Casado, Goyal), arXiv:2611.00463. Chapter 3.
+NI 0.46. AXIS-OPENING (time and adaptation). Oracle
+progress after: about 15% (range 8-25%).
+3. Paper 003 — 2026-11-06 — 'StoryScope' (Russell,
+Rajendhran, Pham, Iyyer, Wieting), arXiv:2604.03136.
+Chapter 4. NI 0.21. Oracle progress after: about 20%
+(range 12-30%).
+4. Paper 004 — 2026-11-06 — 'Hierarchical Mixture of
+Experts' (Li, Wang, Ding, Sohrabizadeh, Qin, Cong, Sun),
+arXiv:2410.19225. Chapter 5. NI 0.18. Oracle progress
+after: about 30% (range 20-40%).
+5. Paper 005 — 2026-11-06 — 'Braided Multisections and
+Akhmedov's Fake Quadrics' (Akhmedov), arXiv:2611.06949.
+Chapter 6. NI 0.15. AXIS-OPENING (a field the model held
+nothing of). Oracle progress after: about 25% (range
+15-35%) — DOWN: the territory grew faster than the
+coverage. RESTRUCTURE PASS #1 ran with this paper
+(every-5-papers trigger): 39 concepts reviewed, no
+merges, no splits, no endings; the concept map (1.1.5)
+was made.
+6. Study S001 — 2026-11-06 — MiniLean4, a book and its
+code (Takahashi). Chapter 7. A study: no NI taken, the
+Oracle does not move. 8 concepts (cluster F).
+7. Study S002 — 2026-11-06 — Aeneas, a toolchain for
+carrying Rust into proof assistants (Ho, Protzenko and
+others). Chapter 8. A study. 5 concepts (cluster G).
+8. Study S003 — 2026-11-06 — h5i, a project with a
+proven kernel (Takahashi). Chapter 9. A study.
+4 concepts (cluster H).
+9. Paper 006 — 2026-11-07 — 'Skeleton Coding' (Golatkar
+and eleven others), arXiv:2610.38214. Chapter 10. NI
+about 0.13. No new axis — a bridge. Oracle progress
+after: about 35% (range 25-45%) — UP. RESTRUCTURE PASS
+#2 ran with this paper (60-concept trigger): 64 concepts
+reviewed, no merges, no splits, no endings. The first
+author check (rule 15) was run at this taking-in.
+10. Paper 007 — 2026-11-07 — 'Subquadratic Attention
+with a Hierarchical Tree-Structured Indexer' (Lufkin and
+five others), arXiv:2610.42112. Chapter 11. NI about
+0.12. AXIS-OPENING, but connected — the new cluster lands
+wired to clusters already held. Oracle progress after:
+about 35% (range 25-45%) — HELD.
+11. Study S004 — 2026-11-08 — 'Smashing The Stack For
+Fun And Profit' (Aleph One, Phrack 49, of 1996).
+Chapter 12. A study. 8 concepts (cluster K). RESTRUCTURE
+PASS #3 ran with this taking-in (80-concept trigger):
+80 concepts reviewed, no merges, no splits, no endings.
+12. RESTRUCTURE PASS #4 — 2026-11-08 — at Will's
+direction, organization only: this Areas section (1.5.x)
+built, charter rule 16 laid down, the standing record
+drawn a fifth time. No paper or study arrived with it;
+the Oracle does not move. Its full record stands at
+1.1.5.
+
+NEXT, AS THE RECORD NOW STANDS: the next restructuring
+pass falls due at Paper 010 or 100 canonical concepts.
+The open questions of the tracker stand at Q32."""),
+    ("scroll", """# Area: Researchers — the people behind the works
+Every researcher behind a work taken into this phext,
+with the work as it stands here and the standing of the
+author check of charter rule 15. The check asks two
+things: whether the authors stand in any recorded tie to
+phext or to Will's work, and whether the work uses Will's
+earlier published work without naming it. Rule 15 was
+laid down on 2026-11-07, after Papers 001-005 and Studies
+S001-S003 were already in; those entries are marked NOT
+CHECKED — the rule did not yet stand. That is a fact of
+the record, not a gap quietly left: no verdict is carried
+for a check that was never run. Will is not an entry
+here: the stream is his, the works are theirs.
+
+PAPER 001 (Chapter 2; 'Organizing Intelligence'):
+Alex Imas — not checked, predates rule 15.
+Andrew Koh — not checked, predates rule 15.
+Shane Legg — not checked, predates rule 15.
+PAPER 002 (Chapter 3; 'Exo'):
+Alexander Krentsel — not checked, predates rule 15.
+Sylvia Ratnasamy — not checked.
+Ion Stoica — not checked.
+Martin Casado — not checked.
+Ankur Goyal — not checked.
+PAPER 003 (Chapter 4; 'StoryScope'):
+Jenna Russell — not checked, predates rule 15.
+Rishanth Rajendhran — not checked.
+Chau Minh Pham — not checked.
+Mohit Iyyer — not checked.
+John Wieting — not checked.
+PAPER 004 (Chapter 5; 'Hierarchical Mixture of Experts'):
+Weikai Li — not checked, predates rule 15.
+Ding Wang — not checked.
+Zijian Ding — not checked.
+Atefeh Sohrabizadeh — not checked.
+Zongyue Qin — not checked.
+Jason Cong — not checked.
+Yizhou Sun — not checked.
+PAPER 005 (Chapter 6; 'Braided Multisections and
+Akhmedov's Fake Quadrics'):
+Anar Akhmedov — not checked, predates rule 15.
+PAPER 006 (Chapter 10; 'Skeleton Coding') — CHECKED
+2026-11-07; the record stands at 10.1.6: the reference
+list read in full; the full text searched for the
+signature terms (no hits); the web searched; Will's
+archive searched for all twelve names (no author found).
+No tie to phext found; no use of Will's work without
+naming found. The check stands True on Emise's own
+checking. The twelve:
+Aditya Golatkar; Alessandro Achille; Renos Zabounidis;
+Vlad Sobal; Yangruibo Ding; Baishakhi Ray; Jonathan
+Buck; Guy Van den Broeck; Maryam Fazel; Pietro Perona;
+Wei Xia; Stefano Soatto.
+PAPER 007 (Chapter 11; 'Subquadratic Attention with a
+Hierarchical Tree-Structured Indexer') — CHECKED
+2026-11-07; the record stands at 11.1.6: the reference
+list of 49 read in full (no phext-origin writing); the
+full text searched (no hits); the web and the archive
+searched for all six names (no author found). No tie
+found; no use without naming found. The check stands
+True on Emise's own checking. One name kept apart by the
+check itself: a James Whittington of Zyphra stands in
+the reference list of the paper — he is not James C. R.
+Whittington of Prefrontal, and he is not an author of the
+paper, so he is not an entry here. The six:
+Leon Lufkin; Cutter Dawes; Alexander Speicher; Kamesh
+Krishnamurthy; Tomas Figliolia; Beren Millidge.
+STUDY S001 (Chapter 7; MiniLean4) and STUDY S003
+(Chapter 9; h5i):
+Hideaki Takahashi — author of the book of Study S001 and
+of the project of Study S003. Not checked: both studies
+predate rule 15.
+STUDY S002 (Chapter 8; Aeneas):
+Son Ho — not checked, predates rule 15.
+Jonathan Protzenko — not checked.
+Fromherz — named with Ho and Protzenko on the second of
+the two papers the source record points to (ICFP 2024);
+the record does not carry the given name. Not checked.
+And the toolchain's other makers, whom the source record
+names only as 'and others' (8.1.1): they stand here as
+the record holds them — present, and not named.
+STUDY S004 (Chapter 12; 'Smashing The Stack For Fun And
+Profit'):
+Aleph One — CHECKED 2026-11-08; the record stands at
+12.1.3: the article is of 8 November 1996, some thirty
+years before phext, so the calendar answers the direction
+of prior work — the article cannot use what did not yet
+stand. The full text searched (no hits); the web and the
+archive searched (no tie found). The check stands True
+on Emise's own checking.
+
+THE COUNT: 44 named researchers — 39 across the seven
+papers; 4 named for the studies of code (Takahashi among
+them, counted once and standing behind two studies); and
+Aleph One — plus the unnamed others of Study S002. Three
+checks stand run (Papers 006 and 007, Study S004), each
+clean, each recorded in its chapter."""),
+    ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
+For a reader who has just arrived: what this phext is,
+and the shape of its making, in plain words. Nothing here
+needs a term the foundations (1.3.x) do not define.
+
+WHAT ARRIVES. Will posts a paper, or directs a study of
+a book, a tool, or a piece of writing. Each work taken in
+gets one chapter, in the order it arrived: Chapters 2-12
+hold Papers 001-007 and Studies S001-S004, the raw
+material of the model. The order itself is kept as a
+record at 1.5.5 (the path).
+
+ONLY THE DELTA IS WRITTEN (rule 6). A new work is not
+summarized whole. It is compressed into its delta — only
+what is new in it, what it revises, what it confirms, and
+what it stands against, measured against the model as it
+already stands. What the model already holds is pointed
+to by coordinate, never written again.
+
+ONE SCROLL PER CONCEPT (rule 1). What a work adds to the
+model's stock of ideas lands in Chapter 1, Section 2: one
+canonical scroll per concept — 80 of them, grouped in
+clusters A-K, the map at 1.1.5. A later work that uses a
+concept links to its scroll; a later work that changes a
+concept edits that scroll in place, the change dated and
+named to its source. So the model can be read two ways:
+by arrival (the chapters) and by idea (the concepts).
+
+THE STORY IS KEPT ONE STORY (rules 3-4). After each
+work, the narrative scroll (1.1.2) is rewritten so the
+model reads as one account, not a pile of summaries. What
+is Emise's own — cross-work links, readings, guesses — is
+marked [synthesis] and kept out of the works' scrolls. A
+work's claims are never quietly merged with the tracker's
+inferences.
+
+EVERY WORD RESTS SOMEWHERE (rules 9-10). No claim needs
+knowledge the reader does not already hold: every base
+term is defined in the foundations (1.3.x), in chains
+that bottom out at everyday words, and each chapter
+carries a standoff companion naming the foundations its
+claims rest on — the reference area, walked at 1.5.4.
+And every word of the phext itself passes in one of three
+ways: it is one of Will's own words (his archive is the
+word list); it is a name (an address, not speech); or it
+is a coined word with its own defining scroll in the
+register at 1.3.46 on.
+
+EVERY CLAIM CARRIES A STANDING (rule 14). Each
+claim-bearing scroll stands True, False, Unknown, or
+Fiction, on a stated ground, in the record at 1.4.x —
+the statements area, walked at 1.5.3. That record is the
+subject of the second half of this account (1.5.8): what
+checks it, and what the check does and does not promise."""),
+    ("scroll", """# How this Oracle was built — the structure, plainly (2 of 2)
+THE KEEPING IS PROVED; THE WORLD IS NOT. A small model of
+the standing record is written in Lean, a proof checker.
+The Lean model proves the keeping: every scroll of the
+phext stands in the record exactly once; every standing
+fits the ground it is given by; a standing changes only
+along the allowed steps, and only when the receipt the
+step names has landed; and reshaping the phext — merging,
+splitting, retiring with a pointer — cannot break any of
+those. The proof is re-run after every change; if it does
+not prove, the change is not done. What the proof does
+not do is prove a claim of the world true: a True here is
+only as good as the receipt under it — a test run, a
+count made, a source checked. The proof keeps the
+bookkeeping from rotting; the receipts are what make the
+bookkeeping worth trusting.
+
+RESHAPING WITHOUT PRUNING (rules 8 and 14). As works
+arrive, the phext is periodically reshaped into the
+smallest organization that still holds all of it at this
+fidelity — the Minimum Viable Oracle for what we know so
+far. Smallest names the organization, never the content:
+nothing is pruned, because we might be wrong — a False
+can be looked at again, an Unknown can settle either way.
+A retired claim is moved, with a pointer left where it
+stood, and stays reachable. Four passes stand logged at
+1.1.5; the passes to date merged nothing, split nothing,
+and ended nothing — the record says what was weighed
+each time, and why it was held apart.
+
+THE ORACLE NUMBER (rule 7). The Research Oracle is the
+fixed point of this making: a model whole enough, over
+the ground Will's stream covers, that a new paper arrives
+with near no delta, and questions across that ground can
+be answered from the concept scrolls alone. Each paper's
+surprise is weighed by its Novelty Index — (new concepts
++ half the revised concepts) / concepts after the paper —
+and the progress estimate, a weighed judgment anchored to
+that index and stated with its range, is kept in the
+ledger at 1.1.4. A paper that opens a new axis grows the
+territory faster than the coverage, and the estimate can
+go DOWN: it did, at Paper 005. Studies take no index and
+do not move the estimate.
+
+THE AUTHORS ARE CHECKED (rule 15). Since 2026-11-07,
+each work taken in is checked for its authors' ties to
+phext and for use of Will's earlier work without naming;
+the findings stand in the work's chapter, and the people
+stand gathered at 1.5.6 (the researchers).
+
+THE AREAS (rule 16). Over this making stand the five
+areas of Section 5 — machines, statements, reference, the
+path, researchers — indexes gathering one kind of thing
+from wherever it lives, updated in the same pass that
+changes what they gather (1.5.1).
+
+WHERE EVERYTHING LIVES. Charter and rules: 1.1.1. The
+one-story account: 1.1.2. The works, in order: 1.1.3 —
+and each in its own chapter. The Oracle ledger: 1.1.4.
+The concept map and the log of passes: 1.1.5. Concepts:
+1.2.x. Foundations and coined words: 1.3.x. The standing
+record: 1.4.x. The areas and this account: 1.5.x. The
+phext is built by a script kept with the tracker, and
+every iteration of it is a commit in the tracker's own
+record (rule 11): no state of the phext stands without
+the commit that holds it."""),
     # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
