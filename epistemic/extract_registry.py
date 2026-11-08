@@ -154,7 +154,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/9.1.2": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
     "1.1.1/1.1.1/10.1.1": "Paper 006 delta: Skeleton Coding -- program structure as a specification for agents",
     "1.1.1/1.1.1/10.1.3": "Paper 006's own worked examples (the parity pair of Theorem 2.1, the view over a shared buffer, the hidden chain of Theorem 2.2), as reported by the paper",
-    "1.1.1/1.1.1/10.1.6": "Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/10.1.6": "Paper 006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 

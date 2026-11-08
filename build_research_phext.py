@@ -2960,14 +2960,14 @@ links, 6 open questions, 1 weighed estimate). False 0. Fiction 0.
 The one new receipt is the first author check (10.1.6), standing
 True on Emise's own checking, run at the paper's intake under
 charter rule 15. The living registry holds 221 entries — the 215
-listed here and this section's own six pages. Nothing the model
+listed here and the own six pages of this section. Nothing the model
 carries has yet been found against, and it still holds no worked
 example of its own making.
 
 How this section covers itself. The lists that follow show the
 registry as drawn the second time, from the phext as it stood after
 Paper 006 (sha256 14243719...): every scroll the phext holds but
-this section's own six pages. A record does not list itself on its
+the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
 day to name a ground this section uses; this drawing carries it
@@ -3091,7 +3091,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/9.1.1 — Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06 [verified]
 - 1.1.1/1.1.1/9.1.2 — Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace [verified]
 - 1.1.1/1.1.1/9.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
-- 1.1.1/1.1.1/10.1.6 — Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/10.1.6 — Paper 006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/10.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]"""),
     ("scroll", """# Registry: False
 
@@ -3245,7 +3245,7 @@ receipt), Unknown 105, False 0, Fiction 0. 22 entries are first
 entries, for the scrolls Paper 006 added: its chapter
 (10.1.1-10.3.1), the concepts 1.2.57-1.2.64, and the foundations
 1.3.87-1.3.91. No standing changed: the one revision Paper 006
-applied (to 1.2.14) widened a claim that stands Unknown on the
+applied (to 1.2.14) added a third reason to a claim that stands Unknown on the
 say-so of its sources, and it stands so still. Restructure Pass
 #2 ran with the same taking-in (rule 8, 60-concept trigger): no
 scroll was merged, split, or retired, so no entry moved between
