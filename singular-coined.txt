@@ -40,3 +40,5 @@ impredicative
 tenant
 tenants
 refuted
+sublinear
+subquadratic
