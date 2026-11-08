@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "14243719cad66b6efe79edf1c1c71e54eed08b2ffe46842771e1024e7e994504",
+ "phext_sha256": "824917aeef7789827d6283ee3ad221a2c9f232aae266bc2cf3604a5bdac39ac3",
  "extracted": "2026-11-07",
  "entries": [
   {
@@ -1742,7 +1742,7 @@
   {
    "id": 218,
    "coordinate": "1.1.1/1.1.1/10.1.6",
-   "claim": "Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake",
+   "claim": "Paper 006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
    "status": "True",
    "basis": "verified",
    "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)"
