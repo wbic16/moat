@@ -3458,6 +3458,13 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/11.1.6 — Paper 007 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/11.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
+    ("scroll", """# Registry: False
+
+Found against, and kept. No entry stands here at the first writing
+(2026-11-07): nothing this phext carries has yet been met by a refutation
+receipt. This scroll stands empty on purpose — the place is built before
+it is needed, so that the first refuted claim has somewhere honest to go.
+"""),
     ("scroll", """# Registry: Unknown
 
 Written down, not settled. Basis: the say-so of a source (attributed),
@@ -3585,6 +3592,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/11.2.1 — Paper 007 — [synthesis] the index under everything, and two ways to keep one [synthesis]
 - 1.1.1/1.1.1/11.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 """),
+    ("scroll", """# Registry: Fiction
+
+Made on purpose, held as made. No entry stands here at the first writing
+(2026-11-07): the one worked example in the phext is Paper 001's own, and
+it stands in Unknown on the say-so of the paper, not here. This scroll
+stands empty on purpose, so that the first scene of our own making is
+marked as made from the day it lands.
+"""),
     ("scroll", """# Registry: transitions and receipts
 
 A standing changes only along an allowed step, and only with the receipt
@@ -3628,7 +3643,7 @@ receipt), Unknown 120, False 0, Fiction 0. 27 entries are first
 entries, for the scrolls Paper 007 added: its chapter
 (11.1.1-11.3.1), the concepts 1.2.65-1.2.72, the foundations
 1.3.92-1.3.99 and the coined words 1.3.100-1.3.101. No standing
-changed: the one revision Paper 007 applied (to 1.2.29) widens a
+changed: the one revision Paper 007 applied (to 1.2.29) extends a
 claim that stands Unknown on the say-so of its source, and it
 stands so still. No restructure pass ran: the counter stands at
 72 of 80 concepts, and the next pass stands due at Paper 010 or
