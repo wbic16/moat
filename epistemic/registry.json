@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "4eb59d8f83c81b856a4f1b74d5ab19c22abfa8ad21a9a93126960b4844b1066a",
+ "phext_sha256": "452cb75dfa71f61b27f2f34a0cf71aa78e76a5e62ece42d6c05eb8252a5d903d",
  "extracted": "2026-11-07",
  "entries": [
   {
@@ -14,7 +14,7 @@
   {
    "id": 2,
    "coordinate": "1.1.1/1.1.1/1.1.2",
-   "claim": "World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003",
+   "claim": "World-model narrative v8: Emise's one-story synthesis of Papers 001-006 and Studies S001-S003",
    "status": "Unknown",
    "basis": "synthesis",
    "evidence": "the narrative scroll itself (1.1.1/1.1.1/1.1.2), labelled synthesis by charter rule 4"
@@ -22,7 +22,7 @@
   {
    "id": 3,
    "coordinate": "1.1.1/1.1.1/1.1.3",
-   "claim": "Source index: the record of Papers 001-005 and Studies S001-S003, checked at ingestion",
+   "claim": "Source index: the record of Papers 001-006 and Studies S001-S003, checked at ingestion",
    "status": "True",
    "basis": "verified",
    "evidence": "checked against the arXiv records at ingestion, 2026-11-05/06"
@@ -30,7 +30,7 @@
   {
    "id": 4,
    "coordinate": "1.1.1/1.1.1/1.1.4",
-   "claim": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005)",
+   "claim": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 006)",
    "status": "Unknown",
    "basis": "estimate",
    "evidence": "the ledger itself (1.1.1/1.1.1/1.1.4); Novelty Index computed per ingestion"
@@ -38,7 +38,7 @@
   {
    "id": 5,
    "coordinate": "1.1.1/1.1.1/1.1.5",
-   "claim": "Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log",
+   "claim": "Concept map: the 64 canonical concepts grouped in clusters A-I, with the restructuring log",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -493,6 +493,70 @@
   },
   {
    "id": 62,
+   "coordinate": "1.1.1/1.1.1/1.2.57",
+   "claim": "Concept: Skeleton — program structure given as a specification",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 63,
+   "coordinate": "1.1.1/1.1.1/1.2.58",
+   "claim": "Concept: How many tests are needed is a property of the structure, not the task",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 64,
+   "coordinate": "1.1.1/1.1.1/1.2.59",
+   "claim": "Concept: Interfaces make the middle of a program visible to tests",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 65,
+   "coordinate": "1.1.1/1.1.1/1.2.60",
+   "claim": "Concept: Some requirements no output test can see",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 66,
+   "coordinate": "1.1.1/1.1.1/1.2.61",
+   "claim": "Concept: The cost of pinning a program down splits three ways",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 67,
+   "coordinate": "1.1.1/1.1.1/1.2.62",
+   "claim": "Concept: Prompting is not conditioning",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 68,
+   "coordinate": "1.1.1/1.1.1/1.2.63",
+   "claim": "Concept: Checking part by part turns a product into a sum",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 69,
+   "coordinate": "1.1.1/1.1.1/1.2.64",
+   "claim": "Concept: Code erosion — complexity mass piling into the hardest functions",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 70,
    "coordinate": "1.1.1/1.1.1/1.3.1",
    "claim": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
    "status": "True",
@@ -500,7 +564,7 @@
    "evidence": "—"
   },
   {
-   "id": 63,
+   "id": 71,
    "coordinate": "1.1.1/1.1.1/1.3.2",
    "claim": "Foundation: function, variable, input, output",
    "status": "True",
@@ -508,7 +572,7 @@
    "evidence": "—"
   },
   {
-   "id": 64,
+   "id": 72,
    "coordinate": "1.1.1/1.1.1/1.3.3",
    "claim": "Foundation: set and element",
    "status": "True",
@@ -516,7 +580,7 @@
    "evidence": "—"
   },
   {
-   "id": 65,
+   "id": 73,
    "coordinate": "1.1.1/1.1.1/1.3.4",
    "claim": "Foundation: 'the same' — equal, isomorphic, homeomorphic, diffeomorphic",
    "status": "True",
@@ -524,7 +588,7 @@
    "evidence": "—"
   },
   {
-   "id": 66,
+   "id": 74,
    "coordinate": "1.1.1/1.1.1/1.3.5",
    "claim": "Foundation: invariant",
    "status": "True",
@@ -532,7 +596,7 @@
    "evidence": "—"
   },
   {
-   "id": 67,
+   "id": 75,
    "coordinate": "1.1.1/1.1.1/1.3.6",
    "claim": "Foundation: integers, fractions, finite, infinite",
    "status": "True",
@@ -540,7 +604,7 @@
    "evidence": "—"
   },
   {
-   "id": 68,
+   "id": 76,
    "coordinate": "1.1.1/1.1.1/1.3.7",
    "claim": "Foundation: vector and distance",
    "status": "True",
@@ -548,7 +612,7 @@
    "evidence": "—"
   },
   {
-   "id": 69,
+   "id": 77,
    "coordinate": "1.1.1/1.1.1/1.3.8",
    "claim": "Foundation: average, spread, percentile, distribution",
    "status": "True",
@@ -556,7 +620,7 @@
    "evidence": "—"
   },
   {
-   "id": 70,
+   "id": 78,
    "coordinate": "1.1.1/1.1.1/1.3.9",
    "claim": "Foundation: dimension and manifold",
    "status": "True",
@@ -564,7 +628,7 @@
    "evidence": "—"
   },
   {
-   "id": 71,
+   "id": 79,
    "coordinate": "1.1.1/1.1.1/1.3.10",
    "claim": "Foundation: sphere, surface, genus, torus",
    "status": "True",
@@ -572,7 +636,7 @@
    "evidence": "—"
   },
   {
-   "id": 72,
+   "id": 80,
    "coordinate": "1.1.1/1.1.1/1.3.11",
    "claim": "Foundation: group",
    "status": "True",
@@ -580,7 +644,7 @@
    "evidence": "—"
   },
   {
-   "id": 73,
+   "id": 81,
    "coordinate": "1.1.1/1.1.1/1.3.12",
    "claim": "Foundation: loops, fundamental group, universal cover, contractible",
    "status": "True",
@@ -588,7 +652,7 @@
    "evidence": "—"
   },
   {
-   "id": 74,
+   "id": 82,
    "coordinate": "1.1.1/1.1.1/1.3.13",
    "claim": "Foundation: homology — holes, counted by algebra; torsion",
    "status": "True",
@@ -596,7 +660,7 @@
    "evidence": "—"
   },
   {
-   "id": 75,
+   "id": 83,
    "coordinate": "1.1.1/1.1.1/1.3.14",
    "claim": "Foundation: cohomology and ring",
    "status": "True",
@@ -604,7 +668,7 @@
    "evidence": "—"
   },
   {
-   "id": 76,
+   "id": 84,
    "coordinate": "1.1.1/1.1.1/1.3.15",
    "claim": "Foundation: Euler characteristic and signature (two summary numbers)",
    "status": "True",
@@ -612,7 +676,7 @@
    "evidence": "—"
   },
   {
-   "id": 77,
+   "id": 85,
    "coordinate": "1.1.1/1.1.1/1.3.16",
    "claim": "Foundation: maps between spaces — continuous, embedding, diffeomorphism, orientation",
    "status": "True",
@@ -620,7 +684,7 @@
    "evidence": "—"
   },
   {
-   "id": 78,
+   "id": 86,
    "coordinate": "1.1.1/1.1.1/1.3.17",
    "claim": "Foundation: neighborhood, tubular neighborhood, normal direction",
    "status": "True",
@@ -628,7 +692,7 @@
    "evidence": "—"
   },
   {
-   "id": 79,
+   "id": 87,
    "coordinate": "1.1.1/1.1.1/1.3.18",
    "claim": "Foundation: bundle, fiber, section",
    "status": "True",
@@ -636,7 +700,7 @@
    "evidence": "—"
   },
   {
-   "id": 80,
+   "id": 88,
    "coordinate": "1.1.1/1.1.1/1.3.19",
    "claim": "Foundation: covering space and sheets",
    "status": "True",
@@ -644,7 +708,7 @@
    "evidence": "—"
   },
   {
-   "id": 81,
+   "id": 89,
    "coordinate": "1.1.1/1.1.1/1.3.20",
    "claim": "Foundation: handle and handlebody decomposition",
    "status": "True",
@@ -652,7 +716,7 @@
    "evidence": "—"
   },
   {
-   "id": 82,
+   "id": 90,
    "coordinate": "1.1.1/1.1.1/1.3.21",
    "claim": "Foundation: chain complex — the arithmetic under homology",
    "status": "True",
@@ -660,7 +724,7 @@
    "evidence": "—"
   },
   {
-   "id": 83,
+   "id": 91,
    "coordinate": "1.1.1/1.1.1/1.3.22",
    "claim": "Foundation: symplectic — geometry with an area rule; the symplectic sum",
    "status": "True",
@@ -668,7 +732,7 @@
    "evidence": "—"
   },
   {
-   "id": 84,
+   "id": 92,
    "coordinate": "1.1.1/1.1.1/1.3.23",
    "claim": "Foundation: boundary of a manifold; gluing along a boundary",
    "status": "True",
@@ -676,7 +740,7 @@
    "evidence": "—"
   },
   {
-   "id": 85,
+   "id": 93,
    "coordinate": "1.1.1/1.1.1/1.3.24",
    "claim": "Foundation: aspherical; exceptional spheres and being minimal",
    "status": "True",
@@ -684,7 +748,7 @@
    "evidence": "—"
   },
   {
-   "id": 86,
+   "id": 94,
    "coordinate": "1.1.1/1.1.1/1.3.25",
    "claim": "Foundation: gluing groups — amalgamated product and trees of spaces",
    "status": "True",
@@ -692,7 +756,7 @@
    "evidence": "—"
   },
   {
-   "id": 87,
+   "id": 95,
    "coordinate": "1.1.1/1.1.1/1.3.26",
    "claim": "Foundation: two computing tools — Mayer-Vietoris and Poincare duality",
    "status": "True",
@@ -700,7 +764,7 @@
    "evidence": "—"
   },
   {
-   "id": 88,
+   "id": 96,
    "coordinate": "1.1.1/1.1.1/1.3.27",
    "claim": "Foundation: contact manifold and Stein filling (brief)",
    "status": "True",
@@ -708,7 +772,7 @@
    "evidence": "—"
   },
   {
-   "id": 89,
+   "id": 97,
    "coordinate": "1.1.1/1.1.1/1.3.28",
    "claim": "Foundation: firm, worker, wage, outside option",
    "status": "True",
@@ -716,7 +780,7 @@
    "evidence": "—"
   },
   {
-   "id": 90,
+   "id": 98,
    "coordinate": "1.1.1/1.1.1/1.3.29",
    "claim": "Foundation: equilibrium",
    "status": "True",
@@ -724,7 +788,7 @@
    "evidence": "—"
   },
   {
-   "id": 91,
+   "id": 99,
    "coordinate": "1.1.1/1.1.1/1.3.30",
    "claim": "Foundation: mixing and the convex hull",
    "status": "True",
@@ -732,7 +796,7 @@
    "evidence": "—"
   },
   {
-   "id": 92,
+   "id": 100,
    "coordinate": "1.1.1/1.1.1/1.3.31",
    "claim": "Foundation: scarcity, rent, and the cost of a copy",
    "status": "True",
@@ -740,7 +804,7 @@
    "evidence": "—"
   },
   {
-   "id": 93,
+   "id": 101,
    "coordinate": "1.1.1/1.1.1/1.3.32",
    "claim": "Foundation: threshold and phase transition",
    "status": "True",
@@ -748,7 +812,7 @@
    "evidence": "—"
   },
   {
-   "id": 94,
+   "id": 102,
    "coordinate": "1.1.1/1.1.1/1.3.33",
    "claim": "Foundation: program, runtime, state",
    "status": "True",
@@ -756,7 +820,7 @@
    "evidence": "—"
   },
   {
-   "id": 95,
+   "id": 103,
    "coordinate": "1.1.1/1.1.1/1.3.34",
    "claim": "Foundation: policy and mechanism",
    "status": "True",
@@ -764,7 +828,7 @@
    "evidence": "—"
   },
   {
-   "id": 96,
+   "id": 104,
    "coordinate": "1.1.1/1.1.1/1.3.35",
    "claim": "Foundation: sandbox, version, rollback, append-only",
    "status": "True",
@@ -772,7 +836,7 @@
    "evidence": "—"
   },
   {
-   "id": 97,
+   "id": 105,
    "coordinate": "1.1.1/1.1.1/1.3.36",
    "claim": "Foundation: token, context, cache (how a language model reads)",
    "status": "True",
@@ -780,7 +844,7 @@
    "evidence": "—"
   },
   {
-   "id": 98,
+   "id": 106,
    "coordinate": "1.1.1/1.1.1/1.3.37",
    "claim": "Foundation: corpus, prompt, feature",
    "status": "True",
@@ -788,7 +852,7 @@
    "evidence": "—"
   },
   {
-   "id": 99,
+   "id": 107,
    "coordinate": "1.1.1/1.1.1/1.3.38",
    "claim": "Foundation: classifier and its report card (accuracy, F1)",
    "status": "True",
@@ -796,7 +860,7 @@
    "evidence": "—"
   },
   {
-   "id": 100,
+   "id": 108,
    "coordinate": "1.1.1/1.1.1/1.3.39",
    "claim": "Foundation: nearest neighbors, distance, rarity",
    "status": "True",
@@ -804,7 +868,7 @@
    "evidence": "—"
   },
   {
-   "id": 101,
+   "id": 109,
    "coordinate": "1.1.1/1.1.1/1.3.40",
    "claim": "Foundation: neural network, weights, training",
    "status": "True",
@@ -812,7 +876,7 @@
    "evidence": "—"
   },
   {
-   "id": 102,
+   "id": 110,
    "coordinate": "1.1.1/1.1.1/1.3.41",
    "claim": "Foundation: graph — nodes, edges, and program graphs",
    "status": "True",
@@ -820,7 +884,7 @@
    "evidence": "—"
   },
   {
-   "id": 103,
+   "id": 111,
    "coordinate": "1.1.1/1.1.1/1.3.42",
    "claim": "Foundation: generalization and domain shift",
    "status": "True",
@@ -828,7 +892,7 @@
    "evidence": "—"
   },
   {
-   "id": 104,
+   "id": 112,
    "coordinate": "1.1.1/1.1.1/1.3.43",
    "claim": "Foundation: surrogate model",
    "status": "True",
@@ -836,7 +900,7 @@
    "evidence": "—"
   },
   {
-   "id": 105,
+   "id": 113,
    "coordinate": "1.1.1/1.1.1/1.3.44",
    "claim": "Foundation: FPGA, kernel, pragma, latency (the high level synthesis stage, plainly)",
    "status": "True",
@@ -844,7 +908,7 @@
    "evidence": "—"
   },
   {
-   "id": 106,
+   "id": 114,
    "coordinate": "1.1.1/1.1.1/1.3.45",
    "claim": "Foundation: regularization and fine-tuning (two training habits)",
    "status": "True",
@@ -852,7 +916,7 @@
    "evidence": "—"
   },
   {
-   "id": 107,
+   "id": 115,
    "coordinate": "1.1.1/1.1.1/1.3.46",
    "claim": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
    "status": "True",
@@ -860,7 +924,7 @@
    "evidence": "—"
   },
   {
-   "id": 108,
+   "id": 116,
    "coordinate": "1.1.1/1.1.1/1.3.47",
    "claim": "Defined word: homology",
    "status": "True",
@@ -868,7 +932,7 @@
    "evidence": "—"
   },
   {
-   "id": 109,
+   "id": 117,
    "coordinate": "1.1.1/1.1.1/1.3.48",
    "claim": "Defined word: cohomology",
    "status": "True",
@@ -876,7 +940,7 @@
    "evidence": "—"
   },
   {
-   "id": 110,
+   "id": 118,
    "coordinate": "1.1.1/1.1.1/1.3.49",
    "claim": "Defined word: symplectic (also: symplectically)",
    "status": "True",
@@ -884,7 +948,7 @@
    "evidence": "—"
   },
   {
-   "id": 111,
+   "id": 119,
    "coordinate": "1.1.1/1.1.1/1.3.50",
    "claim": "Defined word: aspherical",
    "status": "True",
@@ -892,7 +956,7 @@
    "evidence": "—"
   },
   {
-   "id": 112,
+   "id": 120,
    "coordinate": "1.1.1/1.1.1/1.3.51",
    "claim": "Defined word: genus",
    "status": "True",
@@ -900,7 +964,7 @@
    "evidence": "—"
   },
   {
-   "id": 113,
+   "id": 121,
    "coordinate": "1.1.1/1.1.1/1.3.52",
    "claim": "Defined word: quadric (also: quadrics)",
    "status": "True",
@@ -908,7 +972,7 @@
    "evidence": "—"
   },
   {
-   "id": 114,
+   "id": 122,
    "coordinate": "1.1.1/1.1.1/1.3.53",
    "claim": "Defined word: multisection (also: multisections)",
    "status": "True",
@@ -916,7 +980,7 @@
    "evidence": "—"
   },
   {
-   "id": 115,
+   "id": 123,
    "coordinate": "1.1.1/1.1.1/1.3.54",
    "claim": "Defined word: handlebody (also: handlebodies)",
    "status": "True",
@@ -924,7 +988,7 @@
    "evidence": "—"
   },
   {
-   "id": 116,
+   "id": 124,
    "coordinate": "1.1.1/1.1.1/1.3.55",
    "claim": "Defined word: gluing (also: gluings)",
    "status": "True",
@@ -932,7 +996,7 @@
    "evidence": "—"
   },
   {
-   "id": 117,
+   "id": 125,
    "coordinate": "1.1.1/1.1.1/1.3.56",
    "claim": "Defined word: diffeomorphism (also: diffeomorphisms)",
    "status": "True",
@@ -940,7 +1004,7 @@
    "evidence": "—"
   },
   {
-   "id": 118,
+   "id": 126,
    "coordinate": "1.1.1/1.1.1/1.3.57",
    "claim": "Defined word: diffeomorphic",
    "status": "True",
@@ -948,7 +1012,7 @@
    "evidence": "—"
   },
   {
-   "id": 119,
+   "id": 127,
    "coordinate": "1.1.1/1.1.1/1.3.58",
    "claim": "Defined word: homeomorphic",
    "status": "True",
@@ -956,7 +1020,7 @@
    "evidence": "—"
   },
   {
-   "id": 120,
+   "id": 128,
    "coordinate": "1.1.1/1.1.1/1.3.59",
    "claim": "Defined word: contractible",
    "status": "True",
@@ -964,7 +1028,7 @@
    "evidence": "—"
   },
   {
-   "id": 121,
+   "id": 129,
    "coordinate": "1.1.1/1.1.1/1.3.60",
    "claim": "Defined word: hull",
    "status": "True",
@@ -972,7 +1036,7 @@
    "evidence": "—"
   },
   {
-   "id": 122,
+   "id": 130,
    "coordinate": "1.1.1/1.1.1/1.3.61",
    "claim": "Defined word: centroid",
    "status": "True",
@@ -980,7 +1044,7 @@
    "evidence": "—"
   },
   {
-   "id": 123,
+   "id": 131,
    "coordinate": "1.1.1/1.1.1/1.3.62",
    "claim": "Defined word: seam",
    "status": "True",
@@ -988,7 +1052,7 @@
    "evidence": "—"
   },
   {
-   "id": 124,
+   "id": 132,
    "coordinate": "1.1.1/1.1.1/1.3.63",
    "claim": "Defined word: framing (also: framings)",
    "status": "True",
@@ -996,7 +1060,7 @@
    "evidence": "—"
   },
   {
-   "id": 125,
+   "id": 133,
    "coordinate": "1.1.1/1.1.1/1.3.64",
    "claim": "Defined word: gating",
    "status": "True",
@@ -1004,7 +1068,7 @@
    "evidence": "—"
   },
   {
-   "id": 126,
+   "id": 134,
    "coordinate": "1.1.1/1.1.1/1.3.65",
    "claim": "Defined word: polarization",
    "status": "True",
@@ -1012,7 +1076,7 @@
    "evidence": "—"
   },
   {
-   "id": 127,
+   "id": 135,
    "coordinate": "1.1.1/1.1.1/1.3.66",
    "claim": "Defined word: supercooperation",
    "status": "True",
@@ -1020,7 +1084,7 @@
    "evidence": "—"
   },
   {
-   "id": 128,
+   "id": 136,
    "coordinate": "1.1.1/1.1.1/1.3.67",
    "claim": "Defined word: substructure (also: substructures)",
    "status": "True",
@@ -1028,7 +1092,7 @@
    "evidence": "—"
   },
   {
-   "id": 129,
+   "id": 137,
    "coordinate": "1.1.1/1.1.1/1.3.68",
    "claim": "Defined word: granularity (also: granularities)",
    "status": "True",
@@ -1036,7 +1100,7 @@
    "evidence": "—"
   },
   {
-   "id": 130,
+   "id": 138,
    "coordinate": "1.1.1/1.1.1/1.3.69",
    "claim": "Defined word: jagged (also: jaggedness)",
    "status": "True",
@@ -1044,7 +1108,7 @@
    "evidence": "—"
   },
   {
-   "id": 131,
+   "id": 139,
    "coordinate": "1.1.1/1.1.1/1.3.70",
    "claim": "Defined word: coasean",
    "status": "True",
@@ -1052,7 +1116,7 @@
    "evidence": "—"
   },
   {
-   "id": 132,
+   "id": 140,
    "coordinate": "1.1.1/1.1.1/1.3.71",
    "claim": "Defined word: ricardian",
    "status": "True",
@@ -1060,7 +1124,7 @@
    "evidence": "—"
   },
   {
-   "id": 133,
+   "id": 141,
    "coordinate": "1.1.1/1.1.1/1.3.72",
    "claim": "Defined word: amalgamated",
    "status": "True",
@@ -1068,7 +1132,7 @@
    "evidence": "—"
   },
   {
-   "id": 134,
+   "id": 142,
    "coordinate": "1.1.1/1.1.1/1.3.73",
    "claim": "Foundation: types and terms",
    "status": "True",
@@ -1076,7 +1140,7 @@
    "evidence": "—"
   },
   {
-   "id": 135,
+   "id": 143,
    "coordinate": "1.1.1/1.1.1/1.3.74",
    "claim": "Foundation: context and judgment",
    "status": "True",
@@ -1084,7 +1148,7 @@
    "evidence": "—"
   },
   {
-   "id": 136,
+   "id": 144,
    "coordinate": "1.1.1/1.1.1/1.3.75",
    "claim": "Foundation: computation steps and still forms",
    "status": "True",
@@ -1092,7 +1156,7 @@
    "evidence": "—"
   },
   {
-   "id": 137,
+   "id": 145,
    "coordinate": "1.1.1/1.1.1/1.3.76",
    "claim": "Foundation: paradox",
    "status": "True",
@@ -1100,7 +1164,7 @@
    "evidence": "—"
   },
   {
-   "id": 138,
+   "id": 146,
    "coordinate": "1.1.1/1.1.1/1.3.77",
    "claim": "Foundation: universes (floors of types)",
    "status": "True",
@@ -1108,7 +1172,7 @@
    "evidence": "—"
   },
   {
-   "id": 139,
+   "id": 147,
    "coordinate": "1.1.1/1.1.1/1.3.78",
    "claim": "Foundation: tactics and goals",
    "status": "True",
@@ -1116,7 +1180,7 @@
    "evidence": "—"
   },
   {
-   "id": 140,
+   "id": 148,
    "coordinate": "1.1.1/1.1.1/1.3.79",
    "claim": "Defined word: recursor (also: recursors)",
    "status": "True",
@@ -1124,7 +1188,7 @@
    "evidence": "—"
   },
   {
-   "id": 141,
+   "id": 149,
    "coordinate": "1.1.1/1.1.1/1.3.80",
    "claim": "Defined word: impredicative",
    "status": "True",
@@ -1132,7 +1196,7 @@
    "evidence": "—"
   },
   {
-   "id": 142,
+   "id": 150,
    "coordinate": "1.1.1/1.1.1/1.3.81",
    "claim": "Foundation: ownership and borrowing",
    "status": "True",
@@ -1140,7 +1204,7 @@
    "evidence": "—"
   },
   {
-   "id": 143,
+   "id": 151,
    "coordinate": "1.1.1/1.1.1/1.3.82",
    "claim": "Foundation: symbolic execution — running on stand-ins",
    "status": "True",
@@ -1148,7 +1212,7 @@
    "evidence": "—"
   },
   {
-   "id": 144,
+   "id": 152,
    "coordinate": "1.1.1/1.1.1/1.3.83",
    "claim": "Foundation: a tenant",
    "status": "True",
@@ -1156,7 +1220,7 @@
    "evidence": "—"
   },
   {
-   "id": 145,
+   "id": 153,
    "coordinate": "1.1.1/1.1.1/1.3.84",
    "claim": "Defined word: tenant (also: tenants)",
    "status": "True",
@@ -1164,7 +1228,7 @@
    "evidence": "—"
   },
   {
-   "id": 146,
+   "id": 154,
    "coordinate": "1.1.1/1.1.1/1.3.85",
    "claim": "Foundation: state machine",
    "status": "True",
@@ -1172,7 +1236,7 @@
    "evidence": "—"
   },
   {
-   "id": 147,
+   "id": 155,
    "coordinate": "1.1.1/1.1.1/1.3.86",
    "claim": "Defined word: refuted",
    "status": "True",
@@ -1180,7 +1244,47 @@
    "evidence": "—"
   },
   {
-   "id": 148,
+   "id": 156,
+   "coordinate": "1.1.1/1.1.1/1.3.87",
+   "claim": "Foundation: specification and test",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 157,
+   "coordinate": "1.1.1/1.1.1/1.3.88",
+   "claim": "Foundation: candidate class and goal set",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 158,
+   "coordinate": "1.1.1/1.1.1/1.3.89",
+   "claim": "Foundation: prior and conditioning",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 159,
+   "coordinate": "1.1.1/1.1.1/1.3.90",
+   "claim": "Foundation: contract — promises at a boundary",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 160,
+   "coordinate": "1.1.1/1.1.1/1.3.91",
+   "claim": "Foundation: interface and observability",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 161,
    "coordinate": "1.1.1/1.1.1/1.4.1",
    "claim": "The epistemic registry — what this phext holds, and how surely",
    "status": "True",
@@ -1188,7 +1292,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 149,
+   "id": 162,
    "coordinate": "1.1.1/1.1.1/1.4.2",
    "claim": "Registry: True",
    "status": "True",
@@ -1196,7 +1300,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 150,
+   "id": 163,
    "coordinate": "1.1.1/1.1.1/1.4.3",
    "claim": "Registry: False",
    "status": "True",
@@ -1204,7 +1308,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 151,
+   "id": 164,
    "coordinate": "1.1.1/1.1.1/1.4.4",
    "claim": "Registry: Unknown",
    "status": "True",
@@ -1212,7 +1316,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 152,
+   "id": 165,
    "coordinate": "1.1.1/1.1.1/1.4.5",
    "claim": "Registry: Fiction",
    "status": "True",
@@ -1220,7 +1324,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 153,
+   "id": 166,
    "coordinate": "1.1.1/1.1.1/1.4.6",
    "claim": "Registry: transitions and receipts",
    "status": "True",
@@ -1228,7 +1332,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 154,
+   "id": 167,
    "coordinate": "1.1.1/1.1.1/2.1.1",
    "claim": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
    "status": "Unknown",
@@ -1236,7 +1340,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 155,
+   "id": 168,
    "coordinate": "1.1.1/1.1.1/2.1.2",
    "claim": "Paper 001 — Formal core",
    "status": "Unknown",
@@ -1244,7 +1348,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 156,
+   "id": 169,
    "coordinate": "1.1.1/1.1.1/2.1.3",
    "claim": "Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper",
    "status": "Unknown",
@@ -1252,7 +1356,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 157,
+   "id": 170,
    "coordinate": "1.1.1/1.1.1/2.1.4",
    "claim": "Paper 001 — Results map",
    "status": "Unknown",
@@ -1260,7 +1364,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 158,
+   "id": 171,
    "coordinate": "1.1.1/1.1.1/2.1.5",
    "claim": "Paper 001 — Caveats and scope (as stated by the paper)",
    "status": "Unknown",
@@ -1268,7 +1372,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 159,
+   "id": 172,
    "coordinate": "1.1.1/1.1.1/2.1.6",
    "claim": "Paper 001 early empirical evidence (its section 7.2), as presented by the paper",
    "status": "Unknown",
@@ -1276,7 +1380,7 @@
    "evidence": "arXiv:2611.05417"
   },
   {
-   "id": 160,
+   "id": 173,
    "coordinate": "1.1.1/1.1.1/2.2.1",
    "claim": "[synthesis] Paper 001 x Will's stack — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1284,7 +1388,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 161,
+   "id": 174,
    "coordinate": "1.1.1/1.1.1/2.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1292,7 +1396,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 162,
+   "id": 175,
    "coordinate": "1.1.1/1.1.1/2.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1300,7 +1404,7 @@
    "evidence": "—"
   },
   {
-   "id": 163,
+   "id": 176,
    "coordinate": "1.1.1/1.1.1/3.1.1",
    "claim": "Paper 002 delta: Exo, a harness architecture for runtime self-improvement",
    "status": "Unknown",
@@ -1308,7 +1412,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 164,
+   "id": 177,
    "coordinate": "1.1.1/1.1.1/3.1.2",
    "claim": "Paper 002 — DELTA: the machinery in one scroll",
    "status": "Unknown",
@@ -1316,7 +1420,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 165,
+   "id": 178,
    "coordinate": "1.1.1/1.1.1/3.1.3",
    "claim": "Paper 002 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1324,7 +1428,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 166,
+   "id": 179,
    "coordinate": "1.1.1/1.1.1/3.1.4",
    "claim": "Paper 002 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1332,7 +1436,7 @@
    "evidence": "arXiv:2611.00463"
   },
   {
-   "id": 167,
+   "id": 180,
    "coordinate": "1.1.1/1.1.1/3.2.1",
    "claim": "[synthesis] Paper 002 x Will's stack — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1340,7 +1444,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 168,
+   "id": 181,
    "coordinate": "1.1.1/1.1.1/3.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1348,7 +1452,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 169,
+   "id": 182,
    "coordinate": "1.1.1/1.1.1/3.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1356,7 +1460,7 @@
    "evidence": "—"
   },
   {
-   "id": 170,
+   "id": 183,
    "coordinate": "1.1.1/1.1.1/4.1.1",
    "claim": "Paper 003 delta: StoryScope, odd habits in AI fiction",
    "status": "Unknown",
@@ -1364,7 +1468,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 171,
+   "id": 184,
    "coordinate": "1.1.1/1.1.1/4.1.2",
    "claim": "Paper 003 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1372,7 +1476,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 172,
+   "id": 185,
    "coordinate": "1.1.1/1.1.1/4.1.3",
    "claim": "Paper 003 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1380,7 +1484,7 @@
    "evidence": "arXiv:2604.03136"
   },
   {
-   "id": 173,
+   "id": 186,
    "coordinate": "1.1.1/1.1.1/4.2.1",
    "claim": "[synthesis] Paper 003 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1388,7 +1492,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 174,
+   "id": 187,
    "coordinate": "1.1.1/1.1.1/4.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1396,7 +1500,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 175,
+   "id": 188,
    "coordinate": "1.1.1/1.1.1/4.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1404,7 +1508,7 @@
    "evidence": "—"
   },
   {
-   "id": 176,
+   "id": 189,
    "coordinate": "1.1.1/1.1.1/5.1.1",
    "claim": "Paper 004 delta: hierarchical mixture of experts for high-level synthesis",
    "status": "Unknown",
@@ -1412,7 +1516,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 177,
+   "id": 190,
    "coordinate": "1.1.1/1.1.1/5.1.2",
    "claim": "Paper 004 evidence: all figures as reported by the paper",
    "status": "Unknown",
@@ -1420,7 +1524,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 178,
+   "id": 191,
    "coordinate": "1.1.1/1.1.1/5.1.3",
    "claim": "Paper 004 — DELTA: revisions, tensions, limits",
    "status": "Unknown",
@@ -1428,7 +1532,7 @@
    "evidence": "arXiv:2410.19225"
   },
   {
-   "id": 179,
+   "id": 192,
    "coordinate": "1.1.1/1.1.1/5.2.1",
    "claim": "[synthesis] Paper 004 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1436,7 +1540,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 180,
+   "id": 193,
    "coordinate": "1.1.1/1.1.1/5.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1444,7 +1548,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 181,
+   "id": 194,
    "coordinate": "1.1.1/1.1.1/5.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1452,7 +1556,7 @@
    "evidence": "—"
   },
   {
-   "id": 182,
+   "id": 195,
    "coordinate": "1.1.1/1.1.1/6.1.1",
    "claim": "Paper 005 delta: braided multisections and Akhmedov's fake quadrics",
    "status": "Unknown",
@@ -1460,7 +1564,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 183,
+   "id": 196,
    "coordinate": "1.1.1/1.1.1/6.1.2",
    "claim": "Paper 005 results: all statements as reported by the paper",
    "status": "Unknown",
@@ -1468,7 +1572,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 184,
+   "id": 197,
    "coordinate": "1.1.1/1.1.1/6.1.3",
    "claim": "Paper 005 — DELTA: tensions, limits, scope",
    "status": "Unknown",
@@ -1476,7 +1580,7 @@
    "evidence": "arXiv:2611.06949"
   },
   {
-   "id": 185,
+   "id": 198,
    "coordinate": "1.1.1/1.1.1/6.2.1",
    "claim": "[synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper",
    "status": "Unknown",
@@ -1484,7 +1588,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 186,
+   "id": 199,
    "coordinate": "1.1.1/1.1.1/6.2.2",
    "claim": "Open questions carried forward at this point of the tracker (the Q-register)",
    "status": "Unknown",
@@ -1492,7 +1596,7 @@
    "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
-   "id": 187,
+   "id": 200,
    "coordinate": "1.1.1/1.1.1/6.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1500,7 +1604,7 @@
    "evidence": "—"
   },
   {
-   "id": 188,
+   "id": 201,
    "coordinate": "1.1.1/1.1.1/7.1.1",
    "claim": "Study S001 source record: MiniLean4, a book and its code, read in full and run 2026-11-06",
    "status": "True",
@@ -1508,7 +1612,7 @@
    "evidence": "Study S001 (MiniLean4 book and code, learn.h5i.dev / github.com/h5i-dev/MiniLean4); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 189,
+   "id": 202,
    "coordinate": "1.1.1/1.1.1/7.1.2",
    "claim": "Study S001 delta: 8 concepts added (cluster F), plus Emise's own checks of the book's claims against its code",
    "status": "True",
@@ -1516,7 +1620,7 @@
    "evidence": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied"
   },
   {
-   "id": 190,
+   "id": 203,
    "coordinate": "1.1.1/1.1.1/7.2.1",
    "claim": "Study S001 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1524,7 +1628,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 191,
+   "id": 204,
    "coordinate": "1.1.1/1.1.1/7.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1532,7 +1636,7 @@
    "evidence": "—"
   },
   {
-   "id": 192,
+   "id": 205,
    "coordinate": "1.1.1/1.1.1/8.1.1",
    "claim": "Study S002 source record: Aeneas, a Rust-verification toolchain, read and measured 2026-11-06",
    "status": "True",
@@ -1540,7 +1644,7 @@
    "evidence": "Study S002 (Aeneas repo; ICFP 2022 arXiv:2206.07185; ICFP 2024 arXiv:2404.02680); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 193,
+   "id": 206,
    "coordinate": "1.1.1/1.1.1/8.1.2",
    "claim": "Study S002 delta: 5 concepts added (cluster G), plus Emise's own measurements of the repo",
    "status": "True",
@@ -1548,7 +1652,7 @@
    "evidence": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)"
   },
   {
-   "id": 194,
+   "id": 207,
    "coordinate": "1.1.1/1.1.1/8.2.1",
    "claim": "Study S002 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1556,7 +1660,7 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 195,
+   "id": 208,
    "coordinate": "1.1.1/1.1.1/8.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
@@ -1564,7 +1668,7 @@
    "evidence": "—"
   },
   {
-   "id": 196,
+   "id": 209,
    "coordinate": "1.1.1/1.1.1/9.1.1",
    "claim": "Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06",
    "status": "True",
@@ -1572,7 +1676,7 @@
    "evidence": "Study S003 (h5i repo, github.com/h5i-dev); read and measured by Emise at the study, 2026-11-06"
   },
   {
-   "id": 197,
+   "id": 210,
    "coordinate": "1.1.1/1.1.1/9.1.2",
    "claim": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
    "status": "True",
@@ -1580,7 +1684,7 @@
    "evidence": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)"
   },
   {
-   "id": 198,
+   "id": 211,
    "coordinate": "1.1.1/1.1.1/9.2.1",
    "claim": "Study S003 — synthesis [synthesis]",
    "status": "Unknown",
@@ -1588,12 +1692,84 @@
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
-   "id": 199,
+   "id": 212,
    "coordinate": "1.1.1/1.1.1/9.3.1",
    "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
+  },
+  {
+   "id": 213,
+   "coordinate": "1.1.1/1.1.1/10.1.1",
+   "claim": "Paper 006 delta: Skeleton Coding -- program structure as a specification for agents",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 214,
+   "coordinate": "1.1.1/1.1.1/10.1.2",
+   "claim": "Paper 006 — DELTA: the formal core — specification as a control problem",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 215,
+   "coordinate": "1.1.1/1.1.1/10.1.3",
+   "claim": "Paper 006's own worked examples (the parity pair of Theorem 2.1, the view over a shared buffer, the hidden chain of Theorem 2.2), as reported by the paper",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 216,
+   "coordinate": "1.1.1/1.1.1/10.1.4",
+   "claim": "Paper 006 — DELTA: the measured results",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 217,
+   "coordinate": "1.1.1/1.1.1/10.1.5",
+   "claim": "Paper 006 — DELTA: revisions, tensions, and limits",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 218,
+   "coordinate": "1.1.1/1.1.1/10.1.6",
+   "claim": "Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake",
+   "status": "True",
+   "basis": "verified",
+   "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)"
+  },
+  {
+   "id": 219,
+   "coordinate": "1.1.1/1.1.1/10.2.1",
+   "claim": "Paper 006 — [synthesis] specification as control, and the bridge",
+   "status": "Unknown",
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+  },
+  {
+   "id": 220,
+   "coordinate": "1.1.1/1.1.1/10.2.2",
+   "claim": "Paper 006 — open questions Q16-Q17 informed; NEW Q20-Q23",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
+  },
+  {
+   "id": 221,
+   "coordinate": "1.1.1/1.1.1/10.3.1",
+   "claim": "Paper 006 — Standoff reference companion (rule 9)",
+   "status": "Unknown",
+   "basis": "attributed",
+   "evidence": "arXiv:2610.38214"
   }
  ]
 }

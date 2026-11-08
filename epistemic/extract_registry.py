@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "4eb59d8f83c81b856a4f1b74d5ab19c22abfa8ad21a9a93126960b4844b1066a"
+EXPECTED_SHA = "452cb75dfa71f61b27f2f34a0cf71aa78e76a5e62ece42d6c05eb8252a5d903d"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -65,6 +65,15 @@ OVERRIDES = {
         "of OCaml; Lean backend 275 files / 49,782 lines; Charon pin), "
         "measured 2026-11-06, not taken from the repo's docs.",
     ),
+    "1.1.1/1.1.1/10.1.6": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-07: the paper's reference list read in full; "
+        "full text scanned for the phext signature terms (no hits); web "
+        "search for the lead authors with phext (no tie); Will's Twitter "
+        "archive searched for all twelve surnames (no author found).",
+    ),
     "1.1.1/1.1.1/9.1.2": (
         "True",
         "verified",
@@ -85,6 +94,7 @@ CHAPTER_SOURCE = {
     7: "Study S001 (MiniLean4 book and code, learn.h5i.dev / github.com/h5i-dev/MiniLean4)",
     8: "Study S002 (Aeneas repo; ICFP 2022 arXiv:2206.07185; ICFP 2024 arXiv:2404.02680)",
     9: "Study S003 (h5i repo, github.com/h5i-dev)",
+    10: "arXiv:2610.38214",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -103,7 +113,9 @@ def concept_source(scroll_no):
         return "Study S001 (MiniLean4 book and code)"
     if scroll_no <= 52:
         return "Study S002 (Aeneas repo and its two design papers)"
-    return "Study S003 (h5i repo design files)"
+    if scroll_no <= 56:
+        return "Study S003 (h5i repo design files)"
+    return "arXiv:2610.38214"
 
 
 def heading_of(text):
@@ -117,10 +129,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v7: Emise's one-story synthesis of Papers 001-005 and Studies S001-S003",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-005 and Studies S001-S003, checked at ingestion",
-    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 25% after Paper 005)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 56 canonical concepts grouped in clusters A-H, with the restructuring log",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v8: Emise's one-story synthesis of Papers 001-006 and Studies S001-S003",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-006 and Studies S001-S003, checked at ingestion",
+    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 006)",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 64 canonical concepts grouped in clusters A-I, with the restructuring log",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
     "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
@@ -140,6 +152,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/8.1.2": "Study S002 delta: 5 concepts added (cluster G), plus Emise's own measurements of the repo",
     "1.1.1/1.1.1/9.1.1": "Study S003 source record: h5i, a project with a verified kernel, read and measured 2026-11-06",
     "1.1.1/1.1.1/9.1.2": "Study S003 delta: 4 concepts added (cluster H), plus Emise's own measurements and local builds of the workspace",
+    "1.1.1/1.1.1/10.1.1": "Paper 006 delta: Skeleton Coding -- program structure as a specification for agents",
+    "1.1.1/1.1.1/10.1.3": "Paper 006's own worked examples (the parity pair of Theorem 2.1, the view over a shared buffer, the hidden chain of Theorem 2.2), as reported by the paper",
+    "1.1.1/1.1.1/10.1.6": "Paper 006 author check (charter rule 15): no phext tie and no unattributed use found, by checks Emise ran at intake",
 }
 
 
@@ -212,6 +227,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
         "1.1.1/1.1.1/9.1.2": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)",
+        "1.1.1/1.1.1/10.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)",
     }[coord]
 
 

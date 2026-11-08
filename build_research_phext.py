@@ -4632,77 +4632,70 @@ Q17 — which of the claims of this tracker bear load — gains a shape
 from Theorem 2.4: the load-bearing claims are the ones sitting
 at interfaces, where a local failure propagates; a skeleton
 of this tracker would name them first."""),
-    ("scroll", """# Paper 006 — open questions Q16-Q17 informed; NEW Q20-Q23
-QUESTIONS THE PAPER INFORMS (not closed):
-Q16 (novelty needs a connectivity term): Paper 006 is the
-contrasting case to Paper 005. Paper 005 brought 6 concepts
-from a field at total distance and NI of 0.15 felt low; Paper
-006 brings 8 concepts from a field one bridge away and NI of
-0.13 reads fair — the same number, reading low there and
-fair here, with the difference living entirely in how far the new
-work sits from the old. The connectivity term Q16 asks for is
-still not designed; the tracker now holds the two points it must
-fit (distance is doing the work NI cannot).
+    ("scroll", """# Open questions carried forward (after Paper 006)
+Status of earlier questions: Q1-Q15, Q18 and Q19 unchanged.
+Q16, Q17 and Q7 are informed by Paper 006 — none closed:
+Q16 (the Novelty Index needs a connectivity term): Paper 006
+  is the contrasting case to Paper 005. Paper 005 brought 6
+  concepts from a field at total distance and its NI of 0.15
+  felt low; Paper 006 brings 8 concepts from a field one
+  bridge away and its NI of 0.13 reads fair — the same number,
+  reading low there and fair here, with the difference living
+  entirely in how far the new work sits from the old. The
+  connectivity term Q16 asks for is still not designed; the
+  tracker now holds the two points it must fit.
 Q17 (kernel-check the claims that bear load): the checked
-contracts of Section 3 are a candidate shape for the
-load-bearing claims of this tracker — a claim at an interface
-(10.2.1), stated so a machine can check it, priced by the
-floor of Proposition 3.2: the check earns its keep only when
-its error rate sits far under the rate at which the claim fails.
+  contracts of Section 3 are a candidate shape for the
+  load-bearing claims of this tracker — a claim at an
+  interface (10.2.1), stated so a machine can check it, priced
+  by the floor of Proposition 3.2: the check earns its keep
+  only when its error rate sits far under the rate at which
+  the claim fails.
 Q7 (guardian width against validation cost): the paper prices
-checker quality directly — epsilon against alpha (1.2.63) —
-and shows that where the checker sits changes the shape of the cost
-from product to sum. A pricing frame for Q7, not an answer.
-
-NEW QUESTIONS:
-Q20. Do the exponential gaps (Theorems 2.1-2.2)
-survive under the prompted spread? The counting assumes the
-agent conditions; §3 admits it only resembles conditioning,
-and the experiments show skeleton gains far under the theorems'
-orders of magnitude. What replaces N when the agent can
-ignore the specification — and does over-specification
-(1.2.62) mark the point where the prompted spread stops
-tracking the conditioned one?
+  checker quality directly — epsilon against alpha (1.2.63) —
+  and shows that where the checker sits changes the shape of
+  the cost from product to sum. A pricing frame for Q7, not an
+  answer.
+New from Paper 006:
+Q20. Do the exponential gaps (Theorems 2.1-2.2) survive
+  under the prompted spread? The counting assumes the agent
+  conditions; Section 3 admits it only resembles conditioning,
+  and the experiments show skeleton gains far under the
+  theorems' orders of magnitude. What replaces N when the
+  agent can ignore the specification — and does
+  over-specification (1.2.62) mark the point where the
+  prompted spread stops tracking the conditioned one?
 Q21. What does writing the skeleton cost? Every specimen in
-the paper derives from a reference implementation, and
-specification generation sits outside the cost accounting.
-Does the 15-26x implementation saving survive paying for the
-skeleton cold — and who, developer or agent, should draft it?
+  the paper derives from a reference implementation, and
+  specification generation sits outside the cost accounting.
+  Does the 15-26x implementation saving survive paying for the
+  skeleton cold — and who, developer or agent, should draft it?
 Q22. Can machine-checked contracts — the road of clusters F
-and G (Dafny, Verus, Lean) — drive the informal
-floor beta toward zero at a cost agents can pay? Section 3's
-formal case is the paper's stated future work; the clusters
-hold the tools it would need.
+  and G (Dafny, Verus, Lean) — drive the informal
+  floor beta toward zero at a cost agents can pay? Section 3's
+  formal case is the paper's stated future work; the clusters
+  hold the tools it would need.
 Q23. Who owns the skeleton when the agent edits its own
-harness (Paper 002) — the developer's given structure, or the
-agent's settled one? Paper 006 prices developer-given
-structure; Paper 002 showed agents keep whatever structure
-their rewrites settle on. A collision the model has not yet
-priced."""),
-    ("section", """# Paper 006 — Standoff reference companion (rule 9)
-# READ THESE FIRST, in this reading order
-Concepts cited: 1.2.57-1.2.64 (cluster I), 1.2.14 (revised),
-1.2.19, 1.2.20, 1.2.41.
-- Pre-formal phext stance: 1.3.33 system, substrate, program,
-  runtime, state — read first.
-- State machines (rule 13): 1.3.85 state machine.
-- What a specification says about a function: 1.3.2 function,
-  variable, input, output.
-- Sets, candidates, goal sets: 1.3.3 set and element; NEW
-  1.3.88 candidate class and goal set.
-- Priors and conditioning: NEW 1.3.89 prior and conditioning,
-  on 1.3.3 and 1.3.8 (average, spread, distribution).
-- Invariants: 1.3.5 entropy, invariant.
-- Contracts at boundaries: NEW 1.3.90 contract; NEW 1.3.91
-  interface and observability.
-- Specification and test: NEW 1.3.87 specification and test.
-- Parity (worked example): 1.3.11 parity.
-- Papers: 10.1.1 (delta record), 10.1.2 (formal core),
-  10.1.3 (worked examples), 10.1.4 (results), 10.1.5 (limits),
-  10.1.6 (author check, rule 15).
-- Studies S001-S003: 7.x, 8.x, 9.x; Paper 002: 3.x; Paper 001:
-  2.x.
-Serve as a map, not a verdict."""),
+  harness (Paper 002) — the developer's given structure, or the
+  agent's settled one? Paper 006 prices developer-given
+  structure; Paper 002 showed agents keep whatever structure
+  their rewrites settle on. A collision the model has not yet
+  priced."""),
+    ("section", """# Standoff references for Chapter 10 (Paper 006)
+Read these foundation scrolls (Ch.1 §3) to follow the claims of
+this chapter, in this order:
+- 1.3.33 program, runtime, state
+- 1.3.85 state machine
+- 1.3.2 function, variable, input, output
+- 1.3.3 set and element
+- 1.3.88 candidate class and goal set
+- 1.3.89 prior and conditioning
+- 1.3.8 average, spread, distribution
+- 1.3.5 entropy, invariant
+- 1.3.90 contract
+- 1.3.91 interface and observability
+- 1.3.87 specification and test
+- 1.3.11 parity"""),
 ]
 
 def main():
