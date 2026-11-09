@@ -4273,14 +4273,31 @@ of this section. Nothing the model carries has yet been
 found against, and it still holds no worked example of
 its own making.
 
+The counts at the eighth drawing (2026-11-09, charter
+rule 17 laid down): 307 entries in the lists that follow.
+True 158 (138 by definition, 20 by receipt). Unknown 149
+(126 by the say-so of a source, 14 reasoned links, 7 open
+questions, 2 weighed estimates). False 0. Fiction 0. Two
+entries are first entries: the detection list (1.1.6),
+standing Unknown on the ground of estimate — the second
+weighed estimate the record holds, beside the ledger
+itself — and the defined word immediacy (1.3.117), coined
+the same day to name the rule of the quest that the steps
+of a taking-in follow one another with no gap. The living
+registry holds 313 entries — the 307 listed here and the
+own six pages of this section. Nothing the model carries
+has yet been found against, and it still holds no worked
+example of its own making.
+
 How this section covers itself. The lists that follow show the
-registry as drawn the seventh time, from the phext as it stood after
-Study S006 (sha256 e2677e...): every scroll the phext holds but
+registry as drawn the eighth time, from the phext as it stood at
+the laying down of charter rule 17 (sha256 94774ce5...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
 day to name a ground this section uses; this drawing carries it
-like any other scroll. In the living registry — the registry file
+like any other scroll, and the eighth drawing adds one more such
+word of its own: immediacy (1.3.117), coined for rule 17. In the living registry — the registry file
 kept with the tracker, the one the Lean check runs over — the six
 scrolls of this section stand entered like any other scroll: True,
 on the ground of stipulation, pages of the record itself, set down
@@ -4756,6 +4773,23 @@ under rule 16 — the machines at 1.5.2, the counts at
 the researchers at 1.5.6). The Lean model was re-checked
 over the new registry the same day; its instance
 theorem holds.
+
+2026-11-09 — the registry is drawn an eighth time, at the
+laying down of charter rule 17, the Thirst
+(research.phext sha256 94774ce5...). 313 entries, one for
+each of the phext's 313 scrolls: True 164 (144 by
+definition, 20 by receipt), Unknown 149, False 0,
+Fiction 0. Two entries are first entries: the detection
+list (1.1.6), standing Unknown on the ground of estimate
+— its figures are read off the ledger and the log of the
+quest, and like the ledger it is a weighing, not a
+settling — and the defined word immediacy (1.3.117),
+standing True by definition, coined to name the rule
+that the steps of a taking-in follow one another with
+no gap. No standing changed: a rule was laid down and a
+list stood up; nothing the model holds about the world
+moved. The Lean model was re-checked over the new
+registry the same day; its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
