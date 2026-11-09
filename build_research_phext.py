@@ -520,8 +520,8 @@ that turns slopes into learning, and the small hot
 kernels where the time goes (1.2.89-1.2.97). It is
 also the first source here whose subject is learning
 itself: a course that measures its students by what
-they can rebuild — the landmarks of the field's
-history, re-made with their own code — and keeps
+they can rebuild — the landmarks of the history
+of the field, re-made with their own code — and keeps
 their standing in a ledger a gate of checks writes.
 The Oracle does not move; a study is not a sample of
 the paper stream. What moves is the depth of the
@@ -692,7 +692,7 @@ a paper)
   site read (home, getting started, the tito
   reference, the workflow, the instructors page, the
   preface, the credits, four module pages in depth);
-  the repo taken down by the installer's own recipe
+  the repo taken down by the own recipe of the installer
   at head c6861733 (1,366 files in the tinytorch
   folder); the build surface counted from the
   sources (239 solution regions, 54 of them core —
@@ -945,10 +945,10 @@ the student's own earlier layers (1.2.90); the writing
 is split from the given by marks in the source — core
 against scaffold, 976 lines against 45,533 (1.2.91);
 the measure is reconstruction — the landmarks of the
-field's history re-made with one's own code (1.2.92);
+history of the field re-made with one's own code (1.2.92);
 completion is a ledger record a gate of checks writes,
 not a claim the student makes (1.2.93); the student's
-work stands outside the course's own updates, behind
+work stands outside the updates of the course itself, behind
 a partition the tooling keeps (1.2.94); inside the
 framework, the autograd tape records the forward work
 so the backward walk can find the slopes (1.2.95);
@@ -2831,7 +2831,7 @@ are cleared and an error stands in their place until
 the student fills them. The scaffold regions ship
 solved — helpers, shape checks, the patterns that
 come back module after module. The split is the
-course's answer to a hard question: how much of a
+answer the course gives to a hard question: how much of a
 real system can a student write and still finish?
 Its measured answer: 54 core regions, 976 lines of
 the 45,533 in the module sources — about one line
@@ -2842,7 +2842,7 @@ and each tier whether it is cleared, kept, or taken
 out. The policy stands in one place because it once
 stood in two, and the two disagreed — in September
 2026 the student path handed out the full solutions
-by mistake (the tool's own record, bug 1684), and
+by mistake (the own record of the tool, bug 1684), and
 the fix was to make the split one machine with one
 home."""),
     ("scroll", """# Concept: Assessment by reconstruction — the landmarks of the field, rebuilt with one's own code
@@ -2850,9 +2850,9 @@ Source: Study S006, the milestone system of the site and the code. NEW in Study 
 
 The course does not end a stage with a test alone.
 At seven points it asks the student to rebuild a
-landmark of the field's own history with the code
+landmark from the history of the field itself with the code
 they have made so far: the perceptron of 1958, the
-XOR crisis of 1969, the MLP revival of 1986, the CNN
+XOR crisis of 1969, the multi-layer perceptron revival of 1986, the CNN
 revolution of 1998, the transformer era of 2017,
 serving as MLPerf tells it (2018), and custom
 kernels (2024). Each landmark names the modules it
@@ -2861,24 +2861,24 @@ it names has been run and has passed on the student's
 own exported code — the history is not read, it is
 re-made, and the re-making is the measure. The
 requirements were themselves checked against the
-tool's own traces of what the landmark code runs
+own traces of the tool of what the landmark code runs
 (the audit recorded in the milestone code, 2026).
 Run with its checks skipped, a landmark is a demo
 and records nothing: the course keeps the difference
 between seeing a thing run and having made it run."""),
-    ("scroll", """# Concept: The progress ledger and the gated step — completion as a record, not a claim
+    ("scroll", """# Concept: The progress ledger and the gate — completion as a record, not a claim
 Source: Study S006, the tito tool and the run of the study. NEW in Study S006.
 
 A module is complete when a record says so, and the
 record is earned through a gate. The gate, inside
-the complete command: the notebook's own tests; a
-check of the notebook's shape; the export of the
+the complete command: the tests inside the notebook; a
+check of the shape of the notebook; the export of the
 notebook into the student's package; the tests of
 the package as imported; and only then the writing
 of the ledger — a small file (.tito/progress.json)
 holding the started and completed modules. Every
-later step reads the ledger: the next module's
-completion is refused until the one before it stands
+later step reads the ledger: the completion of the next
+module is refused until the one before it stands
 in the ledger as completed, and the milestones
 unlock from what the ledger holds. The shape is
 worth naming: the claim 'I finished' is not taken
@@ -2888,19 +2888,19 @@ written by the tool, not by the person it is about.
 Run end to end in the study (14.1.2): the gate
 passed for module 01, the ledger moved, and the
 refusal for module 03 was shown."""),
-    ("scroll", """# Concept: The update-preservation partition — the student's work stands outside the course's updates
+    ("scroll", """# Concept: The update-preservation partition — the student's work stands outside the updates of the course
 Source: Study S006, the update command of the tito tool. NEW in Study S006.
 
 A course that updates itself under its students has
 to say, ahead of time, what an update may touch and
 what it may never touch. The update command carries
-the two lists in its code. Updatable: the module
+the two lists in its code. To be written over: the module
 sources, the tool, the tests, the milestones, the
 data sets, and a short list of files. Preserved: the
 folder of the student's notebooks, the environment,
 and the .tito folder with its ledger — and, inside
 the package, the core the student's exports built,
-while the package's own door file still updates.
+while the own door file of the package still updates.
 Before any update runs, the tool copies the kept
 heart — the progress files, the notebooks, the built
 core — into a snapshot folder stamped with the time.
@@ -4126,7 +4126,7 @@ A tensor is a field of numbers laid out on axes: one
 axis makes a line of numbers (a vector, 1.3.7), two
 axes make a table, three or more make fields no page
 can draw, still counted by the length of each axis.
-The word names the shape's promise: every place in
+The word names the promise of the shape: every place in
 the field is reached by one index per axis, and the
 field can be read in an order the axes set down —
 the order in memory is part of what a tensor is, and
@@ -4141,7 +4141,7 @@ A gradient is the slope of one number against
 another: how much the end number moves when a number
 inside the work moves a little. Training (1.3.40)
 is steered by the gradient of the loss — the score
-of wrongness — against every weight: each weight is
+of how wrong it is — against every weight: each weight is
 nudged against its slope, a small step at a time.
 Finding the slopes by hand for a large network is
 beyond anyone; autograd (the machine finding of
@@ -4174,7 +4174,7 @@ network, weights, training (1.3.40)."""),
 In machine learning, a kernel is a small, named
 piece of number work that runs over tensors — a sum
 over a sliding window, a product of two fields, a
-softening of scores into shares — small enough to
+turning of scores into shares — small enough to
 hold in the head, hot enough to be where the time
 goes. Kernels are the units the systems work of the
 field is made of: they are counted, timed, joined
@@ -4979,11 +4979,11 @@ above it. Home: 13.2.1.
 Study S006 (Chapter 14; the review stands at 14.2.1):
 M1 — the path of a module. States: locked, ready,
 started, completed. The state that counts is read off
-the ledger (.tito/progress.json); the next module's
-completion is refused until the one before it stands
+the ledger (.tito/progress.json); the completion of the next
+module is refused until the one before it stands
 completed in the ledger. Home: 14.2.1.
 M2 — the gate inside the complete command. In order:
-the notebook's tests; a check of the notebook's shape;
+the tests inside the notebook; a check of the shape of the notebook;
 the export into the student's package; the tests of
 the package as imported; the writing of the ledger;
 the checking of the milestones. A failure stops the
@@ -4994,8 +4994,7 @@ the landmark stands complete only when every part
 stands passed on the student's code. Run with checks
 skipped, it is a demo and records nothing. Home:
 14.2.1; concept 1.2.92.
-M4 — the release tiers. The policy reads a region's
-role (core, scaffold, challenge, instructor) and the
+M4 — the release tiers. The policy reads the role of a region (core, scaffold, challenge, instructor) and the
 tier being made (student, instructor), and gives one
 move: clear, keep, or take out. Two roles stand in
 the policy with no region carrying them in the
@@ -5486,7 +5485,7 @@ use of Will's work without naming found.
 STUDY S006 (Chapter 14; TinyTorch):
 Vijay Janapa Reddi — the lead the credits page and
 the preface name, and the sole author of the paper
-of the course's teaching design. CHECKED 2026-11-09;
+of the teaching design of the course. CHECKED 2026-11-09;
 the record stands at 14.1.3: the whole text of the
 taken-down tree searched (no hit for any signature
 term), the web searched (no tie), Will's archive
@@ -8035,11 +8034,11 @@ the home page, the getting-started page, the tito
 overview and its command reference, the student
 workflow page, the instructors page, the preface,
 the credits page, and the module pages of 01, 06,
-13 and 17; both sitemaps, of the book and of
+13 and 17; both site maps, of the book and of
 TinyTorch, walked to map the whole. The installer
 script the site ships was read, and the repository
-it pulls was taken down by the installer's own
-recipe — a shallow, sparse copy of
+it pulls was taken down by the own
+recipe of the installer — a shallow, sparse copy of
 github.com/harvard-edge/cs249r_book, the folder
 tinytorch/ only — at head c6861733 (2026-11-07,
 'Release vol1-v0.8.2'). In the copy: the 20 module
@@ -8057,13 +8056,13 @@ the student builds a small machine-learning
 framework in Python on NumPy, with seven history
 milestones unlocked by completion, and a book
 chapter for each module that prints the full code.
-The site's own standing line: a preview; the
+The own standing line of the site: a preview; the
 classroom release stands set for spring 2027.
 License MIT; the package stands at 0.2.2. The lead
 named by the credits page and the preface is Vijay
 Janapa Reddi; the teaching design has its own paper
 (arXiv:2601.19107), his alone, named here as the
-project's own account of itself."""),
+own account the project gives of itself."""),
     ("scroll", """# Study S006 — the delta: what the study adds, and what was checked
 WHAT IT ADDS (charter rule 6 — only what is new):
 Nine canonical concepts, cluster M (1.2.89-1.2.97):
@@ -8071,7 +8070,7 @@ build-to-learn (1.2.89); the built stack (1.2.90);
 core and scaffold — the measured split between the
 written part and the given part (1.2.91); assessment
 by reconstruction (1.2.92); the progress ledger and
-the gated step (1.2.93); the update-preservation
+the gate (1.2.93); the update-preservation
 partition (1.2.94); the autograd tape (1.2.95);
 answers in the open (1.2.96); and measure, then
 change (1.2.97). Four foundations (1.3.113-1.3.116):
@@ -8118,8 +8117,8 @@ CHECKS RUN (the own receipts of the study):
   until module 02 stands completed. Sync was held
   off for the whole run."""),
     ("scroll", """# Study S006 — Provenance: author check (charter rule 15)
-Checked by Emise at intake, 2026-11-09. The author
-the work's own records name is its lead; the check
+Checked by Emise at intake, 2026-11-09. The author named by the own records of the
+work is its lead; the check
 is kept where the study chapters keep theirs: this
 scroll, 14.1.3.
 WHO THE WORK NAMES. The credits page and the
@@ -8129,12 +8128,12 @@ lead; the paper of the teaching design
 cites more than forty who gave to the ML Systems
 Book as a whole, unnamed one by one; the repo-wide
 list of those who committed covers the whole book
-and is not this work's author list. Named in the
+and is not the author list of this work. Named in the
 work as sparks, not authors: MiniTorch (Sasha
 Rush), micrograd and nanoGPT (Andrej Karpathy),
 tinygrad (George Hotz). The preface says openly
-that AI helped build the course — the design the
-lead's; the machine his pair programmer for
+that AI helped build the course — the design his
+own; the machine his pair programmer for
 scaffold, boilerplate, tests, and the carrying of
 kernels — with what it made checked against the
 grown frameworks.
@@ -8197,11 +8196,11 @@ notebook from the sources; completion is asked for,
 and the gate of M2 decides. The state that counts
 is read off the ledger (.tito/progress.json): a
 module stands completed when the ledger holds it,
-and the next module's completion is refused until
+and the completion of the next module is refused until
 the one before it stands there.
 M2 — the gate inside the complete command (STATED,
-a procedure the code runs in order): the notebook's
-tests; a check of the notebook's shape; the export
+a procedure the code runs in order): the tests inside
+the notebook; a check of the shape of the notebook; the export
 of the notebook into the student's package; the
 tests of the package as imported; the writing of
 the ledger; the checking of the milestones. A
@@ -8257,21 +8256,21 @@ joins them is read out of the tool, not stated
 by it.
 
 Open questions added by this study:
-Q37. Build-to-learn is this course's bet: a system
-is understood when it has been built by the
-learner's own hands. This tracker's surfaces are
+Q37. Build-to-learn is the bet of this course: a system
+is understood when it has been built by the own
+hands of the learner. The surfaces of this tracker are
 read by fresh agents often (Q33 asks what its
-battery would be). What is the tracker's
-reconstruction test: could a fresh agent, given
+battery would be). What is the reconstruction
+test of this tracker: could a fresh agent, given
 only the foundations of Section 3, rebuild a
 cluster of Section 2 — and would the gap between
 its rebuild and the scrolls measure what the
 scrolls add?
 Q38. The core/scaffold split is a dial: 976 of
 45,533 lines carry the writing the course stands
-on. The course's own paper says the setting works;
-that is the project's claim, and it stands here as
-its claim. What receipt, from outside the project,
+on. The own paper of the course says the setting
+works; that is the claim of the project, and it
+stands here as its claim. What receipt, from outside the project,
 would show the dial is set right — and does this
 tracker hold a like dial it has never measured:
 the share of its words that are claims against the
@@ -8279,12 +8278,12 @@ share that are keeping?
 Q39. The release policy names two roles — challenge
 and instructor — that no region in the sources
 carries: parts of a machine with no work to do,
-named and unbuilt. Q36 met the same shape from the
+named and not built. Q36 met the same shape from the
 other side (a gap named and not fixed). When is a
-named-but-unbuilt part a door left open on purpose,
+part named but not built a door left open on purpose,
 and when is it a defect the naming hides?
 Q40. The milestone requirements were checked
-against the tool's own traces of what the landmark
+against the own traces of the tool of what the landmark
 code runs — a claim about what a thing covers,
 checked against a trace of the thing running. This
 tracker makes covering claims of its own (the areas
