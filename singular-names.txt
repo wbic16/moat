@@ -183,3 +183,6 @@ ejhammond
 freddymeta
 dependabot
 chedeau
+richtext
+zhang
+nynexman
