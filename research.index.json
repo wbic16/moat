@@ -6,12 +6,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 16419,
-  "title": "World-model narrative \u2014 v11 (after Study S005, 2026-11-09)"
+  "chars": 17548,
+  "title": "World-model narrative \u2014 v12 (after Study S006, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 7347,
+  "chars": 8456,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 14196,
+  "chars": 15676,
   "title": "Concept map and restructuring log"
  },
  {
@@ -463,6 +463,51 @@
   "coordinate": "1.1.1/1.1.1/1.2.88",
   "chars": 1123,
   "title": "Concept: The vibe tests \u2014 a system measured by what a fresh agent can build with it"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.89",
+  "chars": 912,
+  "title": "Concept: Build-to-learn \u2014 the artifact made by hand is the lesson"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.90",
+  "chars": 895,
+  "title": "Concept: The built stack \u2014 each layer of the framework made on the one before"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.91",
+  "chars": 1290,
+  "title": "Concept: Core and scaffold \u2014 the written part and the given part, split by marks in the source"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.92",
+  "chars": 1124,
+  "title": "Concept: Assessment by reconstruction \u2014 the landmarks of the field, rebuilt with one's own code"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.93",
+  "chars": 1106,
+  "title": "Concept: The progress ledger and the gate \u2014 completion as a record, not a claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.94",
+  "chars": 1103,
+  "title": "Concept: The update-preservation partition \u2014 the student's work stands outside the updates of the course"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.95",
+  "chars": 1205,
+  "title": "Concept: The autograd tape \u2014 operations recorded, then walked back"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.96",
+  "chars": 1120,
+  "title": "Concept: Answers in the open \u2014 a course that does not rest on hiding its solutions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.97",
+  "chars": 943,
+  "title": "Concept: Measure, then change \u2014 the order of the optimization modules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1025,13 +1070,33 @@
   "title": "Defined word: lint (also: linting)"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.113",
+  "chars": 762,
+  "title": "Foundation: tensor \u2014 a number field of many axes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.114",
+  "chars": 926,
+  "title": "Foundation: gradient and autograd \u2014 the slope of the loss, found by walking the work back"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.115",
+  "chars": 801,
+  "title": "Foundation: training loop \u2014 the four moves, made until the loss falls"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.116",
+  "chars": 880,
+  "title": "Foundation: kernel, in the machine-learning sense \u2014 the small hot piece of work"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 8368,
+  "chars": 9261,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 15247,
+  "chars": 16332,
   "title": "Registry: True"
  },
  {
@@ -1041,7 +1106,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 14041,
+  "chars": 15175,
   "title": "Registry: Unknown"
  },
  {
@@ -1051,7 +1116,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 6342,
+  "chars": 7550,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1061,27 +1126,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 12947,
+  "chars": 15102,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3105,
+  "chars": 3107,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 2913,
+  "chars": 3045,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 3855,
+  "chars": 4123,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 5559,
+  "chars": 6089,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1463,5 +1528,30 @@
   "coordinate": "1.1.1/1.1.1/13.3.1",
   "chars": 522,
   "title": "Standoff references for Chapter 13 (Study S005)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/14.1.1",
+  "chars": 1743,
+  "title": "Study S006 \u2014 source record: TinyTorch, the workbench of the ML Systems Book, studied from its site and its cod"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/14.1.2",
+  "chars": 2566,
+  "title": "Study S006 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/14.1.3",
+  "chars": 1711,
+  "title": "Study S006 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/14.2.1",
+  "chars": 6183,
+  "title": "Study S006 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/14.3.1",
+  "chars": 630,
+  "title": "Standoff references for Chapter 14 (Study S006)"
  }
 ]
