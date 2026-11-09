@@ -190,11 +190,11 @@ Rules:
    longer waits only for a paper to be posted. Each day
    Emise scans the new mathematics listings of arXiv
    (the list named math/new) and picks ONE paper to
-   take in, by these tests: nearness to the clusters
-   the model already holds, so the delta can be
-   weighed; the chance of opening a new axis, taken
-   now and then on a far paper; and plainness of
-   claim — a stated result in the abstract, and no
+   take in, by these tests: how near it stands to the
+   clusters the model already holds, so the delta can
+   be weighed; the chance of opening a new axis, taken
+   now and then on a far paper; and a claim stated
+   plainly — a stated result in the abstract, and no
    surveys. A day on which no paper passes is an
    honest outcome, and is recorded as one: no pick is
    ever forced. For each paper she picks, she first
@@ -214,8 +214,9 @@ Rules:
    Then, in one unbroken pass (the rule of immediacy):
    the paper is downloaded in its HTML form, read
    whole, taken in under every rule of this charter,
-   and journaled in mastery.phext — one entry per
-   paper, on the PROCESS: how it was picked, what the
+   and its journal entry written in mastery.phext —
+   one entry per paper, on the PROCESS: how it was
+   picked, what the
    skim foresaw, what the reading changed, and what
    the taking-in did to the model. The AFTER record
    weighs the same fields the BEFORE record named, as
@@ -235,7 +236,7 @@ Rules:
    signs: the model learning to foresee the stream it
    samples. The same weighing — skim, before, after —
    binds a paper Will posts, when it lands; a study is
-   exempt, for a study holds no Index to foresee.
+   not weighed, for a study holds no Index to foresee.
 
 Layout:
 - 1.1.1/1.1.1/1.1.x  charter, narrative, source index, Research Oracle ledger
@@ -4283,6 +4284,12 @@ tracker keeps both, and this scroll marks the
 difference.
 Builds on: kernel in the synthesis sense (1.3.44);
 tensor (1.3.113)."""),
+    ("scroll", """Defined word: immediacy
+immediacy (word coined by this phext, charter rule 17,
+2026-11-09): the rule that the steps of a taking-in follow
+one another with no gap between them — pick, download, read,
+take in, write the journal — all in one pass, none of them
+left for a later day."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and

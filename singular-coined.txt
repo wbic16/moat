@@ -46,3 +46,4 @@ shellcode
 swizzle
 lint
 swizzled
+immediacy
