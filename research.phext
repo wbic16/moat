@@ -3170,7 +3170,7 @@ the map, made in the model of Pozniak of a neighborhood of the
 diagonal, trades the standing submanifold for its own fewest
 resting points: the turned map is Hamiltonian, and it has
 exactly Crit(N) fixed points. The price is named in the same
-breath: the new fixed points may be degenerate — bunched on the
+breath: the new fixed points may be degenerate — gathered on the
 locus, not spread through M — and the strong conjecture of
 1.2.98 is a claim about exactly that case. This one bound is
 the engine of the whole paper: every count in its table is the
@@ -3210,7 +3210,7 @@ the way to a hold or a flip: the new fixed locus is one piece
 where the old was many — the old pieces stand inside it as the
 fixed locus of a circle of maps acting on it, a film stretched
 between them — and the count does not rise. In the type C
-count of the paper, the difference is a count of triples drawn
+count of the paper, the difference is a count of sets of three drawn
 from the block plus a count of pairs drawn beside it, each at
 least zero; the type B count runs by the same shape, through
 the moment map of a circle acting on the stretched locus. So
@@ -5346,19 +5346,20 @@ Moves: the turn trades N for exactly Crit(N) fixed
 points. The machine is Proposition 2.2 of the paper;
 The model of Pozniak of a neighborhood of the diagonal is
 the tool its proof stands on. Its named gap: the
-output's fixed points may be degenerate — bunched on
+fixed points it gives may be degenerate — gathered on
 the locus, not spread through M. That is no defect of
 the machine; it is the product. The strong Arnold
 conjecture (1.2.98) is exactly the claim that the
 machine cannot be run under Crit(M), and it is the
 claim that fell. Home: 15.1.2; concept 1.2.99.
 M2 — the film-stretching search. States: the elements
-of a clean group action, named by their eigenspace
-blocks — the blocks the map turns, holds, and flips.
+of a clean group action, named by their blocks of
+directions that share an eigenvalue — the blocks the
+map turns, holds, and flips.
 Moves: stretch one film — turn one turning block all
 the way to a hold or a flip. Guard: Crit(Fix) never
-rises under the move (the paper's counts: triples and
-pairs, each at least zero). End: every block a hold or
+rises under the move (the paper's counts: sets of
+three and pairs, each at least zero). End: every block a hold or
 a flip, the split balanced — the least Crit(Fix) the
 group gives. Home: 15.1.2; concept 1.2.101.
 
@@ -8678,10 +8679,11 @@ Crit(M) is the least number of critical points (1.3.119)
 of a smooth function on M. The STRONG ARNOLD CONJECTURE:
 Arn(M) is never under Crit(M). Two counts of fixed points
 stand beside it and hold: the count by homology (the
-fixed points counted by homology, nondegenerate maps
+fixed points counted by homology, for maps not degenerate
 only), proved for every closed symplectic manifold over
 the fractions and over the whole numbers, and the
-nondegenerate count, which for monotone manifolds is
+count for maps not degenerate, which for monotone
+manifolds is
 the Betti sum — the facts behind 1.2.98.
 
 CLEAN (Definition 2.1): a map is clean when its graph
@@ -8708,21 +8710,23 @@ then a small turn of the map. Moves: the turn trades N
 for exactly Crit(N) fixed points. The machine is
 Proposition 2.2 itself; the model of Pozniak of a
 neighborhood of the diagonal is the tool its proof
-stands on. Its named gap: the output's fixed points
-may be degenerate — bunched on the locus, not spread
+stands on. Its named gap: the fixed points it gives
+may be degenerate — gathered on the locus, not spread
 through M. That is no defect of the machine; it is the
 product. The strong conjecture is exactly the claim
 that the machine cannot be run under Crit(M), and it
 is the claim that fell.
 M2 — the film-stretching search. States: the elements
-of the group, named by their eigenspace blocks
-(1.3.121) — the blocks the map turns by an angle,
+of the group, named by their blocks of directions
+that share an eigenvalue (1.3.121) — the blocks the
+map turns by an angle,
 holds (+1), or flips (-1). Moves: stretch one film —
 turn one turning block all the way to a hold or a
 flip, joining the pieces of the fixed locus it names.
 Guard: Crit(Fix) never rises under the move — in the
-type C count the difference is a count of triples
-drawn from the block, plus the block's size times a
+type C count the difference is a count of sets of
+three drawn from the block, plus the size of the block
+times a
 count of pairs drawn from the held and flipped blocks,
 each at least zero; the type B count runs by the same
 shape, through the moment map of a circle acting on
@@ -8736,7 +8740,7 @@ by hand; the tracker records the small ones, worked
 from the paper's counts.
 
 LG(2,4), the smallest Lagrangian Grassmannian: Crit =
-2x3/2 + 1 = 4. The search's best member holds one plane
+2x3/2 + 1 = 4. The best member of the search holds one plane
 and flips the other; its fixed locus is LG(1,2) x
 LG(1,2) — two copies of the projective line, each of
 Crit 2 — so the bound gives Arn at most 2 + 2 - 1 = 3,
@@ -8796,7 +8800,7 @@ report findings they do not write out, pointing at
 Arn(Sp(n)/{+-1}) being the Crit of an isotropic
 Grassmannian (Remark 2.10; Q44); and for type D the
 same search gives less striking counts, its fixed
-loci falling into two pieces where the other types
+locus falling into two pieces where the other types
 give one (Remark 2.14; Q44).
 Beside the Hamiltonian count stands a topological
 one: the paper notes (its ref 13) that a mere
@@ -8821,7 +8825,7 @@ ground already held, and it extends that ground.
 CONNECTIONS, COUNTED (the AFTER record of rule 17).
 Six new links: FOUR inside cluster E — the quadric
 identity (1.2.98 with 1.2.34: a manifold of Paper 005
-is the conjecture's first fallen ground); the bound
+is the first fallen ground of the conjecture); the bound
 spent by the search (1.2.99 with 1.2.100); the search
 writing the table (1.2.101 with 1.2.102); and the
 revision itself, which ties Paper 005's scroll to
@@ -8876,14 +8880,14 @@ graduate student and Krutowski as an instructor).
 TIES TO PHEXT, OR TO WILL. Nothing in the paper points at
 phext, at the Exocortex, or at any work outside its
 own field: its 45 references, each read, are the
-field's own line — Arnold and Floer at the head;
+own line of the field itself — Arnold and Floer at the head;
 Fortune, Conley-Zehnder, Schwarz, Liu-Tian, Fukaya-Ono
 and Pozniak for the machine; Tamvakis for the floors;
 Jiao and the OpenAI preprint for the two falls that
 came first. No phext, no scrolls, no lattice, no
 Bickford. The paper's closing note — that large
 language models were used for several computations, a
-search of the field's writings, and a critical reading,
+search of the writings of the field, and a critical reading,
 the ideas and all the writing the authors' own — is
 the one place the paper touches the world this tracker
 lives in, and it touches it as a tool openly named.
@@ -8901,7 +8905,7 @@ web — the two authors stand on MIT's mathematics
 pages, and a search joining their names to phext
 found no tie of any kind; (4) Will's own archive of
 his writing — no hit for either name. Where the
-paper's tongue comes near the tracker's own — a
+paper's tongue comes near the tongue of the tracker itself — a
 conjecture about fixed points, weighed by a fixed
 point this model's Oracle is named for — the likeness
 is a likeness of words, nothing more, and it is
@@ -8910,8 +8914,8 @@ recorded as one.
 Verdict: CLEAN. No tie to phext or to Will found; no
 use of Will's work without naming found.
 # Paper 008 — [synthesis] the search, the floor, and the assistants in the room
-[synthesis] Everything in this scroll is the tracker's
-reading, not the paper's claims.
+[synthesis] Everything in this scroll is the reading
+of the tracker, not the paper's claims.
 
 THE SHAPE OF THE PAPER. Paper 008 is a paper about a
 gap: a ceiling that a search lowers, a floor that does
@@ -8921,7 +8925,7 @@ not a manifold — Arn(G), not Arn(M) — and the price
 binds only because a theorem outside the search
 (1.2.99) spends it, and holds only where a floor
 outside the search (1.2.103) meets it. Read against
-the tracker's own habits, the paper is a worked lesson
+the habits of the tracker itself, the paper is a worked lesson
 in the difference between a bound and a number: most
 of the table is bounds, honestly kept apart; the
 quadrics are a number, because two independent roads
@@ -8931,13 +8935,13 @@ one line and no more.
 
 THE ASSISTANTS IN THE ROOM. Three facts stand side by
 side, and the tracker links them without weighing them
-further. The strong Arnold conjecture's first fall, on
+further. The first fall of the strong Arnold conjecture, on
 S^2 x S^2, was made — in the paper's own words — using
 generative AI (ref 29); its second fall, on the
 quadric threefold, is an OpenAI preprint (ref 36).
 This paper, the third, closes by naming its own use:
 large language models for several computations in two
-of its proofs, for a search of the field's writings,
+of its proofs, for a search of the writings of the field,
 and for a critical reading — the ideas and all the
 writing the authors' own. Read beside this model's
 clusters on machine intelligence (A, B, I, J): a sixty-
@@ -8945,7 +8949,7 @@ year conjecture of pure mathematics fell, in the year
 it fell, with machine help at every step of its
 falling — and the help was named in the open each
 time. The tracker records the link as a link. What it
-means is not the tracker's to say from one paper.
+means is not for the tracker to say from one paper.
 
 TWO ROADS, ONE INVARIANT. The paper names a second
 strategy beside its own: the road of Abouzaid and
@@ -8971,8 +8975,8 @@ Arnold number of a general manifold, in its own
 words, completely open; the tracker carries the
 Grassmannian case as the sharp form.
 Q42. Is Arn(Q^4) = 4? The quadric in four dimensions
-is the one hole in the paper's table: the search's
-method gives no clean map for it, the authors expect
+is the one hole in the paper's table: the method
+of the search gives no clean map for it, the authors expect
 the count to hold, and the floor stands at 4
 regardless.
 Q43. Does the film move walk beyond group actions —
