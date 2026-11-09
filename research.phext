@@ -217,7 +217,7 @@ plain account of the making at 1.5.7-1.5.8; the standing record
 drawn a fifth time (274 entries); 0 merges, 0 splits, 0 endings.
 Full record at 1.1.5. Next pass due at Paper 010 or 100 canonical
 concepts.
-# World-model narrative — v11 (after Study S005, 2026-11-09)
+# World-model narrative — v12 (after Study S006, 2026-11-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -484,6 +484,30 @@ not a sample of the paper stream. What moves is the map:
 the model now holds a worked example of the thing Paper
 006 priced in the abstract — a structure an agent can be
 checked against, shipped and in daily use.
+
+Added by Study S006 (a course, not a paper): the
+story gains its ground floor. Until now the model
+held the systems the papers describe — firms of
+agents, harnesses, mixtures of experts, attention —
+in the language the papers speak, which is numbers.
+TinyTorch (Chapter 14) is the layer under that
+language, built by hand: the tensor the numbers
+live in, the tape that finds their slopes, the loop
+that turns slopes into learning, and the small hot
+kernels where the time goes (1.2.89-1.2.97). It is
+also the first source here whose subject is learning
+itself: a course that measures its students by what
+they can rebuild — the landmarks of the field's
+history, re-made with their own code — and keeps
+their standing in a ledger a gate of checks writes.
+The Oracle does not move; a study is not a sample of
+the paper stream. What moves is the depth of the
+map: the model's claims about machines now stand on
+a layer where the machines are small enough to be
+made by one pair of hands, in the open, with the
+answers printed — and the tracker records, as a
+question (Q38), whether its own keeping could stand
+the same light.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -630,6 +654,30 @@ Study S005 — github.com/meta/astryx
   8 new canonical concepts (1.2.81-1.2.88), 0 canonical
   scrolls revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/13.1.x (synthesis at 13.2.x)
+
+Study S006 — mlsysbook.ai/tinytorch and
+github.com/harvard-edge/cs249r_book (a course, not
+a paper)
+  'TinyTorch' — the hands-on workbench of the ML
+  Systems Book (Harvard CS249r), lead Vijay Janapa
+  Reddi: a 20-module course in which the student
+  builds a machine-learning framework in Python on
+  NumPy, with a tool (tito), seven history milestones,
+  and a book chapter per module printing the full
+  code. Studied 2026-11-09 from its contents: the
+  site read (home, getting started, the tito
+  reference, the workflow, the instructors page, the
+  preface, the credits, four module pages in depth);
+  the repo taken down by the installer's own recipe
+  at head c6861733 (1,366 files in the tinytorch
+  folder); the build surface counted from the
+  sources (239 solution regions, 54 of them core —
+  976 lines the student tier clears); and the
+  workflow run for module 01 on both of its paths.
+  Taken in 2026-11-09 as a SOURCE STUDY (charter
+  rule 12): 9 new canonical concepts (1.2.89-1.2.97),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/14.1.x (synthesis at 14.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -750,7 +798,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (88 canonical concepts after Study S005)
+CLUSTERS (97 canonical concepts after Study S006)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -862,6 +910,29 @@ is the first cluster whose source is a living code base
 rather than a text; it connects to cluster I at the
 skeleton (1.2.57) and to the keeping of this tracker itself at
 the standing record (1.4.x).
+
+Cluster M — Learning by building (Study S006,
+1.2.89-1.2.97). What a course is, when the artifact is
+the lesson. The making itself is the way in (1.2.89);
+the framework rises as a stack, each layer built on
+the student's own earlier layers (1.2.90); the writing
+is split from the given by marks in the source — core
+against scaffold, 976 lines against 45,533 (1.2.91);
+the measure is reconstruction — the landmarks of the
+field's history re-made with one's own code (1.2.92);
+completion is a ledger record a gate of checks writes,
+not a claim the student makes (1.2.93); the student's
+work stands outside the course's own updates, behind
+a partition the tooling keeps (1.2.94); inside the
+framework, the autograd tape records the forward work
+so the backward walk can find the slopes (1.2.95);
+the answers stand in the open, and the measure moves
+to the building (1.2.96); and the optimization third
+of the course is one discipline — measure first, then
+change (1.2.97). NOTE: cluster M is the ground floor
+of clusters B, D and J: the systems those papers
+describe are the grown kin of the small framework
+this course has its students build.
 
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
@@ -989,6 +1060,14 @@ Addendum 2026-11-09 (Study S005): 8 concepts added (cluster L,
 pass stands due at Paper 010 or 100 canonical concepts, now
 12 concepts away. Standoff map for cluster L (1.2.81-1.2.88):
 foundations 1.3.107-1.3.110, 1.3.85, 1.3.33, 1.3.41.
+
+
+Addendum 2026-11-09 (Study S006): 9 concepts added (cluster M,
+97 in all); foundations 1.3.113-1.3.116 added. No restructuring
+triggered — the next pass stands due at Paper 010 or 100
+canonical concepts, now 3 concepts away. Standoff map for
+cluster M (1.2.89-1.2.97): foundations 1.3.113-1.3.116, 1.3.40,
+1.3.85, 1.3.33.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -2622,6 +2701,195 @@ how fast the good building fades as the talk grows.
 What is measured is not the agent: it is whether the
 system's own words about itself are enough to build
 with.
+# Concept: Build-to-learn — the artifact made by hand is the lesson
+Source: Study S006, the design of the course as its pages and its code state it. NEW in Study S006.
+
+Some systems are learned by reading about them, and
+some only by making them. TinyTorch bets the whole
+course on the second: the student does not read about
+a tensor, an autograd engine, a training loop — the
+student makes each one, in order, and the making is
+the lesson. The text that goes with each part (the
+problem, the idea, the code, a worked trace) is built
+around the making, not in place of it. The bet has a
+price: the course can only teach what a student can
+make in the time a module takes, so each part is cut
+to the size of one sitting — which is what the split
+of 1.2.91 is for. See also the level-zero rule of
+this tracker (charter rule 9): the same bet, laid on
+words — nothing is held that was not built up from
+the ground.
+# Concept: The built stack — each layer of the framework made on the one before
+Source: Study S006, the module map and the sources of modules 01-13. NEW in Study S006.
+
+The framework is not made all at once; it is stacked.
+Module 01 makes the tensor; 02-05 make the parts that
+stand on it (activations, layers, losses, the loading
+of data); 06 makes the autograd engine that the parts
+of 01 already point at — module 01 carries the fields
+and the class the engine will fill, marked in the
+source for module 06; 07-08 close the training loop;
+09-13 build the architectures (vision, then language)
+on the trained stack. Each layer is a working thing
+before the next begins, and the later layers import
+the earlier ones through the student's own exported
+package — the stack the student stands on is the
+stack the student made. The order is the teaching:
+no layer is used before it has been built.
+# Concept: Core and scaffold — the written part and the given part, split by marks in the source
+Source: Study S006, the solution policy of the tito tool and the counts of the study. NEW in Study S006.
+
+Every implementation in the course sources is cut
+into regions, and each region carries a role, marked
+in the source itself. The core regions are the ones
+the student writes: for the student, their bodies
+are cleared and an error stands in their place until
+the student fills them. The scaffold regions ship
+solved — helpers, shape checks, the patterns that
+come back module after module. The split is the
+course's answer to a hard question: how much of a
+real system can a student write and still finish?
+Its measured answer: 54 core regions, 976 lines of
+the 45,533 in the module sources — about one line
+in fifty. The rest is given, in the open: the same
+source serves the student tier and the instructor
+tier, and one shared policy decides for each region
+and each tier whether it is cleared, kept, or taken
+out. The policy stands in one place because it once
+stood in two, and the two disagreed — in September
+2026 the student path handed out the full solutions
+by mistake (the tool's own record, bug 1684), and
+the fix was to make the split one machine with one
+home.
+# Concept: Assessment by reconstruction — the landmarks of the field, rebuilt with one's own code
+Source: Study S006, the milestone system of the site and the code. NEW in Study S006.
+
+The course does not end a stage with a test alone.
+At seven points it asks the student to rebuild a
+landmark of the field's own history with the code
+they have made so far: the perceptron of 1958, the
+XOR crisis of 1969, the MLP revival of 1986, the CNN
+revolution of 1998, the transformer era of 2017,
+serving as MLPerf tells it (2018), and custom
+kernels (2024). Each landmark names the modules it
+needs, and it stands complete only when every part
+it names has been run and has passed on the student's
+own exported code — the history is not read, it is
+re-made, and the re-making is the measure. The
+requirements were themselves checked against the
+tool's own traces of what the landmark code runs
+(the audit recorded in the milestone code, 2026).
+Run with its checks skipped, a landmark is a demo
+and records nothing: the course keeps the difference
+between seeing a thing run and having made it run.
+# Concept: The progress ledger and the gated step — completion as a record, not a claim
+Source: Study S006, the tito tool and the run of the study. NEW in Study S006.
+
+A module is complete when a record says so, and the
+record is earned through a gate. The gate, inside
+the complete command: the notebook's own tests; a
+check of the notebook's shape; the export of the
+notebook into the student's package; the tests of
+the package as imported; and only then the writing
+of the ledger — a small file (.tito/progress.json)
+holding the started and completed modules. Every
+later step reads the ledger: the next module's
+completion is refused until the one before it stands
+in the ledger as completed, and the milestones
+unlock from what the ledger holds. The shape is
+worth naming: the claim 'I finished' is not taken
+from the student; it is the last step of a pipeline
+whose earlier steps are checks, and the record is
+written by the tool, not by the person it is about.
+Run end to end in the study (14.1.2): the gate
+passed for module 01, the ledger moved, and the
+refusal for module 03 was shown.
+# Concept: The update-preservation partition — the student's work stands outside the course's updates
+Source: Study S006, the update command of the tito tool. NEW in Study S006.
+
+A course that updates itself under its students has
+to say, ahead of time, what an update may touch and
+what it may never touch. The update command carries
+the two lists in its code. Updatable: the module
+sources, the tool, the tests, the milestones, the
+data sets, and a short list of files. Preserved: the
+folder of the student's notebooks, the environment,
+and the .tito folder with its ledger — and, inside
+the package, the core the student's exports built,
+while the package's own door file still updates.
+Before any update runs, the tool copies the kept
+heart — the progress files, the notebooks, the built
+core — into a snapshot folder stamped with the time.
+The newest release is found over a checked
+connection; if it cannot be reached, the command
+says so and changes nothing. The partition is an
+invariant the tooling keeps, not a promise the
+student is asked to trust: the lists are the code.
+# Concept: The autograd tape — operations recorded, then walked back
+Source: Study S006, module 06 and the fields module 01 lays down for it. NEW in Study S006.
+
+The backward pass needs to know what happened in
+the forward pass, in the order it happened. The
+engine of module 06 keeps that as a tape of recorded
+operations: while a tracking switch stands on, and
+an input of an operation asks for gradients, the
+operation is written down — its kind, its inputs,
+its output — as a node of a graph. The backward call
+then walks the graph in the order opposite to the
+making: a sorting of the nodes so that each is
+visited after all that used it, one pass, the
+gradients of shared inputs summed as they meet. At
+the end of the walk the whole tape is let go in one
+pass. Module 01 already carries the shape of this
+machine before it exists: the fields for the
+gradient and for the node stand in its tensor from
+the start, and its backward raises an error that
+says, in effect, not yet. The course states its own
+cuts against the grown systems plainly: one object
+per call in place of a carried context; the gradient
+filled on every visited tensor, not only the leaves;
+the tape freed whole, not node by node.
+# Concept: Answers in the open — a course that does not rest on hiding its solutions
+Source: Study S006, the book, the start command, and the site. NEW in Study S006.
+
+The answers to every exercise of this course are
+public: the book that goes with the modules prints
+the full working code of each one, and the default
+start command hands out the solved notebook. What
+is graded, then, cannot be the having of the answer.
+The course moves the weight to two other places: the
+tests that run against the student's own exported
+package (the answer copied is still the student's to
+keep running), and the milestones, which pass only
+when the landmark runs on the student's code. The
+exercise tier — the start that clears the core
+regions — stands ready for the classroom the course
+is pointed at (its full release is set for spring
+2027), and the tool says in its own words that the
+preview ships the solutions first. A course can be
+built this way when its measure is the building and
+the re-making, not the keeping of secrets; whether
+the measure holds from outside the project is a
+question the design leaves open (Q38).
+# Concept: Measure, then change — the order of the optimization modules
+Source: Study S006, modules 14-19 and their order in the map. NEW in Study S006.
+
+The last third of the course is one discipline in
+six parts, and the order is the discipline: profiling
+first (14) — find where the time and the memory go;
+then the changes that shrink the work — quantization
+(15) and compression (16); then the changes that
+speed the work — acceleration (17) and memoization
+(18); and benchmarking (19) over all of it, the
+measure that says whether a change earned its place.
+No change is taught before the measure that would
+judge it, and the capstone runs the student's whole
+framework against the grown ones on shared ground.
+The pattern is older than the course: a change
+without a measure is a guess, and a measure taken
+after the fact can be bent to fit the change. Put
+the measure first and the change has to answer to
+something it did not choose.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -3682,6 +3950,74 @@ Study S005, 2026-11-09): the running of a rule checker
 (1.3.110) over code, and the tool that does it; a lint
 rule is one stated rule the checker holds.
 See 1.2.86.
+# Foundation: tensor — a number field of many axes
+A tensor is a field of numbers laid out on axes: one
+axis makes a line of numbers (a vector, 1.3.7), two
+axes make a table, three or more make fields no page
+can draw, still counted by the length of each axis.
+The word names the shape's promise: every place in
+the field is reached by one index per axis, and the
+field can be read in an order the axes set down —
+the order in memory is part of what a tensor is, and
+two tensors with the same numbers in a different
+order of memory are different things to a machine
+that reads them fast. The work of machine learning
+is, at the bottom, work on tensors: the inputs, the
+weights (1.3.40), and every field between them.
+Builds on: vector and distance (1.3.7).
+# Foundation: gradient and autograd — the slope of the loss, found by walking the work back
+A gradient is the slope of one number against
+another: how much the end number moves when a number
+inside the work moves a little. Training (1.3.40)
+is steered by the gradient of the loss — the score
+of wrongness — against every weight: each weight is
+nudged against its slope, a small step at a time.
+Finding the slopes by hand for a large network is
+beyond anyone; autograd (the machine finding of
+gradients) finds them by rule. While the work runs
+forward, each step is written down; then the steps
+are walked back in the opposite order, and the slope
+of the end is handed from each step to the steps
+that fed it, by the known slope of each kind of
+step. The whole of it rests on one fact of the
+calculus: the slope of a chain is the product of
+the slopes of its links.
+Builds on: neural network, weights, training (1.3.40).
+# Foundation: training loop — the four moves, made until the loss falls
+A training loop is the round a learning machine
+turns while it learns, the same four moves in the
+same order: (1) the forward pass — the inputs run
+through the network and a guess comes out; (2) the
+loss — the guess is scored against the known answer,
+one number for how wrong it is; (3) the backward
+pass — the gradient of the loss is found (1.3.114);
+(4) the step — every weight is nudged a little
+against its gradient, by a rule for the size of the
+nudge. Then the round turns again, over more data,
+until the loss stops falling or the data runs out.
+Everything a framework exists to do is one of these
+four moves or the keeping of them.
+Builds on: gradient and autograd (1.3.114); neural
+network, weights, training (1.3.40).
+# Foundation: kernel, in the machine-learning sense — the small hot piece of work
+In machine learning, a kernel is a small, named
+piece of number work that runs over tensors — a sum
+over a sliding window, a product of two fields, a
+softening of scores into shares — small enough to
+hold in the head, hot enough to be where the time
+goes. Kernels are the units the systems work of the
+field is made of: they are counted, timed, joined
+together so the memory is touched once instead of
+three times, and written again for each kind of
+machine that will run them.
+This word is not the kernel of 1.3.44: there, a
+kernel is the pattern a high-level synthesis tool
+works from. The two fields took the same word for
+the small thing at the center of the work; the
+tracker keeps both, and this scroll marks the
+difference.
+Builds on: kernel in the synthesis sense (1.3.44);
+tensor (1.3.113).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -3818,9 +4154,27 @@ and the own six pages of this section. Nothing the model
 carries has yet been found against, and it still holds
 no worked example of its own making.
 
+The counts at the seventh drawing (2026-11-09, after Study
+S006): 305 entries in the lists that follow. True 157
+(137 by definition, 20 by receipt). Unknown 148 (126 by
+the say-so of a source, 14 reasoned links, 7 open
+questions, 1 weighed estimate). False 0. Fiction 0. The
+new receipts are the checks of the study itself: its
+source record (14.1.1), its delta with the checks run in
+it (14.1.2), and the fifth author check (14.1.3) — each
+standing True on the checking of Emise, run at the
+taking-in of the study under charter rule 15: the tree
+of the course counted and read, its build surface
+counted from the sources, and its workflow run for one
+module on both of its paths. The living registry holds
+311 entries — the 305 listed here and the own six pages
+of this section. Nothing the model carries has yet been
+found against, and it still holds no worked example of
+its own making.
+
 How this section covers itself. The lists that follow show the
-registry as drawn the sixth time, from the phext as it stood after
-Study S005 (sha256 0d11ee...): every scroll the phext holds but
+registry as drawn the seventh time, from the phext as it stood after
+Study S006 (sha256 SHA6TK...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
@@ -4257,6 +4611,30 @@ Section 5 updated under rule 16 — the machines at
 researchers at 1.5.6). The Lean model was re-checked
 over the new registry the same day; its instance
 theorem holds.
+
+2026-11-09 — the registry is drawn a seventh time, at the
+taking-in of Study S006 (research.phext sha256 SHA6TK...).
+311 entries, one for each of the phext's 311 scrolls:
+True 163 (143 by definition, 20 by receipt), Unknown
+148, False 0, Fiction 0. 18 entries are first entries,
+for the scrolls Study S006 added: nine concepts of
+cluster M (1.2.89-1.2.97, standing Unknown on the
+say-so of the study), four foundations (1.3.113-1.3.116,
+by definition), and the five scrolls of Chapter 14 —
+among them three stand True on the ground of a checking
+receipt (the source record 14.1.1, the delta 14.1.2,
+and the fifth author check 14.1.3, the checks of Emise
+run at the taking-in). No standing changed: nothing in
+the study fought, confirmed, or settled a claim the
+model held — a study adds ground beside the stream, and
+the Oracle does not move. The standing record was
+re-drawn in the same pass (the lists of Section 4 made
+from the new registry; the areas of Section 5 updated
+under rule 16 — the machines at 1.5.2, the counts at
+1.5.3, the reference counts at 1.5.4, the path at 1.5.5,
+the researchers at 1.5.6). The Lean model was re-checked
+over the new registry the same day; its instance
+theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -4425,6 +4803,43 @@ layers over a page. Move: a closing key is taken by the
 top layer only; a dialog gives up its close to a layer
 above it. Home: 13.2.1.
 
+Study S006 (Chapter 14; the review stands at 14.2.1):
+M1 — the path of a module. States: locked, ready,
+started, completed. The state that counts is read off
+the ledger (.tito/progress.json); the next module's
+completion is refused until the one before it stands
+completed in the ledger. Home: 14.2.1.
+M2 — the gate inside the complete command. In order:
+the notebook's tests; a check of the notebook's shape;
+the export into the student's package; the tests of
+the package as imported; the writing of the ledger;
+the checking of the milestones. A failure stops the
+line where it stands. Home: 14.2.1; concept 1.2.93.
+M3 — the unlocking of a milestone. Each landmark is
+cut into parts; each part names the modules it needs;
+the landmark stands complete only when every part
+stands passed on the student's code. Run with checks
+skipped, it is a demo and records nothing. Home:
+14.2.1; concept 1.2.92.
+M4 — the release tiers. The policy reads a region's
+role (core, scaffold, challenge, instructor) and the
+tier being made (student, instructor), and gives one
+move: clear, keep, or take out. Two roles stand in
+the policy with no region carrying them in the
+sources. Home: 14.2.1; concept 1.2.91.
+M5 — the update partition. Two lists in the code:
+what an update may write over, and what must stand
+(the notebooks, the environment, the .tito folder,
+the built core). A snapshot of the kept heart is
+taken before the update; an unreachable release
+changes nothing. Home: 14.2.1; concept 1.2.94.
+M6 — the autograd tape. With tracking off, an
+operation computes and is forgotten; with it on and
+a gradient asked, the operation is recorded as a
+node; the backward walk visits the nodes in the
+opposite order of their making and lets the tape go
+in one pass at the end. Home: 14.2.1; concept 1.2.95.
+
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
 base. States: code bases mixing what was meant with what
@@ -4474,6 +4889,14 @@ reading at the top — never inside a part, for the parts
 hold no state of it. The work states the values and the
 layers; the machine is the lens of this tracker. Home:
 13.2.1. [synthesis]
+
+M7 (Study S006) — the two courses in one source. One
+module file, two starts: the default hands out the
+solved notebook; the exercise start clears the core.
+The ledger does not record which mode a completion
+came by. The work ships both and states each; the
+machine that joins them is the lens of this tracker.
+Home: 14.2.1. [synthesis]
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
@@ -4604,11 +5027,11 @@ Fiction (a claim is re-marked as show). No step enters
 True without a checking receipt. Every step is written
 in the record of steps (1.4.6), with its receipt.
 
-THE COUNTS, AT THE SIXTH DRAWING (2026-11-09, Study
-S005): the living registry holds 293 entries, one for
-each scroll of this phext. True 155 (138 by definition,
-17 by receipt). Unknown 138 (117 by the say-so of a
-source, 13 reasoned links, 7 open questions, 1 weighed
+THE COUNTS, AT THE SEVENTH DRAWING (2026-11-09, Study
+S006): the living registry holds 311 entries, one for
+each scroll of this phext. True 163 (143 by definition,
+20 by receipt). Unknown 148 (126 by the say-so of a
+source, 14 reasoned links, 7 open questions, 1 weighed
 estimate). False 0. Fiction 0. Most of what this model
 holds about the world stands Unknown, and the counts
 saying so is the fidelity working, not failing.
@@ -4637,7 +5060,7 @@ or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
 different, more and less, rule, choice, cost. There are
-75 foundation scrolls, laid down as the work called for
+79 foundation scrolls, laid down as the work called for
 them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
@@ -4648,7 +5071,10 @@ attention kit with Paper 007 (1.3.92-1.3.99); memory,
 register, stack, and buffer with Study S004
 (1.3.102-1.3.105); and design token, custom property
 and layer, module graph, and rule checker with Study
-S005 (1.3.107-1.3.110). The state machine at 1.3.85 is the
+S005 (1.3.107-1.3.110); and tensor, gradient and
+autograd, the training loop, and kernel in the
+machine-learning sense with Study S006
+(1.3.113-1.3.116). The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
 DEFINED WORDS (the door of the register stands at 1.3.46;
@@ -4665,7 +5091,7 @@ are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 13.3.1 — twelve of them). The raw
+3.3.1, and so on to 14.3.1 — thirteen of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -4759,10 +5185,16 @@ contents). Chapter 13. A study. 8 concepts (cluster L).
 The first work taken in whose maker is a company rather
 than a paper's authors; its author check stands at
 13.1.3.
+14. STUDY S006 — 2026-11-09 — TinyTorch, the workbench
+of the ML Systems Book (Reddi; the repo
+harvard-edge/cs249r_book, studied from its site and
+its contents, and run for one module). Chapter 14.
+A study. 9 concepts (cluster M).
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 010 or 100 canonical concepts.
-The open questions of the tracker stand at Q36.
+pass falls due at Paper 010 or 100 canonical concepts —
+the count stands at 97, three away. The open questions
+of the tracker stand at Q40.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -4878,14 +5310,26 @@ handles and the name (no author found; the one surname
 hit is a string artifact). No tie to phext found; no
 use of Will's work without naming found.
 
-THE COUNT: 52 named researchers and one company — 39
-across the seven papers; 12 named for the studies of
+STUDY S006 (Chapter 14; TinyTorch):
+Vijay Janapa Reddi — the lead the credits page and
+the preface name, and the sole author of the paper
+of the course's teaching design. CHECKED 2026-11-09;
+the record stands at 14.1.3: the whole text of the
+taken-down tree searched (no hit for any signature
+term), the web searched (no tie), Will's archive
+searched for the names and handles (no author found;
+the 'reddi' hits are 'Reddit'). No tie to phext
+found; no use of Will's work without naming found.
+
+THE COUNT: 53 named researchers and one company — 39
+across the seven papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
-behind two studies; the three of Aeneas; and the eight
-handles of Study S005); and Aleph One — plus the
+behind two studies; the three of Aeneas; the eight
+handles of Study S005; and the lead of Study S006);
+and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Four checks stand run (Papers 006 and 007,
-Studies S004 and S005), each clean, each recorded in
+Study S005. Five checks stand run (Papers 006 and 007,
+Studies S004, S005 and S006), each clean, each recorded in
 its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -7351,5 +7795,278 @@ Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, i
 - 1.3.109 module graph — who reads whom
 - 1.3.110 rule checker — a tool that reads code against stated rules
 - 1.3.85 state machine (for the machines of 13.2.1)
+- 1.3.33 program, runtime, state
+- 1.3.41 graph — nodes, edges, and program graphs
+# Study S006 — source record: TinyTorch, the workbench of the ML Systems Book, studied from its site and its code 2026-11-09
+What was read. The public site (mlsysbook.ai/tinytorch):
+the home page, the getting-started page, the tito
+overview and its command reference, the student
+workflow page, the instructors page, the preface,
+the credits page, and the module pages of 01, 06,
+13 and 17; both sitemaps, of the book and of
+TinyTorch, walked to map the whole. The installer
+script the site ships was read, and the repository
+it pulls was taken down by the installer's own
+recipe — a shallow, sparse copy of
+github.com/harvard-edge/cs249r_book, the folder
+tinytorch/ only — at head c6861733 (2026-11-07,
+'Release vol1-v0.8.2'). In the copy: the 20 module
+sources read at map level and four in depth (01,
+06, 13, 17); the tito tool; the tests; the book
+chapters that go with the modules; the update
+command and the solution policy read in full. The
+package was then installed in a copy of the tree
+and the student workflow run for module 01 (the
+receipts at 14.1.2).
+What the work is. TinyTorch is the hands-on
+workbench of the ML Systems Book, the book of
+Harvard course CS249r: a 20-module course in which
+the student builds a small machine-learning
+framework in Python on NumPy, with seven history
+milestones unlocked by completion, and a book
+chapter for each module that prints the full code.
+The site's own standing line: a preview; the
+classroom release stands set for spring 2027.
+License MIT; the package stands at 0.2.2. The lead
+named by the credits page and the preface is Vijay
+Janapa Reddi; the teaching design has its own paper
+(arXiv:2601.19107), his alone, named here as the
+project's own account of itself.
+# Study S006 — the delta: what the study adds, and what was checked
+WHAT IT ADDS (charter rule 6 — only what is new):
+Nine canonical concepts, cluster M (1.2.89-1.2.97):
+build-to-learn (1.2.89); the built stack (1.2.90);
+core and scaffold — the measured split between the
+written part and the given part (1.2.91); assessment
+by reconstruction (1.2.92); the progress ledger and
+the gated step (1.2.93); the update-preservation
+partition (1.2.94); the autograd tape (1.2.95);
+answers in the open (1.2.96); and measure, then
+change (1.2.97). Four foundations (1.3.113-1.3.116):
+tensor; gradient and autograd; the training loop;
+and kernel in the machine-learning sense.
+No canonical scroll is revised. The study stands
+beside the papers: the models the papers describe
+in numbers (Papers 001, 002, 004, 007) are the kind
+of thing this course teaches a student to build in
+code; that standing-beside is read at 14.2.1, as
+synthesis.
+CHECKS RUN (the own receipts of the study):
+- The tree of the head counted: the tinytorch
+  folder holds 1,366 files, about 72 MB as taken
+  down; the 20 module sources hold 45,533 lines;
+  the tito tool 16,630 lines; the tests 161 files
+  and 1,437 test functions.
+- The build surface counted from the sources: 239
+  solution regions — 54 core, 185 scaffold, none of
+  the challenge or instructor roles the policy
+  names. The lines inside core regions: 976, which
+  is 2.1% of the module sources. The 'What you
+  write' lists of the site match the core counts in
+  every module sampled (01: 3; 06: 3; 13: 2; 17: 7).
+- The module map read off the site and the sources
+  together; the milestone requirements read in the
+  code, against both site pages (one disagreement
+  between the pages stands recorded in the study).
+- The run: the package was installed in a copy of
+  the tree (its own requirements; the package at
+  0.2.2). The exercise start of module 01 gave a
+  notebook with exactly 3 cleared places and no
+  solution marks; its tests failed as made to fail
+  (the notebook tests and the module tests failed;
+  the integration tests passed). The default start
+  gave the same notebook whole, with 0 cleared
+  places. The complete command then ran its whole
+  gate: tests passed, the export wrote the tensor
+  into the student's package, the integration tests
+  passed 10 of 10, and the ledger recorded module
+  01 completed. The exported package was imported
+  and its tensor added two fields rightly. The
+  guard was shown: completing module 03 was refused
+  until module 02 stands completed. Sync was held
+  off for the whole run.
+# Study S006 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-09. The author
+the work's own records name is its lead; the check
+is kept where the study chapters keep theirs: this
+scroll, 14.1.3.
+WHO THE WORK NAMES. The credits page and the
+preface name Vijay Janapa Reddi (Harvard) as the
+lead; the paper of the teaching design
+(arXiv:2601.19107) is his alone. The credits page
+cites more than forty who gave to the ML Systems
+Book as a whole, unnamed one by one; the repo-wide
+list of those who committed covers the whole book
+and is not this work's author list. Named in the
+work as sparks, not authors: MiniTorch (Sasha
+Rush), micrograd and nanoGPT (Andrej Karpathy),
+tinygrad (George Hotz). The preface says openly
+that AI helped build the course — the design the
+lead's; the machine his pair programmer for
+scaffold, boilerplate, tests, and the carrying of
+kernels — with what it made checked against the
+grown frameworks.
+WHAT WAS CHECKED. (1) The whole text of the
+taken-down tree (the tinytorch folder, 1,366
+files) searched for the signature terms of this
+tracker — phext, Bickford, Mirrorborn, exocortex,
+Sentient Bill, CYOA, SBOR: no hit for any of them;
+'scroll' stands in 9 files, all of them the
+scrolling of web pages. (2) The open web, searched
+for TinyTorch and the ML Systems Book with phext:
+no tie found; the results were the coverage of
+the launch. (3) Will's Twitter archive on disk:
+searched for tinytorch, mlsysbook, cs249r, janapa,
+vjreddi, profvjreddi and harvard-edge — no hit for
+any; the hits for 'reddi' are all 'Reddit', as
+their places in the text show.
+VERDICT. Friendly to phext: no evidence found.
+Use without naming it: none found.
+# Study S006 — synthesis [synthesis]
+[synthesis] Three readings, stated as the readings
+of Emise, not as claims of the work.
+(1) The implementation layer under the papers.
+The papers of this tracker describe models in the
+language of numbers: profiles and gates (P001,
+P004), attention and its cache (P007), the harness
+that rewrites itself (P002). TinyTorch holds the
+layer under that language: the tensor the numbers
+live in, the tape that finds their slopes, the loop
+that turns them into learning. A reader who has
+built the small framework holds the papers' objects
+as things with an inside, not as words. The tracker
+gains, by this study, the ground floor its models
+stand on — the first source here whose whole work
+is that ground.
+(2) The kinship with level zero, in one line. The
+course and charter rule 9 make the same bet: that
+a thing is understood when it has been built up
+from the ground with nothing assumed — the course
+lays it on code, the rule lays it on words. One
+line is what the likeness earns; the grounds
+differ (a course is taught; a tracker is kept) and
+the difference stands.
+(3) The keeping of the record, a third shape. The
+tracker keeps its claims by receipts (Section 4);
+Astryx keeps its records by approval (13.2.1). The
+course keeps its completions by a ledger a gate
+writes (1.2.93) — a record whose ground is neither
+a person's yes nor the world's answer, but a
+pipeline of checks the tool ran. Three shapes of
+one question: what may move a record, and who
+says so.
+
+STATE MACHINES (charter rule 13; the one-line
+record of each stands at 1.5.2)
+M1 — the path of a module (STATED by the work, in
+the tool and on the workflow page). States: locked,
+ready, started, completed. Moves: start makes a
+notebook from the sources; completion is asked for,
+and the gate of M2 decides. The state that counts
+is read off the ledger (.tito/progress.json): a
+module stands completed when the ledger holds it,
+and the next module's completion is refused until
+the one before it stands there.
+M2 — the gate inside the complete command (STATED,
+a procedure the code runs in order): the notebook's
+tests; a check of the notebook's shape; the export
+of the notebook into the student's package; the
+tests of the package as imported; the writing of
+the ledger; the checking of the milestones. A
+failure stops the line where it stands; no later
+step runs.
+M3 — the unlocking of a milestone (STATED in the
+milestone code). Each landmark is cut into parts,
+and each part names the modules it needs. A part
+stands passed when its run passes on the student's
+code; the landmark stands complete only when every
+part it has stands passed. Run with its checks
+skipped, a landmark is a demo: it runs, and
+records nothing.
+M4 — the release tiers (STATED in the solution
+policy the start command and the grading tool
+share). The machine reads two things — the role a
+region carries (core, scaffold, challenge,
+instructor) and the tier it is making (student,
+instructor) — and gives one of three moves: clear
+the body and leave an error standing (core, for
+the student); keep the body and take the marks
+away (scaffold); take the region out or clear it
+(challenge, instructor). No region in the sources
+as taken down carries the challenge or instructor
+role: two of the machine's moves have no work to
+do yet.
+M5 — the update partition (STATED in the update
+command). Two lists stand in the code: what an
+update may write over, and what it must leave
+standing (the student's notebooks, the environment,
+the .tito folder, the built core of the package).
+Before the update, the kept heart is copied into
+a snapshot stamped with its time. If the newest
+release cannot be reached, the command says so and
+nothing moves.
+M6 — the autograd tape (STATED by the work, in the
+table module 06 sets against module 01). States of
+an operation: with the tracking switch off, it
+computes and is forgotten; with the switch on and
+a gradient asked by an input, it is recorded as a
+node. The backward walk visits the nodes in the
+opposite order of their making, sums the gradients
+where inputs are shared, and at the end the tape
+is let go in one pass.
+M7 — the two courses in one source (the lens of
+this tracker). [synthesis] One module file, two
+starts: the default hands out the whole solved
+notebook; the exercise start clears the core. The
+mode is chosen at the start and the ledger does
+not record which mode a completion came by. The
+work ships both and states each; the machine that
+joins them is read out of the tool, not stated
+by it.
+
+Open questions added by this study:
+Q37. Build-to-learn is this course's bet: a system
+is understood when it has been built by the
+learner's own hands. This tracker's surfaces are
+read by fresh agents often (Q33 asks what its
+battery would be). What is the tracker's
+reconstruction test: could a fresh agent, given
+only the foundations of Section 3, rebuild a
+cluster of Section 2 — and would the gap between
+its rebuild and the scrolls measure what the
+scrolls add?
+Q38. The core/scaffold split is a dial: 976 of
+45,533 lines carry the writing the course stands
+on. The course's own paper says the setting works;
+that is the project's claim, and it stands here as
+its claim. What receipt, from outside the project,
+would show the dial is set right — and does this
+tracker hold a like dial it has never measured:
+the share of its words that are claims against the
+share that are keeping?
+Q39. The release policy names two roles — challenge
+and instructor — that no region in the sources
+carries: parts of a machine with no work to do,
+named and unbuilt. Q36 met the same shape from the
+other side (a gap named and not fixed). When is a
+named-but-unbuilt part a door left open on purpose,
+and when is it a defect the naming hides?
+Q40. The milestone requirements were checked
+against the tool's own traces of what the landmark
+code runs — a claim about what a thing covers,
+checked against a trace of the thing running. This
+tracker makes covering claims of its own (the areas
+kept up at each taking-in, rule 16). What would
+the trace be for a claim like that — and would the
+areas pass it?
+# Standoff references for Chapter 14 (Study S006)
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, in this order:
+- 1.3.113 tensor — a number field of many axes
+- 1.3.114 gradient and autograd — the slope of the loss, found by walking the work back
+- 1.3.115 training loop — the four moves, made until the loss falls
+- 1.3.116 kernel, in the machine-learning sense — the small hot piece of work
+- 1.3.40 neural network, weights, training
+- 1.3.7 vector and distance
+- 1.3.85 state machine (for the machines of 14.2.1)
 - 1.3.33 program, runtime, state
 - 1.3.41 graph — nodes, edges, and program graphs
