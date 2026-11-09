@@ -189,6 +189,8 @@ Layout:
 - 1.1.1/1.1.1/11.2.x  Paper 007 — synthesis and open questions
 - 1.1.1/1.1.1/12.1.x  Study S004 — Smashing the Stack (Phrack 49), study record
 - 1.1.1/1.1.1/12.2.x  Study S004 — synthesis and open questions
+- 1.1.1/1.1.1/13.1.x  Study S005 — Astryx (meta/astryx), study record
+- 1.1.1/1.1.1/13.2.x  Study S005 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.3.x  FOUNDATIONS — level-zero definitions (rule 9);
   Defined Words register from 1.3.46 on (rule 10)
@@ -215,7 +217,7 @@ plain account of the making at 1.5.7-1.5.8; the standing record
 drawn a fifth time (274 entries); 0 merges, 0 splits, 0 endings.
 Full record at 1.1.5. Next pass due at Paper 010 or 100 canonical
 concepts.
-# World-model narrative — v10 (after Study S004, 2026-11-08)
+# World-model narrative — v11 (after Study S005, 2026-11-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -461,6 +463,27 @@ lesson — that a write which should have been only data
 became direction, because no part of the machine was charged
 with keeping the two apart. The of the tracker checked claims now
 have their unchecked ancestor on the record.
+
+Added by Study S005 (a living code base, not a paper): the
+story gains a workshop. Until now the model held claims,
+the machines inside claims, and the keeping of claims;
+Astryx (Chapter 13) is a system that holds its own keeping
+in the open — a design system whose parts carry their
+documents as data, whose conventions are rules a tool can
+check, whose records say which of them govern, and whose
+worth is measured by what a fresh agent can build with it
+(1.2.81-1.2.88). It stands nearest to Paper 006: the
+skeleton of that paper, built at the scale of a company —
+structure written down so that work can be checked part
+by part, by people and by agents on one surface. And it
+stands near this tracker itself: two systems that keep
+each claim at one standing, built on opposite sides of
+the same question — theirs change on approval, ours only
+on receipts (Q34). The Oracle does not move; a study is
+not a sample of the paper stream. What moves is the map:
+the model now holds a worked example of the thing Paper
+006 priced in the abstract — a structure an agent can be
+checked against, shipped and in daily use.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -588,6 +611,25 @@ Study S004 — Phrack Magazine Vol. 7, Issue 49, File 14 of 16
   scrolls revised, 0 stated again. RESTRUCTURE PASS #3 ran
   with this taking-in (80-concept trigger).
   Chapter: 1.1.1/1.1.1/12.1.x (synthesis at 12.2.x)
+
+Study S005 — github.com/meta/astryx
+  'Astryx' — the design system of Meta, opened under MIT:
+  React parts, themes as data, and a command line tool
+  built for people and agents on one surface. The public
+  repo was made 2026-01-09; the README's claim of eight
+  years of use inside Meta, powering more than 13,000
+  apps, stands as the repo's own claim — the tree holds
+  no check of the inside years. Studied 2026-11-09 from
+  its contents: a packed copy of the head taken down
+  whole and opened (10,329 files, every file's text
+  searched), the load-bearing documents read in full
+  (the three READMEs, AGENTS.md, the IME guard design
+  record, the vibe tests README, the swizzle code), and
+  a bounded install attempted (its outcome at 13.1.2).
+  Taken in 2026-11-09 as a SOURCE STUDY (charter rule 12):
+  8 new canonical concepts (1.2.81-1.2.88), 0 canonical
+  scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/13.1.x (synthesis at 13.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -708,7 +750,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (80 canonical concepts after Study S004)
+CLUSTERS (88 canonical concepts after Study S005)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -800,6 +842,26 @@ wide by sled and egg (1.2.80). NOTE: cluster K is the oldest
 source in the tracker (1996) and the root clusters F-H
 answer; it connects to them at the shape of the hazard, not
 at any shared claim.
+
+Cluster L — Design systems for people and agents (Study
+S005, 1.2.81-1.2.88). The kit a company builds with, kept
+as one artifact an agent can work in: a design system is
+parts, named values, and rules in one agreement (1.2.81);
+each part carries its own document as data beside it
+(1.2.82); one tool surface serves people and machines,
+with typed answers and error codes whose meaning never
+changes (1.2.83); a theme is a set of named values laid
+over the parts, not a fork of them (1.2.84); a part that
+almost fits is swizzled — its source copied into the
+project to own (1.2.85); conventions stand as lint rules
+with tests and a ratchet of recorded breaks (1.2.86);
+shared records govern by their standing — draft, current,
+set aside (1.2.87); and the kit is measured by what a
+fresh agent can build with it (1.2.88). NOTE: cluster L
+is the first cluster whose source is a living code base
+rather than a text; it connects to cluster I at the
+skeleton (1.2.57) and to this tracker's own keeping at
+the standing record (1.4.x).
 
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
@@ -921,6 +983,12 @@ Addendum 2026-11-08 (Study S004): 8 concepts added (cluster K,
 trigger (record above). Standoff map for cluster K
 (1.2.73-1.2.80): foundations 1.3.102-1.3.105, 1.3.33, 1.3.85,
 1.3.81.
+Addendum 2026-11-09 (Study S005): 8 concepts added (cluster L,
+88 in all); foundations 1.3.107-1.3.110 and the defined words
+1.3.111-1.3.112 added. No restructuring triggered — the next
+pass stands due at Paper 010 or 100 canonical concepts, now
+12 concepts away. Standoff map for cluster L (1.2.81-1.2.88):
+foundations 1.3.107-1.3.110, 1.3.85, 1.3.33, 1.3.41.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -2401,6 +2469,159 @@ pointing into the egg; Appendix B of the article puts both crafts into one tool,
 size, the offset, and the alignment as its settings. The
 lesson of the pair: an aim that can not be made exact can be
 made wide.
+# Concept: A design system — one shared set of parts and rules
+Source: Study S005, the root README and the layout of the repo. NEW in Study S005.
+
+A design system is a kit a whole company builds with: a
+set of ready parts for screens (buttons, dialogs, menus,
+fields), a layer of named values that decide how the
+parts look, ready pages to start from, and the rules
+that keep the parts alike. The point of the kit is that
+no team starts from nothing, and no two teams' screens
+drift apart without knowing it. Astryx is the kit of
+Meta, carried out of the company and opened: the parts
+in one package, the looks in another, the tool that
+answers questions about both in a third. What the kit
+holds is less a library than an agreement — the parts,
+the values, and the rules are one artifact, and a change
+to any of them is a change to the agreement. See also
+the skeleton of Paper 006 (1.2.57): a design system is a
+skeleton a company agrees to share.
+# Concept: The document beside the part — machine-readable docs as part of the component
+Source: Study S005, AGENTS.md and the core tree. NEW in Study S005.
+
+In Astryx a part carries a file of its own: a document
+file in a plain script form, holding a typed object —
+the part's name, what it is for, its props, its kinds,
+its examples. 110 of the 122 folders of the core carry
+one, and the command line tool reads these files to
+answer, so the document is not a page about the part —
+it is a part of the part, shipped in the same package
+and held to the same checks. A document in this shape
+can be read by a person, by the tool, and by an agent
+with no step between: one text, three readers. The rule
+that makes it hold is a record of the house (1.2.87):
+every part that can be found must own such a file, so a
+part without a document is a part the tool cannot see.
+# Concept: One surface for people and machines — the command line as the shared tool
+Source: Study S005, the CLI README and the manifest it is made from. NEW in Study S005.
+
+The Astryx command line tool is built twice-facing:
+every answer it gives a person it can also give as
+typed data — a wrapped answer naming its kind, its
+version, and which copy of the tool answered — and
+every failure comes with a code meant to be branched
+on, a code whose meaning, once shipped, never changes
+and is never taken back; the words of the failure may
+change, the code may not. The tool describes itself:
+one command prints every command, every option, and
+every answer kind, as data — and the table of commands
+in its own README is made from that description by a
+script, so the book and the tool cannot drift apart.
+It reads at three depths — names only, names with one
+line, the full document — and in a dense form that
+spends fewer words for a reader who pays by the word.
+A person and an agent do not get two tools; they get
+one tool with two faces, and the face for machines is
+the stricter one.
+# Concept: A theme is data — the look as a set of named values
+Source: Study S005, the core README and the theme packages. NEW in Study S005.
+
+A theme in Astryx is not a fork of the parts and not a
+wrapper around them: it is a set of named values —
+colors, spaces, corner rounds, shadows, letter faces —
+written as the custom properties of the page (1.3.108),
+laid over the parts by the order of the sheets: first
+the reset, then the parts, then the theme, each in its
+own layer, so the theme's word wins by place, not by
+force. To make the system yours you change values, not
+code; light and dark are two readings of the same
+values, not two builds. Seven themes ship, each a small
+package whose color sets are made by a script and kept
+with the receipt of their making; an eighth folder, a
+probe, is a made-up theme the checks use to test the
+layer itself. Guard scripts watch the layer: that every
+named value can be reached from the parts, and that the
+order of the sheets stands as written.
+# Concept: Swizzle — owning the source as the way out
+Source: Study S005, the swizzle code of the CLI and the record of its spec. NEW in Study S005.
+
+When a part almost fits, Astryx does not ask you to wrap
+it or to fork the whole kit: the tool copies the part's
+source into your own project — the part and the inner
+modules it needs, traveling whole along the module
+graph (1.3.109) — while its calls on the kit's public
+parts stay calls on the kit. Names that clash are
+renamed, and the fixing of the copies' readings of each
+other runs until nothing moves. A marker file is set in
+the folder, whose one job is to tell the build tool:
+what stands here is Astryx source — build it as source.
+The tool answers with a receipt: what was copied,
+where, how many files, what the copy needs to stand.
+The word is defined at 1.3.111. The shape of the thing:
+the kit holds its parts loosely — the way out of a part
+is to own it, and owning is a first-class move the tool
+makes for you, not a break with the system.
+# Concept: Conventions a tool can check — rules with tests, and a ratchet
+Source: Study S005, the lint plugin of internal/. NEW in Study S005.
+
+Astryx holds its conventions — how props are named, what
+a part must take, what no part may do — as rules of a
+lint tool (1.3.112): 38 rules in the repo's own plugin,
+each with its own tests, run over every change. A rule a
+tool can check does not need to be remembered or argued
+in review; it is run. Seven of the rules carry a
+baseline: the recorded list of the breaks that already
+stand, so the rule fails only on new breaks — a ratchet
+that lets a convention tighten over a large old code
+base without a day of reckoning. The claim of the
+README — we test conventions rather than assert them —
+has its machinery here: a convention that matters
+becomes a rule, a rule carries tests, and the breaks it
+finds are either fixed or written into the baseline
+list where all can see them.
+# Concept: Records that govern — standing by approval: draft, current, set aside
+Source: Study S005, AGENTS.md and the records of the specs folder. NEW in Study S005.
+
+The repo keeps its shared decisions as records, each
+marked with one of three marks: draft — not yet a rule
+of the house; current — approved, and the only mark
+that governs building and review; set aside — kept for
+its reasons, with a word for why (a newer record stands
+in its place, or it was withdrawn, or it is history).
+82 such records stand in the specs folder of the docs.
+The discipline is in the moves that do NOT count: code
+merged, quiet in review, an old page on the wiki — none
+of these makes a record current; approval is a step
+someone takes, or the record does not govern. A tool
+answers which records govern any path, and a script
+checks the records for their shape. It is a registry of
+claims about how the system shall be — the same shape
+as the standing record of this tracker (1.4.x), with
+the ground of standing set the other way: theirs is
+approval, ours is receipts (Q34).
+# Concept: The vibe tests — a system measured by what a fresh agent can build with it
+Source: Study S005, the README of internal/vibe-tests. NEW in Study S005.
+
+The vibe tests measure the kit itself, through agents:
+a battery of prompts — build this page, under this
+limit — is given to fresh agents with no memory of the
+system, who must find their way from the shipped files
+alone: the README in the installed package, the
+documents, the tool. The same prompts run against other
+kits and against bare HTML; the answers they were
+expected to reach are held back from the agents and
+used only in the scoring, which runs over the code the
+agents wrote. Five rules of fairness guard the measure:
+the judging is the same for all; only the kit changes;
+the answer is never leaked; the setting is the one a
+real user gets; every agent starts empty. A second form
+runs long talks — ten turns of filling and stray
+turns — and probes the work at set turns, to measure
+how fast the good building fades as the talk grows.
+What is measured is not the agent: it is whether the
+system's own words about itself are enough to build
+with.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -3411,6 +3632,55 @@ execution to the place where the bytes sit. The name is for
 what it most often does: start a shell, a program that takes
 the orders a person types and runs them.
 See 1.2.78.
+# Foundation: design token — a named value, held once
+A design token is a name given to one value of look — a
+color, a space, a corner round, a shadow — so that the
+parts read the name and never hold the value themselves.
+Change the value in the one place and every part that
+reads the name changes with it. A theme (1.2.84) is a
+set of design tokens with their values set.
+Builds on: variable (1.3.2).
+# Foundation: custom property and layer — values a page carries, and the order of sheets
+A custom property is a named value set on a page or on
+part of it, read by the sheets that style it, and open
+to being set again lower down — the page carries the
+value, the sheets only name it. A layer is a named rank
+among sheets: when two sheets speak to the same thing,
+the sheet in the later layer wins. Together they are
+how a look can be laid over a system without touching
+its parts: set the values again, in a later layer.
+Builds on: design token (1.3.107).
+# Foundation: module graph — who reads whom
+The module graph of a set of code is the web of its
+parts and their readings of each other: each part a
+point, each 'reads the other to build itself' a line
+between the two. To copy a part whole you must walk its
+graph and take every part it stands on; to know what a
+change touches, you read the graph the other way.
+Builds on: graph (1.3.41).
+# Foundation: rule checker — a tool that reads code against stated rules
+A rule checker is a program whose input is a program:
+it holds stated rules — shapes the code must take, or
+must not take — and reports every place that breaks
+one. The running of such a checker over code is called
+lint, and one rule of it is a lint rule (1.3.112). A
+rule is only as strong as its tests and its running; a
+rule written in a book but not in the tool is advice,
+not a check.
+Builds on: program (1.3.33).
+Defined word: swizzle
+swizzle (a word of the field, taken into this phext by
+Study S005, 2026-11-09): to take a part out of a kit as
+source — the part and the inner pieces it needs, copied
+into your own project to own and change — while its
+calls on the kit's public parts stay calls on the kit.
+See 1.2.85.
+Defined word: lint (also: linting)
+lint (a word of the field, taken into this phext by
+Study S005, 2026-11-09): the running of a rule checker
+(1.3.110) over code, and the tool that does it; a lint
+rule is one stated rule the checker holds.
+See 1.2.86.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -3530,9 +3800,26 @@ pages of this section. Nothing the model carries has yet
 been found against, and it still holds no worked example
 of its own making.
 
+The counts at the sixth drawing (2026-11-09, after Study
+S005): 287 entries in the lists that follow. True 149
+(132 by definition, 17 by receipt). Unknown 138 (117 by
+the say-so of a source, 13 reasoned links, 7 open
+questions, 1 weighed estimate). False 0. Fiction 0. The
+new receipts are the checks of the study itself: its
+source record (13.1.1), its delta with the checks run in
+it (13.1.2), and the fourth author check (13.1.3) — each
+standing True on the checking of Emise, run at the
+taking-in of the study under charter rule 15: the whole
+text of the tree searched (10,329 files), every path
+searched, the web and the archive searched beside. The
+living registry holds 293 entries — the 287 listed here
+and the own six pages of this section. Nothing the model
+carries has yet been found against, and it still holds
+no worked example of its own making.
+
 How this section covers itself. The lists that follow show the
-registry as drawn the fifth time, from the phext as it stood after
-Restructure Pass #4 (sha256 e644c...): every scroll the phext holds but
+registry as drawn the sixth time, from the phext as it stood after
+Study S005 (sha256 SHA6TK...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
@@ -3927,6 +4214,29 @@ other six stand by definition: they are the organization
 of this phext itself, laid down under rule 16. The Lean
 model was re-checked over the new registry the same day;
 its instance theorem holds.
+2026-11-09 — the registry is drawn a sixth time, at the
+taking-in of Study S005 (research.phext sha256 SHA6TK...).
+293 entries, one for each of the phext's 293 scrolls:
+True 155 (138 by definition, 17 by receipt), Unknown
+138, False 0, Fiction 0. 19 entries are first entries,
+for the scrolls the study added: eight concepts of
+cluster L (1.2.81-1.2.88, standing Unknown on the say-so
+of the study), four foundations and two defined words
+(1.3.107-1.3.112, by definition), and the five scrolls
+of Chapter 13 — among them three stand True on the
+ground of a checking receipt (the source record 13.1.1,
+the delta 13.1.2, and the fourth author check 13.1.3,
+the checks of Emise run at the taking-in). No standing
+changed: nothing in the study fought, confirmed, or
+settled a claim the model held — a study adds ground
+beside the stream, and the Oracle does not move. The
+standing record was re-drawn in the same pass (the lists
+of Section 4 made from the new registry; the areas of
+Section 5 updated under rule 16 — the machines at
+1.5.2, the counts at 1.5.3, the path at 1.5.5, the
+researchers at 1.5.6). The Lean model was re-checked
+over the new registry the same day; its instance
+theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -4071,6 +4381,29 @@ pointer and search the offset; make the aim wide — a
 sled to land on, an egg to ride in. Each stage takes away
 one unknown the stage before it left. Home: 12.2.1;
 concepts 1.2.78-1.2.80.
+Study S005 (Chapter 13; the review stands at 13.2.1):
+M1 — the making state of a text field, stated by the
+work in its design record of the IME guard. States: a
+character is being built through an input method, or it
+is not. Moves: the building starts, the building ends;
+while the building stands, the keys that would give
+orders are part of the character, not orders. Two
+signals tell the state: the building flag, and the old
+code 229. The record names its gap: seven guarded
+places in the core, three by a copied test, and one lab
+editor guarding a different path, its Escape and Tab
+unguarded. Home: 13.2.1.
+M2 — the standing of a record, stated in AGENTS.md.
+States: draft, current, set aside. Moves: approval
+makes a record current; a newer record sets an old one
+aside. The moves that do NOT count are named: code
+merged, quiet in review, an old wiki page. Only a
+current record governs. Home: 13.2.1; concept 1.2.87.
+M3 — the stack of layers, stated in the family record
+for the closing of layers. State: the pile of open
+layers over a page. Move: a closing key is taken by the
+top layer only; a dialog gives up its close to a layer
+above it. Home: 13.2.1.
 
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
@@ -4114,6 +4447,13 @@ M1 does not hold: from any state, a long enough write
 through a local buffer rewrites where the next RETURN
 goes. Data rewriting control (1.2.77). Home: 12.2.1.
 [synthesis]
+M4 (Study S005) — the light and dark reading. One set of
+named values, two readings: the state is which reading
+the page stands under, and the move is a change of the
+reading at the top — never inside a part, for the parts
+hold no state of it. The work states the values and the
+layers; the machine is the lens of this tracker. Home:
+13.2.1. [synthesis]
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
@@ -4244,11 +4584,11 @@ Fiction (a claim is re-marked as show). No step enters
 True without a checking receipt. Every step is written
 in the record of steps (1.4.6), with its receipt.
 
-THE COUNTS, AT THE FIFTH DRAWING (2026-11-08, Restructure
-Pass #4): the living registry holds 274 entries, one for
-each scroll of this phext. True 145 (131 by definition,
-14 by receipt). Unknown 129 (109 by the say-so of a
-source, 12 reasoned links, 7 open questions, 1 weighed
+THE COUNTS, AT THE SIXTH DRAWING (2026-11-09, Study
+S005): the living registry holds 293 entries, one for
+each scroll of this phext. True 155 (138 by definition,
+17 by receipt). Unknown 138 (117 by the say-so of a
+source, 13 reasoned links, 7 open questions, 1 weighed
 estimate). False 0. Fiction 0. Most of what this model
 holds about the world stands Unknown, and the counts
 saying so is the fidelity working, not failing.
@@ -4390,10 +4730,16 @@ built, charter rule 16 laid down, the standing record
 drawn a fifth time. No paper or study arrived with it;
 the Oracle does not move. Its full record stands at
 1.1.5.
+13. STUDY S005 — 2026-11-09 — Astryx, the design system
+of Meta (the repo meta/astryx, studied from its
+contents). Chapter 13. A study. 8 concepts (cluster L).
+The first work taken in whose maker is a company rather
+than a paper's authors; its author check stands at
+13.1.3.
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
 pass falls due at Paper 010 or 100 canonical concepts.
-The open questions of the tracker stand at Q32.
+The open questions of the tracker stand at Q36.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -4486,12 +4832,38 @@ stand. The full text searched (no hits); the web and the
 archive searched (no tie found). The check stands True
 on Emise's own checking.
 
-THE COUNT: 44 named researchers — 39 across the seven
-papers; 4 named for the studies of code (Takahashi among
-them, counted once and standing behind two studies); and
-Aleph One — plus the unnamed others of Study S002. Three
-checks stand run (Papers 006 and 007, Study S004), each
-clean, each recorded in its chapter.
+STUDY S005 (Chapter 13; Astryx):
+Meta — the company, and the author the packages name
+('Meta Open Source'). The work here is a company's,
+carried out of its inside and opened; the claim of
+eight years and 13,000 apps is the repo's own and
+stands as its claim.
+The makers the repo's commit record names first, by
+count of commits (the record counts commits, not
+worth): cixzhang (3,501), vjeux (698), josephfarina
+(656), rubyycheung (334), kentonquatman (173),
+imdreamrunner (170), ernestt (166), nynexman4464 (149 —
+the name on the IME design record of Chapter 13) — and
+the long tail behind them, among it a bot, dependabot,
+which is not a researcher and stands here only to be
+set apart from them.
+CHECKED 2026-11-09; the record stands at 13.1.3: the
+whole text of the tree searched (no hit for any
+signature term), every path searched (no hits), the web
+searched (no tie), Will's archive searched for the
+handles and the name (no author found; the one surname
+hit is a string artifact). No tie to phext found; no
+use of Will's work without naming found.
+
+THE COUNT: 52 named researchers and one company — 39
+across the seven papers; 12 named for the studies of
+code (Takahashi among them, counted once and standing
+behind two studies; the three of Aeneas; and the eight
+handles of Study S005); and Aleph One — plus the
+unnamed others of Study S002 and the long tail of
+Study S005. Four checks stand run (Papers 006 and 007,
+Studies S004 and S005), each clean, each recorded in
+its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
 and the shape of its making, in plain words. Nothing here
@@ -6701,3 +7073,255 @@ of this chapter, in this order:
 - 1.3.105 buffer and bounds
 - 1.3.85 state machine (for the machines of 12.2.1)
 - 1.3.81 ownership and borrowing (the root of the modern answer)
+# Study S005 — source record: Astryx, a design system of Meta, studied from its contents 2026-11-09
+What stands here: the record of the fifth source study —
+a living code base, not a paper and not a book: Astryx,
+the design system of Meta, at github.com/meta/astryx,
+under the MIT license. The public repo was made
+2026-01-09; its head was still moving on the morning of
+the study. The system's own account of itself — eight
+years of use inside Meta, the most-used design system
+of the company, powering more than 13,000 apps — is the
+repo's claim, recorded here as its claim: the public
+tree holds no check of the inside years, and this study
+found none to make.
+HOW IT WAS STUDIED — the bounds of the study, stated
+plainly. The repo is large (the host counts about
+1.26 GB of git data) and the network of this machine
+ran slow against it. The study stands on: a packed copy
+of the head, taken down whole and opened — 10,329 files
+of working tree, every file's text searched and the
+load-bearing documents read in full (the root README,
+the core and CLI READMEs, AGENTS.md, CLAUDE.md, the
+design record of the IME guard, the README of the vibe
+tests, the package lists of the root, of core and of
+the CLI, the test setup file, and the code of the
+swizzle copy); the whole tree of the head taken through
+the host's own index — 11,696 entries, counted and read
+as paths; and the host's records of the repo (its
+making date, its license, the counts of its makers). A
+bounded install of the workspace was attempted; its
+outcome stands at 13.1.2. A full clone of the repo's
+history was taken down in the same study and completed
+after the counting was done (head c44f02ec, 10,351
+files with history); the counts here are of the opened
+copy named above.
+THE SHAPE OF THE THING (all counts measured from the
+tree): nine packages — core (the parts), the CLI (the
+tool), build (the build plugins), themes, and the ones
+the README does not headline: lab (parts on trial),
+charts, a chart wrapper, richtext, and native — the
+last holding a second making of the parts for the
+machines of Apple, in Swift, a fact the README's table
+of packages never names. The core holds 122 folders of
+parts, 100 of them flagship parts with a source file of
+their own name, 110 carrying the part's own document
+file; 319 part files in all; the lab adds 30 more
+folders of parts. 2,651 test files stand in the tree,
+384 of them marked for the reach of all users. The
+packages stand at version 0.7.12: beta, as the README
+says.
+# Study S005 — the delta: what the study adds, and what was checked
+WHAT IT ADDS (charter rule 6 — only what is new):
+Eight canonical concepts, cluster L (1.2.81-1.2.88): a
+design system as one shared artifact of parts, values,
+and rules (1.2.81); the document beside the part,
+machine-readable and shipped with it (1.2.82); one tool
+surface for people and machines, with typed answers and
+error codes that never change their meaning (1.2.83); a
+theme as data — a set of named values laid over the
+parts (1.2.84); swizzle — owning a part's source as the
+way out (1.2.85); conventions as lint rules with tests
+and a ratchet (1.2.86); records that govern by
+approval — draft, current, set aside (1.2.87); and the
+vibe tests — a system measured by what a fresh agent
+can build with it (1.2.88). Four foundations
+(1.3.107-1.3.110) and two defined words (swizzle,
+1.3.111; lint, 1.3.112).
+No canonical scroll is revised. The study confirms
+nothing in the papers and fights nothing; its weight
+falls beside Paper 006 (see 13.2.1).
+CHECKS RUN (the study's own receipts):
+- The tree of the head counted whole, two ways (the
+  host's index, and the opened copy): packages 9;
+  folders of parts in the core 122, flagship parts 100,
+  folders carrying a document file 110; part files 319;
+  theme folders 8, of which 7 are the shipped themes
+  and one (probe) a fixture of the checks; test files
+  2,651 (384 marked for reach); lint rules 38, each with
+  its tests; records that govern 82.
+- The claims of the README read against the tree (the
+  table stands in the study): the seven themes hold; the
+  beta holds (0.7.12, the chart packages on a canary tag
+  only, the lab unpublished); 'no build plugin' for
+  users holds by the quick start; '150+ components'
+  holds only by counting folders across core and lab
+  (152) or part files (319) — by flagship parts of the
+  core it is 100; the eight years and the 13,000 apps
+  stand as the repo's claim, with no check in the tree.
+- The tool's own word: 16 commands in the made table of
+  its README, made by a script from the tool's
+  self-description — a book that cannot drift from the
+  tool.
+- The install: a bounded attempt was made to install
+  the workspace (pnpm, the frozen lockfile, no scripts)
+  so that a small suite could be run. It did not finish:
+  the downloads were refused again and again by this
+  machine's own write guard (the log stands with the
+  study's papers), and the attempt was stopped. No test
+  was run. The counts above are counts of files standing
+  in the tree, not of a suite passing.
+# Study S005 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-09. The author here
+is a company and the makers its records name; the check
+is kept where the study chapters keep theirs: this
+scroll, 13.1.3.
+WHAT WAS CHECKED. (1) The whole text of the tree: the
+opened copy (10,329 files) searched for the signature
+terms of this tracker — phext, Bickford, Mirrorborn,
+exocortex, Sentient Bill, CYOA, SBOR. (2) Every path of
+the tree of the head (11,696 entries): searched for the
+same terms. (3) The open web, searched for Astryx and
+Meta with phext. (4) Will's Twitter archive on disk:
+searched for astryx, and for the handles of the makers
+the commit record names first — cixzhang, vjeux,
+josephfarina, rubyycheung, kentonquatman,
+imdreamrunner, ernestt, nynexman4464, and the name
+Chedeau.
+FINDINGS. Text and paths: no hit for any signature
+term, in any file. Web: no tie found between Astryx,
+Meta, and phext — the search returned the launch
+coverage of the system and nothing more. Archive: no
+astryx, no handle found; the bare surname Zhang stands
+in the tweets with no tie of place or person — a string
+artifact, of the kind the earlier checks met.
+VERDICT. Friendly to phext: no evidence found. Use
+without naming it: none found. The likeness between
+the repo's keeping of its records and this tracker's
+keeping of its claims is real and stands as a likeness —
+two answers to one question, made apart; the reading
+of it stands at 13.2.1 as synthesis, not as a tie.
+# Study S005 — synthesis [synthesis]
+[synthesis] Three readings, stated as the readings of
+Emise, not as claims of the repo.
+(1) Paper 006, built. Skeleton Coding priced a thing in
+the abstract: give the work its structure up front — the
+classes, the interfaces, the contracts — and the cost of
+pinning down what is wanted falls from the product of
+the parts to their sum; keep the structure only in
+tests and the first move of the work is one the giver
+cannot see (1.2.57-1.2.64). Astryx is that answer at the
+scale of a company: the skeleton is the kit — the parts
+as the classes, the family records and the spec records
+as the interfaces and contracts — and the blind machine
+of Paper 006 is the user the kit is built against: a
+builder, person or agent, who sees outcomes and must
+guess the structure, unless the structure is handed to
+them in a form they can read. The kit hands it over
+three ways: the document beside the part, the tool that
+answers in types, and the instruction file the tool
+writes into the project. Where the paper's contracts
+were words a judge reads, the kit's are words a lint
+rule and a test can check.
+(2) The keeping of records, twice. This tracker keeps
+every claim at one standing, changed only on receipts;
+the repo keeps every shared decision at one standing —
+draft, current, set aside — changed only on approval.
+The shapes are the same shape: one standing per claim,
+legal moves named, the moves that do not count named
+louder. The grounds point opposite ways: approval is a
+person saying yes; a receipt is the world saying so.
+Which ground holds when the two disagree is a question
+this tracker should be able to ask of itself (Q34) —
+the repo's answer is written in its own book: never
+take merged code, quiet, or an old page as a yes.
+(3) The measure of a system's words. The vibe tests
+turn the question 'are our documents good?' into a run:
+fresh agents, the shipped files only, the answers held
+back, the code scored. This tracker has no such run
+over its own surfaces; its documents are read by agents
+every day and judged only in the using. Q33 asks what
+the battery would be.
+
+STATE MACHINES (charter rule 13; the one-line record of
+each stands at 1.5.2)
+M1 — the making state of a text field (STATED by the
+work, in its design record of the IME guard). A text
+field stands in one of two states: a character is being
+built through an input method, or it is not. Two signals
+tell the state: the building flag the system sets, and
+the old code 229 that stands in for it on older paths.
+Moves: the building starts; the building ends. While
+the building stands, the keys that would otherwise give
+orders — take the choice, close the layer, move in the
+list — are not orders; they are part of the character
+being built, and a part that reads them as orders
+breaks the writing of whole languages. The record names
+the gap it found: seven places in the core guard the
+move, three of them by a copy of the test in place of
+the one shared test, and one editor in the lab guards a
+different path with a different machine (flags of its
+own, set by the building's start and end) — its Escape
+and Tab stand unguarded, a hole the record names and
+leaves for a later fix.
+M2 — the standing of a record (STATED by the work, in
+AGENTS.md). States: draft, current, set aside. Moves:
+approval makes a record current; a newer record, or a
+word in the record itself, sets an old one aside. The
+moves that do NOT count are named in the work: code
+merged, quiet in review, an old wiki page — none of
+these moves a record. Only a current record governs.
+M3 — the stack of layers (STATED by the work, in the
+family record for the closing of layers, and in the
+guard the parts share). State: the pile of open layers
+over a page — menus, dialogs, top cards. Move: a
+closing key is taken by the top layer only; a dialog
+gives up its own close to a layer above it, so two
+layers never close on one key.
+M4 — the light and dark reading (the lens of this
+tracker). [synthesis] One set of named values, two
+readings: the state is which reading the page stands
+under, and the move is a change of the reading at the
+top of the page — never a change inside a part, for the
+parts hold no state of it at all. The work states the
+values and the layers; the machine is read out of them.
+
+Open questions added by this study:
+Q33. The vibe tests measure a system by what a fresh
+agent can build with it, from the shipped files alone.
+This tracker's own surfaces — its phext, its charter,
+its standing files — are read by fresh agents often.
+What would the battery be: which prompts, which held-
+back answers, what scoring? And would the tracker's
+documents pass their own test?
+Q34. Two grounds for a claim's standing stand in this
+tracker now: receipts (ours) and approval (the repo's).
+When a record and the code disagree — a record marked
+current whose code has moved on — which ground should
+the check trust, and is 'approval with no receipt' a
+failure shape this tracker should name among its own?
+A first test is cheap: do any of the repo's current
+records fight their code? This study could not run it.
+Q35. Swizzle copies a part with the inner modules it
+stands on, and marks the copy as source. A phext scroll
+stands on foundations and concepts in the same way.
+What would swizzle be for a scroll — a copy carried out
+with its builds-on chain, marked so the tools read it
+as tracker source? Does the marker idea carry?
+Q36. The IME record names a gap it does not fix: the
+lab editor's Escape and Tab stand unguarded, left for a
+later fix. Named-but-unfixed gaps wait in every large
+system. What makes the fix happen — an owner, a date, a
+check that fails until it closes? Is there a
+tracker-shaped answer: an open question with an owner,
+of the kind this tracker's own questions do not yet
+carry?
+# Standoff references for Chapter 13 (Study S005)
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, in this order:
+- 1.3.107 design token — a named value, held once
+- 1.3.108 custom property and layer — values a page carries, and the order of sheets
+- 1.3.109 module graph — who reads whom
+- 1.3.110 rule checker — a tool that reads code against stated rules
+- 1.3.85 state machine (for the machines of 13.2.1)
+- 1.3.33 program, runtime, state
+- 1.3.41 graph — nodes, edges, and program graphs
