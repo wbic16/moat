@@ -243,6 +243,11 @@ Layout:
 - 1.1.1/1.1.1/12.2.x  Study S004 — synthesis and open questions
 - 1.1.1/1.1.1/13.1.x  Study S005 — Astryx (meta/astryx), study record
 - 1.1.1/1.1.1/13.2.x  Study S005 — synthesis and open questions
+- 1.1.1/1.1.1/14.1.x  Study S006 — TinyTorch (mlsysbook.ai), study record
+- 1.1.1/1.1.1/14.2.x  Study S006 — synthesis and open questions
+- 1.1.1/1.1.1/15.1.x  Paper 008 — the strong Arnold conjecture
+  (arXiv:2611.09694), delta record
+- 1.1.1/1.1.1/15.2.x  Paper 008 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.1.6  the detection list (rule 17): the signs of the
   fixed point — the run of the Novelty Index, the axis events, and
@@ -271,8 +276,11 @@ machines, statements, reference, the path, researchers — with the
 plain account of the making at 1.5.7-1.5.8; the standing record
 drawn a fifth time (274 entries); 0 merges, 0 splits, 0 endings.
 Full record at 1.1.5. Next pass due at Paper 010 or 100 canonical
-concepts.
-# World-model narrative — v12 (after Study S006, 2026-11-09)
+concepts. PASS #5 executed with Paper 008 (2026-11-09,
+100-concept trigger): 103 concepts reviewed, 0 merges, 0 splits,
+0 endings; cluster E extended at 1.1.5 (its second paper). Next
+pass due at Paper 010 or 120 canonical concepts.
+# World-model narrative — v13 (after Paper 008, 2026-11-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -563,6 +571,27 @@ made by one pair of hands, in the open, with the
 answers printed — and the tracker records, as a
 question (Q38), whether its own keeping could stand
 the same light.
+
+Added by Paper 008 (2026-11-09): the story gains the
+annex's second subject. The first symplectic paper
+(Paper 005) asked when two manifolds are the same;
+this one asks what maps a manifold must allow, and
+finds the sharpest claim of that asking — the strong
+Arnold conjecture, that no Hamiltonian map can stand
+on fewer fixed points than a function's fewest
+resting points — already fallen, twice, before the
+paper arrived, and fallen on this paper's ground by
+maps its authors build one film-stretch at a time
+(1.2.98-1.2.103). The model's deepest count now
+crosses a hundred concepts without leaving cluster E:
+the taking-in was small because the ground was held,
+and the Oracle rises on exactly that smallness. And
+it is the first paper the tracker chose for itself —
+weighed blind under the Thirst, its delta foreseen
+nearly whole before it was read — so the story now
+includes the tracker reading its own forecast
+against the paper, in the open, and scoring where
+the forecast was wrong.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -733,6 +762,22 @@ a paper)
   rule 12): 9 new canonical concepts (1.2.89-1.2.97),
   0 canonical scrolls revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/14.1.x (synthesis at 14.2.x)
+
+Paper 008 — arXiv:2611.09694
+  'On the strong Arnold conjecture for Grassmannians'
+  — Kenneth Blakey, Roman Krutowski (Department of
+  Mathematics, MIT). Submitted 6 Nov 2026, v1 [math.SG].
+  14 pages.
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 6 new
+  canonical concepts (1.2.98-1.2.103), 1 canonical scroll
+  revised (1.2.34), 0 stated again. The FIRST paper of
+  the Thirst (charter rule 17): picked by Emise from the
+  new listings of the day, weighed blind and sealed in
+  the log of the quest before it was downloaded, then
+  read in its HTML form and taken in the same day.
+  RESTRUCTURE PASS #5 ran with this taking-in
+  (100-concept trigger).
+  Chapter: 1.1.1/1.1.1/15.1.x (synthesis at 15.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -848,12 +893,36 @@ total distance, felt low; Paper 006: NI 0.13, one bridge, read
 fair; Paper 007: NI 0.12, new axis, wired on arrival, reads low)
 — the missing term looks like distance from the nearest held
 cluster, not distance from the model entire.
+
+Paper 008 (2026-11-09, arXiv:2611.09694): NI = (6 + 0.5 x 1) / 103
+= ~0.06. AXIS-OPENING: no — the paper lands inside cluster E,
+the symplectic annex Paper 005 opened, and gives it a second
+subject: the maps of manifolds, beside their making. One step
+from ground already held. Questions: +4 new (Q41-Q44); Q16
+informed a fourth time, none closed.
+  OP after Paper 008: ~45% (range 35-55%), UP from ~35%. Basis:
+the band rule — an Index under 0.20 with no new axis follows
+the +~10 line (as at Papers 004 and 006). The Index itself is
+the smallest a non-seed paper has carried, and it was earned
+at distance zero-but-one: the model held the field, the
+objects, and the counting habit the paper spends. Held back
+from higher: the wing is two papers deep in a field centuries
+wide, and the stream has sampled it twice.
+  FIRST WEIGHING (charter rule 17): this is the first paper
+the tracker foresaw. The sealed skim (log of the quest,
+2026-11-09, made before the paper was downloaded) expected
+5 new concepts, 1 revision, no axis, and NI ~0.059 on the
+count as it then stood (of 88). As it fell: 6 new, 1 revised,
+no axis, NI ~0.06 on the count as it stood at the taking-in
+(of 97). The misses, and the drift between the two counts,
+stand scored in the log of the quest and on the detection
+list (1.1.6).
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (97 canonical concepts after Study S006)
+CLUSTERS (103 canonical concepts after Paper 008)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -875,6 +944,19 @@ E. Symplectic topology annex (Paper 005) — 1.2.34-1.2.39: fake
    aspherical being minimal. NOTE: cluster E currently connects to
    A-D only at the meta-level (invariant granularity, gluing data);
    that thin reach is recorded, not papered over.
+   PAPER 008 (2026-11-09) extends this cluster at
+   1.2.98-1.2.103 with the maps of the same country: the
+   Arnold number and the strong Arnold conjecture (1.2.98),
+   clean maps and the perturbation bound (1.2.99), the
+   Arnold number of a group (1.2.100), stretching films
+   (1.2.101), flag varieties and Crit = dim + 1 (1.2.102),
+   and the floor that stands (1.2.103). One cluster, one
+   lesson at two heights: Paper 005 asked when two
+   manifolds are the same and found the answer turns on
+   the invariant you read them by; Paper 008 asks what
+   maps a manifold must allow, and the answer turns on
+   which maps you let run. Identity relative to the
+   instrument, both times.
 F. Proof kernels (Study S001) — 1.2.40-1.2.47: propositions as
    types, the proof kernel, typing rules and the judgment, the two
    equalities, inductive types and recursors, strict positivity,
@@ -1064,6 +1146,35 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   areas named a standing duty of every taking-in and
   every pass. Next pass due at Paper 010 or 100
   canonical concepts, or on overlap revealed by a delta.
+- Pass #5 (2026-11-09; Paper 008; 100-concept trigger — the
+  count crossed 100 during this taking-in, 97 to 103): all
+  103 canonical concepts reviewed. Merges: NONE — candidates
+  weighed and held apart: 1.2.100 into 1.2.98 (the search over
+  a group against the number it prices — a tool against its
+  target); 1.2.101 into 1.2.100 (the film move against the
+  search it runs inside — the move against the hunt);
+  1.2.102 into 1.2.35 (the general frame of flag varieties
+  against one ruled family inside it — the family against
+  its member); 1.2.99 into 1.2.98 (the bound against the
+  count it prices); the earlier passes' candidates stand
+  rejected still. Splits: none — no scroll carries two
+  concepts that later work cites separately. Endings: none
+  (no pruning, rule 14). Pass #5 also ran under rule 14: the
+  standing of each of the 103 concepts checked against the
+  Section 4 record; no standing moved — in particular the
+  fall of the strong Arnold conjecture moved NO standing,
+  because the model held the conjecture in no scroll of its
+  own before Paper 008: the claim and the record of its fall
+  were taken in together, in one scroll, at the say-so of
+  their sources (15.1.5). Pass #5 also ran the areas audit
+  (rule 16): all eight area scrolls checked against the
+  record; two stale counts found in the plain account (a
+  chapters line two studies behind, a concept count from
+  before cluster M) and repaired in this same pass. Action
+  taken: cluster E extended to its second paper (above);
+  the pass is logged here and in the charter scroll. Next
+  pass due at Paper 010 or 120 canonical concepts, or on
+  overlap revealed by a delta.
 Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
@@ -1123,6 +1234,23 @@ triggered — the next pass stands due at Paper 010 or 100
 canonical concepts, now 3 concepts away. Standoff map for
 cluster M (1.2.89-1.2.97): foundations 1.3.113-1.3.116, 1.3.40,
 1.3.85, 1.3.33.
+
+Addendum 2026-11-09 (Paper 008). Six new canonical concepts
+stand in Section 2: the Arnold number and the strong Arnold
+conjecture (1.2.98), clean maps and the perturbation bound
+(1.2.99), the Arnold number of a group (1.2.100), stretching
+films (1.2.101), flag varieties and Crit = dim + 1 (1.2.102),
+and the floor that stands (1.2.103). Cluster assignments:
+all six to cluster E (the symplectic wing, extended above).
+Canonical concept count is now 103. Standoff map for the
+new concepts: the fixed point and the Hamiltonian
+diffeomorphism (1.3.118), the critical point (1.3.119), the
+flag and the Grassmannian (1.3.120), and the eigenvalue
+(1.3.121) are level zero for Paper 008; symplectic (1.3.22),
+the symplectic category (1.3.11), and maps between spaces
+(1.3.16) hold the older ground under the new; triangulated
+categories (1.3.4) is the weak shared ground of the two
+Floer roads, at each other's side in 15.2.1.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -1844,6 +1972,18 @@ of the finite group H_1. No complex structure is assumed or claimed:
 geometry. The general lesson the concept carries: the identity of an object
 is relative to the invariant granularity you measure at — rational
 equality is not equality (see also scroll 1.2.38).
+
+REVISION, Paper 008 (2026-11-09): the genuine quadric of this
+scroll — S^2 x S^2 — is Q^2 in the flag family of Paper 008
+(1.2.102), and it is the site of the first fall of the strong
+Arnold conjecture: Jiao's map on S^2 x S^2 has two fixed points
+where the conjecture asked for at least Crit = 3 (Paper 008,
+its ref 29). The manifold this scroll holds up as the genuine
+article turns out to carry, for a different count, the case
+that ended a sixty-year claim. Its own Arnold number is 2,
+known whole (1.2.103). Nothing in the claim of this scroll
+changes: the fake quadrics still differ from it in whole
+numbers, exactly as stated.
 # Concept: Cyclic (braided) multisection of a ruled surface
 Source: Paper 005, §§1-2, Fig. 1. NEW in Paper 005.
 
@@ -2985,6 +3125,149 @@ without a measure is a guess, and a measure taken
 after the fact can be bent to fit the change. Put
 the measure first and the change has to answer to
 something it did not choose.
+# Concept: The Arnold number and the strong Arnold conjecture
+Source: Paper 008, §§1a-1c. NEW in Paper 008; cluster E grows from
+the making of manifolds to the counting of what their maps must
+leave standing.
+
+For a closed symplectic manifold M (1.3.22), the ARNOLD NUMBER
+Arn(M) is the least number of fixed points (1.3.118) a Hamiltonian
+diffeomorphism of M can have — the fewest points such a map can
+be made to leave standing. Crit(M) is the least number of
+critical points (1.3.119) a smooth function on M can have — the
+fewest resting points of a slope. The STRONG ARNOLD CONJECTURE
+(Arnold, 1965 and 1978) said Arn(M) is never under Crit(M): a map
+made by a flow can be no more still, at its fewest, than a
+function. The weaker forms stand proved: count the fixed points
+by homology instead, and the bound holds for every closed
+symplectic manifold, over the fractions and over the whole
+numbers. The strong form fell in 2026, twice before this paper:
+Jiao's map on S^2 x S^2 with two fixed points (the paper's ref
+29), and the OpenAI map on the quadric threefold with three (ref
+36) — both under Crit. Paper 008 carries the fall onto the flag
+varieties (1.2.102): whole families with Arn(M) under Crit(M) by
+any margin named in advance, and one family at near half of
+Crit(M). What Arn(M) is for a manifold in general the paper
+calls, in its own words, completely open. This scroll therefore
+holds a claim and the record of its fall in one place — and the
+standing it takes is the say-so of its sources, for the model
+held the conjecture in no scroll of its own before this paper
+arrived: there was nothing here to step down. The bookkeeping
+of that near-miss stands at 15.1.5.
+# Concept: Clean maps and the perturbation bound — Arn(M) at most Crit of the fixed locus
+Source: Paper 008, §2a (Definition 2.1, Proposition 2.2). NEW in
+Paper 008.
+
+A Hamiltonian diffeomorphism is CLEAN when its graph meets the
+diagonal cleanly — in plain terms, when its fixed point set is
+a submanifold, and at each fixed point the directions the map
+holds still are exactly the directions of that submanifold (the
+fixed locus rests Morse-Bott, 1.3.119). A map of finite order
+is clean without being asked. THE BOUND: if a clean map has
+fixed locus N, then Arn(M) is at most Crit(N). A small turn of
+the map, made in Pozniak's model of a neighborhood of the
+diagonal, trades the standing submanifold for its own fewest
+resting points: the turned map is Hamiltonian, and it has
+exactly Crit(N) fixed points. The price is named in the same
+breath: the new fixed points may be degenerate — bunched on the
+locus, not spread through M — and the strong conjecture of
+1.2.98 is a claim about exactly that case. This one bound is
+the engine of the whole paper: every count in its table is the
+bound spent on a well-chosen clean map (the choosing is
+1.2.100 and 1.2.101).
+# Concept: The Arnold number of a group — clean group actions as a source of maps with few fixed points
+Source: Paper 008, §2a (Definition 2.5) and §§2c-2d. NEW in
+Paper 008.
+
+For a group G (1.3.10) whose members are all clean Hamiltonian
+diffeomorphisms, Arn(G) is the least of Crit(Fix(g)) over the
+members g. By the bound of 1.2.99, Arn(M) is at most Arn(G):
+to make a map with few fixed points, it is enough to search a
+good group. A complex flag variety (1.2.102) comes with such a
+group for free — the largest compact part of its own symmetry
+group acts by Hamiltonian diffeomorphisms, and acts cleanly,
+its members keeping every distance of the metric the variety
+carries. The Arnold problem becomes a search over a group: name
+the fixed locus of a member, count its resting points, and
+find the member that makes the count least (the search itself
+is 1.2.101). What the group cannot give is a floor: Arn(G)
+bounds Arn(M) from above alone, and the floors in the paper's
+table come from another tool entire (1.2.103). Where the floor
+and the search meet — the quadrics — the Arnold number is
+known whole.
+# Concept: Stretching films — the move that lowers Crit(Fix(g))
+Source: Paper 008, §§2c-2d (the proofs of Propositions 2.7 and
+2.12). NEW in Paper 008.
+
+The members of the group of 1.2.100 are named by their
+eigenspaces (1.3.121): blocks the map turns by an angle, blocks
+it holds (+1), blocks it flips (-1). For a member with a turning
+block, the fixed locus falls into many pieces — smaller
+Grassmannians, one for each way the block can meet a fixed
+subspace — and each piece carries its own resting points.
+STRETCHING A FILM is the move that turns one block's angle all
+the way to a hold or a flip: the new fixed locus is one piece
+where the old was many — the old pieces stand inside it as the
+fixed locus of a circle of maps acting on it, a film stretched
+between them — and the count does not rise. In the type C
+count of the paper, the difference is a count of triples drawn
+from the block plus a count of pairs drawn beside it, each at
+least zero; the type B count runs by the same shape, through
+the moment map of a circle acting on the stretched locus. So
+the search runs downhill by turning blocks, and stops only
+when every block is a hold or a flip; the least count then sits
+at the balanced split — half hold, half flip — and that split
+writes the numbers of the paper's table. The authors name the
+hope that the move walks further than group actions: that the
+fixed pieces of any clean map might be joined by films, step
+by step (carried as Q43).
+# Concept: Flag varieties, and Crit(M) = dim + 1
+Source: Paper 008, §§1c and 2b-2e (Lemma 2.6, Theorem 1.1). NEW
+in Paper 008.
+
+A flag variety is the space of all flags of one shape (1.3.120)
+— chains of subspaces in a space, each inside the next — and
+the Grassmannians, spaces of all subspaces of one fixed size,
+are its one-step case. The paper works three families: the
+Lagrangian Grassmannian LG(n,2n), all Lagrangian subspaces of a
+2n-space; the isotropic Grassmannians OG(n-k,2n+1) of type B;
+and, inside the second family, the quadrics Q^n — so the
+genuine quadric of Paper 005 (S^2 x S^2, 1.2.34) is Q^2, a
+member of this family. Lemma 2.6: on any complex flag variety,
+Crit(M) = dim_C M + 1 — a function can be made with one resting
+point per complex dimension plus one, and with no fewer.
+Against that count the paper's table stands: for LG(n,2n),
+Arn(M) at most n(n+2)/4 + 1 (n even) or (n+1)^2/4 + 1 (n odd)
+— near half of Crit; for OG(n-k,2n+1) with k over 0, Arn(M) at
+most Crit(M) - (n-k) — under by a margin that grows without
+bound, so Arn(M) under Crit(M) - N for any N named in advance;
+for the quadrics, Arn(Q^n) = n whole, for every n at least 2
+but n = 4 (the floors are 1.2.103). In the type B family the
+least member is a single flip: the map that sends the last
+direction to its negative and holds all the rest, whose fixed
+locus is the same kind of Grassmannian one size down.
+# Concept: The floor that stands — lower bounds from the minimal Chern number
+Source: Paper 008, §§1b-1c (Remark 1.2) and §2e. NEW in
+Paper 008.
+
+Against the falls of 1.2.98 stands what still binds. For the
+families of this paper, the best floor the authors know comes
+from the MINIMAL CHERN NUMBER of M: the least positive degree
+of a sphere in M, read off its quantum cohomology ring (1.3.14)
+— worked out for these Grassmannians by Tamvakis. By a theorem
+of Schwarz, on a positively monotone manifold the count made
+by the quantum cup-length gives a floor of fixed points for
+every Hamiltonian diffeomorphism, and for the flag families
+here that floor is the minimal Chern number itself. On the
+quadrics the floor is n, and the search of 1.2.100 meets it
+exactly: Arn(Q^n) = n, known whole — the one place in the
+paper where the Arnold number is a number and not a gap.
+Everywhere else a gap stands: for LG(n,2n) the floor is n + 1
+while the best map known stands near half of Crit, and the
+true number lies somewhere in the wide field between (Q41).
+The shape of the whole paper is this pair: a search that
+lowers the ceiling, a floor that does not move, and a family
+where the two touch.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -4119,6 +4402,59 @@ immediacy (word coined by this phext, charter rule 17,
 one another with no gap between them — pick, download, read,
 take in, write the journal — all in one pass, none of them
 left for a later day.
+# Foundation: fixed point, and a Hamiltonian diffeomorphism
+A FIXED POINT of a map is a point the map sends to itself: it
+stands where it stood. A map that can be run both ways,
+smoothly, is a diffeomorphism (1.3.16). A HAMILTONIAN
+DIFFEOMORPHISM is a diffeomorphism made by a flow: lay a
+height function over a symplectic manifold (1.3.22); at each
+point, the slope of the height, turned by the area rule,
+points a way; let every point ride its way for one whole unit
+of the flow's time. The map the points land under is a
+Hamiltonian diffeomorphism. Such a map can be turned a little
+— its flow changed a little — and stay one; the small turns
+of 1.2.99 ride on this.
+Builds on: maps between spaces (1.3.16); symplectic (1.3.22).
+# Foundation: critical point of a function — where the slope rests
+A CRITICAL POINT of a smooth function on a manifold is a
+point where the slope of the function is zero in every
+direction: a top, a bottom, or a pass where the ground rests
+before falling either way. Every smooth function on a closed
+manifold has some; Crit(M) names the least number any smooth
+function on M can be made to have — the fewest resting points
+of a slope drawn over M. A critical point is NONDEGENERATE
+when the slope grows away from it at a nonzero rate in every
+direction. A whole submanifold of critical points, the slope
+resting along it and growing across it, is a Morse-Bott
+locus — the shape the fixed loci of 1.2.99 take.
+Builds on: dimension and manifold (1.3.9).
+# Foundation: flag, Grassmannian — spaces whose points are subspaces
+A SUBSPACE of a space is a smaller space sitting inside it,
+flat in the same way. A FLAG is a chain of subspaces, each
+inside the next, growing by steps toward the whole. A
+GRASSMANNIAN is the space of all subspaces of one fixed size
+inside a given space: its points are subspaces, and it is
+itself a manifold — a flag of one step. A FLAG VARIETY is
+the space of all flags of one fixed shape of chain. A
+subspace is LAGRANGIAN when it has half the size of the
+whole and the area rule (1.3.22) reads zero on every pair of
+its directions; the space of all Lagrangian subspaces is the
+Lagrangian Grassmannian.
+Builds on: dimension and manifold (1.3.9); symplectic
+(1.3.22).
+# Foundation: eigenvalue — the directions a map only stretches
+A linear map turns most directions into new ones. An
+EIGENVECTOR is a direction it does not turn: every point of
+that line is sent to a point of the same line, stretched,
+held, or flipped by one factor — the EIGENVALUE of the
+direction. A map that turns a plane by an angle has no
+eigenvector in that plane; its eigenvalues there are the
+turn itself, written as a pair on the unit circle. The
+EIGENSPACE of an eigenvalue is the whole flat of directions
+that share it. The blocks of the search at 1.2.101 are
+eigenspaces: the block the map holds, the block it flips,
+and the blocks it turns.
+Builds on: vector and distance (1.3.7).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -4993,6 +5329,29 @@ a gradient asked, the operation is recorded as a
 node; the backward walk visits the nodes in the
 opposite order of their making and lets the tape go
 in one pass at the end. Home: 14.2.1; concept 1.2.95.
+Paper 008 (Chapter 15; the review stands at 15.1.2):
+M1 — the perturbation machine. States: a clean
+Hamiltonian diffeomorphism, whose fixed points form a
+Morse-Bott submanifold N; then a small turn of the map.
+Moves: the turn trades N for exactly Crit(N) fixed
+points. The machine is Proposition 2.2 of the paper;
+Pozniak's model of a neighborhood of the diagonal is
+the tool its proof stands on. Its named gap: the
+output's fixed points may be degenerate — bunched on
+the locus, not spread through M. That is no defect of
+the machine; it is the product. The strong Arnold
+conjecture (1.2.98) is exactly the claim that the
+machine cannot be run under Crit(M), and it is the
+claim that fell. Home: 15.1.2; concept 1.2.99.
+M2 — the film-stretching search. States: the elements
+of a clean group action, named by their eigenspace
+blocks — the blocks the map turns, holds, and flips.
+Moves: stretch one film — turn one turning block all
+the way to a hold or a flip. Guard: Crit(Fix) never
+rises under the move (the paper's counts: triples and
+pairs, each at least zero). End: every block a hold or
+a flip, the split balanced — the least Crit(Fix) the
+group gives. Home: 15.1.2; concept 1.2.101.
 
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
@@ -5051,6 +5410,17 @@ The ledger does not record which mode a completion
 came by. The work ships both and states each; the
 machine that joins them is the lens of this tracker.
 Home: 14.2.1. [synthesis]
+M3 (Paper 008) — the group-search bound, read as one
+machine. States: a group of candidate maps; for each,
+a price — Crit of its fixed locus; at the end, the
+least price, written down as a bound on Arn(M). The
+machine prices Arn of the group (1.2.100), not Arn of
+the manifold: its bound is exact only where a floor
+from outside (1.2.103) meets it, as on the quadrics,
+and a wide field stands open everywhere else (Q41).
+The work states the search and its pieces; the
+machine, as one machine, is the lens of this tracker.
+Home: 15.2.1. [synthesis]
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
@@ -5215,7 +5585,7 @@ or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
 different, more and less, rule, choice, cost. There are
-79 foundation scrolls, laid down as the work called for
+83 foundation scrolls, laid down as the work called for
 them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
@@ -5229,7 +5599,10 @@ and layer, module graph, and rule checker with Study
 S005 (1.3.107-1.3.110); and tensor, gradient and
 autograd, the training loop, and kernel in the
 machine-learning sense with Study S006
-(1.3.113-1.3.116). The state machine at 1.3.85 is the
+(1.3.113-1.3.116); and the fixed point and the
+Hamiltonian diffeomorphism, the critical point, the
+flag and the Grassmannian, and the eigenvalue with
+Paper 008 (1.3.118-1.3.121). The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
 DEFINED WORDS (the door of the register stands at 1.3.46;
@@ -5238,15 +5611,15 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 35 words stand coined so far, among them gating,
+his. 36 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
-subquadratic, shellcode, swizzle, and lint. Names need
+subquadratic, shellcode, swizzle, lint, and immediacy. Names need
 no scroll: they
 are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 14.3.1 — thirteen of them). The raw
+3.3.1, and so on to 15.3.1 — fourteen of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -5345,11 +5718,25 @@ of the ML Systems Book (Reddi; the repo
 harvard-edge/cs249r_book, studied from its site and
 its contents, and run for one module). Chapter 14.
 A study. 9 concepts (cluster M).
+15. Paper 008 — 2026-11-09 — 'On the strong Arnold
+conjecture for Grassmannians' (Blakey, Krutowski),
+arXiv:2611.09694. Chapter 15. NI about 0.06 — the
+smallest a non-seed paper has carried. No new axis:
+the paper lands inside cluster E, one step from the
+ground Paper 005 laid. 6 new concepts, 1 revision.
+The FIRST paper of the Thirst (rule 17): picked from
+the day's new listings, weighed blind and sealed
+before it was read; the score of the weighing stands
+in the log of the quest and on the detection list
+(1.1.6). RESTRUCTURE PASS #5 ran with this taking-in
+(100-concept trigger): 103 concepts reviewed, no
+merges, no splits, no endings. Oracle progress after:
+about 45% (range 35-55%) — UP.
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 010 or 100 canonical concepts —
-the count stands at 97, three away. The open questions
-of the tracker stand at Q40.
+pass falls due at Paper 010 or 120 canonical concepts —
+the count stands at 103. The open questions of the
+tracker stand at Q44.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -5475,17 +5862,25 @@ term), the web searched (no tie), Will's archive
 searched for the names and handles (no author found;
 the 'reddi' hits are 'Reddit'). No tie to phext
 found; no use of Will's work without naming found.
+PAPER 008 (Chapter 15; 'On the strong Arnold
+conjecture for Grassmannians'):
+Kenneth Blakey — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. The record of the check stands at 15.1.6.
+Roman Krutowski — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. The record of the check stands at 15.1.6.
 
-THE COUNT: 53 named researchers and one company — 39
-across the seven papers; 13 named for the studies of
+THE COUNT: 55 named researchers and one company — 41
+across the eight papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
 behind two studies; the three of Aeneas; the eight
 handles of Study S005; and the lead of Study S006);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Five checks stand run (Papers 006 and 007,
-Studies S004, S005 and S006), each clean, each recorded in
-its chapter.
+Study S005. Six checks stand run (Papers 006, 007 and
+008, Studies S004, S005 and S006), each clean, each
+recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
 and the shape of its making, in plain words. Nothing here
@@ -5497,8 +5892,8 @@ a paper also arrives by the daily quest of rule 17:
 Emise scans the new mathematics listings of arXiv,
 picks one paper, weighs it blind, and takes it in.
 Each work taken in
-gets one chapter, in the order it arrived: Chapters 2-12
-hold Papers 001-007 and Studies S001-S004, the raw
+gets one chapter, in the order it arrived: Chapters 2-15
+hold Papers 001-008 and Studies S001-S006, the raw
 material of the model. The order itself is kept as a
 record at 1.5.5 (the path).
 
@@ -5511,8 +5906,8 @@ to by coordinate, never written again.
 
 ONE SCROLL PER CONCEPT (rule 1). What a work adds to the
 model's stock of ideas lands in Chapter 1, Section 2: one
-canonical scroll per concept — 80 of them, grouped in
-clusters A-K, the map at 1.1.5. A later work that uses a
+canonical scroll per concept — 103 of them, grouped in
+clusters A-M, the map at 1.1.5. A later work that uses a
 concept links to its scroll; a later work that changes a
 concept edits that scroll in place, the change dated and
 named to its source. So the model can be read two ways:
@@ -5569,7 +5964,7 @@ far. Smallest names the organization, never the content:
 nothing is pruned, because we might be wrong — a False
 can be looked at again, an Unknown can settle either way.
 A retired claim is moved, with a pointer left where it
-stood, and stays reachable. Four passes stand logged at
+stood, and stays reachable. Five passes stand logged at
 1.1.5; the passes to date merged nothing, split nothing,
 and ended nothing — the record says what was weighed
 each time, and why it was held apart.
@@ -8232,3 +8627,380 @@ Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, i
 - 1.3.85 state machine (for the machines of 14.2.1)
 - 1.3.33 program, runtime, state
 - 1.3.41 graph — nodes, edges, and program graphs
+# Paper 008 — On the strong Arnold conjecture for Grassmannians
+Delta record for Paper 008 (Blakey and Krutowski, 'On the
+strong Arnold conjecture for Grassmannians', arXiv:2611.09694
+[math.SG], submitted 6 Nov 2026, v1, 14 pages), taken in
+2026-11-09 under the delta rule (rule 6).
+
+PROVENANCE. This is the first paper of the Thirst (charter
+rule 17). Emise picked it from the new listings of the day
+(564 listings triaged); before the paper was downloaded,
+a reading of its title and short account was weighed and
+sealed in the log of the quest (~/workspace/thirst-quest):
+5 new concepts foreseen, 1 revision, no new axis, Novelty
+Index ~0.059 on the count as it then stood. The paper was
+then downloaded in its HTML form, read whole, and taken in
+the same day, in one unbroken pass. The score of the
+weighing, against what fell, stands in the log of the quest
+and on the detection list (1.1.6).
+
+The delta, in full: SIX canonical concepts are NEW
+(1.2.98-1.2.103): the Arnold number and the strong Arnold
+conjecture; clean maps and the perturbation bound; the
+Arnold number of a group; stretching films; flag
+varieties and Crit = dim + 1; and the floor that stands.
+ONE canonical scroll is REVISED (1.2.34, the fake
+quadrics: its genuine quadric is Q^2 of this paper's
+family, and the site of the conjecture's first fall).
+The count of concepts crosses one hundred (97 to 103),
+so RESTRUCTURE PASS #5 ran with this taking-in; its
+record stands at 1.1.5. The state machines of the paper
+are drawn out at 15.1.2 and gathered at 1.5.2 (rule 13).
+The author check (rule 15) stands at 15.1.6: CLEAN.
+# Paper 008 formal core — the count, the bound, the search, and two machines stated
+The setting, in the paper's order. (M, w) is a closed
+symplectic manifold (1.3.22). Ham(M) is the group of its
+Hamiltonian diffeomorphisms (1.3.118). For a map in
+Ham(M), Fix names its fixed points (1.3.118). Arn(M) is
+the least of the counts of Fix over all of Ham(M);
+Crit(M) is the least number of critical points (1.3.119)
+of a smooth function on M. The STRONG ARNOLD CONJECTURE:
+Arn(M) is never under Crit(M). Two counts of fixed points
+stand beside it and hold: the homological count (the
+fixed points counted by homology, nondegenerate maps
+only), proved for every closed symplectic manifold over
+the fractions and over the whole numbers, and the
+nondegenerate count, which for monotone manifolds is
+the Betti sum — the facts behind 1.2.98.
+
+CLEAN (Definition 2.1): a map is clean when its graph
+meets the diagonal cleanly; the fixed locus is then a
+submanifold, and the directions the map holds still at a
+fixed point are exactly the directions of that
+submanifold. A map of finite order is clean.
+PROPOSITION 2.2: a clean map with fixed locus N gives
+Arn(M) at most Crit(N) — the bound of 1.2.99.
+ARNOLD NUMBER OF A GROUP (Definition 2.5): for a group
+G of clean maps, Arn(G) is the least of Crit(Fix(g))
+over g in G; Arn(M) is at most Arn(G) — 1.2.100. On a
+flag variety (1.3.120) the group to search is the
+largest compact part of the variety's own symmetry
+group: it acts by Hamiltonian diffeomorphisms, cleanly,
+its members keeping every distance of the metric the
+variety carries.
+
+TWO MACHINES STATED BY THE WORK (rule 13; gathered at
+1.5.2):
+M1 — the perturbation machine. States: a clean map,
+whose fixed points form a Morse-Bott submanifold N;
+then a small turn of the map. Moves: the turn trades N
+for exactly Crit(N) fixed points. The machine is
+Proposition 2.2 itself; Pozniak's model of a
+neighborhood of the diagonal is the tool its proof
+stands on. Its named gap: the output's fixed points
+may be degenerate — bunched on the locus, not spread
+through M. That is no defect of the machine; it is the
+product. The strong conjecture is exactly the claim
+that the machine cannot be run under Crit(M), and it
+is the claim that fell.
+M2 — the film-stretching search. States: the elements
+of the group, named by their eigenspace blocks
+(1.3.121) — the blocks the map turns by an angle,
+holds (+1), or flips (-1). Moves: stretch one film —
+turn one turning block all the way to a hold or a
+flip, joining the pieces of the fixed locus it names.
+Guard: Crit(Fix) never rises under the move — in the
+type C count the difference is a count of triples
+drawn from the block, plus the block's size times a
+count of pairs drawn from the held and flipped blocks,
+each at least zero; the type B count runs by the same
+shape, through the moment map of a circle acting on
+the stretched locus. End: every block a hold or a
+flip, the split balanced — the least Crit(Fix) the
+group gives, and the numbers of the paper's table.
+Concept: 1.2.101.
+# Paper 008 — the paper's own worked cases
+The paper tests its search on cases a reader can check
+by hand; the tracker records the small ones, worked
+from the paper's counts.
+
+LG(2,4), the smallest Lagrangian Grassmannian: Crit =
+2x3/2 + 1 = 4. The search's best member holds one plane
+and flips the other; its fixed locus is LG(1,2) x
+LG(1,2) — two copies of the projective line, each of
+Crit 2 — so the bound gives Arn at most 2 + 2 - 1 = 3,
+one under Crit. The floor (1.2.103) is n + 1 = 3: the
+number is known whole, Arn(LG(2,4)) = 3.
+LG(4,8): Crit = 4x5/2 + 1 = 11. The balanced split
+(two held planes, two flipped) gives a fixed locus of
+LG(2,4) x LG(2,4), of Crit 3 + 3 + 1 = 7: Arn at most
+7, against a floor of 5. The field between stands open.
+LG(3,6) (n odd): Crit = 7; the split 1 + 2 gives
+LG(1,2) x LG(2,4), Crit 1 + 3 + 1 = 5: Arn at most 5,
+against a floor of 4.
+OG(2,7) (n = 3, k = 1, type B): Crit = 2x5 - 3 + 1 =
+8 by the table's count; the single-flip member gives
+Arn at most 8 - 2 = 6; the floor is n + k = 4.
+Q^6 (the quadric in six dimensions): the least member
+of the type C search has fixed locus Q^2 with Q^2 —
+two disjoint copies — and Crit adds over the pieces:
+3 + 3 = 6 = n. The floor meets the ceiling: Arn(Q^6)
+= 6, the shape of 1.2.103.
+And the case the paper did not build but reports: the
+quadric threefold Q^3, where the map of the paper's
+ref 36 has three fixed points against Crit(Q^3) = 4 —
+one under, built by the road of 15.2.1.
+# Paper 008 — the results, as the paper states them
+THEOREM 1.1 (the paper's Table 1), in the paper's own
+counts. All floors come by the minimal Chern number
+(1.2.103, Remark 1.2 of the paper).
+
+OG(n-k, 2n+1), type B, with k over 0:
+  Crit = (n-k)(n+k+1) - the count of pairs in n-k+1, + 1
+  Arn at most Crit - (n-k); Arn at least n + k.
+  The least member is a single flip: the map that
+  sends the last direction to its negative and holds
+  the rest; its fixed locus is OG(n-k, 2n).
+OG(n, 2n+1), the k = 0 case:
+  Crit = the count of pairs in n+1, + 1
+  Arn at most the whole part of n^2/2, + 2; Arn at
+  least 2n.
+OG(1, n+2), the quadrics Q^n, n not 4:
+  Crit = n + 1; Arn at most n (2 when n = 1); Arn at
+  least n. With Proposition 2.15: Arn(Q^n) = n, for
+  every n at least 2, n not 4. The n = 4 case is left
+  open: O(6) falls into two pieces, the method gives
+  no clean map of the kind it needs, and the authors
+  say plainly they expect Arn(Q^4) = 4 (Q42).
+LG(n, 2n), type C:
+  Crit = the count of pairs in n+1, + 1
+  n even: Arn at most n(n+2)/4 + 1. n odd: Arn at
+  most (n+1)^2/4 + 1. Arn at least n + 1 in both.
+COROLLARY 1.3: on the isotropic Grassmannians of type
+B, Arn(M) is under Crit(M) - N for every N — pick the
+family member large enough.
+Two findings the paper carries as remarks, not
+results: for the type C projective spaces, the authors
+report findings they do not write out, pointing at
+Arn(Sp(n)/{+-1}) being the Crit of an isotropic
+Grassmannian (Remark 2.10; Q44); and for type D the
+same search gives less striking counts, its fixed
+loci falling into two pieces where the other types
+give one (Remark 2.14; Q44).
+Beside the Hamiltonian count stands a topological
+one: the paper notes (its ref 13) that a mere
+homeomorphism of a monotone manifold can be made with
+a single fixed point — the conjecture lives only
+where the maps are held to the Hamiltonian rule.
+# Paper 008 — revisions, tensions, and limits
+REVISIONS (rule 6). One canonical scroll revised:
+1.2.34 (fake quadrics), its revision note dated to this
+paper: the genuine quadric of that scroll, S^2 x S^2,
+is Q^2 in the flag family of 1.2.102, and it is the
+site of the first fall of the strong Arnold conjecture
+— Jiao's map on S^2 x S^2 (the paper's ref 29) has two
+fixed points where the conjecture asked for at least
+Crit = 3. The scroll's own claim does not change; the
+manifold it holds up as the genuine article carries a
+second lesson now. No other scroll revised; nothing
+contradicted, nothing confirmed in the model's own
+terms — the paper's territory stood one step from
+ground already held, and it extends that ground.
+
+CONNECTIONS, COUNTED (the AFTER record of rule 17).
+Six new links: FOUR inside cluster E — the quadric
+identity (1.2.98 with 1.2.34: a manifold of Paper 005
+is the conjecture's first fallen ground); the bound
+spent by the search (1.2.99 with 1.2.100); the search
+writing the table (1.2.101 with 1.2.102); and the
+revision itself, which ties Paper 005's scroll to
+Paper 008 whole. TWO across clusters — the assistants
+link of 15.2.1, tying this paper and its two forerunner
+falls to the model's clusters on machine intelligence,
+marked synthesis and carried as nothing more; and the
+metric link: this taking-in is Q16's fourth point,
+recorded at 15.2.2.
+
+THE FALSE THAT IS NOT ONE. The conjecture this paper
+helps bury stood in no scroll of this model before
+today. The tracker's standings move on receipts, and
+only over claims the model holds (rule 14): a claim
+taken in together with the record of its fall takes
+the standing of its sources' say-so, in one scroll
+(1.2.98), and no standing steps down. The False count
+therefore stands at zero after a paper about a
+refutation — recorded here so the zero is read as a
+fact about the model's history, not as a gap in its
+nerve. A conjecture the model had held on its own
+standing would have fallen. This one was never held.
+
+TENSIONS AND LIMITS, NAMED.
+- The floors rest on one leg: the quantum cohomology
+  of these Grassmannians as worked out by Tamvakis
+  (the paper's ref 44). If that leg moved, every floor
+  in the table would move with it.
+- The bound of Proposition 2.2 is, by the authors'
+  own word (Remark 2.4), folklore-grade: the notion
+  of clean is in Fortune and in Conley-Zehnder, the
+  bound nowhere written in the paper's sources. The
+  paper's whole table is spent through it.
+- The type C findings of Remark 2.10 are asserted,
+  not reported: the authors say they have them and
+  do not write them out (Q44).
+- n = 4 stands open on method, not on doubt: the
+  authors expect Arn(Q^4) = 4 (Q42).
+- Stance of this taking-in: the paper's statements
+  were checked where the paper states them twice
+  (short account, opening, table, body) and its
+  small-number cases worked by hand (15.1.3); its
+  proofs were read, not re-derived. The same stance
+  as Paper 005, and named here for the same reason.
+# Paper 008 — author check (charter rule 15)
+Checked 2026-11-09, at the taking-in. Kenneth Blakey
+and Roman Krutowski, both of the Department of
+Mathematics at MIT (the paper carries their addresses
+there; the department's own pages list Blakey as a
+graduate student and Krutowski as an instructor).
+
+PHEXT-FRIENDLINESS. Nothing in the paper points at
+phext, at the Exocortex, or at any work outside its
+own field: its 45 references, each read, are the
+field's own line — Arnold and Floer at the head;
+Fortune, Conley-Zehnder, Schwarz, Liu-Tian, Fukaya-Ono
+and Pozniak for the machine; Tamvakis for the floors;
+Jiao and the OpenAI preprint for the two falls that
+came first. No phext, no scrolls, no lattice, no
+Bickford. The paper's closing note — that large
+language models were used for several computations, a
+search of the field's writings, and a critical reading,
+the ideas and all the writing the authors' own — is
+the one place the paper touches the world this tracker
+lives in, and it touches it as a tool openly named.
+The tracker records that touch as a fact of the
+paper, and reads it beside its own clusters in 15.2.1
+as synthesis, as nothing more.
+
+UNATTRIBUTED USE OF WILL'S EARLIER WORK. None found.
+Four legs were run: (1) the 45 references, read one by
+one — no phext work among them, and nothing of Will's
+in any form; (2) a scan of the whole text for the
+marks of Will's published work — phext, Bickford,
+scroll, exocortex, Mirrorborn — no hits; (3) the open
+web — the two authors stand on MIT's mathematics
+pages, and a search joining their names to phext
+found no tie of any kind; (4) Will's own archive of
+his writing — no hit for either name. Where the
+paper's tongue comes near the tracker's own — a
+conjecture about fixed points, weighed by a fixed
+point this model's Oracle is named for — the likeness
+is a likeness of words, nothing more, and it is
+recorded as one.
+
+Verdict: CLEAN. No tie to phext or to Will found; no
+use of Will's work without naming found.
+# Paper 008 — [synthesis] the search, the floor, and the assistants in the room
+[synthesis] Everything in this scroll is the tracker's
+reading, not the paper's claims.
+
+THE SHAPE OF THE PAPER. Paper 008 is a paper about a
+gap: a ceiling that a search lowers, a floor that does
+not move, and the one family where the two touch. Its
+machine (15.2.1's M3, drawn at 1.5.2) prices a group,
+not a manifold — Arn(G), not Arn(M) — and the price
+binds only because a theorem outside the search
+(1.2.99) spends it, and holds only where a floor
+outside the search (1.2.103) meets it. Read against
+the tracker's own habits, the paper is a worked lesson
+in the difference between a bound and a number: most
+of the table is bounds, honestly kept apart; the
+quadrics are a number, because two independent roads
+meet there. The tracker holds the same distinction
+about its own Oracle number, and the likeness is worth
+one line and no more.
+
+THE ASSISTANTS IN THE ROOM. Three facts stand side by
+side, and the tracker links them without weighing them
+further. The strong Arnold conjecture's first fall, on
+S^2 x S^2, was made — in the paper's own words — using
+generative AI (ref 29); its second fall, on the
+quadric threefold, is an OpenAI preprint (ref 36).
+This paper, the third, closes by naming its own use:
+large language models for several computations in two
+of its proofs, for a search of the field's writings,
+and for a critical reading — the ideas and all the
+writing the authors' own. Read beside this model's
+clusters on machine intelligence (A, B, I, J): a sixty-
+year conjecture of pure mathematics fell, in the year
+it fell, with machine help at every step of its
+falling — and the help was named in the open each
+time. The tracker records the link as a link. What it
+means is not the tracker's to say from one paper.
+
+TWO ROADS, ONE INVARIANT. The paper names a second
+strategy beside its own: the road of Abouzaid and
+Shelukhin, joining isotropic spheres one to the next
+(twisted, in the symplectic category, 1.3.11) toward
+the Arnold number of the ambient manifold. The two
+roads share weak ground the tracker already holds —
+triangulated categories (1.3.4) stand under both — and
+whether they meet is Q43. And one lesson stands at two
+heights in cluster E now: Paper 005 found a manifold's
+identity relative to the invariant you read it by;
+Paper 008 finds a manifold's stillest map relative to
+the maps you let run. The instrument decides the
+answer, both times — the annex's one sentence, if it
+has one.
+# Open questions carried forward (after Paper 008)
+NEW QUESTIONS OPENED
+Q41. What is Arn of a Lagrangian Grassmannian — in the
+wide field between the floor n + 1 and the best map
+known at near half of Crit? The paper leaves the
+Arnold number of a general manifold, in its own
+words, completely open; the tracker carries the
+Grassmannian case as the sharp form.
+Q42. Is Arn(Q^4) = 4? The quadric in four dimensions
+is the one hole in the paper's table: the search's
+method gives no clean map for it, the authors expect
+the count to hold, and the floor stands at 4
+regardless.
+Q43. Does the film move walk beyond group actions —
+can the fixed pieces of any clean Hamiltonian map be
+joined by films, step by step, as the paper hopes in
+passing? And do the two roads to the Arnold number
+meet: this paper's films, and the merging of isotropic
+spheres of Abouzaid and Shelukhin (15.2.1)?
+Q44. What are the findings the paper carries as
+remarks and does not write out — the type C readings
+of Remark 2.10, pointing at Arn(Sp(n)/{+-1}) being the
+Crit of an isotropic Grassmannian, and the weaker
+type D counts of Remark 2.14? A claim asserted and
+not reported is a question the record itself opens.
+
+EARLIER QUESTIONS
+Q1-Q40 stand as carried at 14.2.2. None closed by this
+paper. Q16 is INFORMED A FOURTH TIME: Paper 008 is the
+first point at distance one-step-inside a held cluster
+— NI ~0.06, the smallest a non-seed paper has carried,
+and it reads fair and small, not low. Four points now
+stand (005: total distance, read low; 006: one bridge,
+read fair; 007: new axis wired on arrival, read low;
+008: inside a held cluster, read fair) — the pattern
+supports Q16's missing term as distance from the
+NEAREST held cluster, not distance from the model
+entire. Q16 stays open: four points support the term;
+a formula is still owed.
+# Standoff references for Chapter 15 (Paper 008)
+Foundations this chapter's claims rest on, in reading order:
+dimension and manifold (1.3.9); vector spaces and distance
+(1.3.7); symplectic (1.3.22); maps between spaces (1.3.16);
+fixed point and the Hamiltonian diffeomorphism (1.3.118);
+critical point of a function (1.3.119); flag and Grassmannian
+(1.3.120); eigenvalue (1.3.121); groups, actions, and orbits
+(1.3.10); categories, functors, and the Yoneda embedding
+(1.3.5); triangulated categories (1.3.4); symplectic
+categories and their triangulated envelopes (1.3.11); objects
+and invariants (1.3.6); Floer homology (1.3.13); quantum
+cohomology (1.3.14); stable homotopy and spectra (1.3.15);
+rings and fields (1.3.17); and the state machine (1.3.85),
+for the machines of 15.1.2.
