@@ -576,7 +576,7 @@ Added by Paper 008 (2026-11-09): the story gains the
 annex's second subject. The first symplectic paper
 (Paper 005) asked when two manifolds are the same;
 this one asks what maps a manifold must allow, and
-finds the sharpest claim of that asking — the strong
+finds the sharp claim of that asking — the strong
 Arnold conjecture, that no Hamiltonian map can stand
 on fewer fixed points than a function's fewest
 resting points — already fallen, twice, before the
@@ -585,7 +585,7 @@ maps its authors build one film-stretch at a time
 (1.2.98-1.2.103). The model's deepest count now
 crosses a hundred concepts without leaving cluster E:
 the taking-in was small because the ground was held,
-and the Oracle rises on exactly that smallness. And
+and the Oracle rises on a taking-in that small. And
 it is the first paper the tracker chose for itself —
 weighed blind under the Thirst, its delta foreseen
 nearly whole before it was read — so the story now
@@ -1247,10 +1247,11 @@ new concepts: the fixed point and the Hamiltonian
 diffeomorphism (1.3.118), the critical point (1.3.119), the
 flag and the Grassmannian (1.3.120), and the eigenvalue
 (1.3.121) are level zero for Paper 008; symplectic (1.3.22),
-the symplectic category (1.3.11), and maps between spaces
-(1.3.16) hold the older ground under the new; triangulated
-categories (1.3.4) is the weak shared ground of the two
-Floer roads, at each other's side in 15.2.1.
+and maps between spaces
+(1.3.16) hold the older ground under the new; homology
+(1.3.13) and the symplectic area rule are the shared
+ground of the two Floer roads, at each other's side
+in 15.2.1.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -3152,7 +3153,7 @@ calls, in its own words, completely open. This scroll therefore
 holds a claim and the record of its fall in one place — and the
 standing it takes is the say-so of its sources, for the model
 held the conjecture in no scroll of its own before this paper
-arrived: there was nothing here to step down. The bookkeeping
+arrived: there was nothing here to step down. The record
 of that near-miss stands at 15.1.5.
 # Concept: Clean maps and the perturbation bound — Arn(M) at most Crit of the fixed locus
 Source: Paper 008, §2a (Definition 2.1, Proposition 2.2). NEW in
@@ -4410,7 +4411,7 @@ DIFFEOMORPHISM is a diffeomorphism made by a flow: lay a
 height function over a symplectic manifold (1.3.22); at each
 point, the slope of the height, turned by the area rule,
 points a way; let every point ride its way for one whole unit
-of the flow's time. The map the points land under is a
+of time. The map the points land under is a
 Hamiltonian diffeomorphism. Such a map can be turned a little
 — its flow changed a little — and stay one; the small turns
 of 1.2.99 ride on this.
@@ -4442,14 +4443,14 @@ its directions; the space of all Lagrangian subspaces is the
 Lagrangian Grassmannian.
 Builds on: dimension and manifold (1.3.9); symplectic
 (1.3.22).
-# Foundation: eigenvalue — the directions a map only stretches
+# Foundation: eigenvalue — the directions a map does not turn
 A linear map turns most directions into new ones. An
 EIGENVECTOR is a direction it does not turn: every point of
 that line is sent to a point of the same line, stretched,
 held, or flipped by one factor — the EIGENVALUE of the
 direction. A map that turns a plane by an angle has no
-eigenvector in that plane; its eigenvalues there are the
-turn itself, written as a pair on the unit circle. The
+eigenvector in that plane; the turn itself, written as
+a pair on the unit circle, is what stands in their place. The
 EIGENSPACE of an eigenvalue is the whole flat of directions
 that share it. The blocks of the search at 1.2.101 are
 eigenspaces: the block the map holds, the block it flips,
@@ -5619,7 +5620,7 @@ are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 15.3.1 — fourteen of them). The raw
+3.3.1, and so on to 15.3.1 — 14 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -8635,7 +8636,7 @@ strong Arnold conjecture for Grassmannians', arXiv:2611.09694
 
 PROVENANCE. This is the first paper of the Thirst (charter
 rule 17). Emise picked it from the new listings of the day
-(564 listings triaged); before the paper was downloaded,
+(564 listings read and sorted); before the paper was downloaded,
 a reading of its title and short account was weighed and
 sealed in the log of the quest (~/workspace/thirst-quest):
 5 new concepts foreseen, 1 revision, no new axis, Novelty
@@ -8667,7 +8668,7 @@ the least of the counts of Fix over all of Ham(M);
 Crit(M) is the least number of critical points (1.3.119)
 of a smooth function on M. The STRONG ARNOLD CONJECTURE:
 Arn(M) is never under Crit(M). Two counts of fixed points
-stand beside it and hold: the homological count (the
+stand beside it and hold: the count by homology (the
 fixed points counted by homology, nondegenerate maps
 only), proved for every closed symplectic manifold over
 the fractions and over the whole numbers, and the
@@ -8685,8 +8686,8 @@ ARNOLD NUMBER OF A GROUP (Definition 2.5): for a group
 G of clean maps, Arn(G) is the least of Crit(Fix(g))
 over g in G; Arn(M) is at most Arn(G) — 1.2.100. On a
 flag variety (1.3.120) the group to search is the
-largest compact part of the variety's own symmetry
-group: it acts by Hamiltonian diffeomorphisms, cleanly,
+largest compact part of the symmetry group of the
+variety: it acts by Hamiltonian diffeomorphisms, cleanly,
 its members keeping every distance of the metric the
 variety carries.
 
@@ -8740,11 +8741,11 @@ LG(3,6) (n odd): Crit = 7; the split 1 + 2 gives
 LG(1,2) x LG(2,4), Crit 1 + 3 + 1 = 5: Arn at most 5,
 against a floor of 4.
 OG(2,7) (n = 3, k = 1, type B): Crit = 2x5 - 3 + 1 =
-8 by the table's count; the single-flip member gives
+8 by the count of the table; the single-flip member gives
 Arn at most 8 - 2 = 6; the floor is n + k = 4.
 Q^6 (the quadric in six dimensions): the least member
 of the type C search has fixed locus Q^2 with Q^2 —
-two disjoint copies — and Crit adds over the pieces:
+two separate copies — and Crit adds over the pieces:
 3 + 3 = 6 = n. The floor meets the ceiling: Arn(Q^6)
 = 6, the shape of 1.2.103.
 And the case the paper did not build but reports: the
@@ -8801,7 +8802,7 @@ is Q^2 in the flag family of 1.2.102, and it is the
 site of the first fall of the strong Arnold conjecture
 — Jiao's map on S^2 x S^2 (the paper's ref 29) has two
 fixed points where the conjecture asked for at least
-Crit = 3. The scroll's own claim does not change; the
+Crit = 3. The claim of the scroll itself does not change; the
 manifold it holds up as the genuine article carries a
 second lesson now. No other scroll revised; nothing
 contradicted, nothing confirmed in the model's own
@@ -8816,7 +8817,7 @@ spent by the search (1.2.99 with 1.2.100); the search
 writing the table (1.2.101 with 1.2.102); and the
 revision itself, which ties Paper 005's scroll to
 Paper 008 whole. TWO across clusters — the assistants
-link of 15.2.1, tying this paper and its two forerunner
+link of 15.2.1, tying this paper and its two earlier
 falls to the model's clusters on machine intelligence,
 marked synthesis and carried as nothing more; and the
 metric link: this taking-in is Q16's fourth point,
@@ -8824,7 +8825,7 @@ recorded at 15.2.2.
 
 THE FALSE THAT IS NOT ONE. The conjecture this paper
 helps bury stood in no scroll of this model before
-today. The tracker's standings move on receipts, and
+today. The standing record of the tracker moves on receipts, and
 only over claims the model holds (rule 14): a claim
 taken in together with the record of its fall takes
 the standing of its sources' say-so, in one scroll
@@ -8841,7 +8842,7 @@ TENSIONS AND LIMITS, NAMED.
   (the paper's ref 44). If that leg moved, every floor
   in the table would move with it.
 - The bound of Proposition 2.2 is, by the authors'
-  own word (Remark 2.4), folklore-grade: the notion
+  own word (Remark 2.4), carried by word of mouth: the notion
   of clean is in Fortune and in Conley-Zehnder, the
   bound nowhere written in the paper's sources. The
   paper's whole table is spent through it.
@@ -8860,10 +8861,10 @@ TENSIONS AND LIMITS, NAMED.
 Checked 2026-11-09, at the taking-in. Kenneth Blakey
 and Roman Krutowski, both of the Department of
 Mathematics at MIT (the paper carries their addresses
-there; the department's own pages list Blakey as a
+there; the pages of the department list Blakey as a
 graduate student and Krutowski as an instructor).
 
-PHEXT-FRIENDLINESS. Nothing in the paper points at
+TIES TO PHEXT, OR TO WILL. Nothing in the paper points at
 phext, at the Exocortex, or at any work outside its
 own field: its 45 references, each read, are the
 field's own line — Arnold and Floer at the head;
@@ -8881,7 +8882,7 @@ The tracker records that touch as a fact of the
 paper, and reads it beside its own clusters in 15.2.1
 as synthesis, as nothing more.
 
-UNATTRIBUTED USE OF WILL'S EARLIER WORK. None found.
+USE OF WILL'S EARLIER WORK, WITHOUT NAMING IT. None found.
 Four legs were run: (1) the 45 references, read one by
 one — no phext work among them, and nothing of Will's
 in any form; (2) a scan of the whole text for the
@@ -8940,18 +8941,19 @@ means is not the tracker's to say from one paper.
 TWO ROADS, ONE INVARIANT. The paper names a second
 strategy beside its own: the road of Abouzaid and
 Shelukhin, joining isotropic spheres one to the next
-(twisted, in the symplectic category, 1.3.11) toward
+(twisted, in the category the field builds from its Lagrangian subspaces) toward
 the Arnold number of the ambient manifold. The two
 roads share weak ground the tracker already holds —
-triangulated categories (1.3.4) stand under both — and
+the symplectic area rule (1.3.22) and the counted
+holes of homology (1.3.13) stand under both — and
 whether they meet is Q43. And one lesson stands at two
-heights in cluster E now: Paper 005 found a manifold's
-identity relative to the invariant you read it by;
-Paper 008 finds a manifold's stillest map relative to
-the maps you let run. The instrument decides the
+heights in cluster E now: Paper 005 found the identity
+of a manifold relative to the invariant it is read by;
+Paper 008 finds how still its maps can stand, relative
+to the maps you let run. The instrument decides the
 answer, both times — the annex's one sentence, if it
 has one.
-# Open questions carried forward (after Paper 008)
+# Open questions carried forward (after Paper 008)
 NEW QUESTIONS OPENED
 Q41. What is Arn of a Lagrangian Grassmannian — in the
 wide field between the floor n + 1 and the best map
@@ -8989,18 +8991,16 @@ read fair; 007: new axis wired on arrival, read low;
 supports Q16's missing term as distance from the
 NEAREST held cluster, not distance from the model
 entire. Q16 stays open: four points support the term;
-a formula is still owed.
+a formula is still to come.
 # Standoff references for Chapter 15 (Paper 008)
-Foundations this chapter's claims rest on, in reading order:
-dimension and manifold (1.3.9); vector spaces and distance
+Foundations the claims of this chapter rest on, in reading
+order: dimension and manifold (1.3.9); vector and distance
 (1.3.7); symplectic (1.3.22); maps between spaces (1.3.16);
 fixed point and the Hamiltonian diffeomorphism (1.3.118);
 critical point of a function (1.3.119); flag and Grassmannian
-(1.3.120); eigenvalue (1.3.121); groups, actions, and orbits
-(1.3.10); categories, functors, and the Yoneda embedding
-(1.3.5); triangulated categories (1.3.4); symplectic
-categories and their triangulated envelopes (1.3.11); objects
-and invariants (1.3.6); Floer homology (1.3.13); quantum
-cohomology (1.3.14); stable homotopy and spectra (1.3.15);
-rings and fields (1.3.17); and the state machine (1.3.85),
-for the machines of 15.1.2.
+(1.3.120); eigenvalue (1.3.121); group (1.3.11); homology
+(1.3.13); cohomology and ring (1.3.14); invariant (1.3.5);
+'the same' — equal, isomorphic, homeomorphic, diffeomorphic
+(1.3.4); neighborhood (1.3.17); sphere, surface, genus, torus
+(1.3.10); and the state machine (1.3.85), for the machines
+of 15.1.2.

@@ -1,4 +1,5 @@
 aaai
+abouzaid
 acemoglu
 achille
 aditya
@@ -60,6 +61,7 @@ fips
 floer
 freddymeta
 fromherz
+fukaya
 gdpval
 gemv
 gepa
@@ -135,6 +137,7 @@ nbdev
 nbgrader
 nynexman
 nynexman4464
+ono
 openai
 parnas
 perona
@@ -173,6 +176,7 @@ serre
 sfp
 shap
 shazeer
+shelukhin
 soatto
 sobal
 sohrabizadeh
@@ -192,6 +196,7 @@ symcrypt
 takahashi
 tamvakis
 theia
+tian
 tinygrad
 tinytorch
 tito
@@ -217,6 +222,7 @@ yangruibo
 yeung
 yildiz
 yizhou
+yoneda
 zabounidis
 zamba
 zha
