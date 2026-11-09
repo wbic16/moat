@@ -4634,15 +4634,41 @@ own six pages of this section. Nothing the model carries
 has yet been found against, and it still holds no worked
 example of its own making.
 
+The counts at the ninth drawing (2026-11-09, Paper 008
+taken in and Restructure Pass #5 run): 328 entries in the
+lists that follow. True 166 (145 by definition, 21 by
+receipt). Unknown 162 (137 by the say-so of a source, 15
+reasoned links, 8 open questions, 2 weighed estimates).
+False 0. Fiction 0. Twenty-one entries are first entries:
+six concepts (1.2.98-1.2.103, the second paper of cluster
+E), four foundations (1.3.118-1.3.121), two coined words
+(subspace, 1.3.122; perturbation, 1.3.123 — coined for
+the wing Paper 008 opened, each with its own definition
+scroll), and the nine scrolls of Chapter 15, among them
+the author check 15.1.6, standing True by receipt — the
+sixth check the record holds. The living registry holds
+334 entries — the 328 listed here and the own six pages
+of this section. And the False that is not one: this
+drawing follows a paper whose whole subject is a
+refutation, and the False count does not move. The
+strong Arnold conjecture stood in no scroll of this
+model before Paper 008, so no standing could step down;
+the claim and the record of its fall were taken in
+together, in one scroll, at the say-so of their sources
+(15.1.5). Nothing the model carries has yet been found
+against, and it still holds no worked example of its
+own making.
+
 How this section covers itself. The lists that follow show the
-registry as drawn the eighth time, from the phext as it stood at
-the laying down of charter rule 17 (sha256 94774ce5...): every scroll the phext holds but
+registry as drawn the ninth time, from the phext as it stood at
+the taking-in of Paper 008 (sha256 fa4513e8...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
 day to name a ground this section uses; this drawing carries it
 like any other scroll, and the eighth drawing adds one more such
-word of its own: immediacy (1.3.117), coined for rule 17. In the living registry — the registry file
+word of its own: immediacy (1.3.117), coined for rule 17. The ninth drawing adds two more such
+words: subspace (1.3.122) and perturbation (1.3.123), coined for the wing Paper 008 opened. In the living registry — the registry file
 kept with the tracker, the one the Lean check runs over — the six
 scrolls of this section stand entered like any other scroll: True,
 on the ground of stipulation, pages of the record itself, set down
@@ -4655,8 +4681,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-007 and Studies S001-S006, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 97 canonical concepts grouped in clusters A-M, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-008 and Studies S001-S006, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 103 canonical concepts grouped in clusters A-M, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -4774,12 +4800,18 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.115 — Foundation: training loop — the four moves, made until the loss falls [stipulation]
 - 1.1.1/1.1.1/1.3.116 — Foundation: kernel, in the machine-learning sense — the small hot piece of work [stipulation]
 - 1.1.1/1.1.1/1.3.117 — Defined word: immediacy [stipulation]
+- 1.1.1/1.1.1/1.3.118 — Foundation: fixed point, and a Hamiltonian diffeomorphism [stipulation]
+- 1.1.1/1.1.1/1.3.119 — Foundation: critical point of a function — where the slope rests [stipulation]
+- 1.1.1/1.1.1/1.3.120 — Foundation: flag, Grassmannian — spaces whose points are subspaces [stipulation]
+- 1.1.1/1.1.1/1.3.121 — Foundation: eigenvalue — the directions a map does not turn [stipulation]
+- 1.1.1/1.1.1/1.3.122 — Defined word: subspace — a space that sits inside a [stipulation]
+- 1.1.1/1.1.1/1.3.123 — Defined word: perturbation — a small turn of a map, or of [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 25 drawn out under rule 13 (18 stated, 7 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the seventh drawing [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 79 foundations, the Defined Words register (35 coined words), and the 13 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 28 drawn out under rule 13 (20 stated, 8 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the ninth drawing [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 83 foundations, the Defined Words register (38 coined words), and the 14 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 53 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 55 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -4812,6 +4844,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/14.1.2 — Study S006 — the delta: what the study adds, and what was checked [verified]
 - 1.1.1/1.1.1/14.1.3 — Study S006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/14.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/15.1.6 — Paper 008 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/15.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -4824,8 +4858,8 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v12: Emise's one-story synthesis of Papers 001-007 and Studies S001-S006 [synthesis]
-- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 007) [estimate]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v13: Emise's one-story synthesis of Papers 001-008 and Studies S001-S006 [synthesis]
+- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 45% after Paper 008) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
@@ -4924,6 +4958,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.95 — Concept: The autograd tape — operations recorded, then walked back [attributed]
 - 1.1.1/1.1.1/1.2.96 — Concept: Answers in the open — a course that does not rest on hiding its solutions [attributed]
 - 1.1.1/1.1.1/1.2.97 — Concept: Measure, then change — the order of the optimization modules [attributed]
+- 1.1.1/1.1.1/1.2.98 — Concept: The Arnold number and the strong Arnold conjecture [attributed]
+- 1.1.1/1.1.1/1.2.99 — Concept: Clean maps and the perturbation bound — Arn(M) at most Crit of the fixed locus [attributed]
+- 1.1.1/1.1.1/1.2.100 — Concept: The Arnold number of a group — clean group actions as a source of maps with few fixed points [attributed]
+- 1.1.1/1.1.1/1.2.101 — Concept: Stretching films — the move that lowers Crit(Fix(g)) [attributed]
+- 1.1.1/1.1.1/1.2.102 — Concept: Flag varieties, and Crit(M) = dim + 1 [attributed]
+- 1.1.1/1.1.1/1.2.103 — Concept: The floor that stands — lower bounds from the minimal Chern number [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -4973,6 +5013,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/12.2.1 — Study S004 — synthesis [synthesis] [synthesis]
 - 1.1.1/1.1.1/13.2.1 — Study S005 — synthesis [synthesis] [synthesis]
 - 1.1.1/1.1.1/14.2.1 — Study S006 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/15.1.1 — Paper 008 delta: the strong Arnold conjecture for Grassmannians -- six concepts (1.2.98-1.2.103), one revision (1.2.34), taken in as the first paper of the Thirst (rule 17) [attributed]
+- 1.1.1/1.1.1/15.1.2 — Paper 008 formal core — the count, the bound, the search, and two machines stated [attributed]
+- 1.1.1/1.1.1/15.1.3 — Paper 008 — the paper's own worked cases [attributed]
+- 1.1.1/1.1.1/15.1.4 — Paper 008 — the results, as the paper states them [attributed]
+- 1.1.1/1.1.1/15.1.5 — Paper 008 — revisions, tensions, and limits [attributed]
+- 1.1.1/1.1.1/15.2.1 — Paper 008 — [synthesis] the search, the floor, and the assistants in the room [synthesis]
+- 1.1.1/1.1.1/15.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -5135,6 +5182,36 @@ no gap. No standing changed: a rule was laid down and a
 list stood up; nothing the model holds about the world
 moved. The Lean model was re-checked over the new
 registry the same day; its instance theorem holds.
+
+2026-11-09 — the registry is drawn a ninth time, at the
+taking-in of Paper 008 and the running of Restructure
+Pass #5 (research.phext sha256 fa4513e8...). 334 entries,
+one for each of the phext's 334 scrolls: True 172 (151 by
+definition, 21 by receipt), Unknown 162, False 0,
+Fiction 0. Twenty-one entries are first entries: the six
+concepts of Paper 008 (1.2.98-1.2.103, standing Unknown
+on the say-so of arXiv:2611.09694), four foundations and
+two coined words (1.3.118-1.3.123, by definition), and
+the nine scrolls of Chapter 15 — among them the author
+check 15.1.6, standing True on the ground of a checking
+receipt, the sixth check run under rule 15. No standing
+changed. One change was weighed and NOT made, and the
+weighing is part of the record: Paper 008's subject is
+the fall of the strong Arnold conjecture, and a fall
+with receipts looks like the tracker's first False. It
+is not one. The conjecture stood in no scroll of this
+model before this paper; standings move only over
+claims the model holds (rule 14), and the claim was
+taken in together with the record of its fall, in
+concept 1.2.98, at the say-so of its sources. The
+reasoning stands at length at 15.1.5. The standing
+record was re-drawn in the same pass (the lists of
+Section 4 made from the new registry; the areas of
+Section 5 updated under rule 16 — the machines at
+1.5.2, the counts at 1.5.3, the reference counts at
+1.5.4, the path at 1.5.5, the researchers at 1.5.6). The
+Lean model was re-checked over the new registry the
+same day; its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -5561,12 +5638,12 @@ Fiction (a claim is re-marked as show). No step enters
 True without a checking receipt. Every step is written
 in the record of steps (1.4.6), with its receipt.
 
-THE COUNTS, AT THE EIGHTH DRAWING (2026-11-09, charter
-rule 17 laid down): the living registry holds 313
-entries, one for each scroll of this phext. True 164
-(144 by definition, 20 by receipt). Unknown 149 (126 by
-the say-so of a source, 14 reasoned links, 7 open
-questions, 2 weighed estimates). False 0. Fiction 0.
+THE COUNTS, AT THE NINTH DRAWING (2026-11-09, Paper 008
+taken in): the living registry holds 334 entries, one
+for each scroll of this phext. True 172 (151 by
+definition, 21 by receipt). Unknown 162 (137 by the
+say-so of a source, 15 reasoned links, 8 open questions,
+2 weighed estimates). False 0. Fiction 0.
 Most of what this model holds about the world stands
 Unknown, and the counts saying so is the fidelity
 working, not failing.
