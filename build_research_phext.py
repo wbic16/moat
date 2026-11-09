@@ -4345,7 +4345,7 @@ its own making.
 
 How this section covers itself. The lists that follow show the
 registry as drawn the seventh time, from the phext as it stood after
-Study S006 (sha256 SHA6TK...): every scroll the phext holds but
+Study S006 (sha256 e2677e...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
@@ -4786,7 +4786,7 @@ over the new registry the same day; its instance
 theorem holds.
 
 2026-11-09 — the registry is drawn a seventh time, at the
-taking-in of Study S006 (research.phext sha256 SHA6TK...).
+taking-in of Study S006 (research.phext sha256 e2677e...).
 311 entries, one for each of the phext's 311 scrolls:
 True 163 (143 by definition, 20 by receipt), Unknown
 148, False 0, Fiction 0. 18 entries are first entries,
