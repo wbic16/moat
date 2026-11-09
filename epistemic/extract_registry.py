@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "f2abd93af8641ba82c1a39c644ef40aaeacd8eb842516be4c05a3ab89216edbd"
+EXPECTED_SHA = "94774ce5000ac7eb23de03c813678f90a461f46e9a6ea62527bcce423a22a332"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -247,6 +247,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-007 and Studies S001-S006, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 007)",
     "1.1.1/1.1.1/1.1.5": "Concept map: the 97 canonical concepts grouped in clusters A-M, with the restructuring log",
+    "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
     "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
@@ -323,6 +324,7 @@ def classify(coord, text):
             3: ("True", "verified", "checked against the arXiv records at ingestion, 2026-11-05/06"),
             4: ("Unknown", "estimate", "the ledger itself (1.1.1/1.1.1/1.1.4); Novelty Index computed per ingestion"),
             5: ("True", "stipulation", "—"),
+            6: ("Unknown", "estimate", "the scroll itself (1.1.1/1.1.1/1.1.6); its figures are read off the Oracle ledger (1.1.4) and the log of the quest (~/workspace/thirst-quest)"),
         }[scroll_no]
 
     # Chapter 1, Section 2: canonical concepts.
