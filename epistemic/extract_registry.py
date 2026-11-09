@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "94774ce5000ac7eb23de03c813678f90a461f46e9a6ea62527bcce423a22a332"
+EXPECTED_SHA = "PLACEHOLDER"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -281,7 +281,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/14.1.3": "Study S006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
     "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 25 drawn out under rule 13 (18 stated, 7 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the seventh drawing",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the eighth drawing",
     "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 79 foundations, the Defined Words register (35 coined words), and the 13 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
     "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 53 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check",

@@ -5356,14 +5356,15 @@ Fiction (a claim is re-marked as show). No step enters
 True without a checking receipt. Every step is written
 in the record of steps (1.4.6), with its receipt.
 
-THE COUNTS, AT THE SEVENTH DRAWING (2026-11-09, Study
-S006): the living registry holds 311 entries, one for
-each scroll of this phext. True 163 (143 by definition,
-20 by receipt). Unknown 148 (126 by the say-so of a
-source, 14 reasoned links, 7 open questions, 1 weighed
-estimate). False 0. Fiction 0. Most of what this model
-holds about the world stands Unknown, and the counts
-saying so is the fidelity working, not failing.
+THE COUNTS, AT THE EIGHTH DRAWING (2026-11-09, charter
+rule 17 laid down): the living registry holds 313
+entries, one for each scroll of this phext. True 164
+(144 by definition, 20 by receipt). Unknown 149 (126 by
+the say-so of a source, 14 reasoned links, 7 open
+questions, 2 weighed estimates). False 0. Fiction 0.
+Most of what this model holds about the world stands
+Unknown, and the counts saying so is the fidelity
+working, not failing.
 
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
