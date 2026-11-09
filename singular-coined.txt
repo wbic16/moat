@@ -47,3 +47,6 @@ swizzle
 lint
 swizzled
 immediacy
+subspace
+subspaces
+perturbation

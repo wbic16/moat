@@ -596,7 +596,7 @@ question (Q38), whether its own keeping could stand
 the same light.
 
 Added by Paper 008 (2026-11-09): the story gains the
-annex's second subject. The first symplectic paper
+second subject of the annex. The first symplectic paper
 (Paper 005) asked when two manifolds are the same;
 this one asks what maps a manifold must allow, and
 finds the sharp claim of that asking — the strong
@@ -610,7 +610,7 @@ crosses a hundred concepts without leaving cluster E:
 the taking-in was small because the ground was held,
 and the Oracle rises on a taking-in that small. And
 it is the first paper the tracker chose for itself —
-weighed blind under the Thirst, its delta foreseen
+weighed blind under the Thirst, its delta seen
 nearly whole before it was read — so the story now
 includes the tracker reading its own forecast
 against the paper, in the open, and scoring where
@@ -2037,7 +2037,7 @@ equality is not equality (see also scroll 1.2.38).
 REVISION, Paper 008 (2026-11-09): the genuine quadric of this
 scroll — S^2 x S^2 — is Q^2 in the flag family of Paper 008
 (1.2.102), and it is the site of the first fall of the strong
-Arnold conjecture: Jiao's map on S^2 x S^2 has two fixed points
+Arnold conjecture: the map of Jiao on S^2 x S^2 has two fixed points
 where the conjecture asked for at least Crit = 3 (Paper 008,
 its ref 29). The manifold this scroll holds up as the genuine
 article turns out to carry, for a different count, the case
@@ -3227,7 +3227,7 @@ function. The weaker forms stand proved: count the fixed points
 by homology instead, and the bound holds for every closed
 symplectic manifold, over the fractions and over the whole
 numbers. The strong form fell in 2026, twice before this paper:
-Jiao's map on S^2 x S^2 with two fixed points (the paper's ref
+The map of Jiao on S^2 x S^2 with two fixed points (the paper's ref
 29), and the OpenAI map on the quadric threefold with three (ref
 36) — both under Crit. Paper 008 carries the fall onto the flag
 varieties (1.2.102): whole families with Arn(M) under Crit(M) by
@@ -3250,7 +3250,7 @@ holds still are exactly the directions of that submanifold (the
 fixed locus rests Morse-Bott, 1.3.119). A map of finite order
 is clean without being asked. THE BOUND: if a clean map has
 fixed locus N, then Arn(M) is at most Crit(N). A small turn of
-the map, made in Pozniak's model of a neighborhood of the
+the map, made in the model of Pozniak of a neighborhood of the
 diagonal, trades the standing submanifold for its own fewest
 resting points: the turned map is Hamiltonian, and it has
 exactly Crit(N) fixed points. The price is named in the same
@@ -3284,13 +3284,12 @@ known whole."""),
 Source: Paper 008, §§2c-2d (the proofs of Propositions 2.7 and
 2.12). NEW in Paper 008.
 
-The members of the group of 1.2.100 are named by their
-eigenspaces (1.3.121): blocks the map turns by an angle, blocks
+The members of the group of 1.2.100 are named by the flats of directions that share an eigenvalue (1.3.121): blocks the map turns by an angle, blocks
 it holds (+1), blocks it flips (-1). For a member with a turning
 block, the fixed locus falls into many pieces — smaller
 Grassmannians, one for each way the block can meet a fixed
 subspace — and each piece carries its own resting points.
-STRETCHING A FILM is the move that turns one block's angle all
+STRETCHING A FILM is the move that turns the angle of one block all
 the way to a hold or a flip: the new fixed locus is one piece
 where the old was many — the old pieces stand inside it as the
 fixed locus of a circle of maps acting on it, a film stretched
@@ -3307,7 +3306,7 @@ hope that the move walks further than group actions: that the
 fixed pieces of any clean map might be joined by films, step
 by step (carried as Q43)."""),
     ("scroll", """# Concept: Flag varieties, and Crit(M) = dim + 1
-Source: Paper 008, §§1c and 2b-2e (Lemma 2.6, Theorem 1.1). NEW
+Source: Paper 008, §§1c and 2b-2e (result 2.6, Theorem 1.1). NEW
 in Paper 008.
 
 A flag variety is the space of all flags of one shape (1.3.120)
@@ -3318,7 +3317,7 @@ Lagrangian Grassmannian LG(n,2n), all Lagrangian subspaces of a
 2n-space; the isotropic Grassmannians OG(n-k,2n+1) of type B;
 and, inside the second family, the quadrics Q^n — so the
 genuine quadric of Paper 005 (S^2 x S^2, 1.2.34) is Q^2, a
-member of this family. Lemma 2.6: on any complex flag variety,
+member of this family. The result numbered 2.6 in the paper: on any complex flag variety,
 Crit(M) = dim_C M + 1 — a function can be made with one resting
 point per complex dimension plus one, and with no fewer.
 Against that count the paper's table stands: for LG(n,2n),
@@ -4595,11 +4594,11 @@ direction: a top, a bottom, or a pass where the ground rests
 before falling either way. Every smooth function on a closed
 manifold has some; Crit(M) names the least number any smooth
 function on M can be made to have — the fewest resting points
-of a slope drawn over M. A critical point is NONDEGENERATE
+of a slope drawn over M. A critical point is not degenerate
 when the slope grows away from it at a nonzero rate in every
 direction. A whole submanifold of critical points, the slope
 resting along it and growing across it, is a Morse-Bott
-locus — the shape the fixed loci of 1.2.99 take.
+locus — the shape the fixed locus of 1.2.99 takes.
 Builds on: dimension and manifold (1.3.9)."""),
     ("scroll", """# Foundation: flag, Grassmannian — spaces whose points are subspaces
 A SUBSPACE of a space is a smaller space sitting inside it,
@@ -4616,18 +4615,27 @@ Lagrangian Grassmannian.
 Builds on: dimension and manifold (1.3.9); symplectic
 (1.3.22)."""),
     ("scroll", """# Foundation: eigenvalue — the directions a map does not turn
-A linear map turns most directions into new ones. An
-EIGENVECTOR is a direction it does not turn: every point of
-that line is sent to a point of the same line, stretched,
+A linear map turns most directions into new ones. A
+direction it does not turn at all is special: every point
+of that line is sent to a point of the same line, stretched,
 held, or flipped by one factor — the EIGENVALUE of the
 direction. A map that turns a plane by an angle has no
-eigenvector in that plane; the turn itself, written as
-a pair on the unit circle, is what stands in their place. The
-EIGENSPACE of an eigenvalue is the whole flat of directions
-that share it. The blocks of the search at 1.2.101 are
-eigenspaces: the block the map holds, the block it flips,
-and the blocks it turns.
+such direction in that plane; the turn itself, written as
+a pair on the unit circle, is what stands in their place.
+The whole flat of directions that share one eigenvalue
+stands together as one block of the search at 1.2.101:
+the block the map holds, the block it flips, and the
+blocks it turns.
 Builds on: vector and distance (1.3.7)."""),
+    ("scroll", """Defined word: subspace — a space that sits inside a
+bigger space, flat in the same way: add two of its points, or
+stretch one of its points by a number, and you stay inside it.
+A flag (1.3.120) is a chain of subspaces, each inside the next."""),
+    ("scroll", """Defined word: perturbation — a small turn of a map, or of
+the flow that makes the map, made to trade a hard count for an
+easy one; the turned map stays a map of its own kind. The bound
+of 1.2.99 is spent by a perturbation, and the word names the
+spending wherever this phext needs it."""),
 
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
@@ -5513,7 +5521,7 @@ Hamiltonian diffeomorphism, whose fixed points form a
 Morse-Bott submanifold N; then a small turn of the map.
 Moves: the turn trades N for exactly Crit(N) fixed
 points. The machine is Proposition 2.2 of the paper;
-Pozniak's model of a neighborhood of the diagonal is
+The model of Pozniak of a neighborhood of the diagonal is
 the tool its proof stands on. Its named gap: the
 output's fixed points may be degenerate — bunched on
 the locus, not spread through M. That is no defect of
@@ -5789,9 +5797,10 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 36 words stand coined so far, among them gating,
+his. 38 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
-subquadratic, shellcode, swizzle, lint, and immediacy. Names need
+subquadratic, shellcode, swizzle, lint, immediacy,
+subspace, and perturbation. Names need
 no scroll: they
 are addresses, not speech, and the declared list of them
 is kept with the tracker.
@@ -8875,7 +8884,7 @@ rule 17). Emise picked it from the new listings of the day
 (564 listings read and sorted); before the paper was downloaded,
 a reading of its title and short account was weighed and
 sealed in the log of the quest (~/workspace/thirst-quest):
-5 new concepts foreseen, 1 revision, no new axis, Novelty
+5 new concepts expected, 1 revision, no new axis, Novelty
 Index ~0.059 on the count as it then stood. The paper was
 then downloaded in its HTML form, read whole, and taken in
 the same day, in one unbroken pass. The score of the
@@ -8889,7 +8898,7 @@ Arnold number of a group; stretching films; flag
 varieties and Crit = dim + 1; and the floor that stands.
 ONE canonical scroll is REVISED (1.2.34, the fake
 quadrics: its genuine quadric is Q^2 of this paper's
-family, and the site of the conjecture's first fall).
+family, and the site of the first fall of the conjecture).
 The count of concepts crosses one hundred (97 to 103),
 so RESTRUCTURE PASS #5 ran with this taking-in; its
 record stands at 1.1.5. The state machines of the paper
@@ -8933,7 +8942,7 @@ M1 — the perturbation machine. States: a clean map,
 whose fixed points form a Morse-Bott submanifold N;
 then a small turn of the map. Moves: the turn trades N
 for exactly Crit(N) fixed points. The machine is
-Proposition 2.2 itself; Pozniak's model of a
+Proposition 2.2 itself; the model of Pozniak of a
 neighborhood of the diagonal is the tool its proof
 stands on. Its named gap: the output's fixed points
 may be degenerate — bunched on the locus, not spread
@@ -9036,7 +9045,7 @@ REVISIONS (rule 6). One canonical scroll revised:
 paper: the genuine quadric of that scroll, S^2 x S^2,
 is Q^2 in the flag family of 1.2.102, and it is the
 site of the first fall of the strong Arnold conjecture
-— Jiao's map on S^2 x S^2 (the paper's ref 29) has two
+— the map of Jiao on S^2 x S^2 (the paper's ref 29) has two
 fixed points where the conjecture asked for at least
 Crit = 3. The claim of the scroll itself does not change; the
 manifold it holds up as the genuine article carries a

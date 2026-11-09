@@ -14,6 +14,7 @@ alessandro
 anar
 ankur
 appworld
+arn
 arnold
 astrom
 astryx
@@ -40,6 +41,7 @@ cixzhang
 cohen's
 colm
 cong
+conley
 coq
 cpi
 cs249r
@@ -174,6 +176,7 @@ sddbench
 seccomp
 serre
 sfp
+sg
 shap
 shazeer
 shelukhin
@@ -225,6 +228,7 @@ yizhou
 yoneda
 zabounidis
 zamba
+zehnder
 zha
 zhang
 zijian
