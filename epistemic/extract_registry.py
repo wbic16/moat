@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "4f38da62a46e525acf29495a1a4709d26a2c7b6985d6a949f92b3dabac0a7bbc"
+EXPECTED_SHA = "298eabb3e7f8185dcf8ff64ad23d3c48e7b1c83a94f9bbec5e9a384132b6b238"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -140,6 +140,28 @@ OVERRIDES = {
         "the handle and the magazine's name (no Phrack and no Aleph One; "
         "the only 'aleph' hits are string artifacts and other people).",
     ),
+    "1.1.1/1.1.1/13.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "Emise's own counts of the Astryx tree, taken two ways (the host's "
+        "index of the head, 11,696 entries; and the opened copy, 10,329 "
+        "files) — packages 9; core part folders 122, flagship parts 100, "
+        "110 with a document file; part files 319; themes 8 (7 shipped, 1 "
+        "fixture); test files 2,651; lint rules 38; spec records 82 — and "
+        "the README claims read against those counts, 2026-11-09.",
+    ),
+    "1.1.1/1.1.1/13.1.3": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-09: the whole text of the tree searched "
+        "(10,329 files; no hit for any signature term); every path of the "
+        "head searched (no hits); web searched for Astryx and Meta with "
+        "phext (no tie); Will's Twitter archive searched for astryx and "
+        "the makers' handles (no author found; the one 'Zhang' hit is a "
+        "string artifact).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -155,6 +177,7 @@ CHAPTER_SOURCE = {
     10: "arXiv:2610.38214",
     11: "arXiv:2610.42112",
     12: "Study S004 (Phrack 49 file 14, Aleph One, 1996)",
+    13: "Study S005 (Astryx repo, github.com/meta/astryx)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -179,7 +202,9 @@ def concept_source(scroll_no):
         return "arXiv:2610.38214"
     if scroll_no <= 72:
         return "arXiv:2610.42112"
-    return "Study S004 (Phrack 49 file 14, Aleph One, 1996)"
+    if scroll_no <= 80:
+        return "Study S004 (Phrack 49 file 14, Aleph One, 1996)"
+    return "Study S005 (Astryx repo, github.com/meta/astryx)"
 
 
 def heading_of(text):
@@ -193,10 +218,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v10: Emise's one-story synthesis of Papers 001-007 and Studies S001-S004",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-007 and Studies S001-S004, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v11: Emise's one-story synthesis of Papers 001-007 and Studies S001-S005",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-007 and Studies S001-S005, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 007)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 80 canonical concepts grouped in clusters A-K, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 88 canonical concepts grouped in clusters A-L, with the restructuring log",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
     "1.1.1/1.1.1/2.1.1": "Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations",
@@ -224,12 +249,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/11.1.6": "Paper 007 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/12.1.1": "Study S004 source record: Smashing The Stack For Fun And Profit (Aleph One, Phrack 49, 1996), read in full 2026-11-08",
     "1.1.1/1.1.1/12.1.3": "Study S004 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
+    "1.1.1/1.1.1/13.1.1": "Study S005 source record: Astryx, the design system of Meta (github.com/meta/astryx), studied from its contents 2026-11-09",
+    "1.1.1/1.1.1/13.1.3": "Study S005 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 14 drawn out under rule 13 (9 stated, 5 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the fifth drawing",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 71 foundations, the Defined Words register (33 coined words), and the 11 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 18 drawn out under rule 13 (12 stated, 6 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the sixth drawing",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 75 foundations, the Defined Words register (35 coined words), and the 12 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 44 named researchers behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 52 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
@@ -302,6 +329,8 @@ def classify(coord, text):
     if "Open questions" in h:
         return ("Unknown", "open", "the scroll itself (the tracker's Q-register)")
     if "source record" in h:
+        if chapter == 13:
+            return ("True", "verified", src + "; tree taken down whole and counted, load-bearing documents read in full by Emise at the study, 2026-11-09")
         if chapter == 12:
             return ("True", "verified", src + "; read in full by Emise at the study, 2026-11-08")
         return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
@@ -318,6 +347,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/1.5.5": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3), the Oracle ledger (1.1.4) and the concept map and restructuring log (1.1.5) of this phext; every date, title, chapter, Novelty Index, axis flag, Oracle estimate and pass placement compared line by line",
         "1.1.1/1.1.1/1.5.6": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3) and the chapter source records (2.1.1, 3.1.1, 4.1.1, 5.1.1, 6.1.1, 7.1.1, 8.1.1, 9.1.1, 10.1.1, 11.1.1, 12.1.1) for names and works, and against the author-check scrolls (10.1.6, 11.1.6, 12.1.3) for the three checks that stand run",
         "1.1.1/1.1.1/12.1.2": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (the article read in full at phrack.org; the shellcode byte string counted from the printed text — 45 characters, 46 bytes with the ending zero byte, matching the article's own assembly listing; the printed runs of examples 2-3 and exploits 2-3 read against the mechanics they are said to show)",
+        "1.1.1/1.1.1/13.1.2": "~/workspace/astryx-study/STUDY.md (Emise's study of the repo from its contents, 2026-11-09: the tree of the head counted via the host's index and via the opened copy; the README claims read against the counts; a bounded install attempted and stopped, no test run)",
+        "1.1.1/1.1.1/13.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (whole-text search of the opened tree, 10,329 files, zero hits for the signature terms; every path of the head searched, zero hits; web searched for Astryx and Meta with phext, no tie; ~/workspace/twitter-archive searched for astryx and for the makers' handles — cixzhang, vjeux, josephfarina, rubyycheung, kentonquatman, imdreamrunner, ernestt, nynexman4464, chedeau — no author found; the one bare 'Zhang' hit is a string artifact)",
         "1.1.1/1.1.1/12.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (issue date verified on the title page of Phrack 49: 8 November 1996, ISSN 1068-1035; full-text signature scan of the article, zero hits for all nine terms; web searched for Aleph One with phext, no tie; ~/workspace/twitter-archive searched for the handle and for 'phrack', no Phrack and no Aleph One — the only 'aleph' hits are a LaTeX \\aleph_0 in a liked post, @mraleph and @alephnaught2tog)",
     }[coord]
 
@@ -352,7 +383,7 @@ def main():
         json.dump({
             "phext": "research.phext",
             "phext_sha256": sha,
-            "extracted": "2026-11-08",
+            "extracted": "2026-11-09",
             "entries": entries,
         }, f, indent=1, ensure_ascii=False)
 
