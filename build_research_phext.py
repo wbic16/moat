@@ -4363,8 +4363,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-007 and Studies S001-S005, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 88 canonical concepts grouped in clusters A-L, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-007 and Studies S001-S006, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 97 canonical concepts grouped in clusters A-M, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -4477,12 +4477,16 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.110 — Foundation: rule checker — a tool that reads code against stated rules [stipulation]
 - 1.1.1/1.1.1/1.3.111 — Defined word: swizzle (also: swizzled) [stipulation]
 - 1.1.1/1.1.1/1.3.112 — Defined word: lint (also: linting) [stipulation]
+- 1.1.1/1.1.1/1.3.113 — Foundation: tensor — a number field of many axes [stipulation]
+- 1.1.1/1.1.1/1.3.114 — Foundation: gradient and autograd — the slope of the loss, found by walking the work back [stipulation]
+- 1.1.1/1.1.1/1.3.115 — Foundation: training loop — the four moves, made until the loss falls [stipulation]
+- 1.1.1/1.1.1/1.3.116 — Foundation: kernel, in the machine-learning sense — the small hot piece of work [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 18 drawn out under rule 13 (12 stated, 6 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the sixth drawing [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 75 foundations, the Defined Words register (35 coined words), and the 12 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 25 drawn out under rule 13 (18 stated, 7 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the seventh drawing [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 79 foundations, the Defined Words register (35 coined words), and the 13 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 52 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 53 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -4510,7 +4514,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/13.1.1 — Study S005 source record: Astryx, the design system of Meta (github.com/meta/astryx), studied from its contents 2026-11-09 [verified]
 - 1.1.1/1.1.1/13.1.2 — Study S005 — the delta: what the study adds, and what was checked [verified]
 - 1.1.1/1.1.1/13.1.3 — Study S005 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
-- 1.1.1/1.1.1/13.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]"""),
+- 1.1.1/1.1.1/13.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/14.1.1 — Study S006 source record: TinyTorch, the workbench of the ML Systems Book (mlsysbook.ai / github.com/harvard-edge/cs249r_book), studied from its site and its code 2026-11-09 [verified]
+- 1.1.1/1.1.1/14.1.2 — Study S006 — the delta: what the study adds, and what was checked [verified]
+- 1.1.1/1.1.1/14.1.3 — Study S006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/14.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+"""),
     ("scroll", """# Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -4524,7 +4533,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v11: Emise's one-story synthesis of Papers 001-007 and Studies S001-S005 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v12: Emise's one-story synthesis of Papers 001-007 and Studies S001-S006 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 35% after Paper 007) [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
@@ -4614,6 +4623,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.86 — Concept: Conventions a tool can check — rules with tests, and a ratchet [attributed]
 - 1.1.1/1.1.1/1.2.87 — Concept: Records that govern — standing by approval: draft, current, set aside [attributed]
 - 1.1.1/1.1.1/1.2.88 — Concept: The vibe tests — a system measured by what a fresh agent can build with it [attributed]
+- 1.1.1/1.1.1/1.2.89 — Concept: Build-to-learn — the artifact made by hand is the lesson [attributed]
+- 1.1.1/1.1.1/1.2.90 — Concept: The built stack — each layer of the framework made on the one before [attributed]
+- 1.1.1/1.1.1/1.2.91 — Concept: Core and scaffold — the written part and the given part, split by marks in the source [attributed]
+- 1.1.1/1.1.1/1.2.92 — Concept: Assessment by reconstruction — the landmarks of the field, rebuilt with one's own code [attributed]
+- 1.1.1/1.1.1/1.2.93 — Concept: The progress ledger and the gate — completion as a record, not a claim [attributed]
+- 1.1.1/1.1.1/1.2.94 — Concept: The update-preservation partition — the student's work stands outside the updates of the course [attributed]
+- 1.1.1/1.1.1/1.2.95 — Concept: The autograd tape — operations recorded, then walked back [attributed]
+- 1.1.1/1.1.1/1.2.96 — Concept: Answers in the open — a course that does not rest on hiding its solutions [attributed]
+- 1.1.1/1.1.1/1.2.97 — Concept: Measure, then change — the order of the optimization modules [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -4661,7 +4679,9 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/11.2.1 — Paper 007 — [synthesis] the index under everything, and two ways to keep one [synthesis]
 - 1.1.1/1.1.1/11.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 - 1.1.1/1.1.1/12.2.1 — Study S004 — synthesis [synthesis] [synthesis]
-- 1.1.1/1.1.1/13.2.1 — Study S005 — synthesis [synthesis] [synthesis]"""),
+- 1.1.1/1.1.1/13.2.1 — Study S005 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/14.2.1 — Study S006 — synthesis [synthesis] [synthesis]
+"""),
     ("scroll", """# Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
