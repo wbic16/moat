@@ -123,6 +123,16 @@ update it to the new build first), regenerate, rebuild.
   operation-preservation theorems on `[propext, Quot.sound]`;
   `LegalTransition.id_eq` on none; no `sorryAx`, no
   `Lean.ofReduceBool`, no `Classical.choice`.
+- **Seventh drawing (2026-11-09, Study S006 — TinyTorch):** project
+  synced to `~/mvo-epistemic/` on aletheia-core, `rm -rf .lake &&
+  lake build` — **Build completed successfully (8 jobs)**,
+  `Mvo.Instance` (the instance theorem over the real 311-entry
+  registry) built in 8.4 s. No errors, no warnings. Axiom surface
+  unchanged (below, re-checked this drawing):
+  `currentRegistry_accurate` depends on `[propext]` alone; the
+  operation-preservation theorems on `[propext, Quot.sound]`;
+  `LegalTransition.id_eq` on none; no `sorryAx`, no
+  `Lean.ofReduceBool`, no `Classical.choice`.
 - Axiom surface (`#print axioms`, real-registry build):
   - `LegalTransition.id_eq` — no axioms.
   - `accurate_sound`, `empty_accurate`, `LegalTransition.conformant`,
