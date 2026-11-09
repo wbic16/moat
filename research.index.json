@@ -1,17 +1,17 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 13604,
+  "chars": 13738,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 15302,
-  "title": "World-model narrative \u2014 v10 (after Study S004, 2026-11-08)"
+  "chars": 16419,
+  "title": "World-model narrative \u2014 v11 (after Study S005, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 6388,
+  "chars": 7347,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 12797,
+  "chars": 14196,
   "title": "Concept map and restructuring log"
  },
  {
@@ -423,6 +423,46 @@
   "coordinate": "1.1.1/1.1.1/1.2.80",
   "chars": 1144,
   "title": "Concept: The wide landing \u2014 sled, egg, and the price of a guess"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.81",
+  "chars": 950,
+  "title": "Concept: A design system \u2014 one shared set of parts and rules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.82",
+  "chars": 872,
+  "title": "Concept: The document beside the part \u2014 machine-readable docs as part of the component"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.83",
+  "chars": 1095,
+  "title": "Concept: One surface for people and machines \u2014 the command line as the shared tool"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.84",
+  "chars": 1001,
+  "title": "Concept: A theme is data \u2014 the look as a set of named values"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.85",
+  "chars": 1018,
+  "title": "Concept: Swizzle \u2014 owning the source as the way out"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.86",
+  "chars": 933,
+  "title": "Concept: Conventions a tool can check \u2014 rules with tests, and a ratchet"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.87",
+  "chars": 1065,
+  "title": "Concept: Records that govern \u2014 standing by approval: draft, current, set aside"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.88",
+  "chars": 1123,
+  "title": "Concept: The vibe tests \u2014 a system measured by what a fresh agent can build with it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -955,13 +995,43 @@
   "title": "Defined word: shellcode"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.107",
+  "chars": 403,
+  "title": "Foundation: design token \u2014 a named value, held once"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.108",
+  "chars": 556,
+  "title": "Foundation: custom property and layer \u2014 values a page carries, and the order of sheets"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.109",
+  "chars": 389,
+  "title": "Foundation: module graph \u2014 who reads whom"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.110",
+  "chars": 492,
+  "title": "Foundation: rule checker \u2014 a tool that reads code against stated rules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.111",
+  "chars": 330,
+  "title": "Defined word: swizzle (also: swizzled)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.112",
+  "chars": 252,
+  "title": "Defined word: lint (also: linting)"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 7515,
+  "chars": 8368,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 14081,
+  "chars": 15247,
   "title": "Registry: True"
  },
  {
@@ -971,7 +1041,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 13104,
+  "chars": 14041,
   "title": "Registry: Unknown"
  },
  {
@@ -981,7 +1051,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 5145,
+  "chars": 6342,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -991,27 +1061,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 11423,
+  "chars": 12947,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3114,
+  "chars": 3105,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 2791,
+  "chars": 2913,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 3580,
+  "chars": 3855,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 4384,
+  "chars": 5559,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1368,5 +1438,30 @@
   "coordinate": "1.1.1/1.1.1/12.3.1",
   "chars": 401,
   "title": "Standoff references for Chapter 12 (Study S004)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/13.1.1",
+  "chars": 2516,
+  "title": "Study S005 \u2014 source record: Astryx, a design system of Meta, studied from its contents 2026-11-09"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/13.1.2",
+  "chars": 2615,
+  "title": "Study S005 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/13.1.3",
+  "chars": 1505,
+  "title": "Study S005 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/13.2.1",
+  "chars": 5864,
+  "title": "Study S005 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/13.3.1",
+  "chars": 522,
+  "title": "Standoff references for Chapter 13 (Study S005)"
  }
 ]
