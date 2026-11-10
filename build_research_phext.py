@@ -4161,7 +4161,7 @@ taken in by: Paper 010 (Chapter 17).
 """),
     ("scroll", """# The oracle price of judging — the floor every estimator pays
 
-Ask how well any price of a rule's value can do, from a
+Ask how well any price of the value of a rule can do, from a
 logged record of a fixed size, and the classical theory
 answers with a floor: the variance, over the rounds of the record,
 rounds, of the doubly robust score at the TRUE reward
@@ -11503,7 +11503,7 @@ descent as a generalized first-order method; and Han
 and Imaizumi 2025 — this paper's direct parent, the
 senior author's own earlier work, named as such); and
 the held-out-risk line (the measured non-vanishing of
-cross-validation's price; the ranking work of Dobriban
+cross-validation price; the ranking work of Dobriban
 and Wager). Nothing of phext's origin stands in the
 list: no phext, no Bickford, no scroll, no exocortex.
 THE TEXT: the whole HTML text read in full at the
@@ -11610,8 +11610,8 @@ drawn from the Gaussian law; the paper's runs reach past
 it — two non-bell context laws, logging far from even —
 and the corrected machinery still improves there. Is the
 correction universal: does some form of it hold for any
-context law with the moments tamed, or does the roundness
-of the bell carry weight no run has yet priced?
+context law with the moments tamed, or does the bell, in
+being round, carry weight no run has yet priced?
 Q50. Logging that leans on the context. The proofs hold
 the logging rule flat — its chances ignore the context —
 so inside each arm the contexts keep the law they were
