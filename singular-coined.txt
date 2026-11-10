@@ -50,3 +50,4 @@ immediacy
 subspace
 subspaces
 perturbation
+lemma

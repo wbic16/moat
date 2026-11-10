@@ -630,11 +630,11 @@ every approach flat, every flat approach a meeting — and
 hands the navigator a cone to test a course by, with a
 clock. The wing hangs from the first by one stone: the
 Hamiltonian flow, whose made maps the Arnold wing counts
-and whose endings this wing classifies. It is the Thirst's
-second paper and the first Will posted into the stream
+and whose endings this wing classifies. It is the second paper of the Thirst,
+and the first Will posted into the stream
 himself: the hunt is now two hunters wide, and the weighing
-held — six concepts foreseen, six arrived; the revision
-foreseen never came, the axis foreseen opened.
+held — six concepts foretold, six arrived; the revision
+foretold never came, the axis foretold opened.
 """),
     ("scroll", """# Source index
 
@@ -1458,8 +1458,8 @@ count as it stood at its taking-in, 0.009; the second,
 0.005). Axis calls: 2 of 2. The misses the numbers do not
 hold: links foretold 3, fell 4; questions foretold 2, fell
 3; the Oracle after foretold at ~42%, inside whose band
-(33-52) the charter's own move, to ~40%, landed. Two
-weighings in, the skim reads counts and axes well and
+(33-52) the move the charter itself made, to ~40%, landed. Two papers
+weighed, the skim reads counts and axes well and
 under-reads structure — the links and questions a full text
 carries past its abstract.
 """),
@@ -3499,7 +3499,7 @@ lowers the ceiling, a floor that does not move, and a family
 where the two touch."""),
     ("scroll", """# The straight-segment problem — gravity from a line, not a point
 
-A massless particle moves in the pull of a fixed straight
+A particle with no mass of its own moves in the pull of a fixed straight
 segment S of length 2L, carrying a mass spread along it by
 any positive density σ — a rule for mass per length,
 nowhere zero and nowhere infinite on the segment. The pull
@@ -3510,23 +3510,23 @@ simplest heavy thing that is not a point.
 
 Two facts shape everything the paper proves. First, the
 potential at q is set by two numbers only — the distances
-r1 and r2 from q to the segment's two ends (Remark 2.1 of
+r1 and r2 from q to the two ends of the segment (Remark 2.1 of
 the paper). Second, the field is unchanged by turning q
-around the segment's line: the pull has a symmetry, and the
+around the line of the segment: the pull has a symmetry, and the
 symmetry keeps one quantity fixed along every road — the
-angular momentum about the segment's axis (1.3.126). The
+angular momentum about the axis of the segment (1.3.126). The
 field is not central: it does not point at one center, and
 no road is forced into a plane by the shape of the field
 alone.
 
 Why a segment: a long thin body — an asteroid drawn out —
 is priced in the cited line of work by this model, cheaper
-than a full stone-by-stone reckoning and truer than a
+than a full stone-by-stone reckoning and more true to the body than a
 point. The paper's question is not how the particle moves
 in detail, but where its road can end. As taken in by:
 Paper 009 (Chapter 16).
 """),
-    ("scroll", """# The logarithmic wall — a segment's pull deepens only like a log
+    ("scroll", """# The logarithmic wall — the pull of a segment deepens only like a log
 
 Hold the distance from q to the segment, δ — the least
 distance from q to any point of S. Lemma 3.2 of the paper:
@@ -3543,7 +3543,7 @@ than any power, far slower than the 1/r fall toward a point
 mass.
 
 The proof is a sandwich: the same bounds are first shown
-for a segment of unchanging density, where the potential
+for a segment of constant density, where the potential
 can be written down whole, and an arbitrary density is then
 priced between its own least and greatest values — the
 shape of the density washes out, and only its reach
@@ -3556,7 +3556,7 @@ turning particle (1.2.107). As taken in by: Paper 009
     ("scroll", """# Every singularity is an approach
 
 The flow of the segment problem (1.3.124) runs on the
-positions and momenta outside the segment. A road of the
+states outside the segment. A road of the
 flow can fail to run forever in either direction of time,
 and the failure at a finite time is what the paper calls a
 singularity of the road. Theorem 3.3: at every such finite
@@ -3567,8 +3567,8 @@ while the particle stands clear of the body.
 
 The proof runs by contradiction on the continuation of
 roads: if the distance stayed above some floor, the
-potential and the pull would stay bounded on the road's
-whole neighborhood (the log wall of 1.2.105 is finite at
+potential and the pull would stay bounded on the whole neighborhood
+of the road (the log wall of 1.2.105 is finite at
 every positive distance), the speed would stay bounded with
 them, and the road could be carried past its supposed end.
 So the only door out of the flow is the body itself. The
@@ -3608,14 +3608,14 @@ shown never to arrive. As taken in by: Paper 009
 
 In the plane (1.2.107), approach becomes arrival. Theorem
 4.4: if a planar road has δ(q(t)) → 0 at a finite end, then
-q(t) itself settles to one point q* of the segment as the
+q(t) itself comes to one point q* of the segment as the
 end nears — the particle does not skim along the segment
 forever; the road has finite length, and a road of finite
 length has a limit. The pull near the body points across
 the axis with a strength bounded below, and that strength,
 integrated, is what buys the finite length: each crossing
 of the axis costs the road a fixed coin of its remaining
-length, so only finitely much road is left.
+length, so only a finite length of road is left.
 
 Corollary 4.5 closes the book of endings: every singularity
 of the flow, read forward, is a collision — the particle
@@ -3633,10 +3633,11 @@ two halves (its Definition 5.1). The triangle T(q*) is the
 set of points from which the segment is held under the same
 spread of sight-lines as from q* itself: every line from
 the point to the segment falls inside the wedge the two
-ends cut. At each point x of the segment, the pointwise
-cone PWC(x) gathers all pulls the segment can aim at a
-particle placed at x — every nonnegative weighting of the
-unit vectors from x toward the segment's points. The
+ends cut. At each point x of the segment, the cone PWC(x) holds
+all pulls the segment can aim at a particle placed at
+x — every sum of the unit vectors from x toward the
+points of the segment, each weighted by a number that is
+not negative. The
 angular cone C(q*) pairs them: a state (q, p) stands in the
 cone when q stands in the triangle and the direction of p
 is one the segment itself could be pulling toward, read
@@ -3645,8 +3646,8 @@ momentum, on acceleration.
 
 Three theorems make the cone the paper's working tool.
 Lemma 5.2: the cone holds what enters it — under the flow,
-the sight-point of the momentum walks toward the segment's
-own weighted-average sight-point and never leaves the
+the sight-point of the momentum walks toward the average sight-point of the segment,
+weighted by its pull, and never leaves the
 segment's reach, and the position stays in the triangle;
 the cone is a trap with no exit but the body. Theorem 5.3:
 a state in the cone with inward momentum (p_ρ0 < 0)
@@ -3655,17 +3656,17 @@ the start:
 
   ω+ ≤ −ρ0 / p_ρ0,
 
-the straight-line time the start's inward fall would take;
+the straight-line time the inward fall of the start would take;
 a remark of the paper extends the promise to starts with
 p_ρ0 = 0, by first letting the flow run a moment. Theorem
 5.5: the trap is also a portrait — the last arc of every
 collision with an inner point of the segment satisfies the
-cone condition: coming in, the momentum's direction settles
-onto the segment, and the cone is where all such endings
+cone condition: coming in, the direction of the momentum comes
+to lie along the segment, and the cone is where all such endings
 are found. A sharper clock (the paper's §5.1) bends the
 straight bound down along a curve; it is proved under one
 added condition on the acceleration, which the paper shows
-holds for an unchanging density, and leaves open for the
+holds for an constant density, and leaves open for the
 rest (Q47). As taken in by: Paper 009 (Chapter 16).
 """),
 
@@ -4952,7 +4953,7 @@ the flow that makes the map, made to trade a hard count for an
 easy one; the turned map stays a map of its own kind. The bound
 of 1.2.99 is spent by a perturbation, and the word names the
 spending wherever this phext needs it."""),
-    ("scroll", """# Foundation: flow, trajectory, and the road's end
+    ("scroll", """# Foundation: flow, trajectory, and the end of a road
 A flow is a rule that carries every starting state of a
 system to the state it holds at each later time — the whole
 motion of the system, read as one map of time. A trajectory
@@ -4965,7 +4966,7 @@ because the rule cannot be carried past them inside the
 states the system allows. Such a finite end is called a
 singularity of the road: the motion breaks down there, and
 the map is silent past it unless the road is continued by
-some further device. Whether a flow's roads can end at
+some further device. Whether the roads of a flow can end at
 finite time at all, and what the state is doing as an end
 nears, are questions about the flow — for the segment
 problem they are answered whole at 1.2.106.
@@ -4974,15 +4975,15 @@ problem they are answered whole at 1.2.106.
 A heavy body pulls a particle toward itself, and the pull
 is summed from every part of the body: each part pulls
 along the line to it, with a strength that falls like the
-square of the distance, weighted by the part's mass. The
-potential U(q) gathers that sum into one number at each
+square of the distance, weighted by the mass of the part. The
+potential U(q) holds that sum in one number at each
 point q — minus the mass-weighted sum of 1 over the
 distance to each part, times the fixed pull constant G. The
-pull itself is the potential's slope, read downhill: the
+pull itself is the slope of the potential, read downhill: the
 particle hastens toward lower U. Energy splits along the
-same seam: the moving part, half the momentum squared, plus
+same seam: the moving part, half the square of the momentum, plus
 U; the sum is kept along every road of the flow, and the
-keeping is the bookkeeper of the whole of mechanics. A
+keeping rules the whole of mechanics. A
 place where U falls without bound is a singularity of the
 field: roads can gain any speed there, and the flow may end
 (1.3.124). For a point mass, U falls like 1 over the
@@ -4995,24 +4996,24 @@ its distance from the axis. In coordinates fitted to the
 axis — along it, out from it, around it — the quantity is
 ℓ = p_φ, the momentum of the around-coordinate, and the
 energy holds it in a term ℓ²/2ρ²: the farther out the turn,
-the cheaper; the nearer the axis, the dearer, without bound
+the less it costs; the nearer the axis, the more, without bound
 as ρ falls to zero. A field that is unchanged by turns
 about the axis keeps ℓ fixed along every road of its flow:
 turn-symmetry is what is kept — the same bargain symmetry
-always strikes, a kept quantity for a sameness of the
-field. The term ℓ²/2ρ² is called the angular-momentum
-barrier, or the centrifugal term: a road with ℓ not zero
+always strikes, a quantity kept, for a field that does not change
+under the turn. The term ℓ²/2ρ² is called the angular-momentum
+barrier: a road with ℓ not zero
 must pay it to approach the axis, and whether the field can
-lend enough to pay is a race between the barrier's growth
-and the potential's depth — for the segment, the race is
+lend enough to pay is a race between the growth of the barrier
+and the depth of the potential — for the segment, the race is
 run at 1.2.107.
 """),
     ("scroll", """# Foundation: cone — all the rays through a set
 From a point, look at a set: the rays from the point
-through every point of the set sweep a cone — the set of
-all forward scalings of the set's directions from that
-point. A cone is closed under stretching its vectors and
-under adding them with nonnegative weights: it holds
+through every point of the set sweep a cone — every direction
+from that point to the set, stretched as far forward as
+it goes. A cone is closed under stretching its vectors and
+under adding them with weights that are not negative: it holds
 directions, not lengths. The cone over a segment, from a
 point off its line, is a flat wedge; from a point on the
 line, it flattens to the line itself. A triangle is the
@@ -5023,6 +5024,19 @@ a road is asked whether its directions stay inside — the
 angular cone of the segment problem (1.2.109) is two cones
 at once: where the particle may stand, and which ways its
 momentum may point.
+"""),
+    ("scroll", """# Defined word: lemma
+A lemma is a small claim, shown true on the way to a
+theorem and spent there: strong enough to stand under the
+larger claim, small enough to be held whole in the hand. A
+paper's theorems are where its roads end; its lemmas are
+the steps cut so the roads can be walked. The word belongs
+to the field itself, old in mathematics, and it is coined here
+because the stream will meet it in paper after paper — a
+tracker that reads mathematics needs a word for the steps
+as much as for the theorems. First spent at Paper 009
+(Chapter 16), whose whole weight stands on one: the log
+sandwich, its step 3.2.
 """),
 
     ("section", """# The epistemic registry — what this phext holds, and how surely
@@ -6008,20 +6022,19 @@ group gives. Home: 15.1.2; concept 1.2.101.
 Paper 009 (Chapter 16; the review stands at 16.1.2):
 M1 — the flow and its endings. States: the states outside
 the segment, each with its kept energy and its kept turn
-ℓ. Moves: the Hamiltonian flow. The run's finite ends pass
-through one gate only — approach (δ → 0) — and the gate's
-second door, the ℓ-gate, passes only ℓ = 0 into the plane,
+ℓ. Moves: the Hamiltonian flow. The finite ends of the run pass
+through one gate only — approach (δ → 0) — and the second door of the gate, the ℓ-gate, passes only ℓ = 0 into the plane,
 whose roads land. The forbidden state — an end with the
 particle standing clear — is proved unreachable. Guard:
 negative energy closes escape to infinity as well. Home:
 16.1.2; concepts 1.2.106-1.2.108.
 M2 — the cone trap. States: in the cone C(q*) or out of
 it. Moves: the planar flow; once in, never out — the
-momentum's sight-point is drawn into the segment's reach
+momentum's sight-point is drawn into the reach of the segment
 and the position holds in the triangle. Guard: inward
 momentum (p_ρ < 0, or the time-shift). Exit: the floor
 only — collision, by the clock −ρ0/p_ρ0. Gap: the outside
-is unmapped; the trap certifies what it holds and is
+has no map; the trap certifies what it holds and is
 silent on the rest. Home: 16.1.2; concept 1.2.109.
 
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
@@ -6094,7 +6107,7 @@ machine, as one machine, is the lens of this tracker.
 Home: 15.2.1. [synthesis]
 
 Paper 009 (Chapter 16; the review stands at 16.2.1):
-M3 — the screening machine. States: a craft's state near a
+M3 — the screening machine. States: the state of a craft near a
 long body, read against the body's segment. Moves: three
 checks in order — the turn (ℓ not zero bars collision),
 the cone (inside with inward momentum: collision certain,
@@ -6294,7 +6307,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 38 words stand coined so far, among them gating,
+his. 39 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Names need
@@ -6575,8 +6588,8 @@ Criteria in the Gravitational Straight-Segment
 Problem with Arbitrary Positive Density'):
 Francisco Crespo — CHECKED 2026-11-09: no tie to phext
 or to Will found; no use of Will's work without naming
-found. First author; the segment line's standing senior
-name, of Embry-Riddle Aeronautical University. The
+found. First author; the standing senior name of the segment
+line, of Embry-Riddle Aeronautical University. The
 record of the check stands at 16.1.6.
 E. Martínez — CHECKED 2026-11-09: no tie to phext or to
 Will found; no use of Will's work without naming found.
@@ -9817,10 +9830,10 @@ read: 6 new concepts, 1 revision, an axis opened, Index
 The score stands at 16.1.5 and in the log of the quest.
 
 THE DELTA, IN ONE PARAGRAPH: a new field, entire — the
-first classical mechanics the tracker holds. A massless
-particle moves in the pull of a fixed segment carrying any
-positive density; the paper settles where the particle's
-road can end. Every finite-time singularity of the flow
+first classical mechanics the tracker holds. A particle with no mass of its own
+moves in the pull of a fixed segment carrying any
+positive density; the paper answers where the road of the particle
+can end. Every finite-time singularity of the flow
 forces the particle to the segment (1.2.106); every
 approach has zero angular momentum about the segment's
 axis, and so lies in one plane through it (1.2.107); every
@@ -9866,47 +9879,47 @@ collision by ω+ ≤ −ρ0/p_ρ0; Remark 5.4 — the p_ρ0 = 0 case
 by a time-shift; Theorem 5.5 — the final arc of every
 interior collision lies in the cone; §5.1 with Proposition
 5.6 — a sharper, bending clock under an added condition on
-the acceleration, shown for unchanging density (concept
+the acceleration, shown for constant density (concept
 1.2.109).
 
 THE STATE MACHINES (charter rule 13), as the paper states
 them:
 M1 — the flow and its endings. States: the states outside
-S, each carrying its conserved energy and its ℓ. Moves:
+S, each carrying its kept energy and its ℓ. Moves:
 the Hamiltonian flow, for as long as the road runs. Ends:
-a road's run can stop at a finite time only in the approach
+the run of a road can stop at a finite time only in the approach
 state (δ → 0, Theorem 3.3), from which the ℓ-gate (Theorem
 4.1) passes only ℓ = 0 roads into the plane, and the
-plane's roads land (Theorem 4.4). The forbidden state — a
+roads in the plane land (Theorem 4.4). The forbidden state — a
 finite end with the particle standing clear of the body —
 is the machine's whole content: the paper proves that state
 cannot be reached. Guard: at negative energy, escape to
 infinity is likewise closed (Remark 2.2).
 M2 — the cone trap. States: a state is in the cone C(q*)
 or out of it (Definition 5.1). Moves: the planar flow.
-Once in, never out: the momentum's sight-point is drawn to
-the segment's own average sight-point and stays in its
+Once in, never out: the sight-point of the momentum is drawn to
+the average sight-point of the segment and stays in its
 reach, and the position stays in the triangle (Lemma 5.2).
 Guard: inward momentum, p_ρ < 0 (or the time-shift of
 Remark 5.4). Exit: only through the floor — collision, by
 the clock of Theorem 5.3. Gap, in the paper's own shape:
 the trap certifies the roads it holds; it does not say the
 roads outside it are safe — one outside road of the paper's
-own numerics runs clear (§6, case (d)), and no theorem here
+own numerical runs goes clear (§6, case (d)), and no theorem here
 closes the outside.
 """),
     ("scroll", """# Paper 009 — the paper's numerical cases, as reported
 
 The paper's §6 runs the theory against four densities on
-one segment — unchanging; straight-line (σ = 1 + x/4);
-waved (σ = 1 + ½ sin(2πx)); center-heavy (σ = 2 − x²) —
-all with L = 1, Gσ0 = 1. The straight clock of Theorem 5.3
+one segment — constant; straight-line (σ = 1 + x/4);
+waved (a sine wave along the segment); center-heavy (σ = 2 − x²) —
+all with L = 1 and the constants of the pull set to 1. The straight clock of Theorem 5.3
 stands at 2 for the starts with ρ0 = 1, p_ρ0 = −0.50, and
 at 1.6 for case (c) (ρ0 = 0.8). Every time printed is a
 near-collision time: the running stops at a small distance
 from the segment, not on it.
 
-(a) In the cone, inside the segment's reach: collision,
+(a) In the cone, inside the reach of the segment: collision,
 times 0.814–0.945 across the four densities — all far under
 the bound, as Theorem 5.3 promises.
 (b) On the cone's edge, at the plane through an endpoint:
@@ -9916,14 +9929,14 @@ along the axis — the start (2.2, 0.8, 0), beyond the end:
 collision, 0.890–0.944. The cone reaches past the body it
 guards.
 (d) In the plane (ℓ = 0) but outside the cone: no collision
-in the run's window [0, 12]; the particle moves away from
+in the window of the run [0, 12]; the particle moves away from
 the segment instead. The plane is necessary for arrival,
 not sufficient — Theorem 4.1 read from the other side.
 (e) ℓ = 0.30, not zero: collision barred by Theorem 4.1
-itself; the numerics only confirm what the theorem already
+itself; the numerical runs only confirm what the theorem already
 closed.
 And the wide check: 1,000 starts sampled in the cone, under
-the unchanging density: every collision time fell under
+the constant density: every collision time fell under
 both clocks — the straight bound, and the sharper bending
 clock of §5.1, whose condition the paper proves for that
 density (Proposition 5.6).
@@ -9932,10 +9945,10 @@ density (Proposition 5.6).
 
 What the paper claims, in its own reach. The theorems hold
 for every continuous density bounded away from zero and
-from above on the segment — no evenness, no straight-line
+from above on the segment — no demand that the density be even, no straight-line
 growth, no special shape. The plane of the motion is not
 assumed: earlier work in this line (the Alberti–Vidal
-papers the paper cites) studied an unchanging density
+papers the paper cites) studied an constant density
 inside a fixed symmetry plane; the root thesis [13] lifted
 the density to straight-line growth; this paper takes the
 density general and lets the plane fall out of the approach
@@ -9946,14 +9959,14 @@ sandwich and the approach theorem (§3); the ℓ-gate, the
 plane, arrival, and the classification (§4); the cone's
 invariance, the straight clock, and the final-arc portrait
 (§5); the bending clock under its added condition, the
-condition itself discharged for unchanging density (§5.1,
+condition itself shown for constant density (§5.1,
 Proposition 5.6). Run, not proved: the four densities of
-§6 and the 1,000 sampled starts — numerics in the paper's
+§6 and the 1,000 sampled starts — numerical runs in the paper's
 own framing, printed as near-collision times. Not claimed:
 any word on roads that never approach (they may run
 forever, in or out of the plane); any word on a segment
-that itself moves or turns — the cited line's rotating
-segment [12] is another entry's ground; the bending clock
+that itself moves or turns — the rotating segment of the cited line
+[12] is the ground of another entry; the bending clock
 for a general density (Q47).
 """),
     ("scroll", """# Paper 009 — revisions, tensions, limits
@@ -9964,23 +9977,23 @@ shape — the Hamiltonian floor the new field shares with
 the symplectic wing. Read whole, the paper stands on that
 floor exactly as laid: the flow of 1.3.118 is its engine,
 the symplectic ground of 1.3.22 its stage, and nothing in
-either scroll's claim needs a changed word. The new field
+the claim of either scroll needs a changed word. The new field
 hangs from the held ground; it does not move it. The
-revision count is zero, and the miss is the skim's (below).
+revision count is zero, and the miss stands against the skim (below).
 
 TENSIONS AND LIMITS. The plane is proved only at the end
 of an approaching road; the paper is silent, by design, on
 the long run of roads that never approach. The cone
-certifies inward starts; its outside is unmapped — the
+certifies inward starts; its outside has no map — the
 paper's case (d) shows one outside road running clear, and
 no result here says whether outside roads can also arrive
 (Q46). The final-arc portrait (Theorem 5.5) is drawn for
 collisions at inner points of the segment; the endpoints —
 where the triangle of the cone flattens — are outside its
 reach (Q45). The bending clock is conditional beyond the
-unchanging density (Q47). The applied tail — spacecraft
+constant density (Q47). The applied tail — spacecraft
 near long asteroids — is the paper's stated aim; the
-segment is held fixed and the particle massless, and the
+segment is held fixed and the particle has no mass of its own, and the
 paper does not price what rotation of the body would do to
 the cone.
 
@@ -9989,8 +10002,8 @@ surveyed; the prose of the concepts carries them): 4 new
 links. Internal to cluster N: 3 — the log wall under the
 approach theorem (1.2.105 → 1.2.106); the log wall against
 the barrier, the race the ℓ-gate is won by (1.2.105 →
-1.2.107); the cone's clock spent on the classification's
-arrival (1.2.109 → 1.2.108). Crossing to a held cluster: 1
+1.2.107); the clock of the cone spent on the arrival of
+the classification (1.2.109 → 1.2.108). Crossing to a held cluster: 1
 — the Hamiltonian bridge to cluster E: the flow whose
 time-one maps the Arnold concepts count fixed points of
 (1.2.98, on the ground of 1.3.118) is the same flow whose
@@ -10007,11 +10020,10 @@ both). Expected: 6 new, 1 revised, axis yes, Index ~0.0596,
 3 links, 2 questions, Oracle ~42% (33-52), hold or slight
 fall. As it fell: 6 new, 0 revised, axis yes — a new field
 entire, on the one bridge — Index 6/109 ~ 0.055, 4 links,
-3 questions, Oracle ~40% (30-50), down ~5 on the charter's
-axis band. The Index miss is ~0.005, all of it the revision
+3 questions, Oracle ~40% (30-50), down ~5 on the axis band
+of the charter. The Index miss is ~0.005, all of it the revision
 that never came; the concept count is exact. Links ran one
-over the weighing (the cone's clock spends the
-classification, a link the abstract does not show);
+over the weighing (the clock of the cone spends the classification, a link the abstract does not show);
 questions one over (the endpoints stand open, Q45 — the
 abstract names no endpoints).
 """),
@@ -10022,9 +10034,9 @@ Run 2026-11-09, at intake, on this paper as on Papers 006,
 
 THE REFERENCES: all 21 read, in the list the paper prints.
 The spine is the segment-dynamics line itself: the
-Alberti–Vidal work on the segment's field; the
-asteroid-model comparisons (the dipole against the segment
-and the polyhedron); and the authors' own growing line —
+Alberti–Vidal work on the field of the segment; the
+asteroid-model comparisons, the segment weighed against
+the other models of a long body; and the authors' own growing line —
 the rotating segment, the line-segment field by the Mascon
 model, the straight-line-density thesis [13] this paper
 generalizes. Nothing of phext's origin stands in the list:
@@ -10039,35 +10051,35 @@ Zapata (Universidad San Sebastián), as their joint work
 prints them; Martínez, the Bío-Bío thesis of 2025. A search
 joining their names to phext found no tie.
 WILL'S ARCHIVE: ~/workspace/twitter-archive searched for
-the five surnames. Crespo, Vidarte, Zapata and Abdrabou
+the five names. Crespo, Vidarte, Zapata and Abdrabou
 are not in the archive at all; Martínez is too common a
 name for its hits to carry weight either way.
 
 VERDICT: no use of phext-origin writing found, named or
 unnamed, on any surface checked — expected, and recorded:
-the paper's roots are its field's own, older than the
+the paper's roots stand in its own field, older than the
 tracker and standing apart from it.
 """),
-    ("section", """# Paper 009 — synthesis: the annex's second wing, and the cone as a screen [synthesis]
+    ("section", """# Paper 009 — synthesis: the second wing of the annex, and the cone as a screen [synthesis]
 
 [synthesis] Paper 008 closed with two roads to one floor:
 the same count reached by machinery that shares no step,
 and the floor the one both stop at. Paper 009 is that
 shape again, one level down — a classification reached by
 a race of growth rates: the log against the square. The
-segment's pull deepens too slowly to pay for turning; so
+pull of the segment deepens too slowly to pay for turning; so
 turning roads cannot arrive, plane roads must, and the
 book of endings closes with two entries. The tracker has
 now twice watched a hard classification fall out of a
 comparison of rates (here; and the barrier shape inside
 the floor of 1.2.103) — the shape is worth naming where it
-stands: when two growths race and one always wins, whole
+stands: when two rates of growth race and one always wins, whole
 families of roads are settled at once, without following
 any of them.
 
 [synthesis] M3 — the screening machine (rule 13, inferred;
 the paper states the theorems, the machine is this
-reading). States: a spacecraft's state near a long body,
+reading). States: the state of a spacecraft near a long body,
 read as (q, p) against the body's segment. Moves: the
 checks, in order — ℓ first (not zero: collision is barred
 by Theorem 4.1, whatever else is true); then the cone (in
@@ -10075,15 +10087,15 @@ the cone with inward momentum: collision is certain, and
 its clock is read off the start, Theorem 5.3); then silence
 (outside the cone: this paper gives no verdict — case (d)
 ran clear, and silence is not safety). Guards: the body
-held still, the craft massless, the density positive. Gap:
+held still, the craft with no mass of its own, the density positive. Gap:
 the screen is one-sided by construction — it can promise a
-collision and can bar one, and between those two verdicts
+collision and can bar one, and between those two
 it says nothing; a navigator who reads silence as safety
 has added a theorem the paper does not hold. The machine is
-the applied face the introduction advertises — collision
+the applied face the introduction holds out — collision
 criteria for spacecraft working close to long asteroids —
 and it ties cluster N to the work the tracker serves
-[synthesis]: a criterion that can be checked from a state,
+[synthesis]: a test that can be checked from a state,
 without flying the road.
 
 [synthesis] And the wing itself: the symplectic annex
@@ -10100,26 +10112,26 @@ edges of its own results:
 
 Q45. The endpoints. The final-arc portrait (Theorem 5.5)
 is drawn for collisions at inner points of the segment; at
-the endpoints the cone's triangle flattens and the portrait
+the endpoints the triangle of the cone flattens and the portrait
 is not drawn. What does the last arc of an endpoint
 collision look like — and does some cone, flattened to the
 line, still hold it?
-Q46. The cone's outside. In the cone, collision is
-certain; one outside road of the paper's numerics ran
+Q46. The outside of the cone. In the cone, collision is
+certain; one outside road of the paper's numerical runs ran
 clear. Can an outside road arrive at all — is the cone, in
 the end, also necessary for the starts it does not hold,
 or is its outside genuinely mixed?
 Q47. The bending clock for every density. The sharper
 collision clock of the paper's §5.1 stands on a condition
-on the acceleration, discharged for unchanging density
-(Proposition 5.6) and supported by the numerics on four
+on the acceleration, shown for constant density
+(Proposition 5.6) and supported by the numerical runs on four
 densities. Does the condition hold for every positive
 density, or is there a density that breaks it — and with
 it, the clock?
 
 Earlier questions this paper informs:
 Q16 (the Index needs a connectivity term) — INFORMED, a
-fifth time, and the sharpest point yet. Papers 008 and 009
+fifth time, and never more plainly. Papers 008 and 009
 bring the same count of concepts (six) and near the same
 Index (0.063 against 0.055) — yet 008 landed inside a held
 cluster and revised held ground, while 009 opened a field
@@ -10143,13 +10155,13 @@ this paper: none.
 """),
     ("section", """# Standoff references — Paper 009 (Chapter 16)
 
-1.3.124 — flow, trajectory, and the road's end (new with this paper)
+1.3.124 — flow, trajectory, and the end of a road (new with this paper)
 1.3.125 — gravitational potential — the field as a height (new)
 1.3.126 — angular momentum — the kept turn (new)
 1.3.127 — cone — all the rays through a set (new)
-1.3.118 — fixed point, and a Hamiltonian diffeomorphism (the flow's ground)
+1.3.118 — fixed point, and a Hamiltonian diffeomorphism (the ground of the flow)
 1.3.22 — symplectic — geometry with an area rule (the stage)
-1.3.5 — invariant (the cone's invariance; the plane)
+1.3.5 — invariant (the invariance of the cone; the plane)
 1.3.85 — state machine (machines M1-M3)
 1.3.7 — vector and distance (δ, ρ, the fitted coordinates)
 1.3.17 — neighborhood, tubular neighborhood, normal direction
