@@ -62,7 +62,7 @@ Chapter 1 §4, scrolls 1.4.1–1.4.6). Also generated alongside:
 output) + `epistemic/registry.json` — 402 entries, ids 1..402,
 one per scroll (True 199: 175 stipulation, 24 verified; Unknown
 203: 172 attributed, 18 synthesis, 11 open, 2 estimate; False 0;
-Fiction 0), over research.phext sha256 57755495…. §4's own
+Fiction 0), over research.phext sha256 2f9ab7de…. §4's own
 scrolls and the coined words are entered as stipulations, per
 the self-coverage convention stated in scroll 1.4.1. The §5
 Areas scrolls are stipulations, except the path (1.5.5) and
