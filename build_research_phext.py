@@ -996,8 +996,7 @@ problem — grew by more than the count shows. The small
 Index is why the fall is ~5 and not more. Oracle progress
 after Paper 009: ~40%, DOWN ~5 from ~45%; uncertainty band
 ~30-50%.
-Questions: +3 opened (Q45 endpoints; Q46 the cone's
-outside; Q47 the bending clock for every density); Q16
+Questions: +3 opened (Q45 endpoints; Q46 the outside of the cone; Q47 the bending clock for every density); Q16
 informed a fifth time — Papers 008 and 009, the same count
 of concepts and near the same Index, at opposite distances
 from the model, the Index reading the farther one the less
@@ -9922,7 +9921,7 @@ from the segment, not on it.
 (a) In the cone, inside the reach of the segment: collision,
 times 0.814–0.945 across the four densities — all far under
 the bound, as Theorem 5.3 promises.
-(b) On the cone's edge, at the plane through an endpoint:
+(b) On the edge of the cone, at the plane through an endpoint:
 collision, 0.833–0.905.
 (c) In the cone but starting outside the span of the segment
 along the axis — the start (2.2, 0.8, 0), beyond the end:
@@ -9956,8 +9955,8 @@ itself.
 
 What is proved, and what is only run. Proved: the log
 sandwich and the approach theorem (§3); the ℓ-gate, the
-plane, arrival, and the classification (§4); the cone's
-invariance, the straight clock, and the final-arc portrait
+plane, arrival, and the classification (§4); the invariance
+of the cone, the straight clock, and the final-arc portrait
 (§5); the bending clock under its added condition, the
 condition itself shown for constant density (§5.1,
 Proposition 5.6). Run, not proved: the four densities of
