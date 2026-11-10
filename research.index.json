@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 20974,
-  "title": "World-model narrative \u2014 v15 (after Paper 010, 2026-11-09)"
+  "chars": 22884,
+  "title": "World-model narrative \u2014 v16 (after Paper 011, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 10900,
+  "chars": 11885,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 12485,
+  "chars": 13880,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 25324,
+  "chars": 26727,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 6926,
+  "chars": 8752,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -46,7 +46,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.4",
-  "chars": 2634,
+  "chars": 3430,
   "title": "Concept: Capability profile, capability envelope, mosaic intelligence"
  },
  {
@@ -608,6 +608,41 @@
   "coordinate": "1.1.1/1.1.1/1.2.116",
   "chars": 1847,
   "title": "The oracle price of judging \u2014 the floor every estimator pays"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.117",
+  "chars": 1850,
+  "title": "Behavior-conditioned symbolic synthesis \u2014 a program that reproduces one behavior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.118",
+  "chars": 1684,
+  "title": "Errors live near the rule \u2014 wrong answers crowd around the right program"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.119",
+  "chars": 1626,
+  "title": "The simplicity signature \u2014 the wrong rule is a smaller rule"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.120",
+  "chars": 1717,
+  "title": "Partial fits \u2014 rules that explain some of the evidence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.121",
+  "chars": 1705,
+  "title": "The kinds of deviation \u2014 a small set of ways to be wrong"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.122",
+  "chars": 2066,
+  "title": "Shared signatures, separate ground \u2014 people and machines, failing alike and apart"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.123",
+  "chars": 1637,
+  "title": "Program aliasing \u2014 many programs make one behavior"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1310,8 +1345,28 @@
   "title": "Defined word: criterion \u2014 the measure a judge reads"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.141",
+  "chars": 884,
+  "title": "Foundation: induction \u2014 a rule guessed from examples"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.142",
+  "chars": 927,
+  "title": "Foundation: a small language made for one field"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.143",
+  "chars": 859,
+  "title": "Foundation: pooling \u2014 groups lending each other strength"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.144",
+  "chars": 389,
+  "title": "Defined word: satisficing \u2014 settling for the rule that"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 14120,
+  "chars": 15366,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
@@ -1336,7 +1391,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 13102,
+  "chars": 13694,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1346,27 +1401,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 20758,
+  "chars": 24243,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 4016,
+  "chars": 4804,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 3899,
+  "chars": 4142,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 6472,
+  "chars": 7439,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 9017,
+  "chars": 10308,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1908,5 +1963,50 @@
   "coordinate": "1.1.1/1.1.1/17.3.1",
   "chars": 1102,
   "title": "Standoff references \u2014 Paper 010 (Chapter 17)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.1",
+  "chars": 2442,
+  "title": "Paper 011 \u2014 Synthesizing symbolic models of human and machine reasoning at scale (LeGris, Mondorf, Jin, Jagadi"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.2",
+  "chars": 5871,
+  "title": "The paper's formal core, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.3",
+  "chars": 4142,
+  "title": "The paper's runs, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.4",
+  "chars": 2270,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.5",
+  "chars": 5582,
+  "title": "Revisions, tensions and limits \u2014 Paper 011 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.1.6",
+  "chars": 2642,
+  "title": "Author check \u2014 Paper 011 (LeGris, Mondorf, Jin, Jagadish, Lake, Gureckis)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.2.1",
+  "chars": 2981,
+  "title": "Synthesis \u2014 what Paper 011 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.2.2",
+  "chars": 2377,
+  "title": "Open questions carried forward (after Paper 011)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/18.3.1",
+  "chars": 1225,
+  "title": "Standoff references \u2014 Paper 011 (Chapter 18)"
  }
 ]

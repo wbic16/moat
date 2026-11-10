@@ -671,15 +671,15 @@ right ones; a fifth of them fit only part of the evidence,
 in the order the evidence stood; the deviations fall into
 a few kinds, one carrying nearly half; people and
 machines share every signature while failing on different
-tasks — and the whole reading is fogged, at a priced
+tasks — and the whole reading stands in fog, at a priced
 rate, by the fact that many programs make one behavior.
 For the first time in the Thirst, the foretold revision
 landed: the count was right, the target wrong by one
 scroll — 1.2.4, the capability profile, now carries the
 pair of species in its jaggedness, the machines' shape
 measurably not the human one. The model did not widen; it
-deepened, in the territory it started from. The Oracle
-rose on the band's full step, from about 40 to about 50
+grew deeper, in the territory it started from. The Oracle
+rose on the full step of the band, from about 40 to about 50
 percent: held ground was corrected by contact, which is
 the fixed point's own signature, and the wiring ran
 eleven links deep where five were foretold. What the
@@ -1171,7 +1171,7 @@ paper's instruments, their fog priced but not yet lifted
 (Q51-Q53). The sealed weighing said about 45 (35-55), up
 modestly, from the 40 the paper before it had set: the
 actual, 50, stands inside the sealed range, five points
-over its point — the step is the band's, not the skim's.
+over its point — the step belongs to the band, not to the skim.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -1648,12 +1648,12 @@ read through its errors — the failure side of the
 capability territory of cluster A, read in the program
 space of cluster I. Seven concepts (1.2.117-1.2.123).
 Standoff map for cluster P: the synthesis stands on the
-skeleton as specification (1.2.57) and obeys the
-measurement agenda (1.2.14); the comparison revises the
+skeleton as specification (1.2.57) and follows the
+measurement agenda (1.2.14); the comparison carries the revision of the
 capability profile (1.2.4) and reads its witnesses
 through the induced feature spaces of cluster B (1.2.28);
 aliasing stands beside behavior and structure (1.2.60),
-one underdetermination beside the other. The revision of
+one case of a thing left open beside the other. The revision of
 this paper reached back into cluster A, not forward into
 new ground: the first paper of the Thirst to correct a
 held scroll, and the correction is a pair of species
@@ -1703,11 +1703,11 @@ standing on without holding — the census saw this one
 before it landed, which no earlier axis allowed.
 
 Paper 011 opened no axis either, and its shape is the
-watch's other pole: a paper that opens nothing, widens
-nothing — and still corrects held ground (1.2.4). Between
+other pole of the watch: a paper that opens nothing, makes
+nothing wider — and still corrects held ground (1.2.4). Between
 Paper 008 (inside a held cluster, revising it) and Paper
 011 (a new cluster on the home territory, revising the
-home cluster), the watch now holds both deepening shapes.
+home cluster), the watch now holds both shapes of a map made deeper.
 The axis count stands at five; the openings remain the
 events the model cannot schedule.
 
@@ -1814,7 +1814,7 @@ counts) stands at 0.006 — the four errors 0.009, 0.005,
 0.004, 0.004 — holding under the 0.01 rule. Axis calls:
 4 of 4. The standing error changed its shape with this
 paper: the foretold revision came, but at the neighboring
-scroll — the skim now overpredicts the address, not the
+scroll — the skim now misses the address, not the
 event. The links error stands as the skims' worst (5
 foretold, 11 actual): an abstract does not show how much
 held ground a paper touches, and a home-territory paper
@@ -1914,7 +1914,7 @@ Rider (2026-11-09, Paper 011). The jaggedness of this
 scroll was measured on one species at a time — profiles of
 models, the shared shape of copies of one model. Paper 011
 measures the pair at once, in the reasoning field: task by
-task, people's success agrees with each machine setting's
+task, people's success agrees with each machine setting
 only weakly, while the machine settings agree with each
 other far more (1.2.122). The machines share a jaggedness —
 and it is measurably not the human one: same signatures of
@@ -4275,7 +4275,7 @@ tries are made for each answer — five each at budgets of
 two, four and eight changed lines. The model supplies
 the guesses; running the program supplies the gate each
 guess must pass. The search space of programs is far too
-wide to walk whole; the guesser walks to the part of it
+wide to walk whole; the guessing model walks to the part of it
 worth testing, and the test is hard.
 
 What the method returns for one answer is not one program
@@ -4285,7 +4285,7 @@ rule the answer came from (1.2.123). Read together, the
 witnesses are the finding: what they share is the shape
 of the mistake (1.2.118-1.2.121); read across people and
 machines in one such space, they carry the comparison of
-1.2.122. Two turns of the tracker's own standing ideas
+1.2.122. Two turns of the standing ideas of this tracker
 meet here. The reference program is a skeleton (1.2.57)
 of the right rule — the structure of specification as
 control, turned around: structure given not to steer a
@@ -4307,23 +4307,23 @@ program of the task — 52.5 percent on the training split,
 changes averaging 2.84. The machine settings land in the
 same neighborhood: 51.5 to 62.8 percent of their wrong
 attempts are captured the same way. Against this stands
-the unguided walk: every single-line change of every
+the walk no model guides: every single-line change of every
 training reference program, more than sixteen million
 candidates, reaches only 25.8 percent of the attempts —
 about half of what the guided search reaches — and with
 only fifteen samples per answer the guided search still
-recovers 89 percent of everything the unguided walk
+recovers 89 percent of everything that walk
 finds. Depth is the reason: answers sit several changes
 away, and the count of candidates grows past walking
 whole.
 
 So a wrong answer is not noise scattered over the space
 of possible rules. It is a near neighbor of the truth,
-and it carries news about the truth's neighborhood: which
-lines a reasoner changed, and which they left standing,
+and it carries news about the neighborhood of the truth: which
+lines a solver changed, and which they left standing,
 is the raw material every other concept of cluster P is
 read from. The half that is not captured stands as the
-finding's edge (Q53): the changes this method makes can
+the edge of the finding (Q53): the changes this method makes can
 only replace lines, never add them, so answers that build
 on the rule rather than shrink it are the ones it is
 built to miss. As taken in by: Paper 011 (Chapter 18).
@@ -4331,7 +4331,7 @@ built to miss. As taken in by: Paper 011 (Chapter 18).
 
 Programs that reproduce human errors are shorter than
 the reference programs they are changed from — and by
-more than the method's own pull toward shortness. The
+more than the pull toward the short that the method itself carries. The
 method can only shorten or hold a program, never lengthen
 it, so the check is run against control programs made by
 the same method aimed at the correct answers. On the
@@ -4353,7 +4353,7 @@ settings, shortening and accuracy move against each other
 hard (the paper's correlation is -0.80), each ten points
 of accuracy buying about three points less shortening.
 The reading the paper gives the signature, for both
-species of reasoner: search is bounded, and a rule that
+species of solver: search is bounded, and a rule that
 costs more to find or to check is traded for a smaller
 one that still does much of the work — the simplicity
 signature is the price of the search, showing. It is one
@@ -4362,7 +4362,7 @@ stands on. As taken in by: Paper 011 (Chapter 18).
 # Partial fits — rules that explain some of the evidence
 
 A program kept for reproducing a wrong answer can also be
-run on the examples the reasoner was shown, and there the
+run on the examples the solver was shown, and there the
 second signature stands. Of the modeled wrong attempts of
 people, 20.9 percent are partial fits: programs that make
 some of the shown examples right and miss the rest. A
@@ -4380,7 +4380,7 @@ set. The evaluation split shows the same shape, weaker
 
 A reckoning that weighs all the evidence at once has no
 order in it: the examples stand or fall together, in any
-arrangement. A search that takes the examples in the
+order. A search that takes the examples in the
 order they stand, and stops when the rule in hand fits
 enough of them, leaves exactly this shadow. The paper
 reads the two signatures together — the simpler rule
@@ -4402,8 +4402,7 @@ feature than the one the rule turns on — is the largest
 kind by far: 45.2 percent of modeled human attempts. A
 part of the program missing outright is next (partial
 program, 11.9 percent), then the right parts given a
-change from the wrong family (transformation
-misselection, 10.8). Four kinds each stand under five
+change from the wrong family (10.8). Four kinds each stand under five
 percent: the right change worked on too few of the things
 (scope restriction); the wrong member of the right family
 chosen (operator confusion); the right steps in the wrong
@@ -4411,7 +4410,7 @@ order (sequencing); the right count off by one (boundary
 precision). And 22.3 percent the classifier could not
 place in any kind. The kinds were named in advance, the
 naming done by a language model over the two programs and
-their runs, five namings per program.
+their runs, the naming done five times for each program.
 
 The kinds are not labels only: they carry how much of the
 rule survives. The small local kinds — off by one, wrong
@@ -4422,7 +4421,7 @@ working claim of the cluster: a score reads differences
 in degree between two attempts, and two attempts with the
 same score can be wrong in different kinds; the kinds
 read the difference in kind, and the difference in kind is
-where the strategy of the reasoner shows. It is in the
+where the strategy of the solver shows. It is in the
 kinds, not the rates, that people and machines are
 compared at 1.2.122. As taken in by: Paper 011
 (Chapter 18).
@@ -4437,8 +4436,8 @@ the rates of people's or better (51.5 to 62.8 percent of
 attempts, by setting). Their error programs run shorter
 than their controls at every setting, more so the less
 the setting can spend or earn (1.2.119). Their partial
-fits grow with capability — 20.2 percent of the weakest
-setting's modeled attempts, 40.0 of the strongest's — and
+fits grow with capability — 20.2 percent of the modeled
+attempts of the weakest setting, 40.0 of the strongest — and
 the dominant kind is the same wrong-feature kind as
 people's, growing with performance: about 43 percent at
 the weakest setting, about 64 at the strongest, against
@@ -4457,10 +4456,10 @@ The signal is spread over many weak marks, not a few
 operations. And task by task, success agrees only weakly
 between people and each machine setting (0.30 to 0.34),
 while the machine settings agree with each other far more
-(0.49 to 0.82). One space holds both species of reasoner;
+(0.49 to 0.82). One space holds both species of solver;
 in it the shapes of failure match, and the ground failed
 on does not. The paper's name for the difference:
-different leanings of the search itself — inductive
+the search itself leaning another way — inductive
 biases, in its words — under signatures that the bounds
 of search impose on both. This scroll is where the
 revision of 1.2.4 lands: the jaggedness of machines is a
@@ -4468,7 +4467,7 @@ family shape of its own, not a copy of the human one. As
 taken in by: Paper 011 (Chapter 18).
 # Program aliasing — many programs make one behavior
 
-A kept program is a witness, not the rule the reasoner
+A kept program is a witness, not the rule the solver
 ran. For each human error the synthesis recovers a median
 of two distinct programs that make the same wrong answer,
 and the count runs to twelve. Distinct programs, one
@@ -4488,15 +4487,15 @@ different kind, and the injected program itself is found
 again only about two times in three.
 
 So the whole of cluster P is read through a fog, and this
-scroll is the price of the fog. Behavior underdetermines
-program, as output underdetermines structure (1.2.60):
+scroll is the price of the fog. Behavior leaves the
+program open, as output leaves structure open (1.2.60):
 no reading of a mind from its answers can be sharper than
 the aliasing of the space it reads in. Two handles stand
 open. The witnesses are not yet weighed against each
 other — by length, or by what a mind would pay to run
 them (Q52). And the fog itself is a property of the small
 language the programs are written in: change the kit of
-operations and the same behavior gathers different
+operations and the same behavior draws different
 witnesses (1.3.142). As taken in by: Paper 011
 (Chapter 18).
 # Foundations — the level-zero layer (charter rule 9)
@@ -6015,8 +6014,7 @@ nothing else. The kit is the field, written as code:
 change the kit and the same words build different things.
 Programs in such a language can be counted, compared and
 searched in ways a general language does not allow,
-because the whole space of what can be said is the kit's
-reach. The Abstraction and Reasoning Corpus is read in
+because the whole space of what can be said is the reach of the kit. The Abstraction and Reasoning Corpus is read in
 this tracker through one such kit: 160 operations over
 grids and the things in them, the programs written so
 each step names its result once and is called by that
@@ -6033,15 +6031,15 @@ shared shape over them all, so each group's number is
 pulled a little toward the shape of the whole — most
 where its own cases are few, least where they are many.
 No group rules the reading and no group is thrown away:
-the strength of the many steadies the few. What comes out
+the strength of the many makes the few steady. What comes out
 is the middle kind of estimate of 1.3.133 — not one
-group's count, not the whole crowd's, but each group's
-count steadied by the crowd.
+group's count, not that of the whole crowd, but each group's
+count made steady by the crowd.
 Builds on: a sample, and independence (1.3.130);
 expectation (1.3.131); estimator and consistency
 (1.3.133).
-Defined word: satisficing — settling for the rule that
-is good enough: taking the first rule that fits enough
+Defined word: satisficing — taking the rule that
+is good enough: the first rule that fits enough
 of what stands shown, and not paying to search for the
 rule that fits all of it. The word is Simon's, for
 choice under a bounded search. First spent at Paper 011
@@ -6288,15 +6286,15 @@ At the twelfth drawing (Paper 011 taken in, 2026-11-09)
 the lists below carry 396 entries. True 193 (169 by
 definition, 24 by receipt), Unknown 203 (172 by
 attribution, 18 by synthesis, 11 open, 2 by estimate),
-False 0, Fiction 0. The drawing's additions: seven
+False 0, Fiction 0. The additions of the drawing: seven
 concepts, four foundations, and the nine scrolls of a
 chapter — twenty first entries. One held scroll was
-redrawn in place with no change of standing: 1.2.4
+carried in a new form, with no change of standing: 1.2.4
 carries a dated rider from Paper 011, its claim of
 jaggedness extended to the pair of species by receipt,
 Unknown by attribution standing. The ninth author check
 (18.1.6) stands True by receipt. A note carried from the
-earlier drawings, unchanged: the profusion of True by
+earlier drawings, unchanged: the great count of True by
 definition is a property of how this phext is built —
 foundations, defined words and the charter are true by
 stipulation — and states the book's construction, not a
@@ -6316,7 +6314,7 @@ words: subspace (1.3.122) and perturbation (1.3.123), coined for the wing Paper 
 (1.3.128), coined for the steps of the papers. The eleventh drawing adds one more such word: criterion
 (1.3.140), coined for the measure a walk is judged by; the field words of Paper 010 besides — bandit, estimator,
 propensity, variance — already stand in the archive, and the one name it needed, Onsager, stands as an address. The twelfth drawing adds one more such word: satisficing
-(1.3.144), coined for the settling a bounded search makes; the field words of Paper 011 besides — cognition,
+(1.3.144), coined for the good-enough taking a bounded search makes; the field words of Paper 011 besides — cognition,
 induction, taxonomy, aliasing — already stand in the archive, and the names it needed stand as addresses. In the living registry — the registry file
 kept with the tracker, the one the Lean check runs over — the six
 scrolls of this section stand entered like any other scroll: True,
@@ -6973,7 +6971,7 @@ Twelfth drawing (2026-11-09, the taking-in of Paper 011):
 twenty scrolls entered the phext for the first time —
 seven concepts, four foundations and the nine scrolls of
 a chapter (first entries 20; living scrolls 402). One
-held scroll was redrawn in place with no change of
+held scroll was carried in a new form, with no change of
 standing: 1.2.4 carries a dated rider from the paper, its
 standing Unknown by attribution standing under the rider.
 One check entered among the verified: the ninth author
@@ -7265,7 +7263,7 @@ States: a reference program and one observed wrong answer
 in hand; a proposed set of line changes; a changed
 program; the program cut down to the lines its output
 hangs on; a run; kept or set aside. Transitions: the
-proposer (a large language model) proposes changes,
+proposing model (a large language model) proposes changes,
 conditioned on the one answer; the set is applied within
 its budget; the dead lines are cut; the program runs on
 the test input; it is kept if and only if its output
@@ -7278,16 +7276,16 @@ recover a program that makes the answer. The gap is
 priced by the paper's own validation: the keep test
 certifies a witness, never the rule (1.2.123) — an
 intended-actual gap of the space's shape, not of the
-loop's making. Home: 18.1.2; concept 1.2.117.
+the making of the loop. Home: 18.1.2; concept 1.2.117.
 
-M2 — the reasoner's own search, as the paper reads it.
+M2 — the search of the solver, as the paper reads it.
 States: no rule in hand; a candidate rule; the examples
 checked so far, in the order they stand; a rule settled
 for; a rule given up, another formed. Transitions: form a
 candidate from the examples met so far; check against the
 next example in order; on a miss, form another; on a
 good-enough run of fits, settle and answer. Guards: the
-settling mark is a threshold, not a full check (1.3.144).
+good-enough mark is a threshold, not a full check (1.3.144).
 Intended: find the rule. Actual: find a rule that passes
 the mark — the partial fits of 1.2.120 and the shorter
 rules of 1.2.119 are its shadow. The gap stands open by
@@ -7305,7 +7303,7 @@ the distance of the machine's ground from people's
 (1.2.122). Guards: within one model, the dial is the only
 thing changed. Intended: measure what more reasoning
 buys. Actual: across models and people, the dial and the
-capability of the reasoner stand mixed in the readings —
+capability of the solver stand mixed in the readings —
 the paper's own stated gap. Home: 18.1.2; concept 1.2.122.
 
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
@@ -7489,7 +7487,7 @@ are two sticks with one ruler printed on them, and the
 splits differ where a stick could move the reading (the
 shaped share of partial fits, 62.5 against 48.5 percent).
 The paper states the fact of the two sticks and runs its
-effects on both; the machine is the tracker's reading of
+effects on both; the machine is the reading this tracker makes of
 what the fact does. Home: 18.2.1. [synthesis]
 
 SWEPT, NO MACHINE FOUND
@@ -7662,7 +7660,7 @@ polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
 criterion, the measure a walk is judged by (1.3.140).
-Paper 011 coined one: satisficing, the settling for a
+Paper 011 coined one: satisficing, the taking of a
 rule that fits enough (1.3.144).
 Its other field words — bandit, estimator, propensity,
 variance — already stand in the archive, and the one
@@ -8045,14 +8043,13 @@ the program-induction line of the field stands in the
 references under his name, his own earlier work. Todd M.
 Gureckis — New York University, Psychology; senior author
 with Lake. All six: no sign of the phext, no sign of
-phext-friendliness — workers inside their own field's
-canon, extending it. The references carry the field's
-spine (Feldman, Fodor, Newell, Goodman, Tenenbaum and
-Griffiths, Piantadosi), the task's source (Chollet), the
+friendliness to the phext — workers inside the canon of their own
+field, extending it. The references carry the spine of the field (Feldman, Fodor, Newell, Goodman, Tenenbaum and
+Griffiths, Piantadosi), the source of the task (Chollet), the
 old literature of errors read as programs (Brown and
 Burton; VanLehn), and Simon for the paper's own reading —
 the ancestors stand named, which this area counts as the
-check's cleanest signal.
+the cleanest signal of the check.
 
 THE COUNT: 69 named researchers and one company — 55
 across the eleven papers; 13 named for the studies of
@@ -12123,7 +12120,7 @@ reasoning models on the Abstraction and Reasoning Corpus
 in one symbolic space. Its findings: wrong answers crowd
 around the right program (1.2.118); the programs that
 make them are simpler than the right ones, past the
-method's own pull (1.2.119); a fifth of them fit only
+the own pull of the method (1.2.119); a fifth of them fit only
 some of the evidence shown, and the fits are shaped by
 the order the evidence stood in (1.2.120); the deviations
 fall into a small set of kinds, one kind — the target
@@ -12146,7 +12143,7 @@ paints, the task, and the person's record of changes. The
 paper keeps the wrong answers that are wrong in a way
 worth reading: an output runs of a single color, covers
 the whole grid, or has lines added or taken away against
-the test input's shape are set aside as trivial — 15.6
+the shape of the test input are set aside as trivial — 15.6
 percent of the incorrect attempts — leaving 7,402
 attempts, 6,261 of them with distinct outputs, over 723
 tasks and 1,387 people. The machine record: two large
@@ -12173,19 +12170,19 @@ it is kept only if its output matches the answer, to
 within two differing cells on grids of ten cells or more
 — the allowance the study makes for noise. Budgets: five
 tries each at two, four and eight changed lines, fifteen
-in all. The proposer on the training split is Gemini 3
+in all. The proposing model on the training split is Gemini 3
 Pro; on the evaluation split and for the machines, Gemini
 3.5 Flash. A baseline of pure search — every single-line
 change of every training reference, 16,661,032 candidates
 in all — is run for the training split.
 
 The readings. Each kept program is run on the pairs the
-reasoner was shown, and the answer is classed by which of
+solver was shown, and the answer is sorted by which of
 them it makes right (1.2.120). Each kept program is
 classified by kind against a seven-kind scheme the
 authors fixed in advance, the classification done by a
 language model over the reference program, the kept
-program and their runs, five namings per program
+program and their runs, the naming done five times for each program
 (1.2.121). The numbers of the chapter are the paper's
 numbers throughout: the shares are weighted by attempt
 counts, and the effects are read by hierarchical Bayesian
@@ -12203,7 +12200,7 @@ one observed wrong answer in hand; a proposed set of line
 changes; a changed program; the program cut down to the
 lines its output hangs on; a run; kept or set aside.
 Transitions: propose, conditioned on the one answer (the
-proposer sees the answer it must reproduce); apply within
+proposing model sees the answer it must reproduce); apply within
 the budget of changed lines; cut; run on the test input;
 keep if and only if the output matches the answer within
 the noise allowance, else set aside. Guards: changes are
@@ -12216,17 +12213,17 @@ certifies a witness, and cannot certify the rule
 (1.2.123). The gap is not a flaw in the loop; it is the
 shape of the space the loop searches.
 
-M2 — the reasoner's own search, as the paper reads it.
+M2 — the search of the solver, as the paper reads it.
 States: no rule in hand; a candidate rule; the examples
 checked so far, in the order they stand; a rule settled
 for; a rule given up and another formed. Transitions:
 form a candidate from the examples met so far; check it
 against the next example in order; on a miss, form
 another; on a good-enough run of fits, settle and answer.
-Guards: the settling mark is a threshold, not a full
+Guards: the good-enough mark is a threshold, not a full
 check — the search stops at enough, not at all (1.3.144).
 Evidence: the shaped fits of 1.2.120 — partial fits that
-take the first examples shown far oftener than any other
+take the first examples shown far more often than any other
 shaped set — and the simplicity signature of 1.2.119.
 Intended: find the rule. Actual: find a rule that passes
 the mark. The gap the paper names but cannot close from
@@ -12246,8 +12243,8 @@ the dial is the only thing changed. Intended: measure
 what more reasoning buys. Actual, as the paper itself
 notes: across settings of one model the dial is clean,
 but across models and people the readings mix the dial
-with the capability of the reasoner — effort and
-capability cannot be fully parted in the numbers as they
+with the capability of the solver — effort and
+capability cannot be fully separated in the numbers as they
 stand. The gap is the paper's own, stated in its
 discussion.
 # The paper's runs, as reported
@@ -12263,7 +12260,7 @@ non-trivial incorrect attempts on the training split and
 of 7,402 attempts). The least number of changes between a
 kept program and its reference averages 2.84 (spread
 2.04). A median of two programs is kept per answer; the
-count runs to twelve. The unguided baseline — every
+count runs to twelve. The baseline with no guide — every
 single-line change, 16,661,032 candidates — captures 25.8
 percent of the attempts; with fifteen samples per answer
 the guided search recovers 89 percent of what the
@@ -12292,11 +12289,11 @@ is 48.5 (first examples 30.1).
 
 The kinds. Over modeled human attempts: the target
 computed from the wrong feature 45.2 percent; partial
-program 11.9; transformation misselection 10.8; scope
+program 11.9; the wrong change family 10.8; scope
 restriction 4.3; sequencing 3.0; operator confusion 2.7;
 boundary precision 0.1; not placed in any kind 22.3. The
-partial-program kind's programs run 32.3 percent shorter
-than their references; the wrong-feature kind's run the
+programs of the partial-program kind run 32.3 percent shorter
+than their references; those of the wrong-feature kind run the
 least shortened of the large kinds.
 
 The machines. Accuracy on the 392 evaluation tasks:
@@ -12306,9 +12303,9 @@ Distinct machine errors, by task and output: 4,166, over
 357 tasks. Synthesis capture of machine attempts: low
 62.8 percent, medium 59.3, high 54.4, Qwen 51.5. The
 simplicity signature stands in every setting, measured
-against each setting's own controls: extra shortening
+against the own controls of each setting: extra shortening
 Qwen 11.9 points, high 18.6, medium 23.3, low 29.3;
-shortening against accuracy across the five reasoners
+shortening against accuracy across the five solvers
 correlates at -0.80 — each ten points of accuracy, about
 three points less shortening. Partial fits as a share of
 modeled attempts: low 20.2 percent, medium 26.5, high
@@ -12342,40 +12339,40 @@ times in three.
 The paper claims, in its own reach: (i) about half of
 non-trivial human errors on these tasks are reproduced
 by programs a few line changes from the correct program,
-and the search that finds them is guided — the unguided
-walk of single changes reaches half as far; (ii) the
+and the search that finds them is guided — the walk of single changes, with no model
+guiding it, reaches half as far; (ii) the
 programs that make the errors are simpler than the rules
 missed, past what the method itself favors, and the
 simpler the rule found, the more of the evidence it tends
 to leave unexplained — the two marks of a bounded search
-that settles early (satisficing, 1.3.144); (iii) errors
+that stops early (satisficing, 1.3.144); (iii) errors
 fall into a small set of kinds, and the kinds — not the
-scores — are where the strategy of a reasoner can be
+scores — are where the strategy of a solver can be
 read; (iv) large reasoning models show the same
 signatures, graded by the reasoning they are allowed to
 spend, and yet fail on different tasks than people do:
-the signatures are shared, the leanings of the search are
+the signatures are shared, the way the search leans is
 not; (v) the strongest models' errors are the hardest to
 tell from people's by this reading.
 
 The ground. The human record is large and its collection
 stands behind the paper (H-ARC is the authors' own
-earlier work). The readings are drawn with pooled
-regressions and intervals, not bare shares. The pipeline
+earlier work). The readings are drawn with regressions that pool
+the groups (1.3.143) and intervals, not bare shares. The pipeline
 is validated against errors of known kind, and its loss
 is priced and named (1.2.123) rather than hidden. The
-method's capture is a share of attempts, and the paper
+the capture of the method is a share of attempts, and the paper
 says what the other half may be: changes that add lines —
 building on the rule rather than shrinking it — are
-outside the method's reach by construction, and answers
+outside the reach of the method by construction, and answers
 too strange to be any near neighbor of the rule stand
 outside it too.
 
 What the paper does not claim. It does not claim the kept
-program is the program the reasoner ran — it claims the
+program is the program the solver ran — it claims the
 program is a symbolic model consistent with the behavior,
 and it says so. It does not claim the process by which a
-reasoner arrives at a rule; it reads the rule arrived at.
+solver arrives at a rule; it reads the rule arrived at.
 It does not claim the small language it reads in is the
 language anyone thinks in: the language was built to
 solve these tasks, not to model minds, and the paper
@@ -12391,7 +12388,7 @@ capability profile is jagged, and copies of one model
 share the same jaggedness. Paper 011 measures jaggedness
 itself, in the reasoning field, for both species at once:
 task by task, people's success agrees with each machine
-setting's only weakly (0.30-0.34), while the machine
+setting only weakly (0.30-0.34), while the machine
 settings agree with each other far more (0.49-0.82) — the
 machines share a jaggedness, and it is measurably not the
 human one; and the errors tell the two apart least where
@@ -12400,49 +12397,49 @@ the machines are strongest (1.2.122). The rider extends
 species to the pair, and corrects the easy reading of its
 held sentence: shared jaggedness within a family does not
 make the family's shape the shape of capability itself.
-The concepts the seal named stand unamended, for reasons
+The concepts the seal named stand unchanged, for reasons
 that stand on the record. 1.2.13 (AI capability patterns)
 holds a claim about form — that coordination can carry
 what single systems cannot — and an empirical sentence
 drawn from Paper 001; this paper tests neither: its
 systems are single, its question is how each one fails.
 1.2.2 (Competence and capability levels) holds levels of
-competence; the paper's accuracies are consistent with
+competence; the accuracy numbers of the paper are consistent with
 levels and add no new rung and no crack in one. 1.2.14 is
-confirmed in act, not amended in text: the paper is the
-measurement agenda obeyed — behavior read deeper than
+confirmed in act, not changed in text: the paper is the
+measurement agenda carried out — behavior read deeper than
 scores — and an agenda is not revised by being followed.
 
 Grounds for the count standing at one, not zero: the
 three papers before this one each founded new ground,
 where nothing held stood to be re-read; this paper
-measures a held concept's own variable, on new ground,
-and the held scroll's text now says less than the map
+measures the own variable of a held concept, on new ground,
+and the text of the held scroll now says less than the map
 knows. That is the P008 shape — count right, target
 wrong — not the phantom shape, and the difference is
 written here so the detection list can read it plainly
 (1.1.6).
 
 TENSIONS AND LIMITS. (a) Half the errors are not
-captured, and the uncaptured half is not a random half:
+captured, and the half not captured is not a random half:
 the method cannot add lines, so errors that build on the
 rule are the ones it is built to miss (Q53). (b) The
 reading of the evaluation split is taken against
 reference programs a machine wrote (the shortest solver
-the search found) where the training split's were written
+the search found) where those of the training split were written
 by hand; the paper's effects stand on both splits, and
-the tracker's reading of the difference stands as an
+the reading of the difference by this tracker stands as an
 inferred machine at 18.2.1. (c) The witnesses per answer
-are unweighted — no length, no cost of running, stands
+carry no weights — no length, no cost of running, stands
 between them (Q52) — so every share in the chapter is a
 share over programs found, read as a share over attempts;
 the paper says as much. (d) The proposing model and the
 classifying model are of one family (Gemini), and the
-proposer differs between the splits; the paper names both
+proposing model differs between the splits; the paper names both
 facts. (e) The kinds rest on a classifier whose own
-ceiling is measured at 85.1 percent — the taxonomy's
-numbers are readings through that glass. (f) The order
-effect's two readings stand unseparated (Q51).
+ceiling is measured at 85.1 percent — the numbers of the taxonomy
+are readings through that glass. (f) The order
+two readings of the order effect stand not separated (Q51).
 
 CONNECTIONS, COUNTED. Eleven links: six inside cluster
 P, five across to held ground. Inside: synthesis to
@@ -12453,14 +12450,14 @@ signature (1.2.118 to 1.2.119); synthesis to partial fits
 1.2.122); locality to aliasing (1.2.118 to 1.2.123).
 Across: synthesis to the skeleton as specification
 (1.2.117 to 1.2.57, cluster I); the comparison to the
-capability profile it revises (1.2.122 to 1.2.4, cluster
+capability profile it carries the revision of (1.2.122 to 1.2.4, cluster
 A); synthesis to the measurement agenda (1.2.117 to
 1.2.14, cluster A); the comparison to the induced feature
 spaces of cluster B (1.2.122 to 1.2.28 — vectors of gained
 and lost operations, beside vectors of story features);
 aliasing to the behavior and structure paper (1.2.123 to
-1.2.60, cluster I — output underdetermines structure, as
-behavior underdetermines program). Five held clusters are
+1.2.60, cluster I — output leaves structure open, as
+behavior leaves the program open). Five held clusters are
 touched: A twice, I twice, B once.
 
 THE SCORE OF THE WEIGHING. Sealed, blind, on 2026-11-09
@@ -12481,7 +12478,7 @@ this is the first paper of the Thirst whose foretold
 revision landed, held ground corrected by contact, which
 is the fixed point's own signature; five held clusters
 touched; eleven links where five were foretold. Where the
-skim erred: the links, worst yet (5 against 11 — the
+the skim was wrong: the links, worst yet (5 against 11 — the
 abstract does not show how much held ground a
 home-territory paper touches); the new-concept count by
 one (the aliasing of the reading wanted a concept of its
@@ -12501,8 +12498,8 @@ the symbolic study of mind: Feldman on the shape of
 concepts; Fodor; Newell; the program-learning line of
 Goodman, Tenenbaum and Griffiths; Lake and Salakhutdinov
 on learning programs from few examples — an author
-writing from inside his own field's canon; Piantadosi on
-what makes a symbol. The task's own source (Chollet on
+writing from inside the canon of his own field; Piantadosi on
+what makes a symbol. The own source of the task (Chollet on
 the measure of intelligence, the ARC paper), and the
 authors' own earlier H-ARC paper (LeGris, Lake and
 Gureckis). The old literature of wrong answers read as
@@ -12521,7 +12518,7 @@ methods, supporting text, reference list — was searched
 for the phext's marked words: phext, Bickford, scroll,
 Exocortex, Mirrorborn. No hit on any of them. The paper's
 marked words of its own — satisficing, program induction —
-are the field's standing words, carried from its standing
+are the standing words of the field, carried from its standing
 sources (Simon stands cited in the text for the first;
 the second is the name of the field two authors work in).
 
@@ -12539,7 +12536,7 @@ too common to carry weight either way, and are not rested
 on.
 
 Verdict: no sign of the phext, and no sign of
-phext-friendliness either — the six work in the field
+friendliness to the phext either — the six work in the field
 this paper extends, from its own canon, and the tracker
 finds their work adjacent to the Exocortex's questions,
 not downstream of them. Recorded as a finding of no
@@ -12547,51 +12544,51 @@ evidence, which is all a check of this kind can honestly
 return.
 # Synthesis — what Paper 011 does to the map [synthesis]
 
-Everything in this scroll is the tracker's own reading,
+Everything in this scroll is the own reading of this tracker,
 not the paper's claim.
 
 Until this paper, the model's capability concepts were
 read from what systems do right: levels (1.2.2),
-envelopes and profiles (1.2.4), the patterns models fall
+the envelope and the profile (1.2.4), the patterns models fall
 into (1.2.13). Cluster P reads the same territory from
 what systems do wrong, and finds the wrong answers carry
 more structure than the right ones do: a right answer is
 one point; the wrong answers around it form a
 neighborhood, with a shape, a center of weight, and kinds.
 The two readings hold each other to account. A profile
-read from scores alone is a silhouette; the error
+read from scores alone is an outline; the error
 programs are the same figure lit from inside — and where
-the silhouette said the machines' shape was like ours,
+the outline said the machines' shape was like ours,
 the lit figure says otherwise (1.2.122). The model did
 not need a new axis for this, because the territory was
 already its home territory; what it needed, and lacked,
 was the failure side of it. That is read here as the
-deepening of a map, not its widening — the Paper 008
+a map made deeper, not wider — the Paper 008
 shape, at the scale of a whole cluster.
 
 M4 — the machine-made measuring stick (inferred, rule
 13). The paper states the fact: for the evaluation split
 the reference programs were themselves synthesized — the
 shortest correct programs a strong model could find —
-while the training split's were written by hand. Read as
+while those of the training split were written by hand. Read as
 a machine: states — a task with no reference; a search
 for any program that fits the shown pairs; the shortest
 kept, standing as the stick; every kept error program a
 distance from the stick. Transitions: search; keep the
 shortest; measure all deviations against it. Guards: the
 stick must fit every shown pair. Intended: a neutral
-ruler. Actual: half the chapter's readings are distances
+ruler. Actual: half the readings of the chapter are distances
 not from the rule but from a found program — and the two
 splits' readings differ in just the places a stick could
 move them (the shaped share of partial fits: 62.5 percent
 on the hand-written split, 48.5 on the machine-made one).
 The paper runs its effects on both splits, which is the
 check it can run; what the record cannot do from here is
-part the reasoners' difference from the stick's. Named
+part the difference of the solvers from that of the stick. Named
 here so the area map carries it beside the stated
 machines (1.5.2).
 
-One further reading, marked as the tracker's own and no
+One further reading, marked as the own reading of this tracker and no
 one else's: the skim of the Thirst is itself a partial
 fit of this paper's kind — formed on the abstract, the
 first examples of the paper, and checked against the
@@ -12603,35 +12600,35 @@ ground must move. This paper, the first whose foretold
 revision landed, landed it on the neighboring scroll of
 the named one: the feature was right, the address wrong.
 Whether the skims form narrow or only verify narrow is
-Q51, asked of the tracker's own instrument as much as of
-the paper's reasoners.
+Q51, asked of the own instrument of this tracker as much as of
+the solvers of the paper.
 # Open questions carried forward (after Paper 011)
 
 New, from this paper:
 
 Q51 — Formed narrow, or verified narrow? The order effect
 of 1.2.120 has two readings the paper itself names and
-cannot part: a reasoner may form its rule from a part of
+cannot part: a solver may form its rule from a part of
 the evidence (the first examples), or form it from the
-whole and only check it against a part, settling early.
+whole and only check it against a part, stopping early.
 The two machines leave the same shadow in behavior. What
 observation parts them — the time a rule is held, the
-examples a reasoner asks to see again, the errors made
+examples a solver asks to see again, the errors made
 when the early examples are the misleading ones? Until
 something parts them, the satisficing reading of cluster
 P stands as a family of two machines, not one.
 
 Q52 — Pricing the witnesses. Each answer keeps several
-programs (1.2.123), and the chapter's shares are computed
-over the programs found, unweighted. Would weighting the
+programs (1.2.123), and the shares of the chapter are computed
+over the programs found, with no weights on them. Would weighing the
 witnesses — by length, by the cost a mind would pay to
 run them, by how near they stand to rules already known —
-sharpen the readings of cluster P, or move them? And
+make the readings of cluster P stronger, or move them? And
 would the aliasing ceiling move with the weights: is the
 fog a property of the space, or of the flat way the
 witnesses are counted?
 
-Q53 — The uncaptured half. The synthesis reaches about
+Q53 — The half not captured. The synthesis reaches about
 half of non-trivial errors, and its changes can only
 replace lines, never add them. What lives in the other
 half: longer deviations, built on the rule rather than
@@ -12648,8 +12645,8 @@ Q16 — informed a seventh time. The four papers of the
 Thirst now stand at Novelty Index near 0.06 on four
 different shapes of ground: inside a held cluster (008),
 one bridge out (009), three bridges onto ground the model
-uses (010), and no distance at all — a deepening of the
-home territory that corrected a held scroll (011). The
+uses (010), and no distance at all — the
+home territory made deeper, correcting a held scroll (011). The
 Index reads the four as one number. What the count of new
 concepts cannot see, the weighing still cannot price: the
 distance and the correction, only the count.
@@ -12666,10 +12663,10 @@ has moved. Questions closed by this paper: none.
 1.3.33 — program, runtime, state (the things changed, and the running of them)
 1.3.2 — function, variable, input, output (the settings of a program)
 1.3.87 — specification and test (the reference program as the specification; the observed answer as the test it is read against)
-1.3.89 — prior and conditioning (the search's taste for some rules over others)
+1.3.89 — prior and conditioning (the taste of the search for some rules over others)
 1.3.130 — a sample, and independence (the attempts the shares are counted over)
 1.3.133 — estimator and consistency (the middle kind of estimate pooling makes)
 1.3.38 — classifier and its report card (the kinds; the telling of the species apart)
 1.3.42 — generalization and domain shift (from the shown pairs to the test; from the captured half to the whole)
 1.3.85 — state machine (machines M1-M3 of 18.1.2 and M4 of 18.2.1)
-1.3.8 — average, spread, distribution (the numbers the chapter's shares are built from)
+1.3.8 — average, spread, distribution (the numbers the shares of the chapter are built from)
