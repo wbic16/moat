@@ -6005,9 +6005,30 @@ moving it. The living registry holds 354 entries — the
 Nothing the model carries has yet been found against, and
 it still holds no worked example of its own making.
 
+The counts at the eleventh drawing (2026-11-09, Paper 010
+taken in and Restructure Pass #6 run): 376 entries in the
+lists that follow. True 187 (164 by definition, 23 by
+receipt). Unknown 189 (160 by the say-so of a source, 17
+reasoned links, 10 open questions, 2 weighed estimates).
+False 0. Fiction 0. Twenty-eight entries are first
+entries: seven concepts (1.2.110-1.2.116, cluster O
+founded — the first statistics in the model), eleven
+foundations (1.3.129-1.3.139, the statistics kit), one
+coined word (criterion, 1.3.140 — coined for the measure
+a walk is judged by, which this paper spends at every
+step), and the nine scrolls of Chapter 17, among them the
+author check 17.1.6, standing True by receipt — the
+eighth check the record holds. No standing changed:
+Paper 010 revised no held concept, and the two ways of
+working it finds against were never claims of this model.
+The living registry holds 382 entries — the 376 listed
+here and the own six pages of this section. Nothing the
+model carries has yet been found against, and it still
+holds no worked example of its own making.
+
 How this section covers itself. The lists that follow show the
-registry as drawn the tenth time, from the phext as it stood at
-the taking-in of Paper 009 (sha256 27737e9b...): every scroll the phext holds but
+registry as drawn the eleventh time, from the phext as it stood at
+the taking-in of Paper 010 (sha256 ba5f6f38...): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
 also left out the defined word refuted (1.3.86), coined the same
@@ -6015,7 +6036,9 @@ day to name a ground this section uses; this drawing carries it
 like any other scroll, and the eighth drawing adds one more such
 word of its own: immediacy (1.3.117), coined for rule 17. The ninth drawing adds two more such
 words: subspace (1.3.122) and perturbation (1.3.123), coined for the wing Paper 008 opened. The tenth drawing adds one more such word: lemma
-(1.3.128), coined for the steps of the papers. In the living registry — the registry file
+(1.3.128), coined for the steps of the papers. The eleventh drawing adds one more such word: criterion
+(1.3.140), coined for the measure a walk is judged by; the field words of Paper 010 besides — bandit, estimator,
+propensity, variance — already stand in the archive, and the one name it needed, Onsager, stands as an address. In the living registry — the registry file
 kept with the tracker, the one the Lean check runs over — the six
 scrolls of this section stand entered like any other scroll: True,
 on the ground of stipulation, pages of the record itself, set down
@@ -6610,7 +6633,38 @@ the areas of Section 5 updated under rule 16 — the
 machines at 1.5.2, the reference counts at 1.5.4, the path
 at 1.5.5, the researchers at 1.5.6). The Lean model was
 re-checked over the new registry the same day; its
-instance theorem holds."""),
+instance theorem holds.
+
+2026-11-09 — THE ELEVENTH DRAWING (after Paper 010). The
+phext grew by the taking-in of Chapter 17 (research.phext
+sha256 ba5f6f38...). 382 entries, one for each of the
+phext's 382 scrolls: True 193 (170 by definition, 23 by
+receipt), Unknown 189, False 0, Fiction 0. Twenty-eight
+entries are first entries: the seven concepts of Paper
+010 (1.2.110-1.2.116, standing Unknown on the say-so of
+arXiv:2611.08794), eleven foundations and one coined word
+(1.3.129-1.3.140, by definition), and the nine scrolls of
+Chapter 17 — among them the author check 17.1.6, standing
+True on the ground of a checking receipt, the eighth
+check run under rule 15. No standing changed. One change
+was weighed and NOT made: the weighing of the quest (rule
+17) foretold one revision — a claim of the course in
+cluster M, on the thought that state evolution reframes
+what the steps of a walk do — and the reading found state
+evolution standing beside the claims of the course,
+moving none of them; the reasoning stands at 17.1.5. A
+revision enters the record when a held claim changes, not
+when a new claim arrives beside it; the miss is scored
+where it belongs, at 17.1.5 and in the log of the quest.
+Restructure Pass #6 ran with the same taking-in: no
+scroll was merged, split, or retired, so no entry moved
+between the lists. The standing record was re-drawn in
+the same pass (the lists of Section 4 made from the new
+registry; the areas of Section 5 updated under rule 16 —
+the machines at 1.5.2, the counts at 1.5.3, the reference
+counts at 1.5.4, the path at 1.5.5, the researchers at
+1.5.6). The Lean model was re-checked over the new
+registry the same day; its instance theorem holds."""),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
