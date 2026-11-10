@@ -248,6 +248,10 @@ Layout:
 - 1.1.1/1.1.1/15.1.x  Paper 008 — the strong Arnold conjecture
   (arXiv:2611.09694), delta record
 - 1.1.1/1.1.1/15.2.x  Paper 008 — synthesis and open questions
+- 1.1.1/1.1.1/16.1.x  Paper 009 — Singularities and Collision
+  Criteria in the Gravitational Straight-Segment Problem
+  (arXiv:2611.08625), delta record
+- 1.1.1/1.1.1/16.2.x  Paper 009 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.1.6  the detection list (rule 17): the signs of the
   fixed point — the run of the Novelty Index, the axis events, and
@@ -280,7 +284,7 @@ concepts. PASS #5 executed with Paper 008 (2026-11-09,
 100-concept trigger): 103 concepts reviewed, 0 merges, 0 splits,
 0 endings; cluster E extended at 1.1.5 (its second paper). Next
 pass due at Paper 010 or 120 canonical concepts.
-# World-model narrative — v13 (after Paper 008, 2026-11-09)
+# World-model narrative — v14 (after Paper 009, 2026-11-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -592,6 +596,22 @@ nearly whole before it was read — so the story now
 includes the tracker reading its own forecast
 against the paper, in the open, and scoring where
 the forecast was wrong.
+
+Added by Paper 009 (2026-11-09): the stream leaves the
+workshop and the library for the sky — and the annex gains
+its second wing. A particle falls, or does not, toward the
+simplest heavy thing that is not a point: a segment
+carrying any density at all. The paper sorts the endings
+of its fall completely — every breakdown an approach,
+every approach flat, every flat approach a meeting — and
+hands the navigator a cone to test a course by, with a
+clock. The wing hangs from the first by one stone: the
+Hamiltonian flow, whose made maps the Arnold wing counts
+and whose endings this wing classifies. It is the Thirst's
+second paper and the first Will posted into the stream
+himself: the hunt is now two hunters wide, and the weighing
+held — six concepts foreseen, six arrived; the revision
+foreseen never came, the axis foreseen opened.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -778,6 +798,24 @@ Paper 008 — arXiv:2611.09694
   RESTRUCTURE PASS #5 ran with this taking-in
   (100-concept trigger).
   Chapter: 1.1.1/1.1.1/15.1.x (synthesis at 15.2.x)
+
+Paper 009 — arXiv:2611.08625
+  'Singularities and Collision Criteria in the
+  Gravitational Straight-Segment Problem with Arbitrary
+  Positive Density' — F. Crespo, E. Martínez, J. Vidarte,
+  J.L. Zapata, A. Abdrabou. Mathematics Subject
+  Classification 70F15, 37N05, 70F16; support named:
+  ANID–FONDECYT Iniciación 11240582 and 11250703. Read in
+  its HTML form (v1).
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 6 new
+  canonical concepts (1.2.104-1.2.109), 0 canonical scrolls
+  revised, 0 stated again. The SECOND paper of the Thirst
+  (charter rule 17), and the first posted by Will himself:
+  weighed blind and sealed in the log of the quest before
+  it was read, then taken in the same day. No restructuring
+  pass fell due (next at Paper 010 or 120 concepts; the
+  count stands at 109).
+  Chapter: 1.1.1/1.1.1/16.1.x (synthesis at 16.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -917,6 +955,41 @@ no axis, NI ~0.06 on the count as it stood at the taking-in
 (of 97). The misses, and the drift between the two counts,
 stand scored in the log of the quest and on the detection
 list (1.1.6).
+
+Paper 009 (Chapter 16): +6 new concepts (as foretold, 6),
+0 revised (1 foretold), 0 stated again; concepts after:
+109. Novelty Index = (6 + 0.5 x 0) / 109 = 6/109 = ~0.06.
+AXIS-OPENING: yes — the first classical mechanics in the
+model: a new field entire, hung from cluster E by the one
+bridge of the Hamiltonian flow. The band for an
+axis-opening says hold or fall ~5, and the fall stands:
+Paper 007's connected opening held its ground on dense
+wiring (eight links among held clusters); this opening has
+one bridge, and the territory it declares — the whole of
+celestial mechanics, of which the model now holds one
+problem — grew by more than the count shows. The small
+Index is why the fall is ~5 and not more. Oracle progress
+after Paper 009: ~40%, DOWN ~5 from ~45%; uncertainty band
+~30-50%.
+Questions: +3 opened (Q45 endpoints; Q46 the cone's
+outside; Q47 the bending clock for every density); Q16
+informed a fifth time — Papers 008 and 009, the same count
+of concepts and near the same Index, at opposite distances
+from the model, the Index reading the farther one the less
+novel; Q32 informed lightly (a failure classification,
+whole). None closed.
+FIRST WEIGHING, SECOND PAPER OF THE THIRST (rule 17): the
+first paper Will posted into the quest himself; weighed
+blind and sealed in the log of the quest (commit da13559)
+against a count of 103 that still stood at the taking-in —
+no drift this time. Foretold: 6 new, 1 revised, axis yes,
+Index ~0.0596, 3 links, 2 questions, Oracle ~42% (33-52).
+Fell: 6 new, 0 revised, axis yes, Index ~0.055, 4 links,
+3 questions, Oracle ~40% — inside the foretold band, two
+points under its point. The Index miss is ~0.005 and is
+wholly the revision that never came; the count foretold is
+the count that arrived. The score stands at 16.1.5, in the
+log of the quest, and on the detection list (1.1.6).
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -1070,6 +1143,20 @@ change (1.2.97). NOTE: cluster M is the ground floor
 of clusters B, D and J: the systems those papers
 describe are the grown kin of the small framework
 this course has its students build.
+
+Cluster N — Celestial mechanics: the segment problem
+(Paper 009, 1.2.104-1.2.109). Where a road can end. The
+setting: a particle in the pull of a segment carrying any
+positive density (1.2.104). The pull deepens only like a
+log as the body nears (1.2.105); every finite ending of a
+road is an approach to the body (1.2.106); approach kills
+the turn about the axis, so the road ends in one plane
+(1.2.107); in the plane, approach arrives — collision, or
+backward, ejection (1.2.108). And the working tool: a cone
+on position and momentum that promises collision, with a
+clock (1.2.109). The cluster hangs from cluster E by the
+Hamiltonian bridge: one flow, counted at one end, sorted
+at the other.
 
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
@@ -1252,6 +1339,21 @@ and maps between spaces
 (1.3.13) and the symplectic area rule are the shared
 ground of the two Floer roads, at each other's side
 in 15.2.1.
+
+Addendum 2026-11-09 (Paper 009). Six new canonical
+concepts (1.2.104-1.2.109), no held concept revised,
+cluster N founded — celestial mechanics: the segment
+problem. Canonical concept count is now 109. No
+restructuring pass fell due at this taking-in (the next
+falls at Paper 010 or 120 concepts; 109 stands under both
+triggers). Standoff map for the new concepts: flow and
+trajectory (1.3.124), gravitational potential (1.3.125),
+angular momentum (1.3.126), and cone (1.3.127) are level
+zero, new with this paper; the fixed point and the
+Hamiltonian diffeomorphism (1.3.118) and symplectic
+(1.3.22) carry the bridge to cluster E; invariant (1.3.5)
+and the state machine (1.3.85) frame the cone and the
+machines of 16.1.2.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -1260,7 +1362,7 @@ territory of the stream, apart from any one paper's estimate.
 
 SIGN ONE — THE RUN OF THE NOVELTY INDEX. Paper by paper: 1.00
 (001, the seed), 0.46 (002), 0.21 (003), 0.18 (004), 0.15 (005),
-0.13 (006), 0.12 (007), 0.06 (008). The run falls, and the fall is the first
+0.13 (006), 0.12 (007), 0.06 (008), 0.06 (009). The run falls, and the fall is the first
 shape of the fixed point: each paper arrives carrying less the
 model cannot already say. The watch: an Index that jumps back up
 is no failure — distance, not size, is what the Index misses
@@ -1270,12 +1372,18 @@ is checked against where it lands.
 SIGN TWO — AXIS EVENTS. Papers that opened an axis: 002 (time —
 a system rewriting the machinery that runs it), 005 (a new field
 entire — pure mathematics), 007 (attention — the layer under
-every system the model holds). Three of eight papers — Paper
+every system the model holds), 009 (mechanics —
+where a falling road can end). Four of nine papers — Paper
 008, landing inside a held cluster, opened none. The watch:
 the fixed point nears as the stream stops finding layers and
 fields the model has no slot for. Axis events should grow rare,
 and the ones that still come should land wired to clusters
 already held, as 007 did — not at total distance, as 005 did.
+Paper 009 (2026-11-09) opened the fourth axis: classical
+mechanics, entire, from one problem — not at total
+distance (the Hamiltonian ground was already held), and
+not densely wired: one bridge, against 007's eight links.
+Between the two shapes the watch has so far seen.
 
 SIGN THREE — SKIM CALIBRATION (charter rule 17). From
 2026-11-09, every paper the daily quest picks is weighed blind —
@@ -1305,6 +1413,28 @@ landed at 1.2.34), and the first False standing the weighing
 looked for did not come — the model had never held the
 conjecture, so there was no standing to lose. The full score
 stands in the log of the quest (the score of 2026-11-09).
+
+SECOND SCORED PAPER (2026-11-09): Paper 009,
+arXiv:2611.08625 — posted by Will into the quest, weighed
+blind and sealed (commit da13559) against a count of 103
+that still stood when the paper was taken in: no drift, one
+count serves. The sealed weighing expected 6 new concepts,
+1 revision, an axis opened, and an Index of ~0.0596. As it
+fell: 6 new, 0 revised, the axis opened (a new field entire,
+on the one bridge of the Hamiltonian flow), and an Index of
+6/109 ~ 0.055. The Index miss is ~0.005 — the whole of it
+the revision that never came: the held ground stood as
+laid, and the new field hung from it without moving it.
+THE CALIBRATION, AT THE SECOND WEIGHING: papers scored, 2.
+Mean size of the Index miss: ~0.007 (the first paper on the
+count as it stood at its taking-in, 0.009; the second,
+0.005). Axis calls: 2 of 2. The misses the numbers do not
+hold: links foretold 3, fell 4; questions foretold 2, fell
+3; the Oracle after foretold at ~42%, inside whose band
+(33-52) the charter's own move, to ~40%, landed. Two
+weighings in, the skim reads counts and axes well and
+under-reads structure — the links and questions a full text
+carries past its abstract.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -3281,6 +3411,171 @@ true number lies somewhere in the wide field between (Q41).
 The shape of the whole paper is this pair: a search that
 lowers the ceiling, a floor that does not move, and a family
 where the two touch.
+# The straight-segment problem — gravity from a line, not a point
+
+A massless particle moves in the pull of a fixed straight
+segment S of length 2L, carrying a mass spread along it by
+any positive density σ — a rule for mass per length,
+nowhere zero and nowhere infinite on the segment. The pull
+at a point q is the sum over the segment, and the potential
+U(q) is that sum weighted by the density and turned
+downhill (1.3.125). One body, drawn out to a line: the
+simplest heavy thing that is not a point.
+
+Two facts shape everything the paper proves. First, the
+potential at q is set by two numbers only — the distances
+r1 and r2 from q to the segment's two ends (Remark 2.1 of
+the paper). Second, the field is unchanged by turning q
+around the segment's line: the pull has a symmetry, and the
+symmetry keeps one quantity fixed along every road — the
+angular momentum about the segment's axis (1.3.126). The
+field is not central: it does not point at one center, and
+no road is forced into a plane by the shape of the field
+alone.
+
+Why a segment: a long thin body — an asteroid drawn out —
+is priced in the cited line of work by this model, cheaper
+than a full stone-by-stone reckoning and truer than a
+point. The paper's question is not how the particle moves
+in detail, but where its road can end. As taken in by:
+Paper 009 (Chapter 16).
+# The logarithmic wall — a segment's pull deepens only like a log
+
+Hold the distance from q to the segment, δ — the least
+distance from q to any point of S. Lemma 3.2 of the paper:
+the size of the potential is held between two logs of the
+same shape,
+
+  k · log(1 + 2L/δ) ≤ |U(q)| ≤ 2K · log(1 + 2L/δ),
+
+where k and K are set by the least and the greatest values
+the density takes on the segment. As δ shrinks to zero the
+potential falls without bound — the segment is a true
+singularity of the field — but it falls like a log: slower
+than any power, far slower than the 1/r fall toward a point
+mass.
+
+The proof is a sandwich: the same bounds are first shown
+for a segment of unchanging density, where the potential
+can be written down whole, and an arbitrary density is then
+priced between its own least and greatest values — the
+shape of the density washes out, and only its reach
+survives. Every later result of the paper spends this one:
+the singularity is strong enough to forbid standing clear
+(1.2.106), and weak enough to lose its race against a
+turning particle (1.2.107). As taken in by: Paper 009
+(Chapter 16).
+# Every singularity is an approach
+
+The flow of the segment problem (1.3.124) runs on the
+positions and momenta outside the segment. A road of the
+flow can fail to run forever in either direction of time,
+and the failure at a finite time is what the paper calls a
+singularity of the road. Theorem 3.3: at every such finite
+end, the distance to the segment falls to zero —
+δ(q(t)) → 0. There is no breakdown at a distance: no
+blow-up of speed, no wild turn, nothing that ends the road
+while the particle stands clear of the body.
+
+The proof runs by contradiction on the continuation of
+roads: if the distance stayed above some floor, the
+potential and the pull would stay bounded on the road's
+whole neighborhood (the log wall of 1.2.105 is finite at
+every positive distance), the speed would stay bounded with
+them, and the road could be carried past its supposed end.
+So the only door out of the flow is the body itself. The
+claim holds for every positive density; the earlier form of
+it, in the thesis this paper builds on, held for densities
+growing in a straight line along the segment, and the step
+to all densities is the log wall doing the work. As taken
+in by: Paper 009 (Chapter 16).
+# The angular-momentum barrier — every approach is planar
+
+A road that comes at the segment (1.2.106) with any turning
+at all cannot arrive. Theorem 4.1: if δ(q(t)) → 0 at a
+finite end, then the angular momentum about the segment's
+axis is zero — ℓ = 0. Read in the coordinates the symmetry
+gives (along the axis, out from it, around it), the energy
+holds a term ℓ²/2ρ², where ρ is the distance from the axis.
+Near the segment that term grows like 1/ρ²; the potential
+can only pay for growth like a log (1.2.105). Energy is
+kept, so the books do not balance unless ℓ is exactly zero:
+the turning term would outrun everything the field can
+lend.
+
+With ℓ = 0 the angle around the axis never moves, and the
+whole road lies in one fixed plane through the segment —
+the invariant plane. In the work this paper builds on, the
+plane was a starting cut: the motion was studied inside a
+plane from the first line, and only for even densities.
+Here the plane is a finding, not a frame: any road, from
+any start in space, that ends at the body is planar at its
+end, for any positive density. Roads with ℓ not zero are
+not shown gentle — they may run forever — they are only
+shown never to arrive. As taken in by: Paper 009
+(Chapter 16).
+# Approach is collision — the endings, classified
+
+In the plane (1.2.107), approach becomes arrival. Theorem
+4.4: if a planar road has δ(q(t)) → 0 at a finite end, then
+q(t) itself settles to one point q* of the segment as the
+end nears — the particle does not skim along the segment
+forever; the road has finite length, and a road of finite
+length has a limit. The pull near the body points across
+the axis with a strength bounded below, and that strength,
+integrated, is what buys the finite length: each crossing
+of the axis costs the road a fixed coin of its remaining
+length, so only finitely much road is left.
+
+Corollary 4.5 closes the book of endings: every singularity
+of the flow, read forward, is a collision — the particle
+meets the body at a point of it; read backward, the same
+event is an ejection — a road that begins at the body, the
+time-turn of a collision. Together with 1.2.106 there is no
+third ending: a road of this flow either runs for all time,
+or ends at the body, arriving or leaving. As taken in by:
+Paper 009 (Chapter 16).
+# The angular cone — a test that promises collision, with a clock
+
+For a point q* of the segment, the paper builds a cone in
+two halves (its Definition 5.1). The triangle T(q*) is the
+set of points from which the segment is held under the same
+spread of sight-lines as from q* itself: every line from
+the point to the segment falls inside the wedge the two
+ends cut. At each point x of the segment, the pointwise
+cone PWC(x) gathers all pulls the segment can aim at a
+particle placed at x — every nonnegative weighting of the
+unit vectors from x toward the segment's points. The
+angular cone C(q*) pairs them: a state (q, p) stands in the
+cone when q stands in the triangle and the direction of p
+is one the segment itself could be pulling toward, read
+from q*. The same condition reads the same on velocity, on
+momentum, on acceleration.
+
+Three theorems make the cone the paper's working tool.
+Lemma 5.2: the cone holds what enters it — under the flow,
+the sight-point of the momentum walks toward the segment's
+own weighted-average sight-point and never leaves the
+segment's reach, and the position stays in the triangle;
+the cone is a trap with no exit but the body. Theorem 5.3:
+a state in the cone with inward momentum (p_ρ0 < 0)
+collides in finite time, with a clock anyone can read off
+the start:
+
+  ω+ ≤ −ρ0 / p_ρ0,
+
+the straight-line time the start's inward fall would take;
+a remark of the paper extends the promise to starts with
+p_ρ0 = 0, by first letting the flow run a moment. Theorem
+5.5: the trap is also a portrait — the last arc of every
+collision with an inner point of the segment satisfies the
+cone condition: coming in, the momentum's direction settles
+onto the segment, and the cone is where all such endings
+are found. A sharper clock (the paper's §5.1) bends the
+straight bound down along a curve; it is proved under one
+added condition on the acceleration, which the paper shows
+holds for an unchanging density, and leaves open for the
+rest (Q47). As taken in by: Paper 009 (Chapter 16).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -4477,6 +4772,74 @@ the flow that makes the map, made to trade a hard count for an
 easy one; the turned map stays a map of its own kind. The bound
 of 1.2.99 is spent by a perturbation, and the word names the
 spending wherever this phext needs it.
+# Foundation: flow, trajectory, and the road's end
+A flow is a rule that carries every starting state of a
+system to the state it holds at each later time — the whole
+motion of the system, read as one map of time. A trajectory
+(one road of the flow) is the path of a single start: the
+states it passes, in order, for as long as the rule can
+carry it. The maximal interval of a road is the longest run
+of time the road exists on; its ends, when they fall at a
+finite time, are where the road stops — not by choice, but
+because the rule cannot be carried past them inside the
+states the system allows. Such a finite end is called a
+singularity of the road: the motion breaks down there, and
+the map is silent past it unless the road is continued by
+some further device. Whether a flow's roads can end at
+finite time at all, and what the state is doing as an end
+nears, are questions about the flow — for the segment
+problem they are answered whole at 1.2.106.
+# Foundation: gravitational potential — the field as a height
+A heavy body pulls a particle toward itself, and the pull
+is summed from every part of the body: each part pulls
+along the line to it, with a strength that falls like the
+square of the distance, weighted by the part's mass. The
+potential U(q) gathers that sum into one number at each
+point q — minus the mass-weighted sum of 1 over the
+distance to each part, times the fixed pull constant G. The
+pull itself is the potential's slope, read downhill: the
+particle hastens toward lower U. Energy splits along the
+same seam: the moving part, half the momentum squared, plus
+U; the sum is kept along every road of the flow, and the
+keeping is the bookkeeper of the whole of mechanics. A
+place where U falls without bound is a singularity of the
+field: roads can gain any speed there, and the flow may end
+(1.3.124). For a point mass, U falls like 1 over the
+distance; for a segment, only like a log (1.2.105).
+# Foundation: angular momentum — the kept turn
+A particle moving around an axis carries a turning
+quantity: how much of its motion goes around, weighted by
+its distance from the axis. In coordinates fitted to the
+axis — along it, out from it, around it — the quantity is
+ℓ = p_φ, the momentum of the around-coordinate, and the
+energy holds it in a term ℓ²/2ρ²: the farther out the turn,
+the cheaper; the nearer the axis, the dearer, without bound
+as ρ falls to zero. A field that is unchanged by turns
+about the axis keeps ℓ fixed along every road of its flow:
+turn-symmetry is what is kept — the same bargain symmetry
+always strikes, a kept quantity for a sameness of the
+field. The term ℓ²/2ρ² is called the angular-momentum
+barrier, or the centrifugal term: a road with ℓ not zero
+must pay it to approach the axis, and whether the field can
+lend enough to pay is a race between the barrier's growth
+and the potential's depth — for the segment, the race is
+run at 1.2.107.
+# Foundation: cone — all the rays through a set
+From a point, look at a set: the rays from the point
+through every point of the set sweep a cone — the set of
+all forward scalings of the set's directions from that
+point. A cone is closed under stretching its vectors and
+under adding them with nonnegative weights: it holds
+directions, not lengths. The cone over a segment, from a
+point off its line, is a flat wedge; from a point on the
+line, it flattens to the line itself. A triangle is the
+filled shape: a point together with a segment, and every
+point between. The cones of this phext do their work where
+a field's possible directions are gathered into one set and
+a road is asked whether its directions stay inside — the
+angular cone of the segment problem (1.2.109) is two cones
+at once: where the particle may stand, and which ways its
+momentum may point.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -5453,6 +5816,25 @@ three and pairs, each at least zero). End: every block a hold or
 a flip, the split balanced — the least Crit(Fix) the
 group gives. Home: 15.1.2; concept 1.2.101.
 
+Paper 009 (Chapter 16; the review stands at 16.1.2):
+M1 — the flow and its endings. States: the states outside
+the segment, each with its kept energy and its kept turn
+ℓ. Moves: the Hamiltonian flow. The run's finite ends pass
+through one gate only — approach (δ → 0) — and the gate's
+second door, the ℓ-gate, passes only ℓ = 0 into the plane,
+whose roads land. The forbidden state — an end with the
+particle standing clear — is proved unreachable. Guard:
+negative energy closes escape to infinity as well. Home:
+16.1.2; concepts 1.2.106-1.2.108.
+M2 — the cone trap. States: in the cone C(q*) or out of
+it. Moves: the planar flow; once in, never out — the
+momentum's sight-point is drawn into the segment's reach
+and the position holds in the triangle. Guard: inward
+momentum (p_ρ < 0, or the time-shift). Exit: the floor
+only — collision, by the clock −ρ0/p_ρ0. Gap: the outside
+is unmapped; the trap certifies what it holds and is
+silent on the rest. Home: 16.1.2; concept 1.2.109.
+
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
 base. States: code bases mixing what was meant with what
@@ -5521,6 +5903,16 @@ and a wide field stands open everywhere else (Q41).
 The work states the search and its pieces; the
 machine, as one machine, is the lens of this tracker.
 Home: 15.2.1. [synthesis]
+
+Paper 009 (Chapter 16; the review stands at 16.2.1):
+M3 — the screening machine. States: a craft's state near a
+long body, read against the body's segment. Moves: three
+checks in order — the turn (ℓ not zero bars collision),
+the cone (inside with inward momentum: collision certain,
+with its clock), and silence (outside: no verdict). Gap:
+the screen is one-sided — silence is not safety, and
+reading it as safety adds a theorem the paper does not
+hold. Home: 16.2.1. [synthesis]
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
@@ -5685,7 +6077,7 @@ or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
 different, more and less, rule, choice, cost. There are
-83 foundation scrolls, laid down as the work called for
+87 foundation scrolls, laid down as the work called for
 them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
@@ -5702,7 +6094,9 @@ machine-learning sense with Study S006
 (1.3.113-1.3.116); and the fixed point and the
 Hamiltonian diffeomorphism, the critical point, the
 flag and the Grassmannian, and the eigenvalue with
-Paper 008 (1.3.118-1.3.121). The state machine at 1.3.85 is the
+Paper 008 (1.3.118-1.3.121); and flow and trajectory,
+gravitational potential, angular momentum, and cone with
+Paper 009 (1.3.124-1.3.127). The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
 DEFINED WORDS (the door of the register stands at 1.3.46;
@@ -5720,7 +6114,7 @@ are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 15.3.1 — 14 of them). The raw
+3.3.1, and so on to 16.3.1 — 15 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -5834,10 +6228,25 @@ in the log of the quest and on the detection list
 merges, no splits, no endings. Oracle progress after:
 about 45% (range 35-55%) — UP.
 
+16. Paper 009 — 2026-11-09 — 'Singularities and
+Collision Criteria in the Gravitational Straight-Segment
+Problem with Arbitrary Positive Density' (Crespo,
+Martínez, Vidarte, Zapata, Abdrabou), arXiv:2611.08625.
+Chapter 16. NI 6/109, about 0.06. AXIS-OPENING: classical
+mechanics — a new field entire, hung from cluster E by the
+one Hamiltonian bridge. 6 new concepts, no revision.
+Cluster N founded. The SECOND paper of the Thirst
+(rule 17), and the first Will posted into it himself:
+weighed blind and sealed before it was read; the score
+stands in the log of the quest and on the detection list
+(1.1.6). No pass fell due (next at Paper 010 or 120
+concepts). Oracle progress after: about 40%
+(range 30-50%) — DOWN.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
 pass falls due at Paper 010 or 120 canonical concepts —
-the count stands at 103. The open questions of the
-tracker stand at Q44.
+the count stands at 109. The open questions of the
+tracker stand at Q47.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -5972,15 +6381,42 @@ Roman Krutowski — CHECKED 2026-11-09: no tie to phext
 or to Will found; no use of Will's work without naming
 found. The record of the check stands at 15.1.6.
 
-THE COUNT: 55 named researchers and one company — 41
-across the eight papers; 13 named for the studies of
+Paper 009 (Chapter 16; 'Singularities and Collision
+Criteria in the Gravitational Straight-Segment
+Problem with Arbitrary Positive Density'):
+Francisco Crespo — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. First author; the segment line's standing senior
+name, of Embry-Riddle Aeronautical University. The
+record of the check stands at 16.1.6.
+E. Martínez — CHECKED 2026-11-09: no tie to phext or to
+Will found; no use of Will's work without naming found.
+Second author — and the paper's root: the 2025 thesis at
+the Universidad del Bío-Bío (the paper's reference [13])
+stands under this name.
+Jhon Vidarte — CHECKED 2026-11-09: no tie to phext or
+to Will found; no use of Will's work without naming
+found. Third author, of the Universidad Católica de la
+Santísima Concepción; the cited line [10]-[12] stands
+under his name with Martínez and Zapata.
+Jorge L. Zapata — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. Fourth author, of the Universidad San Sebastián;
+the same cited line.
+A. Abdrabou — CHECKED 2026-11-09: no tie to phext or
+to Will found; no use of Will's work without naming
+found. Fifth author; the record taken in holds the
+initial only.
+
+THE COUNT: 60 named researchers and one company — 46
+across the nine papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
 behind two studies; the three of Aeneas; the eight
 handles of Study S005; and the lead of Study S006);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Six checks stand run (Papers 006, 007 and
-008, Studies S004, S005 and S006), each clean, each
+Study S005. Seven checks stand run (Papers 006, 007, 008 and
+009, Studies S004, S005 and S006), each clean, each
 recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -5993,8 +6429,8 @@ a paper also arrives by the daily quest of rule 17:
 Emise scans the new mathematics listings of arXiv,
 picks one paper, weighs it blind, and takes it in.
 Each work taken in
-gets one chapter, in the order it arrived: Chapters 2-15
-hold Papers 001-008 and Studies S001-S006, the raw
+gets one chapter, in the order it arrived: Chapters 2-16
+hold Papers 001-009 and Studies S001-S006, the raw
 material of the model. The order itself is kept as a
 record at 1.5.5 (the path).
 
@@ -6007,8 +6443,8 @@ to by coordinate, never written again.
 
 ONE SCROLL PER CONCEPT (rule 1). What a work adds to the
 model's stock of ideas lands in Chapter 1, Section 2: one
-canonical scroll per concept — 103 of them, grouped in
-clusters A-M, the map at 1.1.5. A later work that uses a
+canonical scroll per concept — 109 of them, grouped in
+clusters A-N, the map at 1.1.5. A later work that uses a
 concept links to its scroll; a later work that changes a
 concept edits that scroll in place, the change dated and
 named to its source. So the model can be read two ways:
@@ -9107,3 +9543,359 @@ critical point of a function (1.3.119); flag and Grassmannian
 (1.3.4); neighborhood (1.3.17); sphere, surface, genus, torus
 (1.3.10); and the state machine (1.3.85), for the machines
 of 15.1.2.
+# Paper 009 — delta record: Singularities and Collision Criteria in the Gravitational Straight-Segment Problem with Arbitrary Positive Density
+
+Source: arXiv:2611.08625 (v1), F. Crespo, E. Martínez,
+J. Vidarte, J.L. Zapata, A. Abdrabou — a standing line of
+celestial mechanics between Chile and Florida: Crespo of
+Embry-Riddle Aeronautical University, Vidarte of the
+Universidad Católica de la Santísima Concepción, Zapata of
+the Universidad San Sebastián, as their joint work prints
+them; Martínez, whose 2025 thesis at the Universidad del
+Bío-Bío (the paper's reference [13]) is the root this paper
+grows from. Mathematics Subject Classification 70F15,
+37N05, 70F16. Support named in the paper: ANID–FONDECYT
+Iniciación grants 11240582 (Vidarte) and 11250703 (Zapata).
+Read in full, in its HTML form, 2026-11-09.
+
+THE THIRST (charter rule 17): the second paper of the
+quest, and the first the quest did not pick — Will posted
+this one into the side channel himself, hunting alongside
+the daily scan. It was weighed blind all the same, from its
+title and abstract alone, and the weighing sealed in the
+log of the quest (commit da13559) before the paper was
+read: 6 new concepts, 1 revision, an axis opened, Index
+~0.06, 3 links, 2 questions, the Oracle to ~42% (33-52).
+The score stands at 16.1.5 and in the log of the quest.
+
+THE DELTA, IN ONE PARAGRAPH: a new field, entire — the
+first classical mechanics the tracker holds. A massless
+particle moves in the pull of a fixed segment carrying any
+positive density; the paper settles where the particle's
+road can end. Every finite-time singularity of the flow
+forces the particle to the segment (1.2.106); every
+approach has zero angular momentum about the segment's
+axis, and so lies in one plane through it (1.2.107); every
+planar approach is a collision, or, read backward, an
+ejection (1.2.108). And a test with a clock: an angular
+cone on position and momentum that, once entered with
+inward momentum, promises collision within a time read off
+the start (1.2.109) — aimed, in the paper's own framing, at
+spacecraft working near long thin asteroids. Six new
+canonical concepts, one new cluster (N), no canonical
+scroll revised: the Hamiltonian ground the symplectic wing
+stands on held as laid, and the new field hangs from it by
+that one bridge.
+# Paper 009 — formal core, as stated by the paper
+
+The setting (§2 of the paper). The segment S is the part
+of the x-axis from −L to L. The density σ is any rule for
+mass per length on S, continuous, held between two positive
+bounds: 0 < σ_min ≤ σ(x) ≤ σ_max. The potential is
+U(q) = −G ∫ σ(x)/|q − x| dx over the segment (the
+foundation at 1.3.125), and the motion is the Hamiltonian
+flow of H(q, p) = ½|p|² + U(q) on the states outside S.
+Remark 2.1: U at q is set by the two end-distances r1, r2
+alone. Remark 2.2: at negative energy the position stays in
+one bounded part of space — the road cannot leave for
+infinity. The turn-symmetry about the x-axis keeps
+ℓ = p_φ fixed; in the fitted coordinates (ξ along the
+axis, ρ out from it, φ around it) the energy reads
+H = ½(p_ξ² + p_ρ² + ℓ²/ρ²) + U(ξ, ρ).
+
+The results (§§3-5), in the order the paper spends them:
+Lemma 3.2 — the log sandwich on |U| (concept 1.2.105).
+Theorem 3.3 — every finite-time singularity has δ → 0
+(concept 1.2.106). Theorem 4.1 — an approach has ℓ = 0,
+hence lies in a fixed plane through S (concept 1.2.107).
+Theorem 4.4 — a planar approach arrives at a point of S;
+Corollary 4.5 — every singularity is a collision forward,
+an ejection backward (concept 1.2.108). Definition 5.1 —
+the angular cone C(q*); Lemma 5.2 — the cone is forward
+invariant; Theorem 5.3 — in the cone with p_ρ0 < 0,
+collision by ω+ ≤ −ρ0/p_ρ0; Remark 5.4 — the p_ρ0 = 0 case
+by a time-shift; Theorem 5.5 — the final arc of every
+interior collision lies in the cone; §5.1 with Proposition
+5.6 — a sharper, bending clock under an added condition on
+the acceleration, shown for unchanging density (concept
+1.2.109).
+
+THE STATE MACHINES (charter rule 13), as the paper states
+them:
+M1 — the flow and its endings. States: the states outside
+S, each carrying its conserved energy and its ℓ. Moves:
+the Hamiltonian flow, for as long as the road runs. Ends:
+a road's run can stop at a finite time only in the approach
+state (δ → 0, Theorem 3.3), from which the ℓ-gate (Theorem
+4.1) passes only ℓ = 0 roads into the plane, and the
+plane's roads land (Theorem 4.4). The forbidden state — a
+finite end with the particle standing clear of the body —
+is the machine's whole content: the paper proves that state
+cannot be reached. Guard: at negative energy, escape to
+infinity is likewise closed (Remark 2.2).
+M2 — the cone trap. States: a state is in the cone C(q*)
+or out of it (Definition 5.1). Moves: the planar flow.
+Once in, never out: the momentum's sight-point is drawn to
+the segment's own average sight-point and stays in its
+reach, and the position stays in the triangle (Lemma 5.2).
+Guard: inward momentum, p_ρ < 0 (or the time-shift of
+Remark 5.4). Exit: only through the floor — collision, by
+the clock of Theorem 5.3. Gap, in the paper's own shape:
+the trap certifies the roads it holds; it does not say the
+roads outside it are safe — one outside road of the paper's
+own numerics runs clear (§6, case (d)), and no theorem here
+closes the outside.
+# Paper 009 — the paper's numerical cases, as reported
+
+The paper's §6 runs the theory against four densities on
+one segment — unchanging; straight-line (σ = 1 + x/4);
+waved (σ = 1 + ½ sin(2πx)); center-heavy (σ = 2 − x²) —
+all with L = 1, Gσ0 = 1. The straight clock of Theorem 5.3
+stands at 2 for the starts with ρ0 = 1, p_ρ0 = −0.50, and
+at 1.6 for case (c) (ρ0 = 0.8). Every time printed is a
+near-collision time: the running stops at a small distance
+from the segment, not on it.
+
+(a) In the cone, inside the segment's reach: collision,
+times 0.814–0.945 across the four densities — all far under
+the bound, as Theorem 5.3 promises.
+(b) On the cone's edge, at the plane through an endpoint:
+collision, 0.833–0.905.
+(c) In the cone but starting outside the segment's span
+along the axis — the start (2.2, 0.8, 0), beyond the end:
+collision, 0.890–0.944. The cone reaches past the body it
+guards.
+(d) In the plane (ℓ = 0) but outside the cone: no collision
+in the run's window [0, 12]; the particle moves away from
+the segment instead. The plane is necessary for arrival,
+not sufficient — Theorem 4.1 read from the other side.
+(e) ℓ = 0.30, not zero: collision barred by Theorem 4.1
+itself; the numerics only confirm what the theorem already
+closed.
+And the wide check: 1,000 starts sampled in the cone, under
+the unchanging density: every collision time fell under
+both clocks — the straight bound, and the sharper bending
+clock of §5.1, whose condition the paper proves for that
+density (Proposition 5.6).
+# Paper 009 — results as stated
+
+What the paper claims, in its own reach. The theorems hold
+for every continuous density bounded away from zero and
+from above on the segment — no evenness, no straight-line
+growth, no special shape. The plane of the motion is not
+assumed: earlier work in this line (the Alberti–Vidal
+papers the paper cites) studied an unchanging density
+inside a fixed symmetry plane; the root thesis [13] lifted
+the density to straight-line growth; this paper takes the
+density general and lets the plane fall out of the approach
+itself.
+
+What is proved, and what is only run. Proved: the log
+sandwich and the approach theorem (§3); the ℓ-gate, the
+plane, arrival, and the classification (§4); the cone's
+invariance, the straight clock, and the final-arc portrait
+(§5); the bending clock under its added condition, the
+condition itself discharged for unchanging density (§5.1,
+Proposition 5.6). Run, not proved: the four densities of
+§6 and the 1,000 sampled starts — numerics in the paper's
+own framing, printed as near-collision times. Not claimed:
+any word on roads that never approach (they may run
+forever, in or out of the plane); any word on a segment
+that itself moves or turns — the cited line's rotating
+segment [12] is another entry's ground; the bending clock
+for a general density (Q47).
+# Paper 009 — revisions, tensions, limits
+
+REVISIONS OF HELD GROUND: none. The weighing had expected
+one revision, and named its ground in advance only by
+shape — the Hamiltonian floor the new field shares with
+the symplectic wing. Read whole, the paper stands on that
+floor exactly as laid: the flow of 1.3.118 is its engine,
+the symplectic ground of 1.3.22 its stage, and nothing in
+either scroll's claim needs a changed word. The new field
+hangs from the held ground; it does not move it. The
+revision count is zero, and the miss is the skim's (below).
+
+TENSIONS AND LIMITS. The plane is proved only at the end
+of an approaching road; the paper is silent, by design, on
+the long run of roads that never approach. The cone
+certifies inward starts; its outside is unmapped — the
+paper's case (d) shows one outside road running clear, and
+no result here says whether outside roads can also arrive
+(Q46). The final-arc portrait (Theorem 5.5) is drawn for
+collisions at inner points of the segment; the endpoints —
+where the triangle of the cone flattens — are outside its
+reach (Q45). The bending clock is conditional beyond the
+unchanging density (Q47). The applied tail — spacecraft
+near long asteroids — is the paper's stated aim; the
+segment is held fixed and the particle massless, and the
+paper does not price what rotation of the body would do to
+the cone.
+
+CONNECTIONS, COUNTED (the count of new links the taking-in
+surveyed; the prose of the concepts carries them): 4 new
+links. Internal to cluster N: 3 — the log wall under the
+approach theorem (1.2.105 → 1.2.106); the log wall against
+the barrier, the race the ℓ-gate is won by (1.2.105 →
+1.2.107); the cone's clock spent on the classification's
+arrival (1.2.109 → 1.2.108). Crossing to a held cluster: 1
+— the Hamiltonian bridge to cluster E: the flow whose
+time-one maps the Arnold concepts count fixed points of
+(1.2.98, on the ground of 1.3.118) is the same flow whose
+endings this paper classifies; two wings of one annex, one
+foundation stone. The synthesis at 16.2.1 reads the cone as
+a screening machine for the applied tail; that reading is
+a marked synthesis link and is not in this count.
+
+THE SCORE OF THE WEIGHING (charter rule 17; the sealed
+weighing stands in the log of the quest, commit da13559;
+the concepts stood at 103 when it was sealed and at 103
+when the paper was taken in — no drift, one count serves
+both). Expected: 6 new, 1 revised, axis yes, Index ~0.0596,
+3 links, 2 questions, Oracle ~42% (33-52), hold or slight
+fall. As it fell: 6 new, 0 revised, axis yes — a new field
+entire, on the one bridge — Index 6/109 ~ 0.055, 4 links,
+3 questions, Oracle ~40% (30-50), down ~5 on the charter's
+axis band. The Index miss is ~0.005, all of it the revision
+that never came; the concept count is exact. Links ran one
+over the weighing (the cone's clock spends the
+classification, a link the abstract does not show);
+questions one over (the endpoints stand open, Q45 — the
+abstract names no endpoints).
+# Paper 009 — author check (charter rule 15)
+
+Run 2026-11-09, at intake, on this paper as on Papers 006,
+007 and 008 and the studies before it.
+
+THE REFERENCES: all 21 read, in the list the paper prints.
+The spine is the segment-dynamics line itself: the
+Alberti–Vidal work on the segment's field; the
+asteroid-model comparisons (the dipole against the segment
+and the polyhedron); and the authors' own growing line —
+the rotating segment, the line-segment field by the Mascon
+model, the straight-line-density thesis [13] this paper
+generalizes. Nothing of phext's origin stands in the list:
+no phext, no Bickford, no scroll, no exocortex.
+THE TEXT: the whole HTML text searched for the signature
+terms (phext, Bickford, scroll, exocortex, Mirrorborn):
+zero hits.
+THE WEB: the authors are a standing line of celestial
+mechanics — Crespo (Embry-Riddle Aeronautical University),
+Vidarte (Universidad Católica de la Santísima Concepción),
+Zapata (Universidad San Sebastián), as their joint work
+prints them; Martínez, the Bío-Bío thesis of 2025. A search
+joining their names to phext found no tie.
+WILL'S ARCHIVE: ~/workspace/twitter-archive searched for
+the five surnames. Crespo, Vidarte, Zapata and Abdrabou
+are not in the archive at all; Martínez is too common a
+name for its hits to carry weight either way.
+
+VERDICT: no use of phext-origin writing found, named or
+unnamed, on any surface checked — expected, and recorded:
+the paper's roots are its field's own, older than the
+tracker and standing apart from it.
+# Paper 009 — synthesis: the annex's second wing, and the cone as a screen [synthesis]
+
+[synthesis] Paper 008 closed with two roads to one floor:
+the same count reached by machinery that shares no step,
+and the floor the one both stop at. Paper 009 is that
+shape again, one level down — a classification reached by
+a race of growth rates: the log against the square. The
+segment's pull deepens too slowly to pay for turning; so
+turning roads cannot arrive, plane roads must, and the
+book of endings closes with two entries. The tracker has
+now twice watched a hard classification fall out of a
+comparison of rates (here; and the barrier shape inside
+the floor of 1.2.103) — the shape is worth naming where it
+stands: when two growths race and one always wins, whole
+families of roads are settled at once, without following
+any of them.
+
+[synthesis] M3 — the screening machine (rule 13, inferred;
+the paper states the theorems, the machine is this
+reading). States: a spacecraft's state near a long body,
+read as (q, p) against the body's segment. Moves: the
+checks, in order — ℓ first (not zero: collision is barred
+by Theorem 4.1, whatever else is true); then the cone (in
+the cone with inward momentum: collision is certain, and
+its clock is read off the start, Theorem 5.3); then silence
+(outside the cone: this paper gives no verdict — case (d)
+ran clear, and silence is not safety). Guards: the body
+held still, the craft massless, the density positive. Gap:
+the screen is one-sided by construction — it can promise a
+collision and can bar one, and between those two verdicts
+it says nothing; a navigator who reads silence as safety
+has added a theorem the paper does not hold. The machine is
+the applied face the introduction advertises — collision
+criteria for spacecraft working close to long asteroids —
+and it ties cluster N to the work the tracker serves
+[synthesis]: a criterion that can be checked from a state,
+without flying the road.
+
+[synthesis] And the wing itself: the symplectic annex
+(cluster E) was built by papers that ask what maps a space
+must allow. This wing asks where a road can end. The two
+questions share one engine — the Hamiltonian flow — and the
+annex now holds both ends of it: the maps the flow makes
+(1.2.98), and the endings the flow allows (1.2.106).
+# Open questions carried forward (after Paper 009)
+
+This paper settles the endings of one flow and opens the
+edges of its own results:
+
+Q45. The endpoints. The final-arc portrait (Theorem 5.5)
+is drawn for collisions at inner points of the segment; at
+the endpoints the cone's triangle flattens and the portrait
+is not drawn. What does the last arc of an endpoint
+collision look like — and does some cone, flattened to the
+line, still hold it?
+Q46. The cone's outside. In the cone, collision is
+certain; one outside road of the paper's numerics ran
+clear. Can an outside road arrive at all — is the cone, in
+the end, also necessary for the starts it does not hold,
+or is its outside genuinely mixed?
+Q47. The bending clock for every density. The sharper
+collision clock of the paper's §5.1 stands on a condition
+on the acceleration, discharged for unchanging density
+(Proposition 5.6) and supported by the numerics on four
+densities. Does the condition hold for every positive
+density, or is there a density that breaks it — and with
+it, the clock?
+
+Earlier questions this paper informs:
+Q16 (the Index needs a connectivity term) — INFORMED, a
+fifth time, and the sharpest point yet. Papers 008 and 009
+bring the same count of concepts (six) and near the same
+Index (0.063 against 0.055) — yet 008 landed inside a held
+cluster and revised held ground, while 009 opened a field
+the model held nothing of. The Index reads 009 the less
+novel of the two. The distance between a paper and the
+model, which the Index does not carry, is not a small
+correction at these sizes; it is the larger half of the
+signal. Q16 stands open.
+Q32 (how literally code moves may be read — and what
+'failure' could mean for a reading) — INFORMED, lightly:
+the flow of M1 at 16.1.2 is a machine whose failure states
+are classified whole — every breakdown an approach, every
+approach an arrival — the first such classification in the
+model, standing as a shape a failure-question can take.
+Nothing in the paper answers Q32; the shape is noted where
+it stands.
+
+Unchanged from the last paper: Q17-Q31, Q33-Q40, Q41-Q44
+stand as they stood after Paper 008. Questions closed by
+this paper: none.
+# Standoff references — Paper 009 (Chapter 16)
+
+1.3.124 — flow, trajectory, and the road's end (new with this paper)
+1.3.125 — gravitational potential — the field as a height (new)
+1.3.126 — angular momentum — the kept turn (new)
+1.3.127 — cone — all the rays through a set (new)
+1.3.118 — fixed point, and a Hamiltonian diffeomorphism (the flow's ground)
+1.3.22 — symplectic — geometry with an area rule (the stage)
+1.3.5 — invariant (the cone's invariance; the plane)
+1.3.85 — state machine (machines M1-M3)
+1.3.7 — vector and distance (δ, ρ, the fitted coordinates)
+1.3.17 — neighborhood, tubular neighborhood, normal direction
+1.3.93 — growth rates — straight line, square, and power laws (the race of the log against 1/ρ²)
+1.3.6 — integers, fractions, finite, infinite (finite time, the maximal interval)

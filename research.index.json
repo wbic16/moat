@@ -1,28 +1,33 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 13738,
+  "chars": 17071,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 17548,
-  "title": "World-model narrative \u2014 v12 (after Study S006, 2026-11-09)"
+  "chars": 18540,
+  "title": "World-model narrative \u2014 v13 (after Paper 008, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 8456,
+  "chars": 9170,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 6966,
+  "chars": 8270,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 15676,
+  "chars": 18933,
   "title": "Concept map and restructuring log"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.1.6",
+  "chars": 3003,
+  "title": "Research Oracle \u2014 detection list"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.1",
@@ -191,7 +196,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.34",
-  "chars": 1212,
+  "chars": 1852,
   "title": "Concept: Fake quadrics \u2014 same rational invariants, different manifold"
  },
  {
@@ -508,6 +513,36 @@
   "coordinate": "1.1.1/1.1.1/1.2.97",
   "chars": 943,
   "title": "Concept: Measure, then change \u2014 the order of the optimization modules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.98",
+  "chars": 1686,
+  "title": "Concept: The Arnold number and the strong Arnold conjecture"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.99",
+  "chars": 1173,
+  "title": "Concept: Clean maps and the perturbation bound \u2014 Arn(M) at most Crit of the fixed locus"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.100",
+  "chars": 1111,
+  "title": "Concept: The Arnold number of a group \u2014 clean group actions as a source of maps with few fixed points"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.101",
+  "chars": 1504,
+  "title": "Concept: Stretching films \u2014 the move that lowers Crit(Fix(g))"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.102",
+  "chars": 1432,
+  "title": "Concept: Flag varieties, and Crit(M) = dim + 1"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.103",
+  "chars": 1193,
+  "title": "Concept: The floor that stands \u2014 lower bounds from the minimal Chern number"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1090,13 +1125,48 @@
   "title": "Foundation: kernel, in the machine-learning sense \u2014 the small hot piece of work"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.117",
+  "chars": 280,
+  "title": "Defined word: immediacy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.118",
+  "chars": 721,
+  "title": "Foundation: fixed point, and a Hamiltonian diffeomorphism"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.119",
+  "chars": 756,
+  "title": "Foundation: critical point of a function \u2014 where the slope rests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.120",
+  "chars": 740,
+  "title": "Foundation: flag, Grassmannian \u2014 spaces whose points are subspaces"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.121",
+  "chars": 679,
+  "title": "Foundation: eigenvalue \u2014 the directions a map does not turn"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.122",
+  "chars": 241,
+  "title": "Defined word: subspace \u2014 a space that sits inside a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.123",
+  "chars": 285,
+  "title": "Defined word: perturbation \u2014 a small turn of a map, or of"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 9261,
+  "chars": 11601,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 16332,
+  "chars": 17314,
   "title": "Registry: True"
  },
  {
@@ -1106,7 +1176,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 15175,
+  "chars": 16816,
   "title": "Registry: Unknown"
  },
  {
@@ -1116,7 +1186,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 7550,
+  "chars": 9958,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1126,37 +1196,37 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 15102,
+  "chars": 16880,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3107,
+  "chars": 3114,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 3045,
+  "chars": 3234,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 4123,
+  "chars": 4811,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 6089,
+  "chars": 6485,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.7",
-  "chars": 2568,
+  "chars": 2740,
   "title": "How this Oracle was built \u2014 the structure, plainly (1 of 2)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.8",
-  "chars": 3292,
+  "chars": 3403,
   "title": "How this Oracle was built \u2014 the structure, plainly (2 of 2)"
  },
  {
@@ -1553,5 +1623,50 @@
   "coordinate": "1.1.1/1.1.1/14.3.1",
   "chars": 630,
   "title": "Standoff references for Chapter 14 (Study S006)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.1",
+  "chars": 1611,
+  "title": "Paper 008 \u2014 On the strong Arnold conjecture for Grassmannians"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.2",
+  "chars": 3090,
+  "title": "Paper 008 formal core \u2014 the count, the bound, the search, and two machines stated"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.3",
+  "chars": 1481,
+  "title": "Paper 008 \u2014 the paper's own worked cases"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.4",
+  "chars": 1894,
+  "title": "Paper 008 \u2014 the results, as the paper states them"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.5",
+  "chars": 3037,
+  "title": "Paper 008 \u2014 revisions, tensions, and limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.1.6",
+  "chars": 2035,
+  "title": "Paper 008 \u2014 author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.2.1",
+  "chars": 2620,
+  "title": "Paper 008 \u2014 [synthesis] the search, the floor, and the assistants in the room"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.2.2",
+  "chars": 1832,
+  "title": "Open questions carried forward (after Paper 008)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/15.3.1",
+  "chars": 656,
+  "title": "Standoff references for Chapter 15 (Paper 008)"
  }
 ]

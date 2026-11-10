@@ -53,17 +53,19 @@ sha256 `6eb10f36c777120b38efd2e9f44d35b81abd12f4f5df3e4e14055150bd71c2f9`
 Chapter 1 §5 at scrolls 1.5.1–1.5.8, the registry rendered in
 Chapter 1 §4, scrolls 1.4.1–1.4.6). Also generated alongside:
 `epistemic/RegistryData.lean` (project root, the raw generator
-output) + `epistemic/registry.json` — 293 entries, ids 1..293,
-one per scroll (True 155: 138 stipulation, 17 verified; Unknown
-138: 117 attributed, 13 synthesis, 7 open, 1 estimate; False 0;
-Fiction 0). §4's own scrolls and the coined words are entered as
-stipulations, per the self-coverage convention stated in scroll
-1.4.1. The §5 Areas scrolls are stipulations, except the path
-(1.5.5) and the researchers (1.5.6), which stand verified on
-checks run against the phext's own records in Pass #4 (see the
-extractor's OVERRIDES). (Earlier drawings: 266 entries over
-sha256 3f7c7f4e…; 248 entries over sha256 c4a1d266…; 221 entries
-over sha256 824917ae…; 199 entries over sha256 4eb59d8f….)
+output) + `epistemic/registry.json` — 334 entries, ids 1..334,
+one per scroll (True 172: 151 stipulation, 21 verified; Unknown
+162: 137 attributed, 15 synthesis, 8 open, 2 estimate; False 0;
+Fiction 0), over research.phext sha256 696caa92…. §4's own
+scrolls and the coined words are entered as stipulations, per
+the self-coverage convention stated in scroll 1.4.1. The §5
+Areas scrolls are stipulations, except the path (1.5.5) and
+the researchers (1.5.6), which stand verified on checks run
+against the phext's own records in Passes #4-#5 (see the
+extractor's OVERRIDES). (Earlier drawings: 313 entries over
+sha256 3823185e…; 311 over f2abd93a…; 293 over 6eb10f36…; 274
+over 4f38da62…; 266 over 3f7c7f4e…; 248 over c4a1d266…; 221
+over 824917ae…; 199 over 4eb59d8f….)
 
 Adoption form: the generator's `currentRegistry` definition sits in
 `Mvo/RegistryData.lean` preceded by `import Mvo.Basic` and
@@ -133,6 +135,30 @@ update it to the new build first), regenerate, rebuild.
   operation-preservation theorems on `[propext, Quot.sound]`;
   `LegalTransition.id_eq` on none; no `sorryAx`, no
   `Lean.ofReduceBool`, no `Classical.choice`.
+- **Ninth drawing (2026-11-09, Paper 008 + Restructure Pass #5):**
+  project synced to `~/mvo-epistemic/` on aletheia-core,
+  `rm -rf .lake && lake build` — **Build completed successfully
+  (8 jobs)**, the instance theorem over the real 334-entry
+  registry built. 21 first entries (Paper 008's six concepts,
+  four foundations, two coined words, nine Chapter 15 scrolls —
+  among them author check 15.1.6, verified). No standing
+  changed: the fall of the strong Arnold conjecture moved no
+  standing, the conjecture having stood in no scroll of the
+  model before this paper (the reasoning is recorded at
+  research.phext 15.1.5 and 1.4.6). Axiom surface unchanged
+  (below, re-checked this drawing): `currentRegistry_accurate`
+  depends on `[propext]` alone; the operation-preservation
+  theorems on `[propext, Quot.sound]`; `LegalTransition.id_eq`
+  on none; no `sorryAx`, no `Lean.ofReduceBool`, no
+  `Classical.choice`.
+- **Ninth drawing, redrawn (2026-11-09, first Thirst scoring):**
+  the detection-list text update (research.phext 1.1.6: Sign
+  One's run gains Paper 008's Index point; Sign Three carries
+  its first scored paper) changed no entry, ground, or standing
+  — registry counters identical (334; True 172, Unknown 162).
+  Project re-synced and re-built on aletheia-core — **Build
+  completed successfully (8 jobs)**; axiom surface re-checked,
+  unchanged.
 - Axiom surface (`#print axioms`, real-registry build):
   - `LegalTransition.id_eq` — no axioms.
   - `accurate_sound`, `empty_accurate`, `LegalTransition.conformant`,
