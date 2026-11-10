@@ -3489,12 +3489,12 @@ it, in the thesis this paper builds on, held for densities
 growing in a straight line along the segment, and the step
 to all densities is the log wall doing the work. As taken
 in by: Paper 009 (Chapter 16).
-# The angular-momentum barrier — every approach is planar
+# The angular-momentum barrier — every approach lies in a plane
 
 A road that comes at the segment (1.2.106) with any turning
 at all cannot arrive. Theorem 4.1: if δ(q(t)) → 0 at a
-finite end, then the angular momentum about the segment's
-axis is zero — ℓ = 0. Read in the coordinates the symmetry
+finite end, then the angular momentum about the axis
+of the segment is zero — ℓ = 0. Read in the coordinates the symmetry
 gives (along the axis, out from it, around it), the energy
 holds a term ℓ²/2ρ², where ρ is the distance from the axis.
 Near the segment that term grows like 1/ρ²; the potential
@@ -3509,7 +3509,7 @@ the invariant plane. In the work this paper builds on, the
 plane was a starting cut: the motion was studied inside a
 plane from the first line, and only for even densities.
 Here the plane is a finding, not a frame: any road, from
-any start in space, that ends at the body is planar at its
+any start in space, that ends at the body lies in a plane at its
 end, for any positive density. Roads with ℓ not zero are
 not shown gentle — they may run forever — they are only
 shown never to arrive. As taken in by: Paper 009
@@ -3517,7 +3517,7 @@ shown never to arrive. As taken in by: Paper 009
 # Approach is collision — the endings, classified
 
 In the plane (1.2.107), approach becomes arrival. Theorem
-4.4: if a planar road has δ(q(t)) → 0 at a finite end, then
+4.4: if a road in the plane has δ(q(t)) → 0 at a finite end, then
 q(t) itself comes to one point q* of the segment as the
 end nears — the particle does not skim along the segment
 forever; the road has finite length, and a road of finite
@@ -3557,7 +3557,7 @@ Three theorems make the cone the paper's working tool.
 Lemma 5.2: the cone holds what enters it — under the flow,
 the sight-point of the momentum walks toward the average sight-point of the segment,
 weighted by its pull, and never leaves the
-segment's reach, and the position stays in the triangle;
+reach of the segment, and the position stays in the triangle;
 the cone is a trap with no exit but the body. Theorem 5.3:
 a state in the cone with inward momentum (p_ρ0 < 0)
 collides in finite time, with a clock anyone can read off
@@ -4833,10 +4833,10 @@ it goes. A cone is closed under stretching its vectors and
 under adding them with weights that are not negative: it holds
 directions, not lengths. The cone over a segment, from a
 point off its line, is a flat wedge; from a point on the
-line, it flattens to the line itself. A triangle is the
+line, it falls flat to the line itself. A triangle is the
 filled shape: a point together with a segment, and every
 point between. The cones of this phext do their work where
-a field's possible directions are gathered into one set and
+where the possible directions of a field are gathered into one set and
 a road is asked whether its directions stay inside — the
 angular cone of the segment problem (1.2.109) is two cones
 at once: where the particle may stand, and which ways its
@@ -5839,8 +5839,8 @@ particle standing clear — is proved unreachable. Guard:
 negative energy closes escape to infinity as well. Home:
 16.1.2; concepts 1.2.106-1.2.108.
 M2 — the cone trap. States: in the cone C(q*) or out of
-it. Moves: the planar flow; once in, never out — the
-momentum's sight-point is drawn into the reach of the segment
+it. Moves: the flow in the plane; once in, never out — the
+sight-point of the momentum is drawn into the reach of the segment
 and the position holds in the triangle. Guard: inward
 momentum (p_ρ < 0, or the time-shift). Exit: the floor
 only — collision, by the clock −ρ0/p_ρ0. Gap: the outside
@@ -9586,9 +9586,9 @@ moves in the pull of a fixed segment carrying any
 positive density; the paper answers where the road of the particle
 can end. Every finite-time singularity of the flow
 forces the particle to the segment (1.2.106); every
-approach has zero angular momentum about the segment's
-axis, and so lies in one plane through it (1.2.107); every
-planar approach is a collision, or, read backward, an
+approach has zero angular momentum about the axis
+of the segment, and so lies in one plane through it (1.2.107); every approach in the
+plane is a collision, or, read backward, an
 ejection (1.2.108). And a test with a clock: an angular
 cone on position and momentum that, once entered with
 inward momentum, promises collision within a time read off
@@ -9620,7 +9620,7 @@ Lemma 3.2 — the log sandwich on |U| (concept 1.2.105).
 Theorem 3.3 — every finite-time singularity has δ → 0
 (concept 1.2.106). Theorem 4.1 — an approach has ℓ = 0,
 hence lies in a fixed plane through S (concept 1.2.107).
-Theorem 4.4 — a planar approach arrives at a point of S;
+Theorem 4.4 — an approach in the plane arrives at a point of S;
 Corollary 4.5 — every singularity is a collision forward,
 an ejection backward (concept 1.2.108). Definition 5.1 —
 the angular cone C(q*); Lemma 5.2 — the cone is forward
@@ -9646,7 +9646,7 @@ is the machine's whole content: the paper proves that state
 cannot be reached. Guard: at negative energy, escape to
 infinity is likewise closed (Remark 2.2).
 M2 — the cone trap. States: a state is in the cone C(q*)
-or out of it (Definition 5.1). Moves: the planar flow.
+or out of it (Definition 5.1). Moves: the flow in the plane.
 Once in, never out: the sight-point of the momentum is drawn to
 the average sight-point of the segment and stays in its
 reach, and the position stays in the triangle (Lemma 5.2).
@@ -9673,7 +9673,7 @@ times 0.814–0.945 across the four densities — all far under
 the bound, as Theorem 5.3 promises.
 (b) On the cone's edge, at the plane through an endpoint:
 collision, 0.833–0.905.
-(c) In the cone but starting outside the segment's span
+(c) In the cone but starting outside the span of the segment
 along the axis — the start (2.2, 0.8, 0), beyond the end:
 collision, 0.890–0.944. The cone reaches past the body it
 guards.
@@ -9736,7 +9736,7 @@ paper's case (d) shows one outside road running clear, and
 no result here says whether outside roads can also arrive
 (Q46). The final-arc portrait (Theorem 5.5) is drawn for
 collisions at inner points of the segment; the endpoints —
-where the triangle of the cone flattens — are outside its
+where the triangle of the cone falls flat — are outside its
 reach (Q45). The bending clock is conditional beyond the
 constant density (Q47). The applied tail — spacecraft
 near long asteroids — is the paper's stated aim; the
@@ -9851,12 +9851,12 @@ annex now holds both ends of it: the maps the flow makes
 (1.2.98), and the endings the flow allows (1.2.106).
 # Open questions carried forward (after Paper 009)
 
-This paper settles the endings of one flow and opens the
+This paper takes the endings of one flow whole, and opens the
 edges of its own results:
 
 Q45. The endpoints. The final-arc portrait (Theorem 5.5)
 is drawn for collisions at inner points of the segment; at
-the endpoints the triangle of the cone flattens and the portrait
+the endpoints the triangle of the cone falls flat and the portrait
 is not drawn. What does the last arc of an endpoint
 collision look like — and does some cone, flattened to the
 line, still hold it?
