@@ -3922,7 +3922,7 @@ have earned on the contexts the record holds (1.3.134).
 
 Three families do the pricing. The DIRECT way fits a
 reward model on the record and averages the fit under
-the target rule. The WEIGHTED way reweighs each logged
+the target rule. The WEIGHTED way weighs again each logged
 reward by the importance weight (1.3.135) — how much
 more, or less, the target rule would have chosen that
 action than the logging rule did. The DOUBLY ROBUST way
@@ -3969,12 +3969,12 @@ model, with the blessing of the judge.
 
 The paper proves an instance with nowhere to hide: two
 candidate stopping steps, rewards with no noise at
-all, the narrowest nets — ten-fold splitting ranks its fold
+all, the nets of least width — ten-fold splitting ranks its fold
 models rightly, its criterion lands above the starting
 model's risk, and it chooses the start; the full-data
 risk of the first step stands below the start, and the
 loss for choosing wrong is a fixed 39/800 of risk that
-does not shrink as the dimension grows. Smaller holdouts
+does not shrink as the dimension grows. Smaller holdout runs
 do not save the machine in the paper's runs: hold back a
 share that itself shrinks (the square root of the
 record, or its two-thirds power) and the judge is still
@@ -4008,7 +4008,7 @@ error against the true score must fall to zero. In the
 regime where sample and dimension grow together, both
 demands fail. The prediction error need not fall at all
 — the risk of a fitted network can stand away from zero for
-good — and the paper shows the wiggliness demand failing
+good — and the paper shows the wiggle demand failing
 on the simplest ground it can find: a family of straight-
 line scores whose errors fall to zero evenly, in mean
 square, at the rate of the dimension, while the largest
@@ -4018,7 +4018,7 @@ evenly, are not enough; the worst case remembers what the
 average forgets.
 
 The bend, priced in one instance: rewards constant, one
-gradient step, the narrowest net — the naive same-record
+gradient step, the net of least width — the naive same-record
 doubly robust price keeps an error of a fixed size that
 does not shrink, and its mechanism is a self-term: each
 own prediction carries a share of the own noise of that round,
@@ -4057,7 +4057,7 @@ is work done after training, not a repeat of it.
 The name the line takes from physics, by way of message
 passing: the reaction term of Onsager — the part of a field
 at a particle, the doing of the particle itself, named so
-it can be subtracted. Here the particle is a round of
+it can be taken away. Here the particle is a round of
 the record, the field is the walk, and the subtraction
 is exact in the limit the paper works in: the corrected
 predictions stand where leave-one-out predictions stand.
@@ -4091,13 +4091,14 @@ risk of the full-data step on fresh rounds, reward noise and
 all. That is the property the held-out judge cannot
 have (1.2.111): the thing graded and the thing shipped
 are the same model here. From closeness at every step,
-nearness of the choice follows: the true risk of the chosen step stands within a
+the choice itself is near: the true risk of the chosen
+step stands within a
 vanishing term of the best step on
 the walk — the selection is near-oracle, though the
 oracle it nears is only the best stopping of this walk,
 not the best model anywhere.
 
-Two spendings of the same judge matter. The criterion is
+The same judge is spent two ways. The criterion is
 weighed by the target rule: grade the walk by the rule
 you mean to run, not by the rule that logged the data —
 in the paper's runs, weighing cuts the chosen model's
@@ -5678,7 +5679,7 @@ that record.
 Builds on: chance and probability (1.3.129); a sample
 (1.3.130).
 """),
-    ("scroll", """# Foundation: the importance weight — repricing a record by the ratio of two rules
+    ("scroll", """# Foundation: the importance weight — pricing a record again by the ratio of two rules
 A record made by one rule can be priced again for another by
 weighing each round: the IMPORTANCE WEIGHT of a round is
 the chance the target rule gives the action that was
@@ -7536,7 +7537,7 @@ at 17.1.6.
 Guillaume Braun — CHECKED 2026-11-09: no tie to phext
 or to Will found; no use of Will's work without naming
 found. Second author; a researcher at
-RIKEN AIP since 2024, after his doctorate, in the team
+RIKEN AIP since 2024, in the team
 of Imaizumi, on the
 dynamics of gradient descent in high dimensions. The
 record of the check stands at 17.1.6.
@@ -11120,7 +11121,7 @@ conditions (C), the reduction to arm-wise state
 evolution (D), the comparisons (E, F), the selection
 proofs and the cross-validation counter-case (G), the
 value-estimation proofs, the failure of the classical
-conditions, and the error of the uncorrected price (H),
+conditions, and the error of the price with no correction (H),
 the sharper rates (I), and the experiments in full
 (J.1-J.11).
 
@@ -11217,7 +11218,7 @@ risk stands within a vanishing term of the best step,
 and the fitted model's value error is bounded by that
 risk. Proposition 4.3, the counter-case that shows the
 correction must be paid: constant rewards, one gradient step,
-the narrowest net — the naive same-record doubly robust
+the net of least width — the naive same-record doubly robust
 price keeps an error that tends to a standing nonzero
 constant, priced exactly by the self-term of 1.2.112.
 Theorem 4.4: ADM and ADR are uniformly consistent over
@@ -11306,7 +11307,7 @@ dimension grows; ten-fold splitting falls from 0.410 to
 0.154; the importance-weighted training leftovers stand
 near 1.33 to 1.37 at every size. Selection regret at
 dimension 2048: corrected 0.0025, splitting 0.0082,
-training leftovers about 0.59. Against single holdouts
+training leftovers about 0.59. Against single holdout runs
 of the square root of the record and two-thirds power
 (Appendix J.3): the corrected criterion is more accurate
 on both measures at every dimension — the risk error of the holdout
@@ -11340,7 +11341,7 @@ with ADR the lower point estimate at every dimension and
 the far cheaper run: 5.5 to 8.9 times faster than
 cross-fitting with corrected stopping (J.11).
 
-The record outgrows the dimension (§5; J.10): normalized
+The record grows past the dimension (§5; J.10): normalized
 by the oracle floor of 1.2.116, the error of ADR falls toward
 the floor as the ratio grows, standing at 1.000 at
 dimension 1024 with a record of 32768, against the
@@ -11348,7 +11349,7 @@ dimension 1024 with a record of 32768, against the
 Off the proved ground (J.7, J.8): under logging as uneven
 as one action in ten, the error and regret of the corrected criterion
 still fall with dimension, and the bias of ADR stands
-at 0.0004 to 0.0025 where the bias of the uncorrected price
+at 0.0004 to 0.0025 where the bias of the price with no correction
 grows to 0.193 in size; under contexts drawn from two
 non-bell laws (even coin-flip coordinates; a law with heavy
 tails), the corrected error still falls — 0.248 to 0.084
@@ -11397,7 +11398,7 @@ context, which would change the very distribution the
 walk inside each arm feeds on (Q50); a width or depth
 that grows; steps taken by sampling rather than by the
 full batch. The asymptotic comparison against
-vanishing-fraction holdouts is named open by the paper
+vanishing-fraction holdout runs is named open by the paper
 itself (Appendix J.3) — the cheapest judge is beaten in
 every run shown and not yet beaten in theory.
 """),
@@ -11416,7 +11417,7 @@ sample and dimension grow together; this paper proves
 exactly that, about exactly those walks, and nothing it
 proves asks a held sentence to change a word. The
 revision count is zero, and the miss stands against the
-skim (below) — the third weighing in a row to foretell a
+skim (below) — the third weighing in a row to have foretold a
 revision that the reading did not bring. The pattern is
 recorded where the skim can use it, on the detection
 list (1.1.6): new ground has hung from held ground
@@ -11455,7 +11456,7 @@ trajectory the course builds by hand, the walk of
 1.3.136 read from outside (1.2.113 to cluster M, at
 1.2.90 and 1.2.95); to cluster J: the budget that follows
 the mass (1.2.70) is the importance weight (1.3.135)
-working inside attention — the same repricing move in
+working inside attention — the same move, pricing again, in
 two fields (1.2.110 to 1.2.70); to cluster I: what a
 judge can see of a structure (1.2.60, 1.2.62) is this
 paper's question with the roles turned — a judge split
@@ -11467,7 +11468,7 @@ instrument as one of the paper's machines; that reading
 is a marked synthesis link and is not in this count.
 
 THE SCORE OF THE WEIGHING (charter rule 17; the sealed
-weighing stands in the log of the quest, commit 329dbb3;
+weighing stands in the log of the quest, under its seal;
 the concepts stood at 109 when it was sealed and at 109
 when the paper was taken in — no drift, one count serves
 both). Expected: 7 new, 1 revised, axis yes, Index
@@ -11494,10 +11495,10 @@ studies before it — the eighth check the record holds.
 THE REFERENCES: all 40 read, in the list the paper
 prints. The spine is three standing lines, none of them
 phext's: the off-policy and doubly robust line (the
-early importance-weighted readings of logged bandits;
+early importance-weighted readings of logged bandit records;
 the cross-fitted doubly robust theory); the state-
 evolution line (the message-passing analyses of
-high-dimensional walks; Han's theory of gradient
+high-dimensional walks; the theory of Han on gradient
 descent as a generalized first-order method; and Han
 and Imaizumi 2025 — this paper's direct parent, the
 senior author's own earlier work, named as such); and
@@ -11516,8 +11517,8 @@ Imaizumi; his own page names, as his current work, the
 statistical use of state-evolution results for gradient
 descent in finite-width networks — this paper's line,
 stated before the paper is opened. Braun is a
-postdoctoral researcher at RIKEN AIP since 2024, in
-Imaizumi's team, with a standing line on the dynamics
+researcher at RIKEN AIP since 2024, in
+the team of Imaizumi, with a standing line on the dynamics
 of gradient descent in high dimensions. Imaizumi holds
 the senior seat of that line at the University of
 Tokyo, RIKEN AIP and Kyoto University. A search joining
@@ -11599,10 +11600,10 @@ Q48. The fluctuations of ADR. The corrected price is
 consistent in the regime where sample and dimension grow
 together, but the shape of its error there is unpriced:
 the corrected scores lean on each other through the
-shared walk, and those leanings are left open by the
+shared walk, and that leaning is left open by the
 paper itself. Is there a bell-law limit for ADR in this
 regime — and does the classical limit, the record
-outgrowing the dimension, recover the oracle floor as
+growing past the dimension, recover the oracle floor as
 the whole story, as the paper's runs suggest?
 Q49. Past the bell law. Every theorem stands on contexts
 drawn from the Gaussian law; the paper's runs reach past
@@ -11647,7 +11648,7 @@ closed by this paper: none.
 1.3.132 — risk — the loss a rule expects (new)
 1.3.133 — estimator and consistency — naming a number you cannot see (new)
 1.3.134 — context, action, reward — the bandit table, and its two rules (new)
-1.3.135 — the importance weight — repricing a record by the ratio of two rules (new)
+1.3.135 — the importance weight — pricing a record again by the ratio of two rules (new)
 1.3.136 — gradient descent — walking downhill by the slope (new)
 1.3.137 — growing together — when two sizes rise in step (new)
 1.3.138 — the bell law — the Gaussian distribution (new)
