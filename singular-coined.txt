@@ -52,3 +52,4 @@ subspaces
 perturbation
 lemma
 criterion
+satisficing

@@ -1,32 +1,32 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 17288,
+  "chars": 17811,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 19384,
-  "title": "World-model narrative \u2014 v14 (after Paper 009, 2026-11-09)"
+  "chars": 20974,
+  "title": "World-model narrative \u2014 v15 (after Paper 010, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 10026,
+  "chars": 10900,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 10121,
+  "chars": 12485,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 20355,
+  "chars": 25324,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 4515,
+  "chars": 6926,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -573,6 +573,41 @@
   "coordinate": "1.1.1/1.1.1/1.2.109",
   "chars": 2071,
   "title": "The angular cone \u2014 a test that promises collision, with a clock"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.110",
+  "chars": 1892,
+  "title": "Off-policy evaluation \u2014 pricing a rule you did not run"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.111",
+  "chars": 1835,
+  "title": "The held-out flaw \u2014 judged on less, chosen for all"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.112",
+  "chars": 2179,
+  "title": "The own-observation effect \u2014 a model graded on its own homework"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.113",
+  "chars": 2168,
+  "title": "The Onsager correction \u2014 subtracting a model's memory of its own data"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.114",
+  "chars": 1929,
+  "title": "The corrected criterion \u2014 stopping the full-data walk by its own lights"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.115",
+  "chars": 2180,
+  "title": "The corrected doubly robust estimators \u2014 ADM and ADR"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.116",
+  "chars": 1847,
+  "title": "The oracle price of judging \u2014 the floor every estimator pays"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1215,13 +1250,73 @@
   "title": "Defined word: lemma"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.129",
+  "chars": 866,
+  "title": "Foundation: chance and probability \u2014 a rule for what comes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.130",
+  "chars": 1036,
+  "title": "Foundation: a sample, and independence \u2014 draws that do not lean on each other"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.131",
+  "chars": 761,
+  "title": "Foundation: expectation \u2014 the average a distribution promises"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.132",
+  "chars": 744,
+  "title": "Foundation: risk \u2014 the loss a rule expects"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.133",
+  "chars": 1032,
+  "title": "Foundation: estimator and consistency \u2014 naming a number you cannot see"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.134",
+  "chars": 1155,
+  "title": "Foundation: context, action, reward \u2014 the bandit table, and its two rules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.135",
+  "chars": 994,
+  "title": "Foundation: the importance weight \u2014 pricing a record again by the ratio of two rules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.136",
+  "chars": 977,
+  "title": "Foundation: gradient descent \u2014 walking downhill by the slope, one step at a time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.137",
+  "chars": 1066,
+  "title": "Foundation: growing together \u2014 when two sizes rise in step"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.138",
+  "chars": 964,
+  "title": "Foundation: the bell law \u2014 the Gaussian distribution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.139",
+  "chars": 1132,
+  "title": "Foundation: an index \u2014 many numbers read through a few directions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.140",
+  "chars": 321,
+  "title": "Defined word: criterion \u2014 the measure a judge reads"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 12745,
+  "chars": 14120,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 18060,
+  "chars": 19636,
   "title": "Registry: True"
  },
  {
@@ -1231,7 +1326,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 18215,
+  "chars": 19744,
   "title": "Registry: Unknown"
  },
  {
@@ -1241,7 +1336,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 11432,
+  "chars": 13102,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1251,27 +1346,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 18376,
+  "chars": 20758,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3549,
+  "chars": 4016,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 3345,
+  "chars": 3899,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 5528,
+  "chars": 6472,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 7756,
+  "chars": 9017,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1768,5 +1863,50 @@
   "coordinate": "1.1.1/1.1.1/16.3.1",
   "chars": 823,
   "title": "Standoff references \u2014 Paper 009 (Chapter 16)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.1",
+  "chars": 3053,
+  "title": "Paper 010 \u2014 delta record: High-Dimensional Off-Policy Evaluation without Sample Splitting using an Onsager Cor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.2",
+  "chars": 6256,
+  "title": "Paper 010 \u2014 formal core, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.3",
+  "chars": 3544,
+  "title": "Paper 010 \u2014 the paper's experiments, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.4",
+  "chars": 2031,
+  "title": "Paper 010 \u2014 results as stated"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.5",
+  "chars": 4318,
+  "title": "Paper 010 \u2014 revisions, tensions, limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.1.6",
+  "chars": 2278,
+  "title": "Paper 010 \u2014 author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.2.1",
+  "chars": 2821,
+  "title": "Paper 010 \u2014 synthesis: the map gains the mathematics it runs on [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.2.2",
+  "chars": 2365,
+  "title": "Open questions carried forward (after Paper 010)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/17.3.1",
+  "chars": 1102,
+  "title": "Standoff references \u2014 Paper 010 (Chapter 17)"
  }
 ]
