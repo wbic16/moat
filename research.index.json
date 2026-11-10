@@ -1,32 +1,32 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 17071,
+  "chars": 17288,
   "title": "research.phext \u2014 R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 18540,
-  "title": "World-model narrative \u2014 v13 (after Paper 008, 2026-11-09)"
+  "chars": 19384,
+  "title": "World-model narrative \u2014 v14 (after Paper 009, 2026-11-09)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 9170,
+  "chars": 10026,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 8270,
+  "chars": 10121,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 18933,
+  "chars": 20355,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 3003,
+  "chars": 4515,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -543,6 +543,36 @@
   "coordinate": "1.1.1/1.1.1/1.2.103",
   "chars": 1193,
   "title": "Concept: The floor that stands \u2014 lower bounds from the minimal Chern number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.104",
+  "chars": 1386,
+  "title": "The straight-segment problem \u2014 gravity from a line, not a point"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.105",
+  "chars": 1125,
+  "title": "The logarithmic wall \u2014 the pull of a segment deepens only like a log"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.106",
+  "chars": 1183,
+  "title": "Every singularity is an approach"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.107",
+  "chars": 1243,
+  "title": "The angular-momentum barrier \u2014 every approach lies in a plane"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.108",
+  "chars": 1062,
+  "title": "Approach is collision \u2014 the endings, classified"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.109",
+  "chars": 2071,
+  "title": "The angular cone \u2014 a test that promises collision, with a clock"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1160,13 +1190,38 @@
   "title": "Defined word: perturbation \u2014 a small turn of a map, or of"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.124",
+  "chars": 966,
+  "title": "Foundation: flow, trajectory, and the end of a road"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.125",
+  "chars": 964,
+  "title": "Foundation: gravitational potential \u2014 the field as a height"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.126",
+  "chars": 985,
+  "title": "Foundation: angular momentum \u2014 the kept turn"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.127",
+  "chars": 894,
+  "title": "Foundation: cone \u2014 all the rays through a set"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.128",
+  "chars": 620,
+  "title": "Defined word: lemma"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 11601,
+  "chars": 12745,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 17314,
+  "chars": 18060,
   "title": "Registry: True"
  },
  {
@@ -1176,7 +1231,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 16816,
+  "chars": 18215,
   "title": "Registry: Unknown"
  },
  {
@@ -1186,7 +1241,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 9958,
+  "chars": 11432,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1196,27 +1251,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 16880,
+  "chars": 18376,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 3114,
+  "chars": 3549,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 3234,
+  "chars": 3345,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 4811,
+  "chars": 5528,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 6485,
+  "chars": 7756,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1668,5 +1723,50 @@
   "coordinate": "1.1.1/1.1.1/15.3.1",
   "chars": 656,
   "title": "Standoff references for Chapter 15 (Paper 008)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.1",
+  "chars": 2333,
+  "title": "Paper 009 \u2014 delta record: Singularities and Collision Criteria in the Gravitational Straight-Segment Problem w"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.2",
+  "chars": 3028,
+  "title": "Paper 009 \u2014 formal core, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.3",
+  "chars": 1574,
+  "title": "Paper 009 \u2014 the paper's numerical cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.4",
+  "chars": 1354,
+  "title": "Paper 009 \u2014 results as stated"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.5",
+  "chars": 3033,
+  "title": "Paper 009 \u2014 revisions, tensions, limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.1.6",
+  "chars": 1529,
+  "title": "Paper 009 \u2014 author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.2.1",
+  "chars": 2314,
+  "title": "Paper 009 \u2014 synthesis: the second wing of the annex, and the cone as a screen [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.2.2",
+  "chars": 2186,
+  "title": "Open questions carried forward (after Paper 009)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/16.3.1",
+  "chars": 823,
+  "title": "Standoff references \u2014 Paper 009 (Chapter 16)"
  }
 ]
