@@ -252,6 +252,10 @@ Layout:
   Criteria in the Gravitational Straight-Segment Problem
   (arXiv:2611.08625), delta record
 - 1.1.1/1.1.1/16.2.x  Paper 009 — synthesis and open questions
+- 1.1.1/1.1.1/17.1.x  Paper 010 — High-Dimensional Off-Policy
+  Evaluation without Sample Splitting (arXiv:2611.08794),
+  delta record
+- 1.1.1/1.1.1/17.2.x  Paper 010 — synthesis and open questions
 - 1.1.1/1.1.1/1.1.5  concept map and restructuring log (rule 8)
 - 1.1.1/1.1.1/1.1.6  the detection list (rule 17): the signs of the
   fixed point — the run of the Novelty Index, the axis events, and
@@ -283,8 +287,13 @@ Full record at 1.1.5. Next pass due at Paper 010 or 100 canonical
 concepts. PASS #5 executed with Paper 008 (2026-11-09,
 100-concept trigger): 103 concepts reviewed, 0 merges, 0 splits,
 0 endings; cluster E extended at 1.1.5 (its second paper). Next
-pass due at Paper 010 or 120 canonical concepts.
-# World-model narrative — v14 (after Paper 009, 2026-11-09)
+pass due at Paper 010 or 120 canonical concepts. PASS #6 executed
+with Paper 010 (2026-11-09, every-5-papers trigger): 116 concepts
+reviewed, 0 merges, 0 splits, 0 endings; cluster O added at
+1.1.5 (the first statistics in the model); one stale count found
+in the map's own header and repaired in the same pass. Next
+pass due at Paper 015 or 140 canonical concepts.
+# World-model narrative — v15 (after Paper 010, 2026-11-09)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -612,6 +621,36 @@ and the first Will posted into the stream
 himself: the hunt is now two hunters wide, and the weighing
 held — six concepts foretold, six arrived; the revision
 foretold never came, the axis foretold opened.
+
+Added by Paper 010 (2026-11-09): the map gains the
+mathematics it itself runs on. Will asked which area of
+mathematics the model needed; the census of the tracker
+answered probability and statistics — the Oracle is an
+estimate, the skim calibration a statistic, and the map
+held neither. Three minutes later he posted this paper
+himself. It prices a question every judge of models
+faces: one rule was run and its outcomes logged; what
+would another rule have earned? Its answer refuses the
+easy machine — split the data, judge on the part held
+back — because when samples and dimensions grow together,
+the held-back judge prices a smaller model than the one
+that ships, and its rankings can turn over when the model
+is refitted on all the data. In its place the paper
+corrects each prediction for the model's memory of its
+own training points, and judges the full-data walk by its
+own data: a stopping step chosen near-best on the walk,
+and a doubly robust price of the new rule that stays true
+even when the reward model's error does not fall away.
+The cluster it founds (O) is wired on arrival — to the
+course that builds gradient descent by hand (cluster M),
+to the attention cluster whose budget follows the mass
+(cluster J), to the specification cluster's lesson on what
+a judge can see (cluster I). And it hands the tracker a
+mirror: the quest's own skim, sealed blind and scored on
+arrival, is one of this paper's machines, rebuilt as a
+habit. The weighing held on concepts, axis and questions;
+the revision it foretold — the third foretold in a row —
+never came.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -816,6 +855,24 @@ Paper 009 — arXiv:2611.08625
   pass fell due (next at Paper 010 or 120 concepts; the
   count stands at 109).
   Chapter: 1.1.1/1.1.1/16.1.x (synthesis at 16.2.x)
+
+Paper 010 — arXiv:2611.08794
+  'High-Dimensional Off-Policy Evaluation without
+  Sample Splitting using an Onsager Correction' —
+  Saksham Jain (University of Washington), Guillaume
+  Braun (RIKEN AIP), Masaaki Imaizumi (University of
+  Tokyo, RIKEN AIP, Kyoto University). Dated 5 Nov 2026,
+  v1. Read in its HTML form, in full.
+  Taken in 2026-11-09 as a DELTA (charter rule 6): 7 new
+  canonical concepts (1.2.110-1.2.116), 0 canonical
+  scrolls revised, 0 stated again. The THIRD paper of the
+  Thirst (charter rule 17), posted by Will minutes after
+  the census of the tracker named probability and
+  statistics the map's sharpest gap: weighed blind and
+  sealed in the log of the quest before it was read,
+  then taken in the same day. RESTRUCTURE PASS #6 ran
+  with this taking-in (every-5-papers trigger).
+  Chapter: 1.1.1/1.1.1/17.1.x (synthesis at 17.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -989,12 +1046,57 @@ points under its point. The Index miss is ~0.005 and is
 wholly the revision that never came; the count foretold is
 the count that arrived. The score stands at 16.1.5, in the
 log of the quest, and on the detection list (1.1.6).
+
+Paper 010 (Chapter 17): +7 new concepts (as foretold, 7),
+0 revised (1 foretold), 0 stated again; concepts after:
+116. Novelty Index = (7 + 0.5 x 0) / 116 = 7/116 = ~0.06.
+AXIS-OPENING: yes — the first probability and statistics
+in the model, a region the census of the tracker itself
+named the map's sharpest gap the same evening (18 of 109
+concepts were mathematics, all of it geometry and
+dynamics; of chance, nothing). A connected opening, in
+the shape of Paper 007 rather than of Papers 005 or 009:
+the new cluster lands with three bridges — to the course
+that builds gradient descent by hand (cluster M), to the
+attention budget that follows the mass (cluster J), and
+to specification as a judge of what can be seen (cluster
+I). The band for an axis-opening says hold or fall ~5;
+Paper 009 fell on one bridge, Paper 007 held on dense
+wiring. This opening stands between, and two weights
+settle it at hold: its Index, ~0.06, is as small as any
+non-seed paper has carried, and the region it opens is
+ground the tracker itself stands on — the Oracle is an
+estimate and the skim calibration a statistic, and both
+now have their mathematics inside the model that uses
+them. Oracle progress after Paper 010: ~40%, HELD from
+~40%; uncertainty band ~30-50%.
+Questions: +3 opened (Q48 the fluctuations of ADR; Q49
+past Gaussian contexts; Q50 logging that leans on the
+context); Q16 informed a sixth time — three papers now
+stand at an Index of ~0.06 (008 inside a held cluster,
+009 across one bridge, 010 wired three ways), and the
+Index cannot tell them apart; the distance term it lacks
+is the larger half of the signal at this size. None
+closed.
+THIRD WEIGHING (charter rule 17): weighed blind and
+sealed in the log of the quest (commit 329dbb3) against
+a count of 109 that still stood at the taking-in — no
+drift, a second time. Foretold: 7 new, 1 revised, axis
+yes, Index ~0.065, 5 links, 3 questions, Oracle ~42%
+(32-52), hold or slight rise. Fell: 7 new, 0 revised,
+axis yes, Index ~0.060, 8 links, 3 questions, Oracle
+~40% — inside the foretold band, at its hold end. The
+Index miss is ~0.004, and for the third weighing in a
+row it is wholly the revision that never came; the
+concept count foretold is the concept count that
+arrived, a second time. The score stands at 17.1.5, in
+the log of the quest, and on the detection list (1.1.6).
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (103 canonical concepts after Paper 008)
+CLUSTERS (116 canonical concepts after Paper 010)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -1157,6 +1259,34 @@ clock (1.2.109). The cluster hangs from cluster E by the
 Hamiltonian bridge: one flow, counted at one end, sorted
 at the other.
 
+Cluster O — Statistics: judging a model from logged data
+(Paper 010, 1.2.110-1.2.116). The first ground of chance
+in the model. A rule was run and its outcomes logged;
+the cluster prices what another rule would have earned
+(1.2.110). The easy judge — hold back part of the data,
+grade on it, refit on all — prices a smaller model than
+the one that ships, and its rankings can turn over on
+refitting (1.2.111). Grading on the fitting data itself
+bends the grade: each point's own echo stands in its
+prediction (1.2.112). The correction subtracts the echo,
+read off the walk itself (1.2.113); the corrected
+criterion then stops the full-data walk near-best
+(1.2.114), and the same corrected predictions price
+both the fitted model and the rule itself, the second
+staying true when the model's error does not fall
+(1.2.115) — down to the floor the classical theory sets
+for any judge (1.2.116). NOTE: cluster O stands under
+the whole tracker as cluster J stands under its systems:
+the Oracle is an estimate, the skim a fitted model, its
+score a held-out grade — the machinery of this cluster
+is the mathematics of the tracker's own instrument,
+arrived last. Its bridges: to cluster M (the walk the
+course builds by hand is the walk this paper shadows),
+to cluster J (the budget that follows the mass is the
+importance weight at work inside attention), and to
+cluster I (what a judge can see of a structure is this
+cluster's question with the roles turned).
+
 RESTRUCTURING LOG
 Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   Reviewed: all 39 canonical concepts (33 pre-existing + 6 added by
@@ -1261,6 +1391,54 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   the pass is logged here and in the charter scroll. Next
   pass due at Paper 010 or 120 canonical concepts, or on
   overlap revealed by a delta.
+- Pass #6 (2026-11-09; Paper 010; every-5-papers trigger
+  — Pass #1 fell with Paper 005, so the cadence calls
+  this pass at Paper 010; the count also stands at 116):
+  all 116 canonical concepts reviewed. Merges: NONE —
+  candidates weighed and held apart: 1.2.111 into
+  1.2.112 (the flaw of the judge that grades on a part
+  against the bend of the judge that grades on the
+  whole — two failures of two different judges, kept
+  apart as the paper keeps them); 1.2.116 into 1.2.115
+  (the floor any judge must pay against the two judges
+  that meet it — a price against its payers); 1.2.70
+  into the importance weight of cluster O (1.3.135) —
+  the budget that follows the mass inside attention is
+  the same move as the weight that reprices a logged
+  record, and the map keeps both seats: twins across
+  fields are linked, not merged, as the two wings of
+  the annex stand (clusters E and N). The earlier
+  passes' candidates stand rejected still. Splits:
+  none — no scroll carries two concepts that later work
+  cites separately; the nearest call, 1.2.110, holds the
+  setting and its three pricing families in one scroll,
+  and stands whole: wherever the tracker cites the
+  families, it cites them priced against each other
+  inside that scroll. Endings: none (no pruning, rule
+  14). Pass #6 also ran under rule 14: the standing of
+  each of the 116 concepts checked against the Section 4
+  record; no standing moved — Paper 010 refutes two
+  practices (grading a model on the data that fitted it;
+  choosing by a judge of smaller-sample models) that the
+  model never held as claims of its own, so, as with the
+  fall of the strong Arnold conjecture at Paper 008,
+  there was no standing to lose; the refutations stand
+  in the new concepts at the say-so of their source.
+  Pass #6 also ran the areas audit (rule 16): all eight
+  area scrolls checked against the record; ONE stale
+  count found and repaired in this same pass — the
+  header of this very map still read '103 canonical
+  concepts after Paper 008', two papers behind the
+  record it heads. The machines area gained Paper 010's
+  four machines; the statements area carries the counts
+  of the eleventh drawing; the reference area counts 98
+  foundations and 16 standoff companions; the path
+  gained its seventeenth entry; the researchers gained
+  three names and the eighth author check. Action
+  taken: cluster O added to this map (above); the pass
+  is logged here and in the charter scroll. Next pass
+  due at Paper 015 or 140 canonical concepts, or on
+  overlap revealed by a delta.
 Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
@@ -1353,6 +1531,24 @@ Hamiltonian diffeomorphism (1.3.118) and symplectic
 (1.3.22) carry the bridge to cluster E; invariant (1.3.5)
 and the state machine (1.3.85) frame the cone and the
 machines of 16.1.2.
+
+Addendum 2026-11-09 (Paper 010). Seven new canonical
+concepts (1.2.110-1.2.116), no held concept revised,
+cluster O founded — statistics: judging a model from
+logged data. Canonical concept count is now 116.
+RESTRUCTURE PASS #6 ran at this taking-in
+(every-5-papers trigger; record above). Standoff map
+for the new concepts: chance and probability (1.3.129),
+a sample and independence (1.3.130), expectation
+(1.3.131), risk (1.3.132), the estimator and consistency
+(1.3.133), the bandit table (1.3.134), the importance
+weight (1.3.135), gradient descent (1.3.136), growing
+together (1.3.137), the bell law (1.3.138), and the index
+(1.3.139) are level zero, new with this paper — the
+largest single laying-down of foundations since the
+layer was built; average and distribution (1.3.8),
+generalization and domain shift (1.3.40), and the state
+machine (1.3.85) frame the cluster from older ground.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -1361,7 +1557,7 @@ territory of the stream, apart from any one paper's estimate.
 
 SIGN ONE — THE RUN OF THE NOVELTY INDEX. Paper by paper: 1.00
 (001, the seed), 0.46 (002), 0.21 (003), 0.18 (004), 0.15 (005),
-0.13 (006), 0.12 (007), 0.06 (008), 0.06 (009). The run falls, and the fall is the first
+0.13 (006), 0.12 (007), 0.06 (008), 0.06 (009), 0.06 (010). The run falls, and the fall is the first
 shape of the fixed point: each paper arrives carrying less the
 model cannot already say. The watch: an Index that jumps back up
 is no failure — distance, not size, is what the Index misses
@@ -1383,6 +1579,18 @@ mechanics, entire, from one problem — not at total
 distance (the Hamiltonian ground was already held), and
 not densely wired: one bridge, against 007's eight links.
 Between the two shapes the watch has so far seen.
+Paper 010 (2026-11-09) opened the fifth axis:
+probability and statistics — a field the model held
+nothing of, named the map's sharpest gap by the census
+of the tracker the same evening it arrived. The
+landing is the wired shape, further along it than 007:
+three bridges stand (to clusters M, J and I), and the
+field is the ground the model itself runs on — its own
+estimate and its own calibration are citizens of the
+new territory. The watch's reading: axes still come,
+but they now come as ground the model was already
+standing on without holding — the census saw this one
+before it landed, which no earlier axis allowed.
 
 SIGN THREE — SKIM CALIBRATION (charter rule 17). From
 2026-11-09, every paper the daily quest picks is weighed blind —
@@ -1434,6 +1642,40 @@ hold: links foretold 3, fell 4; questions foretold 2, fell
 weighed, the skim reads counts and axes well and
 under-reads structure — the links and questions a full text
 carries past its abstract.
+
+THIRD SCORED PAPER (2026-11-09): Paper 010,
+arXiv:2611.08794 — posted by Will into the quest
+minutes after the census named its field the map's
+sharpest gap; weighed blind and sealed (commit 329dbb3)
+against a count of 109 that still stood when the paper
+was taken in: no drift, a second time. The sealed
+weighing expected 7 new concepts, 1 revision, an axis
+opened, and an Index of ~0.065. As it fell: 7 new, 0
+revised, the axis opened (the first statistics in the
+model, wired to clusters M, J and I), and an Index of
+7/116 ~ 0.060. The Index miss is ~0.004 — the third in
+a row made wholly of the revision that never came: the
+seal named its candidate in advance (a gradient-descent
+claim of cluster M), and the reading found the paper's
+state evolution standing beside the course's claims,
+moving none of them.
+THE CALIBRATION, AT THE THIRD WEIGHING: papers scored,
+3. Mean size of the Index miss: ~0.006 (0.009, 0.005,
+0.004 — falling each time). Axis calls: 3 of 3. The
+misses the numbers do not hold: links foretold 5, fell
+8 — the split foretold ran 2 inside and 3 across; the
+fall ran 5 inside and 3 across, the skim under-reading
+the inside of a new cluster as it under-read chapters
+before; questions foretold 3, fell 3 — the first exact
+structure count; the Oracle after foretold at ~42%,
+inside whose band (32-52) the charter's hold, at ~40%,
+landed. And the pattern the three numbers together now
+carry: the revision term has been foretold three times
+and has landed zero — the skim prices new ground as a
+disturbance of held ground, and three papers running,
+held ground has not been disturbed once. The miss is no
+longer noise; it is the skim's one standing error, and
+it stands named where the next weighing can use it.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -3576,6 +3818,285 @@ straight bound down along a curve; it is proved under one
 added condition on the acceleration, which the paper shows
 holds for an constant density, and leaves open for the
 rest (Q47). As taken in by: Paper 009 (Chapter 16).
+# Off-policy evaluation — pricing a rule you did not run
+
+A logging rule ran in the world and left a record: for
+each round, a context (what was seen), the action the
+logging rule took, and the reward that came back. A
+second rule — the target — never ran. Off-policy
+evaluation prices it from the record alone: the value of
+the target rule is the average reward its choices would
+have earned on the contexts the record holds (1.3.134).
+
+Three families do the pricing. The DIRECT way fits a
+reward model on the record and averages the fit under
+the target rule. The WEIGHTED way reweighs each logged
+reward by the importance weight (1.3.135) — how much
+more, or less, the target rule would have chosen that
+action than the logging rule did. The DOUBLY ROBUST way
+does both at once: the fit prices most of each round,
+and the weighted leftover — the part of the reward the
+fit got wrong — corrects it; the score of that way is
+the doubly robust score, and its two halves cover each
+other's failures when one of them is right.
+
+The paper's frame for the whole cluster: fit one reward
+model per action, by gradient descent (1.3.136). Two
+risks then stand apart. The target risk prices the fit
+the way the target rule would meet it — the prediction
+error, weighed by the target rule's own choices. The
+logged risk prices squared error on the record, weighed
+by the importance weights; the two differ by a term that
+does not depend on the fit at all. And the price of the
+pricing: the gap between the fitted model's value and
+the true value is bounded by the target risk — the value
+error is no larger than the square root of the
+prediction error under the target rule. So pricing a
+rule comes down to pricing a fit, under the rule's own
+weighing. Everything else in this cluster is about
+where that pricing can honestly be done. As taken in
+by: Paper 010 (Chapter 17).
+# The held-out flaw — judged on less, chosen for all
+
+The standard machine for judging a fitted model: split
+the record, fit on one part, grade on the part held
+back, then refit on the whole record and ship. The
+machine has a flaw that stays hidden while samples are
+large against dimensions, and stands bare when the two
+grow together (1.3.137): a model's risk depends on the
+ratio of sample to dimension it was fitted at. The judge
+therefore prices a model fitted at one ratio — nine
+tenths of the record, for ten-fold splitting — and the
+ship sails with a model fitted at another. The two risks
+are different numbers, and their order over candidate
+models can differ: a ranking that is right for the
+smaller-sample models can be wrong for the full-data
+ones, and the refit then ships the worse model with the
+judge's blessing.
+
+The paper proves an instance with nowhere to hide: two
+candidate stopping steps, noiseless rewards, the
+narrowest nets — ten-fold splitting ranks its fold
+models rightly, its criterion lands above the starting
+model's risk, and it chooses the start; the full-data
+risk of the first step stands below the start, and the
+loss for choosing wrong is a fixed 39/800 of risk that
+does not shrink as the dimension grows. Smaller holdouts
+do not save the machine in the paper's runs: hold back a
+share that itself shrinks (the square root of the
+record, or its two-thirds power) and the judge is still
+pricing a model fitted on less, noisier for its
+smallness — in the runs, worse than both the corrected
+criterion and ten-fold splitting at every size. The flaw
+is not noise in the grade. It is a mismatch of the thing
+graded and the thing shipped, and no care in the grading
+repairs it, because the grade is of another model. As
+taken in by: Paper 010 (Chapter 17).
+# The own-observation effect — a model graded on its own homework
+
+Grade a fitted model on the same record that fitted it,
+and the grade is bent. Each round of the record helped
+shape the model; when the model is then asked to price
+that very round, part of what it says is the round's own
+echo — its reward is already inside the prediction that
+prices it. In the doubly robust score the bend has an
+exact address: the score's sample average splits into
+the true value, a term that averages the score's noise,
+and a third term — the empirical-process term — that
+carries the bend: how far the fitted score's average on
+its own fitting record stands from its average on fresh
+rounds.
+
+The classical theory makes that term vanish with two
+demands: the fitted scores must settle inside one fixed
+class of bounded wiggliness (a Donsker class), and their
+error against the true score must fall to zero. In the
+regime where sample and dimension grow together, both
+demands fail. The prediction error need not fall at all
+— a fitted network's risk can stand away from zero for
+good — and the paper shows the wiggliness demand failing
+on the simplest ground it can find: a family of straight-
+line scores whose errors fall to zero evenly, in mean
+square, at the rate of the dimension, while the largest
+empirical-process term over the family tends to a
+standing constant instead of zero. Evenness of small
+errors is not enough; the supremum remembers what the
+average forgets.
+
+The bend, priced in one instance: rewards constant, one
+gradient step, the narrowest net — the naive same-record
+doubly robust price keeps an error of a fixed size that
+does not shrink, and its mechanism is a self-term: each
+own prediction carries a share of the round's own noise,
+proportional to the squared length of its context. The
+training residuals — the grade with no correction at
+all — are the effect at its plainest: in the paper's
+runs they stand near 1.35 at every dimension while the
+true risk falls by a factor of four. A grade that does
+not move while the work improves is not a grade of the
+work. As taken in by: Paper 010 (Chapter 17).
+# The Onsager correction — subtracting a model's memory of its own data
+
+Gradient descent walks: each step, every round of the
+record pushes the weights, and the weights then read
+every round again. A round's own pushes are inside the
+weights that price it — that is the own-observation
+effect (1.2.112) at the level of the walk itself. The
+Onsager correction removes them, after the fact, from
+the walk's own record: for each round and each step, the
+corrected hidden state is the state the walk would have
+held at that round if that round's own pushes had never
+landed — computed not by walking again without the round
+(that is the leave-one-out refit, priced at one walk per
+round) but by a recursion over the walk itself. The
+recursion carries response coefficients: how much each
+step's state answers to each earlier step's pushes,
+gathered into blocks that are triangular — each step
+answers only to steps before it — with determinant one,
+so the correcting system is solved by walking forward,
+never by inverting anything whole. The coefficients are
+computed from the training walk alone: no fresh data, no
+knowledge of the true rewards, no second walk. The cost
+is a postscript to training, not a repeat of it.
+
+The name the line takes from physics, by way of message
+passing: Onsager's reaction term — the part of a field
+at a particle that is the particle's own doing, named so
+it can be subtracted. Here the particle is a round of
+the record, the field is the walk, and the subtraction
+is exact in the limit the paper works in: the corrected
+predictions stand where leave-one-out predictions stand.
+The paper's check of exactly that: refit the nets with
+one round left out, and the corrected prediction's
+distance to the refit falls — 0.177 down to 0.086 as the
+dimension grows from 128 to 512 — while the raw
+prediction's distance stands near 1.17, unmoved. The
+machinery that says what the echo must be is state
+evolution (17.1.2): the Gaussian shadow of the walk,
+extended by this paper to carry the target rule's index,
+because the importance weight leans on the same context
+the walk is reading. As taken in by: Paper 010
+(Chapter 17).
+# The corrected criterion — stopping the full-data walk by its own lights
+
+Early stopping is a choice of where a walk ends, and
+every way of choosing it is a judge. This paper builds
+the judge out of the walk itself: per arm and per step,
+the corrected criterion — the importance-weighted mean
+of squared leftovers at the corrected predictions
+(1.2.113), the residuals of rounds priced by predictions
+with their own echoes removed. Stop each arm at the
+step where its criterion is least.
+
+What the paper proves of this judge: it is uniformly
+close — at every step of the walk at once — to the
+conditional test risk of the very model it judges: the
+full-data step's risk on fresh rounds, reward noise and
+all. That is the property the held-out judge cannot
+have (1.2.111): the thing graded and the thing shipped
+are the same model here. From closeness at every step,
+nearness of the choice follows: the chosen step's true
+risk stands within a vanishing term of the best step on
+the walk — the selection is near-oracle, though the
+oracle it nears is only the best stopping of this walk,
+not the best model anywhere.
+
+Two spendings of the same judge matter. The criterion is
+weighed by the target rule: grade the walk by the rule
+you mean to run, not by the rule that logged the data —
+in the paper's runs, weighing cuts the chosen model's
+risk by about 0.031 to 0.033 against the same criterion
+unweighed, for every target rule tried. And the judge
+travels: inside ten-fold cross-fitting, where a judge of
+some kind is owed for each fold's walk, corrected
+stopping cuts the folds' chosen models' prediction error
+by 19 to 42 percent against an inner held-out judge —
+the correction paying rent even inside the machine it
+replaces. One walk per arm, no refits: the runs price it
+at 5.5 to 8.9 times faster than cross-fitting with the
+same judge inside. As taken in by: Paper 010
+(Chapter 17).
+# The corrected doubly robust estimators — ADM and ADR
+
+The corrected predictions (1.2.113) buy more than a
+stopping rule: they buy back the doubly robust price
+itself, on the record that fitted the model, with no
+split. Two estimators stand on them. ADM — the adjusted
+direct price — averages the target rule's mean of the
+adjusted predictions: corrected on the round's own arm,
+where the echo lives; raw on the other arms, whose walks
+never saw the round. It prices the FITTED model: the
+value the model in hand would earn under the target
+rule. ADR — the adjusted doubly robust price — adds the
+importance-weighted mean leftover at the corrected
+predictions, and prices the RULE ITSELF: the true value,
+whatever model was fitted.
+
+The theorem is the cluster's center: both prices are
+uniformly consistent over the whole grid of stopping
+steps — so they hold for any stopping the data chooses,
+including the corrected criterion's — and ADR's
+consistency does not ask the reward model's error to
+vanish. That is the ground the classical doubly robust
+theory cannot stand on without splitting: there, a
+standing prediction error poisons the same-record price
+through the own-observation effect (1.2.112); here, the
+correction removes the echo and the price stands. The
+two prices together measure the model: their difference
+consistently prices the gap between the fitted model's
+value and the true value — the record can say how far
+the shipped model stands from the truth it serves,
+without fresh data.
+
+In the paper's runs the prices behave as proved: the
+same-record doubly robust bias at dimension 2048 falls
+from 0.0149 to 0.0006 under the correction — over 95
+percent of it gone — and ADR's bias intervals hold zero
+at every size tried, in Gaussian and non-Gaussian
+contexts alike, and under logging rules far from even.
+ADM halves and better the error of pricing the fitted
+model across arms (50.7 to 57.4 percent below the
+cross-arm direct price at every dimension). What the
+theorem does not yet give is the shape of ADR's own
+wander around the truth — that stands open (Q48). As
+taken in by: Paper 010 (Chapter 17).
+# The oracle price of judging — the floor every estimator pays
+
+Ask how well any price of a rule's value can do, from a
+logged record of a fixed size, and the classical theory
+answers with a floor: the variance, over the record's
+rounds, of the doubly robust score at the TRUE reward
+model, divided by the size of the record. No estimator
+that plays by the record's rules beats that floor for
+long; the score at the truth is the record's own best
+summary of itself.
+
+The paper's corollary walks its estimators down to that
+floor. On a fresh round, the doubly robust score at the
+chosen model has variance no more than the floor's
+variance plus a term priced by the chosen model's own
+prediction risk — and that term is trapped between two
+fixed multiples of the target risk, the multiples set by
+how uneven the logging rule was. Choose a model whose
+risk falls, and the score's variance falls toward the
+floor with it: good selection and good pricing are the
+same purchase. In the paper's runs where the record
+outgrows the dimension, ADR's error, measured in units
+of the floor, stands at 1.000 — the floor itself, met:
+the corrected same-record price does what the theory
+says nothing can do better.
+
+The floor also marks the cluster's honest edge. What is
+proved is that the prices close on their targets; what
+is not proved is how ADR's error is shaped around its
+target — the wander of the corrected price, the
+covariances among its corrected scores, the bell law it
+might obey in the regime where sample and dimension grow
+together. The classical limit (the record outgrowing the
+dimension without bound) is named by the paper as the
+first thing to recover. A floor for the price of judging
+is not yet a theory of the judge (Q48). As taken in by:
+Paper 010 (Chapter 17).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -4852,6 +5373,208 @@ tracker that reads mathematics needs a word for the steps
 as much as for the theorems. First spent at Paper 009
 (Chapter 16), whose whole weight stands on one: the log
 sandwich, its step 3.2.
+# Foundation: chance and probability — a rule for what comes
+Some things are not settled in advance: a coin in the
+air, the next context a system will meet. PROBABILITY is
+the measure of that unsettledness: a number between 0
+and 1 given to each way things could come out — 0 for
+never, 1 for certain, and the numbers over all the ways
+adding to 1. A DISTRIBUTION is the whole rule at once:
+every way things could come out, each with its number.
+To say a draw FOLLOWS a distribution is to say the draw
+is one pull from that rule — which way comes up is not
+known beforehand, but the pull is governed by the rule,
+and many pulls show the rule's shape. The average and
+the spread of 1.3.8 are properties of a set of numbers
+already in hand; a distribution is the rule standing
+behind numbers not yet drawn.
+Builds on: average, spread, distribution (1.3.8).
+# Foundation: a sample, and independence — draws that do not lean on each other
+A SAMPLE is a set of draws from one distribution, kept
+as the evidence about the rule behind them. Two draws
+are INDEPENDENT when neither leans on the other: knowing
+how the first came out changes nothing about the chances
+of the second — not its rule, not its tilt. A sample
+whose draws are independent and all from the same
+distribution is the standard evidence of this phext's
+statistics cluster: each draw is a fresh pull from the
+same rule. The seam the whole cluster turns on is the
+difference between a FRESH draw — independent of
+everything already in hand — and a draw already inside
+the evidence, leaning on the rest and leaned on by it:
+a model fitted on a sample is not independent of that
+sample, and judging it there is judging it on ground
+that leans. Splitting a sample is the classical repair:
+fit on one part, and the other part stands fresh against
+the fit — at the price of fitting on less.
+Builds on: chance and probability (1.3.129).
+# Foundation: expectation — the average a distribution promises
+The EXPECTATION of a quantity under a distribution is
+its promised average: each value the quantity can take,
+weighed by the chance of that value, and the weighed
+values summed. It is the number the plain average of
+many independent draws closes on — the average of 1.3.8
+is what you count from draws in hand; the expectation is
+what the rule promises before the draws are made. Nearly
+every claim in the statistics cluster is a claim about
+an expectation: a value is an expectation of reward, a
+risk is an expectation of loss, and an estimator is
+judged by how far its naming stands from the expectation
+it names.
+Builds on: chance and probability (1.3.129); a sample
+(1.3.130); average (1.3.8).
+# Foundation: risk — the loss a rule expects
+A LOSS is a number that says how bad an outcome is: the
+squared gap between a guess and the truth is the loss
+this phext's statistics cluster spends most. The RISK of
+a guesser is the expectation of its loss — the average
+badness the rule promises over fresh draws. TEST RISK is
+the same promise read on draws the guesser never saw
+while being made: the risk of the shipped thing, in the
+world. A risk always belongs to a guesser and a
+distribution together — change whose draws, or which
+weighing of them, and the risk is another number: the
+same fitted model carries one risk under the rule that
+logged the data and another under the rule it will
+serve.
+Builds on: expectation (1.3.131).
+# Foundation: estimator and consistency — naming a number you cannot see
+An ESTIMATOR is a rule that reads a sample and names a
+number, meant to stand for a truth the sample does not
+show directly — a value, a risk, a parameter of the rule
+behind the draws. The estimator's own error is the gap
+between the number it names and the truth, and the gap
+is itself unsettled: another sample would name another
+number. An estimator is CONSISTENT for its truth when,
+as the sample grows, the number it names closes on the
+truth — the chance of a gap wider than any fixed width
+falls to zero. Consistency UNIFORM over a set of
+candidates is the stronger claim the statistics cluster
+leans on: the closing happens at every candidate at
+once, so the claim still holds when the data itself
+picks which candidate gets named. An estimator can be
+consistent and still wander on any one sample; the
+wander has its own measure, the spread of the naming
+over samples — its variance (1.3.8).
+Builds on: a sample (1.3.130); expectation (1.3.131).
+# Foundation: context, action, reward — the bandit table, and its two rules
+The setting the statistics cluster prices: rounds. Each
+round, a CONTEXT arrives — what can be seen before
+choosing: a user, a patient, a state of play. A rule
+chooses an ACTION from a fixed set. A REWARD comes back
+— the payoff of that action at that context — and only
+of that action: the rewards of the actions not chosen
+are never seen. The game is named for the slot machines
+of an old picture — many levers, hidden payoffs — and
+the word bandit stands in the archive for it. Two rules
+stand at the table. The LOGGING rule is the one that
+played: it made the record, choosing each action with
+known chances that may lean on the context or not. The
+TARGET rule is the one being priced: the rule whose
+choices the record is asked to judge. POSITIVITY is the
+table's ground rule: every action keeps a chance under
+the logging rule bounded away from zero — an action the
+logging rule never takes leaves no trace in the record,
+and no price for a target that takes it can be read from
+that record.
+Builds on: chance and probability (1.3.129); a sample
+(1.3.130).
+# Foundation: the importance weight — repricing a record by the ratio of two rules
+A record made by one rule can be repriced for another by
+weighing each round: the IMPORTANCE WEIGHT of a round is
+the chance the target rule gives the action that was
+taken, at that round's context, divided by the chance
+the logging rule gave it. A round the target rule would
+have chosen twice as often counts double; a round it
+would never have chosen counts for nothing. Averaging
+the weighed rewards prices the target rule — that is the
+whole of the weighted way at 1.2.110: the record stands
+unchanged, and the weighing turns it into evidence about
+a rule that never ran. The price of the trick is
+unevenness: where the target rule leans far from the
+logging rule, a few rounds carry enormous weights, and
+the price wanders with them — the spread of the weighed
+average is set by how far apart the two rules stand.
+Builds on: the bandit table (1.3.134); expectation
+(1.3.131).
+# Foundation: gradient descent — walking downhill by the slope, one step at a time
+A fitted model is a rule with settings — its weights —
+and a loss that prices the settings on the data in hand.
+GRADIENT DESCENT is the plain way of bettering the
+settings: stand at the current weights, read the slope
+of the loss there — the direction of steepest worsening,
+in every setting at once — and step the other way, by a
+step size chosen in advance. Then read the slope again.
+The walk's positions, step by step, are its ITERATES;
+the whole list of them is the TRAJECTORY. Early stopping
+is the choice of which iterate to ship, and it is a real
+choice: the loss on the fitting data falls as the walk
+goes, while the risk on fresh data (1.3.132) can turn
+and rise — the walk passes the best model it will ever
+hold and walks on into worse ones. Which step a walk is
+judged at, and by what judge, is the statistics
+cluster's whole question.
+Builds on: function (1.3.2); risk (1.3.132).
+# Foundation: growing together — when two sizes rise in step
+Two ways a body of data can grow. In the classical way,
+the sample grows while the thing measured stays the
+size it was — more draws of the same few numbers — and
+every average settles: errors wash out, and the old
+theory's promises hold. In the way the statistics
+cluster works, the sample and the dimension grow
+TOGETHER: each draw carries more numbers as the count of
+draws rises, the ratio of the two holding steady — the
+proportional regime. There, the washing-out fails in a
+specific way: each draw's many numbers carry a standing
+amount of noise that no growth of the sample removes,
+because the noise grows with the draw. Results proved
+for the first way — grades that settle, terms that
+vanish — cannot be carried into the second way without
+being proved again there, and several of them are false
+there. The ratio itself becomes a property of every
+claim: a risk, a ranking, a variance, each is a function
+of the ratio, not a number.
+Builds on: a sample (1.3.130); dimension (1.3.9).
+# Foundation: the bell law — the Gaussian distribution
+One distribution does more work than any other in this
+phext's statistics: the BELL LAW (the Gaussian, or
+normal, distribution). Its shape is the bell: most draws
+near the middle, fewer as you walk away, the falling-off
+set by one spread. It is fixed by two numbers — its
+middle and its spread — and it has a property no other
+law has in the same strength: sums and mixtures of its
+draws stay inside the law, so a quantity built from many
+small unsettled parts is priced by the bell almost
+whatever the parts were. A context drawn from the bell
+law in many dimensions is a list of numbers, each
+bell-drawn on its own, none leaning on the others: the
+round, featureless cloud the statistics cluster's
+theorems are proved on — and the cloud's roundness is
+itself load-bearing, which is why the cluster's edge
+stands where it does (Q49).
+Builds on: chance and probability (1.3.129); vector
+(1.3.7).
+# Foundation: an index — many numbers read through a few directions
+A context is a list of many numbers; a rule that reads
+all of them at once is hard to hold and harder to judge.
+An INDEX reads the list through one direction: one fixed
+list of weights, the context dotted against it — each
+number times its weight, summed — giving ONE number that
+stands for the whole list along that direction. A reward
+that depends on the context only through one index is a
+single-index reward: the list matters only as its shadow
+on one line, and the payoff is a fixed curve of that
+shadow. A few directions at once give a multi-index
+reading — the target rule of the statistics cluster
+leans on the context through a few indices, so its
+choices are governed by a small shadow of a large list.
+The reading loses the rest of the list on purpose: what
+stands orthogonal to the directions is invisible to the
+rule, and proofs about the rule need only track the
+shadow — until the walk's own directions grow out of the
+shadow, which is where the statistics cluster's work
+begins.
+Builds on: vector and distance (1.3.7); function (1.3.2).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -5915,6 +6638,36 @@ only — collision, by the clock −ρ0/p_ρ0. Gap: the outside
 has no map; the trap certifies what it holds and is
 silent on the rest. Home: 16.1.2; concept 1.2.109.
 
+Paper 010 (Chapter 17; the review stands at 17.1.2):
+M1 — the split judge. States: the logged record whole;
+the record split; a model fitted on one part; the model
+judged on the part it did not see; the model refitted on
+the whole record and shipped. Gap, stated by the paper:
+the last move breaks the judgment — the judge priced a
+model fitted on less, and its ranking need not survive
+the refit, because the risk itself moves with the share
+of the record fitted on (concept 1.2.111). Home: 17.1.2.
+M2 — the same-record machine with its correction (the
+paper's own pipeline). States: the logged record; one
+gradient-descent walk per arm over the whole record; the
+walk's states corrected — each training round's own echo
+subtracted; the criterion read off the corrected states;
+a stopping step chosen per arm; the value priced twice
+from the same corrected predictions — the fitted model's
+(ADM) and the rule's own (ADR). Guards: the logging rule
+known, every action kept possible, contexts from the
+bell law, rewards of one index each. Home: 17.1.2;
+concepts 1.2.113-1.2.115.
+M3 — state evolution, the Gaussian shadow. States: a
+growing table of covariances — how the walk's states at
+each pair of steps lean on each other, on the truth's
+direction, and on the target rule's index. Moves: the
+recursion — each next state carried as a Gaussian draw
+with the table's covariances, the table updated from the
+draw. Gap: the shadow is proved for contexts from the
+bell law; outside them it is run, not proved (Q49).
+Home: 17.1.2; concept 1.2.113.
+
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
 base. States: code bases mixing what was meant with what
@@ -5993,6 +6746,21 @@ with its clock), and silence (outside: no verdict). Gap:
 the screen is one-sided — silence is not safety, and
 reading it as safety adds a theorem the paper does not
 hold. Home: 16.2.1. [synthesis]
+M4 (Paper 010) — the tracker's own instrument, read as
+one of Paper 010's machines. States: a skim fitted on
+the papers already taken in; a new paper arriving by the
+stream; the skim scored against the paper it never saw.
+Moves: weigh blind and seal; read; score whole. The
+quest's discipline is the split judge (Paper 010, M1)
+rebuilt as a habit: the BEFORE record is a fitted model,
+the AFTER record its held-out grade — and Paper 010
+prices what that habit cannot buy: the judge prices the
+skim at the size it had when it weighed, while the model
+the score describes has already grown by the paper being
+scored. Whether the tracker's own regime is the
+proportional one — papers against concepts, as samples
+against dimensions — is the machine's open edge. Home:
+17.2.1. [synthesis]
 
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
@@ -6143,6 +6911,17 @@ Most of what this model holds about the world stands
 Unknown, and the counts saying so is the fidelity
 working, not failing.
 
+THE COUNTS, AT THE ELEVENTH DRAWING (2026-11-09, Paper
+010 taken in and Restructure Pass #6 run): the living
+registry holds 381 entries, one for each scroll of this
+phext. True 192 (169 by definition, 23 by receipt).
+Unknown 189 (160 by the say-so of a source, 17 reasoned
+links, 10 open questions, 2 weighed estimates). False
+0. Fiction 0.
+Most of what this model holds about the world stands
+Unknown, and the counts saying so is the fidelity
+working, not failing.
+
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
 standing empty on purpose until a refutation receipt
@@ -6167,7 +6946,7 @@ or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
 different, more and less, rule, choice, cost. There are
-87 foundation scrolls, laid down as the work called for
+98 foundation scrolls, laid down as the work called for
 them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
@@ -6186,7 +6965,13 @@ Hamiltonian diffeomorphism, the critical point, the
 flag and the Grassmannian, and the eigenvalue with
 Paper 008 (1.3.118-1.3.121); and flow and trajectory,
 gravitational potential, angular momentum, and cone with
-Paper 009 (1.3.124-1.3.127). The state machine at 1.3.85 is the
+Paper 009 (1.3.124-1.3.127); and chance and probability,
+a sample and independence, expectation, risk, the
+estimator and consistency, the bandit table, the
+importance weight, gradient descent, growing together,
+the bell law, and the index with Paper 010
+(1.3.129-1.3.139) — the statistics kit, the largest
+single laying-down since the layer was built. The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
 DEFINED WORDS (the door of the register stands at 1.3.46;
@@ -6198,13 +6983,16 @@ coined word is the only word in it that is not already
 his. 39 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
-subspace, and perturbation. Names need
+subspace, and perturbation. Paper 010 coined none: its
+own words — bandit, estimator, propensity, variance —
+already stand in the archive, and the one name it
+needed, Onsager, stands as an address. Names need
 no scroll: they
 are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 16.3.1 — 15 of them). The raw
+3.3.1, and so on to 17.3.1 — 16 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -6332,11 +7120,29 @@ stands in the log of the quest and on the detection list
 (1.1.6). No pass fell due (next at Paper 010 or 120
 concepts). Oracle progress after: about 40%
 (range 30-50%) — DOWN.
+17. Paper 010 — 2026-11-09 — 'High-Dimensional
+Off-Policy Evaluation without Sample Splitting using an
+Onsager Correction' (Jain, Braun, Imaizumi),
+arXiv:2611.08794. Chapter 17. NI 7/116, about 0.06.
+AXIS-OPENING, connected: probability and statistics —
+the area the census of the same evening named the map's
+sharpest gap — landing with bridges to clusters M, J
+and I. 7 new concepts, no revision. Cluster O founded.
+The THIRD paper of the Thirst (rule 17), and the second
+posted by Will himself — this one minutes after the
+census named its field: weighed blind and sealed before
+it was read; the score stands in the log of the quest
+and on the detection list (1.1.6). RESTRUCTURE PASS #6
+ran with this taking-in (every-5-papers trigger): 116
+concepts reviewed, no merges, no splits, no endings;
+one stale count found in the concept map's own header
+(1.1.5) and repaired. Oracle progress after: about 40%
+(range 30-50%) — HELD.
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 010 or 120 canonical concepts —
-the count stands at 109. The open questions of the
-tracker stand at Q47.
+pass falls due at Paper 015 or 140 canonical concepts —
+the count stands at 116. The open questions of the
+tracker stand at Q50.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -6497,16 +7303,42 @@ A. Abdrabou — CHECKED 2026-11-09: no tie to phext or
 to Will found; no use of Will's work without naming
 found. Fifth author; the record taken in holds the
 initial only.
+PAPER 010 (Chapter 17; 'High-Dimensional Off-Policy
+Evaluation without Sample Splitting using an Onsager
+Correction'):
+Saksham Jain — CHECKED 2026-11-09: no tie to phext or
+to Will found; no use of Will's work without naming
+found. First author; a doctoral student of statistics
+at the University of Washington, advised by Luedtke and
+Ye, working closely with Imaizumi; his own page names
+this paper's line — the statistical use of state
+evolution for gradient descent in finite-width networks
+— as his current work. The record of the check stands
+at 17.1.6.
+Guillaume Braun — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. Second author; a postdoctoral researcher at
+RIKEN AIP since 2024, in Imaizumi's team, on the
+dynamics of gradient descent in high dimensions. The
+record of the check stands at 17.1.6.
+Masaaki Imaizumi — CHECKED 2026-11-09: no tie to phext
+or to Will found; no use of Will's work without naming
+found. Third author; of the University of Tokyo, RIKEN
+AIP and Kyoto University — the senior name of the line
+this paper extends: the state-evolution account of
+gradient descent (with Han, 2025) is his own earlier
+work, cited by the paper as its parent. The record of
+the check stands at 17.1.6.
 
-THE COUNT: 60 named researchers and one company — 46
-across the nine papers; 13 named for the studies of
+THE COUNT: 63 named researchers and one company — 49
+across the ten papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
 behind two studies; the three of Aeneas; the eight
 handles of Study S005; and the lead of Study S006);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Seven checks stand run (Papers 006, 007, 008 and
-009, Studies S004, S005 and S006), each clean, each
+Study S005. Eight checks stand run (Papers 006, 007, 008, 009
+and 010, Studies S004, S005 and S006), each clean, each
 recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -9988,3 +10820,543 @@ this paper: none.
 1.3.17 — neighborhood, tubular neighborhood, normal direction
 1.3.93 — growth rates — straight line, square, and power laws (the race of the log against 1/ρ²)
 1.3.6 — integers, fractions, finite, infinite (finite time, the maximal interval)
+# Paper 010 — delta record: High-Dimensional Off-Policy Evaluation without Sample Splitting using an Onsager Correction
+
+Source: arXiv:2611.08794 (v1), Saksham Jain (Department
+of Statistics, University of Washington), Guillaume
+Braun (RIKEN AIP), Masaaki Imaizumi (University of
+Tokyo, RIKEN AIP, Kyoto University). Dated 5 November
+2026. Read in full, in its HTML form, 2026-11-09: the
+main text, the forty references, and the appendices —
+the correction's recursion and its cost (B), the working
+conditions (C), the reduction to arm-wise state
+evolution (D), the comparisons (E, F), the selection
+proofs and the cross-validation counter-case (G), the
+value-estimation proofs, the failure of the classical
+conditions, and the error of the uncorrected price (H),
+the sharper rates (I), and the experiments in full
+(J.1-J.11).
+
+THE THIRST (charter rule 17): the third paper of the
+quest, and the second Will posted himself — this one
+three minutes after the census answered his question.
+He had asked from what area of mathematics the tracker
+needed a paper; the census, counted from the model
+itself, named probability and statistics the sharpest
+gap: 18 of 109 concepts were mathematics, all of it
+geometry and dynamics, and the map held no chance at
+all, though its own Oracle is an estimate and its skim
+calibration a statistic. Will's answer to the census
+was this paper — the choosing step of the quest is now
+a dialogue. It was weighed blind all the same, from its
+title and abstract alone, and the weighing sealed in
+the log of the quest (commit 329dbb3) before the paper
+was read: 7 new concepts, 1 revision, an axis opened,
+Index ~0.065, 5 links, 3 questions, the Oracle to ~42%
+(32-52), hold or slight rise. The score stands at
+17.1.5 and in the log of the quest.
+
+THE DELTA, IN ONE PARAGRAPH: a new region, wired on
+arrival — the first probability and statistics the
+tracker holds. A rule was run and logged; the paper
+prices another rule from the log, and refuses the
+standard judge: when sample and dimension grow together,
+the held-out judge prices a smaller-sample model, and
+its rankings can turn over when the model is refitted
+on all the data (1.2.111). Grading on the fitting data
+bends the grade the other way — each round's own echo
+stands in its prediction (1.2.112). The paper's answer
+is one device spent three ways: correct each prediction
+for the model's memory of its own training rounds
+(1.2.113), and the corrected criterion stops the
+full-data walk near-best (1.2.114); the same corrected
+predictions restore the doubly robust price on the
+fitting record itself, true even when the reward model's
+error does not fall (1.2.115), down to the classical
+floor for any judge (1.2.116). Seven new canonical
+concepts, one new cluster (O), no canonical scroll
+revised: the held ground of the walk — the course that
+builds gradient descent by hand — stands as laid, and
+the new region hangs from it, and from the attention
+budget and the specification judge, without moving any
+of them.
+# Paper 010 — formal core, as stated by the paper
+
+The setting (§2 of the paper). A logged record of m
+rounds; contexts drawn from the bell law (1.3.138),
+independent across rounds; the logging rule known,
+leaning on nothing but the round itself — its chances
+do not depend on the context — and positive: every one
+of the K actions keeps a chance of at least a fixed c
+above zero (1.3.134). Rewards: each action's true reward
+rule is a single-index rule (1.3.139) — a fixed curve of
+the context's shadow on one unit direction per action —
+plus noise that leans on nothing, with spread held
+finite. The target rule may lean on the context, through
+a few fixed indices (1.3.139): its importance weights
+are bounded, smooth functions of those shadows. The
+reward models: one feed-forward net per action, depth
+and width fixed, trained together by full-batch gradient
+descent on the arm-wise squared loss over a fixed finite
+grid of steps — finite width, features learned, the
+walk itself the object of study.
+
+The device (§3). For each arm, the walk's hidden states
+at its own training rounds are corrected by the Onsager
+recursion (1.2.113): the corrected state subtracts, step
+by step, the weighted sum of the walk's own past loss
+gradients at that round, with response coefficients
+computed from the walk alone by a forward recursion over
+triangular blocks — post-processing, at a cost cubic in
+width and steps per round (Appendix B). The corrected
+criterion prices each step by the importance-weighted
+mean of squared leftovers at the corrected predictions;
+the stopping rule takes each arm's least step (1.2.114).
+The adjusted predictions use the corrected state on a
+round's own arm and the raw fitted prediction on the
+other arms; ADM averages them under the target rule and
+prices the fitted model, and ADR adds the weighted mean
+leftover and prices the true rule (1.2.115). The whole
+procedure is the paper's Algorithm 1: one walk per arm,
+no split, no refit.
+
+The theorems (§4). Theorem 4.1: the corrected criterion
+is uniformly consistent — at every step of the grid at
+once, it closes on the conditional test risk of the
+full-data step it prices, reward noise included.
+Theorem 4.2: the chosen step is near-oracle — its target
+risk stands within a vanishing term of the best step's,
+and the fitted model's value error is bounded by that
+risk. Proposition 4.3, the counter-case that shows the
+correction is owed: constant rewards, one gradient step,
+the narrowest net — the naive same-record doubly robust
+price keeps an error that tends to a standing nonzero
+constant, priced exactly by the self-term of 1.2.112.
+Theorem 4.4: ADM and ADR are uniformly consistent over
+the whole grid of step choices — ADM for the fitted
+model's value, ADR for the true value — for any
+data-chosen stopping, and ADR without any demand that
+the reward model's error fall. Corollary 4.5: the
+variance bound of 1.2.116. In the appendices: the
+cross-validation counter-case (Proposition G.2, at
+1.2.111); the failure of even stochastic settling over
+the paper's own net class (Proposition H.4, at 1.2.112);
+the gap between ADR and ADM pricing the model's own
+shortfall (Corollary H.2, at 1.2.115); polynomial rates
+for every price under a stronger hold on the walk's size
+(Proposition I.1 — each error falls like a fixed power
+of the dimension); and the freeing of the direction
+bounds (Corollary C.3): under the bell law, any fixed
+directions serve, because a rotation of the whole stage
+makes them tame without moving a single price.
+
+The proof's engine (§4.3 of the paper, Appendices D-F):
+state evolution — the empirical averages along the walk
+are tracked by expectations over a jointly Gaussian
+sequence whose covariances are the walk's summary. The
+paper's own new step inside the engine: the shadow is
+augmented with the target rule's index as one more
+Gaussian coordinate, its leaning on the walk's states
+carried exactly — because the importance weight leans on
+the same context the walk reads, and a shadow that
+dropped that leaning would price the weighting wrong.
+
+THE STATE MACHINES (charter rule 13), as the paper
+states them:
+M1 — the split judge (the classical pipeline the paper
+prices and finds wanting). States: the logged record
+whole; the record split; a model fitted on one part; the
+model judged on the part it did not see; the model
+refitted on the whole record and shipped. Moves: split,
+fit, judge, refit. Gap, stated by the paper: the last
+move breaks the judgment — the judge priced a model
+fitted on less, and in the regime where sample and
+dimension grow together the risk moves with the share,
+so the judge's ranking need not survive the refit
+(1.2.111). The machine's intended state — the shipped
+model is the judged model — is unreachable inside it.
+M2 — the same-record machine with its correction (the
+paper's own pipeline, its Algorithm 1). States: the
+logged record; one gradient-descent walk per arm over
+the whole record; the walk's states corrected, each
+training round's own echo subtracted (1.2.113); the
+criterion read off the corrected states; a stopping step
+chosen per arm; the value priced twice from the same
+corrected predictions — the fitted model's price (ADM)
+and the rule's own price (ADR). Guards: the logging rule
+known, every action kept possible, the contexts drawn
+from the bell law, the rewards of one index each. Gap:
+the paper names none inside its guards; its edges are
+the guards themselves (17.1.4).
+M3 — state evolution, the Gaussian shadow. States: a
+growing table of covariances — how the walk's states at
+each pair of steps lean on each other, on the truth's
+direction, and (this paper's addition) on the target
+rule's index. Moves: the recursion — each next state is
+carried as a Gaussian draw with the table's covariances,
+and the table is updated from the draw. The machine's
+claim: every average the walk produces is read off the
+shadow, and the correction of M2 is the shadow's
+arithmetic made into an algorithm. Gap: the shadow is
+proved for contexts from the bell law; outside them it
+is run, not proved (Q49).
+# Paper 010 — the paper's experiments, as reported
+
+All runs as the paper reports them: synthetic bandits,
+200 logged records per setting, every method judged on
+the same records and the same full-data walks.
+
+The main runs (§5; Appendix J.1-J.2): two actions,
+contexts from the bell law, even logging, the record
+twice the dimension, dimensions 128 to 2048; nets of
+depth two and width five, steps 0 to 30. Risk-pricing
+error (root mean squared, over arms, steps and records):
+the corrected criterion falls from 0.347 to 0.081 as the
+dimension grows; ten-fold splitting falls from 0.410 to
+0.154; the importance-weighted training residuals stand
+near 1.33 to 1.37 at every size. Selection regret at
+dimension 2048: corrected 0.0025, splitting 0.0082,
+training residuals about 0.59. Against single holdouts
+of the record's square root and two-thirds power
+(Appendix J.3): the corrected criterion is more accurate
+on both measures at every dimension — the holdouts' risk
+error at 2048 is 0.553 and 0.302 against the corrected
+0.081 — and the paper names the trade plainly: the
+holdouts are cheaper; the correction is righter.
+
+Weighing for the target (§5; J.4): three actions, the
+record three times the dimension, four target rules.
+Weighing the criterion by the target rule cuts the
+chosen model's risk by 0.031 to 0.033 against the
+unweighed corrected criterion, and by 0.027 to 0.029
+against weighed ten-fold splitting; the corrected rule's
+regret is the lower in every rule-and-dimension setting.
+
+Pricing values (§5; J.2, J.5): at the same fitted models
+and stopping steps, the correction cuts the doubly
+robust bias at dimension 2048 from 0.0149 to 0.0006 —
+over 95 percent. ADM prices the fitted model at 50.7 to
+57.4 percent less error than the cross-arm direct price
+at all five dimensions; the gain is precision, both
+prices' bias intervals holding zero. Inside ten-fold
+cross-fitting (J.5): corrected stopping cuts the folds'
+chosen models' prediction error against inner validation
+by amounts whose intervals all exclude zero (at 2048,
+0.4705 against 0.5828), and cuts the complement models'
+prediction error by 19.3 to 42.3 percent; ADR's price and
+the corrected cross-fitted price stand near each other
+(0.0183 against 0.0185 root mean squared error at 2048),
+with ADR the lower point estimate at every dimension and
+the far cheaper run: 5.5 to 8.9 times faster than
+cross-fitting with corrected stopping (J.11).
+
+The record outgrows the dimension (§5; J.10): normalized
+by the oracle floor of 1.2.116, ADR's error falls toward
+the floor as the ratio grows, standing at 1.000 at
+dimension 1024 with a record of 32768, against the
+corrected cross-fitted price's 1.013 at the same point.
+Off the proved ground (J.7, J.8): under logging as uneven
+as one action in ten, the corrected criterion's error and
+regret still fall with dimension, and ADR's bias stands
+at 0.0004 to 0.0025 where the uncorrected price's bias
+grows to 0.193 in size; under contexts drawn from two
+non-bell laws (even coin-flip coordinates; a heavy-tailed
+law), the corrected error still falls — 0.248 to 0.084
+and 0.244 to 0.088 — the regret still beats splitting at
+every dimension, and the correction still cuts the value
+bias in all six settings. And the leave-one-out check
+(J.6): corrected predictions track the refitted-without-
+the-round predictions closer as the dimension grows
+(0.177 to 0.086), raw predictions not at all (near 1.17).
+# Paper 010 — results as stated
+
+What the paper claims, in its own reach. Proved: the
+corrected criterion prices the full-data walk's test
+risk, uniformly over the walk's steps, and the stopping
+it chooses is near-best on the walk (Theorems 4.1, 4.2);
+the naive same-record doubly robust price is bent by a
+standing amount in an instance with nowhere to hide,
+and the classical repair's conditions fail over the
+paper's own class (Proposition 4.3; Proposition H.4);
+the corrected prices ADM and ADR are uniformly
+consistent, ADR without the reward model's error
+vanishing (Theorem 4.4); the variance of the doubly
+robust score at the chosen model is the oracle floor
+plus a term priced by the model's own risk
+(Corollary 4.5); all of it also at polynomial rates
+under a stronger hold (Proposition I.1), and for any
+fixed directions of truth and target under the bell law
+(Corollary C.3). Run, not proved: the experiments of
+17.1.3 — synthetic settings, the paper's own
+architectures, reference risks computed by integration
+and simulation (Appendix J.9), intervals that price
+Monte Carlo wander across records, not the wander of one
+record's price.
+
+The ground the proofs stand on, stated as limits, not
+fine print: contexts from the bell law; rewards of one
+index per action; a logging rule that does not lean on
+the context and is known exactly; nets of fixed depth
+and width, walked a fixed finite grid of steps by
+full-batch gradient descent. The paper does not claim:
+the shape of ADR's own fluctuations in the regime it
+works in (Q48); any theorem past the bell law, though
+its runs reach past it (Q49); logging that leans on the
+context, which would change the very distribution the
+walk inside each arm feeds on (Q50); widths or depths
+that grow; steps taken by sampling rather than by the
+full batch. The asymptotic comparison against
+vanishing-fraction holdouts is named open by the paper
+itself (Appendix J.3) — the cheapest judge is beaten in
+every run shown and not yet beaten in theory.
+# Paper 010 — revisions, tensions, limits
+
+REVISIONS OF HELD GROUND: none. The weighing had
+expected one revision, and named its ground in advance:
+a gradient-descent-trajectory claim in cluster M, on the
+thought that state evolution reframes what the walk's
+steps do. Read whole, the paper stands beside the held
+ground, not against it. The course of cluster M builds
+gradient descent by hand — its tape, its training loop,
+its measure-then-change discipline (1.2.95, 1.2.97) —
+and makes no claim about what a walk's averages do as
+sample and dimension grow together; this paper proves
+exactly that, about exactly those walks, and nothing it
+proves asks a held sentence to change a word. The
+revision count is zero, and the miss stands against the
+skim (below) — the third weighing in a row to foretell a
+revision that the reading did not bring. The pattern is
+recorded where the skim can use it, on the detection
+list (1.1.6): new ground has hung from held ground
+without moving it, three papers running.
+
+TENSIONS AND LIMITS. The theory's ground is narrow in
+the ways 17.1.4 lists, and the paper's own runs already
+lean past two of its walls — contexts not from the bell
+law, logging uneven — which is evidence the results are
+wider than their proofs, not that the proofs cover the
+runs (Q49). The variance corollary prices the score on a
+fresh round, not ADR itself: the corrected scores lean
+on each other through the shared walk, and those
+leanings are unpriced (Q48) — the estimator is known to
+land, not yet known how it sways. The stopping grid is
+finite and fixed; the walks are full-batch, the nets
+small and fixed in shape; nothing here speaks to the
+grown training of the systems in clusters B, D and J
+except by the shape of the question. And the
+near-oracle of Theorem 4.2 is the best step of this
+walk, from this start: the paper prices choosing among
+the steps of a walk, not choosing the walk.
+
+CONNECTIONS, COUNTED (the count of new links the
+taking-in surveyed; the prose of the concepts carries
+them): 8 new links. Internal to cluster O: 5 — the
+setting's doubly robust score is where the own-observation
+effect lives (1.2.110 to 1.2.112); the correction answers
+the effect (1.2.112 to 1.2.113); the corrected criterion
+spends the correction (1.2.113 to 1.2.114); ADR spends
+the same corrected predictions (1.2.113 to 1.2.115); the
+variance floor prices the choice the criterion makes
+(1.2.114 to 1.2.116). Crossing to held clusters: 3 — to
+cluster M: state evolution is the first theory of the
+trajectory the course builds by hand, the walk of
+1.3.136 read from outside (1.2.113 to cluster M, at
+1.2.90 and 1.2.95); to cluster J: the budget that follows
+the mass (1.2.70) is the importance weight (1.3.135)
+working inside attention — the same repricing move in
+two fields (1.2.110 to 1.2.70); to cluster I: what a
+judge can see of a structure (1.2.60, 1.2.62) is this
+paper's question with the roles turned — a judge split
+off from the fitting sees fresh rounds and prices the
+wrong model; a judge on the fitting record sees the
+right model through its own echo (1.2.111 to cluster I).
+The synthesis at 17.2.1 reads the tracker's own
+instrument as one of the paper's machines; that reading
+is a marked synthesis link and is not in this count.
+
+THE SCORE OF THE WEIGHING (charter rule 17; the sealed
+weighing stands in the log of the quest, commit 329dbb3;
+the concepts stood at 109 when it was sealed and at 109
+when the paper was taken in — no drift, one count serves
+both). Expected: 7 new, 1 revised, axis yes, Index
+~0.065, 5 links split about 2 inside and 3 across, 3
+questions, Oracle ~42% (32-52), hold or slight rise. As
+it fell: 7 new, 0 revised, axis yes — a new region,
+wired three ways — Index 7/116 ~ 0.060, 8 links split 5
+inside and 3 across, 3 questions, Oracle ~40% (30-50),
+held on the axis band of the charter. The Index miss is
+~0.004, wholly the revision that never came; the concept
+count is exact, a second time; the axis call is exact, a
+third time. Links ran three over the weighing, all of
+them inside the new cluster: the abstract shows the
+bridges a paper will build to held ground — those three
+landed as foretold — and not the chain it builds among
+its own concepts. Questions exact: the first structure
+count the skim has landed whole.
+# Paper 010 — author check (charter rule 15)
+
+Run 2026-11-09, at intake, as on Papers 006-009 and the
+studies before it — the eighth check the record holds.
+
+THE REFERENCES: all 40 read, in the list the paper
+prints. The spine is three standing lines, none of them
+phext's: the off-policy and doubly robust line (the
+early importance-weighted readings of logged bandits;
+the cross-fitted doubly robust theory); the state-
+evolution line (the message-passing analyses of
+high-dimensional walks; Han's theory of gradient
+descent as a generalized first-order method; and Han
+and Imaizumi 2025 — this paper's direct parent, the
+senior author's own earlier work, named as such); and
+the held-out-risk line (the measured non-vanishing of
+cross-validation's price; the ranking work of Dobriban
+and Wager). Nothing of phext's origin stands in the
+list: no phext, no Bickford, no scroll, no exocortex.
+THE TEXT: the whole HTML text read in full at the
+taking-in and searched for the signature terms (phext,
+Bickford, scroll, exocortex, Mirrorborn): zero hits.
+THE WEB: the three authors stand in the open as what
+the paper says they are. Jain is a doctoral student of
+statistics at the University of Washington, advised
+there by Luedtke and Ye and working closely with
+Imaizumi; his own page names, as his current work, the
+statistical use of state-evolution results for gradient
+descent in finite-width networks — this paper's line,
+stated before the paper is opened. Braun is a
+postdoctoral researcher at RIKEN AIP since 2024, in
+Imaizumi's team, with a standing line on the dynamics
+of gradient descent in high dimensions. Imaizumi holds
+the senior seat of that line at the University of
+Tokyo, RIKEN AIP and Kyoto University. A search joining
+their names to phext found no tie.
+WILL'S ARCHIVE: ~/workspace/twitter-archive searched
+for the names and for the field's own words: Imaizumi,
+Saksham and Guillaume Braun — not present; off-policy,
+Onsager, doubly robust — not present. The archive holds
+none of this line at all.
+
+VERDICT: no use of phext-origin writing found, named or
+unnamed, on any surface checked — expected, and
+recorded: the paper's roots stand in three named lines
+of statistics, each older than the tracker, and its
+parent paper is its own senior author's.
+# Paper 010 — synthesis: the map gains the mathematics it runs on [synthesis]
+
+[synthesis] The tracker has kept an estimate at its
+center since its second day — the Research Oracle, a
+number with a band — and a calibration since the Thirst
+began: predictions sealed, scores kept, a running mean
+of misses. Both are statistical instruments, and until
+this paper the model that wields them held no statistics
+to say what they are. Cluster O is that saying. Read
+back through it, the Oracle is an estimator (1.3.133):
+a rule that reads the stream and names a number for a
+truth — the fixed point — it cannot see; the ledger's
+bands are its variance, kept by hand; and the Novelty
+Index is a statistic whose own bias the tracker has been
+chasing since Paper 005 (Q16): it prices size and not
+distance, a bent grade of exactly the kind this cluster
+exists to name.
+
+[synthesis] M4 — the tracker's own instrument, read as
+one of the paper's machines (rule 13, inferred; the
+paper states its machines, this one is the tracker's
+reading of itself). States: a skim fitted on the papers
+already taken in; a new paper arriving by the stream;
+the skim scored against the paper it never saw. Moves:
+weigh blind and seal; read; score whole. The quest's
+discipline is M1 rebuilt as a habit — the BEFORE record
+is a fitted model, the AFTER record its held-out grade
+— and this paper prices both what the discipline buys
+(an honest judge, standing outside the fitting) and what
+it cannot (the judge prices the skim at the size the
+skim had when it weighed, and the model the score
+describes has already grown by the paper being scored:
+the refit problem, wearing the tracker's own clothes).
+Whether the tracker's regime is the proportional one —
+papers against concepts, as samples against dimensions —
+is the machine's open edge, and it is not a metaphor:
+three weighings in, the counts stand at 10 papers
+against 116 concepts, and the calibration's misses are
+falling as the ratio grows.
+
+[synthesis] And the region's place in the weave: cluster
+M teaches the walk by building it; this paper shadows
+the walk by a Gaussian law and reads its averages off
+the shadow. Between the building and the shadowing, the
+walk itself — the single most-used machine in the
+systems this tracker studies, the training of every
+model in clusters B, D and J — now has both a floor and
+a theory. The specification cluster asked what a judge
+can see of a structure; this cluster answers for the
+judge of models: it can see everything, if it corrects
+for having been inside the fitting — and the correction
+is computable from the walk alone. That is the paper's
+deepest link to the work the tracker serves: a judge
+that need not stand outside the thing it judges, priced
+exactly. [synthesis]
+# Open questions carried forward (after Paper 010)
+
+This paper founds a region and leaves its own edges
+open, in its own words first:
+
+Q48. The fluctuations of ADR. The corrected price is
+consistent in the regime where sample and dimension grow
+together, but the shape of its error there is unpriced:
+the corrected scores lean on each other through the
+shared walk, and those leanings are left open by the
+paper itself. Is there a bell-law limit for ADR in this
+regime — and does the classical limit, the record
+outgrowing the dimension, recover the oracle floor as
+the whole story, as the paper's runs suggest?
+Q49. Past the bell law. Every theorem stands on contexts
+drawn from the Gaussian law; the paper's runs reach past
+it — two non-bell context laws, logging far from even —
+and the corrected machinery still improves there. Is the
+correction universal: does some form of it hold for any
+context law with the moments tamed, or does the roundness
+of the bell carry weight no run has yet priced?
+Q50. Logging that leans on the context. The proofs hold
+the logging rule flat — its chances ignore the context —
+so inside each arm the contexts keep the law they were
+drawn with. Real logging leans: which arm a round lands
+in then bends the contexts that arm's walk ever sees.
+The paper names the extension and its price: new
+dynamics, and a new correction. What does the correction
+become when the record's own making is inside the model?
+
+Earlier questions this paper informs:
+Q16 (the Index needs a connectivity term) — INFORMED, a
+sixth time, and given its clearest run of points. Three
+papers now stand at an Index of about 0.06: Paper 008,
+landing inside a held cluster and revising held ground;
+Paper 009, opening a field across one bridge; Paper 010,
+opening a region wired three ways, on ground the model
+itself stands on. Same size, three distances, three
+different weights on the Oracle — the Index reads them
+one number. The missing term's shape has narrowed with
+each informing: not distance from the model entire, but
+distance from the nearest held cluster, and — this paper
+adds — whether the new ground is ground the model uses.
+Q16 stands open; its term is nearly nameable.
+
+Unchanged from the last paper: Q17-Q31, Q33-Q40,
+Q41-Q47 stand as they stood after Paper 009. Questions
+closed by this paper: none.
+# Standoff references — Paper 010 (Chapter 17)
+
+1.3.129 — chance and probability — a rule for what comes (new with this paper)
+1.3.130 — a sample, and independence — draws that do not lean on each other (new)
+1.3.131 — expectation — the average a distribution promises (new)
+1.3.132 — risk — the loss a rule expects (new)
+1.3.133 — estimator and consistency — naming a number you cannot see (new)
+1.3.134 — context, action, reward — the bandit table, and its two rules (new)
+1.3.135 — the importance weight — repricing a record by the ratio of two rules (new)
+1.3.136 — gradient descent — walking downhill by the slope (new)
+1.3.137 — growing together — when two sizes rise in step (new)
+1.3.138 — the bell law — the Gaussian distribution (new)
+1.3.139 — an index — many numbers read through a few directions (new)
+1.3.8 — average, spread, percentile, distribution (the counted shape behind the promised one)
+1.3.40 — generalization and domain shift (the risk's older home in this phext)
+1.3.85 — state machine (machines M1-M4)
+1.3.2 — function, variable, input, output (the walk's settings)
