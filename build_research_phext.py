@@ -749,12 +749,12 @@ off the plain design.
 
 Added by Paper 013 (2026-11-11, arXiv:2611.14463).
 The sixth paper of the Thirst, and the third in
-cluster O in three days: the cluster's triptych is
-complete. Paper 010 priced a judgment's bias, Paper
-012 an estimator's error at the case in hand; this
-paper prices the judging's own spread. Every
+cluster O in three days: the cluster stands
+priced three ways, and the piece is complete. Paper 010 priced the bias of a judgment, Paper
+012 the error of an estimator at the case in hand; this
+paper prices the own spread of the judging. Every
 observation in a cross-validation stands in two
-roles — it is scored, and it trains the scorers —
+roles — it is scored, and it trains the fits that score —
 and the paper gives each role a weight and an
 influence, and reads the variance of the grade off
 them exactly: an identity, not a bound, at every
@@ -762,7 +762,7 @@ sample size. What the identity buys the model is a
 separation the field had not made cleanly: at one
 training size every design pays the same sampling
 variance, and designs differ only in the noise of
-their dealing — which balanced dealing, K-fold's,
+their dealing — which balanced dealing — the dealing of K-fold —
 does not add at first order, while Monte Carlo and
 the bootstrap pay for their uneven weights at the
 order of the variance itself. The count of folds,
@@ -774,12 +774,12 @@ conditions. For pair scores the law turns once:
 ordinary folds judge only the pairs that share a
 fold, and the missing coverage is a cost that grows
 with the folds, repaired by a paired design that
-judges every pair once. And the grade settles to the
-bell law carrying the identity's full variance —
-against which the field's standing ways of reading
+judges every pair once. And the grade ends at the
+bell law carrying the full variance of the identity —
+against which the standing ways of the field of reading
 that variance are audited, and most are found to
 read only the validation term and miss what
-refitting adds. The foretold revision did not land:
+fitting again adds. The foretold revision did not land:
 the paper stands beside 1.2.110 under a link, not a
 rider, and the Oracle rose on the full step of the
 band, from about 60 to about 70 percent. What the
@@ -1345,7 +1345,7 @@ detection list (1.1.6).
 Paper 013 (O'Connell & Speiser, cross-validation
 variance): Novelty Index (8 + 0)/138 = 0.0580. No new
 axis: the paper extends cluster O in its own field —
-the pricing of a judging's spread — and every
+the pricing of the spread of a judging — and every
 load-bearing notion it stands on either held a slot
 or took one beside a held slot; extension of a
 cluster is not an axis, as Paper 011's founding of a
@@ -1356,14 +1356,14 @@ full step: twelve links where eight were foretold,
 the inside of the cluster wired ten deep on its
 third paper in three days; cluster O now prices a
 judgment three ways — its bias, its error at the
-case, and its spread — and the spread's reading is
+case, and its spread — and the reading of the spread is
 an identity checked against measurement at ratios
 within a few percent across fifty-one cells. What
 holds the estimate at 70 and not higher: no held
 scroll was revised — the paper stands beside its
 neighbors, it does not yet correct them; the
-practical reading of the identity's parts stands
-unbuilt (Q57); and the cluster, for all its depth in
+practical reading of the parts of the identity stands
+not yet built (Q57); and the cluster, for all its depth in
 judging, remains three papers in one corner of a
 wide field. SIXTH WEIGHING (charter rule 17): weighed
 blind and sealed in the log of the quest on
@@ -1914,7 +1914,7 @@ taking-in (the next falls at Paper 015 or 140
 concepts; the count stands at 130).
 
 Addendum (Paper 013). Cluster O is extended again:
-the pricing of a judging's spread, beside the
+the pricing of the spread of a judging, beside the
 pricing of rules from records and of estimators at
 the signal — eight concepts (1.2.131-1.2.138), no
 held concept revised. Standoff map for the
@@ -1925,16 +1925,14 @@ joint effects split by the sets that carry them
 (1.3.161) are level zero, new with this paper; a
 sample and independence (1.3.130), the estimator
 (1.3.133), expectation (1.3.131), average and spread
-(1.3.8), the bell law (1.3.138), and the classifier's
-report card (1.3.38) carry the ground of Papers 010
+(1.3.8), the bell law (1.3.138), and the report card of the classifier
+(1.3.38) carry the ground of Papers 010
 and 012 under the new. No word was coined for the
-extension: the paper's terms are the field's plain
-words, and they stand in the foundations as they
-stand. The extension stands inside the cluster's own
-bridges, and adds one of its own: the dealing of
+extension: the paper's terms are the plain words of the field, and they stand in the foundations as they
+stand. The extension stands inside the own bridges of the cluster, and adds one of its own: the dealing of
 shares by the mass they carry reaches cluster J
-(1.2.70) from 1.2.131, and the audit of a grade's
-reading reaches cluster A (1.2.14) from 1.2.138. No
+(1.2.70) from 1.2.131, and the audit of the reading of a grade
+reaches cluster A (1.2.14) from 1.2.138. No
 restructuring pass fell due at this taking-in (the
 next falls at Paper 015 or 140 concepts; the count
 stands at 138)."""),
@@ -2171,20 +2169,19 @@ landed (Papers 011 and 012, both in held territory
 the paper re-measured; Paper 013 named a neighbor
 it only stands beside) — and the count miss is no
 longer one folded shape but two: the penalty and
-its optimality law, weighed as one design remark,
-and the pairwise storey, weighed as a case of the
+its law of being best, weighed as one design remark,
+and the part for pairs, weighed as a case of the
 identity, each a concept of its own. The links
 miss is the standing one, unchanged: 6 inside
 foretold, 10 fell, the crossing count exact a
 second paper running (2 of 2). And the Oracle
-reading stands corrected in the skim's favor: the
+reading stands corrected in favor of the skim: the
 band applied as written, with no caution discount,
 landed its point and its range exactly — the
 Paper 012 lesson, kept. Kept on the watch: whether
 the count miss of two folded shapes is the new
 standing size, and whether the revision foretold
-for a neighbor paper is now the skim's named
-failure — it has priced adjacency as correction
+for a neighbor paper is now the named failure of the skim — it has priced adjacency as correction
 twice (Papers 008's address, 013's event) and been
 wrong both times in opposite directions."""),
     # ---- Section 2: canonical concepts ----
@@ -5204,9 +5201,8 @@ of all the validation evaluations the procedure makes
 — the number of splits that hold it out, over the
 total number of held-out scores. The training weight
 is its share of all the training use: over the splits
-that train on it, the split's own share of the
-estimate times its share of that split's training
-set. Each set of weights sums to one over the data,
+that train on it, the own share of the split in the
+estimate times its share of the training set of that split. Each set of weights sums to one over the data,
 so each is a dealing of the whole estimate, or the
 whole training, among the observations.
 
@@ -5220,7 +5216,7 @@ validations is a draw, so the weights lean on the draw
 validated more often trains less often, in exact
 proportion. Under the bootstrap the two weights are
 separate draws, neither fixing the other. A design
-that deals uneven weights pays for the unevenness in
+that deals uneven weights pays for the uneven dealing in
 variance (1.2.135); a balanced design pays nothing.
 
 Two held ideas stand near. The estimate itself is a
@@ -5252,7 +5248,7 @@ observations stands at z, scaled by the training size
 so the number stays of size one as the data grow. Its
 spread is sigma_T^2. The two influences of the same
 observation can lean together or against each other;
-their covariance is the third constant, gamma_0, and
+their co-movement is the third constant, gamma_0, and
 it can stand negative.
 
 Added, the two influences make the COMBINED influence
@@ -5264,8 +5260,7 @@ the population — not of the design. The design enters
 only through the weights of 1.2.131, and the variance
 identity of 1.2.133 is the meeting of the two.
 
-One special case governs much of the field's older
-practice. When a learner is judged by the very loss
+One special case governs much of the older practice of the field. When a learner is judged by the very loss
 it was fit to make small, and smoothly, the training
 influence dies at the limit: the fitted model stands
 at a smallest point of that loss, where a step in any
@@ -5278,7 +5273,7 @@ by likelihood is reported by the Brier score.
 
 The training influence is kin to a held concept of
 this cluster: the own-observation effect (1.2.113),
-where a walk's reading of a case is bent by the case
+where the reading of a case by a walk is bent by the case
 having trained the walk. Both price the same fact —
 a case inside the fit moves the reading — one for a
 walk in high dimensions, one for any fit at all. As
@@ -5292,8 +5287,8 @@ variance of the cross-validated estimate is a finite
 series whose terms are known in shape. The first
 term is a quadratic form in the role weights of
 1.2.131, with the three constants of 1.2.132: sigma_V^2
-times the sum of the squared validation weights, plus
-sigma_T^2 times the sum of the squared training
+times the sum of the squares of the validation weights, plus
+sigma_T^2 times the sum of the squares of the training
 weights, plus twice gamma_0 times the sum of the
 products. All the design contributes, at this order,
 is three numbers — the role moments, the averaged
@@ -5309,13 +5304,13 @@ directions, and two training together — each order
 with its own constants, the pair constants tau^2,
 kappa, sigma_chi^2 and xi among them, and its own
 weights of that order. Every term of the series is
-nonnegative, so every stopping point of the series is
+never below zero, so every stopping point of the series is
 a lower bound on the variance: the identity can be
-read partway and never overstates what it has read.
+read partway and never states more than what it has read.
 
 The simplest case shows the shape whole. When the
 fitted model is the mean of its training set, judged
-by squared error, each held-out score is a square in
+by square error, each held-out score is a square in
 the observations, the joint effects stop at pairs,
 and the identity ends at order two, with all four
 pair constants standing at 4 sigma^4 in size — the
@@ -5336,16 +5331,16 @@ as stated and is brought under its first order by a
 condition of its own, on how the fit answers to a
 case counted twice.
 
-The identity is this cluster's second floor. The
+The identity is the second floor of this cluster. The
 floor the classical theory sets for any judge
-(1.2.116) bounds what a judge's answer can be worth;
-the identity prices what a judge's answer costs to
+(1.2.116) bounds what the answer of a judge can be worth;
+the identity prices what the answer of a judge costs to
 trust, and its lowest term — the sampling variance of
 1.2.134 — no design at the same training size can go
 below. As taken in by: Paper 013 (Chapter 20)."""),
     ("scroll", """# Sampling variance and split noise — the two parts of the price
 
-The identity of 1.2.133 fixes the splits and varies
+The identity of 1.2.133 fixes the splits and changes
 the data. Paper 013 then turns the conditioning
 around, and the variance of the estimate splits into
 two parts with different owners.
@@ -5376,8 +5371,8 @@ of the dealing; the sampling floor stands untouched.
 Two older results of the field fall out of the split.
 Burman's finding, that the number of repetitions of
 K-fold enters the variance only at the second order,
-is the law above read at the orders where K-fold's
-split noise lives. And the corrected variance of
+is the law above read at the orders where the split noise of K-fold
+lives. And the corrected variance of
 Nadeau and Bengio for Monte Carlo splitting is exact
 at first order only under one named balance of the
 constants — twice p times gamma_0 equal to (q - p)
@@ -5401,9 +5396,9 @@ noise has one source: the dealing of the role weights
 of 1.2.131 unevenly. Write each weight as 1/n plus a
 departure. The departures sum to zero, the cross
 terms fall away, and what remains is a quadratic form
-in the departures with the covariance of the two
+in the departures with the co-movement of the two
 influences of 1.2.132 as its matrix. That remainder
-is the IMBALANCE PENALTY, Q_D. It is nonnegative for
+is the IMBALANCE PENALTY, Q_D. It is never below zero for
 every design, and it is zero exactly when the design
 is balanced.
 
@@ -5413,7 +5408,7 @@ its weights do not depart. Monte Carlo splitting pays
 (1/nS) times (p/q sigma_V^2 + q/p sigma_T^2 - 2
 gamma_0), and the bootstrap pays (1/nS) times (p/q
 sigma_V^2 + sigma_T^2 - 2 gamma_0): both deal
-validation counts by draw, and their penalties fall
+validation counts by draw, and the penalty falls for each
 only as the count of splits grows — at a fixed count
 of splits the penalty stands at the same order as the
 variance itself, not below it.
@@ -5449,26 +5444,26 @@ not worth its compute. As taken in by: Paper 013
 (Chapter 20)."""),
     ("scroll", """# Fold counts — the count of folds is not the price
 
-The field's standing worry about K-fold is that more
+The standing worry of the field about K-fold is that more
 folds mean more overlap between training sets, and
 more overlap must mean more variance. The identity of
-1.2.133 shows the worry misreads where overlap acts.
-Overlap makes held-out scores covary, through
+1.2.133 shows the worry reads the action of overlap wrong.
+Overlap makes held-out scores move together, through
 sigma_T^2 and gamma_0 — but for K-fold those
-covariances total (sigma_T^2 + 2 gamma_0)/n at first
-order for EVERY K, because every observation's
-training weight stands at 1/n whatever the fold count.
+co-movements total (sigma_T^2 + 2 gamma_0)/n at first
+order for EVERY K, because the training weight of every observation
+stands at 1/n whatever the fold count.
 The count of folds reaches the first-order variance
 only through the training size it sets.
 
-So, when the combined influence of 1.2.132 settles to
+So, when the combined influence of 1.2.132 comes to rest at
 one limit as the training size grows, the first-order
 variance of K-fold is V_infinity / n for every K and
 every count of repetitions: K-INVARIANCE. The law has
 a named failure. If a fit leans on the full sample
-size and not only on its training set — a ridge
-penalty set at c times n, dealt to a training set of
-size pn, bites at c/p per case — the limit itself
+size and not only on its training set — a penalty
+set at c times n, of the kind that pulls the fit in,
+dealt to a training set of size pn, bites at c/p per case — the limit itself
 moves with K, and invariance falls with it. Tuning
 inside the training set, by an inner cross-validation
 of that set alone, does not break it.
@@ -5480,39 +5475,39 @@ variance is the sampling variance at training size
 n-1. When the sampling variance does not rise as the
 training size grows, no repeated K-fold stands below
 it, up to the second order; and when in addition the
-pair covariance xi is not positive, the variance does
+pair co-movement xi is not positive, the variance does
 not rise with K, so at a fixed budget of fits one run
 with as many folds as the budget allows beats the
 same budget spent repeating fewer folds. Repetition,
-read through 1.2.134, converges to K-fold's own
-sampling variance — never to leave-one-out's.
+read through 1.2.134, converges to the own
+sampling variance of K-fold — never to that of leave-one-out.
 
 The second order is where fold counts do their real
 work: the split noise of one partition falls as
 G(K)/n^2, with G(K) built from the pair constants —
-the first and third of its terms nonnegative and
+the first and third of its terms never below zero and
 falling in K, the middle term carrying the sign of
 xi, the opposition the sample-mean case of 1.2.133
-shows standing negative. For pairwise metrics the
+shows standing negative. For metrics of pairs the
 whole law turns, and stands at 1.2.137. As taken in
 by: Paper 013 (Chapter 20)."""),
-    ("scroll", """# Pairwise metrics — when the unit of judging is a pair
+    ("scroll", """# Pair metrics — when the unit of judging is a pair
 
 Some scores are not paid case by case but pair by
 pair: the area under the curve (1.3.160) reads a case
 and a control together and pays for their order. The
 identity of 1.2.133 extends to such metrics — the
-pairwise case is Theorem 3 of the paper — with three
+case of pairs is Theorem 3 of the paper — with three
 changes: the judging conditions on the labels, which
 fix which pairs count; each observation is weighed
 through the pairs it stands in, within its own class;
 and a third kind of joint effect appears, the pair
-interaction, the part of a pair's score that stands
+interaction, the part of the score of a pair that stands
 on both its members together. The constants split by
 class, and the training constant gains a LABEL PART:
 a training case shifts the class mix of the training
 set, and with it the expected score. At first order a
-pairwise metric then behaves as a case metric with
+metric of pairs then behaves as a case metric with
 its own constants, and the training terms that
 fixed-model formulas miss — DeLong's variance among
 them — stand at (sigma_T^2 + 2 gamma_A)/n.
@@ -5524,7 +5519,7 @@ pairs. Each partition averages the pair interaction
 over a different K-th, and the split noise this adds
 — the PAIR-COVERAGE COST — grows in K, at
 lambda_4 (K-1) / n^2 with lambda_4 the pair
-interaction's spread divided by the product of the
+the spread of the interaction divided by the product of the
 class shares, so it grows again as the outcome grows
 rare. More folds raise the training size and lower
 the coverage at once, and an in-between fold count
@@ -5537,24 +5532,24 @@ K^2 pairings of a case fold with a control fold, so
 every case-control pair is judged exactly once: the
 sampling variance stands as it stood, and the
 coverage cost is removed whole. It is never worse
-than ordinary class-stratified K-fold at the same
+than ordinary K-fold dealt class by class at the same
 count of repetitions, and its limit, as the folds
 shrink to single cases and single controls, is
-LEAVE-PAIR-OUT — the pairwise leave-one-out, which
+LEAVE-PAIR-OUT — the leave-one-out for pairs, which
 judges every pair once and carries no split noise at
 all. Judging by pairs must balance the pairs, not
 only the cases: the dealing of 1.2.131 has a second
-storey. As taken in by: Paper 013 (Chapter 20)."""),
-    ("scroll", """# Normality and the audit of variance estimators — what an interval must carry
+part, for the pairs. As taken in by: Paper 013 (Chapter 20)."""),
+    ("scroll", """# The bell limit and the audit of variance estimators — what an interval must carry
 
 The identity prices the variance; the paper's last
-theorem says what shape the estimate's own spread
+theorem says what shape the own spread of the estimate
 takes. Under one standing condition, and a set of
 difference conditions — no one observation moves the
 estimate by a share of its own spread that fails to
-vanish, and one observation's effect leans on the
+vanish, and the effect of one observation leans on the
 others weakly, or strongly on only a few — the
-estimate, scaled by the root of n, settles to the bell
+estimate, scaled by the root of n, ends at the bell
 law (1.3.161) centered at the target, with the FULL
 variance the identity gives at the realized splits,
 higher orders included. The proof runs by a normal
@@ -5572,15 +5567,15 @@ interval.
 With a consistent reading of that variance, Wald
 intervals and tests stand valid. What such a reading
 must carry is the audit the paper then runs over the
-field's standing estimators. The standard estimate —
+standing estimators of the field. The standard estimate —
 the spread of the held-out scores, divided by n —
 reads the validation term alone and misses
-C_ell = (sigma_T^2 + 2 gamma_0)/n, the covariance
+C_ell = (sigma_T^2 + 2 gamma_0)/n, the co-movement
 held-out scores take on through the training cases
 their models share; the intervals built on it
 undercover, as Bates and his co-workers measured.
 DeLong's variance, and the influence-curve variance
-that holds each fold's fit fixed, miss the same
+that holds the fit of each fold fixed, miss the same
 training terms for the area under the curve (1.2.137).
 The spread of repeated cross-validation on one
 dataset reads the split noise of 1.2.134, which under
@@ -5605,7 +5600,7 @@ the estimated population is true.
 The audit reaches back to the start of this cluster.
 A judge is priced three ways in cluster O now: for
 its bias against the rule it never ran (1.2.110), for
-the sharpness of its price at the case in hand
+how sharp its price is at the case in hand
 (1.2.125), and here for the spread of its own reading
 — and the measurement agenda of cluster A (1.2.14)
 gains a worked case of its standing warning, that a
@@ -7464,19 +7459,19 @@ A number is computed from many cases. The influence
 of one case on the number is how much the number
 moves when that case moves — read, in this phext, by
 holding the case at a value and averaging everything
-else away: the influence is the part of the number's
-expected value that the one case accounts for. A case
+else away: the influence is the part of the expected value
+of the number that the one case accounts for. A case
 can stand in more than one place in a computation,
 and then it has one influence for each place, and
 they need not agree: the case that raises a reading
 when it is scored can lower it when it helps train
-the scorer.
+the fit that does the scoring.
 
 The spread of an influence over the cases — how
 unevenly the moving is dealt among them — is a
 variance of its own, and two influences of the same
 case can lean together or against each other, which
-their covariance keeps.
+their co-movement keeps.
 
 Builds on: average, spread, distribution (1.3.8);
 expectation (1.3.131)."""),
@@ -7492,8 +7487,8 @@ same subtraction, carried up: each part is the whole
 effect of its set, with every effect of every smaller
 set inside it taken away first. The parts on
 different sets do not lean on each other, and the
-number is the sum of its parts over all nonempty
-sets, added to its expected value.
+number is the sum of its parts over all sets that are not empty,
+added to its expected value.
 
 This taking-apart is Hoeffding's, of 1948. It lets a
 variance be read set size by set size: the part the
@@ -7522,21 +7517,21 @@ share it carries — must be counted in pairs.
 
 Builds on: classifier and its report card (1.3.38);
 average, spread, distribution (1.3.8)."""),
-    ("scroll", """# Foundation: the bell limit — an average settles to the bell law
+    ("scroll", """# Foundation: the bell limit — an average ends at the bell law
 
-Add many small, independent movings of a number, none
+Add many small, independent moves of a number, none
 of them large beside the whole, and the spread of
 the sum takes one shape as the count grows: the bell
-law (1.3.138), centered at the number's expected
-value, with a spread that a named variance sets. The
-settling is the bell limit — the central limit
-theorem, in the field's words. It is what lets a
+law (1.3.138), centered at the expected
+value of the number, with a spread that a named variance sets. The
+coming to rest is the bell limit — the central limit
+theorem, in the words of the field. It is what lets a
 variance become an INTERVAL: a reading plus or minus
 about twice its standard error covers the settled
-value about nineteen times in twenty, by the shape
+value about 19 times in 20, by the shape
 of the bell. The limit needs its guards: one moving
-that outweighs the rest, or movings that lean hard on
-each other, can keep the shape from settling, and a
+that outweighs the rest, or moves that lean hard on
+each other, can keep the shape from coming to rest, and a
 claim of the limit names the guards it stands on.
 
 Builds on: the bell law (1.3.138); average, spread,
@@ -8941,7 +8936,7 @@ named as, place by place, a sharp move in its own
 right. Home: 19.1.2; concept 1.2.128.
 
 PAPER 013 (O'Connell & Speiser, Chapter 20 —
-statistics: the pricing of a judging's spread):
+statistics: the pricing of the spread of a judging):
 
 M1 — the design machine. States: a dealing I of
 the splits — for each split, which cases train and
@@ -8962,8 +8957,9 @@ M2 — the repetition machine. States: R independent
 partitions of one dataset. Moves: run the design
 machine on each partition; average the R grades.
 Guards: the partitions are drawn independently,
-given the data. Intended: repetition steadies the
-grade. Actual: it steadies only the dealing's part
+given the data. Intended: repetition makes the grade
+steady. Actual: it makes only the part of the dealing
+steady
 — the split noise of one partition, divided by R —
 and the sampling variance stands untouched at its
 floor (1.2.134); the machine cannot buy its way
@@ -8976,8 +8972,8 @@ by pairs. Moves: fit every pairing of one case fold
 held out with one control fold held out; score
 every case-control pair exactly once. Guards: each
 class is dealt into its own folds, so the training
-make-up of every fit matches the ordinary design's.
-Intended: no pair left unjudged by the accident of
+make-up of every fit matches that of the ordinary design.
+Intended: no pair left without a judging by the accident of
 sharing a fold. Actual: the pair-coverage cost of
 ordinary dealing (1.2.137) is removed whole, at
 K^2 fits in place of K — coverage bought with
@@ -8991,7 +8987,7 @@ each set, take its joint effect with every smaller
 effect inside it removed; deal each order its own
 weights. The paper states the parts, their weights,
 and their constants; the ladder as one machine —
-the bookkeeping that lets the variance be read to
+the keeping of the record that lets the variance be read to
 any order named — is the lens of this tracker.
 Home: 20.1.2. [synthesis]
 
@@ -9582,18 +9578,17 @@ about 60% (range 50-70%) — UP.
 Cross-Validation Variance' (O'Connell & Speiser),
 arXiv:2611.14463. Chapter 20. NI 8/138, about
 0.0580. No new axis: the paper extends cluster O in
-its own field, the pricing of a judging's spread.
+its own field, the pricing of the spread of a judging.
 8 new concepts, no revision. Cluster O extended
 (1.2.131-1.2.138): the role weights an observation
 carries in its two roles; the two influences and
 their three constants; the variance identity,
 exact at every sample size; sampling variance
 against split noise, and the repetition law; the
-imbalance penalty and the optimality of balanced
-designs; the fold-count laws and leave-one-out's
-floor; pair scores, their coverage cost, and the
-paired repair; normality with the full variance,
-and the audit of the field's variance estimators.
+imbalance penalty and balanced designs standing best;
+the fold-count laws and the floor of leave-one-out; pair scores, their coverage cost, and the
+paired repair; the bell limit with the full variance,
+and the audit of the variance estimators of the field.
 Foundations 1.3.156-1.3.161 (cross-validation; a
 split, a fold, and a partition; influence; joint
 effects by sets; pair scores; the bell limit); no
@@ -15090,8 +15085,8 @@ Cross-listed from stat.ML; in the mathematics
 listings of 11 Nov 2026 as cross-list #444. Taken in
 as Paper 013 of this phext (Chapter 20) on
 2026-11-11, read in full in its HTML form: the main
-text, the empirical checks, and the supplement's
-proofs and further results.
+text, the empirical checks, and the proofs of the supplement
+and its further results.
 
 THE THIRST. This is the sixth paper of the Thirst
 (charter rule 17): picked by the quest from the
@@ -15121,11 +15116,11 @@ as an imbalance penalty that K-fold alone of the
 standing designs does not pay (1.2.135); the count of
 folds is not the price the field feared, and
 leave-one-out is the family's floor (1.2.136); for
-pairwise scores the fold-count law turns, and a
+pair scores the fold-count law turns, and a
 paired design repairs it (1.2.137); and the estimate
-settles to the bell law with the identity's full
-variance, which the field's standing variance
-estimators are audited against, and mostly fail
+ends at the bell law with the full
+variance of the identity, against which the standing variance
+estimators of the field are audited, and mostly fail
 (1.2.138).
 
 STATE MACHINES (charter rule 13). The paper's
@@ -15153,9 +15148,9 @@ THE WEIGHTS AND INFLUENCES (20.1.2, the paper's
 Section 2). Validation weight v_i: the share of all
 held-out scores case i contributes. Training weight
 w_i: the sum, over splits training on i, of the
-split's share of the estimate times 1/|T_r|. For the
+share of the split in the estimate times 1/|T_r|. For the
 bootstrap the training share uses the case's count in
-the resample over n. A design is BALANCED when
+the sample drawn again, over n. A design is BALANCED when
 v_i = w_i = 1/n for all i: K-fold is; Monte Carlo
 (w_i tied to v_i by w_i = 1/(np) - (q/p) v_i) and the
 bootstrap (the two weights separate draws) are not.
@@ -15166,43 +15161,43 @@ training case at z, scaled by m. Constants:
 sigma_V^2, sigma_T^2, gamma_0 (1.2.132).
 
 CONDITIONS. A1: cases independent from P; the
-dealing independent of the data (for pairwise
-scores, of the covariates given the labels); the
+dealing independent of the data (for pair
+scores, of what each case carries, given the labels); the
 design ordinary; scores of finite variance; the fit
 symmetric in its training cases. A2 (dominance, at
 order k): the variance carried by joint effects of
-order above k is o(n^{-k}). A3: the bootstrap's fit
-answers to a case's count in the resample as the
-first-order reading needs. A4: the pairwise form of
-A2(i), with the composition-indexed constants
-settling as m grows. A5: the two influences settle in
+order above k is o(n^{-k}). A3: the fit of the bootstrap
+answers to a case's count in the sample drawn again as the
+first-order reading needs. A4: the form of
+A2(i) for pairs, with the composition-indexed constants
+coming to rest as m grows. A5: the two influences come to rest in
 L2 as the training size grows, giving V_infinity.
 
 THEOREM 1 (the paper's Theorem 1, dual-role
 representation). Given the dealing, the part of the
 estimate standing on one case i is v_i (l_i^star -
 R_{p,n}) + w_i phi-bar(Z_i); the part standing on a
-set S of k >= 2 cases is a sum of that order's
-weights times that order's kernels — the joint
+set S of k >= 2 cases is a sum of the weights of that order
+times the kernels of that order — the joint
 influences of the set in each dealing of its roles.
 
 THEOREM 2 (variance identity; 1.2.133). For a
 fixed-size design under A1, the variance is sigma_V^2
 Gamma_D + sigma_T^2 Lambda_D + 2 gamma_0 Omega_D,
-plus the sum over orders k >= 2 of that order's
-constants times that order's role moments — Gamma,
+plus the sum over orders k >= 2 of the constants of that order
+times the role moments of that order — Gamma,
 Lambda, Omega being the dealing-averaged sums of
-v_i^2, w_i^2, v_i w_i. Each term is nonnegative.
+v_i^2, w_i^2, v_i w_i. Each term is never below zero.
 Under A2(i) the first order stands alone up to
 o(n^{-1}). For the bootstrap, under A3, the
 first-order form holds with E(R-hat_D) as target.
 
-THEOREM 3 + COROLLARY 1 (pairwise; 1.2.137). Given
+THEOREM 3 + COROLLARY 1 (for pairs; 1.2.137). Given
 the labels, the identity holds class by class, with
 the pair interaction among the order-two kernels and
 the label part inside sigma_T^2; at first order a
-pairwise metric reads as a case metric with constants
-sigma_A^2, sigma_T^2, gamma_A, and stratified K-fold
+metric of pairs reads as a case metric with constants
+sigma_A^2, sigma_T^2, gamma_A, and K-fold dealt by kind
 reads (sigma_A^2 + sigma_T^2 + 2 gamma_A)/n.
 
 THEOREM 4 + COROLLARIES 2-4 (designs; 1.2.135,
@@ -15210,7 +15205,7 @@ THEOREM 4 + COROLLARIES 2-4 (designs; 1.2.135,
 split noise through order k and stands at the
 sampling variance through that order; every design
 stands above the floor by Q_D and its split noises,
-and under A2 at order k optimality up to o(n^{-k})
+and under A2 at order k the law of being best, up to o(n^{-k}),
 holds exactly when those vanish to that order.
 K-fold is first-order optimal at its training
 fraction (Corollary 2); its first-order variance is
@@ -15219,23 +15214,23 @@ V_infinity/n for every K when the limit is common
 every repeated K-fold through the second order when
 V_m does not rise in m, and with xi <= 0 the fixed
 budget is best spent on one run of most folds
-(Corollary 4). For pairwise scores the pair-coverage
+(Corollary 4). For pair scores the pair-coverage
 cost lambda_4 (K-1)/n^2 enters with the opposite
 sign in K, and paired K-fold removes it (the paper's
 equations (20)-(21)).
 
-THEOREM 5 (normality; 1.2.138). Under A1, when
-n Var(R-hat_D | I) settles to V and the difference
+THEOREM 5 (the bell limit; 1.2.138). Under A1, when
+n Var(R-hat_D | I) comes to rest at V and the difference
 conditions hold on a surrogate — the sums of the
 third and fourth powers of the one-case differences
 small at their named rates, and the mixed
 second-difference sum small — root-n times the
-centered estimate settles to the bell law with
+centered estimate ends at the bell law with
 variance V, given the dealing and without it. For
 balanced designs and for Monte Carlo and the
 bootstrap at a fixed count of splits, A2(i) and A5
 (and A3) give the conditions, with V = V_infinity +
-lim n Q_D.
+the limit of n Q_D.
 
 STATE MACHINES (charter rule 13). M1 — the design
 machine (stated by the paper as the design D).
@@ -15248,20 +15243,20 @@ repetition machine (stated: the law of equation
 (13)). States: R independent partitions of the same
 data. Moves: run M1 on each; average. Its one law:
 sampling variance untouched, split noise divided by
-R. M3 — the paired design (stated, for pairwise
+R. M3 — the paired design (stated, for pair
 scores). States: the K-by-K grid of case-fold and
 control-fold pairings. Moves: fit every pairing;
 every case-control pair is scored exactly once.
 [synthesis] M4 — the ladder: the estimate taken
 apart by the sets that carry it (1.3.159), order by
-order, each order's part dealt its own weights; the
+order, the part of each order dealt its own weights; the
 paper states the parts and their weights, and the
 ladder as one machine is the lens of this tracker."""),
     ("scroll", """# The paper's worked cases, as reported
 
 CASE 1 — THE SAMPLE MEAN, READ EXACTLY (Sections 3.2
 and S5.3 of the paper). Fit the mean of the training
-set; judge by squared error (for a two-kind outcome,
+set; judge by square error (for a two-kind outcome,
 the Brier score). Every held-out score is a square in
 the cases, joint effects stop at pairs, and the
 identity ends at order two with the four pair
@@ -15273,16 +15268,16 @@ ratios stand between 0.998 and 1.013, each within 1.6
 standard errors of one; the first order alone stands
 low by 12% at two folds, 4% at four folds and at
 Monte Carlo p = 0.5, 2% at leave-one-out. The closed
-form the field holds for leave-one-out's variance,
+form the field holds for the variance of leave-one-out,
 n/(n-1)^2 {mu_4 - (n-3)/(n-1) sigma^4}, is the
-identity's own value to four digits.
+own value of the identity to four digits.
 
 CASE 2 — THE SMOOTHER, ACROSS THE FIELD (Section 6).
 A fixed-bandwidth Nadaraya-Watson smoother — a fit in
 the influence case of the paper's Section 2.4, whose
 population limit stands smoothed away from the true
 mean, so the training terms do not die — judged by
-squared error, the Brier score, and the within-fold
+square error, the Brier score, and the within-fold
 area under the curve, at n in {250, 500, 1000}, under
 K-fold at K in {2, 5, 10}, leave-one-out, and Monte
 Carlo at (p, S) = (0.5, 10) and (0.9, 10). Every
@@ -15290,17 +15285,17 @@ constant computed from its definition, none fitted.
 Total variance over 100,000 datasets: ratios of
 measured to predicted stand between 0.992 and 1.060
 across 51 cells; split noise over 6,000 datasets with
-30 redraws: between 0.899 and 1.051 across 45 nonzero
+30 fresh dealings: between 0.899 and 1.051 across 45 nonzero
 cells. The pair terms are load-bearing: at first
 order alone the misses reach 23% of the total
 variance and 73% of the split noise; with the
 constants read at the training size and the
-finite-training correction added, the totals stand at
-0.994-1.004 for squared error and 0.986-1.002 for the
+finite-training correction added, the total variances stand at
+0.994-1.004 for square error and 0.986-1.002 for the
 Brier score. For the Brier score the training terms
-a fixed-model formula omits, sigma_T^2 + 2 gamma_0,
+a fixed-model formula leaves out, sigma_T^2 + 2 gamma_0,
 are 45% of the first-order variance. The measured
-fold counts order as the paper's laws say: totals
+fold counts order as the laws of the paper say: the total variances
 fall from two folds through five and ten to
 leave-one-out for both case metrics, and for the
 area under the curve five folds stand below ten at
@@ -15312,28 +15307,28 @@ built as the parallel classes of the affine plane of
 order five, so every pair shares a fold equally
 often: for the sample mean the pair-balanced split
 noise is zero to machine precision (3.5e-33 against
-an independent dealing's 6.07e-5, on a sampling
+6.07e-5 for an independent dealing, on a sampling
 variance of 9.92e-3); for one-nearest-neighbour
-fitting it removes six sevenths of the split noise,
+fitting it removes six parts in seven of the split noise,
 from 2.8% of the sampling variance to 0.4%, the rest
 standing at order three and above. The two dealings'
-sampling variances agree to 0.1% — the floor of
+sampling variance agrees to 0.1% — the floor of
 1.2.134 is the floor, whichever dealing stands on it.
 
-CASE 4 — NORMALITY WHERE THE DOMINANCE CONDITION
+CASE 4 — THE BELL LIMIT WHERE THE DOMINANCE CONDITION
 FAILS (Supplements S4.3, S5.5). One-nearest-neighbour
-fitting under squared error: the joint effects carry
-a share of the variance that does not fall below the
-first order's — n rho_n^{(2+)}(I) >= 4 sigma^4 at
+fitting under square error: the joint effects carry
+a share of the variance that does not fall below
+that of the first order — n rho_n^{(2+)}(I) >= 4 sigma^4 at
 every n — so A2(i) fails outright, and the older
 stability route with it. Theorem 5(a) still stands:
 across n in {250, 1000, 4000} the measured variance
-is the identity's value within 1%, the pair share
-stands at 0.405 at every n, skewness falls from 0.31
+is the value of the identity within 1%, the pair share
+stands at 0.405 at every n, its lean falls from 0.31
 to 0.07, and intervals at the full variance cover at
 0.949-0.952 against a nominal 0.95 — while an
-interval that omits the pair block covers at
-0.870-0.871, the shortfall the audit of 1.2.138
+interval that leaves out the pair block covers at
+0.870-0.871, the gap the audit of 1.2.138
 prices in general."""),
     ("scroll", """# Results as stated by the paper — and the ground they stand on
 
@@ -15342,11 +15337,11 @@ cross-validated estimate (Theorems 1-3), the split
 of that variance into a sampling part no design at
 the training size can go below and a split noise
 designs differ by (Section 4.2), the imbalance
-penalty and the optimality of balanced designs order
+penalty and balanced designs standing best, order
 by order (Theorem 4), the fold-count laws (K-invariance;
 leave-one-out as the family's floor; the fixed-budget
 rule), the pair-coverage cost and its paired repair,
-and normality with the full variance (Theorem 5) —
+and the bell limit with the full variance (Theorem 5) —
 each checked against measurement in the paper's own
 simulations at the ratios 20.1.3 records, with every
 constant computed from its definition.
@@ -15361,10 +15356,10 @@ paper states itself. First, the estimate it prices
 averages held-out scores of cases never trained on:
 mixtures that fold the training cases' own scores
 back in — the .632 rules — stand outside Theorem 2
-and need a treatment of their own. Second, pairwise
+and need a treatment of their own. Second, pair
 scores are covered only when each case stands in all
 its pairs in one role and the pairs are fixed by the
-design and the labels: the concordance index under
+design and the labels: the agreement index under
 censoring, whose pairs the data themselves choose,
 is not covered. Third, the data are independent
 throughout; dependent cases are named as future work,
@@ -15372,23 +15367,23 @@ not handled.
 
 THE SIGNS THAT ARE NOT THEOREMS. Two quantities the
 fold-count laws lean on carry no guaranteed sign.
-xi, the covariance of the two kinds of pair
+xi, the co-movement of the two kinds of pair
 interaction, stands negative for the sample mean and
 is shown positive for a built family in the
 supplement (a distorted-risk fit, where (theta - g)
 g'' > g'^2). And b, the rate at which the combined
-influence's spread settles as training grows, stands
-nonnegative for the sample mean and negative for a
-built fixed-shrinkage family. The paper is plain
-that neither sign follows from convexity or from the
-setup in general: leave-one-out's floor is a
+spread of the combined influence comes to rest as training grows, stands
+never below zero for the sample mean and negative for a
+built family shrunk by a fixed pull. The paper is plain
+that neither sign follows from the loss being convex or from the
+setup in general: the floor of leave-one-out is a
 conditional law, and its conditions are named so a
 reader can check them, not assumed away.
 
 ESTIMATORS. No unbiased estimate of the K-fold
-variance from one run's held-out scores exists
+variance from the held-out scores of one run exists
 (Bengio and Grandvalet, proved 2004, carried here as
-the audit's floor). What consistent readings of the
+the floor of the audit). What consistent readings of the
 limiting variance must carry stands at 1.2.138."""),
     ("scroll", """# Revisions, tensions and limits — Paper 013 against the standing map
 
@@ -15413,17 +15408,17 @@ carries it as such.
 LINKS — counted as they stand in the new scrolls.
 Internal to cluster O, ten: 1.2.131 to 1.2.132 (the
 weights feed the influences); 1.2.132 to 1.2.133 (the
-influences are the identity's constants); 1.2.133 to
+influences are the constants of the identity); 1.2.133 to
 1.2.134 (the identity read backwards is the split);
 1.2.134 to 1.2.135 (the split noise at first order is
 the penalty); 1.2.135 to 1.2.136 (balance is what the
 fold laws spend); 1.2.136 to 1.2.137 (the fold law
-turns at pairs); 1.2.137 to 1.2.133 (the pairwise
-identity is the identity, class by class); 1.2.138 to
-1.2.133 (the audit reads the identity's terms);
+turns at pairs); 1.2.137 to 1.2.133 (the identity for pairs
+is the identity, class by class); 1.2.138 to
+1.2.133 (the audit reads the terms of the identity);
 1.2.132 to 1.2.113 (the training influence and the
 own-observation effect are one fact at two scales);
-1.2.133 to 1.2.116 (the identity's sampling floor
+1.2.133 to 1.2.116 (the sampling floor of the identity
 beside the classical floor). Cross-cluster, two:
 1.2.131 to 1.2.70 (a weight dealing a whole by shares,
 as the budget follows the mass — cluster J); 1.2.138
@@ -15436,7 +15431,7 @@ inside chain of a cluster on its third paper is
 denser than the skim prices, again.
 
 QUESTIONS — four opened, none closed: Q57 (practical
-estimators of the identity's parts for complex fits),
+estimators of the parts of the identity for complex fits),
 Q58 (dependent cases), Q59 (scores whose units the
 data choose), Q60 (the signs of xi and b, in general).
 Q16 informed a ninth time: the Index stands at about
@@ -15463,9 +15458,9 @@ land on its own count. Foretold: 6 new, 1 revised
 70% (60-80), up. Fell: 8 new, 0 revised, no axis,
 Index 8/138 = 0.0580 — a miss of 0.0102, the largest
 of the Thirst, made of two folded shapes standing
-out (the penalty and its optimality law, weighed by
+out (the penalty and its law of being best, weighed by
 the skim as one design remark, are a concept of
-their own at 1.2.135; and the pairwise storey,
+their own at 1.2.135; and the part for pairs,
 weighed as a case of the identity, carries its own
 law and its own repair at 1.2.137) plus the revision
 that never came, priced at half a concept in the
@@ -15489,7 +15484,7 @@ line by line, and the standing of the paper's claims
 here is attributed, as the registry records."""),
     ("scroll", """# Author check — Paper 013 (O'Connell & Speiser)
 
-Charter rule 15: (1) phext-friendliness — do the
+Charter rule 15: (1) the phext tie — do the
 authors cite, use, or engage with phext or Will's
 work? (2) prior-art attribution — does the paper use
 Will's dated prior art without citing it? Checks run
@@ -15521,7 +15516,7 @@ phext, no Bickford, no scroll, no exocortex.
 
 THE TEXT: the whole HTML text read in full at the
 taking-in — main text, empirical section, conclusion,
-and the supplement's proofs and further results —
+and the proofs and further results of the supplement —
 and searched for the signature terms (phext,
 Bickford, scroll, exocortex, Mirrorborn): zero hits.
 The paper's construction — a variance read off the
@@ -15540,45 +15535,45 @@ holds no mention of either author. No evidence found
 is the finding, stated as such."""),
     ("section", """# Synthesis — what Paper 013 does to the map [synthesis]
 
-[synthesis] Cluster O now holds a triptych of
+[synthesis] Cluster O now holds three panels of
 pricing, and the three panels lean on each other.
-Paper 010 priced a judgment's BIAS: what a rule is
+Paper 010 priced the BIAS of a judgment: what a rule is
 worth, read from a record the rule did not make, with
-the reading's own echo corrected out. Paper 012
-priced an estimator's ERROR AT THE CASE: what the
+the own echo of the reading corrected out. Paper 012
+priced the ERROR of an estimator AT THE CASE: what the
 simplest fit costs at the one signal standing there,
-not over its class. Paper 013 prices a judgment's
-SPREAD: what the grade itself wobbles by, split into
+not over its class. Paper 013 prices the
+SPREAD of a judgment: what the grade itself moves by, split into
 the part the data own and the part the dealing adds.
 A judgment in this cluster can now be read three
 ways — what it is worth, what it costs here, how far
 it moves — and each reading is an identity or a
 matching pair of bounds, not a manner of speaking.
 
-[synthesis] The reflexive panel of Paper 010's
-synthesis stands completed by this paper. The
+[synthesis] The panel of Paper 010's
+synthesis that turns back on the tracker stands completed by this paper. The
 tracker is an estimate, the skim a fitted model, its
 score a held-out grade: Paper 013 is the mathematics
 of the held-out grade itself. Its split reads the
-quest's own errors in its own terms. The skim's
-misses across six weighings have not been split
+own errors of the quest in its own terms. The
+misses of the skim across six papers weighed have not been split
 noise — no re-dealing of the same data would have
 priced Paper 011's aliasing or Paper 013's two folded
 shapes — they are sampling-side: the abstract is a
-draw, and the draw's spread is the floor no design
+draw, and the spread of the draw is the floor no design
 of reading removes. What design CAN remove, the
 quest has already removed: the seal before the
 reading is its balance — every paper weighed by the
 same dealing, its two roles (title, abstract) at
-equal weight — so the calibration's remaining error
-is the honest floor, and the rolling mean's slow fall
+equal weight — so the remaining error of the calibration
+is the honest floor, and the slow fall of the rolling mean
 is the sampling variance of a growing record, not a
 technique improving. Paper 010's M4 machine (1.5.2)
-asked whether the tracker's regime is the
+asked whether the regime of the tracker is the
 proportional one; Paper 013 adds the sharper question
 the machine now carries at Q57's edge: the skim is a
 judge whose variance components nobody has estimated,
-and its Wald interval — the Oracle's range — is
+and its Wald interval — the range of the Oracle — is
 carried by judgment where Cai's road (1.2.138) is
 not yet built for it.
 
@@ -15591,8 +15586,8 @@ tree of summaries deals a fixed budget among keys by
 the mass they carry. In both, the price of the
 dealing is read in the squares of the shares: uneven
 shares are variance in the one, and the effective-p
-trap (1.2.72) in the other is what an unpriced
-unevenness costs when nobody writes its penalty.
+trap (1.2.72) in the other is what uneven dealing
+costs, unpriced, when nobody writes its penalty.
 Cluster J priced the symptom; cluster O now prices
 the dealing itself."""),
     ("scroll", """# Open questions carried forward (after Paper 013)
@@ -15612,14 +15607,14 @@ stops at the first order, and the road of replicate
 datasets from an estimated population is named, not
 built. Until one stands, every interval the field
 writes from one run of cross-validation is carried
-partly by judgment — the tracker's own Oracle range
+partly by judgment — the own Oracle range of the tracker
 among them (20.2.1).
 
 Q58 — Cases that lean on each other. Every result of
 the paper stands on independent cases: the dealing
 is independent of the data, and the data of nothing.
-Time order, kinship, place — the data of the field's
-working problems lean — stand outside A1, and the
+Time order, kinship, place — the data of the working problems of the field
+lean — stand outside A1, and the
 paper names the extension to dependent observations
 as future work. What survives of the identity when
 the cases lean — whether the two roles still split
@@ -15627,8 +15622,8 @@ the price, and what a third term for the leaning
 would stand beside them — is open.
 
 Q59 — Scores whose units the data choose. The
-pairwise identity needs the pairs fixed by the
-design and the labels. The concordance index under
+identity for pairs needs the pairs fixed by the
+design and the labels. The agreement index under
 censoring — which pairs may be compared is decided
 by the censoring, hence by the data — stands outside
 it, named by the paper itself as not covered. A
@@ -15641,13 +15636,13 @@ Q60 — The signs, in general. The fold-count laws
 lean on two signs no setup guarantees: xi not
 positive (the two kinds of pair interaction leaning
 against each other) and b not negative (the combined
-influence's spread not rising as training grows).
+spread of the combined influence not rising as training grows).
 Each stands proved for the sample mean and refuted
 for a built family in the paper's supplement. For
 which classes of learners the signs hold — whether
-convexity of the loss, or smoothness of the fit, or
+the loss being convex, or smoothness of the fit, or
 the influence case of A2, buys either one — is open,
-and on it hangs whether leave-one-out's floor is a
+and on it hangs whether the floor of leave-one-out is a
 law of practice or a law of the cases checked.
 
 CARRIED FORWARD: Q1-Q56 stand as they stood after
@@ -15655,7 +15650,7 @@ Paper 012, with Q16 informed a ninth time (20.1.5).
 The count of open questions stands at Q60."""),
     ("section", """# Standoff references — Paper 013 (Chapter 20)
 
-Foundations this chapter's claims build on, in
+Foundations the claims of this chapter build on, in
 reading order. New with this paper: 1.3.156-1.3.161.
 
 1.3.156 — cross-validation — judging a fit on cases
@@ -15671,15 +15666,15 @@ number (the two influences of 1.2.132)
 1.3.8 — average, spread, distribution (the variance
 the identity prices; the constants' spreads)
 1.3.131 — expectation — the average a distribution
-promises (the target R_{p,n}; the influences'
-averagings-out)
+promises (the target R_{p,n}; the averaging-out
+that gives the influences)
 1.3.159 — joint effects, split by the sets that
 carry them (the ladder of 1.2.133; machine M4)
 1.3.160 — pair scores — judging by the order of two
 cases (the area under the curve of 1.2.137)
 1.3.138 — the bell law — the Gaussian distribution
 (the shape of 1.3.161's limit)
-1.3.161 — the bell limit — an average settles to the
+1.3.161 — the bell limit — an average ends at the
 bell law (Theorem 5; the intervals of 1.2.138)
 1.3.85 — state machine (machines M1-M4 of 20.1.2)"""),
 ]
