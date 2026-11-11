@@ -2140,7 +2140,7 @@ count stands at five.
 
 Paper 014 opened no axis: it is the first paper of
 a vein the studies dug — kernel, translation,
-shell — and a first paper in dug ground founds a
+shell — and a first paper in dug ground starts a
 cluster (Q, at 1.2.139), not a dimension. The
 strongest case for an axis was weighed at the seal
 and refused there: the vein held checking, the
@@ -6137,7 +6137,7 @@ run through that set, though the statement of the
 problem never suggests it. For Problem 5, it
 defined a helper quantity of its own, an invariant
 built from the count of the round, and read the game's
-balance off the value it settles at.
+balance off its settled value.
 
 The move is the oldest move of the mathematician: when the
 given objects will not carry the argument, define
@@ -9800,8 +9800,8 @@ unstated budget. Home: 21.1.2; concept 1.2.151.
 
 M6 — test-time training. States: the attempt, over
 the problem and its lemmas; the fork — proved, or
-retrain on the attempt's own traces and attempt
-again. Guards: none stated for stopping. Intended:
+retrain on the own traces of the attempt and
+attempt again. Guards: none stated for stopping. Intended:
 the hard problem teaches the prover that then
 solves it. Actual: reported in effects, not
 numbers. Home: 21.1.2; concept 1.2.149.
@@ -16597,7 +16597,8 @@ informal proof, when one stands. The same model
 prices states (1.2.143). Before acting it may
 think in hiding (1.2.145); its comments persist
 (1.2.144). A finished proof is extracted as the
-subgraph of 1.2.146, linted, cleaned, condensed.
+subgraph of 1.2.146, passed by the linter,
+cleaned, and drawn together.
 The training is expert iteration (1.2.147) fed by
 the statement machine of 1.2.148; at the time of
 use, test-time training (1.2.149) turns on hard
@@ -16631,9 +16632,8 @@ apply an action and take the states it leaves;
 fold states that count as the same; add, at every
 single-goal state, a move to the negation of
 the goal.
-Guards: the split rule of goals and
-placeholders above; a state is proven only under
-the AND/OR law. Intended: a proof of the root, or
+Guards: the split rule of 1.2.139; a state
+is proven only under the AND/OR law. Intended: a proof of the root, or
 an honest exhaustion. Actual: the fold of states
 is not strictly sound for tactics that read the
 world beyond the state (1.2.140), and what ends
@@ -16938,7 +16938,7 @@ design, stated and not defended.
 and (vii) the fine tuning of the run for contest
 mathematics, with its training body not described,
 leaves the map unable to price how much of the
-gold was the system's and how much belonged to
+gold was the system's and how much came from
 the preparation (Q63).
 # Author check — Paper 014 (the Harmonic team)
 
@@ -17025,7 +17025,7 @@ errors of reasoning systems from outside, as a
 scientist reads them. Lemma revision (1.2.151)
 reads them from inside, as an instrument: the
 marked list, the two causes, the re-cut. The map
-now holds both postures toward the same fact —
+now holds the same fact from both sides —
 that a reasoning system's failures are data — the
 guardian of 1.2.19 guarded state changes, and the
 kernel here guards claims (1.2.41) — and
