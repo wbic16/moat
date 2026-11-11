@@ -15010,13 +15010,13 @@ cells. The pair terms are load-bearing: at first
 order alone the misses reach 23% of the total
 variance and 73% of the split noise; with the
 constants read at the training size and the
-finite-training correction added, the total variances stand at
+finite-training correction added, the total variance stands at
 0.994-1.004 for square error and 0.986-1.002 for the
 Brier score. For the Brier score the training terms
 a fixed-model formula leaves out, sigma_T^2 + 2 gamma_0,
 are 45% of the first-order variance. The measured
-fold counts order as the laws of the paper say: the total variances
-fall from two folds through five and ten to
+fold counts order as the laws of the paper say: the total variance
+falls from two folds through five and ten to
 leave-one-out for both case metrics, and for the
 area under the curve five folds stand below ten at
 every n — the pair-coverage cost of 1.2.137, seen.
