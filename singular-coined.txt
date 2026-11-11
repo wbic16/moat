@@ -53,3 +53,8 @@ perturbation
 lemma
 criterion
 satisficing
+proximal
+isotonic
+ellipsoid
+ellipsoids
+variational

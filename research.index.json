@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 22884,
-  "title": "World-model narrative \u2014 v16 (after Paper 011, 2026-11-09)"
+  "chars": 24708,
+  "title": "World-model narrative \u2014 v17 (after Paper 012, 2026-11-10)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 11885,
+  "chars": 12861,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 13880,
+  "chars": 15676,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 26727,
+  "chars": 29012,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 8752,
+  "chars": 10570,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -46,7 +46,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.4",
-  "chars": 3430,
+  "chars": 3428,
   "title": "Concept: Capability profile, capability envelope, mosaic intelligence"
  },
  {
@@ -606,43 +606,78 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.116",
-  "chars": 1847,
+  "chars": 2636,
   "title": "The oracle price of judging \u2014 the floor every estimator pays"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.117",
-  "chars": 1850,
+  "chars": 1859,
   "title": "Behavior-conditioned symbolic synthesis \u2014 a program that reproduces one behavior"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.118",
-  "chars": 1684,
+  "chars": 1695,
   "title": "Errors live near the rule \u2014 wrong answers crowd around the right program"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.119",
-  "chars": 1626,
+  "chars": 1642,
   "title": "The simplicity signature \u2014 the wrong rule is a smaller rule"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.120",
-  "chars": 1717,
+  "chars": 1709,
   "title": "Partial fits \u2014 rules that explain some of the evidence"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.121",
-  "chars": 1705,
+  "chars": 1693,
   "title": "The kinds of deviation \u2014 a small set of ways to be wrong"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.122",
-  "chars": 2066,
+  "chars": 2065,
   "title": "Shared signatures, separate ground \u2014 people and machines, failing alike and apart"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.123",
-  "chars": 1637,
+  "chars": 1629,
   "title": "Program aliasing \u2014 many programs make one behavior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.124",
+  "chars": 1185,
+  "title": "The sequence model and the constrained least squares estimator as projection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.125",
+  "chars": 1467,
+  "title": "The instance-specific sharp rate \u2014 the price at the signal, not the class"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.126",
+  "chars": 1321,
+  "title": "Chatterjee's variational characterization and the offset localized Gaussian width \u2014 the opaque price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.127",
+  "chars": 2151,
+  "title": "Self-regularization \u2014 lambda_self, the surrogate estimator, and implicit regularization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.128",
+  "chars": 2227,
+  "title": "Feature Space Decomposition \u2014 the estimation subspace and the free subspace: error has exactly two sources"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.129",
+  "chars": 2069,
+  "title": "Adaptive local windows \u2014 the isotonic rate: local variation is the price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.130",
+  "chars": 1285,
+  "title": "Han's reduction \u2014 effective noise, and the transfer from the sequence model to regression"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1351,27 +1386,82 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.142",
-  "chars": 927,
+  "chars": 932,
   "title": "Foundation: a small language made for one field"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.143",
-  "chars": 859,
+  "chars": 872,
   "title": "Foundation: pooling \u2014 groups lending each other strength"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.144",
-  "chars": 389,
-  "title": "Defined word: satisficing \u2014 settling for the rule that"
+  "chars": 376,
+  "title": "Defined word: satisficing \u2014 taking the rule that"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.145",
+  "chars": 891,
+  "title": "Foundation: the sequence model \u2014 a signal plus noise, place by place"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.146",
+  "chars": 731,
+  "title": "Foundation: projection onto a convex set \u2014 the closest point of the set"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.147",
+  "chars": 723,
+  "title": "Foundation: a sharp rate \u2014 a price matched up to constants"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.148",
+  "chars": 988,
+  "title": "Foundation: the proximal step and the Moreau envelope \u2014 the nearest point under a price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.149",
+  "chars": 733,
+  "title": "Foundation: the Poincare inequality \u2014 a spread bound from a slope bound"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.150",
+  "chars": 908,
+  "title": "Foundation: tangent cone and statistical dimension \u2014 the width of a set at a point"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.151",
+  "chars": 755,
+  "title": "Foundation: the monotone cone \u2014 a set cut out by an order"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.152",
+  "chars": 393,
+  "title": "Defined word: proximal \u2014 of a step that takes, of all"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.153",
+  "chars": 321,
+  "title": "Defined word: isotonic \u2014 of a rule, or of a fitted"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.154",
+  "chars": 369,
+  "title": "Defined word: ellipsoid (also: ellipsoids) \u2014 a ball"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.155",
+  "chars": 395,
+  "title": "Defined word: variational \u2014 of a claim, or of a"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 15366,
+  "chars": 16794,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 19636,
+  "chars": 21795,
   "title": "Registry: True"
  },
  {
@@ -1381,7 +1471,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 19744,
+  "chars": 23158,
   "title": "Registry: Unknown"
  },
  {
@@ -1391,7 +1481,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 13694,
+  "chars": 14475,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1401,27 +1491,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 24243,
+  "chars": 26301,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 4804,
+  "chars": 5654,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 4142,
+  "chars": 4529,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 7439,
+  "chars": 8853,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 10308,
+  "chars": 10892,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -1966,47 +2056,92 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.1",
-  "chars": 2442,
+  "chars": 2456,
   "title": "Paper 011 \u2014 Synthesizing symbolic models of human and machine reasoning at scale (LeGris, Mondorf, Jin, Jagadi"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.2",
-  "chars": 5871,
+  "chars": 5912,
   "title": "The paper's formal core, as stated by the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.3",
-  "chars": 4142,
+  "chars": 4158,
   "title": "The paper's runs, as reported"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.4",
-  "chars": 2270,
+  "chars": 2315,
   "title": "Results as stated by the paper \u2014 and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.5",
-  "chars": 5582,
+  "chars": 5733,
   "title": "Revisions, tensions and limits \u2014 Paper 011 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.6",
-  "chars": 2642,
+  "chars": 2661,
   "title": "Author check \u2014 Paper 011 (LeGris, Mondorf, Jin, Jagadish, Lake, Gureckis)"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.2.1",
-  "chars": 2981,
+  "chars": 3025,
   "title": "Synthesis \u2014 what Paper 011 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.2.2",
-  "chars": 2377,
+  "chars": 2392,
   "title": "Open questions carried forward (after Paper 011)"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.3.1",
-  "chars": 1225,
+  "chars": 1235,
   "title": "Standoff references \u2014 Paper 011 (Chapter 18)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.1",
+  "chars": 2026,
+  "title": "Paper 012 \u2014 On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Mode"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.2",
+  "chars": 5506,
+  "title": "The paper's formal core, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.3",
+  "chars": 2285,
+  "title": "The paper's worked cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.4",
+  "chars": 2104,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.5",
+  "chars": 4846,
+  "title": "Revisions, tensions and limits \u2014 Paper 012 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.1.6",
+  "chars": 2217,
+  "title": "Author check \u2014 Paper 012 (Shang)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.2.1",
+  "chars": 2116,
+  "title": "Synthesis \u2014 what Paper 012 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.2.2",
+  "chars": 2321,
+  "title": "Open questions carried forward (after Paper 012)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/19.3.1",
+  "chars": 1639,
+  "title": "Standoff references \u2014 Paper 012 (Chapter 19)"
  }
 ]

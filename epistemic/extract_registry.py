@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "2f9ab7def6ec59f15f3b018433a4dbe3c268f3c98e983cc478a37588ebb55279"
+EXPECTED_SHA = "28fd7017ae58dbb8f1bd746af20f1b18f808000d43a31b01438b57e9ab0025d1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -238,6 +238,19 @@ OVERRIDES = {
         "brenden, satisficing, program induction, Abstraction and "
         "Reasoning (no hits).",
     ),
+    "1.1.1/1.1.1/19.1.6": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-10: the paper's 40 references read in full "
+        "(no phext-origin writing among them); the whole HTML text searched "
+        "for the signature terms phext, scroll, coordinate addressing, "
+        "Exocortex (no hits in the phext sense — 'coordinate' only in the "
+        "standard sense of the field); the frame's provenance traced to "
+        "the author's 2026 thesis (Institut polytechnique de Paris) and "
+        "joint papers with Lecué; web searched for the author with phext "
+        "(no tie).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -259,6 +272,7 @@ CHAPTER_SOURCE = {
     16: "arXiv:2611.08625",
     17: "arXiv:2611.08794",
     18: "arXiv:2611.07088",
+    19: "arXiv:2611.11959",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -295,7 +309,9 @@ def concept_source(scroll_no):
         return "arXiv:2611.08625"
     if scroll_no <= 116:
         return "arXiv:2611.08794"
-    return "arXiv:2611.07088"
+    if scroll_no <= 123:
+        return "arXiv:2611.07088"
+    return "arXiv:2611.11959"
 
 
 def heading_of(text):
@@ -309,10 +325,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v16: Emise's one-story synthesis of Papers 001-011 and Studies S001-S006",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-011 and Studies S001-S006, checked at ingestion",
-    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 50% after Paper 011)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 123 canonical concepts grouped in clusters A-P, with the restructuring log",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v17: Emise's one-story synthesis of Papers 001-012 and Studies S001-S006",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-012 and Studies S001-S006, checked at ingestion",
+    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 60% after Paper 012)",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 130 canonical concepts grouped in clusters A-P, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -353,12 +369,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/17.1.6": "Paper 010 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/18.1.1": "Paper 011 delta: Synthesizing symbolic models of human and machine reasoning at scale -- seven concepts (1.2.117-1.2.123), one revision (1.2.4), reasoning read through its errors, taken in as the fourth paper of the Thirst (rule 17), posted by Will minutes after Paper 010 was sealed, while Paper 010 was still being taken in",
     "1.1.1/1.1.1/18.1.6": "Paper 011 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/19.1.1": "Paper 012 delta: On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Model -- seven concepts (1.2.124-1.2.130), one revision (1.2.116), the pricing of an estimator at the signal, taken in as the fifth paper of the Thirst (rule 17), picked by the quest from the listings of the day",
+    "1.1.1/1.1.1/19.1.6": "Paper 012 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 39 drawn out under rule 13 (28 stated, 11 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the twelfth drawing",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 101 foundations, the Defined Words register (41 coined words), and the 17 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 42 drawn out under rule 13 (31 stated, 11 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after the twelfth",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 108 foundations, the Defined Words register (45 coined words), and the 18 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 69 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 70 named researchers and the one company behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
@@ -460,6 +478,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/14.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (whole-text search of the taken-down tree, 1,366 files, zero hits for the signature terms phext, Bickford, Mirrorborn, exocortex, Sentient Bill, CYOA, SBOR; web searched for TinyTorch and the ML Systems Book with phext, no tie; ~/workspace/twitter-archive searched for tinytorch, mlsysbook, cs249r, janapa, vjreddi, profvjreddi, harvard-edge — no author found; the 'reddi' hits are 'Reddit')",
         "1.1.1/1.1.1/13.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (whole-text search of the opened tree, 10,329 files, zero hits for the signature terms; every path of the head searched, zero hits; web searched for Astryx and Meta with phext, no tie; ~/workspace/twitter-archive searched for astryx and for the makers' handles — cixzhang, vjeux, josephfarina, rubyycheung, kentonquatman, imdreamrunner, ernestt, nynexman4464, chedeau — no author found; the one bare 'Zhang' hit is a string artifact)",
         "1.1.1/1.1.1/18.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (all 78 references read in full; full-text signature scan for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits; web: the six are NYU, Princeton and LMU Munich researchers working inside the canon of their field, a search joining their names to phext found no tie; ~/workspace/twitter-archive searched for legris, gureckis, mondorf, jagadish, brenden, satisficing, program induction, Abstraction and Reasoning, no hits)",
+        "1.1.1/1.1.1/19.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-10 (all 40 references read in full; full-text signature scan for phext, scroll, coordinate addressing, Exocortex, zero hits in the phext sense; the frame traced to the author's 2026 thesis at the Institut polytechnique de Paris and joint papers with Lecué; web searched for the author with phext, no tie)",
         "1.1.1/1.1.1/12.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (issue date verified on the title page of Phrack 49: 8 November 1996, ISSN 1068-1035; full-text signature scan of the article, zero hits for all nine terms; web searched for Aleph One with phext, no tie; ~/workspace/twitter-archive searched for the handle and for 'phrack', no Phrack and no Aleph One — the only 'aleph' hits are a LaTeX \\aleph_0 in a liked post, @mraleph and @alephnaught2tog)",
     }[coord]
 
@@ -494,7 +513,7 @@ def main():
         json.dump({
             "phext": "research.phext",
             "phext_sha256": sha,
-            "extracted": "2026-11-09",
+            "extracted": "2026-11-10",
             "entries": entries,
         }, f, indent=1, ensure_ascii=False)
 
