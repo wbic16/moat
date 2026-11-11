@@ -793,13 +793,13 @@ Added by Paper 014 (2026-11-11, arXiv:2510.01346).
 The seventh paper of the Thirst, and the first
 paper of the proving vein: the studies dug the
 ground — the kernel, the translation road, the
-shell pattern — and Harmonic's Aristotle builds
-the house on it. A prover of three parts: a Lean
+shell pattern — and the Aristotle of Harmonic
+builds the house on it. A prover of three parts: a Lean
 proof search that folds its tree into a graph and
-hunts under an AND/OR law; an informal reasoner
-that deals a proof out into lemma chains and
+hunts under an AND/OR law; an informal reasoning
+system that deals a proof out into lemma chains and
 re-cuts them under the kernel's answer; and a
-geometry engine that deduces over diagrams some
+geometry engine that proves over diagrams some
 five hundred times faster than its famous
 ancestor. The result the world heard — five of
 the six problems of the 2025 Olympiad, each a
@@ -815,11 +815,11 @@ a discipline the paper teaches by example, that
 solved is a property a reader can re-run, not a
 verdict pronounced. What it does not gain is
 priced in the chapter: the scaling is asserted,
-the geometry bridge is undescribed, the training
+the geometry bridge is not described, the training
 body is unnamed, and the sixth problem stands in
 the dark at Q64. The foretold revision of the
 kernel did not land — the kernel was not re-read,
-only obeyed, at a scale it had never served — and
+only worked under, at a scale it had never served — and
 the Oracle rose on the full step of the band,
 from about 70 to about 80 percent."""),
     ("scroll", """# Source index
@@ -1424,7 +1424,7 @@ of the quest, and on the detection list (1.1.6).
 
 Paper 014 (the Harmonic team, Aristotle): Novelty
 Index (20 + 0)/158 = 0.1266. No new axis: the paper
-is the proving vein's first paper, and every
+is the first paper of the proving vein, and every
 load-bearing notion it stands on either held a slot
 in clusters F-H or took one beside a held slot in
 the new cluster Q; a first paper in a dug vein
@@ -1434,13 +1434,13 @@ was not an axis. The estimate moves to about 80%
 with no axis is about +10, and the wiring argues
 for the full step: twenty concepts filed onto
 shelves the studies had already built — the map
-moved no wall to hold them — and the vein's core
-claims confirmed in act at Olympiad scale, the
-kernel obeyed by the largest machine yet built on
-it. What holds the estimate at 80 and not higher:
+moved no wall to hold them — and the core
+claims of the vein confirmed in act at Olympiad scale, the
+kernel worked under by the largest machine yet
+built on it. What holds the estimate at 80 and not higher:
 cluster Q stands one paper deep; the paper's
 scaling is asserted, not measured (Q62); its
-geometry third has its middle undescribed (Q61);
+geometry third has its middle not described (Q61);
 and nothing it brought re-read a held claim — the
 map grew by addition, not by correction. SEVENTH
 WEIGHING (charter rule 17): weighed blind and
@@ -1861,8 +1861,8 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   Pass #7 also ran under rule 14: the standing of
   each of the 158 concepts checked against the
   Section 4 record; no standing moved — Paper 014
-  confirms the proving vein's core claims in act and
-  refutes none, so there was no standing to lose; the
+  confirms the core claims of the proving vein in act and
+  finds none of them false, so there was no standing to lose; the
   findings stand in the new concepts at the say-so of
   their source. Pass #7 also ran the areas audit
   (rule 16): all eight area scrolls checked against
@@ -2058,13 +2058,13 @@ stands at 138).
 
 Addendum (Paper 014). A new cluster is founded:
 Q — Automated theorem proving (Paper 014;
-1.2.139-1.2.158), the proving vein's system
-cluster, standing on clusters F-H as a house
+1.2.139-1.2.158), the system cluster of the proving vein, standing
+on clusters F-H as a house
 stands on its ground floor. Twenty concepts: the
 search and its folding (1.2.139, 1.2.140); its law
 and its choosing (1.2.141, 1.2.142); one model as
-policy and value (1.2.143); the search's two
-memories (1.2.144, 1.2.145); the proof it hands
+policy and value (1.2.143); the two
+memories of the search (1.2.144, 1.2.145); the proof it hands
 back (1.2.146); its three trainings (1.2.147,
 1.2.148, 1.2.149); the lemma pipeline and its
 revision (1.2.150, 1.2.151); what formalizing does
@@ -2386,21 +2386,22 @@ stands in two parts: a neighbor paper is not a
 revising paper unless it re-reads the held claim
 (Paper 013), and a paper that confirms a held
 claim in act, at whatever scale, is not a revising
-paper either (Paper 014: the kernel obeyed at
+paper either (Paper 014: the kernel worked under at
 Olympiad scale, its text untouched). The links
 miss changed shape: inside foretold 8, fell 7 —
 the first small inside over-read of the quest;
-across foretold 4, fell 6 — the vein's bridges
-out, to the guardian, to the induced spaces, to
+across foretold 4, fell 6 — the bridges
+of the vein out, to the guardian, to the induced spaces, to
 the informal check, were priced thin as usual.
-And the Oracle reading stands as the skim's one
-clean win on a bad paper: the band applied as
+And the Oracle reading stands as the one
+clean win of the skim on a bad paper: the band applied as
 written landed its point and its range, because
 the foresight failed on the size of the delta and
 held on its shape. Kept on the watch: whether a
 systems paper should be priced by the shape of
 its reference list when its abstract will not
-speak — 61 references, three literatures — and
+speak — 61 references, the writing of three fields —
+and
 whether the count miss falls back under the rule
 when the next abstract is honest about its
 size."""),
@@ -5874,7 +5875,7 @@ trusts is, at those joints, wrong. The paper works
 around the corner in practice; it does not close
 it, and the want of a sameness that is sound for
 tactics that read the world stands in this scroll
-as the concept's open edge. A second cost is
+as the open edge of the concept. A second cost is
 stated plainly: a step of the folded search can
 cost as the whole graph where a step of the tree
 cost as the depth — a worst case the authors say
@@ -5909,7 +5910,7 @@ The law is old in the theory of games and of
 search; its seat here is that the AND side is not
 a choice but a debt created by the action itself,
 and the kernel (1.2.41) is the only judge of
-whether a leaf's debt is paid. As taken in by:
+whether the debt of a leaf is paid. As taken in by:
 Paper 014 (Chapter 21)."""),
     ("scroll", """# Choosing where to search — confidence bounds, a prior from samples, and the bottleneck first
 
@@ -5936,7 +5937,7 @@ menu at the pace of its attention.
 Then, the aim: having chosen an action, the search
 goes next to the hardest state the action leaves —
 the resulting state of lowest lower confidence
-bound. The proof's bottleneck is attacked first,
+bound. The bottleneck of the proof is attacked first,
 in the paper's own words, and the easy children
 wait. Kinship: the budget that follows the mass
 (1.2.70) spends attention where the mass is; this
@@ -5944,7 +5945,7 @@ rule spends it where the proof is stuck. As taken
 in by: Paper 014 (Chapter 21)."""),
     ("scroll", """# One model, two jobs — the same network as policy and as value
 
-The search needs two judgments at every state:
+The search needs two readings at every state:
 which actions to offer (the policy) and how
 promising the state is (the value). The paper
 gives both jobs to one model. The same large
@@ -5956,7 +5957,7 @@ network, of the kind the older self-play systems
 carried as a separate part.
 
 The economy is real and so is the coupling: one
-training run improves both judgments at once, and
+training run improves both readings at once, and
 one model's blind spots are shared by both — the
 hand that offers the moves and the eye that prices
 the position are the same organ. The paper's
@@ -5974,8 +5975,8 @@ language remarks written into the growing proof —
 and the comments stay: later states see them, and
 the finished proof keeps them. Beside the hidden
 chain of thought (1.2.145), which is spent and
-gone, the comments are the search's visible
-memory: what it thought it was doing at each step,
+gone, the comments are the visible
+memory of the search: what it thought it was doing at each step,
 left where the next step can read it.
 
 The paper reports how the habit was made. Early in
@@ -6008,7 +6009,7 @@ The budget does a second job at training time.
 Which search traces are worth training on is a
 choice every self-training system must make
 (1.2.147), and the paper uses the thinking spent
-as one of its signals: a trace's budget says
+as one of its signals: the budget of a trace says
 something about what the trace cost and what it is
 worth. The thought itself stays hidden even from
 the system's own later steps — a design the paper
@@ -6030,13 +6031,12 @@ at every node it touches (1.2.141). Anything more
 that the search grew — the failed branches, the
 extra actions — is not proof and is cut away.
 
-Then a plainer labor: the extracted proof is
-passed through the linter's suggestions, its
-tactic code cleaned, and offline work condenses
-and simplifies it, before the whole is rendered as
+Then a plain labor: the extracted proof is
+passed through the suggestions of the linter, its
+tactic code cleaned, and offline work makes it
+shorter and more plain, before the whole is rendered as
 one self-standing Lean file and given to the
-kernel (1.2.156). The definition matters beyond
-tidiness: it is what makes the search's success a
+kernel (1.2.156). The definition does real work: it is what makes the success of the search a
 thing that can be checked by a reader who never
 saw the search — the graph is the finding, the
 subgraph is the claim, and the kernel is the
@@ -6057,8 +6057,8 @@ drift from their sketch filtered out — an
 informal check given a formal judge, kin to the
 error floor of an informal check (1.2.63). The value is
 trained on the states inside the found proofs,
-together with near states that were disproved, or
-that stayed unproved after real effort — the map
+together with near states that were shown false,
+or that stayed not proved after real effort — the map
 of what almost worked is part of the lesson. And
 proofs found for states deep inside a search are
 written out again as if they had been the root
@@ -6095,19 +6095,19 @@ defined at 1.3.167. What the machine buys is
 volume with a floor under it: no statement enters
 training on the model's say-so alone, because the
 judging beat is the kernel's world answering back
-(1.2.156). What it does not buy is faithfulness —
+(1.2.156). What it does not buy is staying true —
 a statement can stand in Lean and still say less,
 or other, than the prose it came from; the judging
 named in the paper checks standing, and the
 deeper check, a judge of staying true, is named
 only for proofs (1.2.147), not for the statement
 supply. As taken in by: Paper 014 (Chapter 21)."""),
-    ("scroll", """# Test-time training — the prover retrains on its own attempts before it answers
+    ("scroll", """# Test-time training — the prover trains again on its own attempts before it answers
 
 The strangest loop in the paper turns at the time
 of use. Faced with a hard problem, the system
 first attempts it, with the lemmas the outer loop
-offers (1.2.150). If the problem stands unproved,
+offers (1.2.150). If the problem stands not proved,
 the model is retrained — on the search traces of
 those very attempts, the found subproofs and the
 mapped failures — and then attempts again, a
@@ -6121,15 +6121,15 @@ things that paid on another — a cross-pollination
 between sketches; lemma work ran faster during the
 Olympiad run itself; and the model learned the
 corners of the library it rarely meets, by meeting
-them. No count of the loop's turns and no stopping
-rule are stated — the machine as described can
+them. No count of the turns of the loop and no
+stopping rule are stated — the machine as described can
 turn again whenever a problem resists, and what
 ends it in practice is a budget the paper does not
 name (21.1.5). The kinship in this phext is with
 the runtime loops of cluster B, which improve the
 worker while it works; here the improvement is of
 the weights themselves, at the time of the test,
-from the test's own traces. As taken in by:
+from the own traces of the test. As taken in by:
 Paper 014 (Chapter 21)."""),
     ("scroll", """# The lemma pipeline — an informal proof, broken into lemmas short enough to prove
 
@@ -6151,21 +6151,22 @@ then the theorem.
 The paper is plain that the pipeline is noisy:
 gaps in the informal proof and errors of
 formalizing survive the correction beat. What it
-claims is plainer still — in practice the chain
+claims is more plain still — in practice the chain
 that comes through carries enough sound, usable
 lemmas to better the search alone by a margin the
 paper asserts and does not measure (21.1.4). The
 pipeline descends from the draft, sketch, and
 prove line of earlier work, with the REPL's answer
 promoted from a check to a teacher. Each of its
-asking steps is itself several smaller askings,
+steps of asking is itself several smaller steps
+of asking,
 giving the model room to weigh and mend its own
-words before they harden into Lean. As taken in
+words before they are fixed into Lean. As taken in
 by: Paper 014 (Chapter 21)."""),
     ("scroll", """# Lemma revision — the chain is re-cut under the answer of the kernel
 
-When the pipeline's chain fails to carry the
-theorem, the system does not start over: it reads
+When the chain of the pipeline fails to carry
+the theorem, the system does not start over: it reads
 the failure. The lemma list comes back marked —
 each lemma proved, or not proved — and a revised
 list is asked for: the proved lemmas kept, new
@@ -6178,10 +6179,10 @@ pair is the concept. Either the strategy itself
 cannot work, and must be changed wholly; or the
 strategy is sound and the lemmas are too coarse —
 each still too big for the search to prove
-directly — and must be cut finer. A failure read
+directly — and must be cut smaller. A failure read
 as the first cause when it was the second wastes a
 sound plan; read as the second when it was the
-first, it polishes a dead one. The marking of the
+first, it wastes its work on a dead one. The marking of the
 list is the formal system's answer carried back
 into the informal reasoning that planned it: the
 loop of 1.2.150 with its eyes open. Kinship:
@@ -6201,8 +6202,8 @@ argument that reads as sound. Formalizing the
 argument forced the three apart, because Lean
 keeps no such blur, and the proof that stands is
 built on the separated senses: the formalizing
-repaired the informal proof, and the final proof's
-own comments follow the repaired shape (1.2.144).
+repaired the informal proof, and the own comments of the final
+proof follow the repaired shape (1.2.144).
 
 The same instrument, turned on a finished human
 text, found more. Over chapters of a standing
@@ -6229,10 +6230,10 @@ above one — and the final proofs of several lemmas
 run through that set, though the statement of the
 problem never suggests it. For Problem 5, it
 defined a helper quantity of its own, an invariant
-built from the round's count, and read the game's
-balance off its settling value.
+built from the count of the round, and read the game's
+balance off the value it settles at.
 
-The move is the mathematician's oldest: when the
+The move is the oldest move of the mathematician: when the
 given objects will not carry the argument, define
 a new one that will. What is new is who makes it —
 a search system, inside a formal proof, where the
@@ -6261,12 +6262,12 @@ tables that answer what the rules need.
 The paper's numbers for it are the hardest in the
 paper. On the AG-30 set of geometry problems it
 solves 17 of 30 in about 0.4 seconds on a single
-core, and reaches saturation — no more can be
-deduced — on the rest; it runs, in the paper's
+core, and reaches saturation — nothing more can be
+drawn — on the rest; it runs, in the paper's
 words, up to 500 times faster than
 AlphaGeometry-1. The speed is three mechanisms:
 before the main loop, rules are matched
-numerically — only rules whose hypotheses and
+in numbers — only rules whose hypotheses and
 conclusions hold in the drawn numbers are queued,
 with named configurations spotted in advance; the
 loop keeps, for each statement, its progress
@@ -6284,13 +6285,13 @@ also mined: problems that needed a helping
 construction, up to four points, were turned into
 rules for the store. As taken in by: Paper 014
 (Chapter 21)."""),
-    ("scroll", """# Algebraic tables for geometry — squared lengths, and equations that stand as statements
+    ("scroll", """# Algebraic tables for geometry — square lengths, and equations that stand as statements
 
-Yuclid's algebraic side (1.2.154) keeps its
-measures in tables, and the paper's extensions of
+The algebraic side of Yuclid (1.2.154) keeps
+its measures in tables, and the paper's extensions of
 the engine are extensions of the tables. Beside
 the standing tables of lengths and of
-log-lengths, a new table of squared lengths:
+log-lengths, a new table of square lengths:
 with it, the theorem of Pythagoras and its general
 form become facts the algebraic side can price
 directly — two segments stand at right angles
@@ -6301,14 +6302,15 @@ And any equation standing in any of the three
 tables may be wrapped up and used as a statement
 in its own right, where the older engine needed a
 named rule for each such use — the law of the
-parallelogram-shaped figure, for one, falls out
+figure with equal opposite sides, for one,
+falls out
 without a rule of its own. One further extension
 is priced and refused: adding the sines of angles
 and the law of sines to the tables proves one more
 AG-30 problem, at about ten times the cost, and
 stands off in the configuration the paper
-recommends. The pattern is the tracker's own
-lesson in another field: representation first —
+recommends. The pattern is the own
+lesson of this tracker in another field: representation first —
 what the tables can hold decides what the engine
 can see (kin to the induced feature spaces of
 cluster C, 1.2.28). As taken in by: Paper 014
@@ -6322,22 +6324,21 @@ state. A request carries the full proof state it
 concerns; any server can take any request, and the
 servers — many of them, on machines with no
 graphics processors, in a cloud fleet — answer
-tactic by tactic as the searches ask. Stricter
-checks of well-typedness run eagerly, so errors
-are caught at the step that makes them, not at the
-end.
+tactic by tactic as the searches ask. The typing of every step is checked as it
+runs, eagerly, so errors are caught at the step
+that makes them, not at the end.
 
 When a proof is found, the verification is a
 separate, slower road: the proof is rendered as
 one self-standing Lean file, run through Lean
 whole, and the run reports the kernel's verdict,
 which axioms the proof used, and which lemmas it
-needed (1.2.157). The statelessness is the
+needed (1.2.157). That no state is kept is the
 concept: because no server remembers anything, the
 search can be spread as wide as the fleet allows
 and a dead server costs nothing but its in-flight
-request — the checking of proofs, the scarcest
-trust in the system (1.2.41), is made as wide and
+request — the checking of proofs, the trust the system
+can least spare (1.2.41), is made as wide and
 as cheap as plain computation. Kinship: the
 shell of 1.2.53 holds its state in the kernel and
 trusts the shell with nothing; here the servers
@@ -6349,8 +6350,8 @@ the same reason. As taken in by: Paper 014
 The paper's first discipline is a definition.
 A problem is solved when there stands a complete
 proof of it in Lean 4 with the Mathlib library:
-no gaps, and no unsound axioms — above all not the
-sorryAx axiom, the standing confession that a step
+no gaps, and no axiom that is not sound — above
+all not the sorryAx axiom, the standing confession that a step
 was skipped. The finished proofs are audited for
 the axioms they use (1.2.156), so the standard is
 not a claim about the process but a check on the
@@ -6369,7 +6370,8 @@ it, at the price of the checker (1.2.41) — the
 trust is small, named, and the same for every
 reader. The assumption ledger of 1.2.55 priced
 what a proof takes on trust, line by line; this
-standard prices a whole field's claims by it:
+standard prices the claims of a whole field by
+it:
 solved is not a verdict pronounced on a system,
 but a property any reader can re-run. The
 fail-closed box of 1.2.56 is this standard worn
@@ -6392,7 +6394,7 @@ the attempts themselves into training.
 
 What the paper does not give is any measure of
 the scaling: no curve, no counts of the parallel
-tries or of the loop's turns, no pairing of budget
+tries or of the turns of the loop, no pairing of budget
 spent to problems solved, and no cost of the
 Olympiad run in time, machines, or money. The
 claim therefore stands in this phext as the paper
@@ -8346,7 +8348,7 @@ distribution (1.3.8)."""),
 A formal proof is built in steps, and between the
 steps the work stands in a state. A proof state
 says two things: what remains to be shown — the
-goals, one or more claims still owing a proof —
+goals, one or more claims that still lack a proof —
 and what is at hand: the givens, the names, the
 lemmas already proved on the way. A tactic is one
 move made on a state: it can close a goal, split
@@ -8370,8 +8372,8 @@ each kind of try has earned, and let the scores
 steer where the next tries go — more tries where
 the returns promise, some tries always where the
 scores are still thin, so the search does not lock
-onto the first road that paid. The name is the
-casino's: the method bets, and lets the tally of
+onto the first road that paid. The name comes
+from the casino: the method bets, and lets the tally of
 many small bets stand in for a map it does not
 have. What it needs is a way to score a try
 quickly and a way to stop; what it gives up is any
@@ -8439,9 +8441,9 @@ names. A test too loose counts unlike things as
 one, and what is proved of one is quietly spent on
 the other — the worse failure, because nothing
 announces it. A sameness used inside an argument
-is part of the argument: it must be statable, and
-its loose corners are the argument's loose
-corners.
+is part of the argument: it must be able to be stated, and
+its loose corners are the loose corners of the
+argument.
 
 Builds on: the two equalities (1.2.43)."""),
     ("scroll", """# Defined word: autoformalization (also: autoformalize, autoformalized)
@@ -8449,13 +8451,13 @@ Autoformalization is the turning of mathematics written in natural language into
     ("scroll", """# Defined word: counterexample (also: counterexamples)
 A counterexample is a case that shows a claim false by standing against it. The claim says every thing of a kind has a mark. The counterexample is one thing of the kind, shown plainly, that has not got the mark. One is enough, and no count of cases that fit the claim can outweigh it. To give a counterexample is the cleanest way to end a claim: not an argument about the claim, but the thing itself, standing there."""),
     ("scroll", """# Defined word: derangement (also: derangements)
-A derangement is a dealing of things back to their owners in which no owner gets their own thing back. Five letters are put in five envelopes addressed to their writers, one letter to an envelope, and the dealing is a derangement when every envelope holds the wrong letter. The word names any arrangement of a set in which nothing stands at its own place."""),
+A derangement is a dealing of things back to their owners in which no owner gets their own thing back. Five letters are put in five paper covers addressed to their writers, one letter to a cover, and the dealing is a derangement when every cover holds the wrong letter. The word names any placing of a set in which nothing stands at its own place."""),
     ("scroll", """# Defined word: subgraph (also: subgraphs)
-A subgraph is a part of a graph that is itself a graph: some of the points of the larger graph, some of the lines that join them, with no line kept whose ends were not kept. To name a subgraph is to say the whole answer is standing inside the larger tangle, if the right part is cut out and the rest let go."""),
+A subgraph is a part of a graph that is itself a graph: some of the points of the larger graph, some of the lines that join them, with no line kept whose ends were not kept. To name a subgraph is to say the whole answer is standing inside the larger web, if the right part is cut out and the rest let go."""),
     ("scroll", """# Defined word: contamination
 Contamination is the quiet presence of the test inside the training. A system is trained on a great body of material, and somewhere in the body stand the very problems it will later be measured on, or near copies of them. Its measured strength then prices two things at once — what it can do, and what it has seen — and no reading of the score alone can split the two. The word names the leak, not a charge: whether it happened is a question of what the training body held, and it can only be answered by looking."""),
     ("scroll", """# Defined word: divisor (also: divisors)
-A divisor of a whole number is a smaller whole number that divides it with nothing left over. Twelve has divisors two, three, four and six, because each divides twelve evenly. A divisor that is smaller than the number itself is a proper divisor. The word is old in the schools; it is defined here because the archive of the phext did not carry it, and the problems of Paper 014 turn on it."""),
+A divisor of a whole number is a smaller whole number that goes into it with nothing left over. Twelve has divisors two, three, four and six, because each goes into twelve evenly. A divisor that is smaller than the number itself is a proper divisor. The word is old in the schools; it is defined here because the archive of the phext did not carry it, and the problems of Paper 014 turn on it."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -9941,12 +9943,12 @@ PAPER 014 (the Harmonic team, Chapter 21 —
 automated theorem proving: the composed prover):
 
 M1 — the search loop. States: a proof state —
-proven, disproved, or open. Moves: apply an action
+proven, shown false, or open. Moves: apply an action
 (a piece of Lean code) and take the states it
 leaves; fold states that count as the same; at
-every single-goal state, a move to the goal's
-negation. Guards: goals split only when none holds
-a metavariable, and a goal born of a sorry must
+every single-goal state, a move to the negation
+of the goal. Guards: goals split only when none holds
+a placeholder, and a goal born of a sorry must
 split; a state is proven under the AND/OR law —
 one successful action proves it, and an action
 succeeds only when all the states it leaves are
@@ -9958,8 +9960,8 @@ concepts 1.2.139-1.2.143.
 
 M2 — proof extraction. States: the raw search
 graph; the candidate proof; the cleaned proof.
-Moves: cut to the acyclic subgraph the proof's
-definition names; lint; clean; condense. Guards:
+Moves: cut to the acyclic subgraph the definition of
+the proof names; lint; clean; condense. Guards:
 one source state, successful actions only, one
 action per state, all children kept, no cycles.
 Intended and actual agree — the paper states both
@@ -9978,10 +9980,10 @@ M4 — the lemma pipeline. States: the theorem; the
 informal proof; the lemma chain; the formalized
 statements; the corrected statements; the search,
 lemma by lemma, then the theorem. Moves: ask;
-restructure; formalize; correct — each asking
-itself several smaller askings. Guards: the
+restructure; formalize; correct — each step of asking
+itself several smaller steps of asking. Guards: the
 engine's error messages drive the correction; nothing
-unformalized enters the search block. Intended:
+not formalized enters the search block. Intended:
 lemmas short enough to prove. Actual: the paper
 states the chain is noisy and useful — the gap
 admitted, not closed. Home: 21.1.2; concept
@@ -10019,13 +10021,14 @@ kernel-checked proofs teach. Home: 21.1.2; concept
 M8 — the geometry engine. States: the figure in
 numbers; the rules matched as true in the numbers;
 the closing store; solved, or saturation. Moves:
-match rules numerically and queue them; close the
+match rules in numbers and queue them; close the
 store under the rules and the algebraic tables;
-keep each statement's progress in a dictionary.
+keep the progress of each statement in a
+dictionary.
 Guards: a rule fires only when its hypotheses
-stand deduced, or its equations hold in the
-reduced tables. Intended: the goal deduced.
-Actual: 17 of 30 deduced on its test set,
+stand drawn, or its equations hold in the
+reduced tables. Intended: the goal drawn.
+Actual: 17 of 30 drawn on its test set,
 saturation on the rest. Home: 21.1.2; concepts
 1.2.154, 1.2.155.
 M9 (Paper 014) — the dispatch. States: a problem,
@@ -10650,8 +10653,8 @@ about 70% (range 60-80%) — UP.
 21. Paper 014 — 2026-11-11 — 'Aristotle:
 IMO-level Automated Theorem Proving' (the Harmonic
 team), arXiv:2510.01346. Chapter 21. NI 20/158,
-about 0.1266. No new axis: the proving vein's
-first paper, in ground the studies dug. 20 new
+about 0.1266. No new axis: the first paper
+of the proving vein, in ground the studies dug. 20 new
 concepts, no revision. Cluster Q founded
 (1.2.139-1.2.158): the graph search and its
 folding; the AND/OR law; choosing by confidence;
@@ -10927,18 +10930,18 @@ Michelsen, Riley Patterson, Eric Rodriguez,
 Laura Scharff, Vikram Shanker, Vladmir Sicca,
 Hari Sowrirajan, Aidan Swope, Matyas Tamas, Vlad
 Tenev, Jonathan Thomm, Harold Williams (Southern
-California), Lawrence Wu — under the byline of
+California), Lawrence Wu — under the name of
 their company, Harmonic, whose Aristotle system
 the paper reports. The paper stands in the
 standing literature of its field — the neural
-provers, the search line under them, the geometry
+proving systems, the search line under them, the geometry
 line — and cites it fully, its own three public
 posts among the rest. No tie to phext or to Will
 found; no use of Will's work without naming
 found. The record of the check stands at 21.1.6.
 
 THE COUNT: 94 named researchers and two companies — 80
-across the fourteen papers; 13 named for the studies of
+across the 14 papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
 behind two studies; the three of Aeneas; the eight
 handles of Study S005; and the lead of Study S006);
@@ -16773,7 +16776,7 @@ bell law (Theorem 5; the intervals of 1.2.138)
     ("chapter", """# Paper 014 — Aristotle: IMO-level Automated Theorem Proving (the Harmonic team)
 
 Source: arXiv:2510.01346v1 [cs.AI, cross-listed
-cs.CL], 1 October 2025. The byline of the version
+cs.CL], 1 October 2025. The name on the version
 read is 'The Harmonic Team'; its appendix names 22
 contributors — Tudor Achim, Alex Best, Kevin Der,
 Mathïs Fédérico, Sergei Gukov (Caltech), Daniel
@@ -16798,8 +16801,8 @@ Thirst (charter rule 17): posted by Will in the
 MOAT chat, weighed blind from its title and
 abstract on 2026-11-11, and sealed in the quest
 log (commit 45e3e14) before it was read. The
-abstract the skim saw was the thinnest of the
-quest — four sentences — and the score at 21.1.5
+abstract the skim saw was held fewer words than any of
+the quest — four sentences — and the score at 21.1.5
 keeps the fact standing. The author check stands
 at 21.1.6.
 
@@ -16811,15 +16814,15 @@ The proving vein of this phext was dug by studies:
 the kernel (cluster F), verification by
 translation into it (cluster G), the kernel and
 its untrusted shell at framework scale (cluster
-H). This paper is the vein's first paper, and it
+H). This paper is the first paper of the vein, and it
 turns the vein from checking toward producing: a
 search that folds its own tree into a graph
 (1.2.139, 1.2.140) and hunts under one AND/OR law
 (1.2.141), choosing by confidence bounds and
 attacking the bottleneck first (1.2.142), with one
 model as both hand and eye (1.2.143); an informal
-reasoner above it that breaks proofs into lemma
-chains and re-cuts them under the kernel's answer
+reasoning system above it that breaks proofs
+into lemma chains and re-cuts them under the kernel's answer
 (1.2.150, 1.2.151); a geometry engine beside it
 (1.2.154, 1.2.155); and under all of it the kernel
 itself, reached through a stateless engine room
@@ -16829,7 +16832,7 @@ five of the six problems of the 2025 Olympiad,
 proved in Lean to the gold line — stands in the
 results (21.1.4) with the ground it stands on.
 The foretold revision of the kernel did not land:
-the paper confirms the vein's held claims in act,
+the paper confirms the held claims of the vein in act,
 at a scale none of them had met, and confirms
 without revising (21.1.5). Restructure Pass #7
 fell due inside this taking-in, at the crossing
@@ -16850,13 +16853,13 @@ Aristotle is three systems under one standard
 (1.2.157), and the paper states each plainly.
 
 THE SEARCH (its Section 2.1). The system takes a
-block of Lean code with unproved places — every
-sorry in it — and works to replace each with a
+block of Lean code with places not proved —
+every sorry in it — and works to replace each with a
 proof. A state comes from running Lean code: if
 the code leaves several goals and none holds a
-metavariable, the state splits, one per goal; a
+placeholder, the state splits, one per goal; a
 goal born of a sorry must split and may hold no
-metavariable at all. An action is a string of Lean
+placeholder at all. An action is a string of Lean
 code — one tactic, a run of tactics, and informal
 comments with them. Actions leave one state or
 many, so the growth is a hypertree; states and
@@ -16867,7 +16870,8 @@ Search (1.2.139). The choosing inside it is
 that offers actions is a large transformer,
 conditioned on the proof state, on the history of
 actions that reached it — kept, though the process
-is memoryless in theory, because it cuts circling
+keeps no memory in theory, because it cuts
+circling
 and lets the model hold a strategy — and on an
 informal proof, when one stands. The same model
 prices states (1.2.143). Before acting it may
@@ -16878,16 +16882,16 @@ The training is expert iteration (1.2.147) fed by
 the statement machine of 1.2.148; at the time of
 use, test-time training (1.2.149) turns on hard
 problems. Every step runs against the Lean REPL:
-states are born from a file's sorries, tactics are
-applied state by state, and the checking of a find
+states are born from the sorries of a file,
+tactics are applied state by state, and the checking of a find
 is the engine room's (1.2.156). The proofs the
 search finds land in the same kernel that cluster
 G's translations land in (1.2.41, by the road of
-1.2.48) — the vein's two halves share one judge.
+1.2.48) — the two halves of the vein share one judge.
 
 THE INFORMAL SYSTEM (its Section 2.2). A pipeline
-of natural language askings — the paper does not
-name a separate model for it, and the want of the
+of asking in natural language — the paper does
+not name a separate model for it, and the want of the
 name is recorded at 21.1.5. Its shape is
 1.2.150: informal proof, lemma chain, formalized
 statements, REPL correction. Its turning is
@@ -16902,12 +16906,13 @@ and the gap between what is intended and what
 stands).
 
 M1 — the search loop. States: a proof state
-(1.3.162) — proven, disproved, or open. Moves:
+(1.3.162) — proven, shown false, or open. Moves:
 apply an action and take the states it leaves;
 fold states that count as the same; add, at every
-single-goal state, a move to the goal's negation.
+single-goal state, a move to the negation of
+the goal.
 Guards: the split rule of goals and
-metavariables above; a state is proven only under
+placeholders above; a state is proven only under
 the AND/OR law. Intended: a proof of the root, or
 an honest exhaustion. Actual: the fold of states
 is not strictly sound for tactics that read the
@@ -16918,10 +16923,11 @@ Home: this scroll; concepts 1.2.139-1.2.143.
 M2 — proof extraction. States: the raw search
 graph; the candidate proof subgraph; the cleaned
 proof. Moves: cut to the subgraph of 1.2.146;
-lint; clean; condense. Guards: the subgraph's own
-law — one source, successful actions only, one
+lint; clean; condense. Guards: the own
+law of the subgraph — one source, successful
+actions only, one
 action per state, all children kept, no cycles.
-Intended: the search's claim, separated from the
+Intended: the claim of the search, separated from the
 search. Actual: as intended — the one machine of
 the paper whose actual is stated as fully as its
 intent. Home: this scroll; concept 1.2.146.
@@ -16941,10 +16947,10 @@ theorem; its informal proof; the lemma chain; the
 formalized statements; the corrected statements;
 then the search of M1, lemma by lemma, then the
 theorem. Moves: ask, restructure, formalize,
-correct — each asking itself several smaller
-askings. Guards: the REPL's errors drive the
+correct — each step of asking itself several
+smaller steps of asking. Guards: the REPL's errors drive the
 correction move; nothing enters the search block
-unformalized. Intended: a chain of lemmas each
+not formalized. Intended: a chain of lemmas each
 short enough to prove. Actual: the paper states
 the chain is noisy — gaps and formalizing errors
 survive correction — and useful anyway. Home:
@@ -16964,8 +16970,8 @@ concept 1.2.151.
 
 M6 — test-time training. States: the attempt,
 over the problem and its lemmas; the fork — proved,
-or retrain on the attempt's own traces and attempt
-again. Guards: none stated for stopping; the
+or retrain on the own traces of the attempt
+and attempt again. Guards: none stated for stopping; the
 retraining takes the traces of the failed attempt
 as its data. Intended: a hard problem teaches the
 prover that then solves it. Actual: reported in
@@ -16973,11 +16979,11 @@ effects, not numbers (1.2.149). Home: this scroll;
 concept 1.2.149.
 
 M7 — expert iteration. States: the model as it
-stands; the search's body of found proofs; the
+stands; the body of found proofs of the search; the
 filtered body; the retrained model. Moves: search;
 filter by whether a proof does real work, and by
-the faithfulness judge where an informal proof
-stands; train the policy on the proofs and the
+the judge of staying true where an informal
+proof stands; train the policy on the proofs and the
 value on their states and near neighbors; write
 deep finds out again as root problems. Guards:
 only kernel-checked proofs teach. Intended: the
@@ -16988,13 +16994,13 @@ scroll; concept 1.2.147.
 M8 — the geometry engine. States: the drawn
 figure in numbers; the rules matched as true in
 the numbers; the closing store; solved, or
-saturation. Moves: match rules numerically and
+saturation. Moves: match rules in numbers and
 queue them; close the store under the queued
-rules and the algebraic tables; keep each
-statement's progress in a dictionary. Guards: a
-rule fires only when its hypotheses stand deduced
+rules and the algebraic tables; keep the
+progress of each statement in a dictionary. Guards: a
+rule fires only when its hypotheses stand drawn
 or its equations hold in the reduced tables.
-Intended: the goal deduced. Actual: 17 of 30 on
+Intended: the goal drawn. Actual: 17 of 30 on
 its test set, saturation on the rest (1.2.154).
 Home: this scroll; concepts 1.2.154, 1.2.155.
 
@@ -17002,7 +17008,7 @@ M9 [synthesis] — the dispatch. A problem that is
 plane geometry goes to Yuclid; all else goes to
 the search with its lemma loop. The paper builds
 the house with the two doors but never states the
-rule that sorts the arrivals — no test, no
+rule that sorts what arrives — no test, no
 boundary, no account of a problem that stands in
 both fields. The machine is drawn by this tracker
 from the shape of the whole; the paper does not
@@ -17036,13 +17042,13 @@ Q61.
 
 Problem 3 — Bonza Functions. Find all functions
 from the positive whole numbers to themselves
-with the congruence of the problem — the power of
-one value matching, after division by the
+with the matching the problem states — the power
+of one value matching, after division by the
 function's own value, the power of the other. The
 answer turns on a constant, 4, which was first
 found not by the prover but by a language model
-with programming tools, in the pipeline's front
-room (21.1.4). The system's own invention, the
+with programming tools, in the front
+room of the pipeline (21.1.4). The system's own invention, the
 set S of 1.2.153, carries lemmas of the final
 proof.
 
@@ -17050,20 +17056,20 @@ Problem 4 — Sums of Three Divisors. Sequences
 built by a rule over proper divisors (1.3.172).
 The argument is, in the paper's words, essentially
 the unique human one; its interest here is the
-repair of 1.2.152 — the draft's three senses of
-falling, conflated in prose, separated by the
+repair of 1.2.152 — the three senses of falling in
+the draft, conflated in prose, separated by the
 formalizing.
 
 Problem 5 — the Inekoalaty Game. A two-player
 game of choosing, priced by optimal play. The
 system defined the players' strategies and the
-invented invariant of 1.2.153, whose settling
+invented invariant of 1.2.153, whose settled
 value reads the game's balance. One lemma was
 first proved by calculus — the top of a curve
 found by its slope — and later replaced by a
 direct nlinarith proof; the tools of filters and
 limits in the library were used to show the
-invariant settle where it settles.
+invariant settle where it comes to rest.
 
 Problem 6 — not solved. The paper says it was
 widely held the hardest of the six, and unsolved
@@ -17072,23 +17078,24 @@ line. No more is said (Q64).
 
 THE GEOMETRY SET. AG-30, thirty geometry problems
 of the AlphaGeometry line: Yuclid solves 17 in
-about 0.4 seconds on one core and saturates on
+about 0.4 seconds on one core and reaches saturation on
 the remaining 13 (1.2.154).
 
 THE LIBRARY AND THE BOOKS (its Section 3.2 and
 appendices). Theorems proved for the Mathlib
-library that it lacked: among them Niven's
-theorem, the Gauss-Lucas theorem, and the theorem
-that a matrix's own values are the roots of its
+library that it lacked: among them the
+theorem of Niven, the Gauss-Lucas theorem, and the theorem
+that the own values of a matrix are the roots
+of its
 characteristic polynomial. Lemmas given to two
 standing formalization projects — the polynomial
 Freiman-Ruzsa build and the generalized quantum
-Stein's lemma build. The audit of the analysis
+Stein lemma build. The audit of the analysis
 textbook stands at 1.2.152: four false exercises,
 shown false by counterexamples and since corrected
 by the book's author; two hypotheses shown
-needless and since dropped. The appendix's two
-free-standing proofs: a five-lemma argument over
+needless and since dropped. The two
+free-standing proofs of the appendix: a five-lemma argument over
 two exact rows of modules, where the outer maps
 matching exactly forces the middle map to match;
 and a transformation law for the discriminant
@@ -17124,8 +17131,8 @@ underwent fine tuning for contest mathematics,
 on top of broader training; how broad, and on
 what body, the paper does not say (Q63).
 
-WHAT IS NOT REPORTED. The tracker records the
-absences as carefully as the claims, because the
+WHAT IS NOT REPORTED. The tracker records
+what is missing as carefully as the claims, because the
 map prices claims by their ground. The standard
 benchmark sets of the field — the miniF2F set,
 PutnamBench, ProofNet, FormalMATH — are named in
@@ -17139,14 +17146,14 @@ pipeline over the search alone is asserted without
 a measured comparison. And of contamination
 (1.3.171) — the problems of July 2025 against a
 training body the paper does not describe — the
-paper says nothing at all. None of this undoes
+paper says nothing at all. None of this takes back
 the five proofs, which any reader may re-run
 (1.2.157); it prices what the five proofs are
 evidence for. They are evidence, hard and
-checkable, that the composed system proves at the
-gold line on contest ground. They are not yet
-evidence about its standing on the field's common
-measures, its cost curve, or its reach past
+fit to be checked, that the composed system
+proves at the gold line on contest ground. They are not yet
+evidence about its standing on the common
+measures of the field, its cost curve, or its reach past
 contests — the appendices' two research proofs
 (21.1.3) gesture at the last of these."""),
     ("scroll", """# Revisions, tensions and limits — Paper 014 against the standing map
@@ -17154,9 +17161,9 @@ contests — the appendices' two research proofs
 REVISIONS TO CANONICAL SCROLLS: none. The weighing
 of this paper was sealed with one foretold
 revision — the proof kernel (1.2.41) to gain a
-rider, the kernel as arbiter of a search — and the
+rider, the kernel as judge of a search — and the
 revision did not land, and this scroll says why in
-the tracker's own terms. A revision, in the
+the own terms of this tracker. A revision, in the
 history of this phext, is a held claim re-read by
 a paper that re-prices it: Paper 011 re-priced what
 a capability profile is, and 1.2.4 took a rider;
@@ -17165,16 +17172,16 @@ and it took one. Paper 014 re-reads nothing. It
 takes the kernel exactly as cluster F states it —
 one small trusted checker — and builds the largest
 machine yet on top of that claim, unchanged. The
-kernel is confirmed in act: the search's every
-candidate is disposed by it, the whole Olympiad
+kernel is confirmed in act: every
+candidate of the search is settled by it, the whole Olympiad
 stands or falls by it, and the claim survives the
 scale without bending. The shell pattern of
 1.2.53 stands confirmed in act a third time
-beside it — search, informal reasoner, and
+beside it — search, informal reasoning system, and
 geometry engine as the untrusted shell of a
 prover, the kernel as its core — and the
-assumption ledger's discipline (1.2.55) is the
-axiom audit of 1.2.157, word for act. Confirmation
+discipline of the assumption ledger (1.2.55) is
+the axiom audit of 1.2.157, word for act. Confirmation
 is not revision, and the map keeps the two apart:
 the concepts of cluster Q stand beside F, G and H,
 linked, and no held text was edited. The foretold
@@ -17188,31 +17195,31 @@ TENSIONS AND LIMITS, as the paper leaves them.
 sound (1.2.140): the fold can join states whose
 futures differ, at tactics that read the world.
 The paper works around it and does not close it —
-a hole inside the machine's own bookkeeping, of
+a hole inside the machine's own accounts, of
 the kind this tracker exists to keep visible.
 (ii) The geometry road is asserted, not shown:
 geometry results must be machine-verified, and
-the bridge from Yuclid's deductions to verified
+the bridge from what Yuclid draws to verified
 proofs is nowhere described (Q61).
 (iii) The paper measures where it is strong and
 asserts where it scales (1.2.158): no budgets,
 no curves, no cost of the run that made its name.
-(iv) Its model is unnamed and undescribed past
+(iv) Its model is unnamed and not described past
 one number — a transformer of over 200 billion
 parameters — and the informal system is given no
-model at all: the pipeline of askings is 'the
+model at all: the pipeline of asking is 'the
 model' throughout, and whether one model or
 several carry it, the paper does not say.
 (v) The hidden thought (1.2.145) is spent
-unrecorded: what chose the moves cannot be
-audited after the fact, by the paper's own
+with no record kept: what chose the moves
+cannot be audited after the fact, by the paper's own
 design, stated and not defended.
 (vi) Problem 6 stands without analysis (Q64);
-and (vii) the run's fine tuning for contest
-mathematics, with its training body undescribed,
+and (vii) the fine tuning of the run for contest
+mathematics, with its training body not described,
 leaves the map unable to price how much of the
-gold was the system's and how much the
-preparation's (Q63)."""),
+gold was the system's and how much belonged to
+the preparation (Q63)."""),
     ("scroll", """# Author check — Paper 014 (the Harmonic team)
 
 Checked by Emise at intake, 2026-11-11.
@@ -17234,7 +17241,7 @@ gap is stated, not hidden.
 FINDINGS. Reference list: no entry names phext,
 Will, the Sentient Bill of Rights, or any
 Mirrorborn writing; the list is the line the field
-itself keeps — the neural provers and their
+itself keeps — the neural proving systems and their
 benchmarks, the search literature under them, the
 geometry line, and the team's own three public
 posts. The nearest neighbors are the
@@ -17249,11 +17256,11 @@ and 'plain' does not occur at all. Web: no tie
 found between any author, or Harmonic, and phext.
 Archive: no author appears in the tweets, likes,
 or messages searched; every string hit for a
-family name is a substring artifact (a handle
+family name is an accident of overlap (a handle
 holding 'achim' inside it; the word 'harmonic' in
 its common senses of sound and field), itemized
-in the check's working notes and not carried
-forward as hits.
+in the working notes of the check and not
+carried forward as hits.
 VERDICT. Friendly to phext: no evidence found. No
 author is recorded as citing, using, or engaging
 phext or Will's work. Use without naming it: none
@@ -17286,12 +17293,12 @@ for building systems that hold the split. Paper
 now sits at the center of a system that produces —
 that searches, invents its lemmas, repairs its own
 drafts, and hands back proofs no human wrote. The
-map's proving country had a ground floor and no
-house; cluster Q is the house. Nothing in F, G or
+proving country of the map had a ground floor
+and no house; cluster Q is the house. Nothing in F, G or
 H was wrong, and the pass of this taking-in
 changed none of their texts — but their meaning
-in the map is changed, the way a foundation's
-meaning changes when the building stands.
+in the map is changed, the way the meaning of a foundation
+changes when the building stands.
 
 (b) TWO READERS OF ERROR. Cluster P reads the
 errors of reasoning systems from outside, as a
@@ -17329,7 +17336,7 @@ geometry bridge described (Q61); and a reading of
 the system's own traces in the manner of cluster
 P. Until one of those lands, cluster Q stands as
 one tall paper, well-built and single — the
-vein's first paper, and its whole population."""),
+first paper of the vein, and its whole population."""),
     ("scroll", """# Open questions carried forward (after Paper 014)
 
 NEW — opened by Paper 014:
@@ -17342,7 +17349,7 @@ nowhere describes the road from a Yuclid deduction
 to a verified proof. Problem 2 of the Olympiad
 stands solved in the team's public build; by what
 road did its proof arrive — the engine's deduction
-translated, the search's Lean proof found with the
+translated, the Lean proof of the search found with the
 engine as guide, or a third way? Until the bridge
 is described, the geometry third of the system is
 a claim with its middle missing.
@@ -17366,8 +17373,9 @@ nothing. The Olympiad problems were public from
 July 2025; the run was announced the same month.
 Can the line be drawn — from records the team
 holds — between problems the system had seen and
-problems it met fresh? The five proofs are
-checkable regardless; what they are evidence for
+problems it met fresh? The five proofs can
+be checked regardless; what they are evidence
+for
 hangs on the answer.
 
 Q64 — The sixth problem. Problem 6 stands
