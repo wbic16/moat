@@ -8735,8 +8735,8 @@ the balance of the whole is carried, as the drawings
 keep showing, by the Unknown.
 
 How this section covers itself. The lists that follow show the
-registry as drawn the time after the twelfth, from the phext as it
-stood at the taking-in of Paper 012 (its sha256 stands in the
+registry as drawn the fourteenth time, from the phext as it
+stood at the taking-in of Paper 014 (its sha256 stands in the
 registry file kept with the tracker): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
@@ -8757,7 +8757,14 @@ surrogate, separable, multiplier — already stand in the archive, and
 the names it needed stand as addresses. The drawing after that adds
 no such word: Paper 013 coined none — its field words stand in the
 foundations as plain words, and the names it needed stand as
-addresses. In the living registry — the registry file
+addresses. The fourteenth drawing adds six more such
+words: autoformalization (1.3.167), counterexample
+(1.3.168), derangement (1.3.169), subgraph (1.3.170),
+contamination (1.3.171) and divisor (1.3.172), coined
+for the proving country Paper 014 opened; the field
+words of Paper 014 besides stand in the foundations
+it added (1.3.162-1.3.166), and the names it needed
+stand as addresses. In the living registry — the registry file
 kept with the tracker, the one the Lean check runs over — the six
 scrolls of this section stand entered like any other scroll: True,
 on the ground of stipulation, pages of the record itself, set down
@@ -9549,6 +9556,49 @@ was drawn from the built phext as it then stood; its
 sha256 stands in the registry file kept with the
 tracker, and the Lean model was re-checked over the
 new registry the same day; its instance theorem
+holds.
+
+Thirteenth drawing (2026-11-11, the taking-in of
+Paper 013): twenty-three scrolls entered the phext
+for the first time — eight concepts, six foundations
+and the nine scrolls of a chapter (first entries 23;
+living scrolls 452). No held scroll was carried in a
+new form. One check entered among the verified: the
+eleventh author check (20.1.6), True by receipt.
+False stands empty still. The registry was drawn
+from the built phext as it then stood (sha256
+3ddbc5c3724f0d49cdc67d78e06bd3a74d1f7a72d2c97923af89910f42f0dcf8).
+The re-check run at the taking-in did not check this
+drawing: the model on the ranch still held the
+registry of the drawing before, the new drawing
+never having been put into it, and that run's word
+that the instance holds does not stand. The drawing
+was put into a copy of the model kept beside the
+run's own, on aletheia-core, and checked there the
+same morning (2026-11-11, 07:38 CST); its instance
+theorem holds there, resting on propext alone. The
+prose of this drawing is entered only now, with the
+fourteenth's — its own run left it unwritten.
+
+Fourteenth drawing (2026-11-11, the taking-in of
+Paper 014): forty scrolls entered the phext for the
+first time — twenty concepts, eleven foundations
+and defined words and the nine scrolls of a chapter
+(first entries 40; living scrolls 492). No held
+scroll was carried in a new form. Restructure Pass
+#7 fell due inside the taking-in — the count of
+concepts crossed 140 as the chapter was taken in —
+and stands logged at 1.1.5: no merges, no splits,
+no endings, and no standing moved under it. One
+check entered among the verified: the twelfth
+author check (21.1.6), True by receipt. False
+stands empty still. The registry was drawn from the
+built phext as it then stood; its sha256 stands in
+the registry file kept with the tracker, and the
+Lean model was re-checked over the new registry the
+same day — the drawing entered into the model in
+full, its entry count first checked against the
+registry's own count — and its instance theorem
 holds."""),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
@@ -10382,6 +10432,37 @@ over a class and the price at a signal. The
 drawing brings a tenth author check
 (Chapter 19), also True by receipt. False still
 stands empty after twelve papers and six studies.
+The count of the drawing events stands at 1.4.6.
+
+THE COUNTS, AT THE THIRTEENTH DRAWING (Paper 013
+taken in, 2026-11-11). The phext stands at 452
+scrolls; the living registry stands exact at 452:
+True 220 (194 by definition, 26 by receipt), Unknown
+232 (197 by attribution, 20 by synthesis, 13 open, 2
+by estimate), False 0, Fiction 0. The drawing added
+twenty-three statements to the book: eight
+concepts, six foundations, and the nine scrolls of a
+chapter. No held statement was carried in a new
+form. The thirteenth drawing brings an eleventh
+author check (Chapter 20), also True by receipt.
+False still stands empty after thirteen papers and
+six studies. The count of the drawing events stands
+at 1.4.6.
+
+THE COUNTS, AT THE FOURTEENTH DRAWING (Paper 014
+taken in, 2026-11-11). The phext stands at 492
+scrolls; the living registry stands exact at 492:
+True 233 (206 by definition, 27 by receipt), Unknown
+259 (222 by attribution, 21 by synthesis, 14 open, 2
+by estimate), False 0, Fiction 0. The drawing added
+forty statements to the book: twenty concepts,
+eleven foundations and defined words, and the nine
+scrolls of a chapter. No held statement was carried
+in a new form. Restructure Pass #7 fell due inside
+the taking-in, and no standing moved under it. The
+fourteenth drawing brings a twelfth author check
+(Chapter 21), also True by receipt. False still
+stands empty after fourteen papers and six studies.
 The count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at
