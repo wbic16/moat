@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "6a29185e9794b8601b8c1249e7527c70c6a6d39fb766970438a8b0da70440cac"
+EXPECTED_SHA = "6c3fabd8dfcf357f15fa07c42b11b2333840e153c6db1f7fec50eb53da2f1b92"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -410,7 +410,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/19.1.6": "Paper 012 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/20.1.1": "Paper 013 delta: A Theory of Cross-Validation Variance -- eight concepts (1.2.131-1.2.138), no revision, the pricing of the spread of a judging, taken in as the sixth paper of the Thirst (rule 17), picked by the quest from the listings of the day",
     "1.1.1/1.1.1/20.1.6": "Paper 013 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
-    "1.1.1/1.1.1/21.1.1": "Paper 014 delta: Aristotle: IMO-level Automated Theorem Proving -- twenty concepts (1.2.139-1.2.158), no revision, the proving vein's first paper and the founding of cluster Q, taken in as the seventh paper of the Thirst (rule 17), posted by Will in the MOAT chat",
+    "1.1.1/1.1.1/21.1.1": "Paper 014 delta: Aristotle: IMO-level Automated Theorem Proving -- twenty concepts (1.2.139-1.2.158), no revision, the first paper of the proving vein and the founding of cluster Q, taken in as the seventh paper of the Thirst (rule 17), posted by Will in the MOAT chat",
     "1.1.1/1.1.1/21.1.6": "Paper 014 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
     "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 55 drawn out under rule 13 (42 stated, 13 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found",

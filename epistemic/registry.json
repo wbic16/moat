@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "6a29185e9794b8601b8c1249e7527c70c6a6d39fb766970438a8b0da70440cac",
+ "phext_sha256": "6c3fabd8dfcf357f15fa07c42b11b2333840e153c6db1f7fec50eb53da2f1b92",
  "extracted": "2026-11-11",
  "entries": [
   {
@@ -3870,7 +3870,7 @@
   {
    "id": 484,
    "coordinate": "1.1.1/1.1.1/21.1.1",
-   "claim": "Paper 014 delta: Aristotle: IMO-level Automated Theorem Proving -- twenty concepts (1.2.139-1.2.158), no revision, the proving vein's first paper and the founding of cluster Q, taken in as the seventh paper of the Thirst (rule 17), posted by Will in the MOAT chat",
+   "claim": "Paper 014 delta: Aristotle: IMO-level Automated Theorem Proving -- twenty concepts (1.2.139-1.2.158), no revision, the first paper of the proving vein and the founding of cluster Q, taken in as the seventh paper of the Thirst (rule 17), posted by Will in the MOAT chat",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2510.01346"
