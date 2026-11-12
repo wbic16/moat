@@ -2,32 +2,32 @@
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
   "chars": 17811,
-  "title": "research.phext \u2014 R&D Tracker world-model"
+  "title": "research.phext — R&D Tracker world-model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 32969,
-  "title": "World-model narrative \u2014 v21 (after Paper 016, 2026-11-12)"
+  "chars": 34383,
+  "title": "World-model narrative — v22 (after Study S008, 2026-11-12)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 15335,
+  "chars": 16078,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
   "chars": 23444,
-  "title": "Research Oracle \u2014 definition, metric, ledger"
+  "title": "Research Oracle — definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 41403,
+  "chars": 42910,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
   "chars": 21042,
-  "title": "Research Oracle \u2014 detection list"
+  "title": "Research Oracle — detection list"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.1",
@@ -72,7 +72,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.9",
   "chars": 854,
-  "title": "Concept: Firm composition patterns \u2014 mixed vs separate, human vs AI-only"
+  "title": "Concept: Firm composition patterns — mixed vs separate, human vs AI-only"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.10",
@@ -82,7 +82,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.11",
   "chars": 1247,
-  "title": "Concept: Wages as bids \u2014 shadow value and sorting"
+  "title": "Concept: Wages as bids — shadow value and sorting"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.12",
@@ -97,7 +97,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.14",
   "chars": 3185,
-  "title": "Concept: Measurement agenda \u2014 what to track instead of benchmark scores"
+  "title": "Concept: Measurement agenda — what to track instead of benchmark scores"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.15",
@@ -107,7 +107,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.16",
   "chars": 986,
-  "title": "Concept: Runtime self-improvement \u2014 the collapsed optimization loop"
+  "title": "Concept: Runtime self-improvement — the collapsed optimization loop"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.17",
@@ -172,7 +172,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.29",
   "chars": 1954,
-  "title": "Concept: Mixture of experts \u2014 gating as learned routing over specialists"
+  "title": "Concept: Mixture of experts — gating as learned routing over specialists"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.30",
@@ -197,7 +197,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.34",
   "chars": 1852,
-  "title": "Concept: Fake quadrics \u2014 same rational invariants, different manifold"
+  "title": "Concept: Fake quadrics — same rational invariants, different manifold"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.35",
@@ -227,12 +227,12 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.40",
   "chars": 681,
-  "title": "Concept: Propositions as types \u2014 proofs are programs"
+  "title": "Concept: Propositions as types — proofs are programs"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.41",
   "chars": 896,
-  "title": "Concept: The proof kernel \u2014 one small trusted checker"
+  "title": "Concept: The proof kernel — one small trusted checker"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.42",
@@ -242,7 +242,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.43",
   "chars": 1029,
-  "title": "Concept: The two equalities \u2014 by computation, and as a claim"
+  "title": "Concept: The two equalities — by computation, and as a claim"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.44",
@@ -252,37 +252,37 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.45",
   "chars": 723,
-  "title": "Concept: Strict positivity \u2014 a type may not eat itself"
+  "title": "Concept: Strict positivity — a type may not eat itself"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.46",
   "chars": 1024,
-  "title": "Concept: Universes and imax \u2014 every type lives one floor up"
+  "title": "Concept: Universes and imax — every type lives one floor up"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.47",
   "chars": 1056,
-  "title": "Concept: Consistency \u2014 the empty claim stays empty"
+  "title": "Concept: Consistency — the empty claim stays empty"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.48",
   "chars": 1067,
-  "title": "Concept: Verification by translation \u2014 prove the model, and the translator is trusted"
+  "title": "Concept: Verification by translation — prove the model, and the translator is trusted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.49",
   "chars": 1007,
-  "title": "Concept: Backward functions \u2014 a borrow handed back is a value plus a put-back"
+  "title": "Concept: Backward functions — a borrow handed back is a value plus a put-back"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.50",
   "chars": 926,
-  "title": "Concept: LLBC \u2014 a borrow calculus with no memory in it"
+  "title": "Concept: LLBC — a borrow calculus with no memory in it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.51",
   "chars": 780,
-  "title": "Concept: Failure as a value \u2014 ok, fail, div"
+  "title": "Concept: Failure as a value — ok, fail, div"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.52",
@@ -297,7 +297,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.54",
   "chars": 913,
-  "title": "Concept: Receipt before bytes \u2014 the record is written before the act"
+  "title": "Concept: Receipt before bytes — the record is written before the act"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.55",
@@ -312,7 +312,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.57",
   "chars": 959,
-  "title": "Concept: Skeleton \u2014 program structure given as a specification"
+  "title": "Concept: Skeleton — program structure given as a specification"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.58",
@@ -347,7 +347,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.64",
   "chars": 1215,
-  "title": "Concept: Code erosion \u2014 complexity mass piling into the hardest functions"
+  "title": "Concept: Code erosion — complexity mass piling into the hardest functions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.65",
@@ -357,7 +357,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.66",
   "chars": 914,
-  "title": "Concept: Sparse for one query, whole over all queries \u2014 so nothing can be thrown away"
+  "title": "Concept: Sparse for one query, whole over all queries — so nothing can be thrown away"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.67",
@@ -372,12 +372,12 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.69",
   "chars": 1091,
-  "title": "Concept: Reference queries \u2014 the only trained part, distilled into a frozen model"
+  "title": "Concept: Reference queries — the only trained part, distilled into a frozen model"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.70",
   "chars": 1049,
-  "title": "Concept: Top-p at every level \u2014 the budget follows the mass"
+  "title": "Concept: Top-p at every level — the budget follows the mass"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.71",
@@ -387,27 +387,27 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.72",
   "chars": 996,
-  "title": "Concept: The effective-p trap \u2014 depth taxes the threshold"
+  "title": "Concept: The effective-p trap — depth taxes the threshold"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.73",
   "chars": 872,
-  "title": "Concept: The process in memory \u2014 text, data, and stack"
+  "title": "Concept: The process in memory — text, data, and stack"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.74",
   "chars": 816,
-  "title": "Concept: The stack frame \u2014 one record for each live call"
+  "title": "Concept: The stack frame — one record for each live call"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.75",
   "chars": 887,
-  "title": "Concept: The frame ceremony \u2014 prolog and closing code"
+  "title": "Concept: The frame ceremony — prolog and closing code"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.76",
   "chars": 932,
-  "title": "Concept: The overflow \u2014 a write past the end of a buffer"
+  "title": "Concept: The overflow — a write past the end of a buffer"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.77",
@@ -417,102 +417,102 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.78",
   "chars": 1043,
-  "title": "Concept: Shellcode \u2014 code delivered as data"
+  "title": "Concept: Shellcode — code delivered as data"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.79",
   "chars": 1029,
-  "title": "Concept: Guessing the address \u2014 the stack starts at the same place"
+  "title": "Concept: Guessing the address — the stack starts at the same place"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.80",
   "chars": 1144,
-  "title": "Concept: The wide landing \u2014 sled, egg, and the price of a guess"
+  "title": "Concept: The wide landing — sled, egg, and the price of a guess"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.81",
   "chars": 950,
-  "title": "Concept: A design system \u2014 one shared set of parts and rules"
+  "title": "Concept: A design system — one shared set of parts and rules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.82",
   "chars": 872,
-  "title": "Concept: The document beside the part \u2014 machine-readable docs as part of the component"
+  "title": "Concept: The document beside the part — machine-readable docs as part of the component"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.83",
   "chars": 1095,
-  "title": "Concept: One surface for people and machines \u2014 the command line as the shared tool"
+  "title": "Concept: One surface for people and machines — the command line as the shared tool"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.84",
   "chars": 1001,
-  "title": "Concept: A theme is data \u2014 the look as a set of named values"
+  "title": "Concept: A theme is data — the look as a set of named values"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.85",
   "chars": 1018,
-  "title": "Concept: Swizzle \u2014 owning the source as the way out"
+  "title": "Concept: Swizzle — owning the source as the way out"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.86",
   "chars": 933,
-  "title": "Concept: Conventions a tool can check \u2014 rules with tests, and a ratchet"
+  "title": "Concept: Conventions a tool can check — rules with tests, and a ratchet"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.87",
   "chars": 1065,
-  "title": "Concept: Records that govern \u2014 standing by approval: draft, current, set aside"
+  "title": "Concept: Records that govern — standing by approval: draft, current, set aside"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.88",
   "chars": 1123,
-  "title": "Concept: The vibe tests \u2014 a system measured by what a fresh agent can build with it"
+  "title": "Concept: The vibe tests — a system measured by what a fresh agent can build with it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.89",
   "chars": 912,
-  "title": "Concept: Build-to-learn \u2014 the artifact made by hand is the lesson"
+  "title": "Concept: Build-to-learn — the artifact made by hand is the lesson"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.90",
   "chars": 895,
-  "title": "Concept: The built stack \u2014 each layer of the framework made on the one before"
+  "title": "Concept: The built stack — each layer of the framework made on the one before"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.91",
   "chars": 1290,
-  "title": "Concept: Core and scaffold \u2014 the written part and the given part, split by marks in the source"
+  "title": "Concept: Core and scaffold — the written part and the given part, split by marks in the source"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.92",
   "chars": 1124,
-  "title": "Concept: Assessment by reconstruction \u2014 the landmarks of the field, rebuilt with one's own code"
+  "title": "Concept: Assessment by reconstruction — the landmarks of the field, rebuilt with one's own code"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.93",
   "chars": 1106,
-  "title": "Concept: The progress ledger and the gate \u2014 completion as a record, not a claim"
+  "title": "Concept: The progress ledger and the gate — completion as a record, not a claim"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.94",
   "chars": 1103,
-  "title": "Concept: The update-preservation partition \u2014 the student's work stands outside the updates of the course"
+  "title": "Concept: The update-preservation partition — the student's work stands outside the updates of the course"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.95",
   "chars": 1205,
-  "title": "Concept: The autograd tape \u2014 operations recorded, then walked back"
+  "title": "Concept: The autograd tape — operations recorded, then walked back"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.96",
   "chars": 1120,
-  "title": "Concept: Answers in the open \u2014 a course that does not rest on hiding its solutions"
+  "title": "Concept: Answers in the open — a course that does not rest on hiding its solutions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.97",
   "chars": 943,
-  "title": "Concept: Measure, then change \u2014 the order of the optimization modules"
+  "title": "Concept: Measure, then change — the order of the optimization modules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.98",
@@ -522,17 +522,17 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.99",
   "chars": 1173,
-  "title": "Concept: Clean maps and the perturbation bound \u2014 Arn(M) at most Crit of the fixed locus"
+  "title": "Concept: Clean maps and the perturbation bound — Arn(M) at most Crit of the fixed locus"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.100",
   "chars": 1111,
-  "title": "Concept: The Arnold number of a group \u2014 clean group actions as a source of maps with few fixed points"
+  "title": "Concept: The Arnold number of a group — clean group actions as a source of maps with few fixed points"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.101",
   "chars": 1504,
-  "title": "Concept: Stretching films \u2014 the move that lowers Crit(Fix(g))"
+  "title": "Concept: Stretching films — the move that lowers Crit(Fix(g))"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.102",
@@ -542,17 +542,17 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.103",
   "chars": 1193,
-  "title": "Concept: The floor that stands \u2014 lower bounds from the minimal Chern number"
+  "title": "Concept: The floor that stands — lower bounds from the minimal Chern number"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.104",
   "chars": 1386,
-  "title": "The straight-segment problem \u2014 gravity from a line, not a point"
+  "title": "The straight-segment problem — gravity from a line, not a point"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.105",
   "chars": 1125,
-  "title": "The logarithmic wall \u2014 the pull of a segment deepens only like a log"
+  "title": "The logarithmic wall — the pull of a segment deepens only like a log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.106",
@@ -562,87 +562,87 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.107",
   "chars": 1243,
-  "title": "The angular-momentum barrier \u2014 every approach lies in a plane"
+  "title": "The angular-momentum barrier — every approach lies in a plane"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.108",
   "chars": 1062,
-  "title": "Approach is collision \u2014 the endings, classified"
+  "title": "Approach is collision — the endings, classified"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.109",
   "chars": 2071,
-  "title": "The angular cone \u2014 a test that promises collision, with a clock"
+  "title": "The angular cone — a test that promises collision, with a clock"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.110",
   "chars": 1892,
-  "title": "Off-policy evaluation \u2014 pricing a rule you did not run"
+  "title": "Off-policy evaluation — pricing a rule you did not run"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.111",
   "chars": 1835,
-  "title": "The held-out flaw \u2014 judged on less, chosen for all"
+  "title": "The held-out flaw — judged on less, chosen for all"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.112",
   "chars": 2179,
-  "title": "The own-observation effect \u2014 a model graded on its own homework"
+  "title": "The own-observation effect — a model graded on its own homework"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.113",
   "chars": 2168,
-  "title": "The Onsager correction \u2014 subtracting a model's memory of its own data"
+  "title": "The Onsager correction — subtracting a model's memory of its own data"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.114",
   "chars": 1929,
-  "title": "The corrected criterion \u2014 stopping the full-data walk by its own lights"
+  "title": "The corrected criterion — stopping the full-data walk by its own lights"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.115",
   "chars": 2180,
-  "title": "The corrected doubly robust estimators \u2014 ADM and ADR"
+  "title": "The corrected doubly robust estimators — ADM and ADR"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.116",
   "chars": 2636,
-  "title": "The oracle price of judging \u2014 the floor every estimator pays"
+  "title": "The oracle price of judging — the floor every estimator pays"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.117",
   "chars": 1859,
-  "title": "Behavior-conditioned symbolic synthesis \u2014 a program that reproduces one behavior"
+  "title": "Behavior-conditioned symbolic synthesis — a program that reproduces one behavior"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.118",
   "chars": 1695,
-  "title": "Errors live near the rule \u2014 wrong answers crowd around the right program"
+  "title": "Errors live near the rule — wrong answers crowd around the right program"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.119",
   "chars": 1642,
-  "title": "The simplicity signature \u2014 the wrong rule is a smaller rule"
+  "title": "The simplicity signature — the wrong rule is a smaller rule"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.120",
   "chars": 1709,
-  "title": "Partial fits \u2014 rules that explain some of the evidence"
+  "title": "Partial fits — rules that explain some of the evidence"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.121",
   "chars": 1693,
-  "title": "The kinds of deviation \u2014 a small set of ways to be wrong"
+  "title": "The kinds of deviation — a small set of ways to be wrong"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.122",
   "chars": 2065,
-  "title": "Shared signatures, separate ground \u2014 people and machines, failing alike and apart"
+  "title": "Shared signatures, separate ground — people and machines, failing alike and apart"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.123",
   "chars": 1629,
-  "title": "Program aliasing \u2014 many programs make one behavior"
+  "title": "Program aliasing — many programs make one behavior"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.124",
@@ -652,102 +652,102 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.125",
   "chars": 1467,
-  "title": "The instance-specific sharp rate \u2014 the price at the signal, not the class"
+  "title": "The instance-specific sharp rate — the price at the signal, not the class"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.126",
   "chars": 1321,
-  "title": "Chatterjee's variational characterization and the offset localized Gaussian width \u2014 the opaque price"
+  "title": "Chatterjee's variational characterization and the offset localized Gaussian width — the opaque price"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.127",
   "chars": 2151,
-  "title": "Self-regularization \u2014 lambda_self, the surrogate estimator, and implicit regularization"
+  "title": "Self-regularization — lambda_self, the surrogate estimator, and implicit regularization"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.128",
   "chars": 2227,
-  "title": "Feature Space Decomposition \u2014 the estimation subspace and the free subspace: error has exactly two sources"
+  "title": "Feature Space Decomposition — the estimation subspace and the free subspace: error has exactly two sources"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.129",
   "chars": 2069,
-  "title": "Adaptive local windows \u2014 the isotonic rate: local variation is the price"
+  "title": "Adaptive local windows — the isotonic rate: local variation is the price"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.130",
   "chars": 1285,
-  "title": "Han's reduction \u2014 effective noise, and the transfer from the sequence model to regression"
+  "title": "Han's reduction — effective noise, and the transfer from the sequence model to regression"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.131",
   "chars": 2207,
-  "title": "Role weights \u2014 the two shares of one observation"
+  "title": "Role weights — the two shares of one observation"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.132",
   "chars": 2311,
-  "title": "The two influences \u2014 what one observation moves, in each role"
+  "title": "The two influences — what one observation moves, in each role"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.133",
   "chars": 2783,
-  "title": "The variance identity \u2014 the price of a judging, exactly"
+  "title": "The variance identity — the price of a judging, exactly"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.134",
   "chars": 2256,
-  "title": "Sampling variance and split noise \u2014 the two parts of the price"
+  "title": "Sampling variance and split noise — the two parts of the price"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.135",
   "chars": 2496,
-  "title": "The imbalance penalty \u2014 uneven weights are variance"
+  "title": "The imbalance penalty — uneven weights are variance"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.136",
   "chars": 2343,
-  "title": "Fold counts \u2014 the count of folds is not the price"
+  "title": "Fold counts — the count of folds is not the price"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.137",
   "chars": 2372,
-  "title": "Pair metrics \u2014 when the unit of judging is a pair"
+  "title": "Pair metrics — when the unit of judging is a pair"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.138",
   "chars": 3173,
-  "title": "The bell limit and the audit of variance estimators \u2014 what an interval must carry"
+  "title": "The bell limit and the audit of variance estimators — what an interval must carry"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.139",
   "chars": 1128,
-  "title": "Monte Carlo Graph Search \u2014 the search that folds its own tree"
+  "title": "Monte Carlo Graph Search — the search that folds its own tree"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.140",
   "chars": 1477,
-  "title": "When two proof states count as one \u2014 sameness, and the folding it buys"
+  "title": "When two proof states count as one — sameness, and the folding it buys"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.141",
   "chars": 1213,
-  "title": "The AND/OR law of proof search \u2014 one success proves a state, all successes prove an action"
+  "title": "The AND/OR law of proof search — one success proves a state, all successes prove an action"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.142",
   "chars": 1425,
-  "title": "Choosing where to search \u2014 confidence bounds, a prior from samples, and the bottleneck first"
+  "title": "Choosing where to search — confidence bounds, a prior from samples, and the bottleneck first"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.143",
   "chars": 1035,
-  "title": "One model, two jobs \u2014 the same network as policy and as value"
+  "title": "One model, two jobs — the same network as policy and as value"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.144",
   "chars": 1141,
-  "title": "Informal comments \u2014 the visible memory a search leaves inside its proofs"
+  "title": "Informal comments — the visible memory a search leaves inside its proofs"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.145",
@@ -757,207 +757,267 @@
  {
   "coordinate": "1.1.1/1.1.1/1.2.146",
   "chars": 1070,
-  "title": "A proof is an acyclic subgraph \u2014 what the search hands back"
+  "title": "A proof is an acyclic subgraph — what the search hands back"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.147",
   "chars": 1438,
-  "title": "Expert iteration \u2014 the prover trains on the proofs its own search finds"
+  "title": "Expert iteration — the prover trains on the proofs its own search finds"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.148",
   "chars": 1340,
-  "title": "Autoformalization at scale \u2014 statements formalized, judged, and corrected by machine"
+  "title": "Autoformalization at scale — statements formalized, judged, and corrected by machine"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.149",
   "chars": 1336,
-  "title": "Test-time training \u2014 the prover trains again on its own attempts before it answers"
+  "title": "Test-time training — the prover trains again on its own attempts before it answers"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.150",
   "chars": 1392,
-  "title": "The lemma pipeline \u2014 an informal proof, broken into lemmas short enough to prove"
+  "title": "The lemma pipeline — an informal proof, broken into lemmas short enough to prove"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.151",
   "chars": 1217,
-  "title": "Lemma revision \u2014 the chain is re-cut under the answer of the kernel"
+  "title": "Lemma revision — the chain is re-cut under the answer of the kernel"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.152",
   "chars": 1291,
-  "title": "Formalization as error repair \u2014 the formal draft catches what the prose draft hid"
+  "title": "Formalization as error repair — the formal draft catches what the prose draft hid"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.153",
   "chars": 1196,
-  "title": "Invented auxiliary objects \u2014 the prover mints the thing the proof needs"
+  "title": "Invented auxiliary objects — the prover mints the thing the proof needs"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.154",
   "chars": 1720,
-  "title": "Yuclid \u2014 a geometry engine of deduction over a diagram"
+  "title": "Yuclid — a geometry engine of deduction over a diagram"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.155",
   "chars": 1304,
-  "title": "Algebraic tables for geometry \u2014 square lengths, and equations that stand as statements"
+  "title": "Algebraic tables for geometry — square lengths, and equations that stand as statements"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.156",
   "chars": 1360,
-  "title": "The stateless engine room \u2014 Lean checking as a service that holds nothing"
+  "title": "The stateless engine room — Lean checking as a service that holds nothing"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.157",
   "chars": 1437,
-  "title": "Solved means kernel-complete \u2014 the standard a machine proof is judged by"
+  "title": "Solved means kernel-complete — the standard a machine proof is judged by"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.158",
   "chars": 1234,
-  "title": "Scaling a prover \u2014 three axes, and a claim that stands unmeasured"
+  "title": "Scaling a prover — three axes, and a claim that stands unmeasured"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.159",
   "chars": 962,
-  "title": "The word thermalization hypothesis \u2014 a book comes to rest like a gas"
+  "title": "The word thermalization hypothesis — a book comes to rest like a gas"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.160",
   "chars": 1124,
-  "title": "Words, particles, households \u2014 one quantity in three tongues"
+  "title": "Words, particles, households — one quantity in three tongues"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.161",
   "chars": 1134,
-  "title": "Two conservation laws, one equilibrium \u2014 the Rayleigh-Jeans law"
+  "title": "Two conservation laws, one equilibrium — the Rayleigh-Jeans law"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.162",
   "chars": 959,
-  "title": "Rayleigh-Jeans condensation \u2014 the pile at the ground"
+  "title": "Rayleigh-Jeans condensation — the pile at the ground"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.163",
   "chars": 925,
-  "title": "Constraint-driven condensation \u2014 the genus of the pile"
+  "title": "Constraint-driven condensation — the genus of the pile"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.164",
   "chars": 909,
-  "title": "The reduced frequency \u2014 putting the once-used word at zero"
+  "title": "The reduced frequency — putting the once-used word at zero"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.165",
   "chars": 1192,
-  "title": "The rare-word condensate \u2014 what the sixteen works show"
+  "title": "The rare-word condensate — what the sixteen works show"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.166",
   "chars": 987,
-  "title": "The density of states is the model's free shape \u2014 RJS and RJE"
+  "title": "The density of states is the model's free shape — RJS and RJE"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.167",
   "chars": 993,
-  "title": "A fit anchored to inequality \u2014 the Gini match, then no more hands"
+  "title": "A fit anchored to inequality — the Gini match, then no more hands"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.168",
   "chars": 1067,
-  "title": "Three curves, one distribution \u2014 Lorenz, Pareto, Zipf"
+  "title": "Three curves, one distribution — Lorenz, Pareto, Zipf"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.169",
   "chars": 966,
-  "title": "The Zipf window \u2014 a power law with edges"
+  "title": "The Zipf window — a power law with edges"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.170",
   "chars": 1122,
-  "title": "Wealth thermalization \u2014 the sibling the words inherit"
+  "title": "Wealth thermalization — the sibling the words inherit"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.171",
   "chars": 1713,
-  "title": "Concept: A logic read in a category \u2014 claims as things, proofs as ways"
+  "title": "Concept: A logic read in a category — claims as things, proofs as ways"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.172",
   "chars": 1126,
-  "title": "Concept: Axiom K \u2014 the box is a functor"
+  "title": "Concept: Axiom K — the box is a functor"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.173",
   "chars": 1719,
-  "title": "Concept: A logic read in a space \u2014 the box as the interior"
+  "title": "Concept: A logic read in a space — the box as the interior"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.174",
   "chars": 1416,
-  "title": "Concept: The reach of a family of models \u2014 what a semantics cannot say"
+  "title": "Concept: The reach of a family of models — what a semantics cannot say"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.175",
   "chars": 1763,
-  "title": "Concept: Policies as modal claims \u2014 integrity of context, written in tenses"
+  "title": "Concept: Policies as modal claims — integrity of context, written in tenses"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.176",
   "chars": 2031,
-  "title": "Concept: The geometrical trinity of gravity \u2014 one theory, three geometries Source: Paper 016 (Chapter 24). NEW"
+  "title": "Concept: The geometrical trinity of gravity — one theory, three geometries Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.177",
   "chars": 2138,
-  "title": "Concept: The affine stage \u2014 a metric and a connection, held apart Source: Paper 016 (Chapter 24). NEW in Paper"
+  "title": "Concept: The affine stage — a metric and a connection, held apart Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.178",
   "chars": 1837,
-  "title": "Concept: Gravity as curvature \u2014 the first leg, and its boundary debt Source: Paper 016 (Chapter 24). NEW in Pa"
+  "title": "Concept: Gravity as curvature — the first leg, and its boundary debt Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.179",
   "chars": 1837,
-  "title": "Concept: Gravity as torsion \u2014 the second leg, flat and twisting Source: Paper 016 (Chapter 24). NEW in Paper 0"
+  "title": "Concept: Gravity as torsion — the second leg, flat and twisting Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.180",
   "chars": 1921,
-  "title": "Concept: Gravity as non-metricity \u2014 the third leg, and the coincident gauge Source: Paper 016 (Chapter 24). NE"
+  "title": "Concept: Gravity as non-metricity — the third leg, and the coincident gauge Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.181",
   "chars": 2099,
-  "title": "Concept: Equivalence by boundary terms \u2014 the three actions differ at the edge alone Source: Paper 016 (Chapter"
+  "title": "Concept: Equivalence by boundary terms — the three actions differ at the edge alone Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.182",
   "chars": 2112,
-  "title": "Concept: Symmetries up to a total derivative \u2014 the gauge groups that hold at the edge's price Source: Paper 01"
+  "title": "Concept: Symmetries up to a total derivative — the gauge groups that hold at the edge's price Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.183",
   "chars": 2097,
-  "title": "Concept: Extensions of the torsion leg \u2014 freeing the weights, bending the scalar Source: Paper 016 (Chapter 24"
+  "title": "Concept: Extensions of the torsion leg — freeing the weights, bending the scalar Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.184",
   "chars": 2644,
-  "title": "Concept: Extensions of the non-metricity leg \u2014 the general quadratic theory and the bent scalar Source: Paper "
+  "title": "Concept: Extensions of the non-metricity leg — the general quadratic theory and the bent scalar Source: Paper 016 (Chapter 24). NEW in Paper 016."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.185",
   "chars": 2405,
-  "title": "Concept: Matter coupling tells the dresses apart \u2014 hypermomentum and the three couplings Source: Paper 016 (Ch"
+  "title": "Concept: Matter coupling tells the dresses apart — hypermomentum and the three couplings Source: Paper 016 (Chapter 24). NEW in Paper 016."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.186",
+  "chars": 1383,
+  "title": "Concept: The reset-relative measure — learning priced against a wiped twin"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.187",
+  "chars": 1058,
+  "title": "Concept: The lifelong stream — tasks in spells, with dormancy between"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.188",
+  "chars": 999,
+  "title": "Concept: The feedback budget — the cost of an instance counted in feedback"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.189",
+  "chars": 1056,
+  "title": "Concept: The frozen tests — one frozen state, read as memory and as reach"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.190",
+  "chars": 1003,
+  "title": "Concept: The round contract — carried state may change only as a round ends"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.191",
+  "chars": 1191,
+  "title": "Concept: The one state of a team — copies out as a round begins, a settled merge as it ends"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.192",
+  "chars": 1534,
+  "title": "Concept: Persistence that is never read — the three broken joints of a kept store"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.193",
+  "chars": 1138,
+  "title": "Concept: The program library — one tested program per task, run before the model is asked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.194",
+  "chars": 1029,
+  "title": "Concept: The demonstration cache — the floor that prices plain keeping"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.195",
+  "chars": 1185,
+  "title": "Concept: Learning into the weights — the one road that carried over to unmet tasks"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.196",
+  "chars": 1092,
+  "title": "Concept: The aliased task — each run knows its tasks by names drawn for it alone"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.197",
+  "chars": 1102,
+  "title": "Concept: The promotion gate that never fired — a store whose key is held by its own searching"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
   "chars": 2747,
-  "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
+  "title": "Foundations — the level-zero layer (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.2",
@@ -972,7 +1032,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.4",
   "chars": 882,
-  "title": "Foundation: 'the same' \u2014 equal, isomorphic, homeomorphic, diffeomorphic"
+  "title": "Foundation: 'the same' — equal, isomorphic, homeomorphic, diffeomorphic"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.5",
@@ -1017,7 +1077,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.13",
   "chars": 965,
-  "title": "Foundation: homology \u2014 holes, counted by algebra; torsion"
+  "title": "Foundation: homology — holes, counted by algebra; torsion"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.14",
@@ -1032,7 +1092,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.16",
   "chars": 895,
-  "title": "Foundation: maps between spaces \u2014 continuous, embedding, diffeomorphism, orientation"
+  "title": "Foundation: maps between spaces — continuous, embedding, diffeomorphism, orientation"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.17",
@@ -1057,12 +1117,12 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.21",
   "chars": 899,
-  "title": "Foundation: chain complex \u2014 the arithmetic under homology"
+  "title": "Foundation: chain complex — the arithmetic under homology"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.22",
   "chars": 1008,
-  "title": "Foundation: symplectic \u2014 geometry with an area rule; the symplectic sum"
+  "title": "Foundation: symplectic — geometry with an area rule; the symplectic sum"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.23",
@@ -1077,12 +1137,12 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.25",
   "chars": 862,
-  "title": "Foundation: gluing groups \u2014 amalgamated product and trees of spaces"
+  "title": "Foundation: gluing groups — amalgamated product and trees of spaces"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.26",
   "chars": 771,
-  "title": "Foundation: two computing tools \u2014 Mayer-Vietoris and Poincare duality"
+  "title": "Foundation: two computing tools — Mayer-Vietoris and Poincare duality"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.27",
@@ -1157,7 +1217,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.41",
   "chars": 733,
-  "title": "Foundation: graph \u2014 nodes, edges, and program graphs"
+  "title": "Foundation: graph — nodes, edges, and program graphs"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.42",
@@ -1182,7 +1242,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.46",
   "chars": 450,
-  "title": "Defined Words \u2014 the register (charter rule 10)"
+  "title": "Defined Words — the register (charter rule 10)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.47",
@@ -1362,7 +1422,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.82",
   "chars": 579,
-  "title": "Foundation: symbolic execution \u2014 running on stand-ins"
+  "title": "Foundation: symbolic execution — running on stand-ins"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.83",
@@ -1402,7 +1462,7 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.90",
   "chars": 762,
-  "title": "Foundation: contract \u2014 promises at a boundary"
+  "title": "Foundation: contract — promises at a boundary"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.91",
@@ -1412,22 +1472,22 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.92",
   "chars": 1115,
-  "title": "Foundation: attention \u2014 how a model weighs what it has read"
+  "title": "Foundation: attention — how a model weighs what it has read"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.93",
   "chars": 791,
-  "title": "Foundation: growth rates \u2014 straight line, square, and power laws"
+  "title": "Foundation: growth rates — straight line, square, and power laws"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.94",
   "chars": 657,
-  "title": "Foundation: the top-p set \u2014 the few keys that carry the mass"
+  "title": "Foundation: the top-p set — the few keys that carry the mass"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.95",
   "chars": 666,
-  "title": "Foundation: tree \u2014 groups inside groups"
+  "title": "Foundation: tree — groups inside groups"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.96",
@@ -1437,17 +1497,17 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.97",
   "chars": 802,
-  "title": "Foundation: the tangent \u2014 a straight line that touches a curve"
+  "title": "Foundation: the tangent — a straight line that touches a curve"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.98",
   "chars": 704,
-  "title": "Foundation: distillation \u2014 teaching a part to copy a whole"
+  "title": "Foundation: distillation — teaching a part to copy a whole"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.99",
   "chars": 839,
-  "title": "Foundation: roofline \u2014 a reckoning of speed from two ceilings"
+  "title": "Foundation: roofline — a reckoning of speed from two ceilings"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.100",
@@ -1487,22 +1547,22 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.107",
   "chars": 403,
-  "title": "Foundation: design token \u2014 a named value, held once"
+  "title": "Foundation: design token — a named value, held once"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.108",
   "chars": 556,
-  "title": "Foundation: custom property and layer \u2014 values a page carries, and the order of sheets"
+  "title": "Foundation: custom property and layer — values a page carries, and the order of sheets"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.109",
   "chars": 389,
-  "title": "Foundation: module graph \u2014 who reads whom"
+  "title": "Foundation: module graph — who reads whom"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.110",
   "chars": 492,
-  "title": "Foundation: rule checker \u2014 a tool that reads code against stated rules"
+  "title": "Foundation: rule checker — a tool that reads code against stated rules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.111",
@@ -1517,22 +1577,22 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.113",
   "chars": 762,
-  "title": "Foundation: tensor \u2014 a number field of many axes"
+  "title": "Foundation: tensor — a number field of many axes"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.114",
   "chars": 926,
-  "title": "Foundation: gradient and autograd \u2014 the slope of the loss, found by walking the work back"
+  "title": "Foundation: gradient and autograd — the slope of the loss, found by walking the work back"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.115",
   "chars": 801,
-  "title": "Foundation: training loop \u2014 the four moves, made until the loss falls"
+  "title": "Foundation: training loop — the four moves, made until the loss falls"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.116",
   "chars": 880,
-  "title": "Foundation: kernel, in the machine-learning sense \u2014 the small hot piece of work"
+  "title": "Foundation: kernel, in the machine-learning sense — the small hot piece of work"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.117",
@@ -1547,27 +1607,27 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.119",
   "chars": 756,
-  "title": "Foundation: critical point of a function \u2014 where the slope rests"
+  "title": "Foundation: critical point of a function — where the slope rests"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.120",
   "chars": 740,
-  "title": "Foundation: flag, Grassmannian \u2014 spaces whose points are subspaces"
+  "title": "Foundation: flag, Grassmannian — spaces whose points are subspaces"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.121",
   "chars": 679,
-  "title": "Foundation: eigenvalue \u2014 the directions a map does not turn"
+  "title": "Foundation: eigenvalue — the directions a map does not turn"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.122",
   "chars": 241,
-  "title": "Defined word: subspace \u2014 a space that sits inside a"
+  "title": "Defined word: subspace — a space that sits inside a"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.123",
   "chars": 285,
-  "title": "Defined word: perturbation \u2014 a small turn of a map, or of"
+  "title": "Defined word: perturbation — a small turn of a map, or of"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.124",
@@ -1577,17 +1637,17 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.125",
   "chars": 964,
-  "title": "Foundation: gravitational potential \u2014 the field as a height"
+  "title": "Foundation: gravitational potential — the field as a height"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.126",
   "chars": 985,
-  "title": "Foundation: angular momentum \u2014 the kept turn"
+  "title": "Foundation: angular momentum — the kept turn"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.127",
   "chars": 894,
-  "title": "Foundation: cone \u2014 all the rays through a set"
+  "title": "Foundation: cone — all the rays through a set"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.128",
@@ -1597,67 +1657,67 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.129",
   "chars": 866,
-  "title": "Foundation: chance and probability \u2014 a rule for what comes"
+  "title": "Foundation: chance and probability — a rule for what comes"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.130",
   "chars": 1036,
-  "title": "Foundation: a sample, and independence \u2014 draws that do not lean on each other"
+  "title": "Foundation: a sample, and independence — draws that do not lean on each other"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.131",
   "chars": 761,
-  "title": "Foundation: expectation \u2014 the average a distribution promises"
+  "title": "Foundation: expectation — the average a distribution promises"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.132",
   "chars": 744,
-  "title": "Foundation: risk \u2014 the loss a rule expects"
+  "title": "Foundation: risk — the loss a rule expects"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.133",
   "chars": 1032,
-  "title": "Foundation: estimator and consistency \u2014 naming a number you cannot see"
+  "title": "Foundation: estimator and consistency — naming a number you cannot see"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.134",
   "chars": 1155,
-  "title": "Foundation: context, action, reward \u2014 the bandit table, and its two rules"
+  "title": "Foundation: context, action, reward — the bandit table, and its two rules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.135",
   "chars": 994,
-  "title": "Foundation: the importance weight \u2014 pricing a record again by the ratio of two rules"
+  "title": "Foundation: the importance weight — pricing a record again by the ratio of two rules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.136",
   "chars": 977,
-  "title": "Foundation: gradient descent \u2014 walking downhill by the slope, one step at a time"
+  "title": "Foundation: gradient descent — walking downhill by the slope, one step at a time"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.137",
   "chars": 1066,
-  "title": "Foundation: growing together \u2014 when two sizes rise in step"
+  "title": "Foundation: growing together — when two sizes rise in step"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.138",
   "chars": 964,
-  "title": "Foundation: the bell law \u2014 the Gaussian distribution"
+  "title": "Foundation: the bell law — the Gaussian distribution"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.139",
   "chars": 1132,
-  "title": "Foundation: an index \u2014 many numbers read through a few directions"
+  "title": "Foundation: an index — many numbers read through a few directions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.140",
   "chars": 321,
-  "title": "Defined word: criterion \u2014 the measure a judge reads"
+  "title": "Defined word: criterion — the measure a judge reads"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.141",
   "chars": 884,
-  "title": "Foundation: induction \u2014 a rule guessed from examples"
+  "title": "Foundation: induction — a rule guessed from examples"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.142",
@@ -1667,82 +1727,82 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.143",
   "chars": 872,
-  "title": "Foundation: pooling \u2014 groups lending each other strength"
+  "title": "Foundation: pooling — groups lending each other strength"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.144",
   "chars": 376,
-  "title": "Defined word: satisficing \u2014 taking the rule that"
+  "title": "Defined word: satisficing — taking the rule that"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.145",
   "chars": 891,
-  "title": "Foundation: the sequence model \u2014 a signal plus noise, place by place"
+  "title": "Foundation: the sequence model — a signal plus noise, place by place"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.146",
   "chars": 731,
-  "title": "Foundation: projection onto a convex set \u2014 the closest point of the set"
+  "title": "Foundation: projection onto a convex set — the closest point of the set"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.147",
   "chars": 723,
-  "title": "Foundation: a sharp rate \u2014 a price matched up to constants"
+  "title": "Foundation: a sharp rate — a price matched up to constants"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.148",
   "chars": 988,
-  "title": "Foundation: the proximal step and the Moreau envelope \u2014 the nearest point under a price"
+  "title": "Foundation: the proximal step and the Moreau envelope — the nearest point under a price"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.149",
   "chars": 733,
-  "title": "Foundation: the Poincare inequality \u2014 a spread bound from a slope bound"
+  "title": "Foundation: the Poincare inequality — a spread bound from a slope bound"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.150",
   "chars": 908,
-  "title": "Foundation: tangent cone and statistical dimension \u2014 the width of a set at a point"
+  "title": "Foundation: tangent cone and statistical dimension — the width of a set at a point"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.151",
   "chars": 755,
-  "title": "Foundation: the monotone cone \u2014 a set cut out by an order"
+  "title": "Foundation: the monotone cone — a set cut out by an order"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.152",
   "chars": 393,
-  "title": "Defined word: proximal \u2014 of a step that takes, of all"
+  "title": "Defined word: proximal — of a step that takes, of all"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.153",
   "chars": 321,
-  "title": "Defined word: isotonic \u2014 of a rule, or of a fitted"
+  "title": "Defined word: isotonic — of a rule, or of a fitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.154",
   "chars": 369,
-  "title": "Defined word: ellipsoid (also: ellipsoids) \u2014 a ball"
+  "title": "Defined word: ellipsoid (also: ellipsoids) — a ball"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.155",
   "chars": 395,
-  "title": "Defined word: variational \u2014 of a claim, or of a"
+  "title": "Defined word: variational — of a claim, or of a"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.156",
   "chars": 788,
-  "title": "Foundation: cross-validation \u2014 judging a fit on cases it did not train on"
+  "title": "Foundation: cross-validation — judging a fit on cases it did not train on"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.157",
   "chars": 945,
-  "title": "Foundation: a split, a fold, and a partition \u2014 the dealing of the turns"
+  "title": "Foundation: a split, a fold, and a partition — the dealing of the turns"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.158",
   "chars": 913,
-  "title": "Foundation: influence \u2014 how much one case moves a number"
+  "title": "Foundation: influence — how much one case moves a number"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.159",
@@ -1752,37 +1812,37 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.160",
   "chars": 872,
-  "title": "Foundation: pair scores \u2014 judging by the order of two cases"
+  "title": "Foundation: pair scores — judging by the order of two cases"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.161",
   "chars": 864,
-  "title": "Foundation: the bell limit \u2014 an average ends at the bell law"
+  "title": "Foundation: the bell limit — an average ends at the bell law"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.162",
   "chars": 855,
-  "title": "Foundation: a proof state and a tactic \u2014 the working surface of a formal proof"
+  "title": "Foundation: a proof state and a tactic — the working surface of a formal proof"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.163",
   "chars": 833,
-  "title": "Foundation: Monte Carlo search \u2014 choosing by sampled tries"
+  "title": "Foundation: Monte Carlo search — choosing by sampled tries"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.164",
   "chars": 894,
-  "title": "Foundation: an olympiad \u2014 contest problems as a measuring stick"
+  "title": "Foundation: an olympiad — contest problems as a measuring stick"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.165",
   "chars": 906,
-  "title": "Foundation: a deductive database \u2014 a store that closes itself under its rules"
+  "title": "Foundation: a deductive database — a store that closes itself under its rules"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.166",
   "chars": 885,
-  "title": "Foundation: sameness \u2014 when two things count as one"
+  "title": "Foundation: sameness — when two things count as one"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.167",
@@ -1817,52 +1877,52 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.173",
   "chars": 716,
-  "title": "Foundation: oscillator and mode \u2014 a holder at a level"
+  "title": "Foundation: oscillator and mode — a holder at a level"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.174",
   "chars": 653,
-  "title": "Foundation: occupation \u2014 how much stands at a level"
+  "title": "Foundation: occupation — how much stands at a level"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.175",
   "chars": 822,
-  "title": "Foundation: thermal equilibrium \u2014 settled, under fixed quantities"
+  "title": "Foundation: thermal equilibrium — settled, under fixed quantities"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.176",
   "chars": 855,
-  "title": "Foundation: temperature and chemical potential \u2014 the two prices of an equilibrium"
+  "title": "Foundation: temperature and chemical potential — the two prices of an equilibrium"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.177",
   "chars": 885,
-  "title": "Foundation: the Rayleigh-Jeans law \u2014 the classical equilibrium occupation"
+  "title": "Foundation: the Rayleigh-Jeans law — the classical equilibrium occupation"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.178",
   "chars": 815,
-  "title": "Foundation: condensation \u2014 a finite share at the ground"
+  "title": "Foundation: condensation — a finite share at the ground"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.179",
   "chars": 677,
-  "title": "Foundation: density of states \u2014 how crowded the ladder is"
+  "title": "Foundation: density of states — how crowded the ladder is"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.180",
   "chars": 849,
-  "title": "Foundation: the Lorenz curve and the Gini coefficient \u2014 inequality as one picture and one number"
+  "title": "Foundation: the Lorenz curve and the Gini coefficient — inequality as one picture and one number"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.181",
   "chars": 701,
-  "title": "Foundation: the Pareto distribution \u2014 the count above a size"
+  "title": "Foundation: the Pareto distribution — the count above a size"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.182",
   "chars": 763,
-  "title": "Foundation: Zipf's law \u2014 frequency falls like one over rank"
+  "title": "Foundation: Zipf's law — frequency falls like one over rank"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.183",
@@ -1877,22 +1937,22 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.185",
   "chars": 934,
-  "title": "Foundation: category \u2014 things, ways, and the following of ways"
+  "title": "Foundation: category — things, ways, and the following of ways"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.186",
   "chars": 844,
-  "title": "Foundation: topology \u2014 the open sets of a space, and its interior and closure"
+  "title": "Foundation: topology — the open sets of a space, and its interior and closure"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.187",
   "chars": 1052,
-  "title": "Foundation: modal logic \u2014 must and may, the box and the diamond"
+  "title": "Foundation: modal logic — must and may, the box and the diamond"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.188",
   "chars": 693,
-  "title": "Foundation: the tenses \u2014 henceforth, eventually, historically, once"
+  "title": "Foundation: the tenses — henceforth, eventually, historically, once"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.189",
@@ -1922,86 +1982,96 @@
  {
   "coordinate": "1.1.1/1.1.1/1.3.194",
   "chars": 1123,
-  "title": "Foundation: affine connection \u2014 the rule for carrying a vector Builds on: dimension and manifold (1.3.9); tens"
+  "title": "Foundation: affine connection — the rule for carrying a vector Builds on: dimension and manifold (1.3.9); tensor (1.3.113)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.195",
   "chars": 854,
-  "title": "Foundation: curvature \u2014 the turning of a carried vector around a loop Builds on: affine connection (1.3.194)."
+  "title": "Foundation: curvature — the turning of a carried vector around a loop Builds on: affine connection (1.3.194)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.196",
   "chars": 929,
-  "title": "Foundation: torsion \u2014 the gap of a carried parallelogram Builds on: affine connection (1.3.194)."
+  "title": "Foundation: torsion — the gap of a carried parallelogram Builds on: affine connection (1.3.194)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.197",
   "chars": 869,
-  "title": "Foundation: non-metricity \u2014 the growth of a carried vector Builds on: affine connection (1.3.194); dimension a"
+  "title": "Foundation: non-metricity — the growth of a carried vector Builds on: affine connection (1.3.194); dimension and manifold (1.3.9)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.198",
   "chars": 961,
-  "title": "Foundation: frame \u2014 a set of axes at every point Builds on: dimension and manifold (1.3.9); tensor (1.3.113)."
+  "title": "Foundation: frame — a set of axes at every point Builds on: dimension and manifold (1.3.9); tensor (1.3.113)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.199",
   "chars": 1181,
-  "title": "Foundation: boundary term \u2014 the part of an action that lives at the edge Builds on: boundary of a manifold (1."
+  "title": "Foundation: boundary term — the part of an action that lives at the edge Builds on: boundary of a manifold (1.3.23); affine connection (1.3.194)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.200",
   "chars": 1143,
-  "title": "Foundation: gauge freedom \u2014 a choice the physics does not see Builds on: affine connection (1.3.194)."
+  "title": "Foundation: gauge freedom — a choice the physics does not see Builds on: affine connection (1.3.194)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.201",
   "chars": 1085,
-  "title": "Foundation: degrees of freedom \u2014 how many motions a field truly has Builds on: gauge freedom (1.3.200)."
+  "title": "Foundation: degrees of freedom — how many motions a field truly has Builds on: gauge freedom (1.3.200)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.202",
   "chars": 926,
-  "title": "Foundation: fermion and boson \u2014 the two kinds of matter field Builds on: tensor (1.3.113)."
+  "title": "Foundation: fermion and boson — the two kinds of matter field Builds on: tensor (1.3.113)."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.203",
   "chars": 695,
-  "title": "Defined word: teleparallel (also: teleparallelism) A theory of gravity is teleparallel when its connection is "
+  "title": "Defined word: teleparallel (also: teleparallelism) A theory of gravity is teleparallel when its connection is flat — carrying is the same along every path — and the work of gravity is done by the twist or the growth of what is carried, not by curvature. The word joins the Greek for far with the word for the carrying that keeps the direction of a vector: the geometry of a space whose far points are compared by a rule that never turns. It is defined here because the archive of this phext did not carry it, and Paper 016 names two of its three geometries with it: the leg of torsion (1.2.179) and the leg of non-metricity (1.2.180) are both teleparallel, and the first leg (1.2.178) is not."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.204",
   "chars": 543,
-  "title": "Defined word: vierbein (also: vierbeins) The vierbein is the frame (1.3.198) of a spacetime: four axes at ever"
+  "title": "Defined word: vierbein (also: vierbeins) The vierbein is the frame (1.3.198) of a spacetime: four axes at every point, from which the metric is built. The word is German — four legs — and the field of Paper 016 keeps it beside the plain word frame because its books and papers are written in it. It is defined here because the archive of this phext did not carry it, and the second leg of the trinity is most often told in this word: the vierbein is the field of that leg, and the turning of the vierbein at each point is its gauge freedom."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.205",
   "chars": 621,
-  "title": "Defined word: contortion The contortion is the part of a connection that is built from its torsion alone: the "
+  "title": "Defined word: contortion The contortion is the part of a connection that is built from its torsion alone: the twist part of the difference between a general connection and the connection the metric fixes (1.3.194). Where the torsion is zero the contortion is zero, and the connection stands apart from that one only by its growth part (1.3.206). The word is the name the field gives for the turning-by-twist of the carrying rule. It is defined here because the archive of this phext did not carry it, and the affine stage of Paper 016 (1.2.177) is stated as a sum in which the contortion is one of the two added parts."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.206",
   "chars": 642,
-  "title": "Defined word: disformation The disformation is the part of a connection that is built from its non-metricity a"
+  "title": "Defined word: disformation The disformation is the part of a connection that is built from its non-metricity alone: the growth part of the difference between a general connection and the connection the metric fixes (1.3.194). Where the non-metricity is zero the disformation is zero, and the connection stands apart from that one only by its twist part (1.3.205). The word is the name the field gives for the turning-by-growth of the carrying rule. It is defined here because the archive of this phext did not carry it, and the affine stage of Paper 016 (1.2.177) is stated as a sum in which the disformation is one of the two added parts."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.207",
   "chars": 633,
-  "title": "Defined word: coincident Coincident, in the field of Paper 016, names a gauge: the choice of coordinates in wh"
+  "title": "Defined word: coincident Coincident, in the field of Paper 016, names a gauge: the choice of coordinates in which the flat, twist-free connection of the third leg is zero at every point, because the coordinates are taken to be the very fields that fix the connection. In that gauge the starting point of the coordinates and the point where a body stands are the same point — they coincide — and the theory written there is called Coincident General Relativity. It is defined here because the archive of this phext did not carry the word in this burden, and the cleanest form of the third leg (1.2.180) cannot be stated without it."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.208",
   "chars": 632,
-  "title": "Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of "
+  "title": "Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of the connection itself, as the energy-momentum is its answer to a change of the metric. A field with no hypermomentum never feels the connection — only the lengths — and a field that carries it feels the twist and growth of the carrying rule directly. The fermions (1.3.202) carry hypermomentum through the twisting part of the torsion; the bosons do not. It is defined here because the archive of this phext did not carry it, and the telling apart of the three couplings of the trinity (1.2.185) is priced in this word."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.209",
+  "chars": 466,
+  "title": "Defined word: aliased Aliased, in the work of Study S008, names a task as a learner meets it: shown under a name drawn for its run alone, hashed from the true name and a salt the run keeps, so that the name carries no road to the rule. A learner that keeps its work under aliased names keeps it bound to its own run. The word is defined here because the archive of this phext did not carry it, and the guard against lookup of Study S008 (1.2.196) is stated in it."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.210",
+  "chars": 489,
+  "title": "Defined word: dormancy Dormancy is the resting of a task between its spells in a lifelong stream (1.2.187): the stretch of other work while the task is not served, its length drawn from a wide bell on a log scale. A task in dormancy is not gone and not done; the stream will serve it again, and what a learner kept for it is priced when the return comes. The word is defined here because the archive of this phext did not carry it, and the shape of the stream of Study S008 turns on it."
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 19760,
-  "title": "The epistemic registry \u2014 what this phext holds, and how surely"
+  "title": "The epistemic registry — what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 32546,
+  "chars": 33650,
   "title": "Registry: True"
  },
  {
@@ -2011,7 +2081,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 32759,
+  "chars": 34860,
   "title": "Registry: Unknown"
  },
  {
@@ -2021,83 +2091,83 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 19185,
+  "chars": 20101,
   "title": "Registry: transitions and receipts"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.1",
   "chars": 1968,
-  "title": "Areas \u2014 the map of this phext (charter rule 16)"
+  "title": "Areas — the map of this phext (charter rule 16)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 36537,
+  "chars": 40274,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 9223,
-  "title": "Area: Statements \u2014 the standing record and how to walk it"
+  "chars": 9900,
+  "title": "Area: Statements — the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
   "chars": 5608,
-  "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
+  "title": "Area: Reference material — foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 13562,
-  "title": "Area: The path \u2014 the order the work was submitted"
+  "chars": 14146,
+  "title": "Area: The path — the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 14212,
-  "title": "Area: Researchers \u2014 the people behind the works"
+  "chars": 14852,
+  "title": "Area: Researchers — the people behind the works"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.7",
   "chars": 2740,
-  "title": "How this Oracle was built \u2014 the structure, plainly (1 of 2)"
+  "title": "How this Oracle was built — the structure, plainly (1 of 2)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.8",
   "chars": 3403,
-  "title": "How this Oracle was built \u2014 the structure, plainly (2 of 2)"
+  "title": "How this Oracle was built — the structure, plainly (2 of 2)"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.1",
   "chars": 1021,
-  "title": "Paper 001 \u2014 Organizing Intelligence"
+  "title": "Paper 001 — Organizing Intelligence"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.2",
   "chars": 1064,
-  "title": "Paper 001 \u2014 Formal core"
+  "title": "Paper 001 — Formal core"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.3",
   "chars": 1554,
-  "title": "Paper 001 \u2014 Worked example (\u00a72), the numbers"
+  "title": "Paper 001 — Worked example (§2), the numbers"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.4",
   "chars": 1327,
-  "title": "Paper 001 \u2014 Results map"
+  "title": "Paper 001 — Results map"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.5",
   "chars": 1005,
-  "title": "Paper 001 \u2014 Caveats and scope (as stated by the paper)"
+  "title": "Paper 001 — Caveats and scope (as stated by the paper)"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.6",
   "chars": 2184,
-  "title": "Paper 001 \u2014 Early empirical evidence (\u00a77.2), as presented by the paper"
+  "title": "Paper 001 — Early empirical evidence (§7.2), as presented by the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.2.1",
   "chars": 1705,
-  "title": "[synthesis] Paper 001 x Will's stack \u2014 Emise's links, not the claims of the paper"
+  "title": "[synthesis] Paper 001 x Will's stack — Emise's links, not the claims of the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.2.2",
@@ -2107,32 +2177,32 @@
  {
   "coordinate": "1.1.1/1.1.1/2.3.1",
   "chars": 497,
-  "title": "Standoff references \u2014 Paper 001 (charter rule 9)"
+  "title": "Standoff references — Paper 001 (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.1.1",
   "chars": 1167,
-  "title": "Paper 002 \u2014 DELTA: Exo, a harness architecture for runtime self-improvement"
+  "title": "Paper 002 — DELTA: Exo, a harness architecture for runtime self-improvement"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.1.2",
   "chars": 988,
-  "title": "Paper 002 \u2014 DELTA: the machinery in one scroll"
+  "title": "Paper 002 — DELTA: the machinery in one scroll"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.1.3",
   "chars": 1591,
-  "title": "Paper 002 \u2014 DELTA: evidence (all figures as reported; abstract, body and"
+  "title": "Paper 002 — DELTA: evidence (all figures as reported; abstract, body and"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.1.4",
   "chars": 1365,
-  "title": "Paper 002 \u2014 DELTA: revisions, tensions, limits"
+  "title": "Paper 002 — DELTA: revisions, tensions, limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.2.1",
   "chars": 1646,
-  "title": "[synthesis] Paper 002 x Will's stack \u2014 Emise's links, not the claims of the paper"
+  "title": "[synthesis] Paper 002 x Will's stack — Emise's links, not the claims of the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/3.2.2",
@@ -2142,27 +2212,27 @@
  {
   "coordinate": "1.1.1/1.1.1/3.3.1",
   "chars": 457,
-  "title": "Standoff references \u2014 Paper 002 (charter rule 9)"
+  "title": "Standoff references — Paper 002 (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/4.1.1",
   "chars": 1095,
-  "title": "Paper 003 \u2014 DELTA: StoryScope, odd habits in AI fiction"
+  "title": "Paper 003 — DELTA: StoryScope, odd habits in AI fiction"
  },
  {
   "coordinate": "1.1.1/1.1.1/4.1.2",
   "chars": 1954,
-  "title": "Paper 003 \u2014 DELTA: evidence (all figures as reported; abstract, body"
+  "title": "Paper 003 — DELTA: evidence (all figures as reported; abstract, body"
  },
  {
   "coordinate": "1.1.1/1.1.1/4.1.3",
   "chars": 1564,
-  "title": "Paper 003 \u2014 DELTA: revisions, tensions, limits"
+  "title": "Paper 003 — DELTA: revisions, tensions, limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/4.2.1",
   "chars": 1628,
-  "title": "[synthesis] Paper 003 x the model so far \u2014 Emise's links, not the claims of the paper"
+  "title": "[synthesis] Paper 003 x the model so far — Emise's links, not the claims of the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/4.2.2",
@@ -2172,27 +2242,27 @@
  {
   "coordinate": "1.1.1/1.1.1/4.3.1",
   "chars": 449,
-  "title": "Standoff references \u2014 Paper 003 (charter rule 9)"
+  "title": "Standoff references — Paper 003 (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/5.1.1",
   "chars": 1049,
-  "title": "Paper 004 \u2014 DELTA: Hierarchical Mixture of Experts for high-level synthesis"
+  "title": "Paper 004 — DELTA: Hierarchical Mixture of Experts for high-level synthesis"
  },
  {
   "coordinate": "1.1.1/1.1.1/5.1.2",
   "chars": 2121,
-  "title": "Paper 004 \u2014 DELTA: evidence (all figures as reported; abstract, body"
+  "title": "Paper 004 — DELTA: evidence (all figures as reported; abstract, body"
  },
  {
   "coordinate": "1.1.1/1.1.1/5.1.3",
   "chars": 1534,
-  "title": "Paper 004 \u2014 DELTA: revisions, tensions, limits"
+  "title": "Paper 004 — DELTA: revisions, tensions, limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/5.2.1",
   "chars": 1895,
-  "title": "[synthesis] Paper 004 x the model so far \u2014 Emise's links, not the claims of the paper"
+  "title": "[synthesis] Paper 004 x the model so far — Emise's links, not the claims of the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/5.2.2",
@@ -2202,27 +2272,27 @@
  {
   "coordinate": "1.1.1/1.1.1/5.3.1",
   "chars": 541,
-  "title": "Standoff references \u2014 Paper 004 (charter rule 9)"
+  "title": "Standoff references — Paper 004 (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/6.1.1",
   "chars": 1226,
-  "title": "Paper 005 \u2014 DELTA: Braided multisections and Akhmedov's fake quadrics"
+  "title": "Paper 005 — DELTA: Braided multisections and Akhmedov's fake quadrics"
  },
  {
   "coordinate": "1.1.1/1.1.1/6.1.2",
   "chars": 2036,
-  "title": "Paper 005 \u2014 DELTA: results (all statements as reported in the paper;"
+  "title": "Paper 005 — DELTA: results (all statements as reported in the paper;"
  },
  {
   "coordinate": "1.1.1/1.1.1/6.1.3",
   "chars": 1127,
-  "title": "Paper 005 \u2014 DELTA: tensions, limits, scope"
+  "title": "Paper 005 — DELTA: tensions, limits, scope"
  },
  {
   "coordinate": "1.1.1/1.1.1/6.2.1",
   "chars": 1684,
-  "title": "[synthesis] Paper 005 x the model so far \u2014 Emise's links, not the claims of the paper"
+  "title": "[synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/6.2.2",
@@ -2232,22 +2302,22 @@
  {
   "coordinate": "1.1.1/1.1.1/6.3.1",
   "chars": 938,
-  "title": "Standoff references \u2014 Paper 005 (charter rule 9)"
+  "title": "Standoff references — Paper 005 (charter rule 9)"
  },
  {
   "coordinate": "1.1.1/1.1.1/7.1.1",
   "chars": 1377,
-  "title": "Study S001 \u2014 source record: MiniLean4 (a book)"
+  "title": "Study S001 — source record: MiniLean4 (a book)"
  },
  {
   "coordinate": "1.1.1/1.1.1/7.1.2",
   "chars": 1697,
-  "title": "Study S001 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S001 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/7.2.1",
   "chars": 1386,
-  "title": "Study S001 \u2014 synthesis [synthesis]"
+  "title": "Study S001 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/7.3.1",
@@ -2257,17 +2327,17 @@
  {
   "coordinate": "1.1.1/1.1.1/8.1.1",
   "chars": 1293,
-  "title": "Study S002 \u2014 source record: Aeneas (a toolchain)"
+  "title": "Study S002 — source record: Aeneas (a toolchain)"
  },
  {
   "coordinate": "1.1.1/1.1.1/8.1.2",
   "chars": 1582,
-  "title": "Study S002 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S002 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/8.2.1",
   "chars": 1461,
-  "title": "Study S002 \u2014 synthesis [synthesis]"
+  "title": "Study S002 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/8.3.1",
@@ -2277,17 +2347,17 @@
  {
   "coordinate": "1.1.1/1.1.1/9.1.1",
   "chars": 1368,
-  "title": "Study S003 \u2014 source record: h5i (a project)"
+  "title": "Study S003 — source record: h5i (a project)"
  },
  {
   "coordinate": "1.1.1/1.1.1/9.1.2",
   "chars": 1675,
-  "title": "Study S003 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S003 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/9.2.1",
   "chars": 1302,
-  "title": "Study S003 \u2014 synthesis [synthesis]"
+  "title": "Study S003 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/9.3.1",
@@ -2297,37 +2367,37 @@
  {
   "coordinate": "1.1.1/1.1.1/10.1.1",
   "chars": 2684,
-  "title": "Paper 006 \u2014 Skeleton Coding: Program Structure as a Specification for Agents"
+  "title": "Paper 006 — Skeleton Coding: Program Structure as a Specification for Agents"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.1.2",
   "chars": 5844,
-  "title": "Paper 006 \u2014 DELTA: the formal core \u2014 specification as a control problem"
+  "title": "Paper 006 — DELTA: the formal core — specification as a control problem"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.1.3",
   "chars": 2693,
-  "title": "Paper 006 \u2014 DELTA: the paper's own worked examples"
+  "title": "Paper 006 — DELTA: the paper's own worked examples"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.1.4",
   "chars": 3773,
-  "title": "Paper 006 \u2014 DELTA: the measured results"
+  "title": "Paper 006 — DELTA: the measured results"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.1.5",
   "chars": 3172,
-  "title": "Paper 006 \u2014 DELTA: revisions, tensions, and limits"
+  "title": "Paper 006 — DELTA: revisions, tensions, and limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.1.6",
   "chars": 1839,
-  "title": "Paper 006 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Paper 006 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.2.1",
   "chars": 3073,
-  "title": "Paper 006 \u2014 [synthesis] specification as control, and the bridge"
+  "title": "Paper 006 — [synthesis] specification as control, and the bridge"
  },
  {
   "coordinate": "1.1.1/1.1.1/10.2.2",
@@ -2342,12 +2412,12 @@
  {
   "coordinate": "1.1.1/1.1.1/11.1.1",
   "chars": 4353,
-  "title": "Paper 007 \u2014 Subquadratic Attention with a Hierarchical Tree-Structured Indexer"
+  "title": "Paper 007 — Subquadratic Attention with a Hierarchical Tree-Structured Indexer"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.1.2",
   "chars": 4856,
-  "title": "Paper 007 \u2014 DELTA: the formal core \u2014 an index for the cache, and where the slower-than-square cost comes from"
+  "title": "Paper 007 — DELTA: the formal core — an index for the cache, and where the slower-than-square cost comes from"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.1.3",
@@ -2357,22 +2427,22 @@
  {
   "coordinate": "1.1.1/1.1.1/11.1.4",
   "chars": 2326,
-  "title": "Paper 007 \u2014 DELTA: the measured results"
+  "title": "Paper 007 — DELTA: the measured results"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.1.5",
   "chars": 2801,
-  "title": "Paper 007 \u2014 DELTA: revisions, tensions, and limits"
+  "title": "Paper 007 — DELTA: revisions, tensions, and limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.1.6",
   "chars": 1906,
-  "title": "Paper 007 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Paper 007 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.2.1",
   "chars": 3940,
-  "title": "Paper 007 \u2014 [synthesis] the index under everything, and two ways to keep one"
+  "title": "Paper 007 — [synthesis] the index under everything, and two ways to keep one"
  },
  {
   "coordinate": "1.1.1/1.1.1/11.2.2",
@@ -2387,22 +2457,22 @@
  {
   "coordinate": "1.1.1/1.1.1/12.1.1",
   "chars": 1402,
-  "title": "Study S004 \u2014 source record: Smashing The Stack For Fun And Profit (an article)"
+  "title": "Study S004 — source record: Smashing The Stack For Fun And Profit (an article)"
  },
  {
   "coordinate": "1.1.1/1.1.1/12.1.2",
   "chars": 2249,
-  "title": "Study S004 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S004 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/12.1.3",
   "chars": 2170,
-  "title": "Study S004 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Study S004 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/12.2.1",
   "chars": 4813,
-  "title": "Study S004 \u2014 synthesis [synthesis]"
+  "title": "Study S004 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/12.3.1",
@@ -2412,22 +2482,22 @@
  {
   "coordinate": "1.1.1/1.1.1/13.1.1",
   "chars": 2516,
-  "title": "Study S005 \u2014 source record: Astryx, a design system of Meta, studied from its contents 2026-11-09"
+  "title": "Study S005 — source record: Astryx, a design system of Meta, studied from its contents 2026-11-09"
  },
  {
   "coordinate": "1.1.1/1.1.1/13.1.2",
   "chars": 2615,
-  "title": "Study S005 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S005 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/13.1.3",
   "chars": 1505,
-  "title": "Study S005 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Study S005 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/13.2.1",
   "chars": 5864,
-  "title": "Study S005 \u2014 synthesis [synthesis]"
+  "title": "Study S005 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/13.3.1",
@@ -2437,22 +2507,22 @@
  {
   "coordinate": "1.1.1/1.1.1/14.1.1",
   "chars": 1743,
-  "title": "Study S006 \u2014 source record: TinyTorch, the workbench of the ML Systems Book, studied from its site and its cod"
+  "title": "Study S006 — source record: TinyTorch, the workbench of the ML Systems Book, studied from its site and its code 2026-11-09"
  },
  {
   "coordinate": "1.1.1/1.1.1/14.1.2",
   "chars": 2566,
-  "title": "Study S006 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S006 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/14.1.3",
   "chars": 1711,
-  "title": "Study S006 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Study S006 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/14.2.1",
   "chars": 6183,
-  "title": "Study S006 \u2014 synthesis [synthesis]"
+  "title": "Study S006 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/14.3.1",
@@ -2462,37 +2532,37 @@
  {
   "coordinate": "1.1.1/1.1.1/15.1.1",
   "chars": 1611,
-  "title": "Paper 008 \u2014 On the strong Arnold conjecture for Grassmannians"
+  "title": "Paper 008 — On the strong Arnold conjecture for Grassmannians"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.1.2",
   "chars": 3090,
-  "title": "Paper 008 formal core \u2014 the count, the bound, the search, and two machines stated"
+  "title": "Paper 008 formal core — the count, the bound, the search, and two machines stated"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.1.3",
   "chars": 1481,
-  "title": "Paper 008 \u2014 the paper's own worked cases"
+  "title": "Paper 008 — the paper's own worked cases"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.1.4",
   "chars": 1894,
-  "title": "Paper 008 \u2014 the results, as the paper states them"
+  "title": "Paper 008 — the results, as the paper states them"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.1.5",
   "chars": 3037,
-  "title": "Paper 008 \u2014 revisions, tensions, and limits"
+  "title": "Paper 008 — revisions, tensions, and limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.1.6",
   "chars": 2035,
-  "title": "Paper 008 \u2014 author check (charter rule 15)"
+  "title": "Paper 008 — author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.2.1",
   "chars": 2620,
-  "title": "Paper 008 \u2014 [synthesis] the search, the floor, and the assistants in the room"
+  "title": "Paper 008 — [synthesis] the search, the floor, and the assistants in the room"
  },
  {
   "coordinate": "1.1.1/1.1.1/15.2.2",
@@ -2507,37 +2577,37 @@
  {
   "coordinate": "1.1.1/1.1.1/16.1.1",
   "chars": 2333,
-  "title": "Paper 009 \u2014 delta record: Singularities and Collision Criteria in the Gravitational Straight-Segment Problem w"
+  "title": "Paper 009 — delta record: Singularities and Collision Criteria in the Gravitational Straight-Segment Problem with Arbitrary Positive Density"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.1.2",
   "chars": 3028,
-  "title": "Paper 009 \u2014 formal core, as stated by the paper"
+  "title": "Paper 009 — formal core, as stated by the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.1.3",
   "chars": 1574,
-  "title": "Paper 009 \u2014 the paper's numerical cases, as reported"
+  "title": "Paper 009 — the paper's numerical cases, as reported"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.1.4",
   "chars": 1354,
-  "title": "Paper 009 \u2014 results as stated"
+  "title": "Paper 009 — results as stated"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.1.5",
   "chars": 3033,
-  "title": "Paper 009 \u2014 revisions, tensions, limits"
+  "title": "Paper 009 — revisions, tensions, limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.1.6",
   "chars": 1529,
-  "title": "Paper 009 \u2014 author check (charter rule 15)"
+  "title": "Paper 009 — author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.2.1",
   "chars": 2314,
-  "title": "Paper 009 \u2014 synthesis: the second wing of the annex, and the cone as a screen [synthesis]"
+  "title": "Paper 009 — synthesis: the second wing of the annex, and the cone as a screen [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/16.2.2",
@@ -2547,42 +2617,42 @@
  {
   "coordinate": "1.1.1/1.1.1/16.3.1",
   "chars": 823,
-  "title": "Standoff references \u2014 Paper 009 (Chapter 16)"
+  "title": "Standoff references — Paper 009 (Chapter 16)"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.1",
   "chars": 3053,
-  "title": "Paper 010 \u2014 delta record: High-Dimensional Off-Policy Evaluation without Sample Splitting using an Onsager Cor"
+  "title": "Paper 010 — delta record: High-Dimensional Off-Policy Evaluation without Sample Splitting using an Onsager Correction"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.2",
   "chars": 6256,
-  "title": "Paper 010 \u2014 formal core, as stated by the paper"
+  "title": "Paper 010 — formal core, as stated by the paper"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.3",
   "chars": 3544,
-  "title": "Paper 010 \u2014 the paper's experiments, as reported"
+  "title": "Paper 010 — the paper's experiments, as reported"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.4",
   "chars": 2031,
-  "title": "Paper 010 \u2014 results as stated"
+  "title": "Paper 010 — results as stated"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.5",
   "chars": 4318,
-  "title": "Paper 010 \u2014 revisions, tensions, limits"
+  "title": "Paper 010 — revisions, tensions, limits"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.1.6",
   "chars": 2278,
-  "title": "Paper 010 \u2014 author check (charter rule 15)"
+  "title": "Paper 010 — author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.2.1",
   "chars": 2821,
-  "title": "Paper 010 \u2014 synthesis: the map gains the mathematics it runs on [synthesis]"
+  "title": "Paper 010 — synthesis: the map gains the mathematics it runs on [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/17.2.2",
@@ -2592,12 +2662,12 @@
  {
   "coordinate": "1.1.1/1.1.1/17.3.1",
   "chars": 1102,
-  "title": "Standoff references \u2014 Paper 010 (Chapter 17)"
+  "title": "Standoff references — Paper 010 (Chapter 17)"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.1",
   "chars": 2456,
-  "title": "Paper 011 \u2014 Synthesizing symbolic models of human and machine reasoning at scale (LeGris, Mondorf, Jin, Jagadi"
+  "title": "Paper 011 — Synthesizing symbolic models of human and machine reasoning at scale (LeGris, Mondorf, Jin, Jagadish, Lake, Gureckis)"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.2",
@@ -2612,22 +2682,22 @@
  {
   "coordinate": "1.1.1/1.1.1/18.1.4",
   "chars": 2315,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.5",
   "chars": 5733,
-  "title": "Revisions, tensions and limits \u2014 Paper 011 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 011 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.1.6",
   "chars": 2661,
-  "title": "Author check \u2014 Paper 011 (LeGris, Mondorf, Jin, Jagadish, Lake, Gureckis)"
+  "title": "Author check — Paper 011 (LeGris, Mondorf, Jin, Jagadish, Lake, Gureckis)"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.2.1",
   "chars": 3025,
-  "title": "Synthesis \u2014 what Paper 011 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 011 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/18.2.2",
@@ -2637,12 +2707,12 @@
  {
   "coordinate": "1.1.1/1.1.1/18.3.1",
   "chars": 1235,
-  "title": "Standoff references \u2014 Paper 011 (Chapter 18)"
+  "title": "Standoff references — Paper 011 (Chapter 18)"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.1.1",
   "chars": 2026,
-  "title": "Paper 012 \u2014 On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Mode"
+  "title": "Paper 012 — On the Instance-Specific Sharp Rates for Constrained Least Squares Estimators in the Sequence Model (Shang)"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.1.2",
@@ -2657,22 +2727,22 @@
  {
   "coordinate": "1.1.1/1.1.1/19.1.4",
   "chars": 2104,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.1.5",
   "chars": 4846,
-  "title": "Revisions, tensions and limits \u2014 Paper 012 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 012 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.1.6",
   "chars": 2217,
-  "title": "Author check \u2014 Paper 012 (Shang)"
+  "title": "Author check — Paper 012 (Shang)"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.2.1",
   "chars": 2116,
-  "title": "Synthesis \u2014 what Paper 012 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 012 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/19.2.2",
@@ -2682,12 +2752,12 @@
  {
   "coordinate": "1.1.1/1.1.1/19.3.1",
   "chars": 1639,
-  "title": "Standoff references \u2014 Paper 012 (Chapter 19)"
+  "title": "Standoff references — Paper 012 (Chapter 19)"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.1.1",
   "chars": 2405,
-  "title": "Paper 013 \u2014 A Theory of Cross-Validation Variance (O'Connell & Speiser)"
+  "title": "Paper 013 — A Theory of Cross-Validation Variance (O'Connell & Speiser)"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.1.2",
@@ -2702,22 +2772,22 @@
  {
   "coordinate": "1.1.1/1.1.1/20.1.4",
   "chars": 2603,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.1.5",
   "chars": 4634,
-  "title": "Revisions, tensions and limits \u2014 Paper 013 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 013 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.1.6",
   "chars": 2285,
-  "title": "Author check \u2014 Paper 013 (O'Connell & Speiser)"
+  "title": "Author check — Paper 013 (O'Connell & Speiser)"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.2.1",
   "chars": 2759,
-  "title": "Synthesis \u2014 what Paper 013 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 013 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/20.2.2",
@@ -2727,12 +2797,12 @@
  {
   "coordinate": "1.1.1/1.1.1/20.3.1",
   "chars": 1249,
-  "title": "Standoff references \u2014 Paper 013 (Chapter 20)"
+  "title": "Standoff references — Paper 013 (Chapter 20)"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.1.1",
   "chars": 3313,
-  "title": "Paper 014 \u2014 Aristotle: IMO-level Automated Theorem Proving (the Harmonic team)"
+  "title": "Paper 014 — Aristotle: IMO-level Automated Theorem Proving (the Harmonic team)"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.1.2",
@@ -2747,22 +2817,22 @@
  {
   "coordinate": "1.1.1/1.1.1/21.1.4",
   "chars": 2451,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.1.5",
   "chars": 2931,
-  "title": "Revisions, tensions and limits \u2014 Paper 014 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 014 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.1.6",
   "chars": 2701,
-  "title": "Author check \u2014 Paper 014 (the Harmonic team)"
+  "title": "Author check — Paper 014 (the Harmonic team)"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.2.1",
   "chars": 2480,
-  "title": "Synthesis \u2014 what Paper 014 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 014 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/21.2.2",
@@ -2772,12 +2842,12 @@
  {
   "coordinate": "1.1.1/1.1.1/21.3.1",
   "chars": 1179,
-  "title": "Standoff references \u2014 Paper 014 (Chapter 21)"
+  "title": "Standoff references — Paper 014 (Chapter 21)"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.1.1",
   "chars": 2769,
-  "title": "Paper 015 \u2014 Thermodynamics of words"
+  "title": "Paper 015 — Thermodynamics of words"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.1.2",
@@ -2792,22 +2862,22 @@
  {
   "coordinate": "1.1.1/1.1.1/22.1.4",
   "chars": 2315,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.1.5",
   "chars": 3089,
-  "title": "Revisions, tensions and limits \u2014 Paper 015 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 015 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.1.6",
   "chars": 2766,
-  "title": "Author check \u2014 Paper 015 (Frahm and Shepelyansky) (rule 15)"
+  "title": "Author check — Paper 015 (Frahm and Shepelyansky) (rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.2.1",
   "chars": 2036,
-  "title": "Synthesis \u2014 what Paper 015 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 015 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/22.2.2",
@@ -2817,37 +2887,37 @@
  {
   "coordinate": "1.1.1/1.1.1/22.3.1",
   "chars": 1783,
-  "title": "Standoff references \u2014 Paper 015 (Chapter 22)"
+  "title": "Standoff references — Paper 015 (Chapter 22)"
  },
  {
   "coordinate": "1.1.1/1.1.1/23.1.1",
   "chars": 1266,
-  "title": "Study S007 \u2014 source record: three essays of John D. Cook (a blog, not a paper)"
+  "title": "Study S007 — source record: three essays of John D. Cook (a blog, not a paper)"
  },
  {
   "coordinate": "1.1.1/1.1.1/23.1.2",
   "chars": 1814,
-  "title": "Study S007 \u2014 the delta: what the study adds, and what was checked"
+  "title": "Study S007 — the delta: what the study adds, and what was checked"
  },
  {
   "coordinate": "1.1.1/1.1.1/23.1.3",
   "chars": 1552,
-  "title": "Study S007 \u2014 Provenance: author check (charter rule 15)"
+  "title": "Study S007 — Provenance: author check (charter rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/23.2.1",
   "chars": 7178,
-  "title": "Study S007 \u2014 synthesis [synthesis]"
+  "title": "Study S007 — synthesis [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/23.3.1",
   "chars": 2018,
-  "title": "Standoff references \u2014 Study S007 (Chapter 23)"
+  "title": "Standoff references — Study S007 (Chapter 23)"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.1.1",
   "chars": 3151,
-  "title": "Paper 016 \u2014 The geometrical trinity of gravity"
+  "title": "Paper 016 — The geometrical trinity of gravity"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.1.2",
@@ -2862,22 +2932,22 @@
  {
   "coordinate": "1.1.1/1.1.1/24.1.4",
   "chars": 3555,
-  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+  "title": "Results as stated by the paper — and the ground they stand on"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.1.5",
   "chars": 3989,
-  "title": "Revisions, tensions and limits \u2014 Paper 016 against the standing map"
+  "title": "Revisions, tensions and limits — Paper 016 against the standing map"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.1.6",
   "chars": 2420,
-  "title": "Author check \u2014 Paper 016 (Beltran Jimenez, Heisenberg and Koivisto) (rule 15)"
+  "title": "Author check — Paper 016 (Beltran Jimenez, Heisenberg and Koivisto) (rule 15)"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.2.1",
   "chars": 3428,
-  "title": "Synthesis \u2014 what Paper 016 does to the map [synthesis]"
+  "title": "Synthesis — what Paper 016 does to the map [synthesis]"
  },
  {
   "coordinate": "1.1.1/1.1.1/24.2.2",
@@ -2887,6 +2957,31 @@
  {
   "coordinate": "1.1.1/1.1.1/24.3.1",
   "chars": 2394,
-  "title": "Standoff references \u2014 Paper 016 (Chapter 24)"
+  "title": "Standoff references — Paper 016 (Chapter 24)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.1",
+  "chars": 2329,
+  "title": "Study S008 — source record: Continual-ARC, a benchmark and its paper (a repository, not a paper alone)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.2",
+  "chars": 3961,
+  "title": "Study S008 — the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.3",
+  "chars": 2306,
+  "title": "Study S008 — Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.2.1",
+  "chars": 4743,
+  "title": "Study S008 — synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.3.1",
+  "chars": 1943,
+  "title": "Standoff references — Study S008 (Chapter 25)"
  }
 ]
