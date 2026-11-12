@@ -26,6 +26,7 @@ atefeh
 auprc
 baishakhi
 baldridge
+barth
 bates
 bayati
 bellec
@@ -60,6 +61,7 @@ crespo
 cs249r
 czarandy
 dafny
+datta
 dawes
 dependabot
 dobriban
@@ -114,6 +116,7 @@ jain
 janapa
 jhon
 jiao
+johndcook
 jorge
 josephfarina
 jupytext
@@ -134,10 +137,12 @@ krutowski
 kyber
 kyoto
 lagrangian
+lambek
 landlock
 leon
 lezama
 llbc
+logics
 longbench
 lsa
 luedtke
@@ -165,6 +170,7 @@ nanogpt
 narrabench's
 nbdev
 nbgrader
+nissenbaum
 nynexman
 nynexman4464
 ono

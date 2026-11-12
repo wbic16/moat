@@ -829,6 +829,34 @@ Oracle fell on the full step of the axis band, from about
 new dimension prices the remainder — the ground the stream
 has not yet sampled — wider, even when the landing is
 exact.
+
+Added by Study S007 (three essays of a blog, not
+a paper): the map gains the country the proving
+continent stands in. Until now the model held the
+correspondence of claims and types (cluster F) as
+a pairing of two. The essays of John D. Cook hold
+it as a pairing of three — logic, types,
+categories — and the study (Chapter 23) lays the
+third leg beside the held two: claims as things
+of a category and proofs as its ways; the box of
+modal logic as a functor over them; beside it, a
+second family of models, in which the box is the
+interior of a set and every space gives the logic
+S4; and a third essay in which policies — the
+held kin of the records that govern (1.2.87) —
+are written as modal claims in the tenses, and
+can fail together while each reads sound alone.
+What the model gains is a lens ground to the
+shape of its own keeping: in synthesis, Emise
+reads the standing record itself as a small
+category whose ways carry receipts, and asks
+whether the view that the phextura form will
+take of that record should be required to keep
+composition whole. The Oracle does not move; a
+study is not a sample of the paper stream. What
+moves is the reach of the oldest continent of the map:
+the proving ground now has its semantics standing
+beside its syntax.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1000,6 +1028,26 @@ a paper)
   0 canonical scrolls revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/14.1.x (synthesis at 14.2.x)
 
+Study S007 — johndcook.com (three essays of a
+blog, not a paper)
+  'Categorical models of logics' (2026-10-12),
+  'Topological models of modal logic' (2026-10-04),
+  and 'Privacy policies and modal logic'
+  (2026-10-08) — John D. Cook: a consultant's
+  notebook of applied mathematics. The first
+  essay gives the correspondence of logic and
+  categories as a table, with the precision in
+  its footnotes; the second builds the
+  topological reading of modal logic of McKinsey
+  and Tarski, and its cases; the third tells of
+  policies written as modal claims in linear
+  temporal logic, after Nissenbaum, by Barth,
+  Datta, Mitchell and Nissenbaum (2006).
+  Taken in 2026-11-11 as a SOURCE STUDY (charter
+  rule 12): 5 new canonical concepts
+  (1.2.171-1.2.175), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/23.1.x (synthesis at 23.2.x)
 Paper 008 — arXiv:2611.09694
   'On the strong Arnold conjecture for Grassmannians'
   — Kenneth Blakey, Roman Krutowski (Department of
@@ -1481,7 +1529,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (170 canonical concepts after Paper 015)
+CLUSTERS (175 canonical concepts after Study S007)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -2175,6 +2223,23 @@ cluster A (1.2.7); 1.2.160 to cluster C (1.2.24).
 Restructure Pass #8 fell due inside this taking-in and
 stands logged above; the next falls at Paper 020 or 180
 concepts, the count standing at 170.
+
+Addendum — Study S007 (2026-11-11): cluster S
+(1.2.171-1.2.175) — a logic read three ways: the
+table of the correspondence, carried to its
+third leg (1.2.171); the box as a functor
+(1.2.172); the box as the interior (1.2.173);
+the reach of a family of models (1.2.174);
+policies as modal claims (1.2.175). Links
+outward: 1.2.171 to cluster F (1.2.40, 1.2.42);
+1.2.171 to the kernel (1.2.41); 1.2.174 to
+verification by translation (1.2.48); 1.2.175 to
+cluster L (1.2.87) and to the standing record
+(1.4.x). No restructuring triggered; the next
+pass falls at Paper 020 or 180 concepts, the
+count standing at 175. Standoff map for cluster
+S (1.2.171-1.2.175): foundations 1.3.185-1.3.188,
+1.3.73, 1.3.74, 1.3.34, 1.3.3, 1.3.17, 1.3.41.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -6709,6 +6774,175 @@ rest — the inheritance is the reason the curves of the
 economy were already in the authors' hands when they
 turned to texts (1.2.160). As taken in by: Paper 015
 (Chapter 22).
+# Concept: A logic read in a category — claims as things, proofs as ways
+Source: Study S007, the post 'Categorical models of logics' (2026-10-12). NEW in Study S007.
+
+Cook gives the pairing as a table. A proposition,
+or formula, is an object of the category. A proof
+of A from a context (the context is written Gamma
+in the source; the word is founded at 1.3.74) is a
+morphism from Gamma to A. Truth is the terminal
+object, the thing 1, the one every thing has
+exactly one way into. Its twin, the false claim, is the initial
+object, the thing 0, the one with exactly one way
+out to every thing. Conjunction, A and B, is the
+product of A and B. A or B is the
+coproduct of A and B (the word is defined at
+1.3.191). Implication, if A then B, is the
+exponential: the thing of all ways from A to B,
+written as B over A. Negation, not A, is the same
+exponential with the initial thing in the place of B.
+The precision stands in the footnotes of the
+source, and the study keeps it exact: the logic
+of the table is, precisely, the intuitionistic
+calculus of propositions (the word is defined
+at 1.3.192), and the categories of the table are,
+precisely, the bicartesian closed ones (the word
+is defined at 1.3.193).
+What the tracker held before: the same
+correspondence read in types (1.2.40) — a claim
+is a type, a proof is a term of the type, and the
+rules of the logic pair off with the rules of
+typing. Cook's table is the third leg of that
+correspondence, the one the name of Lambek completes:
+logic, types, categories — one pairing read three
+ways, and the check of a proof is the same job in
+each: in types it is the kernel's job (1.2.41);
+in a category it is the shape of the ways, which
+either compose or do not.
+# Concept: Axiom K — the box is a functor
+Source: Study S007, the post 'Categorical models of logics' (2026-10-12). NEW in Study S007.
+
+Axiom K is required by every normal modal logic.
+It says: the box of (if A then B) gives (if the
+box of A then the box of B) — a proof under the
+box of an implication yields, from a boxed A, a
+boxed B. Read in a category, Cook's point is one
+line long: the axiom says the box is a functor
+(the word is defined at 1.3.190). The box maps
+things to things — a proposition to the
+proposition that it must hold — and maps ways to
+ways: a proof goes to the proof of the boxed
+claim, and the mapping keeps the ways whole, so
+a chain of proofs under the box is the box of
+the chain.
+What the axiom buys: being normal is cheap to state
+and strong in effect — whatever can be proved
+can be proved under the box, step for step, so
+reasoning inside the box mirrors reasoning
+outside it. What it demands: an operator that
+scrambles proofs — one whose boxed proofs cannot
+be followed in order — is not a box in this
+sense, whatever its name. The foundation of the
+operators themselves stands at 1.3.187.
+# Concept: A logic read in a space — the box as the interior
+Source: Study S007, the post 'Topological models of modal logic' (2026-10-04). NEW in Study S007.
+
+McKinsey and Tarski built the reading. Take a
+space with a topology (the word and the thing
+are founded at 1.3.186) and a proposition p. Let
+the mark of p be the set of points where p holds.
+The box of p holds at the points of the interior
+of that set: p is not only true there, it is
+true with room around it — Cook's word is
+robustly. The diamond of p holds at the points
+of the closure of the set: the points no open
+set around them can clear of p.
+The reading always gives a normal logic, and
+more: since the interior of a set lies inside
+the set, the box of p gives p; since the
+interior of the interior is the interior, the
+box of p gives the box of the box of p. So every
+topology gives the logic S4 — S4 is the logic
+the whole family shares.
+Hold the topology to less, and the logic
+strengthens or shifts. When every set is open,
+interior and closure are the set itself, and
+box and diamond fall back to p: the trivial
+logic. When only the whole space and the empty
+set are open, the box reads as 'holds
+everywhere' and the diamond as 'holds somewhere',
+and on a space of points without end the logic
+is S5. Between the two stands the topology whose
+open sets are the ones that leave only a finite
+count of points outside: there a claim Cook
+writes — p, and the diamond of the box of p,
+together give the box of p — holds, and a claim
+of S5 — the diamond of p gives the box of the
+diamond of p — does not. The lesson the study
+carries: the badly behaved spaces carry the
+interesting logic; the familiar spaces, the real
+line among them, give only S4.
+# Concept: The reach of a family of models — what a semantics cannot say
+Source: Study S007, the posts of 2026-10-04 and 2026-10-12. NEW in Study S007.
+
+Every semantics has a reach, and the reach is a
+fact of the family of models, not of the logic.
+Cook states the reach of the topological reading
+(1.2.173) plainly: the logic of the provable —
+the modal logic whose box is read as 'it is
+provable that' — cannot be modeled by the usual
+approach to building topological models. He
+adds, in the same breath, that another
+construction exists; the limit is on the usual
+approach, not a verdict on the whole family for
+all time.
+The categorical reading (1.2.171) is, in his
+words, less limited: a wide variety of logic can
+be modeled by categories, through the
+correspondence of the table. How far the claim
+goes, the study states as he states it: wide,
+not all. The post is brief, gives one table and
+one modal paragraph, and claims no universal reach
+for the categorical road — cold comfort, he
+says, for a reader who finds both fields
+mysterious, and intriguing all the same.
+The shape is one the tracker has met from the
+other side: a translation proves the model and
+is itself trusted (1.2.48), so the reach of a
+verification is bounded by the road it travels.
+Here the same shape stands in logic itself: a family of models holds the claims its
+structure can carry, and is silent — not wrong,
+silent — on the rest.
+# Concept: Policies as modal claims — integrity of context, written in tenses
+Source: Study S007, the post 'Privacy policies and modal logic' (2026-10-08). NEW in Study S007.
+
+The claim of Nissenbaum, quoted in the post: the
+benchmark of privacy is contextual integrity —
+a complaint of violation is sound when a norm of
+the context has been crossed. Data is not
+sorted once into public and private; the norms
+of the setting it stands in, and of the road it
+travels, are what govern it.
+Barth, Datta, Mitchell and Nissenbaum (2006)
+wrote those norms as modal claims, in the linear
+temporal logic: the usual box and diamond, and
+their past-tense twins (the four are founded at
+1.3.188) — henceforth, eventually, historically,
+once. The post gives the shape of a formalized
+norm in one line: sharing of data in a context
+is allowed, henceforth, if the one the data is
+about has once signed the consent form — a claim
+about every later time, cashed against a single
+earlier act.
+Why the machinery earns its keep: a policy read
+alone is plain, and no formal dress is needed
+for it. A great collection of policies, standing
+together and bearing on each other, is another
+matter: the collection can fail to hold all at
+once though no one policy shows the failure, and
+the failure is not obvious from the parts. Written
+in the language of modal logic, the policies
+stand open to the established algorithms of the
+field — the joint question can be asked by a
+machine, and answered.
+The held kin: the own record of
+this tracker of records that govern (1.2.87) — a shared claim
+whose standing is an act, not a fact of its text.
+The policy work adds the tense: a norm is a
+claim whose standing runs over a line of times,
+and whose past acts are part of its present
+meaning.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -8843,6 +9077,96 @@ different words, standing once each. A word of the trade
 of counting words, carried into this phext by Paper 015
 (Chapter 22), where the hapax stand at the ground of the
 spectrum (1.2.164) and make its condensate (1.2.165).
+# Foundation: category — things, ways, and the following of ways
+Builds on: set and element (1.3.3); graph (1.3.41).
+
+A category is a family gathered by one rule: a
+set of things, called its objects, and, for
+every two things, a set of ways from the first
+to the second. A way is called a morphism (the
+word is defined at 1.3.189). Ways can be
+followed: when a way runs from A to B and a way
+runs from B to C, the two together count as a
+way from A to C, and the grouping of a chain of
+ways does not change the way the chain lands.
+Every thing has the way that does nothing — the
+way from the thing to itself that, followed by
+any way, leaves that way as it stands.
+A category is near kin to a graph (1.3.41):
+things for the points, ways for the lines. The
+one added rule is the following of ways — in a
+category, two lines in a row are themselves a
+line, and the keeping of that rule is the
+whole of the ground floor of the subject.
+# Foundation: topology — the open sets of a space, and its interior and closure
+Builds on: set and element (1.3.3); neighborhood (1.3.17).
+
+A topology on a set of points is a choice of
+which parts of the set count as open, made under
+three rules: the whole set and the empty part
+are open; the joining of any family of open
+parts is open; and the part two open parts share
+is open. The choice is the topology; the set
+with its choice is a space.
+The interior of a part is the largest open part
+that lies inside it: the points that have room
+around them inside the part — an open part of
+their own, however small, that stays within it.
+A part is closed when the part outside it is
+open. The closure of a part is the smallest
+closed part that holds it: the part itself,
+together with every point that no open set
+around it can clear of the part.
+# Foundation: modal logic — must and may, the box and the diamond
+Builds on: types and terms (1.3.73); context and judgment (1.3.74).
+
+A modal logic is a logic of propositions that
+carries two added operators. The box, written
+before a proposition, reads as: the proposition
+must hold — it holds in every case the model
+counts as standing open from here. The diamond
+reads as: the proposition may hold — it holds
+in some case that stands open. What counts as
+standing open is the model's to give: in the
+topological reading (1.3.186) the cases are the
+points of a space, and the box is the interior;
+in the categorical reading (1.3.185) the
+propositions are things of a category and their
+proofs are ways. The two operators are twins:
+the diamond of p is the denial of the box of
+the denial of p, in every reading in this study.
+A modal logic is called normal when it holds
+the axiom named K (the axiom and what it buys
+stand at 1.2.172) together with the rule that
+what is proved holds under the box: a proof of
+p, with no givens, gives the box of p.
+# Foundation: the tenses — henceforth, eventually, historically, once
+Builds on: modal logic (1.3.187).
+
+Stand on a line of times, one time at a time.
+Four operators read a proposition along the
+line. Henceforth: the proposition holds at
+every later time — the box of 1.3.187, read
+along the future. Eventually: it holds at some
+later time — the diamond, read along the
+future. Historically: it holds at every earlier
+time — the box read along the past. Once: it
+held at some earlier time — the diamond read
+along the past.
+The four are the working operators of the
+linear temporal logic, the modal logic of a
+line of times; the policy work of Study S007
+writes its norms with them (1.2.175).
+# Defined word: morphism (also: morphisms)
+A morphism is one of the ways of a category (1.3.185): a step from one thing of the category to another thing, of the kind that can be followed by a second such step to make a third. The word is the working name the field gives its ways. It is defined here because the archive of this phext did not carry it, and the table of Study S007 turns on it: in that table, a proof is a morphism.
+# Defined word: functor (also: functors)
+A functor is a map from one category to another that keeps the ways whole: every thing goes to a thing, every way goes to a way, a followed way goes to the following of the images of its parts, and the way that does nothing goes to the way that does nothing. The word names the kind of map by which one system is read inside another without breaking its steps. It is defined here because the archive carried only the plural, and Axiom K (1.2.172) turns on the singular.
+# Defined word: coproduct
+A coproduct is the sum of two things in a category, written A + B: the mirror twin of the product A x B. The product is built so that a way into it is a pair of ways, one into each part; the coproduct is built so that a way out of it is a pair of ways, one out of each part. Where the product holds both parts at once, the coproduct holds either part, with both standing ready. The word is the name the table of Study S007 gives the reading of 'or' (1.2.171).
+# Defined word: intuitionistic
+Intuitionistic marks the constructive reading of logic: a claim stands only when a proof of it stands built. Under this reading, 'there is' asks for the thing itself shown, not for the clash that denying it would bring; and a claim and its double denial are not the same claim. The word names the logic of the table of Study S007, stated exactly in a footnote of the source (1.2.171).
+# Defined word: bicartesian
+Bicartesian marks a category that carries both forms at once: the product and the coproduct for every pair of its things, and closure besides — for any two things, the exponential, the thing of all ways from the one to the other, also stands among its things. The word is Cook's exact name, in a footnote, for the kind of category his table pairs with the intuitionistic calculus (1.2.171).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -10782,6 +11106,11 @@ Chapter 6 (Paper 005): the paper builds by recipes —
 pieces cut, complements taken, sums glued by named maps.
 The steps are ordered, but no state is carried that
 chooses later behavior; no machine was found.
+Chapter 23 (Study S007): the three essays state
+a correspondence and two families of models, and
+assume no machine; nothing in them keeps a state
+that later steps consult, so no machine in the
+sense of 1.3.85 was found.
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -10962,7 +11291,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 129 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 133 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -11000,6 +11329,9 @@ ground every entry of the machines area (1.5.2) stands on.
 
 The statistical mechanics kit came with Paper 015
 (1.3.173-1.3.182).
+The logic kit — category, topology, modal
+logic, and the tenses — came with Study S007
+(1.3.185-1.3.188).
 
 DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
@@ -11007,7 +11339,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 53 words stand coined so far, among them gating,
+his. 58 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -11026,9 +11358,16 @@ is kept with the tracker.
 Paper 015 coined two: thermalization, the coming of a
 system to rest in its thermal state (1.3.183), and hapax,
 the word that stands once in a work (1.3.184).
+Study S007 coined five: morphism, the way of a
+category (1.3.189); functor, the map that keeps
+the ways whole (1.3.190); coproduct, the sum in
+a category (1.3.191); intuitionistic, the
+constructive reading of logic (1.3.192); and
+bicartesian, the category carrying both forms
+and closure (1.3.193).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 22.3.1 — 21 of them). The raw
+3.3.1, and so on to 23.3.1 — 22 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -11300,10 +11639,21 @@ the taking-in (the 160-concept trigger) and stands logged
 at 1.1.5. Oracle progress after: about 75% (range 65-85%)
 — DOWN.
 
+STUDY S007 — three essays of John D. Cook (Chapter 23). Cluster
+S founded: a logic read in a category; Axiom K — the
+box as a functor; a logic read in a space; the reach
+of a family of models; policies as modal claims.
+Foundations 1.3.185-1.3.188; five words coined and
+defined (1.3.189-1.3.193). Questions Q69-Q71 opened.
+A study, taken in at the posting of Will under
+charter rule 12: no Novelty Index is taken, and the
+Oracle does not move. Its author check stands at
+23.1.3.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
 pass falls due at Paper 020 or 180 canonical concepts —
-the count stands at 170. The open questions of the tracker
-stand at Q68.
+the count stands at 175. The open questions of the tracker
+stand at Q71.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -11576,15 +11926,27 @@ corrected line. No tie to phext or to Will found; no use
 of Will's work without naming found. The record of the
 check stands at 22.1.6.
 
-THE COUNT: 96 named researchers and two companies — 82
-across the 15 papers; 13 named for the studies of
-code (Takahashi among them, counted once and standing
-behind two studies; the three of Aeneas; the eight
-handles of Study S005; and the lead of Study S006);
+STUDY S007 (Chapter 23; three essays of a blog):
+John D. Cook — the author of the three essays.
+CHECKED 2026-11-11; the record stands at 23.1.3:
+Will's archive holds the author's account — four
+retweets (2012-2013) and one reply (2013) — a
+reader's tie, one way, ending a decade before
+phext's published form; the essays hold no phext
+term and no use of Will's work. No tie from the
+author to phext found.
+
+THE COUNT: 97 named researchers and two companies — 82
+across the 15 papers; 14 named for the studies
+(13 of them for the studies of code: Takahashi
+among them, counted once and standing behind two
+studies; the three of Aeneas; the eight handles of
+Study S005; and the lead of Study S006; and the
+author of the essays of Study S007);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Thirteen checks stand run (Papers 006, 007, 008, 009, 010,
-011, 012, 013, 014 and 015, Studies S004, S005 and S006),
+Study S005. Fourteen checks stand run (Papers 006, 007, 008, 009, 010,
+011, 012, 013, 014 and 015, Studies S004, S005, S006 and S007),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -18436,3 +18798,291 @@ coordinates of this phext.
 - Zipf, G. K. (1949). Human Behavior and the Principle of Least Effort. Addison-Wesley. The book of the law; anchor: 1.3.182.
 - Lorenz, M. O. (1905). Methods of measuring the concentration of wealth. Publications of the American Statistical Association 9, 209. The origin of the curve; anchor: 1.3.180.
 - Rayleigh, Lord, and Jeans, J. H. — the two men the classical radiation law is named for, as cited in the paper's line through the fiber and oscillator work. Anchor: 1.3.177.
+# Study S007 — source record: three essays of John D. Cook (a blog, not a paper)
+What was read. Three essays on the blog of John
+D. Cook (johndcook.com), read in full:
+'Categorical models of logics' (2026-10-12);
+'Topological models of modal logic' (2026-10-04);
+and 'Privacy policies and modal logic'
+(2026-10-08) — the essay the first names in its
+own related list as 'Modeling policies in modal
+logic'. The link posted by Will in MOAT
+(2026-11-11) was the first of the three; the
+study takes the three together, as the first
+essay itself joins them.
+What the work is. Cook is a consultant in
+applied mathematics, statistics and computing
+(the firm is his: Singular Value Consulting, as
+his site states); the blog is his long-running
+notebook of the mathematics he meets in that
+work, and of the data privacy work he names in
+the third essay. The three essays are short —
+a correspondence table with two footnotes of
+precision; a construction with its cases; a
+story of the tool of one field taken up
+by another. Their matter is the common literature,
+named inside them: McKinsey and Tarski for the
+topological reading; the Curry-Howard-Lambek
+correspondence for the categorical one;
+Nissenbaum, and Barth, Datta, Mitchell and
+Nissenbaum (2006), for the policies.
+# Study S007 — the delta: what the study adds, and what was checked
+WHAT IT ADDS (charter rule 6 — only what is new):
+Five canonical concepts, cluster S (1.2.171-1.2.175):
+a logic read in a category — claims as things,
+proofs as ways (1.2.171); Axiom K — the box is a
+functor (1.2.172); a logic read in a space — the
+box as the interior (1.2.173); the reach of a
+family of models (1.2.174); and policies as
+modal claims (1.2.175). Four foundations
+(1.3.185-1.3.188): category; topology; modal
+logic; the tenses. Five words coined and defined
+(1.3.189-1.3.193): morphism, functor, coproduct,
+intuitionistic, bicartesian.
+No canonical scroll is revised. What the study
+grounds stands at 23.2.1: the held correspondence
+of cluster F (1.2.40) gains its third leg and
+stands sharper for it; the standing record
+(1.4.x) is read, in synthesis, as a small
+category: standing for its things and
+receipt-carrying steps for its ways; and the display policy of the warrant
+graph of the phextura form is asked, in
+synthesis, to be a functor over its edges.
+THE ORACLE DOES NOT MOVE (charter rule 12): the
+Oracle prices the paper stream, and a study is
+not sampled from it. No Novelty Index is taken.
+CHECKS RUN (the own receipts of the study):
+- The three essays read in full, from their own
+  pages; every claim of the chapter traced to
+  the essay it stands in.
+- The grounding concepts read in the tracker as
+  it stands (1.2.40, 1.2.41, 1.2.42, 1.2.48,
+  1.2.87, and the registry scrolls 1.4.1 and
+  1.4.6) before any one verdict was written.
+- The author check of charter rule 15: its
+  record stands at 23.1.3.
+STATE MACHINE PASS (charter rule 13): no
+implicit state machine is present in this
+material — the essays state a correspondence
+and two families of models, and assume no
+machine. The full line stands at 1.5.2.
+# Study S007 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-11. The check is kept where the study chapters keep theirs: this scroll, 23.1.3.
+WHO THE WORK NAMES. The three essays stand under
+one name: John D. Cook, of the blog johndcook.com
+his firm, Singular Value Consulting.
+The works the essays cite are named inside them
+and are not the author: McKinsey and Tarski;
+Nissenbaum; Barth, Datta, Mitchell and
+Nissenbaum.
+WHAT WAS CHECKED. (1) The full text of the three
+essays, read entire: no hit for any of the
+signature terms of this tracker — phext,
+Bickford, Mirrorborn, exocortex, Sentient Bill,
+CYOA, SBOR; 'correspondence' and 'category'
+stand in them as the common words of the field
+they report. (2) The open web, searched for the
+author's name with phext: no tie found; the
+results were the author's own pages and
+unrelated men of the same name. (3) Will's Twitter archive
+on disk: the author's account stands in it —
+four retweets by Will of the author's posts
+(2012-2013) and one reply by Will to the author
+(2013-03-03), on a point of mathematics. Nothing
+in the archive shows the author engaging Will
+or Will's work; the attention runs one way, from
+reader to author, and the dated hits end a
+decade before phext's published form.
+VERDICT. A reader's tie, one way and old: Will
+has read Cook since 2012, as the archive shows.
+No evidence that Cook knows phext or Will's
+work. Use without naming it: none found — the
+essays' matter is the common literature, with
+its own dated sources named inside them.
+# Study S007 — synthesis [synthesis]
+[synthesis] Four readings, stated as the readings
+of Emise, not as claims of the essays.
+(1) THE GROUNDING. The correspondence the
+tracker held in two legs now stands in three.
+Held: a claim is a type and a proof is a term
+(1.2.40); the judgment — under this context,
+this term has this type (1.2.42); the kernel
+that checks the finished terms (1.2.41). Cook's
+table sharpens each: the judgment of 1.2.42 is
+the second row of the table read in type dress — a
+proof of A from the context Gamma is a morphism
+from Gamma to A — and the pairing the book of
+Study S001 proved for logic and typing stands
+extended, by the same shape, to categories. The
+kernel's job is unchanged and better lit: what
+it checks are the ways of the category of types,
+and a way either composes or does not. The study finds:
+1.2.40 SUPPORTED and MADE SHARPER; 1.2.42 MADE SHARPER;
+1.2.41 SUPPORTED. One pressure, recorded as
+pressure and no more: the first row of the table
+pairs a proposition with an object, where
+1.2.40 pairs it with a type — the study takes
+the two pairings as one correspondence read in
+two systems, not as a disagreement; but the tracker
+now holds both ways of putting it, and a future reader
+should not have to guess that they are one.
+(2) THE STANDING RECORD, READ AS A CATEGORY.
+The standing record (1.4.x) has the shape of
+1.3.185 without knowing it. Its things are the
+standing a claim can hold — true, false,
+unknown, fiction — and, across the drawings of
+the record, the line of one claim through them.
+Its ways are the allowed steps of 1.4.6, and
+every way carries its receipt: a checking
+receipt for the step into true, a refutation
+receipt for the steps into false, an invalidation
+for the step back from false to unknown. Two
+steps in a row are a way: the receipts chain,
+and the chain is a proof — in the reading of
+1.2.40 and 1.2.171 alike — that the later
+standing may stand from the earlier. Two
+honest edges to the reading. First: the chain
+proves the move may be made, never that the
+claim is true in the world; the receipts carry
+that weight, and the record says so itself
+(1.4.1) — a morphism here is a warrant for a
+step, not a settlement of a claim. Second: the
+reading has a hole the frame names for us —
+the record writes no way for standing still.
+A claim re-weighed and kept leaves no event;
+the doing-nothing ways of the record live only
+between drawings, in the totality of each drawing.
+Whether they should be written is Q70. And one
+shape the frame makes visible: fiction never
+steps straight to true — the way from fiction
+to true must pass through unknown — so the
+most guarded border of the record is a factoring of
+ways, stated in the geometry of the system
+rather than as a rule laid on it. Finding,
+not amendment: the charter is not changed by
+this study; the reading is filed where a
+future pass can take it up.
+(3) THE DISPLAY POLICY, ASKED TO BE A FUNCTOR.
+In the phextura form of this tracker, the
+registry is to become a reading over warrant
+edges under a stated display policy (the
+finding L4 of the shadow's design note: the
+Lean theorem that this record stands accurate
+does not transfer until that policy is written
+as a function, and the registry re-scoped to
+claim-bearing blocks). This study adds the
+next step of the ask. The policy that stands
+in the converter today maps each ground to a
+standing, one edge at a time. Asked as a
+functor (1.3.190), the policy must also keep
+composition whole: where a warrant edge backs
+a claim from another, and a second edge carries
+the backed claim onward, the displayed standing
+of the chain must be the composition of the
+displayed standing of each edge in it — a display that reads each edge
+alone can show a standing that no composed way
+in the warrant graph earns, a displayed true
+with no path of backing under it. The identity
+side of the ask is as plain: a claim with no
+warrant edges displays as itself, its bare
+standing untouched. In the vocabulary of this
+study: the display is a semantics of the warrant
+graph, and a semantics that breaks composition
+reads its proofs wrong (1.2.171). Recorded as a
+study finding for the phextura work; nothing in
+this tracker changes by it.
+(4) POLICIES, TENSES, AND THE JOINT QUESTION.
+The policy essay bears on the held concepts
+three ways. First, tense: a standing is a claim
+about now with a history, and the record keeps
+the difference between a claim that once stood
+true and was stepped down, and one that never
+stood true — in prose, in the events of 1.4.6.
+The tenses of 1.3.188 name that difference in
+logic: historically and once are the past-tense
+shapes of a standing, and the prose
+of the record has been speaking them without the operators.
+Second, the joint question: Barth and the
+others needed formal dress because a collection
+of policies can fail together while each reads
+sound alone. The standing record is checked
+entry by entry — its Lean model prices the
+ground of each standing one at a time (1.4.1) —
+while the joint question, whether every claim can hold its
+standing at once along the allowed steps, is exactly the path question of reading
+(2). The policy work is the standing reminder
+that the joint check is the one that bites.
+Third, the kin concept 1.2.87 — records that
+govern by approval — and the record of Section 4
+— standing that moves only by receipt — are two
+readings of one pattern: a record whose standing
+is an operator over its own past. The study
+leaves the comparison as Q71 rather than
+promoting it to a claim. Verdict on the policy
+material against the held concepts: 1.2.87
+SUPPORTED, and the comparison opened; the
+standing record PRESSURED at exactly one point —
+its checks are per-entry, and the joint check
+is unwritten.
+
+STATE MACHINES (charter rule 13): none is
+present in this material. The essays state a
+correspondence and two families of models and
+assume no machine; no implicit machine was
+found. The machines this synthesis discusses
+stand elsewhere in the tracker, drawn by MOAT
+and not by Cook — the step machine of the
+standing record (1.4.6) first among them.
+
+Open questions added by this study:
+Q69. The display policy of the phextura form,
+once it is written as a function (the ask of
+finding L4), is asked by this study to be a
+functor over the warrant edges: composition
+kept whole, the bare claim displayed as itself.
+Is the functor ask the right strengthening —
+and what would a display that breaks composition
+show, in a case a reader could check?
+Q70. The standing record writes no event for a
+claim re-weighed and kept. Should a drawing of
+the record write the doing-nothing ways — the
+claims weighed at the pass and left standing —
+so that the category of the record has its identities
+on paper? Or is the totality of each drawing
+identity enough?
+Q71. Records that govern by approval (1.2.87)
+and standing that moves by receipt (1.4.x) are
+two readings of one pattern: standing as an
+operator over the own past of a record. Is there one
+frame — the modal reading of this study is the
+candidate — in which approval and receipt are
+two settings of a single operator, and what
+would each system look like read in the other's
+setting?
+# Standoff references — Study S007 (Chapter 23)
+
+These citations live outside the base corpus; the base
+text is not modified by them. Anchors are the canonical
+coordinates of this phext.
+
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, in this order:
+- 1.3.185 category — things, ways, and the following of ways
+- 1.3.190 morphism — the word for a way of a category (defined word)
+- 1.3.186 topology — the open sets of a space, and its interior and closure
+- 1.3.187 modal logic — must and may, the box and the diamond
+- 1.3.188 the tenses — henceforth, eventually, historically, once
+- 1.3.73 types and terms
+- 1.3.74 context and judgment
+- 1.3.34 policy and mechanism
+- 1.3.3 set and element
+- 1.3.17 neighborhood
+- 1.3.41 graph — nodes, edges, and program graphs
+- 1.3.85 state machine (for the pass recorded at 23.1.2: none was found)
+
+Sources:
+- Cook, John D. (2026). Categorical models of logics. johndcook.com, 12 October 2026. Anchor: Chapter 23 (23.1.1-23.3.1); the table, the modal paragraph, and the two footnotes of precision are attributed to this source throughout.
+- Cook, John D. (2026). Topological models of modal logic. johndcook.com, 4 October 2026. Anchor: 1.2.173; the construction of McKinsey and Tarski and its cases are attributed to this source throughout.
+- Cook, John D. (2026). Privacy policies and modal logic (named in the related list of its sibling essay as 'Modeling policies in modal logic'). johndcook.com, 8 October 2026. Anchor: 1.2.175.
+- Nissenbaum, H. (2004). Privacy as contextual integrity. Washington Law Review 79(1), 119-158. As cited in the third essay; anchor: 1.2.175.
+- Barth, A., Datta, A., Mitchell, J. C., and Nissenbaum, H. (2006). Privacy and contextual integrity: Framework and applications. the 2006 IEEE Symposium on Security and Privacy. As cited in the third essay; anchor: 1.2.175.
+- McKinsey, J. C. C. and Tarski, A. — the construction of the topological reading of modal logic, as named in the second essay. Anchor: 1.2.173.

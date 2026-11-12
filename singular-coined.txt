@@ -83,3 +83,10 @@ oscillators
 condensation
 condensate
 condenses
+bicartesian
+coproduct
+functor
+functors
+intuitionistic
+morphism
+morphisms
