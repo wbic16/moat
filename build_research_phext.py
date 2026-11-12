@@ -10602,18 +10602,19 @@ the drawing entered into the model in full, its entry
 count first checked against the count of the registry
 itself — and its instance theorem holds.
 
-The drawing of Study S007 (2026-11-11): nineteen
+The drawing of Study S007 (2026-11-11): 19
 scrolls entered — five concepts (1.2.171-1.2.175,
 cluster S founded), four foundations and five defined
 words (1.3.185-1.3.193), and the five scrolls of
 Chapter 23. No held scroll was carried in a new form.
 No restructure pass fell due inside the taking-in.
 One check entered among the verified: author check
-number fourteen (23.1.3), True by receipt — the first
+number 14 (23.1.3), True by receipt — the first
 check run for a study since Study S006. False stands
-empty still. The study's scrolls were filed earlier
-the same day and the drawing lagged the filing; the
-drawing is entered now, and this prose with it. The
+empty still. The scrolls of the study were filed
+earlier the same day; its drawing was left unwritten
+by that run and is entered only now, with this
+prose. The
 registry was drawn from the built phext as it then
 stood; its sha256 stands in the registry file kept
 with the tracker, and the Lean model was re-checked
@@ -11525,11 +11526,11 @@ phext stands at 544 scrolls; the living registry stands
 exact at 544: True 259 (229 by definition, 30 by receipt),
 Unknown 285 (245 by attribution, 23 by synthesis, 15 open,
 2 by estimate), False 0, Fiction 0. The drawing added
-nineteen statements to the book: five concepts, four
+19 statements to the book: five concepts, four
 foundations, five defined words, and the five scrolls of a
 chapter. No held statement was carried in a new form. No
 restructure pass fell due. This drawing brings author check
-number fourteen (Chapter 23), also True by receipt — the
+number 14 (Chapter 23), also True by receipt — the
 first check run for a study since Study S006. False still
 stands empty after 15 papers and seven studies. The
 count of the drawing events stands at 1.4.6.
