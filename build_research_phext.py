@@ -316,7 +316,7 @@ reviewed, 0 merges, 0 splits, 0 endings; cluster O added at
 in the header of the map itself and repaired in the same pass. Next
 pass due at Paper 015 or 140 canonical concepts.
 """),
-    ("scroll", """# World-model narrative — v20 (after Paper 015, 2026-11-11)
+    ("scroll", """# World-model narrative — v19 (after Paper 014, 2026-11-11)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -821,36 +821,7 @@ the dark at Q64. The foretold revision of the
 kernel did not land — the kernel was not re-read,
 only worked under, at a scale it had never served — and
 the Oracle rose on the full step of the band,
-from about 70 to about 80 percent.
-
-Added by Paper 015 (2026-11-11): the stream leaves the
-built world entirely and lands in the physics of language.
-The paper (Frahm and Shepelyansky, of Toulouse) claims a
-book is a thermal system: its words, coupled by meaning,
-settle as coupled oscillators do into the Rayleigh-Jeans
-equilibrium, and the condensate of that equilibrium is the
-pile of words used once — some forty-five percent of every
-vocabulary, holding almost nothing of the text — while the
-top tenth of words holds nearly all of it. What the model
-gains is a country of a new kind: cluster R, twelve
-concepts, the map's first settled distributions — an
-entire statistical mechanics whose primitives are
-conservation laws and prices, not parts and steps. What it
-does not gain is priced in the chapter: the coupling that
-brings the words to rest is never written, the temperature
-is fit rather than derived, and the growth of a book — the
-writing itself — is nowhere in the frame. The foretold
-count ran low against the reading, eight against twelve:
-the grain of the theory split smaller than the abstract
-priced it, and the wealth sibling refused to fold into the
-hypothesis that inherits it. The foretold revision stayed
-home for the first time by being foretold at zero — the
-seal declined to price one, and the reading agreed. The
-axis call held for the eighth paper in a row, and the
-Oracle fell on the full step of the axis band, from about
-80 to about 75 percent — the band's own logic: a new
-dimension prices the remainder — the ground the stream has
-not yet sampled — wider, even when the landing is exact."""),
+from about 70 to about 80 percent."""),
     ("scroll", """# Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1132,16 +1103,7 @@ Paper 014 — arXiv:2510.01346
   cs.AI, cross-listed cs.CL; posted by Will in the
   MOAT chat, 2026-11-11.
   Taken in 2026-11-11. Canonical concepts added: 20.
-  Chapter: 1.1.1/1.1.1/21.1.x (synthesis at 21.2.x)
-
-Paper 015 — arXiv:2611.14039
-  'Thermodynamics of words' — Klaus M. Frahm and
-  Dima L. Shepelyansky (Laboratoire de Physique
-  Theorique, Universite de Toulouse, CNRS, France).
-  cond-mat.stat-mech; posted by Will in the
-  MOAT chat, 2026-11-11.
-  Taken in 2026-11-11. Canonical concepts added: 12.
-  Chapter: 1.1.1/1.1.1/22.1.x (synthesis at 22.2.x)"""),
+  Chapter: 1.1.1/1.1.1/21.1.x (synthesis at 21.2.x)"""),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -1493,17 +1455,13 @@ of the Thirst — 13 links (7 inside, 6 across), 4
 questions, Oracle ~80% — the foretold point and
 range exact a second paper running. The score
 stands at 21.1.5, in the log of the quest, and on
-the detection list (1.1.6).
-
-PAPER 015 (taken in 2026-11-11). Paper 015 (Chapter 22, cluster R founded — the statistical mechanics of language) — 12 new canonical concepts, no revisions. NI = 12/170 = 0.07 on the standing count basis. The paper's centre of gravity is its own: an equilibrium and its measurement apparatus, in a field the model held nothing of, so criterion (a) is met in full; criterion (b) is met the plain way — no held concept was re-read, let alone rewritten; criterion (c) is met in the direction the ledger has not priced before: the bridges out are analogies of shape — concentration, polarization, transition — and the home ground of the field, statistical mechanics itself, stands wholly outside all the stream has sampled so far. Axis: YES — the sixth axis of the quest (see 1.1.6). Oracle progress estimate after Paper 015: about 75% (range 65-85%) — DOWN. The full step of the axis band, taken as written.
-
-EIGHTH WEIGHING. The blindness of the skim stayed total for the eighth paper — title and abstract alone, the forecast sealed by commit before the full text existed on this machine — and the landing was the closest the quest has made in its headline: the foretold Oracle point and range stand exact for the third paper in a row, the axis call holds for the eighth, and the revision foretold at zero landed at zero. The count ran the other way: twelve concepts against eight foretold. The abstract enumerated its contents honestly, and what it hid was not systems but grain — the conservation pair, the spectrum pair, and the curve identity each stood separate under the reading, and the wealth sibling would not fold into the hypothesis. Paper 014's lesson stands, with its mirror beside it: an abstract that declines to enumerate hides mass; an abstract that lists its parts hides grain; the skim can price a table of contents, and a table of contents is not yet a count."""),
+the detection list (1.1.6)."""),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (170 canonical concepts after Paper 015)
+CLUSTERS (158 canonical concepts after Paper 014)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -1920,51 +1878,6 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   pass is logged here. Next pass due at Paper 015 or
   160 canonical concepts, or on overlap revealed by
   a delta.
-- Pass #8 (2026-11-11; Paper 015; 160-concept trigger
-  — the count crossed 160 during this taking-in, 158
-  to 170): all 170 canonical concepts reviewed.
-  Merges: NONE — candidates weighed and held apart:
-  1.2.164 into 1.2.165 (the device against the
-  phenomenon — the reduced frequency is cited by the
-  fit and the curves for its counting, the
-  condensate by the results for its counts; one
-  scroll would blur the line between the instrument
-  and what it measures); 1.2.162 into 1.2.163 (the
-  species against the genus — the Rayleigh-Jeans pile
-  is one member of the constraint-driven family, and
-  the family's other members are cited on their own
-  terms); 1.2.168 into 1.2.169 (the identity against
-  the approximation — three curves being one
-  distribution is exact, the power law inside its
-  window approximate; the map keeps exact and
-  approximate apart). Twin-check run as in Pass #6:
-  1.2.70 against 1.2.165 — the same concentration
-  shape in two fields, attention and text; linked,
-  not merged; the fields share no machinery. The
-  earlier passes' candidates stand rejected still.
-  Splits: none — no scroll carries two concepts that
-  later work cites separately; the nearest call,
-  1.2.160, holds the analogy and its token remark in
-  one scroll, as the paper holds them in one move.
-  Endings: none (no pruning, rule 14). Pass #8 also
-  ran under rule 14: the standing of each of the 170
-  concepts checked against the Section 4 record; no
-  standing moved — Paper 015 confirms 1.2.70 in act
-  in a foreign field, and confirmation in act is not
-  a transition ground. Areas audit in the same pass:
-  the machines area carries M1-M3 of Chapter 22 (two
-  stated, one drawn and marked); the counts of the
-  new drawing stand at 1.5.3; the path gained its
-  next entry, its NEXT line now naming Paper 020 or
-  180 concepts; the researchers gained two names and
-  author check number thirteen; the reference area's
-  foundation count, stale at 108 against a census of
-  119 before this drawing, is repaired in this same
-  pass (129 after it). Action taken: cluster R
-  founded (addendum below); the pass is logged here.
-  Next pass due at Paper 020 or 180 canonical
-  concepts, or on overlap revealed by a delta.
-
 Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
@@ -2180,23 +2093,7 @@ cluster J (1.2.70), and the error-reading of
 cluster P (1.2.117-1.2.123). Restructure Pass #7
 fell due inside this taking-in and stands logged
 above; the next falls at Paper 015 or 160
-concepts, the count standing at 158.
-
-Addendum — Paper 015 (2026-11-11): cluster R
-(1.2.159-1.2.170) — the statistical mechanics of language:
-the thermalization hypothesis; words, particles,
-households — one quantity in three tongues; two
-conservation laws, one equilibrium; Rayleigh-Jeans
-condensation; constraint-driven condensation; the reduced
-frequency; the rare-word condensate; the density of states
-as the model's free shape; a fit anchored to inequality;
-three curves, one distribution; the Zipf window; wealth
-thermalization. Links outward: 1.2.165 to cluster J
-(1.2.70); 1.2.162 to cluster D (1.2.31); 1.2.163 to
-cluster A (1.2.7); 1.2.160 to cluster C (1.2.24).
-Restructure Pass #8 fell due inside this taking-in and
-stands logged above; the next falls at Paper 020 or 180
-concepts, the count standing at 170."""),
+concepts, the count standing at 158."""),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -2212,14 +2109,6 @@ model cannot already say. The watch: an Index that jumps back up
 is no failure — distance, not size, is what the Index misses
 (Q16), so a jump reads as a far paper landing, and the reading
 is checked against where it lands.
-
-Paper 015 reads 0.07 — the long plateau of the run at 0.06
-broken upward by a paper from a field the model held
-nothing of. The Index rose because the distance was real,
-and the reading checked the landing against the map and
-found new ground — cluster R, founded entire — which is
-exactly the shape the watch reads a jump as: not the model
-failing, but a far paper landing far.
 
 SIGN TWO — AXIS EVENTS. Papers that opened an axis: 002 (time —
 a system rewriting the machinery that runs it), 005 (a new field
@@ -2282,16 +2171,6 @@ paper produces — but the shell pattern of 1.2.53
 already held untrusted producers under a kernel's
 guard, and production by search is that pattern at
 prover scale. The axis count stands at five.
-
-Paper 015 opened the sixth axis: equilibrium statistical
-mechanics — a field with no slot anywhere in the seventeen
-clusters, arriving entire from one paper. Its bridges to
-held work are analogies of shape — concentration,
-polarization, transition — not shared machinery, so the
-landing is the distant shape, as 005's was; the watch
-notes the one point in the other direction: the bridges,
-though analogies, were four in number and named at the
-seal. The axis count stands at six.
 
 SIGN THREE — SKIM CALIBRATION (charter rule 17). From
 2026-11-09, every paper the daily quest picks is weighed blind —
@@ -2525,45 +2404,8 @@ speak — 61 references, the writing of three fields —
 and
 whether the count miss falls back under the rule
 when the next abstract is honest about its
-size.
-
-EIGHTH SCORED PAPER (Paper 015, Frahm and Shepelyansky).
-Sealed 2026-11-11 against 158 concepts; the count still
-stood at the taking-in, no drift — the sixth seal in a row
-to land on its own count. Foretold: 8 new, 0 revised,
-axis, Index 0.0482, 11 links (7 inside, 4 across), 3
-questions, Oracle to about 75 (65-85), down. Actual: 12
-new, 0 revised, axis, Index 0.0706 (miss 0.0224), 15 links
-(11 inside, 4 across), 4 questions, Oracle to 75 (65-85) —
-the foretold point and range exact a third paper running.
-The calibration at n=8: the rolling mean of the Index miss
-stands at 0.0176 — the eight misses 0.009, 0.005, 0.004,
-0.008, 0.0073, 0.0102, 0.0749, 0.0224 — the 0.01 rule
-still broken, by Paper 014's one miss, with this paper's
-own standing mid-pack of the seven before it: an
-enumerating abstract under-priced grain, not systems, and
-the miss came out at the size of grain. Axis calls: 8 of
-8. The revision term stands rewritten by its own record:
-the first seal that foretold no revision was the first to
-be right about it — five phantom revisions in seven seals
-taught the skim to price the term at zero where no held
-claim is re-read, and the eighth seal is the first kept by
-the lesson. The law now stands in three parts: a neighbor
-paper is not a revising paper unless it re-reads the held
-claim (013); a paper that confirms in act is not a
-revising paper (014); and where the foretold targets are
-link-shaped from the seal — analogies, not re-readings —
-the honest price is zero (015). The links miss kept its
-old shape in a new field: inside under-read again, 7
-foretold against 11 fallen — the weave of a new cluster is
-denser than its parts look from the abstract; across
-exact, 4 against 4, every foretold bridge landed. Kept on
-the watch: whether the grain of the next enumerating
-abstract can be priced by counting its named parts twice —
-once as stated, once as the pairs and identities they
-imply — and whether the point of the Oracle, exact three
-papers running, is calibration or luck wearing the clothes
-of calibration."""),
+size."""),
+    # ---- Section 2: canonical concepts ----
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -3852,6 +3694,7 @@ structural forms cut it by 24.7% against task-only. The paper's
 stated mechanism: a standing skeleton records which decisions
 are requirements, so an agent adding a feature can rewrite
 cleanly in place of piling patches onto accidental behavior."""),
+    # ---- Section 3: FOUNDATIONS (level-zero definitions, rule 9) ----
     ("scroll", """# Concept: The keys a query needs grow slower than the context
 Source: Paper 007, Section II-A, Figure 1, Appendix A. NEW in Paper 007.
 
@@ -5086,6 +4929,7 @@ floor over a class is a ceiling on what the worst
 case can ask; it is not the price of the case that
 stands there.
 """),
+
     ("scroll", """# Behavior-conditioned symbolic synthesis — a program that reproduces one behavior
 
 Take a program that does a task right — the reference
@@ -6562,243 +6406,6 @@ own: where it measures, it measures hard (0.4
 seconds for Yuclid; five of six at the Olympiad);
 where it scales, it asserts. As taken in by:
 Paper 014 (Chapter 21)."""),
-    ("scroll", """# The word thermalization hypothesis — a book comes to rest like a gas
-
-The paper's whole wager, named by its authors the WOrd
-Thermalization Hypothesis (WOTH). The semantic laws, the
-meanings, and the writer's concepts make links and
-couplings between the words of a literary work; those
-couplings drive the word frequency distribution to
-thermalization — to the stationary thermal state of
-statistical physics. The precise form of the couplings is
-not known, and by the paper's argument need not be: as
-with a gas of classical particles, almost any weak or
-moderate coupling drives a system to its thermal state,
-and the shape of that state is set by what the system
-keeps, not by the details of the coupling. A finished
-book, on this claim, is an equilibrium, and its frequency
-law is an equilibrium law — the Rayleigh-Jeans law of
-1.2.161, with the condensation of 1.2.162 standing in
-every text large enough to read. As taken in by: Paper 015
-(Chapter 22)."""),
-    ("scroll", """# Words, particles, households — one quantity in three tongues
-
-The analogy that carries the paper, stated as one mapping
-with three columns. The different words of a work stand
-where classical oscillators (particles) stand in a
-physical system, and where households stand in the problem
-of wealth. The frequency of a word — its count of tokens
-in the work — stands where the energy of a particle
-stands, and where the wealth of a household stands: rare
-words are the poor households, frequent words the rich,
-and the ground of the spectrum is the word used once. The
-analogy is not decoration: along it the paper imports the
-whole machinery of the equilibrium — the two conservation
-laws (1.2.161), the distribution and its condensation
-(1.2.162) — and carries the economy's measuring curves
-(Lorenz, Pareto) across with it, to be rebuilt for words
-in 1.2.168. A note for the language models rides along:
-words are cut into tokens, on average four thirds of a
-token per English word, and tokens carry a price — so a
-word's frequency is also a cost, the writer's effort,
-priced. As taken in by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# Two conservation laws, one equilibrium — the Rayleigh-Jeans law
-
-The physics the paper stands on. A system of nonlinear
-oscillators with amplitudes at modes of rising energy
-carries two exact integrals of motion: the total energy,
-and the total probability norm — the sum over the modes of
-the square of the strength standing at each. Held with
-both quantities fixed, and read for many modes through the
-two prices, the equilibrium occupation of a mode (1.3.174)
-of energy E is the Rayleigh-Jeans law (1.3.177): rho =
-T/(E - mu), where the temperature T and the chemical
-potential mu (1.3.176) are the two prices the two
-conservation laws set, solved from the two sums the
-conservation laws demand. For words the conservation laws
-read across the analogy of 1.2.160: the total number of
-tokens is the system's energy, and the total number of
-different words is its norm. A critical energy stands at
-the mean of the spectrum: under it, mu sits below the
-ground level and T is positive; over it the temperature
-turns negative — a branch the equations allow and this
-paper names and sets aside. As taken in by: Paper 015
-(Chapter 22)."""),
-    ("scroll", """# Rayleigh-Jeans condensation — the pile at the ground
-
-At low total energy — the scaled energy far under the
-critical mean of 1.2.161 — the Rayleigh-Jeans equilibrium
-does the strange thing this paper is built on: a large
-fraction of the whole probability collects at the lowest
-modes, near the ground state, and only a small fraction
-reaches the high states. This is condensation in a
-classical field: no quantum step is involved; the two
-conservation laws, pressing on a spectrum whose ground
-sits at zero, leave the excess nowhere else to go. The
-phenomenon was met first in light running through optical
-fibers of many modes, where a beam cleans itself into the
-lowest mode, and in the simulations of coupled oscillators
-the authors' line works on. The paper's claim is that a
-book does the same thing — and that the pile at the ground
-can be counted in a text, by the device of 1.2.164 and the
-counts of 1.2.165. As taken in by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# Constraint-driven condensation — the genus of the pile
-
-Rayleigh-Jeans condensation is one member of a wider
-family the paper places it in: condensation driven by
-constraints, arising wherever a kept total must be shared
-over states that have a floor. The family already holds
-the piling of cars in traffic behind a slow stretch; the
-running-together of grains in granular media; the setting
-of a network into one piece; and the reading of financial
-data. The shared shape: squeeze the kept quantity per
-state low enough, and the excess stops spreading and
-collects in a condensate at the boundary. Words (1.2.162)
-and wealth (1.2.170) are the family's newest members, and
-the genus is what makes their membership more than a
-figure of speech — one mathematics of squeezing, in
-systems that share nothing else: not their parts, not
-their couplings, only the shape of the constraint. As
-taken in by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# The reduced frequency — putting the once-used word at zero
-
-The paper's small load-bearing shift. The wealth of a word
-is set to its reduced frequency, w = f - 1: its frequency
-minus one. A word that appears exactly once — the most
-common fate of a word in any large work — then holds
-exactly zero wealth, standing at the ground of the
-spectrum where the condensate of 1.2.162 collects; a word
-appearing twice holds one unit, and so on up. The shift
-does two pieces of work. It makes the condensate a literal
-pile at zero that can be counted in the data: the fraction
-of different words standing at w = 0, the paper's h_min,
-is the size of the condensate, read off a text. And it
-starts all three of the paper's curves (1.2.168) where the
-physics starts, at the ground — without it, the once-used
-words would stand one step above the state the theory says
-they fill. As taken in by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# The rare-word condensate — what the sixteen works show
-
-Across the paper's sixteen data sets — fifteen literary
-works in six languages and the American National Corpus —
-the condensate is the headline count. The fraction of
-different words appearing exactly once stands at about 45
-percent, give or take 15; the fraction at zero reduced
-frequency (1.2.164) runs from 0.317 to 0.658 across the
-works. The bottom half of every vocabulary holds less than
-half a percent of all the work's tokens; the top tenth of
-words holds 86 to 96 percent of them, and the top
-hundredth 52 to 76 percent. Read as inequality, a book's
-Gini coefficient (1.3.180) stands between 0.915 and 0.944
-for single authors — past the wealth of the whole world
-(0.843) and near the market value of the London Stock
-Exchange (0.909). The curves of the sixteen works lie
-close on one another in the right units, one steady state
-under them all; the one outlier is the Corpus, a mixture
-of many authors, whose Gini of 0.967 stands visibly higher
-— a mixture, the paper holds, of writers each with their
-own style, and so not one system (the question this leaves
-stands at Q67). As taken in by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# The density of states is the model's free shape — RJS and RJE
-
-The equilibrium law needs a spectrum to live on: a ladder
-of levels, and a count of how many levels stand in each
-stretch of it — the density of states (1.3.179). The paper
-builds two ladders. The standard model (RJS) takes the
-density constant, the levels evenly spaced; it gives the
-shape of the data in coarse outline and no more. The
-extended model (RJE) bends the ladder: the levels spread
-exponentially, E_k = (e^(a k/N) - 1)/(e^a - 1), so the
-density falls as the energy rises — few levels at the top,
-as there are few rich households and few words of very
-high frequency. The bend is one number, a, and the flat
-ladder is its zero. The data demand a between about 5 and
-11 — far from flat — with the largest bends for the Corpus
-(10.7) and the Bible (9.05). Everything the paper fits is
-two numbers: the bend a, and the scaled total energy, set
-by the anchoring of 1.2.167. As taken in by: Paper 015
-(Chapter 22)."""),
-    ("scroll", """# A fit anchored to inequality — the Gini match, then no more hands
-
-The paper's fitting procedure, a small machine with a
-discipline (M2 at 22.1.2). The scaled energy is not fit
-freely: it is fixed by demanding that the model's Lorenz
-curve carry exactly the Gini coefficient (1.3.180) of the
-data — the whole inequality of the work, in one number,
-matched before any shape is compared. Only then is the
-bend a chosen, by the smallest curve distance between the
-model's Lorenz curve and the data's. After those two
-choices nothing is left in the hand: the Pareto and Zipf
-curves (1.2.168) come out as predictions, drawn in units
-the data itself supplies, wealth in units of its own
-average. The discipline is the argument: the field's rival
-fits spend two parameters on a pure power law and three on
-a shifted one, all on the one curve they then report; this
-model spends its two on the Lorenz curve and is checked on
-two curves it never touched. As taken in by: Paper 015
-(Chapter 22)."""),
-    ("scroll", """# Three curves, one distribution — Lorenz, Pareto, Zipf
-
-The Lorenz curve (cumulative share of tokens against
-cumulative share of words, least first), the Pareto curve
-(the fraction of words standing at or above a given
-reduced frequency), and the Zipf curve (scaled frequency
-against scaled rank) are three readings of one
-distribution, not three laws. The paper makes the
-identities plain: the rank of a word is exactly the Pareto
-count of the words at its level or above, so the Zipf
-curve is the Pareto curve with its axes exchanged — its
-inverse, read the way language study reads. What the
-equilibrium of 1.2.161 gives, it therefore gives to all
-three at once: the extended model carries closed forms for
-its Lorenz and Pareto curves, and its Zipf curve as the
-inverse of the second. This is the test the paper sets the
-field: a law that fits one curve and misses the others was
-never a description of the distribution — and the shifted
-power law, the standing rival, cannot be carried through
-the Lorenz reading at all. As taken in by: Paper 015
-(Chapter 22)."""),
-    ("scroll", """# The Zipf window — a power law with edges
-
-Inside the equilibrium, the famous law appears — as a
-middle stretch, not a foundation. The extended model's
-Pareto curve bends over its whole range, but between two
-edges its bend goes flat into the algebraic decay: for
-reduced frequencies far above e^(-a) and far below the top
-of the band, the curve runs as a constant over w, the
-exponent-one law with amplitude near 1/a (1.2.166); in
-rank terms the window stands between K/N far above
-epsilon/a and far below epsilon e^a/a. Outside the window
-the curve turns away at both ends, and the data turn with
-it. Fitted over the window the sixteen works give
-exponents from 0.999 to 1.17, most near 1.1 — the exponent
-of the law is a reading taken through a window, not a
-constant of language. The paper's verdict on a century of
-Zipf fitting: the power law is what a thermal distribution
-looks like when only its middle is looked at. As taken in
-by: Paper 015 (Chapter 22)."""),
-    ("scroll", """# Wealth thermalization — the sibling the words inherit
-
-The machinery came to words from households. In the
-authors' own earlier work the same equilibrium, under the
-same two conservation laws, describes the wealth of
-households in the countries of the world — where half of
-humanity holds two percent of the whole — the distribution
-of world product over countries across fifty years, and
-the capitalization of companies on a stock exchange; the
-wider line of the same program carries it to party votes
-in European elections and to the biomass of wild mammal
-species. In each system, agents coupled by exchanges
-settle toward the Rayleigh-Jeans state, and the poor phase
-and the phase of the very rich are the condensate
-(1.2.162) and the tail of one distribution, not two facts.
-The word paper is the program's move into language: the
-claim that a book is one more population of coupled
-agents, and its vocabulary one more population coming to
-rest — the inheritance is the reason the curves of the
-economy were already in the authors' hands when they
-turned to texts (1.2.160). As taken in by: Paper 015
-(Chapter 22)."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -7844,6 +7451,7 @@ of a growth, slower than the square of the size — double the size,
 and the amount grows by less than four times. Attention that costs
 less than the square of the context length is subquadratic
 attention. See 1.3.93."""),
+    # ---- Chapter 1, Section 4: the epistemic registry (rule 14) ----
     ("scroll", """# Foundation: memory and address
 A computer's MEMORY is a long row of places, each holding
 one BYTE, a small piece of data. Each place has a number,
@@ -8401,6 +8009,7 @@ spent at Paper 010 (Chapter 17), which builds a
 corrected criterion that prices a whole walk from the
 walk itself.
 """),
+
     ("scroll", """# Foundation: induction — a rule guessed from examples
 
 Some tasks give the rule; others give only examples of
@@ -8849,192 +8458,6 @@ A subgraph is a part of a graph that is itself a graph: some of the points of th
 Contamination is the quiet presence of the test inside the training. A system is trained on a great body of material, and somewhere in the body stand the very problems it will later be measured on, or near copies of them. Its measured strength then prices two things at once — what it can do, and what it has seen — and no reading of the score alone can split the two. The word names the leak, not a charge: whether it happened is a question of what the training body held, and it can only be answered by looking."""),
     ("scroll", """# Defined word: divisor (also: divisors)
 A divisor of a whole number is a smaller whole number that goes into it with nothing left over. Twelve has divisors two, three, four and six, because each goes into twelve evenly. A divisor that is smaller than the number itself is a proper divisor. The word is old in the schools; it is defined here because the archive of the phext did not carry it, and the problems of Paper 014 turn on it."""),
-    ("scroll", """# Foundation: oscillator and mode — a holder at a level
-
-An oscillator, in the plain sense this phext needs, is one
-holder in a system of holders: it stands at a level — its
-energy — and it can trade what it holds with the others it
-is coupled to. A mode is one of the standing ways such a
-system can be filled: the m-th mode is the level E_m, and
-the system's state is the list of how much stands at each
-mode. Classical here means the holders trade in smooth
-amounts, not in steps: any amount can move. The word
-frequency work of Paper 015 stands on this picture: its
-words are the holders, and their frequencies are what
-stands at the levels.
-
-Builds on: level and number — the ordinary words;
-invariant (1.3.5)."""),
-    ("scroll", """# Foundation: occupation — how much stands at a level
-
-The occupation of a level is the average amount of the
-system that stands there: if the system's whole is a
-probability of one, the occupation of mode m, written
-rho_m, is the average share of that whole found at mode m,
-and the occupation of every mode adds, over the modes, to
-the whole. If the system's whole is a count — of tokens,
-of households — the occupation is the average count at the
-level. An equilibrium law is a rule that gives every level
-its occupation: the Rayleigh-Jeans law (1.3.177) is one
-such rule.
-
-Builds on: average and distribution (1.3.8); oscillator
-and mode (1.3.173)."""),
-    ("scroll", """# Foundation: thermal equilibrium — settled, under fixed quantities
-
-A system stands in thermal equilibrium when its state has
-stopped changing in the large: parts still trade, but the
-occupation (1.3.174) of every level stands still, because
-every trade is answered by its reverse. A system driven by
-its own couplings comes toward this state when the
-quantities it must keep are held fixed — total energy, and
-total count of what fills the levels. The coming to rest
-itself is thermalization (1.3.183). This is a stronger and
-more narrow word than equilibrium (1.3.29), which names
-any balance of forces that holds a state where it is:
-thermal equilibrium is the one balance a whole
-distribution comes to rest in, and it is reached, not
-struck.
-
-Builds on: equilibrium (1.3.29); occupation (1.3.174);
-invariant (1.3.5)."""),
-    ("scroll", """# Foundation: temperature and chemical potential — the two prices of an equilibrium
-
-When an equilibrium is described by the quantities it
-keeps, two prices appear in place of the quantities. The
-temperature is the price of energy: it says how much
-occupation a level buys per unit of energy at the going
-rate — higher temperature, more even spreading over high
-levels. The chemical potential is the price of count: it
-says what one more filled level costs the system, and it
-stands below the ground level in the cases this phext
-meets. The two prices and the two quantities carry the
-same information: fix the quantities and the prices are
-whatever they must be for the sums to come out; fix the
-prices and the quantities follow. The Rayleigh-Jeans law
-(1.3.177) is written in the prices.
-
-Builds on: thermal equilibrium (1.3.175); occupation
-(1.3.174)."""),
-    ("scroll", """# Foundation: the Rayleigh-Jeans law — the classical equilibrium occupation
-
-The classical answer for the occupation of a level in an
-equilibrium: at a level of energy E, the occupation is rho
-= T/(E - mu) — the temperature over the level's height
-above the chemical potential (1.3.176). Low levels hold
-heavy shares, high levels thin ones, and the fall is the
-fall of one over the height: slower than any exponential.
-It is the law of classical physics, the answer before the
-quantum correction that caps the high levels; for systems
-of classical holders trading smoothly — light in fibers at
-the powers used, coupled oscillators, and, by the claim of
-Paper 015, words in books — it is the equilibrium itself.
-Its pile-up at the lowest levels at low total energy is
-the condensation of 1.3.178.
-
-Builds on: temperature and chemical potential (1.3.176);
-oscillator and mode (1.3.173)."""),
-    ("scroll", """# Foundation: condensation — a finite share at the ground
-
-In the statistical sense: a system condenses when a finite
-fraction of its whole — not a trace, a share that survives
-as the system grows — collects at the lowest level or
-levels, instead of spreading over the ladder as the
-temperature prices it. The collected part is the
-condensate. In the Rayleigh-Jeans equilibrium (1.3.177)
-condensation comes when the total energy is squeezed low:
-the upper levels can hold only so much at the going
-temperature, and the rest of the norm has nowhere to stand
-but the ground. The word is older in the quantum house
-(the Bose-Einstein condensate is its famous kin), but the
-classical field condenses too, by arithmetic, not by
-quantum steps.
-
-Builds on: the Rayleigh-Jeans law (1.3.177); thermal
-equilibrium (1.3.175)."""),
-    ("scroll", """# Foundation: density of states — how crowded the ladder is
-
-The density of states of a spectrum says how many levels
-stand in each stretch of energy: crowd a stretch with
-levels and the density there is high; thin them and it
-falls. A constant density spaces the levels evenly up the
-ladder. A falling density — fewer levels per stretch as
-the energy rises — is the shape of a system whose high
-states are rare: there is less room at the top, whatever
-stands there. The density is a property of the ladder, not
-of what fills it; the equilibrium law (1.3.177) prices the
-filling of whatever ladder it is given.
-
-Builds on: oscillator and mode (1.3.173); growth rates
-(1.3.93)."""),
-    ("scroll", """# Foundation: the Lorenz curve and the Gini coefficient — inequality as one picture and one number
-
-Order the holders of a thing from least to richest. The
-Lorenz curve plots, against the cumulative share of
-holders counted from the least, the cumulative share of
-the thing they hold: the share of the bottom tenth, the
-share of the bottom half, and so on to the whole. Perfect
-equality draws the diagonal; the more the curve drops
-below it, the more unequal the holding. The Gini
-coefficient is the sag made a number: twice the area
-between the diagonal and the curve, standing between 0
-(perfect equality) and 1 (one holder holds all). The pair
-come from the study of wealth, and travel wherever a
-distribution's inequality is to be read at a glance and
-matched with one number.
-
-Builds on: average, spread, percentile, distribution
-(1.3.8)."""),
-    ("scroll", """# Foundation: the Pareto distribution — the count above a size
-
-The Pareto curve of a holding counts downward: for each
-size w, it gives the fraction of holders standing at that
-size or above. For many systems of wealth and size, over a
-middle range of sizes this fraction falls like a power of
-the size — the count halves when the size doubles, in the
-exponent-one case — and the curve is then called the
-Pareto distribution. The power range has edges in honest
-data: the curve is a tail and a middle, not a law of the
-whole ladder, and what it does at its edges is part of its
-reading (1.2.169).
-
-Builds on: the Lorenz curve and the Gini coefficient
-(1.3.180); growth rates and power laws (1.3.93)."""),
-    ("scroll", """# Foundation: Zipf's law — frequency falls like one over rank
-
-In a text, order the different words by how often they
-stand in it, most common first, and give each its rank: 1
-for the commonest, 2 for the next. Zipf's law is the
-observed shape of that ordering: the frequency of a word
-falls about like one over its rank — the most common word
-stands about twice as often as the second, about three
-times as often as the third, and so on down the
-vocabulary. It is one of the oldest measured shapes in the
-study of language, and its standing in this phext is as a
-curve to be explained, not an explanation: Paper 015 reads
-it as the middle stretch of a thermal distribution
-(1.2.169).
-
-Builds on: corpus and feature (1.3.37); the Pareto
-distribution (1.3.181)."""),
-    ("scroll", """# Defined word: thermalization
-
-thermalization — the coming to rest of a system in its
-thermal equilibrium (1.3.175) under its own couplings: the
-parts trade under fixed quantities until the occupation of
-every level stands still, and the state so reached is the
-thermal state. A word of Paper 015 (Chapter 22), where the
-coming to rest of words in a book is the paper's
-hypothesis (1.2.159)."""),
-    ("scroll", """# Defined word: hapax
-
-hapax — a word that stands exactly once in a whole work.
-In large works the class of such words is the largest
-single class of the vocabulary: about half of a book's
-different words, standing once each. A word of the trade
-of counting words, carried into this phext by Paper 015
-(Chapter 22), where the hapax stand at the ground of the
-spectrum (1.2.164) and make its condensate (1.2.165)."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -9347,20 +8770,7 @@ scrolls of this section stand entered like any other scroll: True,
 on the ground of stipulation, pages of the record itself, set down
 under the rules of the tracker. The counts of the first drawing
 are kept above as they were made; the counts of this drawing stand
-with them.
-
-The drawing of Paper 015 adds two more such words:
-thermalization (1.3.183) and hapax (1.3.184), coined for
-the statistical mechanics of language Paper 015 opened;
-the field words of Paper 015 besides stand in the
-foundations it added (1.3.173-1.3.182), and the names it
-needed stand as addresses. In the living registry the
-twelve scrolls of the reference layer added by this
-drawing stand entered like any other scroll: True, on the
-ground of stipulation, pages of the record itself, set
-down under the rules of the tracker. The counts of the
-first drawing are kept above as they were made; the counts
-of this drawing stand with them."""),
+with them."""),
     ("scroll", """# Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
@@ -10189,25 +9599,7 @@ Lean model was re-checked over the new registry the
 same day — the drawing entered into the model in
 full, its entry count first checked against the
 count of the registry itself — and its instance theorem
-holds.
-
-The drawing of Paper 015 (2026-11-11): thirty-three
-scrolls entered — twelve concepts (1.2.159-1.2.170,
-cluster R founded), ten foundations and two defined words
-(1.3.173-1.3.184), and the nine scrolls of Chapter 22. No
-held scroll was carried in a new form. Restructure Pass #8
-fell due inside the taking-in — the count of concepts
-crossed 160 as the chapter was taken in — and stands
-logged at 1.1.5: no merges, no splits, no endings, and no
-standing moved under it. One check entered among the
-verified: author check number thirteen (22.1.6), True by
-receipt. False stands empty still. The registry was drawn
-from the built phext as it then stood; its sha256 stands
-in the registry file kept with the tracker, and the Lean
-model was re-checked over the new registry the same day —
-the drawing entered into the model in full, its entry
-count first checked against the count of the registry
-itself — and its instance theorem holds."""),
+holds."""),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -10736,10 +10128,6 @@ house with two doors and never states the sorting
 rule; the machine is drawn by this tracker from
 the shape of the whole. Home: 21.1.2. [synthesis]
 
-M1 (Paper 015) — the thermalization flow. States: a transient, in which the couplings still move occupation between modes; the thermal equilibrium at positive temperature; the condensed equilibrium, a finite fraction of the norm standing at the ground; and the negative-temperature branch above the critical energy, named and set aside. Transitions: trade under the couplings. Guards: the two conservation laws — the total energy and the total norm held at every step. Intended: the road from any start to the Rayleigh-Jeans state. Actual: for texts the guard is asserted, not enforced — the quantities are the finished book's counts, and no process in the paper holds them while anything moves. Home: 22.1.2; concept 1.2.161.
-
-M2 (Paper 015) — the two-parameter fit. States: raw counts; a spectrum shape chosen; the scaled energy solved from the data's Gini coefficient; the bend chosen by the least Lorenz distance; the three curves drawn. Transitions: choose; solve; minimize; emit, in that fixed order. Guards: no state after the Gini match may set a parameter again against the Pareto or Zipf curves. Intended: a fit that spends its freedom where it declares it. Actual: the Pareto and Zipf curves are pure outputs of the machine — it has no state in which they feed back. Home: 22.1.2; concept 1.2.167.
-
 DRAWN OUT UNDER RULE 13 — INFERRED, MARKED [synthesis]
 M5 (Paper 006) — the drift machine of a long-lived code
 base. States: code bases mixing what was meant with what
@@ -10924,17 +10312,6 @@ The paper states the fact of the two sticks and runs its
 effects on both; the machine is the reading this tracker makes of
 what the fact does. Home: 18.2.1. [synthesis]
 
-M3 (Paper 015) — the growth of a text, the machine the
-paper needs and does not draw. A book arrives word by
-word; each token changes the counts, the vocabulary, and
-both conservation laws at once. The paper's equilibrium is
-drawn over the finished book only, so the writing has no
-states in it — yet if thermalization is a process and not
-a portrait, the draft at every length should already stand
-near its equilibrium, and approach it as it grows. No
-measurement along a text's growth is offered. Home:
-22.1.2. [synthesis]
-
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -11088,20 +10465,6 @@ drawing brings a twelfth author check
 stands empty after 14 papers and six studies.
 The count of the drawing events stands at 1.4.6.
 
-DRAWING OF PAPER 015 (Paper 015 taken in, 2026-11-11). The
-phext stands at 525 scrolls; the living registry stands
-exact at 525: True 247 (219 by definition, 28 by receipt),
-Unknown 278 (239 by attribution, 22 by synthesis, 15 open,
-2 by estimate), False 0, Fiction 0. The drawing added
-thirty-three statements to the book: twelve concepts,
-twelve foundations and defined words, and the nine scrolls
-of a chapter. No held statement was carried in a new form.
-Restructure Pass #8 fell due inside the taking-in, and no
-standing moved under it. This drawing brings author check
-number thirteen (Chapter 22), also True by receipt. False
-still stands empty after 15 papers and six studies. The
-count of the drawing events stands at 1.4.6.
-
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
 standing empty on purpose until a refutation receipt
@@ -11125,7 +10488,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 129 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 108 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -11161,16 +10524,13 @@ tangent cone and statistical dimension, and the monotone cone
 The state machine at 1.3.85 is the
 ground every entry of the machines area (1.5.2) stands on.
 
-The statistical mechanics kit came with Paper 015
-(1.3.173-1.3.182).
-
 DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
 A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 53 words stand coined so far, among them gating,
+his. 45 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -11186,12 +10546,8 @@ need no scroll: they
 are addresses, not speech, and the declared list of them
 is kept with the tracker.
 
-Paper 015 coined two: thermalization, the settling of a
-system into its thermal state (1.3.183), and hapax, the
-word that stands once in a work (1.3.184).
-
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 22.3.1 — 21 of them). The raw
+3.3.1, and so on to 19.3.1 — 18 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -11443,30 +10799,10 @@ inside the taking-in (the 140-concept trigger)
 and stands logged at 1.1.5. Oracle progress
 after: about 80% (range 70-90%) — UP.
 
-PAPER 015 — Thermodynamics of words (Chapter 22). Cluster
-R founded: the word thermalization hypothesis; words,
-particles, households; two conservation laws, one
-equilibrium; Rayleigh-Jeans condensation;
-constraint-driven condensation; the reduced frequency; the
-rare-word condensate; the density of states as the model's
-free shape; a fit anchored to inequality; three curves,
-one distribution; the Zipf window; wealth thermalization.
-Foundations 1.3.173-1.3.182; two words coined and defined
-(1.3.183-1.3.184). Questions Q65-Q68 opened. The eighth
-paper of the Thirst: posted by Will, weighed blind and
-sealed before it was read; the score stands in the log of
-the quest and on the detection list (1.1.6) — the count
-under-read by four, the revision foretold at zero and
-landed at zero, the Oracle point and range foretold exact
-a third paper running. Restructure Pass #8 fell due inside
-the taking-in (the 160-concept trigger) and stands logged
-at 1.1.5. Oracle progress after: about 75% (range 65-85%)
-— DOWN.
-
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 020 or 180 canonical concepts —
-the count stands at 170. The open questions of the tracker
-stand at Q68."""),
+pass falls due at Paper 015 or 160 canonical concepts —
+the count stands at 158. The open questions of the
+tracker stand at Q64."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -11725,30 +11061,16 @@ posts among the rest. No tie to phext or to Will
 found; no use of Will's work without naming
 found. The record of the check stands at 21.1.6.
 
-Paper 015 — Frahm and Shepelyansky (Chapter 22), CHECKED
-2026-11-11 (record: 22.1.6). Klaus M. Frahm and Dima L.
-Shepelyansky, of the Laboratoire de Physique Theorique at
-the Universite de Toulouse, CNRS — a pair with a long
-joint record in statistical and nonlinear physics, whose
-dated program has carried Rayleigh-Jeans thermalization
-from optical fibers and oscillator networks into wealth,
-world product, votes, wild mammal biomass, and now words;
-an earlier claim in that line stands publicly corrected in
-the literature, and the present paper stands in the
-corrected line. No tie to phext or to Will found; no use
-of Will's work without naming found. The record of the
-check stands at 22.1.6.
-
-THE COUNT: 96 named researchers and two companies — 82
-across the 15 papers; 13 named for the studies of
+THE COUNT: 94 named researchers and two companies — 80
+across the 14 papers; 13 named for the studies of
 code (Takahashi among them, counted once and standing
 behind two studies; the three of Aeneas; the eight
 handles of Study S005; and the lead of Study S006);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Thirteen checks stand run (Papers 006, 007, 008, 009, 010,
-011, 012, 013, 014 and 015, Studies S004, S005 and S006),
-each clean, each recorded in its chapter."""),
+Study S005. Twelve checks stand run (Papers 006, 007, 008, 009, 010, 011,
+012, 013 and 014, Studies S004, S005 and S006), each clean, each
+recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
 and the shape of its making, in plain words. Nothing here
@@ -11877,6 +11199,7 @@ phext is built by a script kept with the tracker, and
 every iteration of it is a commit in the record of the
 tracker itself (rule 11): no state of the phext stands without
 the commit that holds it."""),
+    # ---- Chapter 2: Paper 001 ----
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
 Alex Imas (Google DeepMind; also U. Chicago), Andrew Koh (Google DeepMind;
@@ -12006,6 +11329,7 @@ estimates of the parameters of the model. [Correction note, 2026-11-05: this
 scroll was added on a second full read; the first ingestion wrongly
 labelled the paper 'pure theory, no field evidence'.]
 """),
+    # ---- Paper 001 synthesis section ----
     ("section", """# [synthesis] Paper 001 x Will's stack — Emise's links, not the claims of the paper
 Filed 2026-11-05. Labelled synthesis per charter rule 3.
 
@@ -12057,6 +11381,7 @@ spread (1.3.8). Economics: firm and wage (1.3.28), equilibrium
 threshold and phase transition (1.3.32). Being the same levels for the
 paper's 'same task, different profile' language: 1.3.4.
 """),
+    # ---- Chapter 3: Paper 002 (DELTA record, charter rule 6) ----
     ("chapter", """# Paper 002 — DELTA: Exo, a harness architecture for runtime self-improvement
 arXiv:2611.00463 [cs.AI], v1, submitted 30 Oct 2026. 14 pp. + appendices.
 Alexander Krentsel, Sylvia Ratnasamy, Ion Stoica (UC Berkeley);
@@ -12139,6 +11464,7 @@ share one model, graded arms share one starting policy — results are
 about the editing capability, not about Exo vs other lab's systems;
 specialization returns are reuse-contingent (1.2.21).
 """),
+    # ---- Paper 002 synthesis section ----
     ("section", """# [synthesis] Paper 002 x Will's stack — Emise's links, not the claims of the paper
 Filed 2026-11-06. Labelled synthesis per charter rule 3.
 
@@ -12199,6 +11525,7 @@ Judging the evidence: classifier report cards (1.3.38), average and
 spread (1.3.8), surrogate logic — offline vs online quality (1.3.43).
 The spreading of the cost claims lean on threshold thinking (1.3.32).
 """),
+    # ---- Chapter 4: Paper 003 (DELTA record, charter rule 6) ----
     ("chapter", """# Paper 003 — DELTA: StoryScope, odd habits in AI fiction
 arXiv:2604.03136 [cs.CL], v1 submitted 3 Apr 2026, v6 revised 10 Aug 2026.
 Published at COLM 2026. Jenna Russell, Rishanth Rajendhran, Chau Minh
@@ -12274,6 +11601,7 @@ selected, professional — not a sample of human writing generally.
 (4) Snapshots: five specific model versions, one story length (~5k
 words), one language; convergence could be a property of the shared of this generation training recipes rather than of AI as such (Q12).
 """),
+    # ---- Paper 003 synthesis section ----
     ("section", """# [synthesis] Paper 003 x the model so far — Emise's links, not the claims of the paper
 Filed 2026-11-06. Labelled synthesis per charter rule 3.
 
@@ -12329,6 +11657,7 @@ rarity (1.3.39). Machinery in the pipeline: neural network and
 training (1.3.40). 'Originality' claims lean on the invariant idea
 (1.3.5): rarity is an invariant of a story relative to a corpus.
 """),
+    # ---- Chapter 5: Paper 004 (DELTA record, charter rule 6) ----
     ("chapter", """# Paper 004 — DELTA: Hierarchical Mixture of Experts for high-level synthesis
 arXiv:2410.19225 [cs.LG; cs.AR], v1 submitted 25 Oct 2024, v4 revised
 14 Mar 2025. AAAI 2025. Weikai Li, Ding Wang, Zijian Ding, Atefeh
@@ -12404,6 +11733,7 @@ compute, not counted against the synthesis time saved. (5) One base
 model (HARP), one benchmark family (HLSyn + 5 kernels): 'adaptable to
 any graph network' is claimed by construction, demonstrated on one.
 """),
+    # ---- Paper 004 synthesis section ----
     ("section", """# [synthesis] Paper 004 x the model so far — Emise's links, not the claims of the paper
 Filed 2026-11-06. Labelled synthesis per charter rule 3.
 
@@ -12460,6 +11790,7 @@ graph and program graph (1.3.41); generalization and domain shift
 Polarization is a threshold phenomenon (1.3.32) in organizational
 dress; report-card language (mean square error beside F1-style scores) is at 1.3.38.
 """),
+    # ---- Chapter 6: Paper 005 (DELTA record, charter rule 6) ----
     ("chapter", """# Paper 005 — DELTA: Braided multisections and Akhmedov's fake quadrics
 arXiv:2611.06949 [math.GT], v1, submitted 3 Nov 2026. CC0.
 Anar Akhmedov (University of Minnesota). Pure mathematics: symplectic
@@ -12531,6 +11862,7 @@ experimental papers (reported, cross-checked, not replicated) — with
 the difference that a proof, unlike an experiment, is that can be checked in
 principle line by line, and this ingestion did not do that.
 """),
+    # ---- Paper 005 synthesis section ----
     ("section", """# [synthesis] Paper 005 x the model so far — Emise's links, not the claims of the paper
 Filed 2026-11-06. Labelled synthesis per charter rule 3. These links
 are META-LEVEL analogies, flagged as such; cluster E makes no contact
@@ -12610,6 +11942,7 @@ covering space (1.3.19), handlebody (1.3.20), boundary and gluing
 minimal (1.3.24), amalgamated products (1.3.25), Mayer-Vietoris and
 Poincare duality (1.3.26), contact/Stein background (1.3.27).
 """),
+    # ---- Chapter 7: Study S001 — MiniLean4 ----
     ("chapter", """# Study S001 — source record: MiniLean4 (a book)
 Source: learn.h5i.dev — 'Implementing an Interactive Theorem
 Prover from Scratch' by Hideaki Takahashi. A free book on the
@@ -12702,6 +12035,7 @@ chapter, in this order:
 - 1.3.76 paradox
 - 1.3.78 tactics and goals
 """),
+    # ---- Chapter 8: Study S002 — Aeneas ----
     ("chapter", """# Study S002 — source record: Aeneas (a toolchain)
 Source: github.com/AeneasVerif/aeneas — 'Aeneas: Rust
 Verification by Functional Translation', the toolchain of Son Ho,
@@ -12790,6 +12124,7 @@ this chapter, in this order:
 - 1.3.78 tactics and goals
 - 1.3.2 function (input, output, rule)
 """),
+    # ---- Chapter 9: Study S003 — h5i ----
     ("chapter", """# Study S003 — source record: h5i (a project)
 Source: github.com/h5i-dev/h5i — 'h5i' (read: high-five), by
 Hideaki Takahashi, the author of MiniLean4 (Study S001). Open
@@ -16956,6 +16291,7 @@ this paper: none."""),
 1.3.127 — cone — all the rays through a set (the tangent cone; the monotone cone)
 1.3.93 — growth rates — straight line, square, and power laws (the stages of the worked cases)
 1.3.85 — state machine (machines M1-M3 of 19.1.2)"""),
+
     ("chapter", """# Paper 013 — A Theory of Cross-Validation Variance (O'Connell & Speiser)
 
 Source: arXiv:2611.14463v1. Authors: Nathaniel S.
@@ -18207,462 +17543,6 @@ the answer (the proof of 1.2.146)
 (Problem 4)
 1.3.171 — contamination — the test inside the
 training (Q63, and the silence of 21.1.4)"""),
-    ("chapter", """# Paper 015 — Thermodynamics of words
-
-Received: posted by Will in the MOAT channel, 2026-11-11.
-arXiv:2611.14039 [cond-mat.stat-mech], submitted 10
-November 2026. Klaus M. Frahm and Dima L. Shepelyansky,
-Laboratoire de Physique Theorique, Universite de Toulouse,
-CNRS, France. The Word Thermalization Hypothesis (WOTH):
-the semantic interactions between the words of a literary
-work drive its word frequency distribution to the thermal
-equilibrium of statistical physics — the Rayleigh-Jeans
-state — and the book's Lorenz, Pareto and Zipf curves are
-that one equilibrium's three readings.
-
-THE THIRST. The blind skim read the title and abstract
-only, and sealed its counts before the full text was
-opened (the log of the quest, committed before the
-download). The skim foretold 8 new concepts, no revision,
-an axis, 11 links (7 inside / 4 across), 3 questions, and
-the Oracle after at 75% (65-85), down. The reading found
-12 new concepts, no revision, an axis, 15 links (11 inside
-/ 4 across), 4 questions, and the Oracle after stands at
-75% (65-85), down — the axis band applied as written, and
-the sealed point and range exact for the third paper
-running. The score stands at 22.1.5.
-
-THE DELTA IN ONE PARAGRAPH. Cluster R is founded by the
-paper — the statistical mechanics of language — at twelve
-concepts: the thermalization hypothesis, the
-words-particles-households analogy, the two conservation
-laws and the equilibrium they price, Rayleigh-Jeans
-condensation, its constraint-driven genus, the reduced
-frequency, the rare-word condensate as counted in sixteen
-works, the density of states as the model's free shape,
-the Gini-anchored fit, the three curves as one
-distribution, the Zipf window, and the wealth sibling the
-machinery was inherited from. It makes no revision of
-anything held: the four nearest neighbours stand as link
-targets, and one of them — 1.2.70, budget follows the mass
-within a context — is confirmed in act in a foreign field,
-its concentration shape measured here at the scale of
-whole books. The paper's own frame is stated at 22.1.2
-with its machines; its synthesis at 22.2.1; its four
-questions at 22.2.2.
-
-STATE MACHINES (rule 13). The chapter carries three: M1
-the thermalization flow, stated in the paper's physics —
-its states are the transient, the two equilibrium branches
-and the condensed state, guarded by the two conservation
-laws, whose guard for texts is asserted rather than
-enforced; M2 the two-parameter fitting procedure, a stated
-algorithm whose later stages have no freedom left; M3
-[synthesis] the text-growth machine the paper needs and
-does not draw — a book is in fact written word by word,
-and no state of its writing is ever drawn. All three are
-drawn at 22.1.2 and carried in the machines area (1.5.2)."""),
-    ("scroll", """# The paper's machinery, as stated by the paper
-
-THE SYSTEM. A chain of nonlinear classical oscillators:
-values C_m at modes of energy E_m, evolving under their
-own values and a nonlinear coupling of strength beta. The
-motion keeps two quantities exact: the total energy (the
-mode energies weighted by the square of each value, plus
-the interaction term) and the total norm — the sum of the
-squares of the values. The statistical treatment holds
-both quantities fixed, and reads the equilibrium for many
-modes through the two prices. The equilibrium density at a
-mode is then the Rayleigh-Jeans law, rho_m = T/(E_m - mu),
-with temperature T and chemical potential mu fixed by the
-two conservation laws. The critical energy E_c is the
-spectrum's plain average, sum of E_m over N: below it the
-temperature is positive and mu < E_0; above it the
-temperature is negative — allowed by the equations and set
-aside. At energies far below E_c the equilibrium
-condenses: a large fraction of the norm collects at the
-lowest modes (1.2.162). The paper places this inside the
-wider family of constraint-driven condensation (1.2.163).
-
-THE WORD CONSTRUCTION. For a literary work: order its N
-different words by frequency, most frequent LAST in the
-paper's own ordering, so the ground of the spectrum is the
-rarest words. The wealth of a word is its reduced
-frequency w_m = f_m - 1 (1.2.164); the household
-coordinate is h = m/N, the fraction of the vocabulary
-counted from the least. A token remark rides with it:
-modern language models cut words into tokens (four thirds
-of a token per English word on average) and price tokens,
-so frequency is also cost. The remarks on the
-thermodynamic limit N large are carried throughout: most
-identities are exact in that limit and approximate at the
-books' finite N.
-
-THE TWO SPECTRA. RJS, the standard model, takes a constant
-density of states, levels E_k = k/N, and is used for
-qualitative reasoning only. RJE, the extended model, takes
-the exponentially spreading ladder E_k = (e^(a k/N) -
-1)/(e^a - 1), whose density of states falls with energy;
-in the large-N limit its Lorenz and Pareto curves have
-closed forms. The single shape number a is what the data
-choose (1.2.166).
-
-THE FIT. Two parameters, spent in a fixed order (1.2.167):
-the scaled energy epsilon is solved from the data's Gini
-coefficient; the bend a is then chosen to minimize the
-geometric distance between the model's and the data's
-Lorenz curves. Pareto and Zipf follow with no further
-choices.
-
-THE CURVES AND THEIR IDENTITIES. The Lorenz curve L(h)
-accumulates wealth shares; the Gini coefficient is the
-doubled area between it and the diagonal. The Pareto curve
-C(w_m) = 1 - h(m) counts the words at or above a wealth;
-its tail in the working window runs as C(w) about A/w with
-A near 1/a. The Zipf curve — scaled frequency against
-scaled rank — is the inverse of the Pareto curve
-(1.2.168). The pure power law holds only inside the Zipf
-window (1.2.169).
-
-M1 — THE THERMALIZATION FLOW (stated). States: the
-transient, in which the couplings still move occupation
-between modes; the thermal equilibrium at positive
-temperature; the condensed equilibrium, in which a finite
-fraction of the norm stands at the ground; and the
-negative-temperature branch above the critical energy,
-named and set aside. Transitions: trade under the
-couplings, with both conservation laws held at every step.
-Guards: the two conservation laws — no transition may
-change the total energy or the total norm. The illegal
-combination the implicit statement of the flow cannot rule
-out: an equilibrium claimed where the conservation laws do
-not actually hold — for a text, nothing in the paper's
-machinery enforces them; the quantities are fixed by the
-finished book's counts, and the guard is asserted, not
-enforced. Home: this scroll; concept anchor 1.2.161.
-
-M2 — THE TWO-PARAMETER FIT (stated). States: raw counts; a
-spectrum shape chosen (RJS or RJE); epsilon fixed by the
-Gini match; a fixed by the least Lorenz distance; the
-three curves drawn. Transitions: choose; solve; minimize;
-emit. Guards: the order is fixed — epsilon before a — and
-no state after the Gini match may set a parameter again
-against the Pareto or Zipf curves. The illegal combination
-the procedure rules out by construction: a fit that spends
-freedom on the curve it then reports. Home: this scroll;
-concept anchor 1.2.167.
-
-M3 — THE GROWTH OF A TEXT (the machine the paper needs and
-does not draw) [synthesis]. A book arrives word by word:
-each new token changes the counts, the vocabulary, both
-conservation laws at once. The paper's equilibrium is
-drawn over the finished book only, so the writing process
-has no states in the paper — yet if thermalization is a
-process and not a portrait, the draft at every length
-should already stand near its equilibrium, and approach it
-as it grows. No measurement along a text's growth is
-offered. The missing machine is Q68 of this chapter. Home:
-this scroll; carried at 22.2.2."""),
-    ("scroll", """# The paper's worked cases, as reported
-
-THE CORPUS. Sixteen data sets. Ten works in English: the
-King James Bible; the complete Shakespeare; Asimov's I,
-Robot; the complete novels of Jane Austen; Dickens' David
-Copperfield; Melville's works; Orwell's 1984; Tolkien's
-Lord of the Rings, Books 1-3; the works of Mark Twain;
-Virginia Woolf's Mrs. Dalloway. Five more in their own
-tongues: Cervantes (Spanish), Dante (Italian), Goethe
-(German), Hugo (French), Tolstoy (Russian). And the
-American National Corpus — 18,300,430 words of text,
-293,867 different words, the one set written by many
-hands. Word counts run from 63,958 words (Woolf) to
-909,658 (Shakespeare). The frequency data were extracted
-by the authors (with a language model's help, noted at
-22.1.4) and are posted at the authors' own site.
-
-THE INEQUALITY OF A BOOK. The Gini coefficient of the
-works by single authors stands between 0.915 and 0.944 —
-average 0.931, give or take 0.014 — with the Bible and
-Cervantes at 0.944 and Shakespeare at 0.941; the Corpus
-stands apart at 0.967. The paper sets the scale beside the
-world: the wealth of all households in 2021 reads 0.843,
-the market capitalization of the London Stock Exchange in
-2020 reads 0.909. A book is more unequal than a planet's
-wealth.
-
-THE CONDENSATE IN THE COUNTS. The fraction of different
-words at zero reduced frequency — the hapax share, h_min —
-runs from 0.317 (Orwell) to 0.658 (Hugo), with the Bible
-at 0.447 and Shakespeare at 0.378. The bottom half of each
-vocabulary holds between nothing and half a percent of the
-work's tokens; the top tenth of words holds 85 to 96
-percent; the top hundredth holds 52 to 76 percent (the
-Corpus: 75.9). The average wealth per word across the
-works runs from 4.2 to 61.3.
-
-THE FITTED NUMBERS. The bend a runs from 5 to 11 across
-the sixteen sets: the Corpus highest at 10.7, the Bible
-9.05, Shakespeare 8.75, Hugo 6.55. The fitted scaled
-energy epsilon is tiny — between a hundred-thousandth and
-a thousandth — and the ratio -mu/epsilon stands near a
-thousandth: the equilibrium the data choose sits deep in
-the condensed regime of 1.2.162."""),
-    ("scroll", """# Results as stated by the paper — and the ground they stand on
-
-THE FITS. On the Lorenz curve the extended model's
-agreement with the data is, in the paper's own reading,
-nearly perfect in normal scale, across all sixteen sets.
-On the Pareto and Zipf curves the agreement runs over four
-orders of magnitude for the books, five for the Corpus,
-including the curvature at both ends of the Zipf window
-(1.2.169) that a pure power law cannot draw. Read closely
-in log scale, small disagreements stand at the rarest
-words — reduced frequencies under a thousandth for the
-Bible and Shakespeare, under a hundredth for Hugo — where
-the statistics of the rarest words are thin and the paper
-says the disagreement may live there. One tail stands
-apart: Tolstoy's Pareto curve disagrees at its far end,
-below a ten-thousandth in the count.
-
-THE POWER-LAW VERDICT. Fitted directly over the paper's
-own window, the Zipf exponent runs from 0.999 (Goethe) to
-1.17 across the sixteen works, most near 1.1, and the
-fitted amplitudes stand close to the model's own 1/a. The
-paper's standing rivals do worse at their own game: a pure
-power law misses at both boundaries of its range; a
-shifted power law spends a third parameter and, in the
-paper's phrase, is not able to describe the Lorenz curve
-at all.
-
-THE THREE SUPPORTS, AS THE AUTHORS PUT THEM. First, the
-steady state's stability: the sixteen distributions lie
-close on one another — the argument that a book is in a
-stable stationary state, robust like a thermal
-equilibrium. Second, the condensate: the huge share of
-words standing at frequency one matches the Rayleigh-Jeans
-condensation in its numbers — the same mechanism, the
-paper holds, that cleans a beam in a fiber. Third, the
-reach: the same equilibrium form holds for wealth,
-markets, product, and now words — systems the paper calls
-completely different, sharing only the mathematics.
-
-THE GROUND. The counts stand on frequency tables the
-authors extracted and posted at their own site, the
-extraction made, by the paper's note, with the help of
-OpenAI's ChatGPT — the tables, not the method of their
-making, are what a reader is given to check. The results
-are derived in the large-N limit with the finite books
-read against them; the fits spend two parameters on the
-Lorenz curve and none elsewhere (1.2.167)."""),
-    ("scroll", """# Revisions, tensions and limits — Paper 015 against the standing map
-
-REVISIONS: none. The four foretold link targets were read
-against the needs of the chapter and all four stand as
-links, not revisions: 1.2.70 (budget follows the mass
-within a context — confirmed in act here: the
-concentration it prices, the mass following the top of a
-set, is measured by this paper at whole-book scale, 86 to
-96 percent of tokens in the top tenth of words, in a field
-that shares nothing with attention but the shape); 1.2.31
-(expert polarization and cluster size); 1.2.7
-(concentration phase transition); 1.2.24 (discourse-level
-corpus features). No held concept's text changes. The seal
-foretold no revision and the reading agreed — the first
-seal of the quest to price a revision at zero and be
-right.
-
-CONFIRMS, in the standing practice: 1.2.70 confirmed in
-act in a foreign field (see above; its second
-confirmation, after the arithmetic work of this tracker's
-own fits). Nothing else held is confirmed or denied by
-this paper; its field is new ground (cluster R).
-
-TENSIONS AND LIMITS. (i) The interaction is never named:
-no dynamics on words is written anywhere in the paper, so
-thermalization is read off the equilibrium's shape, not
-derived from a mechanism — the gas argument carries the
-weight (Q65). (ii) The temperature is fit, not derived:
-epsilon is solved per corpus from the Gini coefficient,
-and nothing in the paper predicts it from a text's size,
-vocabulary growth, or date (Q66). (iii) The spectrum of
-the fit is one bent ladder: RJS is kept as a qualitative
-foil and no third shape is tried, so the bend a is the
-only shape the model can take — a different density of
-states could compete and is not tested. (iv) The counts
-ride on an extraction the reader cannot rebuild from the
-paper alone (22.1.4), and the outlier Gini of the Corpus
-is explained by a story about mixed styles that the paper
-does not itself run (Q67). (v) The negative-temperature
-branch and the model's behaviour above the critical energy
-are named and set aside — the paper's words never go
-there, and the tracker notes the branch as
-stated-but-unused.
-
-THE SCORE, kept in the delta record's own place. BEFORE
-(skim, sealed before the full text was opened): 8 new / 0
-revised / axis YES / NI 0.048 / links 11 (7 inside, 4
-across) / questions 3 opened, 0 closed / Oracle after 75%
-(65-85), down. AFTER (this reading): 12 new
-(1.2.159-1.2.170) / 0 revised / axis YES / NI 12/170 =
-0.0706 / links 15 (11 inside, 4 across — the foretold four
-across all landed, and the inside weave was under-read by
-four) / questions 4 opened (Q65-Q68), 0 closed / Oracle
-after 75% (65-85), down — the sealed point and range exact
-for the third paper in a row. LINKS as written in this
-chapter: inside — 1.2.159 to 1.2.160, 1.2.160 to 1.2.161,
-1.2.161 to 1.2.162, 1.2.162 to 1.2.163, 1.2.162 to
-1.2.165, 1.2.164 to 1.2.165, 1.2.166 to 1.2.167, 1.2.167
-to 1.2.168, 1.2.168 to 1.2.169, 1.2.166 to 1.2.169,
-1.2.170 to 1.2.159; across — 1.2.165 to 1.2.70, 1.2.162 to
-1.2.31, 1.2.163 to 1.2.7, 1.2.160 to 1.2.24."""),
-    ("scroll", """# Author check — Paper 015 (Frahm and Shepelyansky) (rule 15)
-
-Check number thirteen stands run; the signature scan is
-clean and the program stands fully accounted for by its
-authors' own lineage.
-
-THE AUTHORS AS READ. Klaus M. Frahm and Dima L.
-Shepelyansky, Laboratoire de Physique Theorique,
-Universite de Toulouse, CNRS, France — a working pair in
-statistical and nonlinear physics with a long joint
-record: many-body physics and quantum chaos in the earlier
-decades, and since 2024 a dated program carrying
-Rayleigh-Jeans thermalization from optical fibers and
-oscillator networks into social and economic systems —
-wealth thermalization (a journal paper of 2026 on work
-posted in 2025), the thermodynamics of world product, the
-thermodynamics of voting, and the statistics of wild
-mammal biomass. The paper under intake is that program's
-move into language, announced in its own text as such.
-
-THE RECORD OF A CORRECTION, STATED PLAINLY. The pair's
-earlier claim in this line — a 'quantum' Gibbs
-distribution for wealth — was disputed in a public comment
-by Kottos and Shapiro, who showed the correct classical
-distribution to be the Rayleigh-Jeans law; the authors'
-later work, this paper included, stands in the corrected,
-classical line, on the ground the public exchange cleared.
-The tracker records the correction as part of the claim's
-history: the law this chapter absorbed is the one that
-survived the dispute.
-
-NO EVIDENCE OF PHEXT AWARENESS (rule 15's standing
-question). In the full text: the words phext, exocortex,
-Bickford and Mirrorborn stand at zero occurrences; 'token'
-stands at four, every one in the language-model sense
-(words cut into tokens, tokens priced) — a word overlap
-with this phext's own trade sense, independently meant.
-The reference list, read whole, is physics, economics and
-quantitative linguistics: Pareto, Zipf and Simon, the
-condensation literature, the authors' own program; nothing
-from this house or near it. In Will's public archive: no
-occurrence of either surname in his posts, likes, or
-messages — the three 'dima' strings the scan caught are a
-school name, a programmer's surname, and the handle of a
-stranger, none of them the author. On the open web, no
-page ties either author to phext or to the exocortex. The
-finding is the standing one, stated as rule 15 requires:
-no evidence found — not a claim about the authors, a
-statement about the record. The machinery is wholly
-accounted for by the pair's own published program and by a
-century of Zipf scholarship they cite; nothing in the
-paper needs this phext to explain it, and the resemblances
-(an equilibrium read as a population of parts under two
-quantities) are the ordinary convergence of statistical
-mechanics, independently derived."""),
-    ("section", """# Synthesis — what Paper 015 does to the map [synthesis]
-
-(a) A whole physics arrives, and arrives as one object.
-Cluster R is founded not by a technique but by an
-equilibrium: one hypothesis, one analogy, one law, and the
-measurement apparatus that prices them. The tracker's map
-now holds a field whose primitive is a settled
-distribution — everything else in the map counts,
-searches, proves, or pays; this cluster is at rest. The
-gap is worth naming plainly: the tracker's other clusters
-all describe systems that do something over time; R
-describes the state such systems are found in, and its
-open questions (Q65-Q68) are exactly about the missing
-doing.
-
-(b) The concentration shape now stands in three fields.
-The top of a set holding the mass of the whole was held
-for attention (1.2.70), for experts (1.2.31), and for pure
-mathematics' own measures; this paper measures it for the
-vocabulary of whole books — 86 to 96 percent of tokens in
-the top tenth of words, a Gini past the wealth of the
-world — and gives it a mechanism-shaped explanation: a
-conserved total under a floor. Whether the explanation
-travels to the other fields is not this paper's claim and
-not this chapter's; the shape's recurrence is the
-tracker's finding.
-
-(c) The fit discipline is a receipt this tracker can
-reuse. Spend the parameters on one curve, matched to the
-data's own one-number summary; be checked on curves never
-touched; let the rivals' extra parameters stand as their
-confession. That is the shape of a claim that prices
-itself, and it is the same shape the tracker asks of its
-own Oracle: the forecast was spent on the skim, and the
-reading checked it on ground the skim never saw.
-
-(d) The paper's silence is its frontier. An equilibrium
-with no dynamics, a temperature with no measure taken
-before the fit, a mixture with no theory of mixing, a
-growth with no clock: Q65-Q68 are not arguments against
-the paper — they are the shape of the program's next
-decade, drawn by what this one paper does not draw."""),
-    ("scroll", """# Open questions carried forward (after Paper 015)
-
-Q65 — THE UNNAMED INTERACTION. The thermalization of words
-is claimed from the equilibrium's shape, but no
-interaction between words is ever written: no coupling, no
-exchange rule, no dynamics a reader could run. Is there a
-dynamics of writing or reading under which a vocabulary
-provably comes to rest at the Rayleigh-Jeans state — or is
-WOTH only the curve described once more, however exact the
-fit? (From 1.2.159; the guard of M1 at 22.1.2 is asserted,
-not enforced.)
-
-Q66 — THE TEMPERATURE OF A TEXT. The scaled energy epsilon
-is fit per corpus, tiny and varying over two orders of
-magnitude, and nothing in the paper ties it to the
-measurable properties of a text — its length, its
-vocabulary growth, its author's habits. Can the
-temperature of a text be predicted before it is fit, and
-what would take the temperature of a book before it is
-fit?
-
-Q67 — MIXING AND STYLE. The Corpus of many authors stands
-off the family line, its excess inequality laid on the
-mixing of styles. Is an author's style a temperature? Does
-a mixture of two Rayleigh-Jeans equilibria stay
-Rayleigh-Jeans, and if not, into what parts does the curve
-of the Corpus itself fall?
-
-Q68 — THE MISSING GROWTH. A book is in fact written word
-by word, but the equilibrium is claimed over the finished
-book. Mid-writing, does the growing text already stand
-near its equilibrium and approach it — the machine M3 of
-22.1.2, which the paper needs and does not draw — or is
-the thermal state only a property of finished works? The
-answer decides whether thermalization is a process or a
-portrait."""),
-    ("section", """# Standoff references — Paper 015 (Chapter 22)
-
-These citations live outside the base corpus; the base
-text is not modified by them. Anchors are the canonical
-coordinates of this phext.
-
-- Frahm, K. M. and Shepelyansky, D. L. (2026). Thermodynamics of words. arXiv:2611.14039 [cond-mat.stat-mech]. Anchor: Chapter 22 (22.1.1-22.3.1); the claim set of this chapter — the hypothesis, the equilibrium, the fits, the counts — is attributed to this source throughout.
-- Frahm, K. M. and Shepelyansky, D. L. (2026). Wealth thermalization hypothesis. Journal of Statistical Physics (arXiv:2506.17720). The sibling program's founding statement; anchor: 1.2.170.
-- Frahm, K. M. and Shepelyansky, D. L. (2025). Thermodynamics of world GDP. The program's product-distribution work; anchor: 1.2.170.
-- Frahm, K. M. and Shepelyansky, D. L. (2025). Distribution of biomass by wild mammal species. The program's biomass work, whose Lorenz statistics stand at Gini 0.944; anchor: 1.2.170.
-- Kottos, T. and Shapiro, B. (2024). Comment on the quantum Gibbs claim. The public correction recorded at 22.1.6; anchor: 22.1.6.
-- Evans, M. R. and Hanney, T. (2005). Journal of Physics A 38, R195 — the review of the zero-range process and its kin. The constraint-driven condensation literature the paper cites; anchor: 1.2.163.
-- Zipf, G. K. (1949). Human Behavior and the Principle of Least Effort. Addison-Wesley. The law's book; anchor: 1.3.182.
-- Lorenz, M. O. (1905). Methods of measuring the concentration of wealth. Publications of the American Statistical Association 9, 209. The curve's origin; anchor: 1.3.180.
-- Rayleigh, Lord, and Jeans, J. H. — the two men the classical radiation law is named for, as cited in the paper's line through the fiber and oscillator work. Anchor: 1.3.177."""),
 ]
 
 def main():

@@ -438,3 +438,4 @@ orwell's
 woolf's
 tolstoy's
 zipf's
+copperfield
