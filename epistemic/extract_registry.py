@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "192429b0c0240f9087697068379aa1ecfdabb474d65e6e10fcd38e5d2d3dab3e"
+EXPECTED_SHA = "e0b3f286450b4defb8cc3eea5c2b122b4d0abfb053f1f47a8ea729176f80932c"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -300,6 +300,21 @@ OVERRIDES = {
         "(no tie); Will's Twitter archive searched in full (29,539 tweets) "
         "for both authors (no mention).",
     ),
+    "1.1.1/1.1.1/23.1.3": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-11: the full text of the three essays "
+        "read entire and searched for the signature terms phext, "
+        "Bickford, Mirrorborn, exocortex, Sentient Bill, CYOA, SBOR "
+        "(no hits; 'correspondence' and 'category' stand in them as "
+        "the common words of the field they report); web searched for "
+        "the author's name with phext (no tie); Will's Twitter archive "
+        "searched (the author's account stands in it — four retweets "
+        "by Will of the author's posts, 2012-2013, and one reply by "
+        "Will to the author, 2013-03-03 — the attention one way, from "
+        "reader to author, ending a decade before phext's published form).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -325,6 +340,7 @@ CHAPTER_SOURCE = {
     20: "arXiv:2611.14463",
     21: "arXiv:2510.01346",
     22: "arXiv:2611.14039",
+    23: "Study S007 (three essays of John D. Cook, johndcook.com, 2026)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -369,7 +385,9 @@ def concept_source(scroll_no):
         return "arXiv:2611.14463"
     if scroll_no <= 158:
         return "arXiv:2510.01346"
-    return "arXiv:2611.14039"
+    if scroll_no <= 170:
+        return "arXiv:2611.14039"
+    return "Study S007 (three essays of John D. Cook, johndcook.com, 2026)"
 
 
 def heading_of(text):
@@ -419,6 +437,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/13.1.3": "Study S005 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/14.1.1": "Study S006 source record: TinyTorch, the workbench of the ML Systems Book (mlsysbook.ai / github.com/harvard-edge/cs249r_book), studied from its site and its code 2026-11-09",
     "1.1.1/1.1.1/14.1.3": "Study S006 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/23.1.1": "Study S007 source record: three essays of John D. Cook (johndcook.com), read in full 2026-11-11",
+    "1.1.1/1.1.1/23.1.3": "Study S007 author check (charter rule 15): no phext tie and no use without naming found — a reader's tie, one way and old — by checks Emise ran at intake",
     "1.1.1/1.1.1/15.1.1": "Paper 008 delta: the strong Arnold conjecture for Grassmannians -- six concepts (1.2.98-1.2.103), one revision (1.2.34), taken in as the first paper of the Thirst (rule 17)",
     "1.1.1/1.1.1/15.1.6": "Paper 008 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/16.1.1": "Paper 009 delta: Singularities and Collision Criteria in the Gravitational Straight-Segment Problem -- six concepts (1.2.104-1.2.109), no revision, a new field on one bridge, taken in as the second paper of the Thirst (rule 17), the first posted by Will",
@@ -519,6 +539,8 @@ def classify(coord, text):
             return ("True", "verified", src + "; tree taken down whole and counted, load-bearing documents read in full by Emise at the study, 2026-11-09")
         if chapter == 12:
             return ("True", "verified", src + "; read in full by Emise at the study, 2026-11-08")
+        if chapter == 23:
+            return ("True", "verified", src + "; the three essays read in full by Emise at the study, 2026-11-11")
         return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
     return ("Unknown", "attributed", src)
 
@@ -546,6 +568,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/21.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-11 (all 61 references read in full; the whole HTML text read in full and searched for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits in the phext sense; web searched for the authors and for Harmonic with phext, no tie; Will's Twitter archive searched for all twenty-two family names, hits only as parts of longer handles and words)",
         "1.1.1/1.1.1/22.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-11 (the reference list read in full; the whole HTML text read in full and searched for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits; the word token occurs four times, in the language-model sense only; web searched for the authors and their program with phext, no tie; Will's Twitter archive searched for both surnames, no author found)",
         "1.1.1/1.1.1/12.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (issue date verified on the title page of Phrack 49: 8 November 1996, ISSN 1068-1035; full-text signature scan of the article, zero hits for all nine terms; web searched for Aleph One with phext, no tie; ~/workspace/twitter-archive searched for the handle and for 'phrack', no Phrack and no Aleph One — the only 'aleph' hits are a LaTeX \\aleph_0 in a liked post, @mraleph and @alephnaught2tog)",
+        "1.1.1/1.1.1/23.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-11 (the three essays read in full; full-text signature scan for phext, Bickford, Mirrorborn, exocortex, Sentient Bill, CYOA, SBOR, zero hits; web searched for the author with phext, no tie; ~/workspace/twitter-archive searched — the author's account stands in it: four retweets by Will of the author's posts (2012-2013) and one reply by Will to the author (2013-03-03); nothing shows the author engaging Will or Will's work)",
     }[coord]
 
 

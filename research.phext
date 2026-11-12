@@ -9445,7 +9445,7 @@ keep showing, by the Unknown.
 
 How this section covers itself. The lists that follow show the
 registry as drawn this time, from the phext as it
-stood at the taking-in of Paper 014 (its sha256 stands in the
+stood at the taking-in of Study S007 (its sha256 stands in the
 registry file kept with the tracker): every scroll the phext holds but
 the own six pages of this section. A record does not list itself on its
 own pages. The first drawing (192 entries, its counts kept above)
@@ -9488,6 +9488,22 @@ the field words of Paper 015 besides stand in the
 foundations it added (1.3.173-1.3.182), and the names it
 needed stand as addresses. In the living registry the
 twelve scrolls of the reference layer added by this
+drawing stand entered like any other scroll: True, on the
+ground of stipulation, pages of the record itself, set
+down under the rules of the tracker. The counts of the
+first drawing are kept above as they were made; the counts
+of this drawing stand with them.
+
+The drawing of Study S007 adds five more such
+words: morphism (1.3.189), functor (1.3.190), coproduct
+(1.3.191), intuitionistic (1.3.192) and bicartesian
+(1.3.193), coined for the reading of logics in
+categories the study opened; the foundations it added
+besides — category (1.3.185), topology (1.3.186),
+modal logic (1.3.187) and the tenses (1.3.188) — are
+plain foundations, not coined words, and the names it
+needed stand as addresses. In the living registry the
+nine scrolls of the foundation layer added by this
 drawing stand entered like any other scroll: True, on the
 ground of stipulation, pages of the record itself, set
 down under the rules of the tracker. The counts of the
@@ -9685,6 +9701,15 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.182 — Foundation: Zipf's law — frequency falls like one over rank [stipulation]
 - 1.1.1/1.1.1/1.3.183 — Defined word: thermalization [stipulation]
 - 1.1.1/1.1.1/1.3.184 — Defined word: hapax [stipulation]
+- 1.1.1/1.1.1/1.3.185 — Foundation: category — things, ways, and the following of ways [stipulation]
+- 1.1.1/1.1.1/1.3.186 — Foundation: topology — the open sets of a space, and its interior and closure [stipulation]
+- 1.1.1/1.1.1/1.3.187 — Foundation: modal logic — must and may, the box and the diamond [stipulation]
+- 1.1.1/1.1.1/1.3.188 — Foundation: the tenses — henceforth, eventually, historically, once [stipulation]
+- 1.1.1/1.1.1/1.3.189 — Defined word: morphism (also: morphisms) [stipulation]
+- 1.1.1/1.1.1/1.3.190 — Defined word: functor (also: functors) [stipulation]
+- 1.1.1/1.1.1/1.3.191 — Defined word: coproduct [stipulation]
+- 1.1.1/1.1.1/1.3.192 — Defined word: intuitionistic [stipulation]
+- 1.1.1/1.1.1/1.3.193 — Defined word: bicartesian [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 55 drawn out under rule 13 (42 stated, 13 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 014 [stipulation]
@@ -9739,6 +9764,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/21.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/22.1.6 — Paper 015 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/22.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/23.1.1 — Study S007 source record: three essays of John D. Cook (johndcook.com), read in full 2026-11-11 [verified]
+- 1.1.1/1.1.1/23.1.3 — Study S007 author check (charter rule 15): no phext tie and no use without naming found — a reader's tie, one way and old — by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/23.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -9924,6 +9952,11 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.168 — Three curves, one distribution — Lorenz, Pareto, Zipf [attributed]
 - 1.1.1/1.1.1/1.2.169 — The Zipf window — a power law with edges [attributed]
 - 1.1.1/1.1.1/1.2.170 — Wealth thermalization — the sibling the words inherit [attributed]
+- 1.1.1/1.1.1/1.2.171 — Concept: A logic read in a category — claims as things, proofs as ways [attributed]
+- 1.1.1/1.1.1/1.2.172 — Concept: Axiom K — the box is a functor [attributed]
+- 1.1.1/1.1.1/1.2.173 — Concept: A logic read in a space — the box as the interior [attributed]
+- 1.1.1/1.1.1/1.2.174 — Concept: The reach of a family of models — what a semantics cannot say [attributed]
+- 1.1.1/1.1.1/1.2.175 — Concept: Policies as modal claims — integrity of context, written in tenses [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -10029,6 +10062,8 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/22.1.5 — Revisions, tensions and limits — Paper 015 against the standing map [attributed]
 - 1.1.1/1.1.1/22.2.1 — Synthesis — what Paper 015 does to the map [synthesis] [synthesis]
 - 1.1.1/1.1.1/22.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
+- 1.1.1/1.1.1/23.1.2 — Study S007 — the delta: what the study adds, and what was checked [attributed]
+- 1.1.1/1.1.1/23.2.1 — Study S007 — synthesis [synthesis] [synthesis]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -10368,6 +10403,26 @@ in the registry file kept with the tracker, and the Lean
 model was re-checked over the new registry the same day —
 the drawing entered into the model in full, its entry
 count first checked against the count of the registry
+itself — and its instance theorem holds.
+
+The drawing of Study S007 (2026-11-11): nineteen
+scrolls entered — five concepts (1.2.171-1.2.175,
+cluster S founded), four foundations and five defined
+words (1.3.185-1.3.193), and the five scrolls of
+Chapter 23. No held scroll was carried in a new form.
+No restructure pass fell due inside the taking-in.
+One check entered among the verified: author check
+number fourteen (23.1.3), True by receipt — the first
+check run for a study since Study S006. False stands
+empty still. The study's scrolls were filed earlier
+the same day and the drawing lagged the filing; the
+drawing is entered now, and this prose with it. The
+registry was drawn from the built phext as it then
+stood; its sha256 stands in the registry file kept
+with the tracker, and the Lean model was re-checked
+over the new registry the same day — the drawing
+entered into the model in full, its entry count
+first checked against the count of the registry
 itself — and its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
@@ -11266,6 +11321,20 @@ Restructure Pass #8 fell due inside the taking-in, and no
 standing moved under it. This drawing brings author check
 number thirteen (Chapter 22), also True by receipt. False
 still stands empty after 15 papers and six studies. The
+count of the drawing events stands at 1.4.6.
+
+DRAWING OF STUDY S007 (Study S007 taken in, 2026-11-11). The
+phext stands at 544 scrolls; the living registry stands
+exact at 544: True 259 (229 by definition, 30 by receipt),
+Unknown 285 (245 by attribution, 23 by synthesis, 15 open,
+2 by estimate), False 0, Fiction 0. The drawing added
+nineteen statements to the book: five concepts, four
+foundations, five defined words, and the five scrolls of a
+chapter. No held statement was carried in a new form. No
+restructure pass fell due. This drawing brings author check
+number fourteen (Chapter 23), also True by receipt — the
+first check run for a study since Study S006. False still
+stands empty after 15 papers and seven studies. The
 count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at
