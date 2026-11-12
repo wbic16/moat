@@ -7,6 +7,12 @@ import Mvo.RegistryData
 -- this file; the kernel re-checks the resulting proof regardless.
 set_option maxRecDepth 32768
 
+-- The same `decide` evaluation grows with the registry: at 525
+-- entries (Paper 015, 2026-11-11) the `whnf` heartbeat budget of
+-- 200000 is exceeded while the 492-entry registry still fit.
+-- Raise it here too; the kernel re-checks regardless.
+set_option maxHeartbeats 1600000
+
 /-!
 # The instance theorem
 

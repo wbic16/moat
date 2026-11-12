@@ -1806,7 +1806,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 24102,
+  "chars": 25600,
   "title": "Registry: True"
  },
  {
@@ -1816,7 +1816,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 27840,
+  "chars": 29604,
   "title": "Registry: Unknown"
  },
  {
@@ -2591,7 +2591,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/22.1.3",
-  "chars": 2116,
+  "chars": 2121,
   "title": "The paper's worked cases, as reported"
  },
  {
