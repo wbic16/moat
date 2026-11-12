@@ -316,7 +316,7 @@ reviewed, 0 merges, 0 splits, 0 endings; cluster O added at
 in the header of the map itself and repaired in the same pass. Next
 pass due at Paper 015 or 140 canonical concepts.
 """),
-    ("scroll", """# World-model narrative — v21 (after Paper 016, 2026-11-12)
+    ("scroll", """# World-model narrative — v22 (after Study S008, 2026-11-12)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -911,7 +911,35 @@ the coupling that tells the dresses apart — ten concepts,
 a new cluster — and holds them beside a lesson the
 synthesis draws and prices as shape: a thing can stand in
 several writings, and the writings are told apart at their
-edges."""),
+edges.
+
+And then the model is handed a mirror. A benchmark
+built outside this house prices the thing this house
+is made of: an agent that works a long stream of
+tasks, free to keep anything, and is read against
+itself with the keeping wiped. Its stream pays only
+for rules, never for remembered instances; its cost is
+counted in feedback, not in effort; its kept state may
+change only as a round ends, and after the stream it is
+frozen and read twice — once for what it remembers of
+the tasks it met, once for what reaches the tasks it
+never met. Three agent harnesses, each with every
+learning mechanism it ships turned on, measured at zero
+against their wiped twins, and the readings of their
+stores say why in three shapes: the store never written,
+the store written and never loaded at the moment of
+need, the store loaded with its few entries chosen
+before the task was known. A drawer that simply keeps
+the pairs it paid for beat them all. What learned was
+the plainest keeping of all — one tested program per
+task, run before the model is asked — and what travelled
+to unmet tasks was not a store at all but a change of
+weights, trained by imitation. The model holds the
+measure, the stream, the budget, the tests, the contract,
+and the three broken joints — twelve concepts, a new
+cluster — and holds them where they belong: as an
+instrument pointed at every memory this tracker keeps,
+its own included."""),
     ("scroll", """# Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1233,7 +1261,25 @@ Paper 016 — arXiv:1903.06830
   173 (2019); posted by Will in the MOAT chat,
   2026-11-12.
   Taken in 2026-11-12. Canonical concepts added: 10.
-  Chapter: 1.1.1/1.1.1/24.1.x (synthesis at 24.2.x)"""),
+  Chapter: 1.1.1/1.1.1/24.1.x (synthesis at 24.2.x)
+
+Study S008 — github.com/unifyai/continual-arc (a
+repository and its companion paper, not a paper
+alone)
+  'Continual-ARC: Measuring Skill Acquisition over
+  a Working Lifetime' — Daniel Lenton (unify).
+  arXiv:2611.14505 (2026). The benchmark: a lifelong
+  stream built on the three ARC-AGI editions, each
+  instance charged against a feedback budget of 16,
+  every learner read against its own wiped twin.
+  Repository at head 02311309: the design, the
+  paper's full source, the code, and the records of
+  228 runs of its main grid.
+  Taken in 2026-11-12 as a SOURCE STUDY (charter
+  rule 12): 12 new canonical concepts
+  (1.2.186-1.2.197), 0 canonical scrolls revised,
+  0 stated again.
+  Chapter: 1.1.1/1.1.1/25.1.x (synthesis at 25.2.x)"""),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -1599,7 +1645,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (185 canonical concepts after Paper 016)
+CLUSTERS (197 canonical concepts after Study S008)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -2385,7 +2431,39 @@ stands logged above; the next falls at Paper 020 or 200
 concepts, the count standing at 185. Standoff map for
 cluster T (1.2.176-1.2.185): foundations
 1.3.194-1.3.202, 1.3.9, 1.3.23, 1.3.113; words
-1.3.203-1.3.208."""),
+1.3.203-1.3.208.
+
+Addendum — Study S008 (2026-11-12): cluster U
+founded — continual learning, measured: the
+reset-relative measure (1.2.186); the lifelong
+stream (1.2.187); the feedback budget (1.2.188);
+the frozen tests (1.2.189); the round contract
+(1.2.190); the one state of a team (1.2.191);
+persistence that is never read (1.2.192); the
+program library (1.2.193); the demonstration cache
+(1.2.194); learning into the weights (1.2.195); the
+aliased task (1.2.196); the promotion gate that
+never fired (1.2.197). The study is the first
+taking-in whose matter is the measuring of learning
+itself; its centre of gravity stands apart from
+cluster M (learning by building — the ground it
+prices), from cluster O (judging from logged data —
+its kin in method: the wiped twin is a judge built
+from the same system), and from cluster B (the
+harness layer, which this study measures as a
+learner and finds at zero). Links outward: 1.2.193
+to cluster M (1.2.97, measure-then-change, kept as a
+program); 1.2.186 to cluster O (1.2.116, the price
+of a judge); 1.2.190 and 1.2.191 to cluster L
+(1.2.87, records that govern by approval — one
+state, settled steps); 1.2.192 to the standing
+record (1.4.x), whose steps are taken by receipt —
+the study's audit of stores applies to it, and the
+synthesis at 25.2.1 says how. No restructure pass
+fell due: the count stands at 197, and the next
+pass falls at Paper 020 or 200 concepts. Standoff
+map for cluster U (1.2.186-1.2.197): foundations
+1.3.85, 1.3.209-1.3.214."""),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -7580,6 +7658,300 @@ coupling is chosen with the constraint in view.
 Equivalence is a property of the gravity sector; the
 coupling is a further choice, and it is the coupling, not
 the action, that can tell the three dresses apart."""),
+    ("scroll", """# Concept: The reset-relative measure — learning priced against a wiped twin
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+The benchmark never asks how much of its budget a
+learner spends. It asks how much the learner's
+keeping saves, against the same system with its
+keeping wiped before every instance. The wipe is
+the zero. On the stream the saving is stated as a
+share: the budget the wiped twin spends, less the
+budget the learner spends, over the budget the
+wiped twin spends less the budget of perfect
+memory — a learner handed the answer key at a
+task's first return, which spends only what
+checking the key costs. That share is the share
+learned: 1 is the whole of what there was to
+learn, 0 is the wiped twin itself, and a share
+below zero means the keeping cost more than it
+saved. On the two tests after the stream the
+saving is stated the plainer way, as the share of
+the wiped twin's budget that the learner does not
+spend — the share saved. Because the twin is the
+same weights, the same harness and the same
+settings with only the persistence switched off,
+the strength of the model is divided out of the
+reading: what is left is the worth of what was
+kept, and of nothing else. The reading is drawn
+per task and re-dealt by chance many times over
+the tasks, so the interval it carries prices the
+spread across tasks, not the wander of one run."""),
+    ("scroll", """# Concept: The lifelong stream — tasks in spells, with dormancy between
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+A track of the benchmark is not a list of problems
+taken once. It is a working lifetime: a set of
+tasks (25 on the first track) whose instances
+arrive in spells — a task is met about three times
+in a burst, then rests for a long while, the
+rests drawn from a wide bell on a log scale and
+centred near thirty instances of other work — then
+returns, while new tasks keep arriving on their
+own clock, and every instance of a task is fresh:
+made on demand by a generator, never the same
+grid twice. A learner is therefore paid only for
+keeping the rule of a task, never for remembering
+an instance: the grids it will be graded on do not
+exist yet when it does its keeping. The stream on
+the first track serves 200 instances and then
+stops, and what the learner has become by then is
+read off by the two frozen tests (1.2.189). The
+same stream is also served to two or four users
+at once, all of them drawing on one kept state
+(1.2.191)."""),
+    ("scroll", """# Concept: The feedback budget — the cost of an instance counted in feedback
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+Every instance carries a budget of 16, and the
+score of an instance is the share of it the
+learner spends. The currency is feedback, not
+effort: a wrong answer handed in costs 1; a
+worked pair asked for from the task costs 1; and
+an instance that ends unsolved costs the whole 16
+however it failed — given up, run dry, or still
+open when its turn ended. A solved instance costs
+what it spent and no more. What the learner burns
+in tokens, seconds or dollars is written in its
+record and never scored: the budget is the one
+scale on which a kept program, a kept note and a
+change of weights can be priced together, because
+each of them pays, or fails to pay, in the
+feedback it makes needless. The charge has a
+floor and a cliff, and the cliff is the point: a
+learner that nearly learns a task and keeps
+nothing it can use pays in full, exactly as one
+that never tried."""),
+    ("scroll", """# Concept: The frozen tests — one frozen state, read as memory and as reach
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+When the stream ends, the learner is frozen: the
+state it stands in is copied, and every instance
+of each test starts from that same copy, so that
+nothing learned on one test instance can reach
+another (the round contract, 1.2.190; the machine
+stands at 1.5.2). The seen test serves fresh
+instances of the tasks the stream taught: it reads
+memorization — whether what was kept is the rule
+of a met task, in a form the learner can spend.
+The held-out test serves a hundred tasks the
+learner has never met: it reads generalization —
+whether what the stream built reaches past the
+tasks it was built on. Both are priced by the
+reset-relative measure (1.2.186), against
+reference plays of the same instances from an
+empty state. The two readings can come apart, and
+in this study they do: what the program library
+kept reads strongly on the seen test and at zero
+on the held-out test, and only the change of
+weights reads on both."""),
+    ("scroll", """# Concept: The round contract — carried state may change only as a round ends
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+The benchmark serves instances in rounds: one
+instance for each user of the stream, every one of
+them met with the state the round began with. The
+contract of the learner interface is that what a
+learner carries between instances may change only
+in the step the runner calls as the round ends —
+never while an instance is being played, and
+never in a way one user's instance of a round
+could feel from another's. Inside an instance, a
+user's own working state is theirs alone. In the
+regime of one user every instance is a round of
+one, and the hooks bracket it. The contract is
+what makes the frozen tests honest (1.2.189): if
+carried state could change in the middle of a
+round, a test round of a hundred users would be a
+second stream, and the reading of memorization
+would price learning done during the test itself.
+The machine of the contract stands drawn at
+1.5.2."""),
+    ("scroll", """# Concept: The one state of a team — copies out at the round's start, a settled merge at its end
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+When a stream serves several users at once, the
+benchmark keeps one state for all of them, as a
+trained model is one set of weights for all its
+users: a store kept per user would set a learner
+that saw only its own user's tasks against weights
+trained on every user's work, and the comparison
+would not be fair. Each round begins by copying
+the one state to every user; each user plays
+against their copy alone; the round ends with the
+copies merged back into the one state in user
+order, by settled rules: a path one user alone
+changed takes that change; a path several users
+changed is merged by its kind — a JSON file key by
+key, a text file line by line, a database row by
+row where the database can be read whole — and a
+thing the merge cannot read takes the later
+user's whole, a removal yields to a change, and
+nothing is written through a link. The merge is
+part of the measurement, not a detail under it:
+it is the shape a shared memory takes when more
+than one worker writes to it, and the streams of
+two and four users run under it."""),
+    ("scroll", """# Concept: Persistence that is never read — the three broken joints of a kept store
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+The study's central finding, stated as a shape: a
+kept store can fail at three separate joints, and
+the three harnesses it measured failed at all of
+them, in different mixes. The first joint is
+writing: the store is never written — a harness
+whose lasting entries are opt-in, one by one, held
+no lasting entry at the end of six hundred
+sessions, because the agent never once opted in;
+and the self-improvement that was meant to write
+from the runs never ran in the version measured.
+The second joint is loading: the store is written
+but never loaded at the moment of need — notes
+written by the hundred under the names of tasks,
+read on almost none of the returns they were
+written for, because a session loads one summary
+file and the notes never reach it. The third
+joint is choosing: the store is written and
+loaded, but the few entries brought to the task
+are chosen before the task is known — the matching
+rule reached the model on about a quarter of the
+returns it should have served, and those returns
+cost less than half of the others. Each harness
+also re-bought the demonstration pairs it had
+already paid for, at two to four pairs an
+instance, where the plain cache of pairs (1.2.194)
+re-buys at about half that rate. A store that
+passes all three joints measures above zero on
+the reset-relative scale; a store that fails any
+one of them measures at zero — however much it
+holds."""),
+    ("scroll", """# Concept: The program library — one tested program per task, run before the model is asked
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+The learner that learned, in this study, is the
+plainest one built. When it solves an instance it
+writes the rule it found as a program, tests the
+program against every pair the task has shown —
+the pairs it was given and the pairs it bought —
+and keeps it under the task's name. When the task
+returns, the kept program runs first, at no cost
+in feedback unless it speaks: a program that
+answers is checked by the benchmark like any
+answer, and a program that cannot answer costs
+nothing, and the model is asked as if the library
+were not there. A program that answers wrong is
+repaired or struck. Nothing else is kept: no
+notes, no summaries, no account of the search.
+Measured against its own wiped twin (1.2.186),
+the library learned 0.49 of what there was to
+learn at low effort and 0.60 and 0.62 at medium
+and high, and on the frozen seen test it saved
+0.54, 0.77 and 0.73 of the wiped budget. It saved
+nothing on tasks it had never met: a library of
+rules is a memory, not a reach."""),
+    ("scroll", """# Concept: The demonstration cache — the floor that prices plain keeping
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+The lower floor of the study that keeps something:
+a learner with no memory of its own reasoning,
+which simply keeps every demonstration pair it has
+bought for a task and is shown the pairs again
+when the task returns. It learns nothing and
+forgets nothing; it only stops paying twice for
+the same showing. Its share learned — 0.19 at low
+effort, 0.24 at medium, 0.28 at high — is the
+price of plain keeping, and it stands in the study
+as the line any real memory must cross to be worth
+more than a drawer of receipts. Each of the three
+harnesses, with all their machinery of notes,
+summaries and skills, measured on the stream at or
+below the line this floor sets by keeping pairs
+alone, and the readings of their stores (1.2.192)
+say why. The cache also stands next to the
+denominator of the share learned: perfect memory
+(1.2.186) is this floor with the answer key handed
+over in place of the pairs."""),
+    ("scroll", """# Concept: Learning into the weights — the one road that carried over to unmet tasks
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+Of every method the study ran, one alone saved
+budget on tasks it had never met: the weights of
+a small model trained, round by round, to imitate
+a stronger teacher's play — the method named
+DAgger, in which the student plays, the teacher
+labels the states the student's own play reaches,
+and the student is trained on those labels. Its
+share saved on the held-out test stands at 0.29
+with one user and at 0.40 and 0.39 with two and
+four; its share saved on the seen test stands at
+0.57. Part of the gain is not knowledge of tasks
+at all: the untrained student, set inside the
+harness it was later trained to drive, solved 18
+of the 100 held-out tasks where the same model in
+a stateless loop solved 31 — so some of what the
+training bought was learning to drive the harness,
+a skill no store in the study was asked to hold.
+The contrast the study leaves standing: what was
+written into stores stayed with the tasks it was
+written from; what was trained into the weights
+travelled. Whether a store can hold the travelling
+kind stands open as Q78."""),
+    ("scroll", """# Concept: The aliased task — each run knows its tasks by names drawn for it alone
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+A task in the benchmark has a true name, and no
+learner ever sees it. Each run draws a salt of its
+own, and every task is shown to that run's learner
+under a name hashed from the true name and the
+salt; the records keep the true names, and the
+trajectories keep both. The point is lookup: a
+learner with a store, a search tool, or a memory
+of other runs must not be able to turn a task's
+name into the task's rule by looking it up — in
+the public sets the rule stands a search away —
+and a store carried between runs must not silently
+become a key to a new run's stream. The alias is
+the benchmark's way of keeping the stream a stream
+of work and not a test of who kept the answer
+book. It has a cost the design accepts: a
+learner's kept names are bound to its run, so what
+it keeps cannot be carried to another run and
+spent there. Keeping is priced inside one working
+lifetime — which is the lifetime the benchmark
+claims to measure."""),
+    ("scroll", """# Concept: The promotion gate that never fired — a store whose key is held by its own searching
+Source: Study S008 (Chapter 25). NEW in Study S008.
+
+One of the measured harnesses keeps its lasting
+memory in one summary file, and a lesser note is
+promoted into it only when the note has been
+recalled three times, under three distinct
+searches, by the agent itself. The gate is drawn
+as a machine at 1.5.2. Across every cell the study
+ran, it never fired: no note in any run gathered
+more than two of the signals the gate counts, and
+no note was recalled by the agent's own searching
+at all. The signals are made by a behaviour the
+harness's own sessions do not produce: a session
+loads the summary file, and the notes beneath it
+are reached, if at all, by searches the agent
+seldom makes — in the cells where the agent was
+told to keep notes, it wrote them by the hundred
+and read almost none. The gate stands in this
+tracker as the type of a wider shape: a promotion
+rule whose firing condition is a behaviour the
+system it guards does not produce — a lock whose
+key hangs inside the room it locks."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
