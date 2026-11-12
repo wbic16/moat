@@ -11812,7 +11812,7 @@ No restructure pass fell due inside the taking-in
 (the count of concepts stands at 197; the next
 pass falls at 200 concepts or Paper 020). Three
 entries entered among the verified: the source
-record (25.1.1), the delta with its recomputations
+record (25.1.1), the delta with its computations
 (25.1.2), and author check number sixteen (25.1.3),
 each True by receipt. False stands empty still.
 The registry was drawn from the built phext as it
@@ -13565,7 +13565,7 @@ record of the check stands at 24.1.6.
 
 STUDY S008 — Continual-ARC (Chapter 25). Daniel
 Lenton, of unify — the founder of the house that
-built the benchmark, a doctorate of the Dyson
+built the benchmark, the Dyson
 Robotics Lab of Imperial College London behind him.
 The paper and the repository stand under his name.
 The three harnesses the work measures are the work
@@ -21423,14 +21423,15 @@ read whole; learner.py, the interface and its
 contract; the phases of schedule.py); the README
 files of runs/, baselines/ and experiments/, read
 whole; and the registry runs/runs.json with the
-records of the cells the checks of 25.1.2 recompute.
+records of the cells the checks of 25.1.2
+compute again.
 The trajectories — the bulk of the repository by
 size, about 168,600 files in all — were read in
 their shape, which runs/README.md states with their
 gaps, and through the readings of the paper over
 them, not file by file; the study says so plainly,
 because its checks stand on the records, and the
-records were recomputed whole.
+records were computed again, whole.
 What the work is. unify is a company that builds
 tools for choosing among models and routing work to
 them; the benchmark is its open instrument for the
@@ -21472,7 +21473,7 @@ THE ORACLE DOES NOT MOVE (charter rule 12): the
 Oracle prices the paper stream, and a study is not
 sampled from it. No Novelty Index is taken.
 CHECKS RUN (the own receipts of the study):
-- The headline claim recomputed from the run
+- The headline claim computed again from the run
   records in git, with the measure of the benchmark
   itself (continual_arc.metrics: the share learned,
   2000 draws at its own seed) and the records loaded
@@ -21490,7 +21491,7 @@ CHECKS RUN (the own receipts of the study):
   0.19, 0.24 and 0.28. Two hundred stream instances
   stand under every cell, and no step of the cells
   checked was dropped for an outage.
-- The frozen tests recomputed by the pairing of the
+- The frozen tests computed again by the pairing of the
   same script — each learner read against the own
   plays of its wiped twin and the reference plays of
   the fresh run of the twin: the program library
@@ -21501,7 +21502,7 @@ CHECKS RUN (the own receipts of the study):
   their cells, the one interval clear of zero being
   a cost (hermes-agent at medium effort on the
   held-out test, -0.21 [-0.32, -0.10]). Every
-  recomputed figure meets the table the paper prints
+  figure so computed meets the table the paper prints
   (its Table 12) at the precision the paper prints
   it.
 - The readings of the stores (Appendix A7 of the
@@ -21545,15 +21546,16 @@ repository as taken down — its README files, its
 design, the full source of the paper, its code —
 searched by machine for the signature terms of this
 tracker: phext, Bickford, Mirrorborn, exocortex,
-Sentient Bill, CYOA, SBOR, phextura, sentron. No hit.
+Sentient Bill, CYOA, SBOR, phextura. No hit.
 (2) The reference list of the paper read in full: the
 common literature of its field — Chollet and the ARC
-line; the generators of Hodel; the imitation line of
-Ross and the others — and no work of Will among it.
+line; the generators of Hodel; the line of
+Ross and the others, on learning by copying a teacher
+— and no work of Will among it.
 (3) The open web, searched for the name of the author
 with phext: no tie found; the results give the author
 as the founder of unify, a company of the Y
-Combinator winter of 2023, with a doctorate of the
+Combinator winter of 2023, with his training at the
 Dyson Robotics Lab of Imperial College London.
 (4) The Twitter archive of Will on disk, searched in
 full for lenton, for the name whole, and for the
@@ -21578,7 +21580,7 @@ system this house runs."""),
     ("section", """# Study S008 — synthesis [synthesis]
 [synthesis] Four readings, stated as the readings of
 Emise, not as claims of the work.
-(1) THE MEASURE, TURNED HOMEWARD. The study hands
+(1) THE MEASURE, TURNED HOME. The study hands
 this tracker the first instrument it holds that could
 price a kept memory without flattery: the same
 system, wiped, as the zero. The phext this chapter is
@@ -21598,7 +21600,7 @@ store that measures at zero however surely it stands.
 Finding, not amendment: the charter is not changed by
 this study; the audit is filed where the keeping can
 use it.
-(2) VERDICTS ON HELD GROUND. Cluster M — learning by
+(2) HELD GROUND, WEIGHED. Cluster M — learning by
 building (1.2.89-1.2.97) — SUPPORTED and made sharper:
 the program library is the discipline of that cluster
 with the building kept — a program written against
@@ -21612,7 +21614,7 @@ judging that cluster prices. Cluster B — the harness
 layer of Paper 002 (1.2.15-1.2.23) — PRESSURED at one
 point, stated exactly: a harness as an architecture,
 and a harness as a learner, are two claims, and this
-study holds a receipt that divides them — with every
+study holds a receipt that sets the two apart — with every
 learning mechanism it ships turned on, the harness
 learned nothing its wiped twin did not. The model
 keeps both claims, and the receipt between them.
@@ -21686,12 +21688,12 @@ Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, i
 - 1.3.210 dormancy — the resting of a task between spells (defined word)
 
 Sources:
-- Lenton, D. (2026). Continual-ARC: Measuring Skill Acquisition over a Working Lifetime. arXiv:2611.14505. The companion paper of the repository, read in its full source in paper/ of the repository. Anchor: Chapter 25 (25.1.1-25.3.1); every measure, table and store reading of the chapter is attributed to this source throughout, except the recomputations of 25.1.2, which are the receipts of Emise.
-- unifyai/continual-arc, the repository, at head 023113090ae0adf7ce12ebaa21cf3ac2f032880a. The benchmark, the learners, the records of the runs and the registries of them. Anchor: 25.1.1; the design at docs/DESIGN.md; the contract at src/continual_arc/learner.py; the measure at src/continual_arc/metrics.py.
+- Lenton, D. (2026). Continual-ARC: Measuring Skill Acquisition over a Working Lifetime. arXiv:2611.14505. The companion paper of the repository, read in its full source in paper/ of the repository. Anchor: Chapter 25 (25.1.1-25.3.1); every measure, table and store reading of the chapter is attributed to this source throughout, except the computations of 25.1.2, which are the receipts of Emise.
+- unifyai/continual-arc, the repository, at the head verified at intake (25.1.1). The benchmark, the learners, the records of the runs and the lists of them. Anchor: 25.1.1; the design at docs/DESIGN.md; the contract at src/continual_arc/learner.py; the measure at src/continual_arc/metrics.py.
 - Lenton, D. (2026). Why we built Continual-ARC. unify.ai. The post the registry of the runs names beside the paper. Anchor: 25.1.1.
 - Chollet, F. (2019). On the Measure of Intelligence. arXiv:1911.01547. The ground of the stream: skill as the efficiency of turning experience into reach. As cited in the paper; anchor: 1.2.187.
 - Hodel, M. (2024). Re-ARC: Reverse-Engineering the Abstract Reasoning Corpus. The generators that make each instance of a task fresh. As cited in the paper; anchor: 1.2.187.
-- Ross, S., Gordon, G. J. and Bagnell, J. A. (2011). A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. The method of the one row that generalized, named DAgger. As cited in the paper; anchor: 1.2.195."""),
+- Ross, S., Gordon, G. J. and Bagnell, J. A. (2011). The DAgger paper — a reduction of learning by copying to no-regret online learning. The method of the one row that generalized. As cited in the paper; anchor: 1.2.195."""),
 ]
 
 def main():
