@@ -931,10 +931,10 @@ the store written and never loaded at the moment of
 need, the store loaded with its few entries chosen
 before the task was known. A drawer that simply keeps
 the pairs it paid for beat them all. What learned was
-the plainest keeping of all — one tested program per
+the simplest keeping of all — one tested program per
 task, run before the model is asked — and what travelled
 to unmet tasks was not a store at all but a change of
-weights, trained by imitation. The model holds the
+weights, trained to imitate a teacher. The model holds the
 measure, the stream, the budget, the tests, the contract,
 and the three broken joints — twelve concepts, a new
 cluster — and holds them where they belong: as an
@@ -2458,12 +2458,12 @@ of a judge); 1.2.190 and 1.2.191 to cluster L
 (1.2.87, records that govern by approval — one
 state, settled steps); 1.2.192 to the standing
 record (1.4.x), whose steps are taken by receipt —
-the study's audit of stores applies to it, and the
+the audit of stores drawn from this study applies to it, and the
 synthesis at 25.2.1 says how. No restructure pass
 fell due: the count stands at 197, and the next
 pass falls at Paper 020 or 200 concepts. Standoff
 map for cluster U (1.2.186-1.2.197): foundations
-1.3.85, 1.3.209-1.3.214."""),
+1.3.85; words 1.3.209-1.3.210."""),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -7662,22 +7662,22 @@ the action, that can tell the three dresses apart."""),
 Source: Study S008 (Chapter 25). NEW in Study S008.
 
 The benchmark never asks how much of its budget a
-learner spends. It asks how much the learner's
-keeping saves, against the same system with its
+learner spends. It asks how much the keeping of the learner
+saves, against the same system with its
 keeping wiped before every instance. The wipe is
 the zero. On the stream the saving is stated as a
 share: the budget the wiped twin spends, less the
 budget the learner spends, over the budget the
 wiped twin spends less the budget of perfect
-memory — a learner handed the answer key at a
-task's first return, which spends only what
+memory — a learner handed the answer key at the
+first return of a task, which spends only what
 checking the key costs. That share is the share
 learned: 1 is the whole of what there was to
 learn, 0 is the wiped twin itself, and a share
 below zero means the keeping cost more than it
 saved. On the two tests after the stream the
-saving is stated the plainer way, as the share of
-the wiped twin's budget that the learner does not
+saving is stated the simpler way, as the share of
+the budget of the wiped twin that the learner does not
 spend — the share saved. Because the twin is the
 same weights, the same harness and the same
 settings with only the persistence switched off,
@@ -7777,7 +7777,7 @@ second stream, and the reading of memorization
 would price learning done during the test itself.
 The machine of the contract stands drawn at
 1.5.2."""),
-    ("scroll", """# Concept: The one state of a team — copies out at the round's start, a settled merge at its end
+    ("scroll", """# Concept: The one state of a team — copies out as a round begins, a settled merge as it ends
 Source: Study S008 (Chapter 25). NEW in Study S008.
 
 When a stream serves several users at once, the
@@ -7805,7 +7805,7 @@ two and four users run under it."""),
     ("scroll", """# Concept: Persistence that is never read — the three broken joints of a kept store
 Source: Study S008 (Chapter 25). NEW in Study S008.
 
-The study's central finding, stated as a shape: a
+The central finding of the study, stated as a shape: a
 kept store can fail at three separate joints, and
 the three harnesses it measured failed at all of
 them, in different mixes. The first joint is
@@ -7839,11 +7839,11 @@ holds."""),
 Source: Study S008 (Chapter 25). NEW in Study S008.
 
 The learner that learned, in this study, is the
-plainest one built. When it solves an instance it
+simplest one built. When it solves an instance it
 writes the rule it found as a program, tests the
 program against every pair the task has shown —
 the pairs it was given and the pairs it bought —
-and keeps it under the task's name. When the task
+and keeps it under the name of the task. When the task
 returns, the kept program runs first, at no cost
 in feedback unless it speaks: a program that
 answers is checked by the benchmark like any
@@ -7911,20 +7911,20 @@ Source: Study S008 (Chapter 25). NEW in Study S008.
 
 A task in the benchmark has a true name, and no
 learner ever sees it. Each run draws a salt of its
-own, and every task is shown to that run's learner
+own, and every task is shown to the learner of that run
 under a name hashed from the true name and the
 salt; the records keep the true names, and the
 trajectories keep both. The point is lookup: a
 learner with a store, a search tool, or a memory
-of other runs must not be able to turn a task's
-name into the task's rule by looking it up — in
+of other runs must not be able to turn the name
+of a task into the rule of the task by looking it up — in
 the public sets the rule stands a search away —
 and a store carried between runs must not silently
-become a key to a new run's stream. The alias is
-the benchmark's way of keeping the stream a stream
+become a key to the stream of a new run. The alias is
+the way the benchmark keeps the stream a stream
 of work and not a test of who kept the answer
 book. It has a cost the design accepts: a
-learner's kept names are bound to its run, so what
+kept names of a learner are bound to its run, so what
 it keeps cannot be carried to another run and
 spent there. Keeping is priced inside one working
 lifetime — which is the lifetime the benchmark
@@ -7935,14 +7935,14 @@ Source: Study S008 (Chapter 25). NEW in Study S008.
 One of the measured harnesses keeps its lasting
 memory in one summary file, and a lesser note is
 promoted into it only when the note has been
-recalled three times, under three distinct
+called back three times, under three distinct
 searches, by the agent itself. The gate is drawn
 as a machine at 1.5.2. Across every cell the study
 ran, it never fired: no note in any run gathered
 more than two of the signals the gate counts, and
-no note was recalled by the agent's own searching
-at all. The signals are made by a behaviour the
-harness's own sessions do not produce: a session
+no note was ever called back by the searching
+of the agent itself. The signals are made by a behaviour its
+own sessions do not produce: a session
 loads the summary file, and the notes beneath it
 are reached, if at all, by searches the agent
 seldom makes — in the cells where the agent was
@@ -10449,6 +10449,8 @@ gravity can take matter in without repair."""),
     ("scroll", """# Defined word: disformation The disformation is the part of a connection that is built from its non-metricity alone: the growth part of the difference between a general connection and the connection the metric fixes (1.3.194). Where the non-metricity is zero the disformation is zero, and the connection stands apart from that one only by its twist part (1.3.205). The word is the name the field gives for the turning-by-growth of the carrying rule. It is defined here because the archive of this phext did not carry it, and the affine stage of Paper 016 (1.2.177) is stated as a sum in which the disformation is one of the two added parts."""),
     ("scroll", """# Defined word: coincident Coincident, in the field of Paper 016, names a gauge: the choice of coordinates in which the flat, twist-free connection of the third leg is zero at every point, because the coordinates are taken to be the very fields that fix the connection. In that gauge the starting point of the coordinates and the point where a body stands are the same point — they coincide — and the theory written there is called Coincident General Relativity. It is defined here because the archive of this phext did not carry the word in this burden, and the cleanest form of the third leg (1.2.180) cannot be stated without it."""),
     ("scroll", """# Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of the connection itself, as the energy-momentum is its answer to a change of the metric. A field with no hypermomentum never feels the connection — only the lengths — and a field that carries it feels the twist and growth of the carrying rule directly. The fermions (1.3.202) carry hypermomentum through the twisting part of the torsion; the bosons do not. It is defined here because the archive of this phext did not carry it, and the telling apart of the three couplings of the trinity (1.2.185) is priced in this word."""),
+    ("scroll", """# Defined word: aliased Aliased, in the work of Study S008, names a task as a learner meets it: shown under a name drawn for its run alone, hashed from the true name and a salt the run keeps, so that the name carries no road to the rule. A learner that keeps its work under aliased names keeps it bound to its own run. The word is defined here because the archive of this phext did not carry it, and the guard against lookup of Study S008 (1.2.196) is stated in it."""),
+    ("scroll", """# Defined word: dormancy Dormancy is the resting of a task between its spells in a lifelong stream (1.2.187): the stretch of other work while the task is not served, its length drawn from a wide bell on a log scale. A task in dormancy is not gone and not done; it is owed a return, and what a learner kept for it is priced when the return comes. The word is defined here because the archive of this phext did not carry it, and the shape of the stream of Study S008 turns on it."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and

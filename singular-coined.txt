@@ -106,3 +106,5 @@ non-metricity
 metricity
 parallelogram
 parallelograms
+aliased
+dormancy
