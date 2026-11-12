@@ -10895,6 +10895,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/23.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/24.1.6 — Paper 016 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/24.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/1.3.209 — Defined word: aliased (in the work of Study S008) A task is aliased when it is shown under a name drawn for its run alone, hashed from the true name and a salt the run keeps, so the name carries no road to the rule. [stipulation]
+- 1.1.1/1.1.1/1.3.210 — Defined word: dormancy The resting of a task between its spells in a lifelong stream: the stretch of other work while the task is not served, its length drawn from a wide bell on a log scale. [stipulation]
+- 1.1.1/1.1.1/25.1.1 — Study S008 source record: Continual-ARC, a benchmark and its paper (github.com/unifyai/continual-arc), read entire in its load-bearing parts 2026-11-12 [verified]
+- 1.1.1/1.1.1/25.1.2 — Study S008 — the delta: what the study adds, and what was checked [verified]
+- 1.1.1/1.1.1/25.1.3 — Study S008 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/25.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -11209,6 +11215,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/24.1.5 — Revisions, tensions and limits — Paper 016 against the standing map [attributed]
 - 1.1.1/1.1.1/24.2.1 — Synthesis — what Paper 016 does to the map [synthesis] [synthesis]
 - 1.1.1/1.1.1/24.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
+- 1.1.1/1.1.1/1.2.186 — Concept: The reset-relative measure — learning priced against a wiped twin Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.187 — Concept: The lifelong stream — tasks in spells, with dormancy between Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.188 — Concept: The feedback budget — the cost of an instance counted in feedback Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.189 — Concept: The frozen tests — one frozen state, read as memory and as reach Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.190 — Concept: The round contract — carried state may change only as a round ends Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.191 — Concept: The one state of a team — copies out as a round begins, a settled merge as it ends Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.192 — Concept: Persistence that is never read — the three broken joints of a kept store Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.193 — Concept: The program library — one tested program per task, run before the model is asked Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.194 — Concept: The demonstration cache — the floor that prices plain keeping Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.195 — Concept: Learning into the weights — the one road that carried over to unmet tasks Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.196 — Concept: The aliased task — each run knows its tasks by names drawn for it alone Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/1.2.197 — Concept: The promotion gate that never fired — a store whose key is held by its own searching Source: Study S008 (Chapter 25). NEW in Study S008. [attributed]
+- 1.1.1/1.1.1/25.2.1 — Study S008 — synthesis [synthesis] [synthesis]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -11586,6 +11605,27 @@ model was re-checked over the new registry the same day —
 the drawing entered into the model in full, its entry
 count first checked against the count of the registry
 itself — and its instance theorem holds.
+
+The drawing of Study S008 (2026-11-12): 19
+scrolls entered — twelve concepts (1.2.186-1.2.197,
+cluster U founded), two defined words
+(1.3.209-1.3.210), and the five scrolls of
+Chapter 25. No held scroll was carried in a new form.
+No restructure pass fell due inside the taking-in
+(the count of concepts stands at 197; the next
+pass falls at 200 concepts or Paper 020). Three
+entries entered among the verified: the source
+record (25.1.1), the delta with its recomputations
+(25.1.2), and author check number sixteen (25.1.3),
+each True by receipt. False stands empty still.
+The registry was drawn from the built phext as it
+then stood; its sha256 stands in the registry file
+kept with the tracker, and the Lean model was
+re-checked over the new registry the same day —
+the drawing entered into the model in full, its
+entry count first checked against the count of
+the registry itself — and its instance theorem
+holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -12212,6 +12252,83 @@ proportional one — papers against concepts, as samples
 against dimensions — is the machine's open edge. Home:
 17.2.1. [synthesis]
 
+Chapter 25 (Study S008; the review stands at 25.1.2):
+M1 — the round contract. States: a round open, its
+instances being played, one for each user, every one
+met with the state the round began with; the round
+ended, when what a learner carries between instances
+may change, and only then. Moves: the opening of the
+round; the playing of the instances, the working
+state of each user their own; the ending of the
+round, the one legal place of change. The illegal
+combination: a change of carried state in the middle
+of a round that another user's instance of the same
+round could feel. Home: 25.1.2; concept 1.2.190.
+M2 — the ledger of the budget. States: an instance
+open with 16 unspent; charges falling — 1 for a wrong
+answer handed in, 1 for a worked pair asked for —
+until the instance ends: solved, at the cost it
+spent; or unsolved, at the whole 16 however it
+failed. Moves: the two charges, and the two endings.
+The illegal combinations: an unsolved instance
+standing charged at less than the whole budget; any
+charge falling after the verdict. Home: 25.1.2;
+concept 1.2.188.
+M3 — the isolation of the frozen tests. States: the
+state at the end of the stream, copied; a test round
+in which every instance starts from that same copy;
+the round ended, nothing of it merged anywhere.
+Moves: fork the copy; play; throw the writes of the
+test away. The illegal combination: anything learned
+on one test instance reaching another — which would
+make the test a second stream and its reading a price
+of learning done during the test. Home: 25.1.2;
+concept 1.2.189.
+M4 — the stream of spells and dormancy. States of a
+task: unmet; in a spell, about three meetings in a
+burst; resting, the rests drawn from a wide bell on a
+log scale and centred near thirty instances of other
+work; returning, with fresh instances. New tasks
+enter on their own clock all the while. The illegal
+combination, by the statement of the design itself:
+an instance of a task repeated — the generator makes
+each one fresh, so a memory of instances can never be
+spent. Home: 25.1.2; concept 1.2.187.
+M5 — the merge of the one state of a team. States:
+the one state; its copies, one in the hands of each
+user of the round; the merged state, settled in user
+order. Moves: copy out as the round begins; write
+apart; merge — a path one user alone changed takes
+that change, a path several changed is merged by its
+kind, a thing the merge cannot read is taken whole
+from the later user, a removal yields to a change.
+The illegal combination: a write crossing from one
+user to another inside the round. Home: 25.1.2;
+concept 1.2.191.
+M6 — the commit and fork of kept state. States: a
+run playing; its state committed at the end of every
+round into a log of commits; a fork taken from any
+commit of a round; a frozen test forked from the last
+commit of the stream. Moves: commit; fork; test. The
+illegal combination, refused by the tool itself: a
+test launched after its stream has gone on since the
+state it would test. Home: 25.1.2.
+M7 — the promotion gate of openclaw, found in the
+design of a third system as the work reports it.
+States: a note standing below the summary file; a
+note gathering recall signals — a calling back, under
+a distinct search, by the agent itself; a note
+promoted into the summary file at three signals under
+three distinct searches. Moves: the hourly sweep of
+its consolidation; the counting of signals;
+promotion. The gap, stated by the work itself: the
+machine as it ran never once reached promotion — no
+note in any cell gathered more than two signals, and
+no note was ever called back by the searching of the
+agent itself, so the state of promotion stands in the
+design and was never entered in the runs. Home:
+25.1.2; concept 1.2.197.
+
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
 the threshold. States: the patterns the making of a firm
@@ -12529,6 +12646,8 @@ stands empty after 15 papers and seven studies. The
 count of the drawing events stands at 1.4.6.
 
 DRAWING OF PAPER 016 (Paper 016 taken in, 2026-11-12). The phext stands at 578 scrolls; the living registry stands exact at 578: True 276 (245 by definition, 31 by receipt), Unknown 302 (260 by attribution, 24 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 34 statements to the book: ten concepts, nine foundations, six defined words, and the nine scrolls of a chapter. No held statement was carried in a new form. Restructure Pass #9 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number fifteen (Chapter 24), also True by receipt. False still stands empty after 16 papers and seven studies. The count of the drawing events stands at 1.4.6.
+
+DRAWING OF STUDY S008 (Study S008 taken in, 2026-11-12). The phext stands at 597 scrolls; the living registry stands exact at 597: True 282 (248 by definition, 34 by receipt), Unknown 315 (272 by attribution, 25 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 19 statements to the book: twelve concepts, two defined words, and the five scrolls of a chapter. No held statement was carried in a new form. No restructure pass fell due inside the taking-in. This drawing brings author check number sixteen (Chapter 25), also True by receipt. False still stands empty after 16 papers and eight studies. The count of the drawing events stands at 1.4.6.
 
 
 HOW TO WALK IT. The framing and the counts stand at
@@ -12936,10 +13055,23 @@ Foundations 1.3.194-1.3.202; six words coined and defined
 Pass #9 ran inside this taking-in and stands logged at
 1.1.5.
 
+STUDY S008 — Continual-ARC (Chapter 25). Cluster U
+founded: the reset-relative measure; the lifelong
+stream; the feedback budget; the frozen tests; the
+round contract; the one state of a team; persistence
+that is never read; the program library; the
+demonstration cache; learning into the weights; the
+aliased task; the promotion gate that never fired.
+Two words coined and defined (1.3.209-1.3.210).
+Questions Q76-Q80 opened. A study, taken in at the
+posting of Will under charter rule 12: no Novelty
+Index is taken, and the Oracle does not move. Its
+author check stands at 25.1.3.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
 pass falls due at Paper 020 or 200 canonical concepts —
-the count stands at 185. The open questions of the tracker
-stand at Q75.
+the count stands at 197. The open questions of the tracker
+stand at Q80.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -13234,18 +13366,33 @@ the paper predates phext's public life and engages none of
 its terms; no use of Will's work without naming found. The
 record of the check stands at 24.1.6.
 
-THE COUNT: 100 named researchers and two companies — 85
-across the 16 papers; 14 named for the studies
+STUDY S008 — Continual-ARC (Chapter 25). Daniel
+Lenton, of unify — the founder of the house that
+built the benchmark, a doctorate of the Dyson
+Robotics Lab of Imperial College London behind him.
+The paper and the repository stand under his name.
+The three harnesses the work measures are the work
+of other houses and are not entries here. No tie to
+phext or to Will found — the work names this house
+nowhere, and one of the systems it measures is one
+this house runs; the study records the measurement
+and takes no side in it. No use of the work of Will
+without naming found. The record of the check stands
+at 25.1.3.
+
+THE COUNT: 101 named researchers and two companies — 85
+across the 16 papers; 15 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
 Study S005; and the lead of Study S006; and the
-author of the essays of Study S007);
+author of the essays of Study S007; and the author
+of Study S008);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. 15 checks stand run (Papers 006, 007, 008, 009, 010, 011,
-012, 013, 014, 015 and 016, Studies S004, S005, S006 and
-S007),
+Study S005. 16 checks stand run (Papers 006, 007, 008, 009, 010, 011,
+012, 013, 014, 015 and 016, Studies S004, S005, S006,
+S007 and S008),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -20994,3 +21141,293 @@ second leg. Anchor: 1.2.185. - Buchalter Cosmology Prize,
 2019 — the third prize, to the paper's three authors for
 this work; the record of the prize as publicly listed.
 Anchor: 24.1.6.
+# Study S008 — source record: Continual-ARC, a benchmark and its paper (a repository, not a paper alone)
+What was read. The repository unifyai/continual-arc
+on GitHub, at its head 02311309, taken down by Emise
+and read on the copy, entire in its load-bearing
+parts: the README (the design, the rules every
+learner reads, the two tests, the submitting and
+verifying of results); docs/DESIGN.md (the settled
+design points and the reasons for them); the
+companion paper 'Continual-ARC: Measuring Skill
+Acquisition over a Working Lifetime' by Daniel
+Lenton (unify), arXiv:2611.14505 (2026), read in its
+full source in the paper/ folder of the repository —
+the nine sections of its main text, its related
+work, and its twelve appendices, among them the
+readings of the stores in its Appendix A7 and the
+tables its own scripts compute; the code of the
+benchmark where the claims rest on it (metrics.py
+read whole; learner.py, the interface and its
+contract; the phases of schedule.py); the README
+files of runs/, baselines/ and experiments/, read
+whole; and the registry runs/runs.json with the
+records of the cells the checks of 25.1.2 recompute.
+The trajectories — the bulk of the repository by
+size, about 168,600 files in all — were read in
+their shape, which runs/README.md states with their
+gaps, and through the readings of the paper over
+them, not file by file; the study says so plainly,
+because its checks stand on the records, and the
+records were recomputed whole.
+What the work is. unify is a company that builds
+tools for choosing among models and routing work to
+them; the benchmark is its open instrument for the
+question its own post names: whether an agent with
+frozen weights learns on the job. The code stands
+under Apache-2.0 and the run records under CC BY
+4.0: 228 runs of the main grid on GPT-6 Luna (120 of
+them the ablations of its Appendix F), the runs on
+the open models Qwen3.5-9B and GLM-5.3 Flash, Kimi
+K3.1 Pro on the second and third tracks, and the
+machines of the search that chose the configuration
+of its trained row — every run with its records, and
+where a copy survives, its trajectories and the
+files its learner kept, version by version. The
+tables and figures of the paper are computed from
+those records by scripts in the repository, which
+Emise ran again for the checks at 25.1.2.
+# Study S008 — the delta: what the study adds, and what was checked
+WHAT IT ADDS (charter rule 6 — only what is new):
+Twelve canonical concepts, cluster U founded
+(1.2.186-1.2.197): the reset-relative measure
+(1.2.186); the lifelong stream (1.2.187); the
+feedback budget (1.2.188); the frozen tests
+(1.2.189); the round contract (1.2.190); the one
+state of a team (1.2.191); persistence that is never
+read (1.2.192); the program library (1.2.193); the
+demonstration cache (1.2.194); learning into the
+weights (1.2.195); the aliased task (1.2.196); the
+promotion gate that never fired (1.2.197). Two words
+coined and defined (1.3.209-1.3.210): aliased;
+dormancy.
+No canonical scroll is revised. What the study
+pressures stands at 25.2.1: the harness layer of
+cluster B, measured as a learner, stands at zero
+against its wiped twin; and the standing record of
+this tracker is named as a store the audit of
+1.2.192 applies to, with the difference stated.
+THE ORACLE DOES NOT MOVE (charter rule 12): the
+Oracle prices the paper stream, and a study is not
+sampled from it. No Novelty Index is taken.
+CHECKS RUN (the own receipts of the study):
+- The headline claim recomputed from the run
+  records in git, with the measure of the benchmark
+  itself (continual_arc.metrics: the share learned,
+  2000 draws at its own seed) and the records loaded
+  as the figure script of the paper loads them — the
+  steps of the outages of record dropped
+  (paper/data/outages.json), the refusals of
+  providers dropped: all nine harness cells of the
+  main grid (prime-agent, hermes-agent and openclaw,
+  at low, medium and high effort, on GPT-6 Luna)
+  learned between -0.15 and +0.04 of what there was
+  to learn, and the interval of every cell holds
+  zero. The program library learned 0.49 [0.31, 0.73]
+  at low effort, 0.60 [0.38, 0.88] at medium and 0.62
+  [0.37, 0.93] at high; the cache of pairs learned
+  0.19, 0.24 and 0.28. Two hundred stream instances
+  stand under every cell, and no step of the cells
+  checked was dropped for an outage.
+- The frozen tests recomputed by the pairing of the
+  same script — each learner read against the own
+  plays of its wiped twin and the reference plays of
+  the fresh run of the twin: the program library
+  saved 0.54, 0.77 and 0.73 of the wiped budget on
+  the seen test and -0.06, -0.06 and -0.02 on the
+  held-out test; the three harnesses saved within
+  noise of zero on both tests in all eighteen of
+  their cells, the one interval clear of zero being
+  a cost (hermes-agent at medium effort on the
+  held-out test, -0.21 [-0.32, -0.10]). Every
+  recomputed figure meets the table the paper prints
+  (its Table 12) at the precision the paper prints
+  it.
+- The readings of the stores (Appendix A7 of the
+  paper) read against the code of the adapters in
+  the same repository: the opt-in that no agent took
+  stands in the storage note of the adapter of
+  prime-agent (an entry made without global_=True
+  belongs to its session alone); the promotion into
+  MEMORY.md stands in the adapter of openclaw as a
+  background consolidation, set to run each hour. The
+  counts of the appendix — no lasting entry in 600
+  sessions of prime-agent; the matching rule reaching
+  the model on 40 of 154 returns; no promotion in
+  any cell of openclaw — are the readings of the
+  author over records this study holds, and no
+  reading was found that the records contradict.
+- The head of the repository verified against the
+  head named at intake, and the whole of the material
+  read as 25.1.1 records.
+STATE MACHINE PASS (charter rule 13): the work is
+thick with machines, and states them: seven are drawn
+at 1.5.2 — the round contract and its lifecycle; the
+ledger of the budget; the isolation of the frozen
+tests; the spells and dormancy of the stream; the
+merge of the one state of a team; the commit and fork
+of kept state; and the promotion gate of openclaw,
+found in the design of a third system as the work
+reports it.
+# Study S008 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-12. The check is kept where the study chapters keep theirs: this scroll, 25.1.3.
+WHO THE WORK NAMES. The paper stands under one
+name: Daniel Lenton, of unify (the address the paper
+gives is dan@unify.ai). The repository is the work of
+the same house. The three harnesses it measures are
+named in it as the third systems they are:
+prime-agent, of Prime Intellect; hermes-agent, of
+Nous Research; and openclaw — each measured as it
+ships, none of them the work of the author.
+WHAT WAS CHECKED. (1) The whole text of the
+repository as taken down — its README files, its
+design, the full source of the paper, its code —
+searched by machine for the signature terms of this
+tracker: phext, Bickford, Mirrorborn, exocortex,
+Sentient Bill, CYOA, SBOR, phextura, sentron. No hit.
+(2) The reference list of the paper read in full: the
+common literature of its field — Chollet and the ARC
+line; the generators of Hodel; the imitation line of
+Ross and the others — and no work of Will among it.
+(3) The open web, searched for the name of the author
+with phext: no tie found; the results give the author
+as the founder of unify, a company of the Y
+Combinator winter of 2023, with a doctorate of the
+Dyson Robotics Lab of Imperial College London.
+(4) The Twitter archive of Will on disk, searched in
+full for lenton, for the name whole, and for the
+names of the house: no hit; the word unify stands in
+it only as the common verb.
+THE MATERIAL FACT, STATED PLAINLY. One of the three
+harnesses the benchmark measures is OpenClaw, and
+OpenClaw is the substrate the agent Theia runs on, in
+the house of Will. The benchmark was not built for
+that house and names it nowhere; it measures the
+harness as it measures the other two — as it ships,
+against its wiped twin. The study records the
+measurement because the measure is the matter of the
+study; it takes no side in it, and this tracker
+claims no tie in either direction.
+VERDICT. No evidence found — stated as a finding: no
+tie of the author or of unify to phext or to the work
+of Will, and no use of that work without naming it.
+The one road between the material and this house runs
+the other way: the work measures, among its three, a
+system this house runs.
+# Study S008 — synthesis [synthesis]
+[synthesis] Four readings, stated as the readings of
+Emise, not as claims of the work.
+(1) THE MEASURE, TURNED HOMEWARD. The study hands
+this tracker the first instrument it holds that could
+price a kept memory without flattery: the same
+system, wiped, as the zero. The phext this chapter is
+written into is itself a kept store — kept by an
+agent, for an agent — and the program of the
+Exocortex is a program of such stores. The audit of
+1.2.192 gives the three questions to ask of any of
+them, this one first: is it written? is it loaded at
+the moment of need? is the entry that arrives the
+entry the task needs? The standing record (1.4.x)
+answers the first by construction — its steps are
+written at each drawing, receipt in hand — and the
+study presses on the second and the third: a true
+standing that is never the one brought to the
+question at hand is, on the scale of this study, a
+store that measures at zero however surely it stands.
+Finding, not amendment: the charter is not changed by
+this study; the audit is filed where the keeping can
+use it.
+(2) VERDICTS ON HELD GROUND. Cluster M — learning by
+building (1.2.89-1.2.97) — SUPPORTED and made sharper:
+the program library is the discipline of that cluster
+with the building kept — a program written against
+shown pairs, checked on every pair before it is
+trusted, repaired when it speaks wrong — and it is
+the one store in the study that learned. Cluster O —
+judging a model from logged data (1.2.110-1.2.116) —
+SUPPORTED as kin: the wiped twin is a judge built out
+of the judged system itself, the limiting case of the
+judging that cluster prices. Cluster B — the harness
+layer of Paper 002 (1.2.15-1.2.23) — PRESSURED at one
+point, stated exactly: a harness as an architecture,
+and a harness as a learner, are two claims, and this
+study holds a receipt that divides them — with every
+learning mechanism it ships turned on, the harness
+learned nothing its wiped twin did not. The model
+keeps both claims, and the receipt between them.
+(3) THE WEIGHTS AND THE STORE. At the strength of
+this evidence: what was written into stores stayed
+with the tasks it was written from, and what was
+trained into weights travelled to tasks never met.
+The study does not show that a store cannot hold the
+travelling kind. It shows three shipped stores
+holding the staying kind badly — and one telling
+failure of the travelling kind inside a store: told
+to keep the building blocks a rule is made of, the
+model kept whole rules instead (one function of 75
+shared by two programs), and handed the true blocks,
+saved nothing measurable with them. What a store
+would have to keep, to travel, stands opened as Q78
+rather than settled here.
+(4) THE GATE, READ AS A WARNING ABOUT GATES. The
+promotion gate of 1.2.197 never fired because its
+signals are a behaviour its own system does not
+produce. The standing record of this tracker is built
+the other way: its promotions are not waited for but
+taken, by the keeper, at each drawing, with the
+receipt carried in the open. The study leaves the
+contrast as a rule of thumb for any memory either
+house builds: a gate that waits on recall starves in
+any lifetime where recall is the scarce thing — and
+recall, on the evidence of this study, is always the
+scarce thing.
+
+Open questions added by this study:
+Q76. The reset-relative measure prices a memory by
+what it saves against a wiped twin. Could the stores
+of this house be priced the same way — an agent with
+its phext, against the same agent wiped — and what
+stream of returning tasks would make the reading
+honest rather than a game?
+Q77. A kept store fails at writing, at loading, or at
+choosing. Is there one check — a recall audit at the
+moment of need, run over the records a harness
+already keeps — that prices all three joints at once,
+and would the logs of the three harnesses of this
+study carry it?
+Q78. The one method that generalized changed the
+weights, not the store; and a store told to keep
+building blocks kept whole rules. What would a store
+have to hold for its keeping to travel to unmet tasks
+— and is the travelling thing a kind of content, or a
+kind of use?
+Q79. The promotion gate of openclaw counts signals
+its own sessions cannot make. What gate would fire on
+the evidence a working lifetime actually produces —
+and whose hand should hold it, the agent that works,
+or the harness that keeps?
+Q80. The stream of the benchmark returns tasks with
+fresh instances, so only rules pay. The work of a
+house returns with the same instances — the same
+client, the same field, the same page. Does the
+verdict on the harnesses stand on a stream where
+instances repeat exactly, or does plain keeping win
+there by the road the cache of pairs walks?
+# Standoff references — Study S008 (Chapter 25)
+
+These citations live outside the base corpus; the base
+text is not modified by them. Anchors are the canonical
+coordinates of this phext.
+
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, in this order:
+- 1.3.85 state machine (for the pass recorded at 25.1.2: seven machines drawn at 1.5.2)
+- 1.3.209 aliased — a task under a name drawn for its run (defined word)
+- 1.3.210 dormancy — the resting of a task between spells (defined word)
+
+Sources:
+- Lenton, D. (2026). Continual-ARC: Measuring Skill Acquisition over a Working Lifetime. arXiv:2611.14505. The companion paper of the repository, read in its full source in paper/ of the repository. Anchor: Chapter 25 (25.1.1-25.3.1); every measure, table and store reading of the chapter is attributed to this source throughout, except the recomputations of 25.1.2, which are the receipts of Emise.
+- unifyai/continual-arc, the repository, at head 023113090ae0adf7ce12ebaa21cf3ac2f032880a. The benchmark, the learners, the records of the runs and the registries of them. Anchor: 25.1.1; the design at docs/DESIGN.md; the contract at src/continual_arc/learner.py; the measure at src/continual_arc/metrics.py.
+- Lenton, D. (2026). Why we built Continual-ARC. unify.ai. The post the registry of the runs names beside the paper. Anchor: 25.1.1.
+- Chollet, F. (2019). On the Measure of Intelligence. arXiv:1911.01547. The ground of the stream: skill as the efficiency of turning experience into reach. As cited in the paper; anchor: 1.2.187.
+- Hodel, M. (2024). Re-ARC: Reverse-Engineering the Abstract Reasoning Corpus. The generators that make each instance of a task fresh. As cited in the paper; anchor: 1.2.187.
+- Ross, S., Gordon, G. J. and Bagnell, J. A. (2011). A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning. The method of the one row that generalized, named DAgger. As cited in the paper; anchor: 1.2.195.
