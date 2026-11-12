@@ -90,3 +90,16 @@ functors
 intuitionistic
 morphism
 morphisms
+teleparallel
+teleparallelism
+vierbein
+vierbeins
+contortion
+disformation
+coincident
+hypermomentum
+fermion
+fermions
+boson
+bosons
+non-metricity
