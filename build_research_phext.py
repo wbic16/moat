@@ -12142,7 +12142,7 @@ Study S005; and the lead of Study S006; and the
 author of the essays of Study S007);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. Fourteen checks stand run (Papers 006, 007, 008, 009, 010,
+Study S005. 14 checks stand run (Papers 006, 007, 008, 009, 010,
 011, 012, 013, 014 and 015, Studies S004, S005, S006 and S007),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)

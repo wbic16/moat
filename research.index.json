@@ -6,12 +6,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 29987,
+  "chars": 31249,
   "title": "World-model narrative \u2014 v20 (after Paper 015, 2026-11-11)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 14044,
+  "chars": 14907,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 37099,
+  "chars": 37835,
   "title": "Concept map and restructuring log"
  },
  {
@@ -878,6 +878,31 @@
   "coordinate": "1.1.1/1.1.1/1.2.170",
   "chars": 1122,
   "title": "Wealth thermalization \u2014 the sibling the words inherit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.171",
+  "chars": 1713,
+  "title": "Concept: A logic read in a category \u2014 claims as things, proofs as ways"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.172",
+  "chars": 1126,
+  "title": "Concept: Axiom K \u2014 the box is a functor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.173",
+  "chars": 1719,
+  "title": "Concept: A logic read in a space \u2014 the box as the interior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.174",
+  "chars": 1416,
+  "title": "Concept: The reach of a family of models \u2014 what a semantics cannot say"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.175",
+  "chars": 1763,
+  "title": "Concept: Policies as modal claims \u2014 integrity of context, written in tenses"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1800,6 +1825,51 @@
   "title": "Defined word: hapax"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.185",
+  "chars": 934,
+  "title": "Foundation: category \u2014 things, ways, and the following of ways"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.186",
+  "chars": 844,
+  "title": "Foundation: topology \u2014 the open sets of a space, and its interior and closure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.187",
+  "chars": 1052,
+  "title": "Foundation: modal logic \u2014 must and may, the box and the diamond"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.188",
+  "chars": 693,
+  "title": "Foundation: the tenses \u2014 henceforth, eventually, historically, once"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.189",
+  "chars": 431,
+  "title": "Defined word: morphism (also: morphisms)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.190",
+  "chars": 511,
+  "title": "Defined word: functor (also: functors)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.191",
+  "chars": 486,
+  "title": "Defined word: coproduct"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.192",
+  "chars": 416,
+  "title": "Defined word: intuitionistic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.193",
+  "chars": 419,
+  "title": "Defined word: bicartesian"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 17961,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
@@ -1836,7 +1906,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 34762,
+  "chars": 34982,
   "title": "Area: State machines"
  },
  {
@@ -1846,17 +1916,17 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 4759,
+  "chars": 5164,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 12524,
+  "chars": 13004,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 13116,
+  "chars": 13601,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2623,5 +2693,30 @@
   "coordinate": "1.1.1/1.1.1/22.3.1",
   "chars": 1783,
   "title": "Standoff references \u2014 Paper 015 (Chapter 22)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.1",
+  "chars": 1266,
+  "title": "Study S007 \u2014 source record: three essays of John D. Cook (a blog, not a paper)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.2",
+  "chars": 1814,
+  "title": "Study S007 \u2014 the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.3",
+  "chars": 1552,
+  "title": "Study S007 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.2.1",
+  "chars": 7178,
+  "title": "Study S007 \u2014 synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.3.1",
+  "chars": 2018,
+  "title": "Standoff references \u2014 Study S007 (Chapter 23)"
  }
 ]
