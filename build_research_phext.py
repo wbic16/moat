@@ -10418,6 +10418,26 @@ drawing stand entered like any other scroll: True, on the
 ground of stipulation, pages of the record itself, set
 down under the rules of the tracker. The counts of the
 first drawing are kept above as they were made; the counts
+of this drawing stand with them.
+
+The drawing of Paper 016 adds six more such words, in
+eight forms: teleparallel and teleparallelism (1.3.203),
+vierbein and vierbeins (1.3.204), contortion (1.3.205),
+disformation (1.3.206), coincident (1.3.207) and
+hypermomentum (1.3.208), coined for the geometrical
+gravity Paper 016 opened; the foundations it added besides
+— the affine connection (1.3.194), curvature (1.3.195),
+torsion in its affine sense (1.3.196), non-metricity
+(1.3.197), the frame (1.3.198), the boundary term
+(1.3.199), gauge freedom (1.3.200), degrees of freedom
+(1.3.201), and the fermion and the boson (1.3.202) — are
+plain foundations, not coined words, and the names it
+needed stand as addresses. In the living registry the
+fifteen scrolls of the reference layer added by this
+drawing stand entered like any other scroll: True, on the
+ground of stipulation, pages of the record itself, set
+down under the rules of the tracker. The counts of the
+first drawing are kept above as they were made; the counts
 of this drawing stand with them."""),
     ("scroll", """# Registry: True
 
@@ -10425,8 +10445,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-013 and Studies S001-S006, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 138 canonical concepts grouped in clusters A-P, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-016 and Studies S001-S007, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 185 canonical concepts grouped in clusters A-T, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -10620,12 +10640,27 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.191 — Defined word: coproduct [stipulation]
 - 1.1.1/1.1.1/1.3.192 — Defined word: intuitionistic [stipulation]
 - 1.1.1/1.1.1/1.3.193 — Defined word: bicartesian [stipulation]
+- 1.1.1/1.1.1/1.3.194 — Foundation: affine connection — the rule for carrying a vector Builds on: dimension and manifold (1.3.9); tensor (1.3.113). [stipulation]
+- 1.1.1/1.1.1/1.3.195 — Foundation: curvature — the turning of a carried vector around a loop Builds on: affine connection (1.3.194). [stipulation]
+- 1.1.1/1.1.1/1.3.196 — Foundation: torsion — the gap of a carried parallelogram Builds on: affine connection (1.3.194). [stipulation]
+- 1.1.1/1.1.1/1.3.197 — Foundation: non-metricity — the growth of a carried vector Builds on: affine connection (1.3.194); dimension and manifold (1.3.9). [stipulation]
+- 1.1.1/1.1.1/1.3.198 — Foundation: frame — a set of axes at every point Builds on: dimension and manifold (1.3.9); tensor (1.3.113). [stipulation]
+- 1.1.1/1.1.1/1.3.199 — Foundation: boundary term — the part of an action that lives at the edge Builds on: boundary of a manifold (1.3.23); affine connection (1.3.194). [stipulation]
+- 1.1.1/1.1.1/1.3.200 — Foundation: gauge freedom — a choice the physics does not see Builds on: affine connection (1.3.194). [stipulation]
+- 1.1.1/1.1.1/1.3.201 — Foundation: degrees of freedom — how many motions a field truly has Builds on: gauge freedom (1.3.200). [stipulation]
+- 1.1.1/1.1.1/1.3.202 — Foundation: fermion and boson — the two kinds of matter field Builds on: tensor (1.3.113). [stipulation]
+- 1.1.1/1.1.1/1.3.203 — Defined word: teleparallel (also: teleparallelism) A theory of gravity is teleparallel when its connection is flat — carrying is the same along every path — and the work of gravity is done by the twist or the growth of what is carried, not by curvature. The word joins the Greek for far with the word for the carrying that keeps the direction of a vector: the geometry of a space whose far points are compared by a rule that never turns. It is defined here because the archive of this phext did not carry it, and Paper 016 names two of its three geometries with it: the leg of torsion (1.2.179) and the leg of non-metricity (1.2.180) are both teleparallel, and the first leg (1.2.178) is not. [stipulation]
+- 1.1.1/1.1.1/1.3.204 — Defined word: vierbein (also: vierbeins) The vierbein is the frame (1.3.198) of a spacetime: four axes at every point, from which the metric is built. The word is German — four legs — and the field of Paper 016 keeps it beside the plain word frame because its books and papers are written in it. It is defined here because the archive of this phext did not carry it, and the second leg of the trinity is most often told in this word: the vierbein is the field of that leg, and the turning of the vierbein at each point is its gauge freedom. [stipulation]
+- 1.1.1/1.1.1/1.3.205 — Defined word: contortion The contortion is the part of a connection that is built from its torsion alone: the twist part of the difference between a general connection and the connection the metric fixes (1.3.194). Where the torsion is zero the contortion is zero, and the connection stands apart from that one only by its growth part (1.3.206). The word is the name the field gives for the turning-by-twist of the carrying rule. It is defined here because the archive of this phext did not carry it, and the affine stage of Paper 016 (1.2.177) is stated as a sum in which the contortion is one of the two added parts. [stipulation]
+- 1.1.1/1.1.1/1.3.206 — Defined word: disformation The disformation is the part of a connection that is built from its non-metricity alone: the growth part of the difference between a general connection and the connection the metric fixes (1.3.194). Where the non-metricity is zero the disformation is zero, and the connection stands apart from that one only by its twist part (1.3.205). The word is the name the field gives for the turning-by-growth of the carrying rule. It is defined here because the archive of this phext did not carry it, and the affine stage of Paper 016 (1.2.177) is stated as a sum in which the disformation is one of the two added parts. [stipulation]
+- 1.1.1/1.1.1/1.3.207 — Defined word: coincident Coincident, in the field of Paper 016, names a gauge: the choice of coordinates in which the flat, twist-free connection of the third leg is zero at every point, because the coordinates are taken to be the very fields that fix the connection. In that gauge the starting point of the coordinates and the point where a body stands are the same point — they coincide — and the theory written there is called Coincident General Relativity. It is defined here because the archive of this phext did not carry the word in this burden, and the cleanest form of the third leg (1.2.180) cannot be stated without it. [stipulation]
+- 1.1.1/1.1.1/1.3.208 — Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of the connection itself, as the energy-momentum is its answer to a change of the metric. A field with no hypermomentum never feels the connection — only the lengths — and a field that carries it feels the twist and growth of the carrying rule directly. The fermions (1.3.202) carry hypermomentum through the twisting part of the torsion; the bosons do not. It is defined here because the archive of this phext did not carry it, and the telling apart of the three couplings of the trinity (1.2.185) is priced in this word. [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 55 drawn out under rule 13 (42 stated, 13 inferred), 9 entries found in work from before the rule, 2 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 014 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 119 foundations, the Defined Words register (51 coined words), and the 20 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 61 drawn out under rule 13 (46 stated, 15 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 016 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 142 foundations, the Defined Words register (72 coined words), and the 23 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 96 named researchers and the two companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 100 named researchers and the two companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -10677,6 +10712,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/23.1.1 — Study S007 source record: three essays of John D. Cook (johndcook.com), read in full 2026-11-11 [verified]
 - 1.1.1/1.1.1/23.1.3 — Study S007 author check (charter rule 15): no phext tie and no use without naming found — a reader's tie, one way and old — by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/23.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/24.1.6 — Paper 016 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/24.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -10691,8 +10728,8 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v18: Emise's one-story synthesis of Papers 001-013 and Studies S001-S006 [synthesis]
-- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 70% after Paper 013) [estimate]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v21: Emise's one-story synthesis of Papers 001-016 and Studies S001-S007 [synthesis]
+- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 70% after Paper 016) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
@@ -10869,6 +10906,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.173 — Concept: A logic read in a space — the box as the interior [attributed]
 - 1.1.1/1.1.1/1.2.174 — Concept: The reach of a family of models — what a semantics cannot say [attributed]
 - 1.1.1/1.1.1/1.2.175 — Concept: Policies as modal claims — integrity of context, written in tenses [attributed]
+- 1.1.1/1.1.1/1.2.176 — Concept: The geometrical trinity of gravity — one theory, three geometries Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.177 — Concept: The affine stage — a metric and a connection, held apart Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.178 — Concept: Gravity as curvature — the first leg, and its boundary debt Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.179 — Concept: Gravity as torsion — the second leg, flat and twisting Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.180 — Concept: Gravity as non-metricity — the third leg, and the coincident gauge Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.181 — Concept: Equivalence by boundary terms — the three actions differ at the edge alone Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.182 — Concept: Symmetries up to a total derivative — the gauge groups that hold at the edge's price Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.183 — Concept: Extensions of the torsion leg — freeing the weights, bending the scalar Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.184 — Concept: Extensions of the non-metricity leg — the general quadratic theory and the bent scalar Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
+- 1.1.1/1.1.1/1.2.185 — Concept: Matter coupling tells the dresses apart — hypermomentum and the three couplings Source: Paper 016 (Chapter 24). NEW in Paper 016. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -10976,6 +11023,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/22.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 - 1.1.1/1.1.1/23.1.2 — Study S007 — the delta: what the study adds, and what was checked [attributed]
 - 1.1.1/1.1.1/23.2.1 — Study S007 — synthesis [synthesis] [synthesis]
+- 1.1.1/1.1.1/24.1.1 — Paper 016 delta: The Geometrical Trinity of Gravity -- ten concepts (1.2.176-1.2.185), no revision, cluster T founded (geometrical gravity), taken in as the ninth paper of the Thirst (rule 17), posted by Will in the MOAT chat [attributed]
+- 1.1.1/1.1.1/24.1.2 — The paper's machinery, as stated by the paper [attributed]
+- 1.1.1/1.1.1/24.1.3 — The paper's worked cases, as reported [attributed]
+- 1.1.1/1.1.1/24.1.4 — Results as stated by the paper — and the ground they stand on [attributed]
+- 1.1.1/1.1.1/24.1.5 — Revisions, tensions and limits — Paper 016 against the standing map [attributed]
+- 1.1.1/1.1.1/24.2.1 — Synthesis — what Paper 016 does to the map [synthesis] [synthesis]
+- 1.1.1/1.1.1/24.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -11338,6 +11392,22 @@ with the tracker, and the Lean model was re-checked
 over the new registry the same day — the drawing
 entered into the model in full, its entry count
 first checked against the count of the registry
+itself — and its instance theorem holds.
+
+The drawing of Paper 016 (2026-11-12): 34 scrolls entered
+— ten concepts (1.2.176-1.2.185, cluster T founded), nine
+foundations and six defined words (1.3.194-1.3.208), and
+the nine scrolls of Chapter 24. No held scroll was carried
+in a new form. Restructure Pass #9 fell due inside the
+taking-in (the 180-concept trigger; the pass stands logged
+at 1.1.5) and moved no standing. One check entered among
+the verified: author check number 15 (24.1.6), True by
+receipt. False stands empty still. The registry was drawn
+from the built phext as it then stood; its sha256 stands
+in the registry file kept with the tracker, and the Lean
+model was re-checked over the new registry the same day —
+the drawing entered into the model in full, its entry
+count first checked against the count of the registry
 itself — and its instance theorem holds."""),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
@@ -12281,6 +12351,9 @@ first check run for a study since Study S006. False still
 stands empty after 15 papers and seven studies. The
 count of the drawing events stands at 1.4.6.
 
+DRAWING OF PAPER 016 (Paper 016 taken in, 2026-11-12). The phext stands at 578 scrolls; the living registry stands exact at 578: True 276 (245 by definition, 31 by receipt), Unknown 302 (260 by attribution, 24 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 34 statements to the book: ten concepts, nine foundations, six defined words, and the nine scrolls of a chapter. No held statement was carried in a new form. Restructure Pass #9 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number fifteen (Chapter 24), also True by receipt. False still stands empty after 16 papers and seven studies. The count of the drawing events stands at 1.4.6.
+
+
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
 standing empty on purpose until a refutation receipt
@@ -12358,7 +12431,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 66 words stand coined so far, among them gating,
+his. 72 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
