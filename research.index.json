@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 31249,
-  "title": "World-model narrative \u2014 v20 (after Paper 015, 2026-11-11)"
+  "chars": 32969,
+  "title": "World-model narrative \u2014 v21 (after Paper 016, 2026-11-12)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 14907,
+  "chars": 15335,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 20983,
+  "chars": 23444,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 37835,
+  "chars": 41403,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 18561,
+  "chars": 21042,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -903,6 +903,56 @@
   "coordinate": "1.1.1/1.1.1/1.2.175",
   "chars": 1763,
   "title": "Concept: Policies as modal claims \u2014 integrity of context, written in tenses"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.176",
+  "chars": 2031,
+  "title": "Concept: The geometrical trinity of gravity \u2014 one theory, three geometries Source: Paper 016 (Chapter 24). NEW"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.177",
+  "chars": 2138,
+  "title": "Concept: The affine stage \u2014 a metric and a connection, held apart Source: Paper 016 (Chapter 24). NEW in Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.178",
+  "chars": 1837,
+  "title": "Concept: Gravity as curvature \u2014 the first leg, and its boundary debt Source: Paper 016 (Chapter 24). NEW in Pa"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.179",
+  "chars": 1837,
+  "title": "Concept: Gravity as torsion \u2014 the second leg, flat and twisting Source: Paper 016 (Chapter 24). NEW in Paper 0"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.180",
+  "chars": 1921,
+  "title": "Concept: Gravity as non-metricity \u2014 the third leg, and the coincident gauge Source: Paper 016 (Chapter 24). NE"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.181",
+  "chars": 2099,
+  "title": "Concept: Equivalence by boundary terms \u2014 the three actions differ at the edge alone Source: Paper 016 (Chapter"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.182",
+  "chars": 2112,
+  "title": "Concept: Symmetries up to a total derivative \u2014 the gauge groups that hold at the edge's price Source: Paper 01"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.183",
+  "chars": 2097,
+  "title": "Concept: Extensions of the torsion leg \u2014 freeing the weights, bending the scalar Source: Paper 016 (Chapter 24"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.184",
+  "chars": 2644,
+  "title": "Concept: Extensions of the non-metricity leg \u2014 the general quadratic theory and the bent scalar Source: Paper "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.185",
+  "chars": 2405,
+  "title": "Concept: Matter coupling tells the dresses apart \u2014 hypermomentum and the three couplings Source: Paper 016 (Ch"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1870,13 +1920,88 @@
   "title": "Defined word: bicartesian"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.194",
+  "chars": 1123,
+  "title": "Foundation: affine connection \u2014 the rule for carrying a vector Builds on: dimension and manifold (1.3.9); tens"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.195",
+  "chars": 854,
+  "title": "Foundation: curvature \u2014 the turning of a carried vector around a loop Builds on: affine connection (1.3.194)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.196",
+  "chars": 929,
+  "title": "Foundation: torsion \u2014 the gap of a carried parallelogram Builds on: affine connection (1.3.194)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.197",
+  "chars": 869,
+  "title": "Foundation: non-metricity \u2014 the growth of a carried vector Builds on: affine connection (1.3.194); dimension a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.198",
+  "chars": 961,
+  "title": "Foundation: frame \u2014 a set of axes at every point Builds on: dimension and manifold (1.3.9); tensor (1.3.113)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.199",
+  "chars": 1181,
+  "title": "Foundation: boundary term \u2014 the part of an action that lives at the edge Builds on: boundary of a manifold (1."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.200",
+  "chars": 1143,
+  "title": "Foundation: gauge freedom \u2014 a choice the physics does not see Builds on: affine connection (1.3.194)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.201",
+  "chars": 1085,
+  "title": "Foundation: degrees of freedom \u2014 how many motions a field truly has Builds on: gauge freedom (1.3.200)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.202",
+  "chars": 926,
+  "title": "Foundation: fermion and boson \u2014 the two kinds of matter field Builds on: tensor (1.3.113)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.203",
+  "chars": 695,
+  "title": "Defined word: teleparallel (also: teleparallelism) A theory of gravity is teleparallel when its connection is "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.204",
+  "chars": 543,
+  "title": "Defined word: vierbein (also: vierbeins) The vierbein is the frame (1.3.198) of a spacetime: four axes at ever"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.205",
+  "chars": 621,
+  "title": "Defined word: contortion The contortion is the part of a connection that is built from its torsion alone: the "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.206",
+  "chars": 642,
+  "title": "Defined word: disformation The disformation is the part of a connection that is built from its non-metricity a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.207",
+  "chars": 633,
+  "title": "Defined word: coincident Coincident, in the field of Paper 016, names a gauge: the choice of coordinates in wh"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.208",
+  "chars": 632,
+  "title": "Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of "
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 17961,
+  "chars": 19760,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 25600,
+  "chars": 32546,
   "title": "Registry: True"
  },
  {
@@ -1886,7 +2011,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 29604,
+  "chars": 32759,
   "title": "Registry: Unknown"
  },
  {
@@ -1896,7 +2021,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 17393,
+  "chars": 19185,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1906,27 +2031,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 34982,
+  "chars": 36537,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 7781,
+  "chars": 9223,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 5164,
+  "chars": 5608,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 13004,
+  "chars": 13562,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 13595,
+  "chars": 14212,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2718,5 +2843,50 @@
   "coordinate": "1.1.1/1.1.1/23.3.1",
   "chars": 2018,
   "title": "Standoff references \u2014 Study S007 (Chapter 23)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.1",
+  "chars": 3151,
+  "title": "Paper 016 \u2014 The geometrical trinity of gravity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.2",
+  "chars": 6273,
+  "title": "The paper's machinery, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.3",
+  "chars": 3332,
+  "title": "The paper's worked cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.4",
+  "chars": 3555,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.5",
+  "chars": 3989,
+  "title": "Revisions, tensions and limits \u2014 Paper 016 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.6",
+  "chars": 2420,
+  "title": "Author check \u2014 Paper 016 (Beltran Jimenez, Heisenberg and Koivisto) (rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.2.1",
+  "chars": 3428,
+  "title": "Synthesis \u2014 what Paper 016 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.2.2",
+  "chars": 2416,
+  "title": "Open questions carried forward (after Paper 016)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.3.1",
+  "chars": 2394,
+  "title": "Standoff references \u2014 Paper 016 (Chapter 24)"
  }
 ]
