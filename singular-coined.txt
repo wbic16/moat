@@ -103,3 +103,6 @@ fermions
 boson
 bosons
 non-metricity
+metricity
+parallelogram
+parallelograms
