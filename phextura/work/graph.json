@@ -1,0 +1,4307 @@
+{
+ "corpus": "/home/hatch/workspace/research-tracker/phextura/research.phextura",
+ "scrolls": 521,
+ "nodes": [
+  {
+   "id": "bibentry:arxiv-2206-07185",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.7"
+  },
+  {
+   "id": "bibentry:arxiv-2410-19225",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.4"
+  },
+  {
+   "id": "bibentry:arxiv-2510-01346",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.20"
+  },
+  {
+   "id": "bibentry:arxiv-2601-19107",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.13"
+  },
+  {
+   "id": "bibentry:arxiv-2604-03136",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.3"
+  },
+  {
+   "id": "bibentry:arxiv-2610-38214",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.9"
+  },
+  {
+   "id": "bibentry:arxiv-2610-42112",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.10"
+  },
+  {
+   "id": "bibentry:arxiv-2611-00463",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.2"
+  },
+  {
+   "id": "bibentry:arxiv-2611-05417",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.1"
+  },
+  {
+   "id": "bibentry:arxiv-2611-06949",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.5"
+  },
+  {
+   "id": "bibentry:arxiv-2611-07088",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.17"
+  },
+  {
+   "id": "bibentry:arxiv-2611-08625",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.15"
+  },
+  {
+   "id": "bibentry:arxiv-2611-08794",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.16"
+  },
+  {
+   "id": "bibentry:arxiv-2611-09694",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.14"
+  },
+  {
+   "id": "bibentry:arxiv-2611-11959",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.18"
+  },
+  {
+   "id": "bibentry:arxiv-2611-14463",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.19"
+  },
+  {
+   "id": "bibentry:study-s001",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.6"
+  },
+  {
+   "id": "bibentry:study-s003",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.8"
+  },
+  {
+   "id": "bibentry:study-s004",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.11"
+  },
+  {
+   "id": "bibentry:study-s005",
+   "kind": "bibentry",
+   "coord": "1.1.1/2.1.1/1.1.12"
+  },
+  {
+   "id": "concept:a-design-system-one-shared-set-of-parts-and-rules",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.81"
+  },
+  {
+   "id": "concept:a-proof-is-an-acyclic-subgraph-what-the-search-hands-back",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.146"
+  },
+  {
+   "id": "concept:a-summary-built-from-tangents-at-reference-queries",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.68"
+  },
+  {
+   "id": "concept:a-theme-is-data-the-look-as-a-set-of-named-values",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.84"
+  },
+  {
+   "id": "concept:a-tree-of-summaries-over-the-cache-the-hierarchical-indexer",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.67"
+  },
+  {
+   "id": "concept:ai-capability-patterns",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.13"
+  },
+  {
+   "id": "concept:algebraic-tables-for-geometry-square-lengths-and-equations-that",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.155"
+  },
+  {
+   "id": "concept:answers-in-the-open-a-course-that-does-not-rest-on-hiding-its",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.96"
+  },
+  {
+   "id": "concept:approach-is-collision-the-endings-classified",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.108"
+  },
+  {
+   "id": "concept:aspherical-sums-and-automatic-symplectic-being-minimal",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.39"
+  },
+  {
+   "id": "concept:assessment-by-reconstruction-the-landmarks-of-the-field-rebuilt",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.92"
+  },
+  {
+   "id": "concept:autoformalization-at-scale-statements-formalized-judged-and",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.148"
+  },
+  {
+   "id": "concept:backward-functions-a-borrow-handed-back-is-a-value-plus-a-put",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.49"
+  },
+  {
+   "id": "concept:behavior-conditioned-symbolic-synthesis-a-program-that",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.117"
+  },
+  {
+   "id": "concept:being-able-to-be-copied-again-vs-fixed-supply-scarcity-rents",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.5"
+  },
+  {
+   "id": "concept:build-to-learn-the-artifact-made-by-hand-is-the-lesson",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.89"
+  },
+  {
+   "id": "concept:capability-profile-capability-envelope-mosaic-intelligence",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.4"
+  },
+  {
+   "id": "concept:chatterjees-variational-characterization-and-the-offset",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.126"
+  },
+  {
+   "id": "concept:checking-part-by-part-turns-a-product-into-a-sum",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.63"
+  },
+  {
+   "id": "concept:choosing-where-to-search-confidence-bounds-a-prior-from-samples",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.142"
+  },
+  {
+   "id": "concept:clean-maps-and-the-perturbation-bound-arn-m-at-most-crit-of-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.99"
+  },
+  {
+   "id": "concept:code-erosion-complexity-mass-piling-into-the-hardest-functions",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.64"
+  },
+  {
+   "id": "concept:competence",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.2"
+  },
+  {
+   "id": "concept:consistency-the-empty-claim-stays-empty",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.47"
+  },
+  {
+   "id": "concept:conventions-a-tool-can-check-rules-with-tests-and-a-ratchet",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.86"
+  },
+  {
+   "id": "concept:coordination",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.3"
+  },
+  {
+   "id": "concept:core-and-scaffold-the-written-part-and-the-given-part-split-by",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.91"
+  },
+  {
+   "id": "concept:core-features-vs-fingerprint-features",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.26"
+  },
+  {
+   "id": "concept:cyclic-braided-multisection-of-a-ruled-surface",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.35"
+  },
+  {
+   "id": "concept:discourse-level-narrative-features-vs-surface-style",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.24"
+  },
+  {
+   "id": "concept:domain-generalization-via-shared-substructures-routing-not",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.32"
+  },
+  {
+   "id": "concept:error-has-exactly-two-sources",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.128"
+  },
+  {
+   "id": "concept:errors-live-near-the-rule-wrong-answers-crowd-around-the-right",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.118"
+  },
+  {
+   "id": "concept:every-singularity-is-an-approach",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.106"
+  },
+  {
+   "id": "concept:expert-iteration-the-prover-trains-on-the-proofs-its-own-search",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.147"
+  },
+  {
+   "id": "concept:expert-polarization-mode-collapse-of-a-mixture-and-its-steps",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.31"
+  },
+  {
+   "id": "concept:fail-closed-boxes-for-agents",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.56"
+  },
+  {
+   "id": "concept:failure-as-a-value-ok-fail-div",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.51"
+  },
+  {
+   "id": "concept:fake-quadrics-same-rational-invariants-different-manifold",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.34"
+  },
+  {
+   "id": "concept:firm-composition-patterns-mixed-vs-separate-human-vs-ai-only",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.9"
+  },
+  {
+   "id": "concept:flag-varieties-and-crit-m-dim-1",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.102"
+  },
+  {
+   "id": "concept:fold-counts-the-count-of-folds-is-not-the-price",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.136"
+  },
+  {
+   "id": "concept:formalization-as-error-repair-the-formal-draft-catches-what-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.152"
+  },
+  {
+   "id": "concept:growing-the-depth-is-what-makes-the-cost-grow-slower-than-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.71"
+  },
+  {
+   "id": "concept:guessing-the-address-the-stack-starts-at-the-same-place",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.79"
+  },
+  {
+   "id": "concept:hans-reduction-effective-noise-and-the-transfer-from-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.130"
+  },
+  {
+   "id": "concept:harness-and-harness-policy",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.15"
+  },
+  {
+   "id": "concept:hierarchical-multi-granularity-mixture-of-experts",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.30"
+  },
+  {
+   "id": "concept:how-many-tests-are-needed-is-a-property-of-the-structure-not",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.58"
+  },
+  {
+   "id": "concept:induced-that-can-be-read-with-sense-feature-space-comparative",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.28"
+  },
+  {
+   "id": "concept:inductive-types-and-recursors",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.44"
+  },
+  {
+   "id": "concept:informal-comments-the-visible-memory-a-search-leaves-inside-its",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.144"
+  },
+  {
+   "id": "concept:integral-homology-and-torsion-as-the-distinguishing-invariants",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.38"
+  },
+  {
+   "id": "concept:intelligence-economic-definition",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.1"
+  },
+  {
+   "id": "concept:intelligence-floor-for-self-improvement",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.22"
+  },
+  {
+   "id": "concept:interfaces-make-the-middle-of-a-program-visible-to-tests",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.59"
+  },
+  {
+   "id": "concept:internal-legibility-cost-annotated-history-as-reward-signal",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.20"
+  },
+  {
+   "id": "concept:invented-auxiliary-objects-the-prover-mints-the-thing-the-proof",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.153"
+  },
+  {
+   "id": "concept:lemma-revision-the-chain-is-re-cut-under-the-answer-of-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.151"
+  },
+  {
+   "id": "concept:llbc-a-borrow-calculus-with-no-memory-in-it",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.50"
+  },
+  {
+   "id": "concept:local-variation-is-the-price",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.129"
+  },
+  {
+   "id": "concept:measure-then-change-the-order-of-the-optimization-modules",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.97"
+  },
+  {
+   "id": "concept:measurement-agenda-what-to-track-instead-of-benchmark-scores",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.14"
+  },
+  {
+   "id": "concept:mixture-of-experts-gating-as-learned-routing-over-specialists",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.29"
+  },
+  {
+   "id": "concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.139"
+  },
+  {
+   "id": "concept:multisection-complement-and-its-handlebody-decomposition",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.36"
+  },
+  {
+   "id": "concept:mutation-tested-proofs-and-the-assumption-ledger",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.55"
+  },
+  {
+   "id": "concept:narrative-space-ai-convergence-human-dispersion",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.25"
+  },
+  {
+   "id": "concept:off-policy-evaluation-pricing-a-rule-you-did-not-run",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.110"
+  },
+  {
+   "id": "concept:one-model-two-jobs-the-same-network-as-policy-and-as-value",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.143"
+  },
+  {
+   "id": "concept:one-surface-for-people-and-machines-the-command-line-as-the",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.83"
+  },
+  {
+   "id": "concept:optimizer-symmetry-and-being-written-in-the-same-stuff-it-works",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.17"
+  },
+  {
+   "id": "concept:pair-metrics-when-the-unit-of-judging-is-a-pair",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.137"
+  },
+  {
+   "id": "concept:partial-fits-rules-that-explain-some-of-the-evidence",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.120"
+  },
+  {
+   "id": "concept:policy-mechanism-partition-protected-mechanism-layer",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.18"
+  },
+  {
+   "id": "concept:preferred-size-and-the-coasean-ceiling",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.6"
+  },
+  {
+   "id": "concept:program-aliasing-many-programs-make-one-behavior",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.123"
+  },
+  {
+   "id": "concept:prompting-is-not-conditioning",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.62"
+  },
+  {
+   "id": "concept:propositions-as-types-proofs-are-programs",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.40"
+  },
+  {
+   "id": "concept:rarity-as-an-originality-proxy",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.27"
+  },
+  {
+   "id": "concept:receipt-before-bytes-the-record-is-written-before-the-act",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.54"
+  },
+  {
+   "id": "concept:records-that-govern-standing-by-approval-draft-current-set-aside",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.87"
+  },
+  {
+   "id": "concept:reference-queries-the-only-trained-part-distilled-into-a-frozen",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.69"
+  },
+  {
+   "id": "concept:role-weights-the-two-shares-of-one-observation",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.131"
+  },
+  {
+   "id": "concept:runtime-self-improvement-the-collapsed-optimization-loop",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.16"
+  },
+  {
+   "id": "concept:sampling-variance-and-split-noise-the-two-parts-of-the-price",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.134"
+  },
+  {
+   "id": "concept:scaling-a-prover-three-axes-and-a-claim-that-stands-unmeasured",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.158"
+  },
+  {
+   "id": "concept:self-regularization-lambda-self-the-surrogate-estimator-and",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.127"
+  },
+  {
+   "id": "concept:shared-signatures-separate-ground-people-and-machines-failing",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.122"
+  },
+  {
+   "id": "concept:shellcode-code-delivered-as-data",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.78"
+  },
+  {
+   "id": "concept:skeleton-program-structure-given-as-a-specification",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.57"
+  },
+  {
+   "id": "concept:solved-means-kernel-complete-the-standard-a-machine-proof-is",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.157"
+  },
+  {
+   "id": "concept:some-requirements-no-output-test-can-see",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.60"
+  },
+  {
+   "id": "concept:sparse-for-one-query-whole-over-all-queries-so-nothing-can-be",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.66"
+  },
+  {
+   "id": "concept:specialization-cost-and-spreading-of-the-cost-by-reuse",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.21"
+  },
+  {
+   "id": "concept:state-and-replacement-contracts-the-guardian-independent",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.19"
+  },
+  {
+   "id": "concept:step-by-step-vs-sudden-displacement",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.10"
+  },
+  {
+   "id": "concept:stretching-films-the-move-that-lowers-crit-fix-g",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.101"
+  },
+  {
+   "id": "concept:strict-positivity-a-type-may-not-eat-itself",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.45"
+  },
+  {
+   "id": "concept:supercooperation-threshold-and-the-concentration-phase",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.7"
+  },
+  {
+   "id": "concept:surrogate-prediction-for-expensive-design-spaces",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.33"
+  },
+  {
+   "id": "concept:swizzle-owning-the-source-as-the-way-out",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.85"
+  },
+  {
+   "id": "concept:symbolic-execution-as-a-borrow-checker",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.52"
+  },
+  {
+   "id": "concept:symplectic-sum-along-a-surface-and-gluing-data-as-real-data",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.37"
+  },
+  {
+   "id": "concept:technology-effect-vs-re-organization-effect-wage-decomposition",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.12"
+  },
+  {
+   "id": "concept:test-time-training-the-prover-trains-again-on-its-own-attempts",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.149"
+  },
+  {
+   "id": "concept:the-and-or-law-of-proof-search-one-success-proves-a-state-all",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.141"
+  },
+  {
+   "id": "concept:the-angular-cone-a-test-that-promises-collision-with-a-clock",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.109"
+  },
+  {
+   "id": "concept:the-angular-momentum-barrier-every-approach-lies-in-a-plane",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.107"
+  },
+  {
+   "id": "concept:the-arnold-number-and-the-strong-arnold-conjecture",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.98"
+  },
+  {
+   "id": "concept:the-arnold-number-of-a-group-clean-group-actions-as-a-source-of",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.100"
+  },
+  {
+   "id": "concept:the-autograd-tape-operations-recorded-then-walked-back",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.95"
+  },
+  {
+   "id": "concept:the-bell-limit-and-the-audit-of-variance-estimators-what-an",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.138"
+  },
+  {
+   "id": "concept:the-built-stack-each-layer-of-the-framework-made-on-the-one",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.90"
+  },
+  {
+   "id": "concept:the-corrected-criterion-stopping-the-full-data-walk-by-its-own",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.114"
+  },
+  {
+   "id": "concept:the-corrected-doubly-robust-estimators-adm-and-adr",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.115"
+  },
+  {
+   "id": "concept:the-cost-of-pinning-a-program-down-splits-three-ways",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.61"
+  },
+  {
+   "id": "concept:the-document-beside-the-part-machine-readable-docs-as-part-of",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.82"
+  },
+  {
+   "id": "concept:the-effective-p-trap-depth-taxes-the-threshold",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.72"
+  },
+  {
+   "id": "concept:the-floor-that-stands-lower-bounds-from-the-minimal-chern-number",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.103"
+  },
+  {
+   "id": "concept:the-frame-ceremony-prolog-and-closing-code",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.75"
+  },
+  {
+   "id": "concept:the-held-out-flaw-judged-on-less-chosen-for-all",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.111"
+  },
+  {
+   "id": "concept:the-hidden-chain-of-thought-and-a-thinking-budget-that-is-set",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.145"
+  },
+  {
+   "id": "concept:the-imbalance-penalty-uneven-weights-are-variance",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.135"
+  },
+  {
+   "id": "concept:the-instance-specific-sharp-rate-the-price-at-the-signal-not",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.125"
+  },
+  {
+   "id": "concept:the-keys-a-query-needs-grow-slower-than-the-context",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.65"
+  },
+  {
+   "id": "concept:the-kinds-of-deviation-a-small-set-of-ways-to-be-wrong",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.121"
+  },
+  {
+   "id": "concept:the-lemma-pipeline-an-informal-proof-broken-into-lemmas-short",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.150"
+  },
+  {
+   "id": "concept:the-logarithmic-wall-the-pull-of-a-segment-deepens-only-like-a",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.105"
+  },
+  {
+   "id": "concept:the-onsager-correction-subtracting-a-models-memory-of-its-own",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.113"
+  },
+  {
+   "id": "concept:the-oracle-price-of-judging-the-floor-every-estimator-pays",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.116"
+  },
+  {
+   "id": "concept:the-overflow-a-write-past-the-end-of-a-buffer",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.76"
+  },
+  {
+   "id": "concept:the-own-observation-effect-a-model-graded-on-its-own-homework",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.112"
+  },
+  {
+   "id": "concept:the-process-in-memory-text-data-and-stack",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.73"
+  },
+  {
+   "id": "concept:the-progress-ledger-and-the-gate-completion-as-a-record-not-a",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.93"
+  },
+  {
+   "id": "concept:the-proof-kernel-one-small-trusted-checker",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.41"
+  },
+  {
+   "id": "concept:the-return-address-as-data-that-becomes-control",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.77"
+  },
+  {
+   "id": "concept:the-sequence-model-and-the-constrained-least-squares-estimator",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.124"
+  },
+  {
+   "id": "concept:the-simplicity-signature-the-wrong-rule-is-a-smaller-rule",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.119"
+  },
+  {
+   "id": "concept:the-size-amplifier",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.8"
+  },
+  {
+   "id": "concept:the-stack-frame-one-record-for-each-live-call",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.74"
+  },
+  {
+   "id": "concept:the-stateless-engine-room-lean-checking-as-a-service-that-holds",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.156"
+  },
+  {
+   "id": "concept:the-straight-segment-problem-gravity-from-a-line-not-a-point",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.104"
+  },
+  {
+   "id": "concept:the-two-equalities-by-computation-and-as-a-claim",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.43"
+  },
+  {
+   "id": "concept:the-two-influences-what-one-observation-moves-in-each-role",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.132"
+  },
+  {
+   "id": "concept:the-update-preservation-partition-the-students-work-stands",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.94"
+  },
+  {
+   "id": "concept:the-variance-identity-the-price-of-a-judging-exactly",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.133"
+  },
+  {
+   "id": "concept:the-verified-kernel-and-its-untrusted-shell-at-framework-scale",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.53"
+  },
+  {
+   "id": "concept:the-vibe-tests-a-system-measured-by-what-a-fresh-agent-can",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.88"
+  },
+  {
+   "id": "concept:the-wide-landing-sled-egg-and-the-price-of-a-guess",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.80"
+  },
+  {
+   "id": "concept:top-p-at-every-level-the-budget-follows-the-mass",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.70"
+  },
+  {
+   "id": "concept:transfer-of-learned-policy-specialization-as-portable-artifact",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.23"
+  },
+  {
+   "id": "concept:typing-rules-and-the-judgment",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.42"
+  },
+  {
+   "id": "concept:universes-and-imax-every-type-lives-one-floor-up",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.46"
+  },
+  {
+   "id": "concept:verification-by-translation-prove-the-model-and-the-translator",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.48"
+  },
+  {
+   "id": "concept:wages-as-bids-shadow-value-and-sorting",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.11"
+  },
+  {
+   "id": "concept:when-two-proof-states-count-as-one-sameness-and-the-folding-it",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.140"
+  },
+  {
+   "id": "concept:yuclid-a-geometry-engine-of-deduction-over-a-diagram",
+   "kind": "concept",
+   "coord": "1.1.1/1.1.1/1.2.154"
+  },
+  {
+   "id": "foundation:a-deductive-database-a-store-that-closes-itself-under-its-rules",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.165"
+  },
+  {
+   "id": "foundation:a-proof-state-and-a-tactic-the-working-surface-of-a-formal-proof",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.162"
+  },
+  {
+   "id": "foundation:a-sample-and-independence-draws-that-do-not-lean-on-each-other",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.130"
+  },
+  {
+   "id": "foundation:a-sharp-rate-a-price-matched-up-to-constants",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.147"
+  },
+  {
+   "id": "foundation:a-small-language-made-for-one-field",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.142"
+  },
+  {
+   "id": "foundation:a-split-a-fold-and-a-partition-the-dealing-of-the-turns",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.157"
+  },
+  {
+   "id": "foundation:a-summary-that-stands-for-a-group",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.96"
+  },
+  {
+   "id": "foundation:a-tenant",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.83"
+  },
+  {
+   "id": "foundation:an-index-many-numbers-read-through-a-few-directions",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.139"
+  },
+  {
+   "id": "foundation:an-olympiad-contest-problems-as-a-measuring-stick",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.164"
+  },
+  {
+   "id": "foundation:angular-momentum-the-kept-turn",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.126"
+  },
+  {
+   "id": "foundation:aspherical-exceptional-spheres-and-being-minimal",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.24"
+  },
+  {
+   "id": "foundation:attention-how-a-model-weighs-what-it-has-read",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.92"
+  },
+  {
+   "id": "foundation:average-spread-percentile-distribution",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.8"
+  },
+  {
+   "id": "foundation:boundary-of-a-manifold-gluing-along-a-boundary",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.23"
+  },
+  {
+   "id": "foundation:buffer-and-bounds",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.105"
+  },
+  {
+   "id": "foundation:bundle-fiber-section",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.18"
+  },
+  {
+   "id": "foundation:candidate-class-and-goal-set",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.88"
+  },
+  {
+   "id": "foundation:chain-complex-the-arithmetic-under-homology",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.21"
+  },
+  {
+   "id": "foundation:chance-and-probability-a-rule-for-what-comes",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.129"
+  },
+  {
+   "id": "foundation:classifier-and-its-report-card-accuracy-f1",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.38"
+  },
+  {
+   "id": "foundation:cohomology-and-ring",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.14"
+  },
+  {
+   "id": "foundation:computation-steps-and-still-forms",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.75"
+  },
+  {
+   "id": "foundation:cone-all-the-rays-through-a-set",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.127"
+  },
+  {
+   "id": "foundation:contact-manifold-and-stein-filling-brief",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.27"
+  },
+  {
+   "id": "foundation:context-action-reward-the-bandit-table-and-its-two-rules",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.134"
+  },
+  {
+   "id": "foundation:context-and-judgment",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.74"
+  },
+  {
+   "id": "foundation:contract-promises-at-a-boundary",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.90"
+  },
+  {
+   "id": "foundation:corpus-prompt-feature",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.37"
+  },
+  {
+   "id": "foundation:covering-space-and-sheets",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.19"
+  },
+  {
+   "id": "foundation:critical-point-of-a-function-where-the-slope-rests",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.119"
+  },
+  {
+   "id": "foundation:cross-validation-judging-a-fit-on-cases-it-did-not-train-on",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.156"
+  },
+  {
+   "id": "foundation:custom-property-and-layer-values-a-page-carries-and-the-order",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.108"
+  },
+  {
+   "id": "foundation:design-token-a-named-value-held-once",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.107"
+  },
+  {
+   "id": "foundation:dimension-and-manifold",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.9"
+  },
+  {
+   "id": "foundation:distillation-teaching-a-part-to-copy-a-whole",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.98"
+  },
+  {
+   "id": "foundation:eigenvalue-the-directions-a-map-does-not-turn",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.121"
+  },
+  {
+   "id": "foundation:equilibrium",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.29"
+  },
+  {
+   "id": "foundation:estimator-and-consistency-naming-a-number-you-cannot-see",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.133"
+  },
+  {
+   "id": "foundation:euler-characteristic-and-signature-two-summary-numbers",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.15"
+  },
+  {
+   "id": "foundation:expectation-the-average-a-distribution-promises",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.131"
+  },
+  {
+   "id": "foundation:firm-worker-wage-outside-option",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.28"
+  },
+  {
+   "id": "foundation:fixed-point-and-a-hamiltonian-diffeomorphism",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.118"
+  },
+  {
+   "id": "foundation:flag-grassmannian-spaces-whose-points-are-subspaces",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.120"
+  },
+  {
+   "id": "foundation:flow-trajectory-and-the-end-of-a-road",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.124"
+  },
+  {
+   "id": "foundation:fpga-kernel-pragma-latency-the-high-level-synthesis-stage",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.44"
+  },
+  {
+   "id": "foundation:function-variable-input-output",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.2"
+  },
+  {
+   "id": "foundation:generalization-and-domain-shift",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.42"
+  },
+  {
+   "id": "foundation:gluing-groups-amalgamated-product-and-trees-of-spaces",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.25"
+  },
+  {
+   "id": "foundation:gradient-and-autograd-the-slope-of-the-loss-found-by-walking",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.114"
+  },
+  {
+   "id": "foundation:gradient-descent-walking-downhill-by-the-slope-one-step-at-a",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.136"
+  },
+  {
+   "id": "foundation:graph-nodes-edges-and-program-graphs",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.41"
+  },
+  {
+   "id": "foundation:gravitational-potential-the-field-as-a-height",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.125"
+  },
+  {
+   "id": "foundation:group",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.11"
+  },
+  {
+   "id": "foundation:growing-together-when-two-sizes-rise-in-step",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.137"
+  },
+  {
+   "id": "foundation:growth-rates-straight-line-square-and-power-laws",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.93"
+  },
+  {
+   "id": "foundation:handle-and-handlebody-decomposition",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.20"
+  },
+  {
+   "id": "foundation:homology-holes-counted-by-algebra-torsion",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.13"
+  },
+  {
+   "id": "foundation:induction-a-rule-guessed-from-examples",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.141"
+  },
+  {
+   "id": "foundation:influence-how-much-one-case-moves-a-number",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.158"
+  },
+  {
+   "id": "foundation:integers-fractions-finite-infinite",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.6"
+  },
+  {
+   "id": "foundation:interface-and-observability",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.91"
+  },
+  {
+   "id": "foundation:invariant",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.5"
+  },
+  {
+   "id": "foundation:joint-effects-split-by-the-sets-that-carry-them",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.159"
+  },
+  {
+   "id": "foundation:kernel-in-the-machine-learning-sense-the-small-hot-piece-of-work",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.116"
+  },
+  {
+   "id": "foundation:loops-fundamental-group-universal-cover-contractible",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.12"
+  },
+  {
+   "id": "foundation:maps-between-spaces-continuous-embedding-diffeomorphism",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.16"
+  },
+  {
+   "id": "foundation:memory-and-address",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.102"
+  },
+  {
+   "id": "foundation:mixing-and-the-convex-hull",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.30"
+  },
+  {
+   "id": "foundation:module-graph-who-reads-whom",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.109"
+  },
+  {
+   "id": "foundation:monte-carlo-search-choosing-by-sampled-tries",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.163"
+  },
+  {
+   "id": "foundation:nearest-neighbors-distance-rarity",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.39"
+  },
+  {
+   "id": "foundation:neighborhood-tubular-neighborhood-normal-direction",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.17"
+  },
+  {
+   "id": "foundation:neural-network-weights-training",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.40"
+  },
+  {
+   "id": "foundation:ownership-and-borrowing",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.81"
+  },
+  {
+   "id": "foundation:pair-scores-judging-by-the-order-of-two-cases",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.160"
+  },
+  {
+   "id": "foundation:paradox",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.76"
+  },
+  {
+   "id": "foundation:policy-and-mechanism",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.34"
+  },
+  {
+   "id": "foundation:pooling-groups-lending-each-other-strength",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.143"
+  },
+  {
+   "id": "foundation:prior-and-conditioning",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.89"
+  },
+  {
+   "id": "foundation:program-runtime-state",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.33"
+  },
+  {
+   "id": "foundation:projection-onto-a-convex-set-the-closest-point-of-the-set",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.146"
+  },
+  {
+   "id": "foundation:register-and-pointer",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.103"
+  },
+  {
+   "id": "foundation:regularization-and-fine-tuning-two-training-habits",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.45"
+  },
+  {
+   "id": "foundation:risk-the-loss-a-rule-expects",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.132"
+  },
+  {
+   "id": "foundation:roofline-a-reckoning-of-speed-from-two-ceilings",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.99"
+  },
+  {
+   "id": "foundation:rule-checker-a-tool-that-reads-code-against-stated-rules",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.110"
+  },
+  {
+   "id": "foundation:sameness-when-two-things-count-as-one",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.166"
+  },
+  {
+   "id": "foundation:sandbox-version-rollback-append-only",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.35"
+  },
+  {
+   "id": "foundation:scarcity-rent-and-the-cost-of-a-copy",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.31"
+  },
+  {
+   "id": "foundation:set-and-element",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.3"
+  },
+  {
+   "id": "foundation:specification-and-test",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.87"
+  },
+  {
+   "id": "foundation:sphere-surface-genus-torus",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.10"
+  },
+  {
+   "id": "foundation:state-machine",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.85"
+  },
+  {
+   "id": "foundation:surrogate-model",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.43"
+  },
+  {
+   "id": "foundation:symbolic-execution-running-on-stand-ins",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.82"
+  },
+  {
+   "id": "foundation:symplectic-geometry-with-an-area-rule-the-symplectic-sum",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.22"
+  },
+  {
+   "id": "foundation:tactics-and-goals",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.78"
+  },
+  {
+   "id": "foundation:tangent-cone-and-statistical-dimension-the-width-of-a-set-at-a",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.150"
+  },
+  {
+   "id": "foundation:tensor-a-number-field-of-many-axes",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.113"
+  },
+  {
+   "id": "foundation:the-bell-law-the-gaussian-distribution",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.138"
+  },
+  {
+   "id": "foundation:the-bell-limit-an-average-ends-at-the-bell-law",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.161"
+  },
+  {
+   "id": "foundation:the-importance-weight-pricing-a-record-again-by-the-ratio-of",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.135"
+  },
+  {
+   "id": "foundation:the-monotone-cone-a-set-cut-out-by-an-order",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.151"
+  },
+  {
+   "id": "foundation:the-poincare-inequality-a-spread-bound-from-a-slope-bound",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.149"
+  },
+  {
+   "id": "foundation:the-proximal-step-and-the-moreau-envelope-the-nearest-point",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.148"
+  },
+  {
+   "id": "foundation:the-same-equal-isomorphic-homeomorphic-diffeomorphic",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.4"
+  },
+  {
+   "id": "foundation:the-sequence-model-a-signal-plus-noise-place-by-place",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.145"
+  },
+  {
+   "id": "foundation:the-stack",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.104"
+  },
+  {
+   "id": "foundation:the-tangent-a-straight-line-that-touches-a-curve",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.97"
+  },
+  {
+   "id": "foundation:the-top-p-set-the-few-keys-that-carry-the-mass",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.94"
+  },
+  {
+   "id": "foundation:threshold-and-phase-transition",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.32"
+  },
+  {
+   "id": "foundation:token-context-cache-how-a-language-model-reads",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.36"
+  },
+  {
+   "id": "foundation:training-loop-the-four-moves-made-until-the-loss-falls",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.115"
+  },
+  {
+   "id": "foundation:tree-groups-inside-groups",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.95"
+  },
+  {
+   "id": "foundation:two-computing-tools-mayer-vietoris-and-poincare-duality",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.26"
+  },
+  {
+   "id": "foundation:types-and-terms",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.73"
+  },
+  {
+   "id": "foundation:universes-floors-of-types",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.77"
+  },
+  {
+   "id": "foundation:vector-and-distance",
+   "kind": "foundation",
+   "coord": "1.1.1/1.1.1/1.3.7"
+  },
+  {
+   "id": "question:q1",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/2.2.2"
+  },
+  {
+   "id": "question:q10",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/4.2.2"
+  },
+  {
+   "id": "question:q11",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/4.2.2"
+  },
+  {
+   "id": "question:q12",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/4.2.2"
+  },
+  {
+   "id": "question:q13",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/5.2.2"
+  },
+  {
+   "id": "question:q14",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/5.2.2"
+  },
+  {
+   "id": "question:q15",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/6.2.2"
+  },
+  {
+   "id": "question:q16",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/6.2.2"
+  },
+  {
+   "id": "question:q17",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/7.2.1"
+  },
+  {
+   "id": "question:q18",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/8.2.1"
+  },
+  {
+   "id": "question:q19",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/9.2.1"
+  },
+  {
+   "id": "question:q2",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/2.2.2"
+  },
+  {
+   "id": "question:q20",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/10.2.2"
+  },
+  {
+   "id": "question:q21",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/10.2.2"
+  },
+  {
+   "id": "question:q22",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/10.2.2"
+  },
+  {
+   "id": "question:q23",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/10.2.2"
+  },
+  {
+   "id": "question:q24",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/11.2.2"
+  },
+  {
+   "id": "question:q25",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/11.2.2"
+  },
+  {
+   "id": "question:q26",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/11.2.2"
+  },
+  {
+   "id": "question:q27",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/11.2.2"
+  },
+  {
+   "id": "question:q28",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/11.2.2"
+  },
+  {
+   "id": "question:q29",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/12.2.1"
+  },
+  {
+   "id": "question:q3",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/2.2.2"
+  },
+  {
+   "id": "question:q30",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/12.2.1"
+  },
+  {
+   "id": "question:q31",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/12.2.1"
+  },
+  {
+   "id": "question:q32",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/12.2.1"
+  },
+  {
+   "id": "question:q33",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/13.2.1"
+  },
+  {
+   "id": "question:q34",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/13.2.1"
+  },
+  {
+   "id": "question:q35",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/13.2.1"
+  },
+  {
+   "id": "question:q36",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/13.2.1"
+  },
+  {
+   "id": "question:q37",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/14.2.1"
+  },
+  {
+   "id": "question:q38",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/14.2.1"
+  },
+  {
+   "id": "question:q39",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/14.2.1"
+  },
+  {
+   "id": "question:q4",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/2.2.2"
+  },
+  {
+   "id": "question:q40",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/14.2.1"
+  },
+  {
+   "id": "question:q41",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/15.2.2"
+  },
+  {
+   "id": "question:q42",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/15.2.2"
+  },
+  {
+   "id": "question:q43",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/15.2.2"
+  },
+  {
+   "id": "question:q44",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/15.2.2"
+  },
+  {
+   "id": "question:q45",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/16.2.2"
+  },
+  {
+   "id": "question:q46",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/16.2.2"
+  },
+  {
+   "id": "question:q47",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/16.2.2"
+  },
+  {
+   "id": "question:q48",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/17.2.2"
+  },
+  {
+   "id": "question:q49",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/17.2.2"
+  },
+  {
+   "id": "question:q5",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/2.2.2"
+  },
+  {
+   "id": "question:q50",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/17.2.2"
+  },
+  {
+   "id": "question:q51",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/18.2.2"
+  },
+  {
+   "id": "question:q52",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/18.2.2"
+  },
+  {
+   "id": "question:q53",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/18.2.2"
+  },
+  {
+   "id": "question:q54",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/19.2.2"
+  },
+  {
+   "id": "question:q55",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/19.2.2"
+  },
+  {
+   "id": "question:q56",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/19.2.2"
+  },
+  {
+   "id": "question:q57",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/20.2.2"
+  },
+  {
+   "id": "question:q58",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/20.2.2"
+  },
+  {
+   "id": "question:q59",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/20.2.2"
+  },
+  {
+   "id": "question:q6",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/3.2.2"
+  },
+  {
+   "id": "question:q60",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/20.2.2"
+  },
+  {
+   "id": "question:q61",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/21.1.3"
+  },
+  {
+   "id": "question:q62",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/21.2.2"
+  },
+  {
+   "id": "question:q63",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/21.2.2"
+  },
+  {
+   "id": "question:q64",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/21.2.2"
+  },
+  {
+   "id": "question:q7",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/3.2.2"
+  },
+  {
+   "id": "question:q8",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/3.2.2"
+  },
+  {
+   "id": "question:q9",
+   "kind": "question",
+   "coord": "1.1.1/1.1.1/3.2.2"
+  },
+  {
+   "id": "section:area-map",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.1"
+  },
+  {
+   "id": "section:area-path",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.5"
+  },
+  {
+   "id": "section:area-reference",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.4"
+  },
+  {
+   "id": "section:area-researchers",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.6"
+  },
+  {
+   "id": "section:area-state-machines",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.2"
+  },
+  {
+   "id": "section:area-statements",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.3"
+  },
+  {
+   "id": "section:chapter-10",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/10.1.1"
+  },
+  {
+   "id": "section:chapter-11",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/11.1.1"
+  },
+  {
+   "id": "section:chapter-12",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/12.1.1"
+  },
+  {
+   "id": "section:chapter-13",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/13.1.1"
+  },
+  {
+   "id": "section:chapter-14",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/14.1.1"
+  },
+  {
+   "id": "section:chapter-15",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/15.1.1"
+  },
+  {
+   "id": "section:chapter-16",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/16.1.1"
+  },
+  {
+   "id": "section:chapter-17",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/17.1.1"
+  },
+  {
+   "id": "section:chapter-18",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/18.1.1"
+  },
+  {
+   "id": "section:chapter-19",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/19.1.1"
+  },
+  {
+   "id": "section:chapter-2",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/2.1.1"
+  },
+  {
+   "id": "section:chapter-20",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/20.1.1"
+  },
+  {
+   "id": "section:chapter-21",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/21.1.1"
+  },
+  {
+   "id": "section:chapter-3",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/3.1.1"
+  },
+  {
+   "id": "section:chapter-4",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/4.1.1"
+  },
+  {
+   "id": "section:chapter-5",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/5.1.1"
+  },
+  {
+   "id": "section:chapter-6",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/6.1.1"
+  },
+  {
+   "id": "section:chapter-7",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/7.1.1"
+  },
+  {
+   "id": "section:chapter-8",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/8.1.1"
+  },
+  {
+   "id": "section:chapter-9",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/9.1.1"
+  },
+  {
+   "id": "section:charter",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.1"
+  },
+  {
+   "id": "section:concept-map",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.5"
+  },
+  {
+   "id": "section:defined-words-register",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.3.46"
+  },
+  {
+   "id": "section:detection-list",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.6"
+  },
+  {
+   "id": "section:foundations-layer",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.3.1"
+  },
+  {
+   "id": "section:narrative",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.2"
+  },
+  {
+   "id": "section:oracle-build-1",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.7"
+  },
+  {
+   "id": "section:oracle-build-2",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.5.8"
+  },
+  {
+   "id": "section:oracle-ledger",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.4"
+  },
+  {
+   "id": "section:registry-false",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.3"
+  },
+  {
+   "id": "section:registry-fiction",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.5"
+  },
+  {
+   "id": "section:registry-framing",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.1"
+  },
+  {
+   "id": "section:registry-transitions",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.6"
+  },
+  {
+   "id": "section:registry-true",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.2"
+  },
+  {
+   "id": "section:registry-unknown",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.4.4"
+  },
+  {
+   "id": "section:source-index",
+   "kind": "section",
+   "coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "id": "word:amalgamated",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.72"
+  },
+  {
+   "id": "word:aspherical",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.50"
+  },
+  {
+   "id": "word:autoformalization",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.167"
+  },
+  {
+   "id": "word:centroid",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.61"
+  },
+  {
+   "id": "word:coasean",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.70"
+  },
+  {
+   "id": "word:cohomology",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.48"
+  },
+  {
+   "id": "word:contamination",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.171"
+  },
+  {
+   "id": "word:contractible",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.59"
+  },
+  {
+   "id": "word:counterexample",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.168"
+  },
+  {
+   "id": "word:criterion",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.140"
+  },
+  {
+   "id": "word:derangement",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.169"
+  },
+  {
+   "id": "word:diffeomorphic",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.57"
+  },
+  {
+   "id": "word:diffeomorphism",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.56"
+  },
+  {
+   "id": "word:divisor",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.172"
+  },
+  {
+   "id": "word:ellipsoid",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.154"
+  },
+  {
+   "id": "word:framing",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.63"
+  },
+  {
+   "id": "word:gating",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.64"
+  },
+  {
+   "id": "word:genus",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.51"
+  },
+  {
+   "id": "word:gluing",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.55"
+  },
+  {
+   "id": "word:granularity",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.68"
+  },
+  {
+   "id": "word:handlebody",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.54"
+  },
+  {
+   "id": "word:homeomorphic",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.58"
+  },
+  {
+   "id": "word:homology",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.47"
+  },
+  {
+   "id": "word:hull",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.60"
+  },
+  {
+   "id": "word:immediacy",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.117"
+  },
+  {
+   "id": "word:impredicative",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.80"
+  },
+  {
+   "id": "word:isotonic",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.153"
+  },
+  {
+   "id": "word:jagged",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.69"
+  },
+  {
+   "id": "word:lemma",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.128"
+  },
+  {
+   "id": "word:lint",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.112"
+  },
+  {
+   "id": "word:multisection",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.53"
+  },
+  {
+   "id": "word:perturbation",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.123"
+  },
+  {
+   "id": "word:polarization",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.65"
+  },
+  {
+   "id": "word:proximal",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.152"
+  },
+  {
+   "id": "word:quadric",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.52"
+  },
+  {
+   "id": "word:recursor",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.79"
+  },
+  {
+   "id": "word:refuted",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.86"
+  },
+  {
+   "id": "word:ricardian",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.71"
+  },
+  {
+   "id": "word:satisficing",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.144"
+  },
+  {
+   "id": "word:seam",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.62"
+  },
+  {
+   "id": "word:shellcode",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.106"
+  },
+  {
+   "id": "word:subgraph",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.170"
+  },
+  {
+   "id": "word:sublinear",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.100"
+  },
+  {
+   "id": "word:subquadratic",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.101"
+  },
+  {
+   "id": "word:subspace",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.122"
+  },
+  {
+   "id": "word:substructure",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.67"
+  },
+  {
+   "id": "word:supercooperation",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.66"
+  },
+  {
+   "id": "word:swizzle",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.111"
+  },
+  {
+   "id": "word:symplectic",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.49"
+  },
+  {
+   "id": "word:tenant",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.84"
+  },
+  {
+   "id": "word:variational",
+   "kind": "word",
+   "coord": "1.1.1/1.1.1/1.3.155"
+  }
+ ],
+ "edges": [
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:narrative",
+   "to": "section:narrative",
+   "to_coord": "1.1.1/1.1.1/1.1.2"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:source-index",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "measurement",
+   "from": "section:oracle-ledger",
+   "to": "section:oracle-ledger",
+   "to_coord": "1.1.1/1.1.1/1.1.4"
+  },
+  {
+   "type": "warrant",
+   "kind": "measurement",
+   "from": "section:oracle-ledger",
+   "to": "section:charter",
+   "to_coord": "1.1.1/1.1.1/1.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "measurement",
+   "from": "section:detection-list",
+   "to": "section:oracle-ledger",
+   "to_coord": "1.1.1/1.1.1/1.1.4"
+  },
+  {
+   "type": "warrant",
+   "kind": "measurement",
+   "from": "section:detection-list",
+   "to": "section:charter",
+   "to_coord": "1.1.1/1.1.1/1.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:intelligence-economic-definition",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:competence",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:coordination",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:capability-profile-capability-envelope-mosaic-intelligence",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:being-able-to-be-copied-again-vs-fixed-supply-scarcity-rents",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:preferred-size-and-the-coasean-ceiling",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:supercooperation-threshold-and-the-concentration-phase",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-size-amplifier",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:firm-composition-patterns-mixed-vs-separate-human-vs-ai-only",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:step-by-step-vs-sudden-displacement",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:wages-as-bids-shadow-value-and-sorting",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:technology-effect-vs-re-organization-effect-wage-decomposition",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:ai-capability-patterns",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:measurement-agenda-what-to-track-instead-of-benchmark-scores",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:harness-and-harness-policy",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:runtime-self-improvement-the-collapsed-optimization-loop",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:optimizer-symmetry-and-being-written-in-the-same-stuff-it-works",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:policy-mechanism-partition-protected-mechanism-layer",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:state-and-replacement-contracts-the-guardian-independent",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:internal-legibility-cost-annotated-history-as-reward-signal",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:specialization-cost-and-spreading-of-the-cost-by-reuse",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:intelligence-floor-for-self-improvement",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:transfer-of-learned-policy-specialization-as-portable-artifact",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:discourse-level-narrative-features-vs-surface-style",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:narrative-space-ai-convergence-human-dispersion",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:core-features-vs-fingerprint-features",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:rarity-as-an-originality-proxy",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:induced-that-can-be-read-with-sense-feature-space-comparative",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:mixture-of-experts-gating-as-learned-routing-over-specialists",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:hierarchical-multi-granularity-mixture-of-experts",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:expert-polarization-mode-collapse-of-a-mixture-and-its-steps",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:domain-generalization-via-shared-substructures-routing-not",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:surrogate-prediction-for-expensive-design-spaces",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:fake-quadrics-same-rational-invariants-different-manifold",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:cyclic-braided-multisection-of-a-ruled-surface",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:multisection-complement-and-its-handlebody-decomposition",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:symplectic-sum-along-a-surface-and-gluing-data-as-real-data",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:integral-homology-and-torsion-as-the-distinguishing-invariants",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:aspherical-sums-and-automatic-symplectic-being-minimal",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:propositions-as-types-proofs-are-programs",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-proof-kernel-one-small-trusted-checker",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:typing-rules-and-the-judgment",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-two-equalities-by-computation-and-as-a-claim",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:inductive-types-and-recursors",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:strict-positivity-a-type-may-not-eat-itself",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:universes-and-imax-every-type-lives-one-floor-up",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:consistency-the-empty-claim-stays-empty",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:verification-by-translation-prove-the-model-and-the-translator",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:backward-functions-a-borrow-handed-back-is-a-value-plus-a-put",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:llbc-a-borrow-calculus-with-no-memory-in-it",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:failure-as-a-value-ok-fail-div",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:symbolic-execution-as-a-borrow-checker",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-verified-kernel-and-its-untrusted-shell-at-framework-scale",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:receipt-before-bytes-the-record-is-written-before-the-act",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:mutation-tested-proofs-and-the-assumption-ledger",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:fail-closed-boxes-for-agents",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:skeleton-program-structure-given-as-a-specification",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:how-many-tests-are-needed-is-a-property-of-the-structure-not",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:interfaces-make-the-middle-of-a-program-visible-to-tests",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:some-requirements-no-output-test-can-see",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-cost-of-pinning-a-program-down-splits-three-ways",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:prompting-is-not-conditioning",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:checking-part-by-part-turns-a-product-into-a-sum",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:code-erosion-complexity-mass-piling-into-the-hardest-functions",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-keys-a-query-needs-grow-slower-than-the-context",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:sparse-for-one-query-whole-over-all-queries-so-nothing-can-be",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:a-tree-of-summaries-over-the-cache-the-hierarchical-indexer",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:a-summary-built-from-tangents-at-reference-queries",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:reference-queries-the-only-trained-part-distilled-into-a-frozen",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:top-p-at-every-level-the-budget-follows-the-mass",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:growing-the-depth-is-what-makes-the-cost-grow-slower-than-the",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-effective-p-trap-depth-taxes-the-threshold",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-process-in-memory-text-data-and-stack",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-stack-frame-one-record-for-each-live-call",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-frame-ceremony-prolog-and-closing-code",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-overflow-a-write-past-the-end-of-a-buffer",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-return-address-as-data-that-becomes-control",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:shellcode-code-delivered-as-data",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:guessing-the-address-the-stack-starts-at-the-same-place",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-wide-landing-sled-egg-and-the-price-of-a-guess",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:a-design-system-one-shared-set-of-parts-and-rules",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-document-beside-the-part-machine-readable-docs-as-part-of",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:one-surface-for-people-and-machines-the-command-line-as-the",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:a-theme-is-data-the-look-as-a-set-of-named-values",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:swizzle-owning-the-source-as-the-way-out",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:conventions-a-tool-can-check-rules-with-tests-and-a-ratchet",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:records-that-govern-standing-by-approval-draft-current-set-aside",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-vibe-tests-a-system-measured-by-what-a-fresh-agent-can",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:build-to-learn-the-artifact-made-by-hand-is-the-lesson",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-built-stack-each-layer-of-the-framework-made-on-the-one",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:core-and-scaffold-the-written-part-and-the-given-part-split-by",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:assessment-by-reconstruction-the-landmarks-of-the-field-rebuilt",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-progress-ledger-and-the-gate-completion-as-a-record-not-a",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-update-preservation-partition-the-students-work-stands",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-autograd-tape-operations-recorded-then-walked-back",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:answers-in-the-open-a-course-that-does-not-rest-on-hiding-its",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:measure-then-change-the-order-of-the-optimization-modules",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-arnold-number-and-the-strong-arnold-conjecture",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:clean-maps-and-the-perturbation-bound-arn-m-at-most-crit-of-the",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-arnold-number-of-a-group-clean-group-actions-as-a-source-of",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:stretching-films-the-move-that-lowers-crit-fix-g",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:flag-varieties-and-crit-m-dim-1",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-floor-that-stands-lower-bounds-from-the-minimal-chern-number",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-straight-segment-problem-gravity-from-a-line-not-a-point",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-logarithmic-wall-the-pull-of-a-segment-deepens-only-like-a",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:every-singularity-is-an-approach",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-angular-momentum-barrier-every-approach-lies-in-a-plane",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:approach-is-collision-the-endings-classified",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-angular-cone-a-test-that-promises-collision-with-a-clock",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:off-policy-evaluation-pricing-a-rule-you-did-not-run",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-held-out-flaw-judged-on-less-chosen-for-all",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-own-observation-effect-a-model-graded-on-its-own-homework",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-onsager-correction-subtracting-a-models-memory-of-its-own",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-corrected-criterion-stopping-the-full-data-walk-by-its-own",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-corrected-doubly-robust-estimators-adm-and-adr",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-oracle-price-of-judging-the-floor-every-estimator-pays",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:behavior-conditioned-symbolic-synthesis-a-program-that",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:errors-live-near-the-rule-wrong-answers-crowd-around-the-right",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-simplicity-signature-the-wrong-rule-is-a-smaller-rule",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:partial-fits-rules-that-explain-some-of-the-evidence",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-kinds-of-deviation-a-small-set-of-ways-to-be-wrong",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:shared-signatures-separate-ground-people-and-machines-failing",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:program-aliasing-many-programs-make-one-behavior",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-sequence-model-and-the-constrained-least-squares-estimator",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-instance-specific-sharp-rate-the-price-at-the-signal-not",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:chatterjees-variational-characterization-and-the-offset",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:self-regularization-lambda-self-the-surrogate-estimator-and",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:error-has-exactly-two-sources",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:local-variation-is-the-price",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:hans-reduction-effective-noise-and-the-transfer-from-the",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:role-weights-the-two-shares-of-one-observation",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-two-influences-what-one-observation-moves-in-each-role",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-variance-identity-the-price-of-a-judging-exactly",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:sampling-variance-and-split-noise-the-two-parts-of-the-price",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-imbalance-penalty-uneven-weights-are-variance",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:fold-counts-the-count-of-folds-is-not-the-price",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:pair-metrics-when-the-unit-of-judging-is-a-pair",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-bell-limit-and-the-audit-of-variance-estimators-what-an",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:when-two-proof-states-count-as-one-sameness-and-the-folding-it",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-and-or-law-of-proof-search-one-success-proves-a-state-all",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:choosing-where-to-search-confidence-bounds-a-prior-from-samples",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:one-model-two-jobs-the-same-network-as-policy-and-as-value",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:informal-comments-the-visible-memory-a-search-leaves-inside-its",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-hidden-chain-of-thought-and-a-thinking-budget-that-is-set",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:a-proof-is-an-acyclic-subgraph-what-the-search-hands-back",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:expert-iteration-the-prover-trains-on-the-proofs-its-own-search",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:autoformalization-at-scale-statements-formalized-judged-and",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:test-time-training-the-prover-trains-again-on-its-own-attempts",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-lemma-pipeline-an-informal-proof-broken-into-lemmas-short",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:lemma-revision-the-chain-is-re-cut-under-the-answer-of-the",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:formalization-as-error-repair-the-formal-draft-catches-what-the",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:invented-auxiliary-objects-the-prover-mints-the-thing-the-proof",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:yuclid-a-geometry-engine-of-deduction-over-a-diagram",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:algebraic-tables-for-geometry-square-lengths-and-equations-that",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:the-stateless-engine-room-lean-checking-as-a-service-that-holds",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:solved-means-kernel-complete-the-standard-a-machine-proof-is",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "concept:scaling-a-prover-three-axes-and-a-claim-that-stands-unmeasured",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-path",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-path",
+   "to": "section:oracle-ledger",
+   "to_coord": "1.1.1/1.1.1/1.1.4"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-path",
+   "to": "section:concept-map",
+   "to_coord": "1.1.1/1.1.1/1.1.5"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-researchers",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-researchers",
+   "to": "section:chapter-2",
+   "to_coord": "1.1.1/1.1.1/2.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-researchers",
+   "to": "section:chapter-3",
+   "to_coord": "1.1.1/1.1.1/3.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:area-researchers",
+   "to": "section:chapter-4",
+   "to_coord": "1.1.1/1.1.1/4.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-2",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.1.2",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.1.3",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.1.4",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.1.5",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.1.6",
+   "to": "bibentry:arxiv-2611-05417"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/2.2.1",
+   "to": "section:chapter-2",
+   "to_coord": "1.1.1/1.1.1/2.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-3",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/3.1.2",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/3.1.3",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/3.1.4",
+   "to": "bibentry:arxiv-2611-00463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/3.2.1",
+   "to": "section:chapter-3",
+   "to_coord": "1.1.1/1.1.1/3.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-4",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/4.1.2",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/4.1.3",
+   "to": "bibentry:arxiv-2604-03136"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/4.2.1",
+   "to": "section:chapter-4",
+   "to_coord": "1.1.1/1.1.1/4.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-5",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/5.1.2",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/5.1.3",
+   "to": "bibentry:arxiv-2410-19225"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/5.2.1",
+   "to": "section:chapter-5",
+   "to_coord": "1.1.1/1.1.1/5.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-6",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/6.1.2",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/6.1.3",
+   "to": "bibentry:arxiv-2611-06949"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/6.2.1",
+   "to": "section:chapter-6",
+   "to_coord": "1.1.1/1.1.1/6.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-7",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/7.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q17",
+   "to": "section:chapter-7",
+   "to_coord": "1.1.1/1.1.1/7.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-8",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/8.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q18",
+   "to": "section:chapter-8",
+   "to_coord": "1.1.1/1.1.1/8.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-9",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/9.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q19",
+   "to": "section:chapter-9",
+   "to_coord": "1.1.1/1.1.1/9.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-10",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.1.2",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.1.3",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.1.4",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.1.5",
+   "to": "bibentry:arxiv-2610-38214"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/10.2.1",
+   "to": "section:chapter-10",
+   "to_coord": "1.1.1/1.1.1/10.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-11",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.1.2",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.1.3",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.1.4",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.1.5",
+   "to": "bibentry:arxiv-2610-42112"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/11.2.1",
+   "to": "section:chapter-11",
+   "to_coord": "1.1.1/1.1.1/11.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-12",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/12.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/12.1.3",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q29",
+   "to": "section:chapter-12",
+   "to_coord": "1.1.1/1.1.1/12.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-13",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/13.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/13.1.3",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q33",
+   "to": "section:chapter-13",
+   "to_coord": "1.1.1/1.1.1/13.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-14",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/14.1.2",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/14.1.3",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q37",
+   "to": "section:chapter-14",
+   "to_coord": "1.1.1/1.1.1/14.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-15",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.1.2",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.1.3",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.1.4",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.1.5",
+   "to": "bibentry:arxiv-2611-09694"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/15.2.1",
+   "to": "section:chapter-15",
+   "to_coord": "1.1.1/1.1.1/15.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-16",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.1.2",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.1.3",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.1.4",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.1.5",
+   "to": "bibentry:arxiv-2611-08625"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/16.2.1",
+   "to": "section:chapter-16",
+   "to_coord": "1.1.1/1.1.1/16.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-17",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.1.2",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.1.3",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.1.4",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.1.5",
+   "to": "bibentry:arxiv-2611-08794"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/17.2.1",
+   "to": "section:chapter-17",
+   "to_coord": "1.1.1/1.1.1/17.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-18",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.1.2",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.1.3",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.1.4",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.1.5",
+   "to": "bibentry:arxiv-2611-07088"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/18.2.1",
+   "to": "section:chapter-18",
+   "to_coord": "1.1.1/1.1.1/18.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-19",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.1.2",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.1.3",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.1.4",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.1.5",
+   "to": "bibentry:arxiv-2611-11959"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/19.2.1",
+   "to": "section:chapter-19",
+   "to_coord": "1.1.1/1.1.1/19.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-20",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.1.2",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.1.3",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.1.4",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.1.5",
+   "to": "bibentry:arxiv-2611-14463"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/20.2.1",
+   "to": "section:chapter-20",
+   "to_coord": "1.1.1/1.1.1/20.1.1"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "section:chapter-21",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/21.1.2",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "question:q61",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/21.1.4",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/21.1.5",
+   "to": "bibentry:arxiv-2510-01346"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/21.1.6",
+   "to": "section:source-index",
+   "to_coord": "1.1.1/1.1.1/1.1.3"
+  },
+  {
+   "type": "warrant",
+   "kind": "citation",
+   "from": "scroll:1.1.1/1.1.1/21.2.1",
+   "to": "section:chapter-21",
+   "to_coord": "1.1.1/1.1.1/21.1.1"
+  }
+ ],
+ "counts": {
+  "nodes": 454,
+  "nodes_by_kind": {
+   "section": 42,
+   "concept": 158,
+   "foundation": 119,
+   "word": 51,
+   "question": 64,
+   "bibentry": 20
+  },
+  "edges": 279,
+  "edges_by_type": {
+   "warrant": 279
+  },
+  "warrant_kinds": {
+   "stipulation": 206,
+   "citation": 270,
+   "measurement": 2
+  }
+ },
+ "sample_queries": {
+  "warrants_of_concept_onsager_correction": [
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-onsager-correction-subtracting-a-models-memory-of-its-own",
+    "to": "bibentry:arxiv-2611-08794"
+   }
+  ],
+  "edges_into_bibentry_arxiv_2510_01346": [
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:when-two-proof-states-count-as-one-sameness-and-the-folding-it",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-and-or-law-of-proof-search-one-success-proves-a-state-all",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:choosing-where-to-search-confidence-bounds-a-prior-from-samples",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:one-model-two-jobs-the-same-network-as-policy-and-as-value",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:informal-comments-the-visible-memory-a-search-leaves-inside-its",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-hidden-chain-of-thought-and-a-thinking-budget-that-is-set",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:a-proof-is-an-acyclic-subgraph-what-the-search-hands-back",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:expert-iteration-the-prover-trains-on-the-proofs-its-own-search",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:autoformalization-at-scale-statements-formalized-judged-and",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:test-time-training-the-prover-trains-again-on-its-own-attempts",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-lemma-pipeline-an-informal-proof-broken-into-lemmas-short",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:lemma-revision-the-chain-is-re-cut-under-the-answer-of-the",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:formalization-as-error-repair-the-formal-draft-catches-what-the",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:invented-auxiliary-objects-the-prover-mints-the-thing-the-proof",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:yuclid-a-geometry-engine-of-deduction-over-a-diagram",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:algebraic-tables-for-geometry-square-lengths-and-equations-that",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-stateless-engine-room-lean-checking-as-a-service-that-holds",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:solved-means-kernel-complete-the-standard-a-machine-proof-is",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:scaling-a-prover-three-axes-and-a-claim-that-stands-unmeasured",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "section:chapter-21",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/21.1.2",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "question:q61",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/21.1.4",
+    "to": "bibentry:arxiv-2510-01346"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/21.1.5",
+    "to": "bibentry:arxiv-2510-01346"
+   }
+  ],
+  "edges_into_bibentry_arxiv_2611_11959": [
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-sequence-model-and-the-constrained-least-squares-estimator",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:the-instance-specific-sharp-rate-the-price-at-the-signal-not",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:chatterjees-variational-characterization-and-the-offset",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:self-regularization-lambda-self-the-surrogate-estimator-and",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:error-has-exactly-two-sources",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:local-variation-is-the-price",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "concept:hans-reduction-effective-noise-and-the-transfer-from-the",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "section:chapter-19",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/19.1.2",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/19.1.3",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/19.1.4",
+    "to": "bibentry:arxiv-2611-11959"
+   },
+   {
+    "type": "warrant",
+    "kind": "citation",
+    "from": "scroll:1.1.1/1.1.1/19.1.5",
+    "to": "bibentry:arxiv-2611-11959"
+   }
+  ]
+ }
+}

@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 24708,
-  "title": "World-model narrative \u2014 v17 (after Paper 012, 2026-11-10)"
+  "chars": 28385,
+  "title": "World-model narrative \u2014 v19 (after Paper 014, 2026-11-11)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 12861,
+  "chars": 13691,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 15676,
+  "chars": 19103,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 29012,
+  "chars": 34075,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 10570,
+  "chars": 15650,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -680,8 +680,148 @@
   "title": "Han's reduction \u2014 effective noise, and the transfer from the sequence model to regression"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.131",
+  "chars": 2207,
+  "title": "Role weights \u2014 the two shares of one observation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.132",
+  "chars": 2311,
+  "title": "The two influences \u2014 what one observation moves, in each role"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.133",
+  "chars": 2783,
+  "title": "The variance identity \u2014 the price of a judging, exactly"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.134",
+  "chars": 2256,
+  "title": "Sampling variance and split noise \u2014 the two parts of the price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.135",
+  "chars": 2496,
+  "title": "The imbalance penalty \u2014 uneven weights are variance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.136",
+  "chars": 2343,
+  "title": "Fold counts \u2014 the count of folds is not the price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.137",
+  "chars": 2372,
+  "title": "Pair metrics \u2014 when the unit of judging is a pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.138",
+  "chars": 3173,
+  "title": "The bell limit and the audit of variance estimators \u2014 what an interval must carry"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.139",
+  "chars": 1128,
+  "title": "Monte Carlo Graph Search \u2014 the search that folds its own tree"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.140",
+  "chars": 1477,
+  "title": "When two proof states count as one \u2014 sameness, and the folding it buys"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.141",
+  "chars": 1213,
+  "title": "The AND/OR law of proof search \u2014 one success proves a state, all successes prove an action"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.142",
+  "chars": 1425,
+  "title": "Choosing where to search \u2014 confidence bounds, a prior from samples, and the bottleneck first"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.143",
+  "chars": 1035,
+  "title": "One model, two jobs \u2014 the same network as policy and as value"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.144",
+  "chars": 1141,
+  "title": "Informal comments \u2014 the visible memory a search leaves inside its proofs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.145",
+  "chars": 1098,
+  "title": "The hidden chain of thought, and a thinking budget that is set as it goes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.146",
+  "chars": 1070,
+  "title": "A proof is an acyclic subgraph \u2014 what the search hands back"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.147",
+  "chars": 1438,
+  "title": "Expert iteration \u2014 the prover trains on the proofs its own search finds"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.148",
+  "chars": 1340,
+  "title": "Autoformalization at scale \u2014 statements formalized, judged, and corrected by machine"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.149",
+  "chars": 1336,
+  "title": "Test-time training \u2014 the prover trains again on its own attempts before it answers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.150",
+  "chars": 1392,
+  "title": "The lemma pipeline \u2014 an informal proof, broken into lemmas short enough to prove"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.151",
+  "chars": 1217,
+  "title": "Lemma revision \u2014 the chain is re-cut under the answer of the kernel"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.152",
+  "chars": 1291,
+  "title": "Formalization as error repair \u2014 the formal draft catches what the prose draft hid"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.153",
+  "chars": 1196,
+  "title": "Invented auxiliary objects \u2014 the prover mints the thing the proof needs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.154",
+  "chars": 1720,
+  "title": "Yuclid \u2014 a geometry engine of deduction over a diagram"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.155",
+  "chars": 1304,
+  "title": "Algebraic tables for geometry \u2014 square lengths, and equations that stand as statements"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.156",
+  "chars": 1360,
+  "title": "The stateless engine room \u2014 Lean checking as a service that holds nothing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.157",
+  "chars": 1437,
+  "title": "Solved means kernel-complete \u2014 the standard a machine proof is judged by"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.158",
+  "chars": 1234,
+  "title": "Scaling a prover \u2014 three axes, and a claim that stands unmeasured"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 2259,
+  "chars": 2747,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -1455,13 +1595,98 @@
   "title": "Defined word: variational \u2014 of a claim, or of a"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.156",
+  "chars": 788,
+  "title": "Foundation: cross-validation \u2014 judging a fit on cases it did not train on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.157",
+  "chars": 945,
+  "title": "Foundation: a split, a fold, and a partition \u2014 the dealing of the turns"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.158",
+  "chars": 913,
+  "title": "Foundation: influence \u2014 how much one case moves a number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.159",
+  "chars": 965,
+  "title": "Foundation: joint effects, split by the sets that carry them"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.160",
+  "chars": 872,
+  "title": "Foundation: pair scores \u2014 judging by the order of two cases"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.161",
+  "chars": 864,
+  "title": "Foundation: the bell limit \u2014 an average ends at the bell law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.162",
+  "chars": 855,
+  "title": "Foundation: a proof state and a tactic \u2014 the working surface of a formal proof"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.163",
+  "chars": 833,
+  "title": "Foundation: Monte Carlo search \u2014 choosing by sampled tries"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.164",
+  "chars": 894,
+  "title": "Foundation: an olympiad \u2014 contest problems as a measuring stick"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.165",
+  "chars": 906,
+  "title": "Foundation: a deductive database \u2014 a store that closes itself under its rules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.166",
+  "chars": 885,
+  "title": "Foundation: sameness \u2014 when two things count as one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.167",
+  "chars": 644,
+  "title": "Defined word: autoformalization (also: autoformalize, autoformalized)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.168",
+  "chars": 472,
+  "title": "Defined word: counterexample (also: counterexamples)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.169",
+  "chars": 397,
+  "title": "Defined word: derangement (also: derangements)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.170",
+  "chars": 348,
+  "title": "Defined word: subgraph (also: subgraphs)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.171",
+  "chars": 544,
+  "title": "Defined word: contamination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.172",
+  "chars": 435,
+  "title": "Defined word: divisor (also: divisors)"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 16794,
+  "chars": 17323,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 21795,
+  "chars": 24102,
   "title": "Registry: True"
  },
  {
@@ -1471,7 +1696,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 23158,
+  "chars": 27840,
   "title": "Registry: Unknown"
  },
  {
@@ -1481,7 +1706,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 14475,
+  "chars": 16459,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1491,12 +1716,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 26301,
+  "chars": 32921,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 5654,
+  "chars": 7046,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
@@ -1506,12 +1731,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 8853,
+  "chars": 11509,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 10892,
+  "chars": 12408,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2143,5 +2368,95 @@
   "coordinate": "1.1.1/1.1.1/19.3.1",
   "chars": 1639,
   "title": "Standoff references \u2014 Paper 012 (Chapter 19)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.1",
+  "chars": 2405,
+  "title": "Paper 013 \u2014 A Theory of Cross-Validation Variance (O'Connell & Speiser)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.2",
+  "chars": 5769,
+  "title": "The paper's formal core, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.3",
+  "chars": 3775,
+  "title": "The paper's worked cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.4",
+  "chars": 2603,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.5",
+  "chars": 4634,
+  "title": "Revisions, tensions and limits \u2014 Paper 013 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.1.6",
+  "chars": 2285,
+  "title": "Author check \u2014 Paper 013 (O'Connell & Speiser)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.2.1",
+  "chars": 2759,
+  "title": "Synthesis \u2014 what Paper 013 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.2.2",
+  "chars": 2567,
+  "title": "Open questions carried forward (after Paper 013)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/20.3.1",
+  "chars": 1249,
+  "title": "Standoff references \u2014 Paper 013 (Chapter 20)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.1",
+  "chars": 3313,
+  "title": "Paper 014 \u2014 Aristotle: IMO-level Automated Theorem Proving (the Harmonic team)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.2",
+  "chars": 6984,
+  "title": "The paper's systems, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.3",
+  "chars": 3488,
+  "title": "The paper's worked cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.4",
+  "chars": 2451,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.5",
+  "chars": 2931,
+  "title": "Revisions, tensions and limits \u2014 Paper 014 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.1.6",
+  "chars": 2701,
+  "title": "Author check \u2014 Paper 014 (the Harmonic team)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.2.1",
+  "chars": 2480,
+  "title": "Synthesis \u2014 what Paper 014 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.2.2",
+  "chars": 2159,
+  "title": "Open questions carried forward (after Paper 014)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/21.3.1",
+  "chars": 1179,
+  "title": "Standoff references \u2014 Paper 014 (Chapter 21)"
  }
 ]

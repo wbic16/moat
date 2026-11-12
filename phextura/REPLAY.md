@@ -136,3 +136,63 @@ tooling (edge-derived registry extractor, write-time reference
 expansion, §4/derived-scroll regeneration as one atomic transaction)
 and one design gap (a receipt-of-check warrant kind). All four are
 named, scoped, and none requires re-converting the corpus.
+
+## Paper 014 — first native absorption under dual maintenance (2026-11-11)
+
+Dual maintenance (Will, 2026-11-11) makes this corpus a standing
+shadow: every canonical ingestion lands here too. This pass ran in
+two steps. (1) Sync: the shadow was re-converted from the post-013
+canonical tracker (452 body scrolls; conversion report
+work/conversion-report-post013.json), replacing the post-012 state
+it had held since the replay above. (2) Absorption: Paper 014
+(arXiv:2510.01346) was applied as a native transaction
+(replay_p014.py), derived by diffing the Body collections of the
+converted post-013 and post-014 corpora, then regenerated as an
+ingestion must — bibliography insert, registry-supplement redraw,
+object-table index regeneration, ledger append, manifest checksum.
+
+Transaction shape: **40 inserts, 14 replaces, 0 removes** (Body).
+Inserts by class: 20 concept, 5 foundation, 6 defined-word, 5
+chapter-record, 1 author-check, 1 synthesis, 1 questions, 1
+standoff — the canonical delta exactly (20 concepts founding
+cluster Q, 11 new §3 scrolls, the nine scrolls of Chapter 21).
+Replaces: narrative, source index, Oracle ledger, concept map,
+detection list, the §3 header note, the four §4 registry lists,
+and four area scrolls (machines, path, researchers, statements).
+37 keys minted; 1 bibliography entry inserted (20 works now).
+
+Result: **519 of 519 comparable scrolls identical** to the direct
+conversion of the post-014 tracker (521 total; the absorption
+record and the ledger excluded, as before). Validation green:
+492/492 content accounted with the character delta exact, 4,549
+L1 references with 0 dangling, 454 object-table entries with no
+duplicates, 180 L2 references with 0 failed, warrant edges 206
+stipulation / 270 citation / 2 measurement with 0 bad targets,
+edition checksum self-consistent. **The NI dividend pays again:**
+the transaction log alone gives the Novelty Index — 20 concept
+inserts over 158 concepts after = 0.1266, the canonical figure,
+with no reading of the chapter.
+
+Friction found this pass. **R11.** The edition checksum can never
+be the success test for a native absorption: the absorbed corpus
+(75680eae…) and the direct conversion (5969aefe…) differ in
+checksum while agreeing on every comparable scroll, because the
+checksum covers the two history scrolls — ledger and conversion
+record — that legitimately differ between the two routes. The
+comparable-scroll comparison is the test; the checksum only
+certifies whichever corpus carries it. **R12.** The transaction
+still had to be *derived* by diffing two full conversions: a
+native ingestion should be authored as a transaction directly.
+Deriving works, but it spends a full conversion per ingestion and
+inherits the bibliography's prose parsing (R8) for its one
+insert. **R13.** The four §4 registry lists and the registry
+supplement reached the absorbed corpus as *replaces carried from
+the post conversion*, not as views regenerated from the warrant
+edges of the absorbed corpus itself — the edge-derived registry
+extractor (verdict, item 1) is still the missing piece, and until
+it exists every native absorption quietly depends on a conversion
+running beside it. **R14 (environment).** The converter, validator
+and replay scripts import `xxhash`, which the system Python on the
+Muse VM does not carry (PEP 668 blocks a system install); this
+pass ran them from a task venv. The tooling needs a declared
+environment before daily use.
