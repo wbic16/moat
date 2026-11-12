@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 28385,
-  "title": "World-model narrative \u2014 v19 (after Paper 014, 2026-11-11)"
+  "chars": 29914,
+  "title": "World-model narrative \u2014 v20 (after Paper 015, 2026-11-11)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 13691,
+  "chars": 14044,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 19103,
+  "chars": 20957,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 34075,
+  "chars": 37095,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 15650,
+  "chars": 18513,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -818,6 +818,66 @@
   "coordinate": "1.1.1/1.1.1/1.2.158",
   "chars": 1234,
   "title": "Scaling a prover \u2014 three axes, and a claim that stands unmeasured"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.159",
+  "chars": 955,
+  "title": "The word thermalization hypothesis \u2014 a book settles like a gas"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.160",
+  "chars": 1100,
+  "title": "Words, particles, households \u2014 one quantity in three tongues"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.161",
+  "chars": 1103,
+  "title": "Two conservations, one equilibrium \u2014 the Rayleigh-Jeans law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.162",
+  "chars": 950,
+  "title": "Rayleigh-Jeans condensation \u2014 the pile at the ground"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.163",
+  "chars": 900,
+  "title": "Constraint-driven condensation \u2014 the genus of the pile"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.164",
+  "chars": 891,
+  "title": "The reduced frequency \u2014 putting the poorest word at zero"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.165",
+  "chars": 1187,
+  "title": "The rare-word condensate \u2014 what the sixteen works show"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.166",
+  "chars": 980,
+  "title": "The density of states is the model's free shape \u2014 RJS and RJE"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.167",
+  "chars": 990,
+  "title": "A fit anchored to inequality \u2014 the Gini match, then no more hands"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.168",
+  "chars": 1072,
+  "title": "Three curves, one distribution \u2014 Lorenz, Pareto, Zipf"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.169",
+  "chars": 959,
+  "title": "The Zipf window \u2014 a power law with edges"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.170",
+  "chars": 1116,
+  "title": "Wealth thermalization \u2014 the sibling the words inherit"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.1",
@@ -1680,8 +1740,68 @@
   "title": "Defined word: divisor (also: divisors)"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.173",
+  "chars": 716,
+  "title": "Foundation: oscillator and mode \u2014 a holder at a level"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.174",
+  "chars": 635,
+  "title": "Foundation: occupation \u2014 how much stands at a level"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.175",
+  "chars": 803,
+  "title": "Foundation: thermal equilibrium \u2014 settled, under fixed totals"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.176",
+  "chars": 835,
+  "title": "Foundation: temperature and chemical potential \u2014 the two prices of an equilibrium"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.177",
+  "chars": 878,
+  "title": "Foundation: the Rayleigh-Jeans law \u2014 the classical equilibrium occupation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.178",
+  "chars": 815,
+  "title": "Foundation: condensation \u2014 a finite share at the ground"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.179",
+  "chars": 677,
+  "title": "Foundation: density of states \u2014 how crowded the ladder is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.180",
+  "chars": 837,
+  "title": "Foundation: the Lorenz curve and the Gini coefficient \u2014 inequality as one picture and one number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.181",
+  "chars": 701,
+  "title": "Foundation: the Pareto distribution \u2014 the count above a size"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.182",
+  "chars": 757,
+  "title": "Foundation: Zipf's law \u2014 frequency falls like one over rank"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.183",
+  "chars": 379,
+  "title": "Defined word: thermalization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.184",
+  "chars": 413,
+  "title": "Defined word: hapax"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 17323,
+  "chars": 17961,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
@@ -1706,7 +1826,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 16459,
+  "chars": 17392,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -1716,27 +1836,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 32921,
+  "chars": 34744,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 7046,
+  "chars": 7778,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 4529,
+  "chars": 4755,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 11509,
+  "chars": 12520,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 12408,
+  "chars": 13118,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2458,5 +2578,50 @@
   "coordinate": "1.1.1/1.1.1/21.3.1",
   "chars": 1179,
   "title": "Standoff references \u2014 Paper 014 (Chapter 21)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.1",
+  "chars": 2733,
+  "title": "Paper 015 \u2014 Thermodynamics of words"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.2",
+  "chars": 4938,
+  "title": "The paper's machinery, as stated by the paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.3",
+  "chars": 2118,
+  "title": "The paper's worked cases, as reported"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.4",
+  "chars": 2323,
+  "title": "Results as stated by the paper \u2014 and the ground they stand on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.5",
+  "chars": 3058,
+  "title": "Revisions, tensions and limits \u2014 Paper 015 against the standing map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.6",
+  "chars": 2748,
+  "title": "Author check \u2014 Paper 015 (Frahm and Shepelyansky) (rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.2.1",
+  "chars": 1972,
+  "title": "Synthesis \u2014 what Paper 015 does to the map [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.2.2",
+  "chars": 1583,
+  "title": "Open questions carried forward (after Paper 015)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.3.1",
+  "chars": 1802,
+  "title": "Standoff references \u2014 Paper 015 (Chapter 22)"
  }
 ]
