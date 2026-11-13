@@ -13217,8 +13217,7 @@ four ways beside the three tests) — by receipt, with no change
 of standing: Unknown by attribution stands under both. No
 restructure pass fell due inside the taking-in. Three entries
 entered among the verified: the source record (28.1.1), the
-delta with its checks (28.1.2), and author check number
-nineteen (28.1.3), each True by receipt. False stands empty
+delta with its checks (28.1.2), and author check number 19 (28.1.3), each True by receipt. False stands empty
 still. The registry was drawn from the built phext as it then
 stood; its sha256 stands in the registry file kept with the
 tracker, and the Lean model was re-checked over the new
@@ -14410,8 +14409,7 @@ to the book: seven concepts, one foundation, two defined
 words, and the five scrolls of a chapter. Two held statements
 were carried in a new form — the riders on 1.2.48 and 1.2.208
 — by receipt, with no change of standing. No restructure pass
-fell due inside the taking-in. This drawing brings author
-check number nineteen (Chapter 28), also True by receipt.
+fell due inside the taking-in. This drawing brings author check number 19 (Chapter 28), also True by receipt.
 False still stands empty after 17 papers and ten studies. The
 count of the drawing events stands at 1.4.6.
 
