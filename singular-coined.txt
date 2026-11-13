@@ -108,3 +108,9 @@ parallelogram
 parallelograms
 aliased
 dormancy
+refinement
+homomorphism
+prekey
+prekeys
+vacuity
+integrator

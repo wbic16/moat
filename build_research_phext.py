@@ -994,7 +994,7 @@ Verification comes down to the floor. Paper 017 asks
 what a proof is worth when its object is the artifact
 that runs: a framework of agents — a specification
 drafted, reviewed, tested, and frozen; a team of
-provers; a gatekeeper grading by comparison against a
+prover agents; a gatekeeper grading by comparison against a
 held-out standard — proves the security of a deployed
 cryptographic library about its compiled machine code,
 the compiler trusted with nothing, the statement
@@ -1010,7 +1010,7 @@ twice-loaded key, and the ledger of trust itself —
 seventeen concepts, a new cluster — and holds the pair
 of them, translation and the artifact, as the two
 poles of machine-checked trust: prove the model and
-trust the carrier, or prove the thing that runs and
+trust the translator, or prove the thing that runs and
 trust the floor it stands on.
 """),
     ("scroll", """# Source index
@@ -1389,6 +1389,7 @@ Paper 017 — "AlphaProof Code: Verifying Signal's
   Taken in 2026-11-13 as Paper 017 of the Thirst
   (charter rule 17): 17 new canonical concepts
   (1.2.206-1.2.222), 2 new foundations (1.3.212-1.3.213),
+  5 defined words coined (1.3.214-1.3.218),
   1 canonical scroll revised (1.2.48, a rider),
   0 stated again.
   Chapter: 1.1.1/1.1.1/27.1.x (synthesis at 27.2.x)
@@ -1757,23 +1758,23 @@ NINTH WEIGHING. The blindness of the skim stayed total for the ninth paper — t
 
 TENTH WEIGHING (2026-11-13, Paper 017, AlphaProof
 Code). The blind skim foretold a rise to 80% (70-90) —
-the band's up-step for an Index under 0.20 with no
+the up-step of the band for an Index under 0.20 with no
 axis, applied as written, on a paper the skim judged
-consolidating with teeth: a named field's machinery
+consolidating with teeth: the machinery of a named field
 assembled at deployment scale, its statement tested
-like code, its residue of trust printed in full. The
+like code, what remains of its trust printed in full. The
 reading bore the grounds out and missed the count:
-the framework's parts stood at finer grain than its
+the framework's parts stood at closer grain than its
 abstract's own numbers promised — 17 concepts against
 11 foretold, Index 0.0788 against 0.0532 — but every
 structural call landed: the one revision, its target
 exact; no axis; the trusted base kept as a ledger this
 house can check line by line. The Index rose and
-stayed far under the band's edge; no axis opened; the
+stayed far under the edge of the band; no axis opened; the
 up-step stands. NEW ESTIMATE: the record stands at
 about 80% (range 70-90) after Paper 017.
 THE STREAK, PRICED: five exact landings in a row is
-now itself a datum about the band, not about the work
+now itself a fact about the band, not about the work
 — a twenty-point band honestly kept will be landed in
 by honest readings, and the ledger does not narrow it
 on the strength of the streak. What would move it
@@ -2698,12 +2699,12 @@ standing at 205. Standoff map for cluster V
   — refused at the root: the rider on 1.2.48 records
   the pair as two poles, and the poles are the claim;
   one scroll would have to hold that trusting the
-  carrier and trusting the floor are the same act, and
+  translator and trusting the floor are the same act, and
   they are not); 1.2.211 into 1.2.157 (the gatekeeper
   against the engine room of proof search — the engine
   searches, the gatekeeper compares against a standard
   it alone holds; different acts, different scrolls);
-  1.2.222 into this house's own standing record (the
+  1.2.222 into the own standing record of this house (the
   enumerated trusted base against 1.4.1-1.4.6 — kin,
   and the kinship is the point of both: one ledger is
   a paper's, priced in lines of Lean; the other is
@@ -2726,10 +2727,10 @@ protocol; the prover team; the gatekeeper; a formal
 semantics of an instruction set; hooks; verification
 at the machine-code level; the binary implements the
 model; the concretization homomorphism; refinement up
-to collisions; reductions as costed programs; PQXDH;
-the Triple Ratchet; a key used twice, judged jointly;
+to collisions; reductions as priced programs; PQXDH;
+the Triple Ratchet; a key used twice, judged together;
 the trusted base, enumerated.
-Cluster verdicts at the founding: cluster Q SUPPORTED
+The cluster calls at the founding: cluster Q SUPPORTED
 and put to work — its engine and its kernel floor
 carry a deployment-grade campaign, and the human's
 seat moves from prover to specifier; the translation
@@ -8421,7 +8422,7 @@ the statements in a proof assistant (Lean); a team of
 prover agents writes the proofs; and a gatekeeper
 (1.2.211) accepts a proof only when the statement it
 proves is the statement that was approved, in every
-definition it rests on. The framework's object is not
+definition it rests on. The object of the framework is not
 source code but the compiled binary itself (1.2.214).
 Its first use, and this paper, is the security of
 libsignal — the library at the heart of the Signal
@@ -8440,7 +8441,7 @@ statements are trusted. A specification — the formal
 statements, in Lean, of what the binary must do and
 what security must mean — is drafted by an agent under
 human guidance, read with skepticism by a pool of
-reviewing agents, amended only under a strict protocol
+reviewing agents, changed only under a strict protocol
 (1.2.209), and approved by the user; only then is it
 frozen, pinned at a named commit, and handed to the
 gatekeeper as the standard every proof is measured
@@ -8464,13 +8465,13 @@ Source: Paper 017, sections 2.2 and 3.1. NEW in Paper 017.
 A specification (1.2.207) is code about code, and this
 framework tests it the way code is tested. Three tests
 stand out. Vacuity: the specification's properties are
-proved jointly satisfiable — some execution meets them
+proved together satisfiable — some execution meets them
 all — and its hypotheses are shown to be met by
 concrete test runs, so no theorem stands empty because
 its premises can never hold. Mutation: small changes
-are planted in the specification's definitions — an
+are planted in the definitions of the specification — an
 operation's arguments swapped, a case dropped — and
-the changed claims are disproved, so a statement too
+the changed claims are proved false, so a statement too
 weak to notice a real change is caught. History: two
 real flaws in the protocol, found by earlier authors
 in the deployed code's past, are rebuilt inside the
@@ -8535,16 +8536,16 @@ Source: Paper 017, sections 2.1 and 2.4. NEW in Paper 017.
 Acceptance in this framework is a comparison, not a
 judgement call. The gatekeeper holds its own copy of
 the approved specification (1.2.207), where the
-provers cannot reach it. When a prover offers a
+prover agents cannot reach it. When a prover offers a
 finished proof, the gatekeeper checks two things:
-that the proof assistant's kernel accepts the proof —
+that the kernel of the proof assistant accepts the proof —
 the same floor clusters F and Q stand on (1.2.41) —
 and that the statement proved is identical to the
 statement approved: the theorem, and every definition
-it depends on, transitively, as the kernel sees them.
-A proof of a neighbouring statement, however fine, is
+it depends on, down the whole chain, as the kernel sees them.
+A proof of a statement near it, however fine, is
 refused. Only the gatekeeper may declare a task done;
-provers report progress, never completion. Tools that
+prover agents report progress, never completion. Tools that
 would let a proof cheat — an admitted gap, a decision
 procedure that steps outside the kernel — are barred.
 The gatekeeper bears on a question this tracker holds
@@ -8558,7 +8559,7 @@ Source: Paper 017, sections 2.5 and 4. NEW in Paper 017.
 
 To prove anything about machine code, the meaning of
 the code must first be written down where proofs can
-reach it. The framework's authors wrote, in Lean, a
+reach it. The authors of the framework wrote, in Lean, a
 semantics of the user-mode AArch64 instruction set as
 Linux programs meet it: 467 instructions and 31 system
 calls, some seven and a half thousand lines, giving
@@ -8619,7 +8620,7 @@ the source language, which no longer stands between
 the theorem and the artifact. It is, the authors
 state, the first machine-checked proof of a deployed
 cryptographic implementation at this level: the
-theorems quantify over executions of the shipped code
+theorems quantify over runs of the shipped code
 itself (1.2.215). The price is paid in the proof's
 grain: reasoning runs at the level of registers,
 flags, and memory, across some five million lines of
@@ -8642,7 +8643,7 @@ of its files, give it any one operation to perform,
 and if it finishes successfully, then the files it
 leaves behind, the answer it prints, and the exit code
 it returns are exactly what the formal model
-prescribes for that operation on that state; if it
+lays down for that operation on that state; if it
 fails, it writes nothing. A second theorem bounds the
 run's memory: at no point does the process hold more
 live memory than the model's own accounting allows,
@@ -8653,7 +8654,7 @@ by instruction up the whole call tree. They are the
 floor both security proofs stand on: the handshake
 and ratchet theorems (1.2.219, 1.2.220) argue about
 the model's behaviour, and this concept is the warrant
-that the model's behaviour is the binary's.
+that the behaviour of the model is that of the binary.
 """),
     ("scroll", """# Concept: The concretization homomorphism — from model terms to bytes, never back
 Source: Paper 017, section 3.2. NEW in Paper 017.
@@ -8681,7 +8682,7 @@ from.
 Source: Paper 017, sections 3.2-3.3. NEW in Paper 017.
 
 The binary security theorem says the running code
-refines the model: every trace of hardware states the
+is a refinement of the model: every trace of hardware states the
 binary can produce is explained by a trace of the
 model — with one honest exception. Where a collision
 occurs — two model terms landing on the same bytes
@@ -8703,7 +8704,7 @@ collision clause's own probability can be brought
 inside the same accounting is a question this paper
 leaves open (Q87).
 """),
-    ("scroll", """# Concept: Reductions as costed programs — a reduction you can run, with its price computed
+    ("scroll", """# Concept: Reductions as priced programs — a reduction you can run, with its price computed
 Source: Paper 017, sections 3.3 and 5. NEW in Paper 017.
 
 The computational security theorem — the one with
@@ -8722,7 +8723,7 @@ bound (the paper's Theorem 2) is arithmetic over
 meters that were actually read. The reductions
 compose through a lemma of the same shape as 1.2.217:
 a reduction correct for the model stays correct for
-the binary, because the binary refines the model. The
+the binary, because the binary is a refinement of the model. The
 concept carries a discipline this tracker keeps for
 its own claims — a claim priced by what it rests on —
 into the one place pen-and-paper cryptography most
@@ -8741,8 +8742,8 @@ ways: by elliptic-curve Diffie-Hellman over the
 bundles, and by encapsulating a fresh secret to the
 other's post-quantum prekey; the two are mixed through
 a key-derivation function into the root secret from
-which the conversation's keys descend. The mixing is
-the point: the conversation's secrecy holds if either
+which the keys of the conversation come down. The mixing is
+the point: the secrecy of the conversation holds if either
 way holds, so a future break of the curves — the
 quantum threat the design answers — does not by itself
 open conversations whose post-quantum leg stood. The
@@ -8760,8 +8761,8 @@ prices that honestly, in joint assumptions (1.2.221).
 Source: Paper 017, section 3.1. NEW in Paper 017.
 
 The Triple Ratchet is the machinery that keys an
-ongoing conversation. From the handshake's root secret
-(1.2.219), two ratchets turn. The root ratchet:
+ongoing conversation. From the root secret of the handshake
+(1.2.219), two ratchet mechanisms turn. The root ratchet:
 whenever a party receives a new ratchet key from the
 other, a fresh Diffie-Hellman computation folds new
 secrecy into the root, and a new chain key steps out —
@@ -8773,21 +8774,21 @@ which then advances and forgets — forward secrecy: a
 leaked state cannot open messages already sent.
 Messages that arrive out of order are served from a
 store of skipped message keys, kept so late arrivals
-can still be read. Beside the classical ratchets turns
+can still be read. Beside the classical pair turns
 the post-quantum one (SPQR): a fresh encapsulation at
 each turn, its secret mixed into every message key,
 so the quantum protection of the handshake is renewed
 message by message instead of being spent at the door.
 The paper proves the composition at the binary level,
-in a game where the attacker's questions are answered
+in a game where the questions of the attacker are answered
 by oracles and the handshake game and the ratchet
 game are joined by a promotion step that carries a
 finished handshake into a running conversation.
 """),
-    ("scroll", """# Concept: A key used twice, judged jointly — when one secret serves two masters
+    ("scroll", """# Concept: A key used twice, judged together — when one secret serves two masters
 Source: Paper 017, sections 3.1 and 5. NEW in Paper 017.
 
-In the handshake's bundles (1.2.219) a single
+In the bundles of the handshake (1.2.219) a single
 Curve25519 key serves two duties: it is a
 Diffie-Hellman key, whose secrecy the key exchange
 leans on, and a signing key, whose unforgeability
@@ -8795,7 +8796,7 @@ vouches for the prekey bundle. Standard practice
 proves each duty under its own assumption, about a key
 used for that duty alone; a key used twice is covered
 by neither proof. The framework states the need
-plainly and assumes jointly what it cannot yet prove
+plainly and assumes together what it cannot yet prove
 apart: a small set of joint assumptions, under which
 the double-duty key is safe in both roles at once —
 assumptions the literature has partial results toward,
@@ -8813,13 +8814,13 @@ Source: Paper 017, sections 5.3 and 7. NEW in Paper 017.
 
 The paper closes its account by listing, exactly,
 what a reader must trust for its theorems to hold:
-the specification's statements and every definition
-they rest on, transitively — some eighteen thousand
+the statements of the specification and every definition
+they rest on, down the whole chain — some eighteen thousand
 lines to read for the headline theorems; the
 instruction-set semantics (1.2.212), some eight
 thousand lines more; the contracts at the hooks
 (1.2.213); the joint assumptions (1.2.221); and the
-tooling that checks — the proof assistant's kernel,
+tooling that checks — the kernel of the proof assistant,
 the compiler that builds the checker, the comparison
 the gatekeeper runs (1.2.211). Against that list stand
 the twenty-six thousand lines of library the theorems
@@ -8833,7 +8834,7 @@ same ledger for its own claims in its standing record
 (1.4.1-1.4.6); the paper's version, drawn for a binary
 and its proofs, is the fullest worked instance the
 tracker holds. What keeps such a ledger honest when
-it outgrows any one reader is asked openly at Q85.
+it grows past any one reader is asked openly at Q85.
 """),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
@@ -11373,12 +11374,61 @@ produces machine code (1.3.212) that does what the
 source says. The compiling is itself a computation,
 and like any computation it can be wrong: a compiler
 may misread its source, or write machine code that
-does other than the source prescribes, and nothing in
+does other than the source lays down, and nothing in
 the act of compiling checks that it did not. To trust
 a compiled program on the ground of its source is
 therefore to trust the compiler as well; a proof about
 the machine code itself (1.2.214) is the way to owe
 the compiler nothing.
+"""),
+    ("scroll", """# Defined word: refinement
+Refinement, in the work of Paper 017, names a
+carrying of claims from a model to the thing the model
+stands for: the binary is a refinement of the model
+when every run of the binary is explained by a run of
+the model, so that what is proved of the model holds
+of the binary. The word is defined here because the
+archive of this phext did not carry it, and the bridge
+of Paper 017 (1.2.217) is stated in it.
+"""),
+    ("scroll", """# Defined word: homomorphism
+A homomorphism is a map between two structures that
+keeps their workings: map first and then work, or work
+first and then map — the two land at the same place.
+The word is Greek — same shape. It is defined here
+because the archive of this phext did not carry it,
+and the bridge from model terms to bytes of Paper 017
+(1.2.216) is one.
+"""),
+    ("scroll", """# Defined word: prekey (also: prekeys)
+A prekey is a key published before it is needed, held
+by a server or by the other party against the day a
+conversation opens, so that the one who opens it can
+compute a shared secret with a party who is not there
+to compute it with them. The word is defined here
+because the archive of this phext did not carry it,
+and the handshake of Paper 017 (1.2.219) is built of
+bundles of them.
+"""),
+    ("scroll", """# Defined word: vacuity
+Vacuity is the emptiness of a claim whose conditions
+can never be met: a statement that holds of everything
+because it is ever asked of nothing. A theorem about a
+specification that no run can satisfy is empty in this
+way, and worth nothing. The word is defined here
+because the archive of this phext did not carry it,
+and the testing of a specification (1.2.208) hunts it
+by name.
+"""),
+    ("scroll", """# Defined word: integrator
+The integrator, in the work of Paper 017, is the one
+member of the prover team (1.2.210) who alone may
+commit the work of the team — the single hand through
+which every landed change passes, so that no two
+changes ever land at once. The word is defined here
+because the archive of this phext did not carry it in
+this burden, and the machine of the team (27.1.2)
+turns on the role.
 """),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
@@ -11743,20 +11793,22 @@ down under the rules of the tracker. The counts of the
 first drawing are kept above as they were made; the counts
 of this drawing stand with them.
 
-The drawing of Paper 017 adds no coined words: the
-paper's field terms are plain foundations — machine
-code (1.3.212) and compiler (1.3.213) — and its names
+The drawing of Paper 017 adds two plain foundations —
+machine code (1.3.212) and compiler (1.3.213) — and
+coins five words, each with its scroll: refinement
+(1.3.214), homomorphism (1.3.215), prekey (1.3.216),
+vacuity (1.3.217), and integrator (1.3.218); its names
 (AlphaProof Code, libsignal, PQXDH, SPQR, AArch64,
 Curve25519 among them) stand as addresses in the
 declared list kept with the tracker. The counts of
-this drawing: the phext stands at 639 scrolls and the
-living registry exact at 639 — True 291 (253 by
+this drawing: the phext stands at 644 scrolls and the
+living registry exact at 644 — True 296 (258 by
 definition, 38 by receipt), Unknown 348 (302 by the
 say-so of a source, 27 reasoned links, 17 open
 questions, 2 weighed estimates), False 0, Fiction 0.
 One held scroll was carried in a new form: 1.2.48, by
 receipt, its standing unchanged. In the living
-registry the twenty-eight scrolls of this drawing
+registry the thirty-three scrolls of this drawing
 stand entered like any other scroll: pages of the
 record itself, set down under the rules of the
 tracker. The counts of the first drawing are kept
@@ -12806,9 +12858,10 @@ registry the same day — the drawing entered into
 the model in full, its entry count first checked
 against the count of the registry itself — and its
 instance theorem holds.
-The drawing of Paper 017 (2026-11-13): 28
+The drawing of Paper 017 (2026-11-13): 33
 scrolls entered — seventeen concepts (1.2.206-1.2.222,
 cluster W founded), two foundations (1.3.212-1.3.213),
+five defined words (1.3.214-1.3.218),
 and the nine scrolls of Chapter 27. One held scroll was
 carried in a new form — 1.2.48, the rider of the second
 pole — by receipt, with no change of standing: Unknown
@@ -13729,7 +13782,7 @@ necessary, no security weakening, small); approve
 weakening security without the user's approval — the
 machine has no such move. Home: 27.1.2; concept
 1.2.209.
-M4 — the gatekeeper's machine. States: a task open; a
+M4 — the machine of the gatekeeper. States: a task open; a
 proof offered; a task done. Moves: offer (a prover);
 compare (statement and every definition it rests on,
 against the held copy); kernel-check; declare done —
@@ -13738,13 +13791,13 @@ combinations: done declared by a prover; done on a
 statement one definition off; done on a proof the
 kernel has not accepted. Home: 27.1.2; concept
 1.2.211.
-M5 — the prover-team machine. States: goals unworked,
+M5 — the prover-team machine. States: goals not yet worked,
 in work, offered, done (by M4). Moves: break down (a
 lead); claim a file (one editor only); test a piece
 locally; falsify first; route a resisting statement
 to the architect; commit (the integrator alone). The
 illegal combinations: two editors on one file; a
-commit by any hand but the integrator's; the
+commit by any hand but that of the integrator; the
 orchestrator editing at all. Home: 27.1.2; concept
 1.2.210.
 M6 — the run machine of the harness. States: the
@@ -13755,13 +13808,13 @@ after-state is exactly the model's prescription); run
 to failure (exit 1: nothing written); the
 environment's interleavings between runs. The illegal
 combination: a successful run whose after-state no
-model run prescribes. Home: 27.1.2; concept 1.2.215.
+model run lays down. Home: 27.1.2; concept 1.2.215.
 [inferred — drawn from the whole-run theorems]
 M7 — the security-game machine. States: a game in
 play, the attacker's knowledge growing by the
 questions it may ask. Moves: create parties, establish
 keys, open sessions; the oracle answers — corrupt,
-reveal, encrypt, decrypt; the joining move, a finished
+reveal, encrypt, open; the joining move, a finished
 handshake game promoted into a ratchet game. The
 illegal combinations, refused by the game's rules:
 revealing the very key under test; corrupting at the
@@ -13962,7 +14015,7 @@ DRAWING OF STUDY S008 (Study S008 taken in, 2026-11-12). The phext stands at 597
 DRAWING OF STUDY S009 (Study S009 taken in, 2026-11-13). The phext stands at 611 scrolls; the living registry stands exact at 611: True 287 (250 by definition, 37 by receipt), Unknown 324 (280 by attribution, 26 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 14 statements to the book: eight concepts, one foundation, and the five scrolls of a chapter. No held statement was carried in a new form. Restructure Pass #10 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number seventeen (Chapter 26), also True by receipt. False still stands empty after 16 papers and nine studies. The count of the drawing events stands at 1.4.6.
 
 
-DRAWING OF PAPER 017 (Paper 017 taken in, 2026-11-13). The phext stands at 639 scrolls; the living registry stands exact at 639: True 291 (253 by definition, 38 by receipt), Unknown 348 (302 by attribution, 27 by synthesis, 17 open, 2 by estimate), False 0, Fiction 0. The drawing added 28 statements to the book: seventeen concepts, two foundations, and the nine scrolls of a chapter. One held statement was carried in a new form — the rider on 1.2.48 — by receipt, with no change of standing: Unknown by attribution stands, now carrying the pair of poles. Restructure Pass #11 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number eighteen (Chapter 27), also True by receipt. False still stands empty after 17 papers and nine studies. The count of the drawing events stands at 1.4.6.
+DRAWING OF PAPER 017 (Paper 017 taken in, 2026-11-13). The phext stands at 644 scrolls; the living registry stands exact at 644: True 296 (258 by definition, 38 by receipt), Unknown 348 (302 by attribution, 27 by synthesis, 17 open, 2 by estimate), False 0, Fiction 0. The drawing added 33 statements to the book: seventeen concepts, two foundations, five defined words, and the nine scrolls of a chapter. One held statement was carried in a new form — the rider on 1.2.48 — by receipt, with no change of standing: Unknown by attribution stands, now carrying the pair of poles. Restructure Pass #11 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number eighteen (Chapter 27), also True by receipt. False still stands empty after 17 papers and nine studies. The count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
@@ -14049,7 +14102,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 74 words stand coined so far, among them gating,
+his. 80 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -14081,8 +14134,17 @@ teleparallelism (1.3.203); vierbein and vierbeins
 (1.3.204); contortion (1.3.205); disformation (1.3.206);
 coincident (1.3.207); and hypermomentum (1.3.208).
 
+Paper 017 coined five: refinement, the carrying of
+claims from a model to the thing it stands for
+(1.3.214); homomorphism, the map that keeps the
+workings (1.3.215); prekey, the key published before
+it is needed (1.3.216); vacuity, the emptiness of a
+claim whose conditions can never be met (1.3.217);
+and integrator, the one hand that commits for the
+prover team (1.3.218).
+
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 27.3.1 — 27 of them). The raw
+3.3.1, and so on to 27.3.1 — 26 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -14412,8 +14474,8 @@ a formal semantics of an instruction set; hooks;
 verification at the machine-code level; the binary
 implements the model; the concretization
 homomorphism; refinement up to collisions; reductions
-as costed programs; PQXDH; the Triple Ratchet; a key
-used twice, judged jointly; the trusted base,
+as priced programs; PQXDH; the Triple Ratchet; a key
+used twice, judged together; the trusted base,
 enumerated. Two foundations laid down: machine code
 (1.3.212) and compiler (1.3.213). One revision: the
 rider on 1.2.48. Questions Q85-Q88 opened. Restructure
@@ -23158,19 +23220,19 @@ proof over some twenty-six thousand lines of trusted
 specification and semantics.
 
 THE THIRST. The blind skim read the title and the
-abstract on the document's first page only, and sealed
+abstract on the first page of the document only, and sealed
 its counts before the full text was opened (the log
 of the quest, committed before the download). The
 skim foretold 11 new concepts, 1 revision, no axis,
 17 links (11 inside / 6 across), 3 questions, and the
 Oracle after at 80% (70-90), up. The reading found 17
 new concepts, the 1 revision foretold — the rider on
-1.2.48 — no axis, the links tallied in the synthesis
+1.2.48 — no axis, the links counted in the synthesis
 (27.2.1), 4 questions, and the Oracle after stands at
 80% (70-90), up — the band applied as written, and the
 sealed point and range exact for the fifth paper
 running, on a paper whose count the skim missed by
-six: the framework's parts stood at finer grain than
+six: the framework's parts stood at closer grain than
 its abstract's numbers promised. The score stands at
 27.1.5.
 
@@ -23184,9 +23246,9 @@ instruction set; hooks, the contracts at the binary's
 boundary; verification at the machine-code level, and
 the whole-run guarantee beneath it; the one-way bridge
 from model terms to bytes, and refinement up to
-collisions; reductions as costed programs; the two
+collisions; reductions as priced programs; the two
 protocols under proof, PQXDH and the Triple Ratchet;
-a key used twice, judged jointly; and the trusted
+a key used twice, judged together; and the trusted
 base, enumerated and priced. It revises exactly one
 held claim: 1.2.48, verification by translation, gains
 a rider — the pole it names, proving the model and
@@ -23197,7 +23259,7 @@ fell due inside this taking-in — the count crossed
 1.1.5.
 
 STATE MACHINES (rule 13). The chapter carries seven:
-M1 the session machine of the library's store, stated;
+M1 the session machine of the store of the library, stated;
 M2 the ratchet machine, stated; M3 the amendment
 machine, stated; M4 the gatekeeper's acceptance
 machine, stated; M5 the prover-team machine, stated;
@@ -23217,7 +23279,7 @@ is frozen at a commit and copied to the gatekeeper
 (1.2.211). The prover team (1.2.210) then works the
 goals: orchestrator, leads, workers, an architect for
 statements that resist, an integrator who alone
-commits. Acceptance is the gatekeeper's alone:
+commits. Acceptance belongs to the gatekeeper alone:
 statement and all its definitions identical to the
 approved copy, kernel-checked, standard axioms only.
 Changes to the frozen text travel the amendment
@@ -23225,7 +23287,7 @@ protocol (1.2.209). The theorems land in layers: the
 whole-run functional guarantees (1.2.215) at the
 bottom; above them the model's symbolic security; the
 refinement (1.2.217) carrying it to the binary; the
-costed reductions (1.2.218) pricing the computational
+priced reductions (1.2.218) pricing the computational
 statement on top.
 
 THE SEMANTICS. The AArch64 user-mode semantics
@@ -23255,7 +23317,7 @@ name — excluded by 1.2.215. Home: 27.1.2; concept
 M2 — the ratchet machine. States: root key, sending
 and receiving chain keys, the message counter of each
 chain, the store of skipped message keys, and beside
-them the post-quantum ratchet's state. Moves: send
+them the state of the post-quantum ratchet. Moves: send
 (step the chain, take the message key, forget the old
 chain key); receive out of order (draw on the skipped
 store); receive a new ratchet key (turn the root,
@@ -23273,7 +23335,7 @@ user, required when a trusted assumption moves); land
 that weakens security without the user's approval —
 the machine has no such move. Home: 27.1.2; concept
 1.2.209.
-M4 — the gatekeeper's machine. States: a task open; a
+M4 — the machine of the gatekeeper. States: a task open; a
 proof offered; a task done. Moves: offer (a prover);
 compare (statement and every definition it rests on,
 against the held copy); kernel-check; declare done —
@@ -23282,28 +23344,28 @@ done declared by a prover; done on a statement one
 definition off from the approved one; done on a proof
 the kernel has not accepted. Home: 27.1.2; concept
 1.2.211.
-M5 — the prover-team machine. States: goals unworked,
+M5 — the prover-team machine. States: goals not yet worked,
 in work, offered, done (M4). Moves: break down (a
 lead); claim a file (one editor only); test a piece
 locally; falsify first (seek a counterexample before a
 proof); route a resisting statement to the architect;
 commit (the integrator alone). The illegal
 combinations: two editors on one file; a commit by
-any hand but the integrator's; the orchestrator
+any hand but that of the integrator; the orchestrator
 editing at all. Home: 27.1.2; concept 1.2.210.
 M6 — the run machine of the harness [synthesis].
-States: the party's directory before a run; a run in
+States: the directory of the party before a run; a run in
 flight under an attacker-held environment; the
 directory after. Moves: run one operation to success
 (exit 0: the after-state is exactly the model's
 prescription, 1.2.215); run to failure (exit 1:
 nothing written); the environment's interleavings
 between runs. The illegal combination: a successful
-run whose after-state no model run prescribes. Home:
+run whose after-state no model run lays down. Home:
 27.1.2; concept 1.2.215.
 M7 — the security-game machine [synthesis]. States: a
 game in play — parties created, keys established,
-sessions opened — with the attacker's knowledge growing
+sessions opened — with the knowledge of the attacker growing
 by the questions it is allowed: corrupt a party,
 reveal a session key, ask for a message encrypted or
 decrypted. Moves: the oracle answers; the joining
@@ -23333,10 +23395,10 @@ not only the model — enjoys the ten stated security
 properties, in the form: the properties hold of every
 explained trace prefix, or a collision has occurred
 (1.2.217). Theorem 2 (computational): a concrete
-bound — the attacker's advantage against the binary
+bound — the advantage of the attacker against the binary
 protocol is at most the sum of its advantages against
 the named hard problems, each carried to the binary by
-a reduction written as a costed program (1.2.218),
+a reduction written as a priced program (1.2.218),
 plus the collision term the statement refuses to hide.
 Beneath both: the whole-run guarantees and the memory
 bound of 1.2.215.
@@ -23348,10 +23410,10 @@ them at the binary level. Prover teams ran at forty
 to eighty agents. Thirty-nine hooks (1.2.213) mark
 where the proof trusts rather than proves. The
 specification survived its tests (1.2.208): its
-properties jointly satisfiable, its hypotheses met by
-real runs, its planted mutations disproved.
+properties together satisfiable, its hypotheses met by
+real runs, its planted mutations proved false.
 
-THE TWO DISPROOFS. The specification's teeth were
+THE TWO CASES PROVED FALSE. The specification's teeth were
 shown on history: the two flaws earlier authors found
 in the deployed protocol — a weak state the ratchet
 could be left in, and a small-subgroup opening — were
@@ -23372,7 +23434,7 @@ secure in both the symbolic sense (ten properties) and
 the computational sense (a concrete bound), about the
 compiled, unmodified code (1.2.214). Ground: Lean
 proofs, kernel-checked, accepted under the gatekeeper's
-comparison (1.2.211); the trusted residue is enumerated
+comparison (1.2.211); what remains trusted is enumerated
 at 1.2.222. The ground is as firm as this tracker's
 formal claims get — firmer than most, in that the
 statement itself was tested before it was trusted
@@ -23390,10 +23452,10 @@ THE PRICE, STATED BY THE AUTHORS. The computational
 bound is honest but loose: meaningful at the scale of
 a conversation, it goes vacuous — larger than any
 advantage could be — when the numbers of parties and
-sessions grow to the deployment's true scale. The
+sessions grow to the true scale of the deployment. The
 collision clause of the symbolic theorem (1.2.217)
 carries a probability no part of the Lean development
-computes. And one piece of the design's promise is
+computes. And one piece of the promise of the design is
 expressly not proved: should the classical leg fall,
 the post-quantum healing of an ongoing conversation is
 not among the theorems, because in the ratchet model
@@ -23418,7 +23480,7 @@ the first time the priced target was the one struck.
 THE SCORE OF THE SKIM. Foretold 11 new concepts; 17
 fell. The miss is the P014 shape at smaller scale: not
 a silent abstract — this abstract counts freely — but
-a grain finer than any counting shows. The seal's list
+a grain closer than any counting shows. The seal's list
 named the framework's frame and both protocols; the
 reading split the machinery at its joints: testing a
 specification (1.2.208) and the amendment protocol
@@ -23427,7 +23489,7 @@ itself; the gatekeeper (1.2.211) separate from the
 team it grades; the whole-run guarantee (1.2.215)
 separate from the level it stands at; the bridge
 (1.2.216) and its collision clause (1.2.217) separate
-from each other; the costed form of the reductions
+from each other; the priced form of the reductions
 (1.2.218) separate from the theorems they price; and
 the double-duty key (1.2.221) separate from the
 handshake that loads it. Two candidates folded as
@@ -23461,13 +23523,13 @@ the kind this tracker rewards; it is also a real limit
 on what Theorem 2 buys at deployment scale (Q87).
 
 LIMITS OF THIS TAKING-IN. The appendices were read at
-their headings: the key schedule's tables, the symbolic
+their headings: the tables of the key schedule, the symbolic
 development's fine structure, and the computational
 development's full reduction list stand behind the
 body's account of them. The 6.5-million-line proof
 corpus itself was not opened; the campaign's numbers
 stand as the paper states them, checked for internal
-agreement across its sections, not recomputed.
+agreement across its sections, not computed again from the numbers.
 """),
     ("scroll", """# Author check — Paper 017 (per charter rule 15)
 
@@ -23495,7 +23557,7 @@ was searched for all nine authors. None appears. The
 single string hit for 'chaudhuri' is another man of
 that name — a different researcher, followed for other
 reasons in another decade. The authors' public record
-around the paper is the laboratory's own announcement
+around the paper is the own announcement of the laboratory
 and trade-press coverage of it; nothing in it touches
 Will's work.
 
@@ -23507,11 +23569,11 @@ record they cite.
 """),
     ("section", """# Synthesis — the verified artifact, and the two poles of machine-checked trust
 
-[synthesis] Paper 017 founds cluster W, and its first
+[synthesis] Paper 017 is the founding of cluster W, and its first
 bridge is a pairing. This house holds two ways of
 believing a program. The older, from Study S002, is
 verification by translation (1.2.48): prove a model of
-the program, and trust the carrier that brought the
+the program, and trust the translator that brought the
 program to the model. The new one proves the artifact
 itself — the compiled machine code — and trusts
 instead a written semantics of the processor (1.2.212)
@@ -23531,11 +23593,11 @@ put to work. Cluster Q holds that machines can find
 proofs no human would hold; Paper 017 is that claim
 carrying a deployment — and it changes the human's
 seat. In cluster Q the human states the theorem and
-marvels; here the human's whole job is the statement:
+marvels; here the whole job of the human is the statement:
 drafting it under review, testing it, freezing it,
 amending it only through a gate (1.2.209), and reading
 the ledger of what remains trusted (1.2.222). The
-prover team's shape (1.2.210) is cluster B's harness
+prover team's shape (1.2.210) is the harness of cluster B
 (1.2.15) grown to a crew — and Study S008's lesson
 stands behind it as a warning the design answers: the
 harnesses S008 measured kept memory that was never
@@ -23549,7 +23611,7 @@ sharpest statement the tracker holds of what carried
 state is for.
 
 [synthesis] The gatekeeper (1.2.211) also presses on
-cluster V's open question, Q84 — whether the keeping
+the open question of cluster V, Q84 — whether the keeping
 of a standard can be benched, so that bending is
 prevented rather than detected. The crafting game's
 bench (1.2.204) prevents illegal moves inside a proof;
@@ -23557,7 +23619,7 @@ the gatekeeper prevents illegal acceptance of one.
 Neither closes Q84: the game's bench works because its
 rules are small and total, and the gatekeeper's because
 its standard can be held entire and compared exactly.
-A standing in this tracker's own record is neither
+A standing in the own record of this tracker is neither
 small nor exactly comparable — but the question now has
 two worked neighbours instead of none, and they mark
 the shape an answer would need: a standard that can be
@@ -23583,7 +23645,7 @@ twenty-six thousand for the headline theorems, before
 the tooling. No single reader holds all of it in view
 at once, and the base grows with every campaign. What
 keeps an enumerated trusted base honest once it
-outgrows one team's reading — sampled audits, a
+grows past one team's reading — sampled audits, a
 machine-checked inventory of what each statement
 depends on (the gatekeeper already computes the
 closure it compares), or a second framework reading
@@ -23610,7 +23672,7 @@ statement with one price? (From 1.2.217.)
 Q88 — WHAT CARRIES TO THE NEXT BINARY. Of the five and
 a third million lines of binary-level proof, how much
 is reusable machinery — the semantics' reasoning
-tools, the refinement's lemmas, the team's habits —
+tools, the lemmas of the refinement, the team's habits —
 and how much is labour spent once, on this library
 alone? The answer prices the method itself: whether
 machine-code verification is a campaign, run once at
@@ -23643,7 +23705,7 @@ authors' hands; SSProve, a library for game-based
 proofs; the translation frameworks — Aeneas, hax,
 Verus — named as the other road; and the earlier
 fault-finding work on this very protocol whose two
-historical flaws the framework rebuilt and disproved.
+historical flaws the framework rebuilt and proved false.
 The chapter's claims rest on the paper's account of
 these, not on a fresh reading of them.
 """),
