@@ -1,0 +1,74 @@
+{
+ "pre_body": 644,
+ "post_body": 659,
+ "inserts": 15,
+ "replaces": 13,
+ "removes": 0,
+ "tx_by_class": {
+  "concept": {
+   "insert": 7,
+   "replace": 2,
+   "remove": 0
+  },
+  "foundation": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "defined-word": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "chapter-record": {
+   "insert": 3,
+   "replace": 0,
+   "remove": 0
+  },
+  "synthesis": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "standoff": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "narrative": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "source-index": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "registry": {
+   "insert": 0,
+   "replace": 3,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 5,
+   "remove": 0
+  }
+ },
+ "compared_same": 693,
+ "compared_diff": [],
+ "replay_scrolls": 695,
+ "post_scrolls": 695,
+ "replay_checksum": "6af80a36619b0b796ff935df4fc6142d",
+ "post_checksum": "31bdbe483d78802734716f5e9b581943",
+ "new_keys_minted": 12,
+ "bib_inserts": 1,
+ "ni_from_log": null,
+ "ni_note": "study \u2014 no NI (charter rule 12)"
+}

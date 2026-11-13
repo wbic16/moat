@@ -8979,8 +8979,8 @@ four ways stands drawn at 1.5.2.
 
 What stands under every pole of machine-checked trust (1.2.48)
 is an object of this kind: a definition, validated, never
-verified. The rider of this study on 1.2.208 sets the four
-ways beside the three tests of the framework of Chapter 27.
+verified. The rider of this study on 1.2.208 sets the four ways beside the three tests of the framework of Chapter 27. What carries intent when the statement grows past
+one reader stands open at Q92.
 """),
     ("scroll", """# Concept: Structure lost by lowering — what the lower level cannot say
 Source: Study S010 (Chapter 28), the advantages of abstractions. NEW in Study S010.
@@ -24201,8 +24201,24 @@ four questions left open. The checks for the house stand at
 STATE MACHINE PASS (charter rule 13). Three machines are drawn
 at 1.5.2 from this chapter: the validation round of a
 specification, stated in the four ways of the essay itself; the link
-of refinement between two semantics, stated; and the machine
-of elaboration that carries C into Core, inferred from the account the essay gives of it.
+of refinement between two semantics, stated; and the machine of elaboration that carries C into Core, inferred from the account the essay gives of it.
+
+QUESTIONS OPENED. Q89, the token bet, priced (at
+1.2.223). Q90, the envelope and the binary: who checks
+that the compiler stayed inside the meaning (at
+1.2.227). Q91, who agrees the meaning, and whether a
+model built by agents can earn agreement (at 1.2.224).
+Q92, intent read aloud: as a specification grows past
+one reader, what carries its intent — the worked
+examples, the drafts refused, the prose around the
+statements (at 1.2.225). Q93, the reach of the
+boundaries: the milestone stands between boundaries
+defined and filled with simple workings — the calls
+the handshake makes to the kernel — and the essay's
+own list of what stands harder stands in its notes:
+time, the network, running many threads at once, the
+handing out of memory. Where the method stops stands
+open (at 28.1.2).
 """),
     ("scroll", """# Study S010 — author check
 
