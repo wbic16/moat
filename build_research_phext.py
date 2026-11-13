@@ -24291,7 +24291,7 @@ one among them: a claim whose intent rides inside a definition
 is a claim whose validation has not been spent. Filed as a
 finding, at the strength of the two texts. Nothing is changed by it.
 """),
-    ("section", """# Study S010 — foundations and defined words the chapter rests on
+    ("section", """# Standoff references — Study S010 (Chapter 28)
 
 In reading order:
 
