@@ -12371,6 +12371,45 @@ record itself, set down under the rules of the
 tracker. The counts of the first drawing are kept
 above as they were made; the counts of this drawing
 stand with them.
+
+The drawing of Study S010 adds one plain foundation —
+undefined behaviour (1.3.219) — and coins two words, each
+with its scroll: elaboration (1.3.220) and
+autoverification (1.3.221); its author stands as a company
+in the declared list kept with the tracker. The counts of
+this drawing: the phext stands at 659 scrolls and the
+living registry exact at 659 — True 303 (262 by
+definition, 41 by receipt), Unknown 356 (309 by the
+say-so of a source, 28 reasoned links, 17 open questions,
+2 weighed estimates), False 0, Fiction 0. Two held scrolls
+were carried in a new form: 1.2.48 and 1.2.208, by
+receipt, their standings unchanged. In the living
+registry the fifteen scrolls of this drawing stand
+entered like any other scroll: pages of the record
+itself, set down under the rules of the tracker. The
+counts of the first drawing are kept above as they were
+made; the counts of this drawing stand with them.
+
+The drawing of Paper 018 adds five plain foundations —
+spread that changes from place to place (1.3.222), a
+heavy tail (1.3.223), the sign of a number (1.3.224), one
+peak (1.3.225), and cutting power (1.3.226) — and coins
+three words, each with its scroll: heteroscedastic
+(1.3.227), unimodal (1.3.228), and extremal (1.3.229); its
+name (Baraud; Maillard stands behind the taken-in
+machinery as a cited co-author, not an entry) stands as
+an address in the declared list kept with the tracker.
+The counts of this drawing: the phext stands at 683
+scrolls and the living registry exact at 683 — True 313
+(271 by definition, 42 by receipt), Unknown 370 (321 by
+the say-so of a source, 29 reasoned links, 18 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. In the living
+registry the twenty-four scrolls of this drawing stand
+entered like any other scroll: pages of the record
+itself, set down under the rules of the tracker. The
+counts of the first drawing are kept above as they were
+made; the counts of this drawing stand with them.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
@@ -12378,7 +12417,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
 - 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-017 and Studies S001-S010, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 229 canonical concepts grouped in clusters A-X, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 236 canonical concepts grouped in clusters A-X, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -12600,12 +12639,20 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.219 — Foundation: undefined behaviour — the acts a language's meaning does not price [stipulation]
 - 1.1.1/1.1.1/1.3.220 — Defined word: elaboration [stipulation]
 - 1.1.1/1.1.1/1.3.221 — Defined word: autoverification (also: autoverify) [stipulation]
+- 1.1.1/1.1.1/1.3.222 — Foundation: spread that changes from place to place [stipulation]
+- 1.1.1/1.1.1/1.3.223 — Foundation: a heavy tail [stipulation]
+- 1.1.1/1.1.1/1.3.224 — Foundation: the sign of a number [stipulation]
+- 1.1.1/1.1.1/1.3.225 — Foundation: one peak — the unimodal shape [stipulation]
+- 1.1.1/1.1.1/1.3.226 — Foundation: cutting power — how rich the sets a class cuts are [stipulation]
+- 1.1.1/1.1.1/1.3.227 — Defined word: heteroscedastic — of noise in a [stipulation]
+- 1.1.1/1.1.1/1.3.228 — Defined word: unimodal — of a function on an [stipulation]
+- 1.1.1/1.1.1/1.3.229 — Defined word: extremal — of a candidate in a [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 81 drawn out under rule 13 (63 stated, 18 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S010 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 146 foundations, the Defined Words register (82 coined words), and the 27 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 85 drawn out under rule 13 (66 stated, 19 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 018 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 151 foundations, the Defined Words register (85 coined words), and the 28 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 111 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 112 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -12673,6 +12720,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/28.1.2 — Study S010 — the delta: what this essay adds to the model [verified]
 - 1.1.1/1.1.1/28.1.3 — Study S010 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/28.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/29.1.6 — Paper 018 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/29.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -12917,6 +12966,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.227 — Concept: The envelope of allowed builds — a meaning wider than any one binary [attributed]
 - 1.1.1/1.1.1/1.2.228 — Concept: Refinement between two semantics — two meanings, one authority [attributed]
 - 1.1.1/1.1.1/1.2.229 — Concept: The loaded definition — intent rides in a hypothesis [attributed]
+- 1.1.1/1.1.1/1.2.230 — The test that prices a candidate — the l_1-estimator [attributed]
+- 1.1.1/1.1.1/1.2.231 — Extremal elements and their degree [attributed]
+- 1.1.1/1.1.1/1.2.232 — The average-moment price [attributed]
+- 1.1.1/1.1.1/1.2.233 — The coincidence — on the monotone class the two estimators are one [attributed]
+- 1.1.1/1.1.1/1.2.234 — The sign step — the condition that makes the projection the answer [attributed]
+- 1.1.1/1.1.1/1.2.235 — The loud point — the one-peak break [attributed]
+- 1.1.1/1.1.1/1.2.236 — Weighted hearing — on a line, the placement of the noise picks the winner [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -13041,6 +13097,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/27.2.1 — Synthesis — the verified artifact, and the two poles of machine-checked trust [synthesis] [synthesis]
 - 1.1.1/1.1.1/27.2.2 — Open questions carried forward at this point of the tracker (the Q-register) [open]
 - 1.1.1/1.1.1/28.2.1 — Study S010 — synthesis: the two poles of machine-checked trust [synthesis] [synthesis]
+- 1.1.1/1.1.1/29.1.1 — Paper 018 delta: Isotonic least squares is robust to heteroscedasticity, unimodal least squares is not -- seven concepts (1.2.230-1.2.236), no revision, cluster O extended at its own object, taken in as the eleventh paper of the Thirst (rule 17), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/29.1.2 — Paper 018 — the formal core: the test, the price, the coincidence, and the two ways they part [attributed]
+- 1.1.1/1.1.1/29.1.3 — Paper 018 — the worked cases: the loud point, computed; the line, computed [attributed]
+- 1.1.1/1.1.1/29.1.4 — Paper 018 — the results map: what stands proved, and on what it rests [attributed]
+- 1.1.1/1.1.1/29.1.5 — Paper 018 — the delta: what this adds, and what was checked [attributed]
+- 1.1.1/1.1.1/29.2.1 — Paper 018 — synthesis: two courts, one prisoner released, one condemned [synthesis] [synthesis]
+- 1.1.1/1.1.1/29.2.2 — Paper 018 — Open questions Q94-Q96, and two questions informed [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -13498,6 +13561,21 @@ tracker, and the Lean model was re-checked over the new
 registry the same day — the drawing entered into the model in
 full, its entry count first checked against the count of the
 registry itself — and its instance theorem holds.
+
+The drawing of Paper 018 (2026-11-13): 24 scrolls entered —
+seven concepts (1.2.230-1.2.236, cluster O extended a third
+time), five foundations (1.3.222-1.3.226), three defined
+words (1.3.227-1.3.229), and the nine scrolls of Chapter 29.
+No held scroll was carried in a new form. No restructure
+pass fell due inside the taking-in. One entry entered among
+the verified: author check number twenty (29.1.6), True by
+receipt. False stands empty still. The registry was drawn
+from the built phext as it then stood; its sha256 stands in
+the registry file kept with the tracker, and the Lean model
+was re-checked over the new registry the same day — the
+drawing entered into the model in full, its entry count
+first checked against the count of the registry itself —
+and its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -14726,6 +14804,19 @@ were carried in a new form — the riders on 1.2.48 and 1.2.208
 — by receipt, with no change of standing. No restructure pass
 fell due inside the taking-in. This drawing brings author check number 19 (Chapter 28), also True by receipt.
 False still stands empty after 17 papers and ten studies. The
+count of the drawing events stands at 1.4.6.
+
+DRAWING OF PAPER 018 (Paper 018 taken in, 2026-11-13). The
+phext stands at 683 scrolls; the living registry stands exact
+at 683: True 313 (271 by stipulation, 42 by evidence), Unknown
+370 (321 by attribution, 29 by synthesis, 18 open, 2 by
+estimate), False 0, Fiction 0. The drawing added 24 statements
+to the book: seven concepts, five foundations, three defined
+words, and the nine scrolls of a chapter. No held statement
+was carried in a new form. No restructure pass fell due
+inside the taking-in. This drawing brings author check
+number 20 (Chapter 29), also True by receipt.
+False still stands empty after 18 papers and ten studies. The
 count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at

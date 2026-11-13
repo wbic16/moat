@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "6ef2cba89ce1302baaf199c5bfce2a799b7d0ec39f9abc628af7e26e45c52c16",
+ "phext_sha256": "5d455acf632c783a3fbeae88f45bd91f055d201d786f43cde2c47499ac8f5c9a",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -5454,10 +5454,10 @@
   {
    "id": 682,
    "coordinate": "1.1.1/1.1.1/29.2.2",
-   "claim": "Paper 018 — open questions Q94-Q96, and two questions informed",
+   "claim": "Paper 018 — Open questions Q94-Q96, and two questions informed",
    "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "basis": "open",
+   "evidence": "the scroll itself (the tracker's Q-register)"
   },
   {
    "id": 683,
