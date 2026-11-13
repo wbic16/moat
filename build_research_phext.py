@@ -23515,7 +23515,7 @@ not a claim about private knowledge. The constructions
 of Paper 017 grew, on the evidence, from the public
 record they cite.
 """),
-    ("section", """# Synthesis — the verified artifact, and the two poles of machine-checked trust
+    ("section", """# Synthesis — the verified artifact, and the two poles of machine-checked trust [synthesis]
 
 [synthesis] Paper 017 is the founding of cluster W, and its first
 bridge is a pairing. This house holds two ways of
