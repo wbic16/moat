@@ -1009,6 +1009,27 @@ of them, translation and the artifact, as the two
 poles of machine-checked trust: prove the model and
 trust the translator, or prove the thing that runs and
 trust the floor it stands on.
+
+Then, within the day, the counter-argument arrives: a position
+essay from a house of autoformalization, arguing that the
+floor of Chapter 27 is the wrong floor. To verify at the level
+of the binary, it says, is to throw away the structure of the
+source and make the agents pay for it again in tokens; the
+semantics of a language are definitions, validated and never
+verified; and the road of the field runs through specification
+engineering and shared, agreed models of what languages mean.
+Its own campaign — the handshake of WireGuard, read at the
+level of its C source under the Cerberus semantics — has
+already found an act of undefined behaviour in the code and
+almost forty gaps in the semantics it stands on. The model
+takes in the discipline of the statement, the agreed meaning,
+validation in place of verification, the structure that
+lowering loses, the envelope of allowed builds, the link of
+refinement between two semantics, and the loaded definition
+where intent rides — seven concepts, a new cluster — and it
+holds the dispute itself whole: two poles of machine-checked
+trust, each able to state the other's loss in the other's own
+words, and a bet in tokens standing open between them.
 """),
     ("scroll", """# Source index
 
@@ -1390,6 +1411,30 @@ Paper 017 — "AlphaProof Code: Verifying Signal's
   1 canonical scroll revised (1.2.48, a rider),
   0 stated again.
   Chapter: 1.1.1/1.1.1/27.1.x (synthesis at 27.2.x)
+
+Study S010 — "Abstraction considered helpful", a position
+  essay of Math, Inc., standing at math.inc/position, taken
+  down 2026-11-13. The essay stands under the name of the
+  house: no one author is named on the page, and no date
+  stands printed on it; it announces the release of the two
+  milestones of its project, released 2026-11-12. Read entire,
+  its notes with it: the temptation of proving at the level of
+  the binary; a demonstration of Basis read closely; four ways
+  to validate a specification; the advantages of abstractions;
+  the bet on specification engineering and shared semantic
+  models; the project to autoverify the handshake of WireGuard
+  in Linux, with Galois and with Oath, with support from RAND,
+  and Gauss, the agent of the house for autoformalization
+  (1.3.167); and the two milestones — an executable model of
+  the handshake, made from its C source, and a formalization
+  of the operational semantics of Core, substitution-based,
+  linked by refinement to the interpreter that runs it. Taken
+  in 2026-11-13 as a SOURCE STUDY (charter rule 12): 7 new
+  canonical concepts (1.2.223-1.2.229), 1 new foundation
+  (1.3.219), 2 defined words coined (1.3.220-1.3.221), 2
+  canonical scrolls revised (1.2.48 and 1.2.208, by riders), 0
+  stated again.
+  Chapter: 1.1.1/1.1.1/28.1.x (synthesis at 28.2.x)
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -1785,7 +1830,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (222 canonical concepts after Paper 017)
+CLUSTERS (229 canonical concepts after Study S010)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -2745,6 +2790,30 @@ above; the next falls at Paper 020 or 240 concepts,
 the count standing at 222. Standoff map for cluster W
 (1.2.206-1.2.222): foundations 1.3.212, 1.3.213,
 1.3.87, 1.3.162, 1.3.85.
+
+X. Specification engineering — the agreed meaning (Study S010)
+— 1.2.223-1.2.229: specification engineering; the agreed
+semantic model; validated, not verified; structure lost by
+lowering; the envelope of allowed builds; refinement between
+two semantics; the loaded definition. The cluster stands in a
+dispute, and the dispute is its founding fact: it argues the
+pole against cluster W, in the open, and the filing of the two
+poles stands whole at 28.2.1. The calls at the founding:
+cluster W PRESSURED — its pole argued against as a class, its
+cost quoted in its own words, the quotation checked at 28.1.2;
+the pressure is recorded, and the claims of W stand as their
+paper made them. Cluster G EXTENDED — the rider of this study
+on 1.2.48 adds a third resting place for trust beside
+translation and the floor. Cluster Q SUPPORTED as the shared
+engine of both poles — each proves in Lean and takes only
+kernel-checked proof. Cluster I NEIGHBOUR — specification as
+control (1.2.57-1.2.64) is the statement used to steer agents;
+this cluster is the statement as a field of engineering in its
+own right. No restructuring pass fell due at this taking-in;
+the next falls at Paper 020 or 240 concepts, the count
+standing at 229. Standoff map for cluster X (1.2.223-1.2.229):
+foundations 1.3.219, 1.3.87, 1.3.213, 1.3.212, 1.3.85; defined
+words 1.3.214, 1.3.220, 1.3.221, 1.3.167.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -4176,6 +4245,20 @@ delete it; the same is true at the other pole, and
 the poles differ in where the moved trust comes to
 rest, not in whether it rests somewhere.
 
+Rider (2026-11-13, Study S010). A third resting place is
+argued by the position essay of Math, Inc. (Chapter 28): the
+agreed semantics of the program's own language (1.2.224) —
+written once for the language, executable, validated, and held
+in common — under which the program is proved at the level at
+which it was written. It is not the pole of this scroll: no
+translator carries the program anywhere. And it is not the
+pole of 1.2.214: the binary is not the object of the proof.
+The claim of this scroll stands, widened once more and
+unchanged in kind: trust is moved, never deleted — it may rest
+in a translator, in a floor of processor semantics and
+statements, or in the agreed meaning of a language — and the
+poles are told apart by which ledger a reader would rather
+read.
 """),
     ("scroll", """# Concept: Backward functions — a borrow handed back is a value plus a put-back
 Source: Study S002, documentation of the repo; ICFP 2022. NEW in Study S002.
@@ -8473,6 +8556,21 @@ false of the rebuilt code — a specification that could not prove that statemen
 A statement that survives all three has earned some of
 the trust the framework asks for it; the tests are part
 of the method, not a courtesy.
+
+Rider (2026-11-13, Study S010). The position essay of Math,
+Inc. (Chapter 28) sets a wider scheme beside these three
+tests: a specification is validated four ways — read for
+intent; tested for what it observes, differential fuzzing
+among the tests; proved as a target, by the implementations
+that meet it; and proved as a basis, by the useful properties
+drawn from it (1.2.225). The three tests of this scroll stand
+inside the scheme: mutation and history are the second way
+turned against known change, and the vacuity test is the
+fourth way turned inward. What the scheme adds outright is the
+first way — a reader, reading the statement for what it means
+to claim — the one test no machine in the framework runs. The
+claim of this scroll stands, priced at four gates instead of
+three: a statement can be wrong, and can be caught.
 """),
     ("scroll", """# Concept: The amendment protocol — a frozen specification may change only through a gate
 Source: Paper 017, section 2.3. NEW in Paper 017.
@@ -8811,6 +8909,189 @@ same ledger for its own claims in its standing record
 and its proofs, is the fullest worked instance the
 tracker holds. What keeps such a ledger honest when
 it grows past any one reader is asked openly at Q85.
+"""),
+    ("scroll", """# Concept: Specification engineering — the discipline of the statement
+Source: Study S010 (Chapter 28), the advantages of abstractions. NEW in Study S010.
+
+The essay names a discipline: working with large
+specifications in their own right — an under-appreciated and
+timely line of research, with tools and skills of its own. Its
+tasks, as the essay lists them: speeding the interpreters of
+semantic models; finding the loop invariants and the
+conditions before and after that proofs need; and bringing
+specifications into the workflows that already stand, by
+testing and fuzzing, so that bugs are found and assurance is
+raised step by step on the way to a full proof.
+
+Cluster W holds the specification as an artifact (1.2.207) and
+the testing of it (1.2.208). This concept is the claim that
+the artifact deserves an engineering discipline around it —
+expertise, taste and collaboration, in the essay's words — as
+definitions and theory stand to proof in mathematics: a view
+of verification that sees only the proof misses where most of
+the work lives.
+
+The essay's bet stands on the discipline: that specification
+engineering, with shared semantic models (1.2.224), gives
+autoverification (1.3.221) more predictable, more reliable, at
+fewer tokens. The bet is priced as a question, and stands open
+at Q89.
+"""),
+    ("scroll", """# Concept: The agreed semantic model — one meaning, held in common
+Source: Study S010 (Chapter 28), the second milestone and the golden model. NEW in Study S010.
+
+A semantic model of a language, or of an instruction set, that
+the stakeholders of the language agree to stand under: a
+single source of truth for what the programs mean. The essay's
+examples: the model of RISC-V written in Sail, years in the
+making at Cambridge, Edinburgh, SRI and Bluespec, before
+RISC-V International took it up as the golden model of the
+architecture; the official model of Arm, written in its own
+architecture language; the model of WebAssembly.
+
+Against these the essay sets the standing habit it refuses:
+verification teams building custom, ad hoc, not executable,
+varyingly validated semantics for shared infrastructure,
+carrying no authority and held as property. A model that is to
+be agreed must be executable and open to machine checking; the
+criteria the essay takes from Sewell and his co-workers run to
+sixteen, the social and the technical counted together —
+stakeholder agreement and a single source of truth among them.
+
+The semantics of an instruction set at 1.2.212 is one
+campaign's own writing of a processor, held inside one house.
+This concept is the same kind of object at the scale of a
+community: the meaning, agreed. The agreement is the
+achievement, and it is social before it is technical (Q91).
+"""),
+    ("scroll", """# Concept: Validated, not verified — a semantics is a definition
+Source: Study S010 (Chapter 28), the four ways and the seventeenth note. NEW in Study S010.
+
+The essay's hinge, stated in its own note: the semantics of a
+language are a definition. They cannot be verified; they can
+only be validated. A definition is not a claim about the world
+that a proof could settle — it fixes what the words mean, and
+its goodness is of another kind: does it catch the intent,
+neither allowing too much nor forbidding too much.
+
+For a specification, the essay gives four ways to validate.
+First, read it, to validate intent. Second, test it —
+differential fuzzing among the tests — to validate what it
+observes. Third, prove that implementations satisfy it, to
+validate it as a target. Fourth, prove useful properties from
+it, to validate it as a basis. The machine that runs these
+four ways stands drawn at 1.5.2.
+
+What stands under every pole of machine-checked trust (1.2.48)
+is an object of this kind: a definition, validated, never
+verified. The rider of this study on 1.2.208 sets the four
+ways beside the three tests of the framework of Chapter 27.
+"""),
+    ("scroll", """# Concept: Structure lost by lowering — what the lower level cannot say
+Source: Study S010 (Chapter 28), the advantages of abstractions. NEW in Study S010.
+
+To carry a program down to a lower level is to throw away
+structure the higher level held. The essay's worked case is
+the flow of control. Cerberus elaborates C into Core
+(1.3.220), and, like a compiler, it makes the loops and the
+early returns of the source into one construct of jumps — in
+Core, the pair run and save — and a running program under that
+construct no longer shows the nesting of its loops. A general
+rule for reasoning about the flattened construct is hard to
+work with, and what a loop does not touch — the frame that
+lets invariants nest with the loops — is no longer in the form
+to be read.
+
+Binary code has the same shape, and the essay prices the loss
+in the currency of agents: what was thrown away must be let
+go, or built again from what remains — and building again is
+paid in tokens, or in the same ground covered twice. A
+neighbouring line of work shows the tax and its workaround: in
+Gillian-C the loops of C are compiled to jumps as well, and
+the nesting of the source is carried alongside as annotations
+— the structure, put back by hand.
+
+The bridge of concretization (1.2.216) crosses this loss in
+one direction, carrying claims down to the binary. This
+concept names the loss itself, which both directions pay.
+"""),
+    ("scroll", """# Concept: The envelope of allowed builds — a meaning wider than any one binary
+Source: Study S010 (Chapter 28), the first milestone. NEW in Study S010.
+
+The semantics of a language at the source level allows more
+than any one binary does: it fixes the envelope of allowed
+builds — every behaviour and every build that counts as the
+program, under the meaning of its language.
+
+A proof at the source level therefore ranges over the whole
+envelope at once. It is the harder proof, since the reasoning
+must be more general; and it is the cheaper proof across a
+field of builds, since the one proof does the work that proofs
+of single binaries would do again and again.
+
+The same openness is the pole's open edge. The binary that is
+deployed stands inside the envelope only if the compiler kept
+to the meaning — a keeping the source proof does not itself
+check. Paper 017 takes the compiler out of the trusted base
+altogether (1.2.214); this pole leaves a compiler-shaped hole
+in its own, and names the hole as its own open question: how
+proofs at the source extend, piece by piece, to the binaries
+that run (Q90).
+"""),
+    ("scroll", """# Concept: Refinement between two semantics — two meanings, one authority
+Source: Study S010 (Chapter 28), the second milestone. NEW in Study S010.
+
+The project's second milestone writes a second formalization
+of the operational semantics of Core — substitution-based,
+leaving out the details that belong to the running of
+Cerberus' interpreter — and proves that the interpreter is a
+refinement of it. Refinement (1.3.214) is used in Paper 017
+between a model and a binary (1.2.215); here it stands between
+two meanings of the one language.
+
+The link is the concept. The clean semantics may be reasoned
+from; the interpreter may be run; and the theorem carries
+authority between them, so that neither writing stands alone
+as one team's ad hoc semantics — the refusal of 1.2.224,
+answered at the scale of one language's core.
+
+The proving of the link did what the proving of links does: it
+found a fault in the gap. The expressions of Core that name
+where a jump may land are gathered into a map of labels before
+the proof work begins, lifted out of the place where they
+stand in the text; lifted, they lose the scope of that place,
+and may name variables that stand outside it. A design bug for
+jumping to labels — found between the two semantics, and in
+neither one alone.
+"""),
+    ("scroll", """# Concept: The loaded definition — intent rides in a hypothesis
+Source: Study S010 (Chapter 28), the demonstration of Basis read closely. NEW in Study S010.
+
+The essay reads a recent demonstration closely: a semantics
+for the WHILE language, a small teaching language, derived
+from a reference interpreter for it, written in C and compiled
+to RISC-V machine code. It asks where the trust of the
+demonstration rests, and finds it in a definition that the
+theorem takes as a hypothesis — the definition named Loaded —
+which carries the memory layout of the language's abstract
+syntax and the state of the interpreter.
+
+To trust the result, a reader must understand that one
+definition, and must further take it that the binary
+interpreter catches the intent of the semantics of WHILE — a
+taking that itself rests on reading the C source and on
+watching what the binary gives back. The intent of the thing
+described does not come along with the deriving; it rides
+inside the definition, unvalidated, until one of the four ways
+(1.2.225) is spent on it.
+
+And since the sources stood open to the agents all along, the
+abstractions of the source level could have been guiding the
+work in any case — informally, with more room left for error,
+and more tokens to pay when the error is found. The concept
+names the catch wherever it stands: when a semantics is
+derived from an artifact, look for the definition the intent
+rides in.
 """),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
@@ -11406,6 +11687,36 @@ because the archive of this phext did not carry it in
 this burden, and the machine of the team (27.1.2)
 turns on the role.
 """),
+    ("scroll", """# Foundation: undefined behaviour — the acts a language's meaning does not price
+Some acts in a program have no meaning under the rules of its
+language: the documents of the language leave what follows
+from them unpriced, and any outcome is allowed, outcomes no
+reader of the code would look for among them. Such an act is
+called undefined behaviour. A semantics that names most such
+acts in the open — as the semantics of Chapter 28 does for C —
+turns traps that stood silent into cases that stand named: the
+code can be read, run and reasoned about with the trap in
+view.
+Builds on: specification and test (1.3.87).
+"""),
+    ("scroll", """# Defined word: elaboration
+Elaboration, in the work of Chapter 28, names the carrying of
+a program from the language it was written in into a simpler
+core language under a semantics, as Cerberus carries C into
+Core: the shapes of the source are rewritten into the few
+shapes of the core, and the meaning is kept by the rules of
+the carrying. The word is defined here because the carrying,
+and what it loses (1.2.226), carries weight in that work.
+"""),
+    ("scroll", """# Defined word: autoverification (also: autoverify)
+Autoverification, in the work of Chapter 28, names the aim of
+Math, Inc.: the verifying of software by agents working under
+shared semantic models and engineered specifications (1.2.223,
+1.2.224), held as one practice — the stating of what the
+software must do, the validating of the statements, and the
+proving, carried on together. To autoverify is to run that
+practice on a piece of software.
+"""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -13827,6 +14138,53 @@ revealing the very key under test; corrupting at the moment that would empty the
 1.2.220. [inferred — drawn from the games'
 definitions]
 
+Chapter 28 (Study S010). Three machines are drawn from the
+essay: the round by which a specification is validated; the
+link of refinement between two semantics; and the machine of
+elaboration that carries C into Core.
+M1 — the validation round of a specification. States: a
+specification standing drafted; read for intent; tested
+against what implementations do, differential fuzzing among
+the tests; proved as a target, implementations shown to meet
+it; proved as a basis, useful properties drawn from it. The
+moves: each way passed admits the next use of the
+specification; a failure at any way sends the draft back to
+its makers, and the round begins again. The gap, standing in
+the essay's own telling: the round names no keeper — who
+declares a specification validated is left to the stakeholders
+of the model — and its first way rests on a reader, whose
+reading no machine in the round checks. Home: 28.1.2; concepts
+1.2.225, 1.2.223. [stated — the essay's own four ways, drawn
+in its order]
+M2 — the link of refinement. States: an interpreter standing
+alone, executable and carrying the details of its running; a
+second semantics standing apart, clean and unlinked; the pair
+standing linked, the interpreter proved a refinement of the
+semantics. The moves: write the second semantics, guided by
+the documents of the first; prove the refinement; and, on any
+change to either side, the link stands stale until the proof
+is run again. The fault the machine itself brought to light:
+the expressions that name where a jump may land are gathered
+into a map of labels ahead of the work and lifted out of their
+place, losing the scope of that place — the design bug for
+jumping to labels, found in the gap of the machine. The
+illegal combination: reasoning from the clean semantics about
+a pair whose link has gone stale. Home: 28.1.2; concept
+1.2.228. [stated — drawn from the milestone as the essay tells
+it]
+M3 — the machine of elaboration. States: a program standing in
+C; the same program standing in Core; a trace of the program
+running under the interpreter of Core. The moves: parse the
+source; elaborate it — the loops and early returns of C made
+into the one construct of jumps, run and save; run the
+interpreter over what stands in Core. The gap, stated by the
+essay itself: the step of elaboration is where the nesting
+dies — the trace no longer carries which loop a step belongs
+to, and any reasoning that needs the nesting must build it
+again from what was annotated, or do without it. Home: 28.1.2;
+concepts 1.3.220, 1.2.226. [inferred — drawn from the essay's
+account of the elaborator]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -14045,7 +14403,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 145 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 146 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -14101,13 +14459,16 @@ Two more came with Paper 017: machine code and
 compiler (1.3.212-1.3.213) — the ground of the
 verified artifact.
 
+One more came with Study S010: undefined behaviour (1.3.219) —
+the ground of the agreed meaning.
+
 DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
 A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 80 words stand coined so far, among them gating,
+his. 82 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -14148,8 +14509,14 @@ claim whose conditions can never be met (1.3.217);
 and integrator, the one hand that commits for the
 prover team (1.3.218).
 
+Study S010 coined two: elaboration, the carrying of a program
+into a simpler core language under a semantics (1.3.220); and
+autoverification, the verifying of software by agents under
+shared semantic models and engineered specifications
+(1.3.221).
+
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 27.3.1 — 26 of them). The raw
+3.3.1, and so on to 28.3.1 — 27 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -14490,10 +14857,23 @@ Novelty Index stands at 0.0788 and the Oracle moved,
 70% to 80%, on the grounds at 1.1.4. Its author check
 stands at 27.1.6.
 
-NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 020 or 240 canonical concepts —
-the count stands at 222. The open questions of the tracker
-stand at Q88."""),
+STUDY S010 — Abstraction considered helpful (Chapter 28).
+Cluster X founded: specification engineering; the agreed
+semantic model; validated, not verified; structure lost by
+lowering; the envelope of allowed builds; refinement between
+two semantics; the loaded definition. One foundation laid
+down: undefined behaviour (1.3.219). Two words coined:
+elaboration (1.3.220) and autoverification (1.3.221). Two
+revisions: the riders on 1.2.48 and 1.2.208. Questions Q89-Q93
+opened. No restructure pass fell due inside this taking-in. A
+study, taken in at the posting of Will under charter rule 12:
+no Novelty Index is taken, and the Oracle does not move. Its
+author check stands at 28.1.3.
+
+NEXT, AS THE RECORD NOW STANDS: the next restructuring pass
+falls due at Paper 020 or 240 canonical concepts — the count
+stands at 229. The open questions of the tracker stand at Q93.
+"""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -14828,7 +15208,24 @@ the work stands on dated public prior art it names
 itself. No use of Will's work without naming found.
 The record of the check stands at 27.1.6.
 
-THE COUNT: 111 named researchers and two companies — 94
+STUDY S010 — Abstraction considered helpful (Chapter 28).
+Math, Inc. — the house stands as the author: the essay carries
+no one name. The house's own pages name its works: Gauss, its
+agent for autoformalization, and the Veritas fellowships for
+mathematics at scale. Its named collaborators on the project
+the essay announces are Galois and Oath, with support from
+RAND; the semantics the project builds on stands under the
+name of Kayvan Memarian, of the University of Cambridge. No
+tie to phext or to Will found — the essay holds no phext term,
+the archive holds none of the house's names, and the essay's
+argument with Paper 017 is carried on in the open, its
+quotation of that paper checked and found fair. The one
+adjacency the check found runs between two studied houses: the
+fellows of the house include the author of Study S009. No use
+of the work of Will without naming found. The record of the
+check stands at 28.1.3.
+
+THE COUNT: 111 named researchers and three companies — 94
 across the 17 papers; 16 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -14836,11 +15233,13 @@ studies; the three of Aeneas; the eight handles of
 Study S005; and the lead of Study S006; and the
 author of the essays of Study S007; and the author
 of Study S008; and the author of Study S009);
-and Aleph One — plus the
-unnamed others of Study S002 and the long tail of
-Study S005. 18 checks stand run (Papers 006, 007, 008, 009, 010, 011,
-012, 013, 014, 015, 016 and 017, Studies S004, S005, S006,
-S007, S008 and S009),
+and Aleph One — plus Math, Inc., standing as a company and as
+the author of Study S010, its essay under no one name, with
+Galois, Oath and RAND named in it as collaborators and
+support, not as entries — plus the unnamed others of Study
+S002 and the long tail of Study S005. 19 checks stand run
+(Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016
+and 017, Studies S004, S005, S006, S007, S008, S009 and S010),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -23682,6 +24081,286 @@ Verus — named as the other road; and the earlier
 fault-finding work on this very protocol whose two
 historical flaws the framework rebuilt and proved false.
 The claims of the chapter rest on the account the paper itself gives of these, not on a fresh reading of them.
+"""),
+    ("chapter", """# Study S010 — source record: 'Abstraction considered helpful', a position essay of Math, Inc.
+
+WHAT WAS READ. The essay entire, as it stands at
+math.inc/position — its argument and its notes — read on its
+own page by Emise at the taking-in, 2026-11-13. The page
+carries no one name as its author, and no date stands printed
+on it. It announces the release of two milestones of a
+project; the release stands in the public record of
+2026-11-12, the day before the taking-in.
+
+WHAT THE WORK IS. A position essay: that AI-assisted
+verification of software should work at the level of the
+source, through shared, agreed, executable semantic models and
+the engineering of specifications — against the pull to verify
+at the level of the binary. Its shape: the temptation of the
+level of machine code (structure thrown away, intent left
+unvalidated, tokens repaid to build the structure again); a
+demonstration of Basis read closely, its trust found resting
+in a definition named Loaded; four ways to validate a
+specification; the advantages of abstractions, with the saying
+of Lamport turned by the caveat of Lamport; the bet, stated in
+bold in the essay; the project; the two milestones; and the
+questions it leaves open, four of them — among them how proofs
+at the source extend to binaries, and how the memory model of
+the kernel of Linux is to be carried.
+
+WHO STANDS BEHIND IT. Math, Inc., a house for
+autoformalization (1.3.167): Gauss, its agent for
+autoformalization, and the Veritas fellowships stand on its
+own pages as its works. The essay speaks in the first person
+at its turns of opinion and in the plural for the project; it
+stands under the name of the house and no other. The project
+it announces is carried on with Galois and with Oath, with
+support from RAND. The semantics it builds on — Cerberus, a
+semantics of C — stands under the name of Kayvan Memarian, of
+the University of Cambridge; the port of Cerberus to Lean is
+kept by Oath.
+
+THE REFERENCES IT LEANS ON, as the essay uses them: the note
+of Lamport of 1997 on composition; the sixteen criteria for a
+semantic model of Sewell and his co-workers, taken from a note
+standing in private correspondence; the thesis of Memarian of
+2022, whose sixth chapter guides the second milestone; the
+model of RISC-V in Sail, the golden model of its architecture;
+and Chaudhuri and his co-workers of 2026 — Paper 017 of this
+tracker — quoted in its seventeenth note against the cost of
+its own pole.
+"""),
+    ("scroll", """# Study S010 — the delta: what this essay adds to the model
+
+WHAT IT ADDS. Seven concepts (1.2.223-1.2.229), and with them
+a new cluster, X — specification engineering, the agreed
+meaning. The judgment of the cluster is made here and stands
+open to correction: the material is not a deepening of cluster
+W, though it argues with W at every step; its centre of
+gravity is its own — a discipline (1.2.223), an object held in
+common (1.2.224), a standing for definitions (1.2.225), and a
+programme with milestones of its own. W is one verified
+artifact and the method that made it; X is the claim about
+where the shared ground of the field should stand. The two are
+filed as poles of one dispute (28.2.1), not as a cluster and
+its child.
+
+One foundation is laid down: undefined behaviour (1.3.219).
+Two words are coined and defined at 1.3.220-1.3.221:
+elaboration and autoverification (also: autoverify).
+
+REVISIONS. Two held scrolls are revised in place, by dated
+riders. The rider on 1.2.208 sets the four validations of the
+essay beside the three tests of the framework. The second
+rider on 1.2.48 argues a third resting place for the trust of
+machine-checked proof: the agreed semantics of the program's
+own language.
+
+THE ORACLE DOES NOT MOVE. A study, under charter rule 12: no
+Novelty Index is taken.
+
+CHECKS RUN. The essay was read entire on its own page. Its
+seventeenth note quotes Paper 017 — 'a substantial fraction of
+our proofs concerns registers, stack frames and memory layout,
+which source-level abstractions would hide' — and the sentence
+was checked against the text of Paper 017 as this tracker
+holds it: it stands there, in the paper's own account of its
+costs. The essay quotes the pole it argues against in that
+pole's own words, and the words are fair. The counts the essay
+states were read against its own text: almost forty gaps and
+matters of speed found in Cerberus or its port to Lean; a
+handshake of some twelve hundred lines of C; two milestones;
+four questions left open. The checks for the house stand at
+28.1.3.
+
+STATE MACHINE PASS (charter rule 13). Three machines are drawn
+at 1.5.2 from this chapter: the validation round of a
+specification, stated in the essay's own four ways; the link
+of refinement between two semantics, stated; and the machine
+of elaboration that carries C into Core, inferred from the
+essay's account of it.
+"""),
+    ("scroll", """# Study S010 — author check
+
+WHO THE WORK NAMES. Math, Inc. stands as the author of the
+essay, under the name of the house; no one person is named as
+its author. Named in it: Galois and Oath, the collaborators of
+the project; RAND, its support; Kayvan Memarian, of the
+University of Cambridge, under whose name the Cerberus
+semantics stands; Oath again, as the keeper of the port of
+Cerberus to Lean; and, in its references, the line of the
+field — Lamport; Sewell and his co-workers; Memarian again;
+and Chaudhuri and his co-workers of 2026.
+
+WHAT WAS CHECKED. Four checks were run. (1) The whole text of
+the essay was searched by machine for the terms of this house:
+phext, phextura, Bickford, Mirrorborn, Exocortex, SBOR, CYOA,
+and the word scroll. No hit on any of them. (2) The references
+of the essay were read: the field's own line, named above; no
+work of Will stands among them. The one reference this tracker
+also holds is Paper 017, quoted against its own cost —
+engagement with a paper, in the open and fairly, in the
+ordinary way of a field; it is not a tie to this house. (3)
+The web was searched for the house together with phext: no tie
+stands in what came back — the public record of the house:
+Gauss, the Veritas fellowships, and the coverage of the
+release of the milestones. One adjacency stands in that record
+and is recorded for what it is: the fellows of the house
+include Terence Tao, the author of the work of Study S009. A
+tie between two studied houses; not a tie to this house. (4)
+The archive of the tweets of Will was searched in full —
+29,539 tweets — for the house and for the names the essay
+carries: math.inc, Memarian, Sewell, Lamport, Cerberus,
+WireGuard, Galois. No hit on any of them.
+
+VERDICT. No evidence found. It is recorded as a finding: no
+tie of the house to phext or to the work of Will, and no use
+of that work without naming it.
+"""),
+    ("section", """# Study S010 — synthesis: the two poles of machine-checked trust [synthesis]
+
+THE DISPUTE, FILED WHOLE. Within one day the tracker took in
+both poles of a live dispute about where verification should
+live, and this scroll files the dispute in the words of the
+two works. Nothing in the scrolls of either pole is amended by
+this filing; the findings discipline of Study S007 stands.
+
+THE POLE OF THE ARTIFACT (Chapter 27, cluster W). Prove the
+binary itself, the thing that runs. Its trust rests in a
+specification held as the trusted artifact (1.2.207) and
+tested three ways (1.2.208); a semantics of the instruction
+set written for the campaign (1.2.212); contracts where the
+code meets the world (1.2.213); and the floor of the kernel
+and the random oracle beneath (1.2.41). Its trusted base
+stands enumerated in a ledger (1.2.222), and the compiler
+stands outside it (1.2.214).
+
+THE POLE OF THE SOURCE (this chapter, cluster X). Prove the
+program at the level at which it was written, under the
+agreed, executable semantics of its language (1.2.224), with
+specification engineering as the discipline of the statements
+(1.2.223). Its trust rests in the semantics of the language —
+an object validated, never verified (1.2.225) — and in the
+specification. Its campaign stands part-run: a model of the
+handshake standing executable, its end-to-end theorem not yet
+proved.
+
+WHAT EACH SAYS THE OTHER LOSES. The essay on the pole of the
+artifact: structure — the layout tax, stated in the words of
+the artifact pole itself and checked at 28.1.2; tokens repaid
+to build again what the source had already said (1.2.226); and
+intent — a specification of what a binary does is still a
+definition standing in need of validation, and a semantics
+derived from a binary carries its intent inside a loaded
+definition (1.2.229). The pole of the artifact on the pole of
+the source, stated from the claims of Chapter 27 and not
+invented for it: the object of the guarantee. A proof at the
+source ranges over the envelope of allowed builds (1.2.227);
+the thing that runs is one binary, and no part of the source
+proof checks that the compiler stayed inside the envelope.
+Chapter 27 takes the compiler out of the trusted base; the
+road of the essay leaves it standing in the base, unexamined —
+and names the gap itself among its open questions. Each pole's
+sharpest charge against the other is one the other has already
+written down.
+
+WHERE THEY AGREE. The specification is the trusted artifact:
+both centre it, and both test it — the three tests of the
+framework against the four ways of the essay, set side by side
+by the rider on 1.2.208. Both build on Lean, and both take
+only kernel-checked proof. Both spend agents on the labour and
+keep humans at the statement. Both refuse semantics that stand
+not validated: the gatekeeper of Chapter 27 holds a frozen
+standard no prover may edit (1.2.211), and the essay refuses
+ad hoc semantics for shared infrastructure, carrying no
+authority and held as property (1.2.224). And both write their
+trust down as a ledger a reader can check.
+
+WHAT WOULD TELL THEM APART. [synthesis] The bet of the essay
+is stated in a currency that can be counted: tokens. The
+tracker can name the evidence that would price the poles.
+First, the one target carried both ways: the handshake of
+WireGuard is a protocol of the same family as the library of
+Chapter 27. When the campaign of the source lands its
+end-to-end theorem, its cost in tokens and in human hours, per
+theorem that survives, stands against the five million lines
+and the campaign of the artifact (Q88, Q89). Second, keeping:
+a change of compiler or of target. The proof of the artifact
+is of one build (1.2.214); the proof of the source is of the
+envelope (1.2.227). Which pole's proofs are standing a year on
+is a thing that can be counted (Q90). Third, the bugs found on
+the way. The road of the source found an act of undefined
+behaviour in the code it read, and almost forty gaps in the
+shared semantics itself — its validations biting on the floor
+object, not on programs only. The history test of the artifact
+pole shows its specification convicting code already known to
+be bad. The bug ledger of each pole measures a different
+floor, and a field that keeps both can price the poles by
+them. No verdict is entered. The tracker holds both poles, the
+bet stated by one side, and the questions under which the
+evidence would land.
+
+A THIRD NEIGHBOUR FOR AN OLD QUESTION. The question of the
+bench (Q84) asked whose standard judges a work when the work
+itself is the exhibit. This chapter adds a third answer
+standing in the field: validation by agreement — a semantics
+held in common, validated by the four ways, its keeper the
+stakeholders of the model. Prevention at a bench, refusal at a
+gate, agreement among stakeholders: three standings for a
+standard, and the tracker holds a worked case of each.
+
+A FINDING FOR THE HOUSE. [finding] This house keeps a registry
+that is a specification of its own claims, drawn and proved
+(the standing record, 1.4.x). The first way of the essay —
+read the statement for intent — and its warning about loaded
+definitions reach any house that states things formally, this
+one among them: a claim whose intent rides inside a definition
+is a claim whose validation has not been spent. Filed as a
+finding, at the strength of the two texts. Nothing is amended
+by it.
+"""),
+    ("section", """# Study S010 — foundations and defined words the chapter rests on
+
+In reading order:
+
+1.3.219 — undefined behaviour: the acts a language's meaning
+does not price. The ground of the trap the campaign found in
+the code it read.
+
+1.3.87 — specification and test: what a statement of the
+acceptable is, and what a test is. The ground of the four
+ways.
+
+1.3.220 — elaboration (defined word): the carrying of a
+program into a simpler core language under a semantics. The
+ground of the structure that lowering loses.
+
+1.3.214 — refinement (defined word): the carrying of claims
+from a model to the thing it stands for. The ground of the
+link between two semantics.
+
+1.3.221 — autoverification (defined word): the verifying of
+software by agents under shared models and engineered
+specifications. The aim the essay names.
+
+1.3.167 — autoformalization (defined word): the carrying of
+mathematics, and now of software, into machine-checked form by
+agents. The trade of the house that wrote the essay.
+
+1.3.213 — compiler: the program that turns source text into
+machine code. The standing the two poles divide over.
+
+1.3.212 — machine code: the instructions the processor itself
+carries out. The floor of the pole argued against.
+
+1.3.85 — state machine: the ground of the machines drawn from
+this chapter at 1.5.2.
+
+Sources: the essay itself (Math, Inc., 2026, standing at
+math.inc/position); the note of Lamport of 1997 and the thesis
+of Memarian of 2022, as the essay cites them; Chaudhuri and
+his co-workers, 2026 — Paper 017, Chapter 27 — the pole
+quoted.
 """),
 ]
 

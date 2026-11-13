@@ -114,3 +114,6 @@ prekey
 prekeys
 vacuity
 integrator
+elaboration
+autoverification
+autoverify
