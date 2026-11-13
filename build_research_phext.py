@@ -325,8 +325,7 @@ of proof, tens of thousands trusted — and say nothing
 about how many concepts the machinery splits into,
 because a count of lines is not a count of joints.
 The skim priced the frame and the protocols and
-missed the joints between them: the specification's
-tests, its amendment gate, the grading gate, the
+missed the joints between them: the tests of the specification, its amendment gate, the grading gate, the
 bridge to bytes and its excuse, the priced form of
 the reductions, the twice-loaded key. Count the joints, not the weight: where a framework is one machine, its
 concepts are its moving parts, and moving parts are
@@ -2729,7 +2728,7 @@ the trusted base, enumerated.
 The cluster calls at the founding: cluster Q SUPPORTED
 and put to work — its engine and its kernel floor
 carry a deployment-grade campaign, and the seat of the human moves from prover to the one who states; the translation
-pole of cluster G SHARPENED into a pair of poles, the
+pole of cluster G made into a pair of poles, the
 rider standing on 1.2.48; cluster F SUPPORTED — its
 floor is here the acceptance test itself; cluster B
 SUPPORTED as kin — the harness grown to a crew, with
@@ -4168,7 +4167,7 @@ pole — verification at the machine-code level
 (1.2.214): prove the compiled binary itself, owe the
 compiler and the translator nothing, and trust instead
 a written semantics of the processor and a tested
-specification. The two ledgers are both printed in
+specification. Each of the two ledgers is printed in
 full — this scroll is the ledger of the first pole,
 and 1.2.222 is the ledger of the second — and the
 claim this scroll holds is extended, not replaced:
@@ -8590,7 +8589,7 @@ in the reasoning, a labelled door, with the assumption
 written on it. The deepest hooks treat the curve arithmetic itself as perfect — the field operations are modelled
 as a perfect field — so the theorems hold of the
 logic of the protocol given the arithmetic, and the
-own faithfulness of the arithmetic stands as named trust,
+the arithmetic itself stands as named trust,
 not as proved ground. Every framework of proof has
 such doors; this one's discipline is that they are
 few, listed, and load-bearing in the open.
@@ -8645,7 +8644,7 @@ that the behaviour of the model is that of the binary.
     ("scroll", """# Concept: The concretization homomorphism — from model terms to bytes, never back
 Source: Paper 017, section 3.2. NEW in Paper 017.
 
-The model speaks of key, nonce, and ciphertext as terms; the binary moves bytes. The bridge the proofs
+The model speaks of key, nonce, and sealed message as terms; the binary moves bytes. The bridge the proofs
 walk is a map, written with the letter gamma, from
 terms to byte strings — a homomorphism, carrying each
 term to the bytes that represent it, operation by
@@ -23462,8 +23461,7 @@ the streak is now priced as what it is in the ledger:
 a band wide enough to be landed in by honest work,
 not a sign the band should narrow.
 
-THE TENSIONS KEPT. (i) Scale against reading: the
-method's proofs run to millions of lines no human will
+THE TENSIONS KEPT. (i) Scale against reading: the proofs of the method run to millions of lines no human will
 read, over a trusted base of tens of thousands that
 some human must (Q85). (ii) The teeth of the statement are tested (1.2.208) but the tests themselves stand inside the circle of trust: a mutation the planters did not think of is a mutation never tried.
 (iii) The binary proved is a twin of the shipped one —
@@ -23564,7 +23562,7 @@ prevented rather than detected. The crafting game's
 bench (1.2.204) prevents illegal moves inside a proof;
 the gatekeeper prevents illegal acceptance of one.
 Neither closes Q84: the game's bench works because its
-rules are small and total, and the gatekeeper's because
+rules are small and total, and that of the gatekeeper because
 its standard can be held entire and compared exactly.
 A standing in the own record of this tracker is neither
 small nor exactly comparable — but the question now has
@@ -23636,7 +23634,7 @@ load-bearing as the acceptance test); 1.2.157 (the
 engine room of kernel-checked proof search, driven
 here by a crew); 1.2.15 (the harness, here grown to an
 organization); 1.2.204 (the bench — prevention inside
-a proof, against the gatekeeper's prevention at its
+a proof, against the prevention of the gatekeeper at its
 acceptance).
 
 PRIOR ART THE PAPER ITSELF NAMES, standing in its own
