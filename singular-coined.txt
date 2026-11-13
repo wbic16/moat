@@ -117,3 +117,7 @@ integrator
 elaboration
 autoverification
 autoverify
+extremal
+unimodal
+heteroscedastic
+heteroscedasticity
