@@ -6,12 +6,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 34383,
-  "title": "World-model narrative — v22 (after Study S008, 2026-11-12)"
+  "chars": 35568,
+  "title": "World-model narrative — v23 (after Study S009, 2026-11-13)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 16078,
+  "chars": 16979,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 42910,
+  "chars": 46935,
   "title": "Concept map and restructuring log"
  },
  {
@@ -1015,6 +1015,46 @@
   "title": "Concept: The promotion gate that never fired — a store whose key is held by its own searching"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.198",
+  "chars": 860,
+  "title": "Concept: The crafting game — deduction taught as making"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.199",
+  "chars": 880,
+  "title": "Concept: The position is a partial proof — the state of the game"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.200",
+  "chars": 999,
+  "title": "Concept: Recipes that carry the names of Lean"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.201",
+  "chars": 927,
+  "title": "Concept: The live proof — one state, rendered as it stands"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.202",
+  "chars": 857,
+  "title": "Concept: The room an assumption opens — work inside, seal at the door"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.203",
+  "chars": 880,
+  "title": "Concept: A lemma that becomes a recipe — proved once, used as a move after"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.204",
+  "chars": 1095,
+  "title": "Concept: The bench that offers only legal moves — kept legal by what is offered"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.205",
+  "chars": 813,
+  "title": "Concept: The fantasy skin — the same machine in another dress"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
   "chars": 2747,
   "title": "Foundations — the level-zero layer (charter rule 9)"
@@ -1241,7 +1281,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.46",
-  "chars": 450,
+  "chars": 829,
   "title": "Defined Words — the register (charter rule 10)"
  },
  {
@@ -2065,13 +2105,18 @@
   "title": "Defined word: dormancy Dormancy is the resting of a task between its spells in a lifelong stream (1.2.187): the stretch of other work while the task is not served, its length drawn from a wide bell on a log scale. A task in dormancy is not gone and not done; the stream will serve it again, and what a learner kept for it is priced when the return comes. The word is defined here because the archive of this phext did not carry it, and the shape of the stream of Study S008 turns on it."
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.211",
+  "chars": 650,
+  "title": "Foundation: natural deduction — proof built forward from what is in hand"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 19760,
   "title": "The epistemic registry — what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 33650,
+  "chars": 34853,
   "title": "Registry: True"
  },
  {
@@ -2081,7 +2126,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 34860,
+  "chars": 35115,
   "title": "Registry: Unknown"
  },
  {
@@ -2091,7 +2136,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 20101,
+  "chars": 20994,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -2101,27 +2146,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 40274,
+  "chars": 42155,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 9900,
+  "chars": 10606,
   "title": "Area: Statements — the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 5608,
+  "chars": 5726,
   "title": "Area: Reference material — foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 14146,
+  "chars": 14760,
   "title": "Area: The path — the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 14852,
+  "chars": 15445,
   "title": "Area: Researchers — the people behind the works"
  },
  {
@@ -2983,5 +3028,30 @@
   "coordinate": "1.1.1/1.1.1/25.3.1",
   "chars": 1943,
   "title": "Standoff references — Study S008 (Chapter 25)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.1",
+  "chars": 2382,
+  "title": "Study S009 — source record: Lean Grimoire, a proof-crafting game rebuilt (a blog post and the game it announces)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.2",
+  "chars": 2422,
+  "title": "Study S009 — the delta: what the study adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.3",
+  "chars": 2188,
+  "title": "Study S009 — Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.2.1",
+  "chars": 4701,
+  "title": "Study S009 — synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.3.1",
+  "chars": 1801,
+  "title": "Standoff references — Study S009 (Chapter 26)"
  }
 ]
