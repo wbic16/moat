@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "313aee365aa71e76e98b63c627a88dea4a453903a7636227688ae9072206b6d2"
+EXPECTED_SHA = "5683f022b8012c1f5031180a94e0ad84a7fa47c43c9bf543ec2519e3c00850e4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -139,6 +139,34 @@ OVERRIDES = {
         "it); web searched for the author with phext (no tie); Will's "
         "Twitter archive searched in full for the author and his house "
         "(no hit).",
+    ),
+    "1.1.1/1.1.1/26.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN section: "
+        "Emise's own reading of the post entire and of the game in its "
+        "core code, 2026-11-13 — the recipe table counted from the code, "
+        "the registry of sorts read, the Lean emitters read (the goal not "
+        "yet crafted set down as a sorry; the whole proof offered for "
+        "taking down as a .lean file that, in the words of the page, "
+        "compiles on its own), the note of the matcher read, and the "
+        "design note of the bench read; and Restructure Pass #10, fallen "
+        "due at the crossing of 200 concepts inside this taking-in, run "
+        "and logged at 1.1.5.",
+    ),
+    "1.1.1/1.1.1/26.1.3": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-13: the whole text of the post and of the "
+        "core of the game (grimoire.js) searched by machine for the "
+        "signature terms (no hit; the word scrolls stands once in the "
+        "post, as fantasy dress for expressions, a common word in an "
+        "unrelated sense); the links of the post read (its own only); "
+        "web searched for the author with phext (no tie); Will's Twitter "
+        "archive searched in full for the author (three hits on the bare "
+        "name: a news note of 2015, a jest of 2024, and an acronym of "
+        "Will's own coinage, TAOPDD, which is not the man).",
     ),
     "1.1.1/1.1.1/1.5.5": (
         "True",
@@ -386,6 +414,7 @@ CHAPTER_SOURCE = {
     23: "Study S007 (three essays of John D. Cook, johndcook.com, 2026)",
     24: "arXiv:1903.06830",
     25: "Study S008 (Continual-ARC repo and paper, github.com/unifyai/continual-arc; arXiv:2611.14505)",
+    26: "Study S009 (Terence Tao, 'Lean Grimoire', terrytao.wordpress.com, 2026-11-11)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -438,7 +467,9 @@ def concept_source(scroll_no):
         return "arXiv:1903.06830"
     if scroll_no <= 197:
         return "Study S008 (Continual-ARC repo and paper, github.com/unifyai/continual-arc; arXiv:2611.14505)"
-    return "Study S008 (Continual-ARC repo and paper, github.com/unifyai/continual-arc; arXiv:2611.14505)"
+    if scroll_no <= 205:
+        return "Study S009 (Terence Tao, 'Lean Grimoire', terrytao.wordpress.com, 2026-11-11)"
+    return "Study S009 (Terence Tao, 'Lean Grimoire', terrytao.wordpress.com, 2026-11-11)"
 
 
 def heading_of(text):
@@ -452,10 +483,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v22: Emise's one-story synthesis of Papers 001-016 and Studies S001-S008",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-016 and Studies S001-S008, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v23: Emise's one-story synthesis of Papers 001-016 and Studies S001-S009",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-016 and Studies S001-S009, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 70% after Paper 016)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 197 canonical concepts grouped in clusters A-U, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 205 canonical concepts grouped in clusters A-V, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -506,13 +537,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/21.1.6": "Paper 014 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/22.1.6": "Paper 015 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/25.1.1": "Study S008 source record: Continual-ARC, a benchmark and its paper (github.com/unifyai/continual-arc), read entire in its load-bearing parts 2026-11-12",
+    "1.1.1/1.1.1/26.1.1": "Study S009 source record: Lean Grimoire, a proof-crafting game and the post that announces it (terrytao.wordpress.com), read entire 2026-11-13",
     "1.1.1/1.1.1/25.1.3": "Study S008 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/24.1.1": "Paper 016 delta: The Geometrical Trinity of Gravity -- ten concepts (1.2.176-1.2.185), no revision, cluster T founded (geometrical gravity), taken in as the ninth paper of the Thirst (rule 17), posted by Will in the MOAT chat",
     "1.1.1/1.1.1/24.1.6": "Paper 016 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 68 drawn out under rule 13 (53 stated, 15 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S008",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 142 foundations, the Defined Words register (74 coined words), and the 24 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 71 drawn out under rule 13 (56 stated, 15 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S009",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 143 foundations, the Defined Words register (74 coined words), and the 25 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
     "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 101 named researchers and the two companies behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
@@ -598,6 +630,8 @@ def classify(coord, text):
             return ("True", "verified", src + "; the three essays read in full by Emise at the study, 2026-11-11")
         if chapter == 25:
             return ("True", "verified", src + "; read entire in its load-bearing parts by Emise at the study, 2026-11-12 — the README, the design, the full source of the paper, the code the claims rest on, the README files of runs/, baselines/ and experiments/, and the records of the cells its checks compute again")
+        if chapter == 26:
+            return ("True", "verified", src + "; the post read entire on its own page, and the game read in its core (grimoire.js, read whole as text and closely where the claims of the chapter rest on it) by Emise at the study, 2026-11-13")
         return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
     return ("Unknown", "attributed", src)
 
@@ -628,6 +662,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/23.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-11 (the three essays read in full; full-text signature scan for phext, Bickford, Mirrorborn, exocortex, Sentient Bill, CYOA, SBOR, zero hits; web searched for the author with phext, no tie; ~/workspace/twitter-archive searched — the author's account stands in it: four retweets by Will of the author's posts (2012-2013) and one reply by Will to the author (2013-03-03); nothing shows the author engaging Will or Will's work)",
         "1.1.1/1.1.1/25.1.2": "Emise's recomputations of 2026-11-12, from the run records of the repository at its head 02311309, with the benchmark's own measure (continual_arc.metrics) and its own loading rules: the share learned for the nine harness cells, the program library and the cache of pairs, and the frozen tests of the harness and program-library rows, each meeting the printed tables of the paper (its Appendix A5 statement and its Table 12) at the printed precision; the scripts and outputs are kept with the study (~/workspace/continual-arc-temp)",
         "1.1.1/1.1.1/25.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-12 (the whole text of the repository searched by machine for phext, Bickford, Mirrorborn, exocortex, Sentient Bill, CYOA, SBOR, phextura — zero hits; the reference list of the paper read in full, no work of Will's in it; web searched for the author with phext, no tie — the author is the founder of unify, trained at the Dyson Robotics Lab of Imperial College London; ~/workspace/twitter-archive searched in full for lenton and for the names of the house, no hit — the word unify stands in it only as the common verb)",
+        "1.1.1/1.1.1/26.1.2": "Emise's reading of 2026-11-13: the post read entire on its own page; the game read in its core code (grimoire.js) — the recipe table counted from the code, the registry of sorts read, the craft and the discharge read, the matcher read, and the two emitters of Lean read (the goal not yet crafted set down as a sorry; the whole proof offered for taking down as a .lean file that compiles on its own, in the words of the page); Restructure Pass #10 logged at 1.1.5",
+        "1.1.1/1.1.1/26.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-13 (the whole text of the post and of grimoire.js searched by machine for phext, phextura, Bickford, Mirrorborn, Exocortex, SBOR, CYOA — zero hits; the word scrolls once in the post, as fantasy dress for expressions; the links of the post its own only; web searched for the author with phext, no tie; ~/workspace/twitter-archive searched in full, 29,539 tweets — three hits on the bare name: a news note of 2015, a jest of 2024 to another man, and TAOPDD, an acronym of Will's own coinage, in 2025)",
         "1.1.1/1.1.1/24.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-12 (the full text read in full; full-text signature scan for phext, scroll, exocortex, Mirrorborn, Bickford, phextura, zero hits; the word coordinate ten times, always in its ordinary sense; the reference list read whole, no work of Will's in it; the paper of March 2019, before the public life of phext; web searched for the authors with phext, no tie — the search returned the field's own record, including the public prize list naming the trio's Buchalter Cosmology Prize, third prize for 2019, for this work; ~/workspace/twitter-archive searched for beltran, koivisto, lavinia, heisenberg — no author found; the single heisenberg hit is a jest about a television device, addressed to another man)",
     }[coord]
 
