@@ -12614,7 +12614,7 @@ definition, 41 by receipt), Unknown 356 (309 by the
 say-so of a source, 28 reasoned links, 17 open questions,
 2 weighed estimates), False 0, Fiction 0. Two held scrolls
 were carried in a new form: 1.2.48 and 1.2.208, by
-receipt, their standings unchanged. In the living
+receipt, their standing unchanged. In the living
 registry the fifteen scrolls of this drawing stand
 entered like any other scroll: pages of the record
 itself, set down under the rules of the tracker. The
