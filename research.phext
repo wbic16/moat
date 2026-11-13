@@ -293,7 +293,7 @@ reviewed, 0 merges, 0 splits, 0 endings; cluster O added at
 1.1.5 (the first statistics in the model); one stale count found
 in the header of the map itself and repaired in the same pass. Next
 pass due at Paper 015 or 140 canonical concepts.
-# World-model narrative — v22 (after Study S008, 2026-11-12)
+# World-model narrative — v23 (after Study S009, 2026-11-13)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -917,6 +917,31 @@ and the three broken joints — twelve concepts, a new
 cluster — and holds them where they belong: as an
 instrument pointed at every memory this tracker keeps,
 its own included.
+And last, the model is handed a toy by a master of
+the old country — and the toy turns out to be a
+mirror held the other way. A mathematician of the
+first rank rebuilds, with a coding agent, the
+logic textbook he made in 2018: a crafting game in
+which proofs are made, not read — statements as
+materials, the rules of logic as recipes, the goal
+as the item to be crafted. The rebuild dresses the
+moves in the prover's own names, so the hand
+learns Lean's words by playing; it renders the
+position at every moment as a living Lean proof,
+its unfinished goal standing in the text as a
+sorry; and just for fun it lets the whole board be
+renamed into fantasy dress, the state untouched
+beneath. Where cluster Q's machines prove so that
+no human need hold the moves, this game teaches a
+human to hold them — the same Lean, the opposite
+seat. The model holds the crafting, the position,
+the named recipes, the live proof, the room, the
+promoted lemma, the bench that offers only legal
+moves, and the skin — eight concepts, a new
+cluster — and holds the pair of them, the prover
+and the game, as the two poles of formal proof:
+who holds the moves, and how the holding is
+learned.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1257,6 +1282,26 @@ alone)
   (1.2.186-1.2.197), 0 canonical scrolls revised,
   0 stated again.
   Chapter: 1.1.1/1.1.1/25.1.x (synthesis at 25.2.x)
+Study S009 — terrytao.wordpress.com/2026/11/11/
+lean-grimoire (a blog post and the game it
+announces, not a paper)
+  'Lean Grimoire' — Terence Tao (UCLA), 'What's
+  new', 11 November 2026. The post, entire: the
+  modernizing of his 2018 interactive textbook
+  'QED' — propositional and first-order logic
+  taught as a crafting game — rebuilt with a
+  coding agent, with an option to show an
+  in-progress Lean proof of one's game state, a
+  fantasy mode, and an open call for playtesting.
+  Read with it: the 2018 announcement of QED
+  version 2.0, and the game itself
+  (teorth.github.io/tao-web/apps/grimoire.html)
+  in its core code.
+  Taken in 2026-11-13 as a SOURCE STUDY (charter
+  rule 12): 8 new canonical concepts
+  (1.2.198-1.2.205), 1 new foundation (1.3.211),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/26.1.x (synthesis at 26.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -1622,7 +1667,7 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (197 canonical concepts after Study S008)
+CLUSTERS (205 canonical concepts after Study S009)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -2139,6 +2184,61 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   Paper 020 or 200 canonical concepts, or on overlap
   revealed by a delta.
 
+- Pass #10 (2026-11-13; Study S009; 200-concept trigger
+  — the count crossed 200 during this taking-in, 197
+  to 205): all 205 canonical concepts reviewed.
+  Merges: NONE — candidates weighed and held apart:
+  1.2.199 into the foundation 1.3.162 (the position
+  of the game against the proof state in general —
+  the foundation defines the working surface of any
+  formal proof; the concept is what this game's
+  positions add to it, that every reachable one is a
+  sound partial derivation of a game being played;
+  layers differ, and the concept cites the
+  foundation through its chapter's standoff, not by
+  merger); 1.2.205 into 1.2.201 (the skin against the
+  live proof — both are dresses over one state, and
+  they are kept apart because they dress different
+  things: the live proof renders the PROOF, in Lean
+  or in plain words, while the skin renames the
+  BOARD, its statements and expressions, the proof
+  untouched; a reader cites them for different
+  claims); 1.2.203 into 1.2.150 (the lemma that
+  becomes a recipe against the lemma pipeline of
+  cluster Q — kin, and the kinship is the point:
+  the pipeline cuts lemmas so a machine can prove
+  them, the promotion hands a proved lemma back to
+  a human as a move; the two are the two directions
+  of one road, and one scroll would blur which way
+  a citation travels). The earlier passes' candidates
+  stand rejected still. Splits: none — the nearest
+  call, 1.2.198, holds the genre move and its buying
+  in one scroll, as the work holds them in one
+  design. Endings: none (no pruning, rule 14).
+  Pass #10 also ran under rule 14: the standing of
+  each of the 205 concepts checked against the
+  Section 4 record; no standing moved — Study S009
+  re-reads no held claim, and its pressures stand at
+  26.2.1 as findings, not revisions. Areas audit in
+  the same pass: the machines area carries M1-M3 of
+  Chapter 26 (all stated in the work); the counts of
+  the new drawing stand at 1.5.3; the path gained its
+  next entry, its NEXT line now naming Paper 020 or
+  220 concepts; the researchers gained one name and
+  author check number seventeen; the reference area
+  gained the natural-deduction foundation (1.3.211)
+  and its twenty-fifth standoff companion — and two
+  counts stale since the drawing of Study S008 are
+  repaired in this same pass (the coined words of
+  its prose, 72 for 74 counted, and its standoff
+  companions, 23 named to Chapter 24 for 24 standing
+  to Chapter 25; the registry's own claim for the
+  area already carried the counted figures). Action
+  taken: cluster V founded (addendum below); the
+  pass is logged here. Next pass due at Paper 020 or
+  220 canonical concepts, or on overlap revealed by
+  a delta.
+
 Addendum 2026-11-06 (level-zero build, charter rule 9): the
   FOUNDATIONS layer was created at Ch.1 §3 (44 definition scrolls,
   1.3.2-1.3.45) and each paper chapter gained a Section 3 standoff
@@ -2441,6 +2541,34 @@ fell due: the count stands at 197, and the next
 pass falls at Paper 020 or 200 concepts. Standoff
 map for cluster U (1.2.186-1.2.197): foundations
 1.3.85; words 1.3.209-1.3.210.
+Addendum — Study S009 (2026-11-13): cluster V
+founded — proof as craft: the crafting game
+(1.2.198); the position is a partial proof
+(1.2.199); recipes with the prover's own names
+(1.2.200); the live proof (1.2.201); the room an
+assumption opens (1.2.202); a lemma that becomes
+a recipe (1.2.203); the bench that offers only
+legal moves (1.2.204); the fantasy skin (1.2.205).
+The study's centre of gravity stands apart from
+its neighbours: from cluster Q (theorem proving
+by machine — the same Lean, the opposite seat,
+the machine spending the names the game teaches);
+from cluster S (logic read as structure — here
+logic stands as activity, not as reading); and
+from cluster M (learning by building — the
+nearest kin: crafting is building whose every
+step is a checked deduction). Links outward:
+1.2.199 to the foundation 1.3.162 (a proof state
+and a tactic); 1.2.203 to cluster Q (1.2.150, the
+lemma pipeline); 1.2.201 to Chapter 23 (the
+findings on display at 23.2.1); 1.2.204 to the
+standing record (1.4.x), whose discipline is its
+opposite. Restructure Pass #10 fell due inside
+this taking-in and stands logged above; the next
+falls at Paper 020 or 220 concepts, the count
+standing at 205. Standoff map for cluster V
+(1.2.198-1.2.205): foundations 1.3.211, 1.3.162,
+1.3.78, 1.3.73, 1.3.85.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -7861,6 +7989,163 @@ tracker as the type of a wider shape: a promotion
 rule whose firing condition is a behaviour the
 system it guards does not produce — a lock whose
 key hangs inside the room it locks.
+# Concept: The crafting game — deduction taught as making
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+The textbook's one move of genre: a proof is a
+thing made. The statements in hand are materials;
+the rules of logic are recipes, each naming what
+it takes in and what it yields; the goal is the
+item to be crafted. The player works forward from
+the hypotheses, combining what they hold, until
+the goal stands among the crafted. What the move
+buys: every step is an act with a visible product,
+and a stuck player is stuck as a maker is stuck —
+some material missing, or some recipe not yet
+learned — never as a reader is stuck before a
+finished proof, who cannot see where its steps
+came from. The design is the one the author built
+in 2018 (QED); the rebuild of 2026 keeps it whole
+and changes what stands around it (1.2.200,
+1.2.201, 1.2.205).
+# Concept: The position is a partial proof — the state of the game
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+What a state of the game is: the statements
+crafted so far, each standing in hand as a name
+bound to a statement with the proof that made it
+(the code's own dress for it is hA : A); the goal
+not yet crafted; and the stack of open rooms
+(1.2.202), each an assumption being worked under.
+Every move the game offers is a rule of deduction,
+checked by its matcher as it is applied, so every
+position a player can reach is a sound partial
+derivation: no position holds a false step that
+must be undone, only positions from which the goal
+is not yet reachable with what stands in hand.
+The game ends when the goal is crafted in the
+root room — the partial proof closes, and the
+assembled text of 1.2.201 ends in an exact, not a
+sorry. The machine is drawn at 1.5.2.
+# Concept: Recipes with the prover's own names — the moves are Lean's words
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+The recipes are named as Lean names its own acts:
+And.intro, And.left, And.right, Or.inl, Or.inr,
+Iff.intro, Iff.mp, Iff.mpr, modus_ponens,
+False.elim, absurd, Classical.em, Exists.intro,
+universal_instantiation, Eq.refl, and Eq.subst
+offered under the name rw, with the formers of the
+connectives themselves and the case_analysis and
+induction recipes beside them. The design choice
+is the refusal to invent a second vocabulary for
+the student: what the hand learns to reach for in
+the game is what the proof assistant calls the
+same act, so the game's skill is already addressed
+in the prover's terms, and there is no second
+language to leave behind on the way to real
+proofs. The naming is the bridge, and it is built
+into the moves themselves. In cluster Q (Paper
+014) the machine holds these names and spends
+them; here the human is taught them.
+# Concept: The live proof — one state, rendered as it stands
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+An option of the game shows, as you play, the
+in-progress Lean proof of your game state: the
+steps so far are set down as Lean, and the goal
+not yet crafted stands in the text as a sorry. A
+switch renders the same state in plain words
+instead — 'A and B', 'A implies B' — and the whole
+proof may be taken down as a .lean file that, in
+the page's own words, compiles on its own, the
+plain reading carried in it as comments. Three
+properties give the device its weight. The
+rendering is of the state, not of a solution: it
+shows the proof as it stands, its gaps standing
+in it named. The Lean dress is checkable, not a
+picture: the file the game hands over is one a
+kernel will judge. And the dress is the reader's
+choice, thrown at a switch, over one underlying
+state that does not change with the viewing.
+# Concept: The room an assumption opens — work inside, seal at the door
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+To craft an implication, the player opens a room
+inside the position. Inside the room the
+antecedent stands in hand as an assumption, and
+the work there may draw on everything outside as
+well; when the consequent is crafted inside, the
+room is closed, and outside it the player holds
+the implication, the assumption discharged. The
+code keeps rooms as environments, each with its
+parent, and the live view of 1.2.201 flattens an
+open stack of them into a chain of binders. A
+negation is crafted by the same door, its room
+aiming at False. The room is where forward
+crafting meets the oldest shape of deduction: a
+proof inside a proof, sealed at its door, the
+sealing itself one of the moves.
+# Concept: A lemma that becomes a recipe — proved once, craftable after
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+The code of the game carries a general unifier
+whose stated work is this: a solved lemma becomes
+a reusable recipe. The lemma, templated by the
+unifier over its particulars, joins the moves a
+later position may apply — what was proved once,
+in one place, is promoted into the vocabulary of
+making everywhere after. The promotion is
+mechanical, not editorial: no one judges whether
+the lemma deserves its new standing; its shape,
+as the unifier reads it, decides. The shape is
+kin to the lemma pipeline of cluster Q (1.2.150),
+turned to the player's hand: there, lemmas are cut
+so a machine can prove them; here, a lemma the
+player has proved comes back as a tool the player
+can wield. Where the line of worth should be
+drawn stands open at Q83.
+# Concept: The bench that offers only legal moves — legality by what is offered
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+The game is many-sorted, and each sort owns its
+operations, so the benches of terms and of
+formulas can offer only what is legal for the
+sorts in play. In the words of the design note in
+the code: an illegal move cannot be expressed,
+rather than having to be detected and rejected.
+Legality is carried by what is offered, not
+enforced after the act. The sorts arrive staged
+across the book: a generic sort with no operations
+of its own; an abstract sort, a carrier with a
+membership relation; a magma, with a constant and
+a map and no axioms; a group, the first sort whose
+theory carries axioms; and Nat, the first concrete
+sort, reached by import — each stage widening what
+may be offered, and nothing offered before its
+stage. The standing record of this tracker
+(1.4.x) keeps the opposite discipline: any
+standing may be written, and its accuracy is
+proved after the fact. The two are weighed at
+26.2.1, and the question stands open at Q84.
+# Concept: The fantasy skin — the same machine in another dress
+Source: Study S009 (Chapter 26). NEW in Study S009.
+
+An option of the game renames every surface noun
+into fantasy dress: mathematical statements become
+potions, mathematical expressions become scrolls,
+and the proof assembles in a spellbook. The state,
+the recipes and the goal stand unchanged under
+the renaming. The author offers it just for fun;
+the study records it because it is a clean,
+working instance of a separation this tracker
+keeps meeting — the machine of a work, and the
+vocabulary it is met in, are two things, and
+either may be changed without the other. (The
+word scroll carries a different load in this
+house — a plane of text at a coordinate — and the
+two uses meet only at the word; the meeting is
+recorded plainly at 26.1.3.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -8448,6 +8733,15 @@ alone (the word being defined, and the forms named in its first line,
 are the only words in the scroll that are not already Will's). A word
 may be used in the rest of the phext because its scroll stands here.
 Names need no scroll: they are addresses, not speech.
+
+The drawing of Study S009 adds no coined word: the
+one scroll it lays down in this layer — natural
+deduction (1.3.211) — is a plain foundation, not a
+coined word, and the names it needed stand as
+addresses. In the living registry the scroll stands
+entered like any other: True, on the ground of
+stipulation, a page of the record itself, set down
+under the rules of the tracker.
 # Defined word: homology
 Homology is the algebra that counts the holes of a space. It gives a space a list of groups. The first group counts the separate pieces. The next counts the tunnels: loops that can not be filled in. The next counts the closed empty rooms inside. A part of the answer can be finite: a loop that is not the edge of anything, though three copies of it are. That finite part is the part that measuring with fractions can not see.
 # Defined word: cohomology
@@ -10258,6 +10552,18 @@ gravity can take matter in without repair.
 # Defined word: hypermomentum The hypermomentum of a matter field is the answer its action gives to a change of the connection itself, as the energy-momentum is its answer to a change of the metric. A field with no hypermomentum never feels the connection — only the lengths — and a field that carries it feels the twist and growth of the carrying rule directly. The fermions (1.3.202) carry hypermomentum through the twisting part of the torsion; the bosons do not. It is defined here because the archive of this phext did not carry it, and the telling apart of the three couplings of the trinity (1.2.185) is priced in this word.
 # Defined word: aliased Aliased, in the work of Study S008, names a task as a learner meets it: shown under a name drawn for its run alone, hashed from the true name and a salt the run keeps, so that the name carries no road to the rule. A learner that keeps its work under aliased names keeps it bound to its own run. The word is defined here because the archive of this phext did not carry it, and the guard against lookup of Study S008 (1.2.196) is stated in it.
 # Defined word: dormancy Dormancy is the resting of a task between its spells in a lifelong stream (1.2.187): the stretch of other work while the task is not served, its length drawn from a wide bell on a log scale. A task in dormancy is not gone and not done; the stream will serve it again, and what a learner kept for it is priced when the return comes. The word is defined here because the archive of this phext did not carry it, and the shape of the stream of Study S008 turns on it.
+# Foundation: natural deduction — proof built forward from what is in hand
+Builds on: a proof state and a tactic (1.3.162); types and terms (1.3.73).
+Natural deduction is the style of proof that works
+forward. It begins from hypotheses in hand. Its
+rules make new statements from old ones standing in
+hand. A statement made under an assumption is
+sealed into an implication when the assumption is
+discharged — set aside, its work done, as the room
+of 1.2.202 is closed. The proof is done when the
+goal stands among the things made. It is the style
+the crafting game of Study S009 teaches, and the
+style the tactic state of 1.3.162 is worked in.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -11626,6 +11932,25 @@ the drawing entered into the model in full, its
 entry count first checked against the count of
 the registry itself — and its instance theorem
 holds.
+The drawing of Study S009 (2026-11-13): 14
+scrolls entered — eight concepts (1.2.198-1.2.205,
+cluster V founded), one foundation (1.3.211), and
+the five scrolls of Chapter 26. No held scroll was
+carried in a new form. Restructure Pass #10 fell
+due inside the taking-in (the 200-concept trigger;
+the pass stands logged at 1.1.5) and moved no
+standing. Three entries entered among the
+verified: the source record (26.1.1), the delta
+with its checks (26.1.2), and author check number
+seventeen (26.1.3), each True by receipt. False
+stands empty still. The registry was drawn from
+the built phext as it then stood; its sha256
+stands in the registry file kept with the tracker,
+and the Lean model was re-checked over the new
+registry the same day — the drawing entered into
+the model in full, its entry count first checked
+against the count of the registry itself — and its
+instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -12329,6 +12654,46 @@ agent itself, so the state of promotion stands in the
 design and was never entered in the runs. Home:
 25.1.2; concept 1.2.197.
 
+Chapter 26 (Study S009; the review stands at 26.1.2):
+M1 — the crafting table. States: a position — the
+statements crafted so far, each a name bound to a
+statement with its proof; the goal outstanding; the
+stack of open rooms (M2). Moves: apply a recipe to
+statements in hand and craft its yield; open a room;
+close a room; set a crafted statement aside. The
+terminal state: the goal crafted in the root room,
+whereupon the assembled proof of the position ends
+in an exact and carries no sorry. The illegal
+combinations: none reachable — every move the table
+offers is a rule applied under its matcher, so a
+position that is not a sound partial derivation
+cannot be reached at all (1.2.199, 1.2.204). Home:
+26.1.2; concept 1.2.199.
+M2 — the stack of rooms. States: a stack of
+environments, the root room holding the hypotheses
+and the goal, each room above it holding the
+assumption it was opened under and the work done
+inside. Moves: open a room by taking an antecedent
+as an assumption; craft inside, drawing on every
+room below; close the room, discharging its
+assumption into an implication standing in the room
+below. The illegal combinations: a room closed into
+any room but its parent; a statement crafted inside
+a room escaping into the parent without the
+discharge that seals it. The live proof view reads
+the stack as a chain of binders. Home: 26.1.2;
+concept 1.2.202.
+M3 — the promotion of a lemma. States: a lemma
+solved, standing as a local proved thing; the lemma
+templated by the general unifier over its
+particulars; the lemma standing as a recipe, among
+the moves later positions may apply. Moves: the
+solving; the templating; the joining of the recipe
+table. The gap the design leaves open: the promotion
+is mechanical and carries no test of worth — any
+solved lemma is promoted, however narrow its shape
+(Q83). Home: 26.1.2; concept 1.2.203.
+
 FOUND IN WORK TAKEN IN BEFORE RULE 13 — NOTED, NOT DRAWN OUT
 Paper 001 (Chapter 2) — the patterns of composition and
 the threshold. States: the patterns the making of a firm
@@ -12649,6 +13014,7 @@ DRAWING OF PAPER 016 (Paper 016 taken in, 2026-11-12). The phext stands at 578 s
 
 DRAWING OF STUDY S008 (Study S008 taken in, 2026-11-12). The phext stands at 597 scrolls; the living registry stands exact at 597: True 282 (248 by definition, 34 by receipt), Unknown 315 (272 by attribution, 25 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 19 statements to the book: twelve concepts, two defined words, and the five scrolls of a chapter. No held statement was carried in a new form. No restructure pass fell due inside the taking-in. This drawing brings author check number sixteen (Chapter 25), also True by receipt. False still stands empty after 16 papers and eight studies. The count of the drawing events stands at 1.4.6.
 
+DRAWING OF STUDY S009 (Study S009 taken in, 2026-11-13). The phext stands at 611 scrolls; the living registry stands exact at 611: True 287 (250 by definition, 37 by receipt), Unknown 324 (280 by attribution, 26 by synthesis, 16 open, 2 by estimate), False 0, Fiction 0. The drawing added 14 statements to the book: eight concepts, one foundation, and the five scrolls of a chapter. No held statement was carried in a new form. Restructure Pass #10 fell due inside the taking-in, and no standing moved under it. This drawing brings author check number seventeen (Chapter 26), also True by receipt. False still stands empty after 16 papers and nine studies. The count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
@@ -12673,7 +13039,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 142 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 143 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -12721,13 +13087,17 @@ non-metricity, the frame, the boundary term, gauge
 freedom, degrees of freedom, and the fermion and the
 boson.
 
+One more foundation came with Study S009: natural
+deduction, the style of proof the crafting game
+teaches (1.3.211).
+
 DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
 A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 72 words stand coined so far, among them gating,
+his. 74 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -12760,7 +13130,7 @@ teleparallelism (1.3.203); vierbein and vierbeins
 coincident (1.3.207); and hypermomentum (1.3.208).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 24.3.1 — 23 of them). The raw
+3.3.1, and so on to 26.3.1 — 25 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -13068,10 +13438,23 @@ posting of Will under charter rule 12: no Novelty
 Index is taken, and the Oracle does not move. Its
 author check stands at 25.1.3.
 
+STUDY S009 — Lean Grimoire (Chapter 26). Cluster V
+founded: the crafting game; the position is a partial
+proof; recipes with the prover's own names; the live
+proof; the room an assumption opens; a lemma that
+becomes a recipe; the bench that offers only legal
+moves; the fantasy skin. One foundation laid down:
+natural deduction (1.3.211). No word coined.
+Questions Q81-Q84 opened. Restructure Pass #10 ran
+inside this taking-in and stands logged at 1.1.5. A
+study, taken in at the posting of Will under charter
+rule 12: no Novelty Index is taken, and the Oracle
+does not move. Its author check stands at 26.1.3.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring
-pass falls due at Paper 020 or 200 canonical concepts —
-the count stands at 197. The open questions of the tracker
-stand at Q80.
+pass falls due at Paper 020 or 220 canonical concepts —
+the count stands at 205. The open questions of the tracker
+stand at Q84.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -13380,19 +13763,31 @@ and takes no side in it. No use of the work of Will
 without naming found. The record of the check stands
 at 25.1.3.
 
-THE COUNT: 101 named researchers and two companies — 85
-across the 16 papers; 15 named for the studies
+STUDY S009 — Lean Grimoire (Chapter 26). Terence
+Tao, of the University of California, Los Angeles
+— the author of the blog 'What's new', where the
+post stands, and of the textbook the post rebuilds:
+the game of 2018 and its rebuild of 2026 stand under
+his name, the rebuild made with a coding agent the
+post does not name. No tie to phext or to Will
+found — a reader's distance, both ways, and the one
+word the two houses share, scroll, meets only at
+the word. No use of the work of Will without naming
+found. The record of the check stands at 26.1.3.
+
+THE COUNT: 102 named researchers and two companies — 85
+across the 16 papers; 16 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
 Study S005; and the lead of Study S006; and the
 author of the essays of Study S007; and the author
-of Study S008);
+of Study S008; and the author of Study S009);
 and Aleph One — plus the
 unnamed others of Study S002 and the long tail of
-Study S005. 16 checks stand run (Papers 006, 007, 008, 009, 010, 011,
+Study S005. 17 checks stand run (Papers 006, 007, 008, 009, 010, 011,
 012, 013, 014, 015 and 016, Studies S004, S005, S006,
-S007 and S008),
+S007, S008 and S009),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -21433,3 +21828,267 @@ Sources:
 - Chollet, F. (2019). On the Measure of Intelligence. arXiv:1911.01547. The ground of the stream: skill as the efficiency of turning experience into reach. As cited in the paper; anchor: 1.2.187.
 - Hodel, M. (2024). Re-ARC: Reverse-Engineering the Abstract Reasoning Corpus. The generators that make each instance of a task fresh. As cited in the paper; anchor: 1.2.187.
 - Ross, S., Gordon, G. J. and Bagnell, J. A. (2011). The DAgger paper — a reduction of learning by copying to no-regret online learning. The method of the one row that generalized. As cited in the paper; anchor: 1.2.195.
+# Study S009 — source record: Lean Grimoire, a proof-crafting game rebuilt (a blog post and the game it announces)
+What was read. The post 'Lean Grimoire' of Terence
+Tao, on his blog 'What's new'
+(terrytao.wordpress.com), 11 November 2026, filed
+under diversions and math.LO and tagged applets
+and Lean — read entire: its four paragraphs and
+the caption of its screenshot. With it, the links
+the post itself makes load-bearing: the
+announcement of 18 August 2018, 'QED version 2.0:
+an interactive text in first-order logic', read
+entire; and the game the post announces, at
+teorth.github.io/tao-web/apps/grimoire.html, read
+in its core — the file grimoire.js, the DOM-free
+core of the game, read whole as text and closely
+where the claims of this chapter rest on it: its
+opening design notes, its table of recipes, its
+registry of sorts, its craft and discharge, its
+unifier, and its two emitters of Lean. The 2018
+text itself stands at teorth.github.io/QED; its
+design is taken from its author's announcement of
+2018 and from the successor's own header, which
+names itself a QED successor.
+What the work is. QED (2018) was a Javascript
+interactive textbook whose purpose, in the words
+of the new post, was to teach propositional and
+first-order logic in the form of a crafting game,
+where one applied various rules of logic to reach
+a desired conclusion from a given set of
+hypotheses; its announcement of 2018 records a
+complete set of deductive rules for first-order
+logic with equality, and its author at the limit
+of his programming, wishing the code repackaged
+for abler hands. In July 2026 the author began
+building mathematical applets with modern coding
+agents; the rebuild of QED is one of those
+projects, taken up again and finished under the
+working title 'Lean Grimoire'. With a coding agent
+— the post does not name it — the game was rebuilt
+with new features, among them the option to show
+an in-progress Lean proof of one's game state, and,
+just for fun, a fantasy mode in which mathematical
+statements become potions and mathematical
+expressions become scrolls. The screenshot of the
+post shows a nearly completed proof of the
+assertion A implies A and B, given A implies B.
+The post closes with a call, in its author's
+words: 'I would be interested in having some
+playtesting of this app to make it more useful as
+a means to teach logical proofs and/or Lean.'
+# Study S009 — the delta: what the study adds, and what was checked
+WHAT IT ADDS (charter rule 6 — only what is new):
+Eight canonical concepts, cluster V founded
+(1.2.198-1.2.205): the crafting game (1.2.198);
+the position is a partial proof (1.2.199); recipes
+with the prover's own names (1.2.200); the live
+proof (1.2.201); the room an assumption opens
+(1.2.202); a lemma that becomes a recipe (1.2.203);
+the bench that offers only legal moves (1.2.204);
+the fantasy skin (1.2.205). One foundation laid
+down: natural deduction (1.3.211). No word coined.
+No canonical scroll is revised. What the study
+pressures, and the findings it files for the
+house, stand at 26.2.1.
+THE ORACLE DOES NOT MOVE (charter rule 12): the
+Oracle prices the paper stream, and a study is not
+sampled from it. No Novelty Index is taken.
+CHECKS RUN (the own receipts of the study):
+- The post read entire on its own page, links and
+  caption included, against the summary that
+  brought it here: every load-bearing phrase of
+  26.1.1 stands in it — the 2018 textbook and its
+  purpose, the rebuild with a coding agent, the
+  working title, the Lean option, the fantasy mode
+  and its two renamings, and the call for
+  playtesting, quoted whole.
+- The machinery of the game read in its core code:
+  the recipe table counted from the code (the
+  recipes named at 1.2.200, with the formers of the
+  connectives); the sort registry read (the generic
+  sort, the abstract sort of sets, the magma of
+  Chapter 17, the group of Chapter 19 — the first
+  sort whose theory carries axioms — and Nat of
+  Chapter 20, the first concrete sort, reached by
+  import); the emitters read — the live view sets
+  the uncrafted goal down as a sorry, and the page
+  offers the whole proof for taking down as a .lean
+  file in the page's own words 'that compiles on
+  its own'; the unifier's own note read, that a
+  solved lemma becomes a reusable recipe; and the
+  design note of the benches read, that an illegal
+  move cannot be expressed.
+- The crossing of 200 concepts inside this
+  taking-in (197 to 205) made Restructure Pass #10
+  fall due; the pass ran in this same taking-in,
+  weighed its candidates, merged none, and stands
+  logged at 1.1.5.
+STATE MACHINE PASS (charter rule 13): the work is
+a game, and its machines are stated in its own
+design: three are drawn at 1.5.2 — the crafting
+table; the stack of rooms; and the promotion of a
+lemma into a recipe.
+# Study S009 — Provenance: author check (charter rule 15)
+Checked by Emise at intake, 2026-11-13. The check is kept where the study chapters keep theirs: this scroll, 26.1.3.
+WHO THE WORK NAMES. The post and the game stand
+under one name: Terence Tao, of the University of
+California, Los Angeles, writing on his own blog.
+The rebuild was made, in the post's words, 'with a
+coding agent'; the agent is not named, and this
+check names none.
+WHAT WAS CHECKED. (1) The whole text of the post
+and the whole text of the core of the game
+(grimoire.js) searched by machine for the
+signature terms of this tracker: phext, phextura,
+Bickford, Mirrorborn, Exocortex, SBOR, CYOA. No
+hit. The word scrolls stands once in the post, as
+fantasy dress for mathematical expressions — a
+common word in an unrelated sense; in this house
+the same word names a plane of text at a
+coordinate, and no road runs from the one use to
+the other. The meeting is at the word only, and
+is recorded here so that no later reading mistakes
+it for a tie. (2) The post carries no reference
+list to read; its links are its own — to the game,
+to the announcement of 2018, and to the author's
+own pages. (3) The open web, searched for the name
+of the author with phext: no tie found; the
+results return the public record of a mathematician
+whose published life is among the largest of his
+field, and nothing in what the search returned
+touches the work of this house. (4) The Twitter
+archive of Will on disk, searched in full (29,539
+tweets) for the author: three hits on the bare
+name — a news note of 2015, that the author had
+solved a famous problem, shared from a news
+account; a jest of 2024 addressed to another man,
+in which the name stands as a byword for strength;
+and a like-sounding acronym of Will's own coinage
+in 2025 (TAOPDD), which is not the man. No
+exchange, no reply, no thread, in either
+direction.
+VERDICT. No evidence found — stated as a finding:
+no tie of the author to phext or to the work of
+Will, and no use of that work without naming it.
+The distance is a reader's, both ways: Will noted
+the author's fame once, a decade ago, as a reader
+of news; the author gives no sign of knowing this
+house at all.
+# Study S009 — synthesis [synthesis]
+[synthesis] Four readings, stated as the readings
+of Emise, not as claims of the work. The first and
+third are filed as FINDINGS for the house, in the
+manner of Chapter 23: they amend nothing.
+(1) FINDING — THE PROOF OF THE KEEPING, KEPT LIVE.
+The standing record of this tracker is proved the
+way a finished proof is printed: a registry is
+drawn, a Lean model is proved over it, and the
+pair stands until the next drawing. The game of
+this study keeps the same kind of object the other
+way — a proof rendered at every state of the work,
+its unfinished places standing in the text as
+sorry, named as gaps rather than hidden by polish.
+Finding, not amendment: a record whose in-progress
+proof state could be viewed as it is written —
+each drawing's Lean state shown with its unproved
+places standing in it — would hand a reader of the
+record what the game hands the student: the state,
+legible at every step, including the steps not yet
+taken. The charter is not changed by this study;
+the finding is filed where the keeping can use it.
+(2) HELD GROUND, WEIGHED. Cluster M — learning by
+building (1.2.89-1.2.97) — SUPPORTED, and given a
+second instrument: the crafting game is building
+whose every step is a checked deduction, so the
+learner's product and the learner's proof are one
+artifact. Cluster Q — theorem proving by machine
+(1.2.139-1.2.158) — SUPPORTED as the complementary
+pole: Paper 014's machines prove so that no human
+need hold the moves; this game exists to teach a
+human to hold them, with the same Lean as the
+shared object. The model keeps the pair as the two
+poles of formal proof — who holds the moves, and
+how the holding is learned. Cluster S — logic read
+as structure (1.2.171-1.2.175) — stands neighbour
+by subject and divided by stance: there, logic is
+read in other structures; here, logic is done, and
+its structures are positions in a game. And
+cluster B is touched once, lightly: the rebuilder
+of this textbook was a coding agent — in Study
+S008 the harness stood measured as a learner and
+found at zero; here a harness stands as the maker
+of a teaching instrument. The contrast is noted;
+no claim is carried on it.
+(3) FINDING — THE BENCH AND THE RECORD. The game
+never lets an illegal state be written: its
+benches offer only legal moves, and detection has
+nothing to detect. The standing record of this
+tracker takes the opposite road: any standing may
+be written, and accuracy over what was written is
+proved after the fact, at each drawing. The study
+files the contrast without a winner. Prevention
+fits a closed world, whose moves can be listed in
+advance; the record's world is open — new kinds of
+claim arrive with new work — and a bench for it
+would have to be rebuilt at every arrival. But the
+game prices what the record's road costs: every
+after-the-fact proof is work a bench never does,
+and the price is paid at every drawing this
+tracker makes. The question stands open at Q84.
+(4) THE SKIN, AND THIS HOUSE'S OWN WAGER. The
+fantasy mode is the author's own demonstration,
+offered as fun, that dress is a view: rename every
+noun and the machine stands. This house wagers the
+same separation in earnest elsewhere — a paper's
+state against its renderings — and the study notes
+the resonance at the strength it carries: a shape
+shared between independent works, which is all the
+author check at 26.1.3 found, anywhere, between
+this work and this house.
+
+Open questions added by this study:
+Q81. The game teaches two things at once: the
+crafting of proofs, and the reading of a position
+— every state stands legible, its gaps named.
+Which of the two carries the learning? The
+playtesting the author calls for could be shaped
+to tell them apart; until it is run, the design
+bets on both.
+Q82. The recipes carry the prover's own names, so
+the game's skill is addressed in Lean's terms from
+the first move. Does a player who masters the game
+then read real Lean proofs — is the transfer the
+names promise real, and by what measure would it
+be known?
+Q83. A solved lemma becomes a recipe by a
+unifier's templating, with no test of worth. Where
+should the line stand between a lemma worth
+promoting and one too narrow to reuse — and what
+should hold that gate: the shape of the lemma, the
+judgment of the player, or a count of its uses?
+Q84. The bench keeps a closed world sound by
+never offering an illegal move; the standing
+record keeps an open one by proving accuracy after
+the fact. Could the writing of standings be benched
+— illegal standings unofferable at the moment of
+writing — or does an audit need the possibility of
+error standing in the record, to check against?
+# Standoff references — Study S009 (Chapter 26)
+
+These citations live outside the base corpus; the base
+text is not modified by them. Anchors are the canonical
+coordinates of this phext.
+
+Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, in this order:
+- 1.3.211 natural deduction — proof built forward from what is in hand (the style the game teaches)
+- 1.3.162 a proof state and a tactic — the working surface of a formal proof (the position of 1.2.199 stands on it)
+- 1.3.78 tactics and goals
+- 1.3.73 types and terms
+- 1.3.85 state machine (for the pass recorded at 26.1.2: three machines drawn at 1.5.2)
+
+Sources:
+- Tao, T. (2026). Lean Grimoire. 'What's new' (terrytao.wordpress.com), 11 November 2026. The post entire: the modernizing of QED, the rebuild with a coding agent, the Lean option, the fantasy mode, and the call for playtesting. Anchor: Chapter 26 (26.1.1-26.3.1); every claim of the chapter about the post is attributed to this source throughout.
+- Tao, T. (2026). Lean Grimoire, the game (working title). teorth.github.io/tao-web/apps/grimoire.html; its core, grimoire.js. The recipes, the sorts, the craft and discharge, the unifier, and the Lean emitters stand in the core. Anchor: 26.1.1; the concepts 1.2.198-1.2.205 rest on it.
+- Tao, T. (2018). QED version 2.0: an interactive text in first-order logic. 'What's new', 18 August 2018. The announcement of the ancestor: a complete set of deductive rules for first-order logic with equality, and its author's wish to repackage the code for abler hands. Anchor: 26.1.1.
+- Tao, T. (2018). QED, the interactive text itself. teorth.github.io/QED. Propositional logic, then first-order logic, taught as a crafting game. As described by its announcement; anchor: 1.2.198.
