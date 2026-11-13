@@ -513,3 +513,14 @@ aarch
 lnsym
 ssprove
 signal's
+cerberus
+memarian
+galois
+lamport
+wireguard
+sewell
+veritas
+kayvan
+edinburgh
+bluespec
+gillian

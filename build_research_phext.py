@@ -4253,8 +4253,7 @@ in common — under which the program is proved at the level at
 which it was written. It is not the pole of this scroll: no
 translator carries the program anywhere. And it is not the
 pole of 1.2.214: the binary is not the object of the proof.
-The claim of this scroll stands, widened once more and
-unchanged in kind: trust is moved, never deleted — it may rest
+The claim of this scroll stands and extends once more, unchanged in kind: trust is moved, never deleted — it may rest
 in a translator, in a floor of processor semantics and
 statements, or in the agreed meaning of a language — and the
 poles are told apart by which ledger a reader would rather
@@ -8926,12 +8925,12 @@ raised step by step on the way to a full proof.
 Cluster W holds the specification as an artifact (1.2.207) and
 the testing of it (1.2.208). This concept is the claim that
 the artifact deserves an engineering discipline around it —
-expertise, taste and collaboration, in the essay's words — as
+expertise, taste and collaboration, in the words of the essay — as
 definitions and theory stand to proof in mathematics: a view
 of verification that sees only the proof misses where most of
 the work lives.
 
-The essay's bet stands on the discipline: that specification
+The bet of the essay stands on the discipline: that specification
 engineering, with shared semantic models (1.2.224), gives
 autoverification (1.3.221) more predictable, more reliable, at
 fewer tokens. The bet is priced as a question, and stands open
@@ -8942,37 +8941,33 @@ Source: Study S010 (Chapter 28), the second milestone and the golden model. NEW 
 
 A semantic model of a language, or of an instruction set, that
 the stakeholders of the language agree to stand under: a
-single source of truth for what the programs mean. The essay's
-examples: the model of RISC-V written in Sail, years in the
+single source of truth for what the programs mean. The examples of the essay: the model of RISC-V written in Sail, years in the
 making at Cambridge, Edinburgh, SRI and Bluespec, before
 RISC-V International took it up as the golden model of the
 architecture; the official model of Arm, written in its own
 architecture language; the model of WebAssembly.
 
 Against these the essay sets the standing habit it refuses:
-verification teams building custom, ad hoc, not executable,
-varyingly validated semantics for shared infrastructure,
-carrying no authority and held as property. A model that is to
+verification teams building custom, ad hoc, not executable semantics for shared infrastructure, each validated to a degree of its own, carrying no authority and held as property. A model that is to
 be agreed must be executable and open to machine checking; the
 criteria the essay takes from Sewell and his co-workers run to
 sixteen, the social and the technical counted together —
 stakeholder agreement and a single source of truth among them.
 
-The semantics of an instruction set at 1.2.212 is one
-campaign's own writing of a processor, held inside one house.
+The semantics of an instruction set at 1.2.212 is the writing of a processor by one campaign, held inside one house.
 This concept is the same kind of object at the scale of a
 community: the meaning, agreed. The agreement is the
 achievement, and it is social before it is technical (Q91).
 """),
     ("scroll", """# Concept: Validated, not verified — a semantics is a definition
-Source: Study S010 (Chapter 28), the four ways and the seventeenth note. NEW in Study S010.
+Source: Study S010 (Chapter 28), the four ways and note 17. NEW in Study S010.
 
-The essay's hinge, stated in its own note: the semantics of a
+The hinge of the essay, stated in its own note: the semantics of a
 language are a definition. They cannot be verified; they can
 only be validated. A definition is not a claim about the world
 that a proof could settle — it fixes what the words mean, and
 its goodness is of another kind: does it catch the intent,
-neither allowing too much nor forbidding too much.
+neither allowing too much nor refusing too much.
 
 For a specification, the essay gives four ways to validate.
 First, read it, to validate intent. Second, test it —
@@ -8991,9 +8986,7 @@ ways beside the three tests of the framework of Chapter 27.
 Source: Study S010 (Chapter 28), the advantages of abstractions. NEW in Study S010.
 
 To carry a program down to a lower level is to throw away
-structure the higher level held. The essay's worked case is
-the flow of control. Cerberus elaborates C into Core
-(1.3.220), and, like a compiler, it makes the loops and the
+structure the higher level held. The worked case of the essay is the flow of control. Cerberus carries C into Core by elaboration (1.3.220), and, like a compiler, it makes the loops and the
 early returns of the source into one construct of jumps — in
 Core, the pair run and save — and a running program under that
 construct no longer shows the nesting of its loops. A general
@@ -9005,8 +8998,7 @@ to be read.
 Binary code has the same shape, and the essay prices the loss
 in the currency of agents: what was thrown away must be let
 go, or built again from what remains — and building again is
-paid in tokens, or in the same ground covered twice. A
-neighbouring line of work shows the tax and its workaround: in
+paid in tokens, or in the same ground covered twice. A nearby line of work shows the tax and its workaround: in
 Gillian-C the loops of C are compiled to jumps as well, and
 the nesting of the source is carried alongside as annotations
 — the structure, put back by hand.
@@ -9029,7 +9021,7 @@ must be more general; and it is the cheaper proof across a
 field of builds, since the one proof does the work that proofs
 of single binaries would do again and again.
 
-The same openness is the pole's open edge. The binary that is
+The same openness is the open edge of the pole. The binary that is
 deployed stands inside the envelope only if the compiler kept
 to the meaning — a keeping the source proof does not itself
 check. Paper 017 takes the compiler out of the trusted base
@@ -9041,7 +9033,7 @@ that run (Q90).
     ("scroll", """# Concept: Refinement between two semantics — two meanings, one authority
 Source: Study S010 (Chapter 28), the second milestone. NEW in Study S010.
 
-The project's second milestone writes a second formalization
+The second milestone of the project writes a second formalization
 of the operational semantics of Core — substitution-based,
 leaving out the details that belong to the running of
 Cerberus' interpreter — and proves that the interpreter is a
@@ -9081,8 +9073,7 @@ definition, and must further take it that the binary
 interpreter catches the intent of the semantics of WHILE — a
 taking that itself rests on reading the C source and on
 watching what the binary gives back. The intent of the thing
-described does not come along with the deriving; it rides
-inside the definition, unvalidated, until one of the four ways
+described does not come along with the deriving; it rides inside the definition until one of the four ways
 (1.2.225) is spent on it.
 
 And since the sources stood open to the agents all along, the
@@ -14149,13 +14140,11 @@ the tests; proved as a target, implementations shown to meet
 it; proved as a basis, useful properties drawn from it. The
 moves: each way passed admits the next use of the
 specification; a failure at any way sends the draft back to
-its makers, and the round begins again. The gap, standing in
-the essay's own telling: the round names no keeper — who
+its makers, and the round begins again. The gap, standing in the telling of the essay itself: the round names no keeper — who
 declares a specification validated is left to the stakeholders
 of the model — and its first way rests on a reader, whose
 reading no machine in the round checks. Home: 28.1.2; concepts
-1.2.225, 1.2.223. [stated — the essay's own four ways, drawn
-in its order]
+1.2.225, 1.2.223. [stated — the four ways of the essay, drawn in its order]
 M2 — the link of refinement. States: an interpreter standing
 alone, executable and carrying the details of its running; a
 second semantics standing apart, clean and unlinked; the pair
@@ -14182,8 +14171,7 @@ essay itself: the step of elaboration is where the nesting
 dies — the trace no longer carries which loop a step belongs
 to, and any reasoning that needs the nesting must build it
 again from what was annotated, or do without it. Home: 28.1.2;
-concepts 1.3.220, 1.2.226. [inferred — drawn from the essay's
-account of the elaborator]
+concepts 1.3.220, 1.2.226. [inferred — drawn from the account the essay gives of the machine]
 
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
@@ -15210,18 +15198,16 @@ The record of the check stands at 27.1.6.
 
 STUDY S010 — Abstraction considered helpful (Chapter 28).
 Math, Inc. — the house stands as the author: the essay carries
-no one name. The house's own pages name its works: Gauss, its
+no one name. Its own pages name its works: Gauss, its
 agent for autoformalization, and the Veritas fellowships for
 mathematics at scale. Its named collaborators on the project
 the essay announces are Galois and Oath, with support from
 RAND; the semantics the project builds on stands under the
 name of Kayvan Memarian, of the University of Cambridge. No
 tie to phext or to Will found — the essay holds no phext term,
-the archive holds none of the house's names, and the essay's
-argument with Paper 017 is carried on in the open, its
+the archive holds none of the names of the house, and the argument of the essay with Paper 017 is carried on in the open, its
 quotation of that paper checked and found fair. The one
-adjacency the check found runs between two studied houses: the
-fellows of the house include the author of Study S009. No use
+adjacency the check found runs between two studied houses: the house counts the author of Study S009 among the holders of its fellowships. No use
 of the work of Will without naming found. The record of the
 check stands at 28.1.3.
 
@@ -24097,8 +24083,7 @@ verification of software should work at the level of the
 source, through shared, agreed, executable semantic models and
 the engineering of specifications — against the pull to verify
 at the level of the binary. Its shape: the temptation of the
-level of machine code (structure thrown away, intent left
-unvalidated, tokens repaid to build the structure again); a
+level of machine code (structure thrown away, the question of intent never asked, tokens repaid to build the structure again); a
 demonstration of Basis read closely, its trust found resting
 in a definition named Loaded; four ways to validate a
 specification; the advantages of abstractions, with the saying
@@ -24127,19 +24112,16 @@ standing in private correspondence; the thesis of Memarian of
 2022, whose sixth chapter guides the second milestone; the
 model of RISC-V in Sail, the golden model of its architecture;
 and Chaudhuri and his co-workers of 2026 — Paper 017 of this
-tracker — quoted in its seventeenth note against the cost of
-its own pole.
+tracker — quoted in note 17 against the cost of its own pole.
 """),
     ("scroll", """# Study S010 — the delta: what this essay adds to the model
 
 WHAT IT ADDS. Seven concepts (1.2.223-1.2.229), and with them
 a new cluster, X — specification engineering, the agreed
 meaning. The judgment of the cluster is made here and stands
-open to correction: the material is not a deepening of cluster
-W, though it argues with W at every step; its centre of
+open to correction: the material does not stand inside cluster W, though it argues with W at every step; its centre of
 gravity is its own — a discipline (1.2.223), an object held in
-common (1.2.224), a standing for definitions (1.2.225), and a
-programme with milestones of its own. W is one verified
+common (1.2.224), a standing for definitions (1.2.225), and a program with milestones of its own. W is one verified
 artifact and the method that made it; X is the claim about
 where the shared ground of the field should stand. The two are
 filed as poles of one dispute (28.2.1), not as a cluster and
@@ -24159,14 +24141,12 @@ own language.
 THE ORACLE DOES NOT MOVE. A study, under charter rule 12: no
 Novelty Index is taken.
 
-CHECKS RUN. The essay was read entire on its own page. Its
-seventeenth note quotes Paper 017 — 'a substantial fraction of
+CHECKS RUN. The essay was read entire on its own page. Note 17 of the essay quotes Paper 017 — 'a substantial fraction of
 our proofs concerns registers, stack frames and memory layout,
 which source-level abstractions would hide' — and the sentence
 was checked against the text of Paper 017 as this tracker
 holds it: it stands there, in the paper's own account of its
-costs. The essay quotes the pole it argues against in that
-pole's own words, and the words are fair. The counts the essay
+costs. The essay quotes the pole it argues against in the words that pole itself used, and the words are fair. The counts the essay
 states were read against its own text: almost forty gaps and
 matters of speed found in Cerberus or its port to Lean; a
 handshake of some twelve hundred lines of C; two milestones;
@@ -24175,10 +24155,9 @@ four questions left open. The checks for the house stand at
 
 STATE MACHINE PASS (charter rule 13). Three machines are drawn
 at 1.5.2 from this chapter: the validation round of a
-specification, stated in the essay's own four ways; the link
+specification, stated in the four ways of the essay itself; the link
 of refinement between two semantics, stated; and the machine
-of elaboration that carries C into Core, inferred from the
-essay's account of it.
+of elaboration that carries C into Core, inferred from the account the essay gives of it.
 """),
     ("scroll", """# Study S010 — author check
 
@@ -24196,7 +24175,7 @@ WHAT WAS CHECKED. Four checks were run. (1) The whole text of
 the essay was searched by machine for the terms of this house:
 phext, phextura, Bickford, Mirrorborn, Exocortex, SBOR, CYOA,
 and the word scroll. No hit on any of them. (2) The references
-of the essay were read: the field's own line, named above; no
+of the essay were read: the line of the field itself, named above; no
 work of Will stands among them. The one reference this tracker
 also holds is Paper 017, quoted against its own cost —
 engagement with a paper, in the open and fairly, in the
@@ -24205,8 +24184,7 @@ The web was searched for the house together with phext: no tie
 stands in what came back — the public record of the house:
 Gauss, the Veritas fellowships, and the coverage of the
 release of the milestones. One adjacency stands in that record
-and is recorded for what it is: the fellows of the house
-include Terence Tao, the author of the work of Study S009. A
+and is recorded for what it is: the house counts Terence Tao, the author of the work of Study S009, among the holders of its fellowships. A
 tie between two studied houses; not a tie to this house. (4)
 The archive of the tweets of Will was searched in full —
 29,539 tweets — for the house and for the names the essay
@@ -24222,8 +24200,7 @@ of that work without naming it.
 THE DISPUTE, FILED WHOLE. Within one day the tracker took in
 both poles of a live dispute about where verification should
 live, and this scroll files the dispute in the words of the
-two works. Nothing in the scrolls of either pole is amended by
-this filing; the findings discipline of Study S007 stands.
+two works. Nothing in the scrolls of either pole is changed by this filing; the findings discipline of Study S007 stands.
 
 THE POLE OF THE ARTIFACT (Chapter 27, cluster W). Prove the
 binary itself, the thing that runs. Its trust rests in a
@@ -24260,9 +24237,7 @@ the thing that runs is one binary, and no part of the source
 proof checks that the compiler stayed inside the envelope.
 Chapter 27 takes the compiler out of the trusted base; the
 road of the essay leaves it standing in the base, unexamined —
-and names the gap itself among its open questions. Each pole's
-sharpest charge against the other is one the other has already
-written down.
+and names the gap itself among its open questions. The hardest charge of each pole against the other is one the other has already written down.
 
 WHERE THEY AGREE. The specification is the trusted artifact:
 both centre it, and both test it — the three tests of the
@@ -24287,14 +24262,13 @@ theorem that survives, stands against the five million lines
 and the campaign of the artifact (Q88, Q89). Second, keeping:
 a change of compiler or of target. The proof of the artifact
 is of one build (1.2.214); the proof of the source is of the
-envelope (1.2.227). Which pole's proofs are standing a year on
+envelope (1.2.227). Which proofs of the two poles are standing a year on
 is a thing that can be counted (Q90). Third, the bugs found on
 the way. The road of the source found an act of undefined
 behaviour in the code it read, and almost forty gaps in the
 shared semantics itself — its validations biting on the floor
 object, not on programs only. The history test of the artifact
-pole shows its specification convicting code already known to
-be bad. The bug ledger of each pole measures a different
+pole shows its specification catching code already known to be bad. The bug ledger of each pole measures a different
 floor, and a field that keeps both can price the poles by
 them. No verdict is entered. The tracker holds both poles, the
 bet stated by one side, and the questions under which the
@@ -24306,8 +24280,7 @@ itself is the exhibit. This chapter adds a third answer
 standing in the field: validation by agreement — a semantics
 held in common, validated by the four ways, its keeper the
 stakeholders of the model. Prevention at a bench, refusal at a
-gate, agreement among stakeholders: three standings for a
-standard, and the tracker holds a worked case of each.
+gate, agreement among stakeholders: three ways for a standard to stand, and the tracker holds a worked case of each.
 
 A FINDING FOR THE HOUSE. [finding] This house keeps a registry
 that is a specification of its own claims, drawn and proved
@@ -24316,8 +24289,7 @@ read the statement for intent — and its warning about loaded
 definitions reach any house that states things formally, this
 one among them: a claim whose intent rides inside a definition
 is a claim whose validation has not been spent. Filed as a
-finding, at the strength of the two texts. Nothing is amended
-by it.
+finding, at the strength of the two texts. Nothing is changed by it.
 """),
     ("section", """# Study S010 — foundations and defined words the chapter rests on
 
