@@ -12097,6 +12097,126 @@ software must do, the validating of the statements, and the
 proving, carried on together. To autoverify is to run that
 practice on a piece of software.
 """),
+    ("scroll", """# Foundation: spread that changes from place to place
+
+In the stage of 1.3.145 each reading carries noise,
+and the noise at a place has a spread — how far its
+readings scatter around the truth there. Noise of ONE SPREAD
+carries that spread at every place.
+HETEROSCEDASTIC (1.3.227) noise lets the spread
+change from place to place: the i-th reading is
+sigma_i times a centred draw, and the sigma_i need
+not agree. The change can be the signal's own doing:
+a yes-or-no reading whose chance is the signal has
+spread set by the signal itself, and a count reading
+likewise — so a model can be heteroscedastic by its
+shape, before any failure of care. What a price for
+an estimator may use, when the spreads differ, is
+the whole question of Paper 018 (Chapter 29): a
+price set by the largest spread is set by the worst
+place; a price set by the average spread (1.2.232)
+lets one loud place move it only by the share of
+that place.
+Builds on: the sequence model (1.3.145); average,
+spread, distribution (1.3.8)."""),
+    ("scroll", """# Foundation: a heavy tail
+
+A law of noise has a HEAVY TAIL when its far values
+die away slowly: readings many spreads from the
+centre stay common enough that high averages of the
+size of the noise fail to settle. The measure the tracker
+uses is the absolute moment of order p — the expected
+value of |noise|^p. A law may carry the moment of
+order 1 and of order 3/2 and no moment of order 2:
+its readings have a centre and a typical size, but
+no standing spread, and any method that begins by
+squaring the noise begins by asking a question the
+law cannot answer. The bell law (1.3.138) stands at
+the other end: all its moments stand. Between them
+the papers of cluster O draw their lines — Paper 012
+under a slope bound on the law (1.3.149), Paper 018
+under a moment of order p in [1, 2] alone (1.2.232).
+Builds on: average, spread, distribution (1.3.8);
+expectation (1.3.131)."""),
+    ("scroll", """# Foundation: the sign of a number
+
+The SIGN of a number x, written sign(x), is 1 when
+x > 0, 0 when x = 0, and -1 when x < 0. A sign keeps
+one bit of a number — which side of zero it stands
+on — and throws the size away. A sum weighted by
+signs therefore asks a question of sides only: at
+each place, is this candidate above that one, and
+by which side does the reading vote? Such a sum
+cannot be shouted down by one huge reading, because
+a huge reading and a small one cast the same vote;
+that is the whole strength, and the whole blindness,
+of the test built on signs at 1.2.230.
+Builds on: vector and distance (1.3.7)."""),
+    ("scroll", """# Foundation: one peak — the unimodal shape
+
+A function on an interval is UNIMODAL (1.3.228)
+when it rises, then falls: there is a place, the
+peak, with the function never falling up to it and
+never rising after it. The place of the peak is
+part of the shape — a one-peak function is not told where
+its peak stands. Two facts carry the weight of
+Paper 018. First, the class of one-peak functions
+is NOT convex (1.3.30): the average of two one-peak
+functions with peaks at different places can carry
+two peaks, and so stands outside the class — the
+class is a union of monotone cones (1.3.151), one
+for each peak place, glued along the monotone
+functions, and gluing is where its good behaviour
+ends. Second, the freedom of the peak is a freedom
+to chase: a fit that may raise a peak anywhere may
+raise one on a single loud reading (1.2.235).
+Builds on: the monotone cone (1.3.151); mixing and
+the convex hull (1.3.30)."""),
+    ("scroll", """# Foundation: cutting power — how rich the sets a class cuts are
+
+Given a class of functions and one candidate in it,
+look at the sets the other candidates cut out on
+the design points by standing above the candidate,
+and by standing below it. The CUTTING POWER of such
+a family of sets — its VC-dimension, in the term
+of the field — is the largest count of design points the
+family can split in every possible way: for a
+family of cutting power D, some D points can be
+divided into the set and its outside in all
+2^D patterns by members of the family, and no
+D + 1 points can. Poor families — the cuts a line
+makes, the cuts a few-piece step function makes —
+have small cutting power however many points stand
+in the design; rich families grow with the design
+itself. Cutting power is the standing measure
+of the field for how much a class can bend around one
+candidate, and it is the currency the degree of
+1.2.231 is paid in.
+Builds on: set and element (1.3.3); a sample, and
+independence (1.3.130)."""),
+    ("scroll", """Defined word: heteroscedastic — of noise in a
+regression or a sequence model, whose spread
+changes from place to place: each reading carries
+its own sigma_i, and the sigma_i need not agree.
+The plain account stands at 1.3.222. First spent
+at Paper 018 (Chapter 29), for the noise the
+isotonic least squares estimator is shown to
+survive."""),
+    ("scroll", """Defined word: unimodal — of a function on an
+interval, rising then falling: never falling up to
+one place and never rising after it, the place of
+the peak free. The plain account stands at 1.3.225.
+First spent at Paper 018 (Chapter 29), for the
+class on which least squares and the l_1-estimator
+part."""),
+    ("scroll", """Defined word: extremal — of a candidate in a
+class, whose cut sets are poor enough to be priced:
+the families of sets where rivals stand above it
+and below it carry cutting power (1.3.226) at most
+some stated degree. The degree itself stands at
+1.2.231. First spent at Paper 018 (Chapter 29),
+for the candidates the average-moment price can
+reach."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -15878,126 +15998,6 @@ phext is built by a script kept with the tracker, and
 every iteration of it is a commit in the record of the
 tracker itself (rule 11): no state of the phext stands without
 the commit that holds it."""),
-    ("scroll", """# Foundation: spread that changes from place to place
-
-In the stage of 1.3.145 each reading carries noise,
-and the noise at a place has a spread — how far its
-readings scatter around the truth there. Noise of ONE SPREAD
-carries that spread at every place.
-HETEROSCEDASTIC (1.3.227) noise lets the spread
-change from place to place: the i-th reading is
-sigma_i times a centred draw, and the sigma_i need
-not agree. The change can be the signal's own doing:
-a yes-or-no reading whose chance is the signal has
-spread set by the signal itself, and a count reading
-likewise — so a model can be heteroscedastic by its
-shape, before any failure of care. What a price for
-an estimator may use, when the spreads differ, is
-the whole question of Paper 018 (Chapter 29): a
-price set by the largest spread is set by the worst
-place; a price set by the average spread (1.2.232)
-lets one loud place move it only by the share of
-that place.
-Builds on: the sequence model (1.3.145); average,
-spread, distribution (1.3.8)."""),
-    ("scroll", """# Foundation: a heavy tail
-
-A law of noise has a HEAVY TAIL when its far values
-die away slowly: readings many spreads from the
-centre stay common enough that high averages of the
-size of the noise fail to settle. The measure the tracker
-uses is the absolute moment of order p — the expected
-value of |noise|^p. A law may carry the moment of
-order 1 and of order 3/2 and no moment of order 2:
-its readings have a centre and a typical size, but
-no standing spread, and any method that begins by
-squaring the noise begins by asking a question the
-law cannot answer. The bell law (1.3.138) stands at
-the other end: all its moments stand. Between them
-the papers of cluster O draw their lines — Paper 012
-under a slope bound on the law (1.3.149), Paper 018
-under a moment of order p in [1, 2] alone (1.2.232).
-Builds on: average, spread, distribution (1.3.8);
-expectation (1.3.131)."""),
-    ("scroll", """# Foundation: the sign of a number
-
-The SIGN of a number x, written sign(x), is 1 when
-x > 0, 0 when x = 0, and -1 when x < 0. A sign keeps
-one bit of a number — which side of zero it stands
-on — and throws the size away. A sum weighted by
-signs therefore asks a question of sides only: at
-each place, is this candidate above that one, and
-by which side does the reading vote? Such a sum
-cannot be shouted down by one huge reading, because
-a huge reading and a small one cast the same vote;
-that is the whole strength, and the whole blindness,
-of the test built on signs at 1.2.230.
-Builds on: vector and distance (1.3.7)."""),
-    ("scroll", """# Foundation: one peak — the unimodal shape
-
-A function on an interval is UNIMODAL (1.3.228)
-when it rises, then falls: there is a place, the
-peak, with the function never falling up to it and
-never rising after it. The place of the peak is
-part of the shape — a one-peak function is not told where
-its peak stands. Two facts carry the weight of
-Paper 018. First, the class of one-peak functions
-is NOT convex (1.3.30): the average of two one-peak
-functions with peaks at different places can carry
-two peaks, and so stands outside the class — the
-class is a union of monotone cones (1.3.151), one
-for each peak place, glued along the monotone
-functions, and gluing is where its good behaviour
-ends. Second, the freedom of the peak is a freedom
-to chase: a fit that may raise a peak anywhere may
-raise one on a single loud reading (1.2.235).
-Builds on: the monotone cone (1.3.151); mixing and
-the convex hull (1.3.30)."""),
-    ("scroll", """# Foundation: cutting power — how rich the sets a class cuts are
-
-Given a class of functions and one candidate in it,
-look at the sets the other candidates cut out on
-the design points by standing above the candidate,
-and by standing below it. The CUTTING POWER of such
-a family of sets — its VC-dimension, in the term
-of the field — is the largest count of design points the
-family can split in every possible way: for a
-family of cutting power D, some D points can be
-divided into the set and its outside in all
-2^D patterns by members of the family, and no
-D + 1 points can. Poor families — the cuts a line
-makes, the cuts a few-piece step function makes —
-have small cutting power however many points stand
-in the design; rich families grow with the design
-itself. Cutting power is the standing measure
-of the field for how much a class can bend around one
-candidate, and it is the currency the degree of
-1.2.231 is paid in.
-Builds on: set and element (1.3.3); a sample, and
-independence (1.3.130)."""),
-    ("scroll", """Defined word: heteroscedastic — of noise in a
-regression or a sequence model, whose spread
-changes from place to place: each reading carries
-its own sigma_i, and the sigma_i need not agree.
-The plain account stands at 1.3.222. First spent
-at Paper 018 (Chapter 29), for the noise the
-isotonic least squares estimator is shown to
-survive."""),
-    ("scroll", """Defined word: unimodal — of a function on an
-interval, rising then falling: never falling up to
-one place and never rising after it, the place of
-the peak free. The plain account stands at 1.3.225.
-First spent at Paper 018 (Chapter 29), for the
-class on which least squares and the l_1-estimator
-part."""),
-    ("scroll", """Defined word: extremal — of a candidate in a
-class, whose cut sets are poor enough to be priced:
-the families of sets where rivals stand above it
-and below it carry cutting power (1.3.226) at most
-some stated degree. The degree itself stands at
-1.2.231. First spent at Paper 018 (Chapter 29),
-for the candidates the average-moment price can
-reach."""),
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
 Alex Imas (Google DeepMind; also U. Chicago), Andrew Koh (Google DeepMind;
