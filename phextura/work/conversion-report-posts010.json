@@ -1,6 +1,6 @@
 {
  "source": "../research.phext",
- "source_sha256": "989812a91950d5d4f64e12d815fffeaf1e9de9fcf149ba6dda9465b48075a651",
+ "source_sha256": "0c2865dea7fb82d73898dc8b8ba1822eadb2150ba10523e135ffc6847db019eb",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -1384,7 +1384,7 @@
   },
   "1.1.1/1.1.1/1.2.225": {
    "cls": "concept",
-   "src_chars": 1134,
+   "src_chars": 1215,
    "rewrites": 2,
    "key": "concept:validated-not-verified-a-semantics-is-a-definition"
   },
@@ -3934,8 +3934,8 @@
   },
   "1.1.1/1.1.1/28.1.2": {
    "cls": "chapter-record",
-   "src_chars": 2389,
-   "rewrites": 12,
+   "src_chars": 3202,
+   "rewrites": 17,
    "key": null
   },
   "1.1.1/1.1.1/28.1.3": {
@@ -3962,15 +3962,15 @@
   "citation": 378,
   "measurement": 2
  },
- "rewrites": 5516,
+ "rewrites": 5521,
  "out": "work/research-posts010.phextura",
- "out_sha256": "2bf76b97f30297f248bebb41c27ef531eff9faa3bb0f4da4974c1eaa1e79a034",
- "out_bytes": 1724656,
+ "out_sha256": "ae5e87e78de5809845abad91990bdde2c7cea05835a09438b260f185975b6071",
+ "out_bytes": 1725616,
  "out_scrolls": 695,
  "body_scrolls": 659,
  "bibentries": 27,
  "keyed_objects": 612,
  "questions_keyed": 88,
  "questions_missing": [],
- "seconds": 0.63
+ "seconds": 0.59
 }
