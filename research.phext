@@ -920,18 +920,17 @@ its own included.
 And last, the model is handed a toy by a master of
 the old country — and the toy turns out to be a
 mirror held the other way. A mathematician of the
-first rank rebuilds, with a coding agent, the
+first rank makes again, with a coding agent, the
 logic textbook he made in 2018: a crafting game in
 which proofs are made, not read — statements as
 materials, the rules of logic as recipes, the goal
 as the item to be crafted. The rebuild dresses the
-moves in the prover's own names, so the hand
-learns Lean's words by playing; it renders the
+moves in the own names of Lean, so the hand learns the words of Lean by playing; it renders the
 position at every moment as a living Lean proof,
 its unfinished goal standing in the text as a
 sorry; and just for fun it lets the whole board be
 renamed into fantasy dress, the state untouched
-beneath. Where cluster Q's machines prove so that
+beneath. Where the machines of cluster Q prove so that
 no human need hold the moves, this game teaches a
 human to hold them — the same Lean, the opposite
 seat. The model holds the crafting, the position,
@@ -1288,11 +1287,12 @@ announces, not a paper)
   'Lean Grimoire' — Terence Tao (UCLA), 'What's
   new', 11 November 2026. The post, entire: the
   modernizing of his 2018 interactive textbook
-  'QED' — propositional and first-order logic
+  'QED' — the logic of statements and first-order logic
   taught as a crafting game — rebuilt with a
   coding agent, with an option to show an
   in-progress Lean proof of one's game state, a
-  fantasy mode, and an open call for playtesting.
+  fantasy mode, and an open call for the app
+to be tested by players.
   Read with it: the 2018 announcement of QED
   version 2.0, and the game itself
   (teorth.github.io/tao-web/apps/grimoire.html)
@@ -2195,7 +2195,7 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   positions add to it, that every reachable one is a
   sound partial derivation of a game being played;
   layers differ, and the concept cites the
-  foundation through its chapter's standoff, not by
+  foundation through the standoff of its chapter, not by
   merger); 1.2.205 into 1.2.201 (the skin against the
   live proof — both are dresses over one state, and
   they are kept apart because they dress different
@@ -2232,7 +2232,7 @@ Pass #1 — 2026-11-06, with Paper 005 (trigger: every 5 papers).
   repaired in this same pass (the coined words of
   its prose, 72 for 74 counted, and its standoff
   companions, 23 named to Chapter 24 for 24 standing
-  to Chapter 25; the registry's own claim for the
+  to Chapter 25; the claim the registry itself carries for the
   area already carried the counted figures). Action
   taken: cluster V founded (addendum below); the
   pass is logged here. Next pass due at Paper 020 or
@@ -2544,12 +2544,11 @@ map for cluster U (1.2.186-1.2.197): foundations
 Addendum — Study S009 (2026-11-13): cluster V
 founded — proof as craft: the crafting game
 (1.2.198); the position is a partial proof
-(1.2.199); recipes with the prover's own names
-(1.2.200); the live proof (1.2.201); the room an
+(1.2.199); recipes with the names of Lean (1.2.200); the live proof (1.2.201); the room an
 assumption opens (1.2.202); a lemma that becomes
 a recipe (1.2.203); the bench that offers only
 legal moves (1.2.204); the fantasy skin (1.2.205).
-The study's centre of gravity stands apart from
+The centre of gravity of the study stands apart from
 its neighbours: from cluster Q (theorem proving
 by machine — the same Lean, the opposite seat,
 the machine spending the names the game teaches);
@@ -7992,7 +7991,7 @@ key hangs inside the room it locks.
 # Concept: The crafting game — deduction taught as making
 Source: Study S009 (Chapter 26). NEW in Study S009.
 
-The textbook's one move of genre: a proof is a
+The one move of genre of the textbook: a proof is a
 thing made. The statements in hand are materials;
 the rules of logic are recipes, each naming what
 it takes in and what it yields; the goal is the
@@ -8027,7 +8026,8 @@ The game ends when the goal is crafted in the
 root room — the partial proof closes, and the
 assembled text of 1.2.201 ends in an exact, not a
 sorry. The machine is drawn at 1.5.2.
-# Concept: Recipes with the prover's own names — the moves are Lean's words
+# Concept: Recipes that carry the names of Lean
+— the moves are the words of the prover
 Source: Study S009 (Chapter 26). NEW in Study S009.
 
 The recipes are named as Lean names its own acts:
@@ -8035,14 +8035,14 @@ And.intro, And.left, And.right, Or.inl, Or.inr,
 Iff.intro, Iff.mp, Iff.mpr, modus_ponens,
 False.elim, absurd, Classical.em, Exists.intro,
 universal_instantiation, Eq.refl, and Eq.subst
-offered under the name rw, with the formers of the
-connectives themselves and the case_analysis and
+offered under the name rw, with the recipes that form
+the connective itself and the case_analysis and
 induction recipes beside them. The design choice
 is the refusal to invent a second vocabulary for
 the student: what the hand learns to reach for in
 the game is what the proof assistant calls the
 same act, so the game's skill is already addressed
-in the prover's terms, and there is no second
+in the terms of the prover, and there is no second
 language to leave behind on the way to real
 proofs. The naming is the bridge, and it is built
 into the moves themselves. In cluster Q (Paper
@@ -8057,14 +8057,12 @@ steps so far are set down as Lean, and the goal
 not yet crafted stands in the text as a sorry. A
 switch renders the same state in plain words
 instead — 'A and B', 'A implies B' — and the whole
-proof may be taken down as a .lean file that, in
-the page's own words, compiles on its own, the
+proof may be taken down as a .lean file that, in the own words of the page, compiles on its own, the
 plain reading carried in it as comments. Three
 properties give the device its weight. The
 rendering is of the state, not of a solution: it
 shows the proof as it stands, its gaps standing
-in it named. The Lean dress is checkable, not a
-picture: the file the game hands over is one a
+in it named. The Lean dress can be checked, not a picture: the file the game hands over is one a
 kernel will judge. And the dress is the reader's
 choice, thrown at a switch, over one underlying
 state that does not change with the viewing.
@@ -8072,53 +8070,50 @@ state that does not change with the viewing.
 Source: Study S009 (Chapter 26). NEW in Study S009.
 
 To craft an implication, the player opens a room
-inside the position. Inside the room the
-antecedent stands in hand as an assumption, and
+inside the position. Inside the room the front statement of the implication stands in hand as an assumption, and
 the work there may draw on everything outside as
-well; when the consequent is crafted inside, the
-room is closed, and outside it the player holds
-the implication, the assumption discharged. The
+well; when the statement the implication
+points to is crafted inside, the
+room is closed, and outside it the player holds the
+implication, its assumption set aside. The
 code keeps rooms as environments, each with its
-parent, and the live view of 1.2.201 flattens an
-open stack of them into a chain of binders. A
+parent, and the live view of 1.2.201 reads an open stack
+of them as a chain of binders. A
 negation is crafted by the same door, its room
 aiming at False. The room is where forward
 crafting meets the oldest shape of deduction: a
-proof inside a proof, sealed at its door, the
-sealing itself one of the moves.
-# Concept: A lemma that becomes a recipe — proved once, craftable after
+proof inside a proof, sealed at its door, the seal itself one of the moves.
+# Concept: A lemma that becomes a recipe — proved once, used as a move after
 Source: Study S009 (Chapter 26). NEW in Study S009.
 
-The code of the game carries a general unifier
-whose stated work is this: a solved lemma becomes
-a reusable recipe. The lemma, templated by the
-unifier over its particulars, joins the moves a
+The code of the game carries a general matcher whose stated work is this: a solved lemma becomes
+a reusable recipe. The lemma, templated by the matcher over its particulars, joins the moves a
 later position may apply — what was proved once,
 in one place, is promoted into the vocabulary of
 making everywhere after. The promotion is
 mechanical, not editorial: no one judges whether
 the lemma deserves its new standing; its shape,
-as the unifier reads it, decides. The shape is
+as the matcher reads it, decides. The shape is
 kin to the lemma pipeline of cluster Q (1.2.150),
-turned to the player's hand: there, lemmas are cut
+turned to the hand of the player: there, lemmas are cut
 so a machine can prove them; here, a lemma the
 player has proved comes back as a tool the player
 can wield. Where the line of worth should be
 drawn stands open at Q83.
-# Concept: The bench that offers only legal moves — legality by what is offered
+# Concept: The bench that offers only legal moves — kept legal by what is offered
 Source: Study S009 (Chapter 26). NEW in Study S009.
 
 The game is many-sorted, and each sort owns its
-operations, so the benches of terms and of
-formulas can offer only what is legal for the
+operations, so the bench of terms and
+the bench of formulas can offer only what is legal for the
 sorts in play. In the words of the design note in
 the code: an illegal move cannot be expressed,
 rather than having to be detected and rejected.
-Legality is carried by what is offered, not
+What is legal is fixed by what is offered, not
 enforced after the act. The sorts arrive staged
 across the book: a generic sort with no operations
-of its own; an abstract sort, a carrier with a
-membership relation; a magma, with a constant and
+of its own; an abstract sort, a set standing with a membership
+relation; a magma, with a constant and
 a map and no axioms; a group, the first sort whose
 theory carries axioms; and Nat, the first concrete
 sort, reached by import — each stage widening what
@@ -10557,9 +10552,8 @@ Builds on: a proof state and a tactic (1.3.162); types and terms (1.3.73).
 Natural deduction is the style of proof that works
 forward. It begins from hypotheses in hand. Its
 rules make new statements from old ones standing in
-hand. A statement made under an assumption is
-sealed into an implication when the assumption is
-discharged — set aside, its work done, as the room
+hand. A statement made under an assumption is sealed into an implication
+when the room closes on the assumption — set aside, its work done, as the room
 of 1.2.202 is closed. The proof is done when the
 goal stands among the things made. It is the style
 the crafting game of Study S009 teaches, and the
@@ -12662,7 +12656,7 @@ stack of open rooms (M2). Moves: apply a recipe to
 statements in hand and craft its yield; open a room;
 close a room; set a crafted statement aside. The
 terminal state: the goal crafted in the root room,
-whereupon the assembled proof of the position ends
+and then the assembled proof of the position ends
 in an exact and carries no sorry. The illegal
 combinations: none reachable — every move the table
 offers is a rule applied under its matcher, so a
@@ -12673,11 +12667,10 @@ M2 — the stack of rooms. States: a stack of
 environments, the root room holding the hypotheses
 and the goal, each room above it holding the
 assumption it was opened under and the work done
-inside. Moves: open a room by taking an antecedent
-as an assumption; craft inside, drawing on every
-room below; close the room, discharging its
-assumption into an implication standing in the room
-below. The illegal combinations: a room closed into
+inside. Moves: open a room by taking the
+front statement of an implication as an assumption; craft inside, drawing on every
+room below; close the room, sealing
+its assumption into an implication standing in the room below. The illegal combinations: a room closed into
 any room but its parent; a statement crafted inside
 a room escaping into the parent without the
 discharge that seals it. The live proof view reads
@@ -12685,8 +12678,7 @@ the stack as a chain of binders. Home: 26.1.2;
 concept 1.2.202.
 M3 — the promotion of a lemma. States: a lemma
 solved, standing as a local proved thing; the lemma
-templated by the general unifier over its
-particulars; the lemma standing as a recipe, among
+templated by the general matcher over its particulars; the lemma standing as a recipe, among
 the moves later positions may apply. Moves: the
 solving; the templating; the joining of the recipe
 table. The gap the design leaves open: the promotion
@@ -13766,7 +13758,7 @@ at 25.1.3.
 STUDY S009 — Lean Grimoire (Chapter 26). Terence
 Tao, of the University of California, Los Angeles
 — the author of the blog 'What's new', where the
-post stands, and of the textbook the post rebuilds:
+post stands, and of the textbook the post makes again:
 the game of 2018 and its rebuild of 2026 stand under
 his name, the rebuild made with a coding agent the
 post does not name. No tie to phext or to Will
@@ -21832,8 +21824,7 @@ Sources:
 What was read. The post 'Lean Grimoire' of Terence
 Tao, on his blog 'What's new'
 (terrytao.wordpress.com), 11 November 2026, filed
-under diversions and math.LO and tagged applets
-and Lean — read entire: its four paragraphs and
+under diversions and math.LO — read entire: its four paragraphs and
 the caption of its screenshot. With it, the links
 the post itself makes load-bearing: the
 announcement of 18 August 2018, 'QED version 2.0:
@@ -21845,24 +21836,24 @@ core of the game, read whole as text and closely
 where the claims of this chapter rest on it: its
 opening design notes, its table of recipes, its
 registry of sorts, its craft and discharge, its
-unifier, and its two emitters of Lean. The 2018
+matcher, and its two emitters of Lean. The 2018
 text itself stands at teorth.github.io/QED; its
 design is taken from its author's announcement of
-2018 and from the successor's own header, which
-names itself a QED successor.
+2018 and from the header of the successor itself,
+which names itself a QED successor.
 What the work is. QED (2018) was a Javascript
 interactive textbook whose purpose, in the words
-of the new post, was to teach propositional and
-first-order logic in the form of a crafting game,
+of the new post, was to teach the logic of
+statements and first-order logic in the form of a crafting game,
 where one applied various rules of logic to reach
 a desired conclusion from a given set of
 hypotheses; its announcement of 2018 records a
 complete set of deductive rules for first-order
 logic with equality, and its author at the limit
-of his programming, wishing the code repackaged
-for abler hands. In July 2026 the author began
-building mathematical applets with modern coding
-agents; the rebuild of QED is one of those
+of his programming, wishing the code to pass to
+more adept programmers. In July 2026 the author began
+to build, with modern coding agents, small programs
+for mathematical visualization; the rebuild of QED is one of those
 projects, taken up again and finished under the
 working title 'Lean Grimoire'. With a coding agent
 — the post does not name it — the game was rebuilt
@@ -21873,16 +21864,16 @@ statements become potions and mathematical
 expressions become scrolls. The screenshot of the
 post shows a nearly completed proof of the
 assertion A implies A and B, given A implies B.
-The post closes with a call, in its author's
-words: 'I would be interested in having some
-playtesting of this app to make it more useful as
-a means to teach logical proofs and/or Lean.'
+The post closes with a call for the app to be
+tested by players, in the words of its author, 'to
+make it more useful as a means to teach logical
+proofs and/or Lean'.
 # Study S009 — the delta: what the study adds, and what was checked
 WHAT IT ADDS (charter rule 6 — only what is new):
 Eight canonical concepts, cluster V founded
 (1.2.198-1.2.205): the crafting game (1.2.198);
 the position is a partial proof (1.2.199); recipes
-with the prover's own names (1.2.200); the live
+with the names of Lean (1.2.200); the live
 proof (1.2.201); the room an assumption opens
 (1.2.202); a lemma that becomes a recipe (1.2.203);
 the bench that offers only legal moves (1.2.204);
@@ -21900,24 +21891,22 @@ CHECKS RUN (the own receipts of the study):
   brought it here: every load-bearing phrase of
   26.1.1 stands in it — the 2018 textbook and its
   purpose, the rebuild with a coding agent, the
-  working title, the Lean option, the fantasy mode
-  and its two renamings, and the call for
-  playtesting, quoted whole.
+  working title, the Lean option, the fantasy mode, its
+potions and its scrolls, and the closing call of
+the post.
 - The machinery of the game read in its core code:
-  the recipe table counted from the code (the
-  recipes named at 1.2.200, with the formers of the
-  connectives); the sort registry read (the generic
+  the recipe table counted from the code (the recipes named at 1.2.200, with the recipes that
+form each connective); the sort registry read (the generic
   sort, the abstract sort of sets, the magma of
   Chapter 17, the group of Chapter 19 — the first
   sort whose theory carries axioms — and Nat of
   Chapter 20, the first concrete sort, reached by
   import); the emitters read — the live view sets
-  the uncrafted goal down as a sorry, and the page
+the goal not yet crafted down as a sorry, and the page
   offers the whole proof for taking down as a .lean
-  file in the page's own words 'that compiles on
-  its own'; the unifier's own note read, that a
-  solved lemma becomes a reusable recipe; and the
-  design note of the benches read, that an illegal
+  file in the own words of the page, 'that compiles
+on its own'; the note of the matcher read, that a
+  solved lemma becomes a reusable recipe; and the design note of the bench read, that an illegal
   move cannot be expressed.
 - The crossing of 200 concepts inside this
   taking-in (197 to 205) made Restructure Pass #10
@@ -21934,7 +21923,7 @@ Checked by Emise at intake, 2026-11-13. The check is kept where the study chapte
 WHO THE WORK NAMES. The post and the game stand
 under one name: Terence Tao, of the University of
 California, Los Angeles, writing on his own blog.
-The rebuild was made, in the post's words, 'with a
+The rebuild was made, in the words of the post, 'with a
 coding agent'; the agent is not named, and this
 check names none.
 WHAT WAS CHECKED. (1) The whole text of the post
@@ -21963,8 +21952,8 @@ tweets) for the author: three hits on the bare
 name — a news note of 2015, that the author had
 solved a famous problem, shared from a news
 account; a jest of 2024 addressed to another man,
-in which the name stands as a byword for strength;
-and a like-sounding acronym of Will's own coinage
+in which the name stands for strength itself;
+and a like-sounding acronym of his own making
 in 2025 (TAOPDD), which is not the man. No
 exchange, no reply, no thread, in either
 direction.
@@ -21991,8 +21980,8 @@ its unfinished places standing in the text as
 sorry, named as gaps rather than hidden by polish.
 Finding, not amendment: a record whose in-progress
 proof state could be viewed as it is written —
-each drawing's Lean state shown with its unproved
-places standing in it — would hand a reader of the
+the Lean state of each drawing shown with its places not yet
+proved standing in it — would hand a reader of the
 record what the game hands the student: the state,
 legible at every step, including the steps not yet
 taken. The charter is not changed by this study;
@@ -22000,8 +21989,8 @@ the finding is filed where the keeping can use it.
 (2) HELD GROUND, WEIGHED. Cluster M — learning by
 building (1.2.89-1.2.97) — SUPPORTED, and given a
 second instrument: the crafting game is building
-whose every step is a checked deduction, so the
-learner's product and the learner's proof are one
+whose every step is a checked deduction, so
+what the learner makes and what the learner proves are one
 artifact. Cluster Q — theorem proving by machine
 (1.2.139-1.2.158) — SUPPORTED as the complementary
 pole: Paper 014's machines prove so that no human
@@ -22014,29 +22003,29 @@ as structure (1.2.171-1.2.175) — stands neighbour
 by subject and divided by stance: there, logic is
 read in other structures; here, logic is done, and
 its structures are positions in a game. And
-cluster B is touched once, lightly: the rebuilder
-of this textbook was a coding agent — in Study
+cluster B is touched once, lightly: the agent that rebuilt
+this textbook was a coding agent — in Study
 S008 the harness stood measured as a learner and
 found at zero; here a harness stands as the maker
 of a teaching instrument. The contrast is noted;
 no claim is carried on it.
 (3) FINDING — THE BENCH AND THE RECORD. The game
 never lets an illegal state be written: its
-benches offer only legal moves, and detection has
+bench offers only legal moves, and detection has
 nothing to detect. The standing record of this
 tracker takes the opposite road: any standing may
 be written, and accuracy over what was written is
 proved after the fact, at each drawing. The study
 files the contrast without a winner. Prevention
 fits a closed world, whose moves can be listed in
-advance; the record's world is open — new kinds of
+advance; the world of the record is open — new kinds of
 claim arrive with new work — and a bench for it
 would have to be rebuilt at every arrival. But the
-game prices what the record's road costs: every
+game prices what the road of the record costs: every
 after-the-fact proof is work a bench never does,
 and the price is paid at every drawing this
 tracker makes. The question stands open at Q84.
-(4) THE SKIN, AND THIS HOUSE'S OWN WAGER. The
+(4) THE SKIN, AND THE OWN WAGER OF THIS HOUSE. The
 fantasy mode is the author's own demonstration,
 offered as fun, that dress is a view: rename every
 noun and the machine stands. This house wagers the
@@ -22052,17 +22041,16 @@ Q81. The game teaches two things at once: the
 crafting of proofs, and the reading of a position
 — every state stands legible, its gaps named.
 Which of the two carries the learning? The
-playtesting the author calls for could be shaped
+testing by players that the author calls for could be shaped
 to tell them apart; until it is run, the design
 bets on both.
-Q82. The recipes carry the prover's own names, so
-the game's skill is addressed in Lean's terms from
+Q82. The recipes carry the names of Lean, so the
+game's skill is addressed in the terms of the prover from
 the first move. Does a player who masters the game
 then read real Lean proofs — is the transfer the
 names promise real, and by what measure would it
 be known?
-Q83. A solved lemma becomes a recipe by a
-unifier's templating, with no test of worth. Where
+Q83. A solved lemma becomes a recipe through a matcher, with no test of worth. Where
 should the line stand between a lemma worth
 promoting and one too narrow to reuse — and what
 should hold that gate: the shape of the lemma, the
@@ -22070,8 +22058,8 @@ judgment of the player, or a count of its uses?
 Q84. The bench keeps a closed world sound by
 never offering an illegal move; the standing
 record keeps an open one by proving accuracy after
-the fact. Could the writing of standings be benched
-— illegal standings unofferable at the moment of
+the fact. Could the writing of a standing be benched
+— an illegal standing never offered at the moment of
 writing — or does an audit need the possibility of
 error standing in the record, to check against?
 # Standoff references — Study S009 (Chapter 26)
@@ -22088,7 +22076,7 @@ Read these foundation scrolls (Ch.1 §3) to follow the claims of this chapter, i
 - 1.3.85 state machine (for the pass recorded at 26.1.2: three machines drawn at 1.5.2)
 
 Sources:
-- Tao, T. (2026). Lean Grimoire. 'What's new' (terrytao.wordpress.com), 11 November 2026. The post entire: the modernizing of QED, the rebuild with a coding agent, the Lean option, the fantasy mode, and the call for playtesting. Anchor: Chapter 26 (26.1.1-26.3.1); every claim of the chapter about the post is attributed to this source throughout.
-- Tao, T. (2026). Lean Grimoire, the game (working title). teorth.github.io/tao-web/apps/grimoire.html; its core, grimoire.js. The recipes, the sorts, the craft and discharge, the unifier, and the Lean emitters stand in the core. Anchor: 26.1.1; the concepts 1.2.198-1.2.205 rest on it.
-- Tao, T. (2018). QED version 2.0: an interactive text in first-order logic. 'What's new', 18 August 2018. The announcement of the ancestor: a complete set of deductive rules for first-order logic with equality, and its author's wish to repackage the code for abler hands. Anchor: 26.1.1.
-- Tao, T. (2018). QED, the interactive text itself. teorth.github.io/QED. Propositional logic, then first-order logic, taught as a crafting game. As described by its announcement; anchor: 1.2.198.
+- Tao, T. (2026). Lean Grimoire. 'What's new' (terrytao.wordpress.com), 11 November 2026. The post entire: the modernizing of QED, the rebuild with a coding agent, the Lean option, the fantasy mode, and the call for the app to be tested by players. Anchor: Chapter 26 (26.1.1-26.3.1); every claim of the chapter about the post is attributed to this source throughout.
+- Tao, T. (2026). Lean Grimoire, the game (working title). teorth.github.io/tao-web/apps/grimoire.html; its core, grimoire.js. The recipes, the sorts, the craft and discharge, the matcher, and the Lean emitters stand in the core. Anchor: 26.1.1; the concepts 1.2.198-1.2.205 rest on it.
+- Tao, T. (2018). QED version 2.0: an interactive text in first-order logic. 'What's new', 18 August 2018. The announcement of the ancestor: a complete set of deductive rules for first-order logic with equality, and its author's wish for the code to pass to more adept programmers. Anchor: 26.1.1.
+- Tao, T. (2018). QED, the interactive text itself. teorth.github.io/QED. The logic of statements, then first-order logic, taught as a crafting game. As described by its announcement; anchor: 1.2.198.
