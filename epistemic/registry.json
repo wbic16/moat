@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "8f2d05a34a0ea1f3f02d5bd9badc0c9e4873660b64bb8fd45c524fda543c8d94",
+ "phext_sha256": "0445e566ae991b8437729d0c96f14905a5f0541f8cdab3c3a43241c5297f4b52",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -5150,10 +5150,10 @@
   {
    "id": 644,
    "coordinate": "1.1.1/1.1.1/27.3.1",
-   "claim": "Standoff — Chapter 27 against the rest of the phext",
-   "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "Paper 017 (Google DeepMind document 36, 'AlphaProof Code', 2026-11-10)"
+   "claim": "Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own)",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
   }
  ]
 }
