@@ -4093,7 +4093,7 @@ pole — verification at the machine-code level
 (1.2.214): prove the compiled binary itself, owe the
 compiler and the translator nothing, and trust instead
 a written semantics of the processor and a tested
-specification. Each of the two ledgers is printed in
+specification. Each of the two is printed in
 full — this scroll is the ledger of the first pole,
 and 1.2.222 is the ledger of the second — and the
 claim this scroll holds is extended, not replaced:
@@ -23069,7 +23069,7 @@ plus the collision term the statement refuses to hide.
 Beneath both: the whole-run guarantees and the memory
 bound of 1.2.215.
 
-THE CAMPAIGN'S OWN NUMBERS. Six and a half million
+THE NUMBERS OF THE CAMPAIGN. Six and a half million
 lines of proof, written by the prover team (1.2.210)
 across the two libraries; five and a third million of
 them at the binary level. Prover teams ran at forty
