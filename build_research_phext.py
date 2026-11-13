@@ -1037,7 +1037,8 @@ to change its spread from point to point, and to grow
 tails too heavy to square. The answer comes as a
 coincidence: on the monotone class the least squares fit
 is the sign-test estimator of Baraud and Maillard, and so
-carries that estimator's price — twice the approximation
+carries the price of that estimator — twice the
+approximation
 error, plus the average absolute moment times a power of
 the degree over the count of points — under noise the old
 pricing never admitted. The same paper takes the
