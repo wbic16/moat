@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "702109110321e6b5dc2d11ba4fd4143288c36f0aceb99885473ca2f62eaf5f45",
+ "phext_sha256": "8f2d05a34a0ea1f3f02d5bd9badc0c9e4873660b64bb8fd45c524fda543c8d94",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -5134,10 +5134,10 @@
   {
    "id": 642,
    "coordinate": "1.1.1/1.1.1/27.2.1",
-   "claim": "Synthesis — the verified artifact, and the two poles of machine-checked trust",
+   "claim": "Synthesis — the verified artifact, and the two poles of machine-checked trust [synthesis]",
    "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "Paper 017 (Google DeepMind document 36, 'AlphaProof Code', 2026-11-10)"
+   "basis": "synthesis",
+   "evidence": "the scroll itself, labelled [synthesis] in its heading"
   },
   {
    "id": 643,

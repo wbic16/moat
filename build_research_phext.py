@@ -23620,8 +23620,9 @@ alone? The answer prices the method itself: whether
 machine-code verification is a campaign, run once at
 great cost, or a practice. (From 1.2.214.)
 """),
-    ("section", """# Standoff — Chapter 27 against the rest of the phext
+    ("section", """# Standoff references — Paper 017 (Chapter 27)
 
+Chapter 27 against the rest of the phext.
 FOUNDATIONS RELIED ON: machine code (1.3.212) and
 compiler (1.3.213), laid down by this chapter; the
 specification kit of Paper 006 (1.3.87-1.3.91); a proof
