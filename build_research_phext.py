@@ -14250,6 +14250,107 @@ piece: the first half of a piecewise translation (1.2.248),
 before the reading is extended to every formula. The word is
 Visser's, taken up by the paper of Chapter 31. First spent
 at Paper 020 (Chapter 31)."""),
+    ("scroll", """# Foundation: Kripke model — states, steps, and what holds where
+
+A Kripke model gives a logic of states and steps its
+ground. It holds: a set of states; for each single-step
+program, a relation between states — the pairs where one
+step of that program runs from the first state to the
+second; and a reading that says, for each letter, at
+which states the letter holds. A state together with its
+model is a pointed model. What a formula says is then
+read off the ground: a letter holds at a state when the
+reading puts it there; a box form over a program holds at
+a state when its words hold at every state the program's
+relation reaches from it. Every richer program reads off
+the same ground — a test holds a state in place, a choice
+joins two relations, one program after another chains
+them, and a star closes a relation under standing still
+and under chaining. Builds on: set, relation, and the
+everyday words state and step, which stand as they are.
+"""),
+    ("scroll", """# Foundation: bisimulation — states matched step for step
+
+A bisimulation between two states of a model (1.3.257),
+for a stock of letters and programs, is a pairing of
+states that never lets the two sides part. The pairing
+must hold the two states themselves; paired states must
+agree on every letter of the stock; and every step of a
+program of the stock from one side must be matched by a
+step of the same program from the other side to a state
+paired with the landing — and the same back again. Two
+states paired by such a matching agree on every formula
+of the stock: no formula can price them apart, since each
+of its steps can be shadowed on the other side. A
+bisimulation is the strong form of agreement; the weaker,
+bounded form — agreement up to a count of steps of depth —
+is priced at 1.2.266. Builds on: the Kripke model
+(1.3.257) and the everyday words pair and match.
+"""),
+    ("scroll", """# Foundation: semilinear set — a base, and steps of fixed sizes
+
+A semilinear set is a set of counts of the kind that
+arises when a process may repeat its steps: a finite
+joining of sets, each of the form of a base count plus
+any number of steps of each of a few fixed sizes — the
+base, and then the first size as many times as one likes,
+the second size as many times as one likes, and so on.
+The set of even counts is one: base zero, one step of
+size two. The set of all counts from some point on is
+one: a base, and a step of size one. By Parikh's theorem,
+the count of each letter in the words of a language of
+the context-free kind always lands in such a set; in the
+single-letter case the set of lengths of a program
+(1.2.264) is of this kind. Builds on: count, sum, and the
+everyday words base and step.
+"""),
+    ("scroll", """Defined word: interpolant (also: interpolants) — the
+middle formula of Craig interpolation (1.2.262): a
+formula in the shared vocabulary of two formulas, such
+that the first reads to it and it reads to the second,
+both readings valid. First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: test-free (also: the test-free fragment) —
+of a formula or a program of dynamic logic (1.2.260):
+holding no test at all; and, of the logic itself, the
+fragment that stands when the test builder is taken out
+(1.2.261). First spent at Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: countermodel (also: countermodels) — a
+model built to part two claims: a ground (1.3.257) where
+the one claim is met at one state and the other at
+another, so that a reading said to hold between them, or
+a middle term said to stand between them, is shown not
+to stand. The countermodel of this tracker at 1.2.265 is
+the one of Paper 021. First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: semilinear (also: semilinearity) — of a
+set of counts: standing as a finite joining of sets of a
+base plus steps of fixed sizes (1.3.259). First spent at
+Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: bisimulation (also: bisimulations) — a
+pairing of states of a model, matched step for step in
+both directions, whose paired states agree on the letters
+cared about (1.3.258). First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: propositional (also: propositionally) — of
+a logic or a letter: standing for whole claims that hold
+or fail at a state, as the letters of dynamic logic
+(1.2.260) do, against the names of things. First spent at
+Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: reflexive (also: reflexivity) — of a
+relation between states: holding of each state with
+itself, so that standing still counts as a run of length
+zero; a relation closed under standing still and under
+chaining is its reflexive transitive closure, the reading
+of the star in dynamic logic (1.2.260). First spent at
+Paper 021 (Chapter 32).
+"""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -18670,107 +18771,6 @@ phext is built by a script kept with the tracker, and
 every iteration of it is a commit in the record of the
 tracker itself (rule 11): no state of the phext stands without
 the commit that holds it."""),
-    ("scroll", """# Foundation: Kripke model — states, steps, and what holds where
-
-A Kripke model gives a logic of states and steps its
-ground. It holds: a set of states; for each single-step
-program, a relation between states — the pairs where one
-step of that program runs from the first state to the
-second; and a reading that says, for each letter, at
-which states the letter holds. A state together with its
-model is a pointed model. What a formula says is then
-read off the ground: a letter holds at a state when the
-reading puts it there; a box form over a program holds at
-a state when its words hold at every state the program's
-relation reaches from it. Every richer program reads off
-the same ground — a test holds a state in place, a choice
-joins two relations, one program after another chains
-them, and a star closes a relation under standing still
-and under chaining. Builds on: set, relation, and the
-everyday words state and step, which stand as they are.
-"""),
-    ("scroll", """# Foundation: bisimulation — states matched step for step
-
-A bisimulation between two states of a model (1.3.257),
-for a stock of letters and programs, is a pairing of
-states that never lets the two sides part. The pairing
-must hold the two states themselves; paired states must
-agree on every letter of the stock; and every step of a
-program of the stock from one side must be matched by a
-step of the same program from the other side to a state
-paired with the landing — and the same back again. Two
-states paired by such a matching agree on every formula
-of the stock: no formula can price them apart, since each
-of its steps can be shadowed on the other side. A
-bisimulation is the strong form of agreement; the weaker,
-bounded form — agreement up to a count of steps of depth —
-is priced at 1.2.266. Builds on: the Kripke model
-(1.3.257) and the everyday words pair and match.
-"""),
-    ("scroll", """# Foundation: semilinear set — a base, and steps of fixed sizes
-
-A semilinear set is a set of counts of the kind that
-arises when a process may repeat its steps: a finite
-joining of sets, each of the form of a base count plus
-any number of steps of each of a few fixed sizes — the
-base, and then the first size as many times as one likes,
-the second size as many times as one likes, and so on.
-The set of even counts is one: base zero, one step of
-size two. The set of all counts from some point on is
-one: a base, and a step of size one. By Parikh's theorem,
-the count of each letter in the words of a language of
-the context-free kind always lands in such a set; in the
-single-letter case the set of lengths of a program
-(1.2.264) is of this kind. Builds on: count, sum, and the
-everyday words base and step.
-"""),
-    ("scroll", """Defined word: interpolant (also: interpolants) — the
-middle formula of Craig interpolation (1.2.262): a
-formula in the shared vocabulary of two formulas, such
-that the first reads to it and it reads to the second,
-both readings valid. First spent at Paper 021
-(Chapter 32).
-"""),
-    ("scroll", """Defined word: test-free (also: the test-free fragment) —
-of a formula or a program of dynamic logic (1.2.260):
-holding no test at all; and, of the logic itself, the
-fragment that stands when the test builder is taken out
-(1.2.261). First spent at Paper 021 (Chapter 32).
-"""),
-    ("scroll", """Defined word: countermodel (also: countermodels) — a
-model built to part two claims: a ground (1.3.257) where
-the one claim is met at one state and the other at
-another, so that a reading said to hold between them, or
-a middle term said to stand between them, is shown not
-to stand. The countermodel of this tracker at 1.2.265 is
-the one of Paper 021. First spent at Paper 021
-(Chapter 32).
-"""),
-    ("scroll", """Defined word: semilinear (also: semilinearity) — of a
-set of counts: standing as a finite joining of sets of a
-base plus steps of fixed sizes (1.3.259). First spent at
-Paper 021 (Chapter 32).
-"""),
-    ("scroll", """Defined word: bisimulation (also: bisimulations) — a
-pairing of states of a model, matched step for step in
-both directions, whose paired states agree on the letters
-cared about (1.3.258). First spent at Paper 021
-(Chapter 32).
-"""),
-    ("scroll", """Defined word: propositional (also: propositionally) — of
-a logic or a letter: standing for whole claims that hold
-or fail at a state, as the letters of dynamic logic
-(1.2.260) do, against the names of things. First spent at
-Paper 021 (Chapter 32).
-"""),
-    ("scroll", """Defined word: reflexive (also: reflexivity) — of a
-relation between states: holding of each state with
-itself, so that standing still counts as a run of length
-zero; a relation closed under standing still and under
-chaining is its reflexive transitive closure, the reading
-of the star in dynamic logic (1.2.260). First spent at
-Paper 021 (Chapter 32).
-"""),
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
 Alex Imas (Google DeepMind; also U. Chicago), Andrew Koh (Google DeepMind;
