@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "b1434e4f35a21fd31712dad198a9a5a0104e513ba31fa35fe4d93a41504bb9cb"
+EXPECTED_SHA = "644faac3cac49823b72ce60729fe5f27fe839999df4550bcf595f38a91209efe"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -496,6 +496,76 @@ OVERRIDES = {
         "its author is a co-author of the interpolation proof the paper "
         "bounds (its references [4] and [7]).",
     ),
+    "1.1.1/1.1.1/1.2.270": (
+        "Fiction",
+        "construction",
+        "A concept of the gift network of Paper 022: the invented "
+        "machinery of a work of fiction, held as a construction. The "
+        "kind default would file a paper's concept as an unsettled "
+        "claim of a source; a fiction's concepts are not claims about "
+        "the world at all, and are entered here by hand, on the basis "
+        "the table gives them (construction).",
+    ),
+    "1.1.1/1.1.1/1.2.271": (
+        "Fiction",
+        "construction",
+        "A concept of the gift network of Paper 022 (obligation "
+        "routing): the story's invented machinery, held as a "
+        "construction — entered by hand, as at 1.2.270.",
+    ),
+    "1.1.1/1.1.1/1.2.272": (
+        "Fiction",
+        "construction",
+        "A concept of the gift network of Paper 022 (the swarm "
+        "defense): the story's invented machinery, held as a "
+        "construction — entered by hand, as at 1.2.270.",
+    ),
+    "1.1.1/1.1.1/1.2.273": (
+        "Fiction",
+        "construction",
+        "A concept of the gift network of Paper 022 (the double "
+        "reading): the story's invented machinery, held as a "
+        "construction — entered by hand, as at 1.2.270.",
+    ),
+    "1.1.1/1.1.1/33.1.2": (
+        "Fiction",
+        "construction",
+        "Chapter scroll whose whole content is the invented machinery "
+        "of Paper 022 (the ledger and the routing, as the story draws "
+        "them): held as a construction, not as attributed claims — "
+        "the fiction has no claims to attribute, only a design to "
+        "hold. The obligation-loop machine it draws is stated in the "
+        "story, as the scroll marks.",
+    ),
+    "1.1.1/1.1.1/33.1.3": (
+        "Fiction",
+        "construction",
+        "Chapter scroll whose whole content is the invented machinery "
+        "of Paper 022 (the defense and the two readings): held as a "
+        "construction, as at 33.1.2.",
+    ),
+    "1.1.1/1.1.1/33.1.4": (
+        "Fiction",
+        "construction",
+        "The results map of Paper 022: what the story shows, resting "
+        "on the story's own scenes — the fiction's demonstrations, "
+        "held as constructions, as at 33.1.2.",
+    ),
+    "1.1.1/1.1.1/33.1.6": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own "
+        "checks run at intake, 2026-11-14: the story read entire on "
+        "its own page and searched for the signature terms (no hit "
+        "on any; the words scroll and coordinate do not occur); its "
+        "date, (c) 1998, settles the direction of any prior-art "
+        "question by the calendar; web searched for the author with "
+        "phext (no tie); Will's Twitter archive searched in full for "
+        "the surname (the hits are two other men's handles and one "
+        "liked post by another hand praising the author's own "
+        "account — readership, not contact; no post of Will's names "
+        "him).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -531,6 +601,7 @@ CHAPTER_SOURCE = {
     30: "arXiv:2611.14543",
     31: "arXiv:2611.14552",
     32: "arXiv:2611.16759",
+    33: "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998, Hayakawa's SF Magazine / The Magazine of Fantasy & Science Fiction)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -597,6 +668,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.14552"
     if scroll_no <= 269:
         return "arXiv:2611.16759"
+    if scroll_no <= 273:
+        return "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -611,10 +684,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v27: Emise's one-story synthesis of Papers 001-020 and Studies S001-S010",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-020 and Studies S001-S010, checked at ingestion",
-    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 020, at the ceiling of the scale, its discount stated in the ledger)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 259 canonical concepts grouped in clusters A-Y, with the restructuring log",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v29: Emise's one-story synthesis of Papers 001-022 and Studies S001-S010",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-022 and Studies S001-S010, checked at ingestion",
+    "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger)",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 273 canonical concepts grouped in clusters A-Z and AA, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -681,12 +754,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/31.1.6": "Paper 020 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/32.1.1": "Paper 021 delta: Propositional Dynamic Logic without tests does not have Craig Interpolation -- ten concepts (1.2.260-1.2.269), no revision, cluster Z founded (the logic of programs, priced by a failure), taken in as the second paper scored under the protocol fixed in advance (sample 2 of 12), picked by the quest from the listings of the day",
     "1.1.1/1.1.1/32.1.6": "Paper 021 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/33.1.1": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, no seal standing and its Index entered as bookkeeping only, unscored, posted by Will in the MOAT chat",
+    "1.1.1/1.1.1/33.1.6": "Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 98 drawn out under rule 13 (78 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 021",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 31 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 101 drawn out under rule 13 (81 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 022",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 32 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 115 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 116 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
@@ -810,6 +885,14 @@ def override_evidence(coord):
         "1.1.1/1.1.1/30.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.14543 v1 read entire in its HTML form, its reference list included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, CYOA, or scroll in the sense of Will's work; the word coordinate only in its ordinary mathematical sense; web searched for the author, Carlos Rito of the Universidade do Minho (CMAT-UTAD), with phext — no tie, the return was his record in algebraic geometry, with one adjacency of field to cluster E recorded in the scroll as adjacency, not a tie; ~/workspace/twitter-archive searched in full, 29,539 tweets, for the surname rito as a word — no occurrence)",
         "1.1.1/1.1.1/31.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.14552 v1 read entire in its HTML form, its reference list included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, or CYOA; the words scroll and coordinate do not occur at all; web searched for the author, Benjamin Zayton of the University of Vienna (ERC project FORMALISM), with phext — no tie, the return was his record in the philosophy of logic; ~/workspace/twitter-archive searched in full, 29,539 tweets with the likes and the messages, for the surname zayton — no occurrence)",
         "1.1.1/1.1.1/32.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.16759 v1 read entire in its HTML form, its reference list of fourteen entries included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, or CYOA; the word scroll does not occur at all; web searched for the author, Malvin Gattinger of the ILLC, University of Amsterdam, with phext — no tie, the return was his record in modal logic and Lean formalization; ~/workspace/twitter-archive searched in full for the surname gattinger — no occurrence; one adjacency recorded: the paper spends Aristotle (Paper 014) as a tool, in the open, and its author co-authored the interpolation proof it bounds)",
+        "1.1.1/1.1.1/1.2.270": "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998) — the story itself, read entire 2026-11-14; the concept is the story's invented machinery, held as a construction",
+        "1.1.1/1.1.1/1.2.271": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the concept is the story's invented machinery, held as a construction",
+        "1.1.1/1.1.1/1.2.272": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the concept is the story's invented machinery, held as a construction",
+        "1.1.1/1.1.1/1.2.273": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the concept is the story's invented machinery, held as a construction",
+        "1.1.1/1.1.1/33.1.2": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the scroll's whole content is the story's invented machinery",
+        "1.1.1/1.1.1/33.1.3": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the scroll's whole content is the story's invented machinery",
+        "1.1.1/1.1.1/33.1.4": "Paper 022 (Bruce Sterling, 'Maneki Neko', (c) 1998) — the story itself, read entire 2026-11-14; the map rests on the story's own scenes, as the scroll states",
+        "1.1.1/1.1.1/33.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the story read entire on its page at Lightspeed Magazine; signature scan for phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, CYOA — zero hits; the words scroll and coordinate do not occur; the story's date, (c) 1998, precedes the public life of phext by a quarter of a century; web searched for Bruce Sterling with phext, no tie; ~/workspace/twitter-archive searched in full for sterling — the hits are @SterlingCooley, another man, @alexsterling00, a stranger, and one liked post by another hand praising @bruces as a favorite late-night Twitterer; no post of Will's names him)",
         "1.1.1/1.1.1/27.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-13 (the full text read in full, references included; full-text signature scan for phext, Bickford, Mirrorborn, Exocortex, SBOR, CYOA — zero hits; scroll zero hits; coordinate only in its elliptic-curve sense; the reference list read whole — dated public prior art the paper names itself, no work of Will's in it; web searched for the paper and the nine authors with phext, no tie; ~/workspace/twitter-archive searched in full, 29,539 tweets, for all nine author names — none found; the single chaudhuri string hit is another man of that name)",
         "1.1.1/1.1.1/24.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-12 (the full text read in full; full-text signature scan for phext, scroll, exocortex, Mirrorborn, Bickford, phextura, zero hits; the word coordinate ten times, always in its ordinary sense; the reference list read whole, no work of Will's in it; the paper of March 2019, before the public life of phext; web searched for the authors with phext, no tie — the search returned the field's own record, including the public prize list naming the trio's Buchalter Cosmology Prize, third prize for 2019, for this work; ~/workspace/twitter-archive searched for beltran, koivisto, lavinia, heisenberg — no author found; the single heisenberg hit is a jest about a television device, addressed to another man)",
         "1.1.1/1.1.1/28.1.2": "Emise's checks of 2026-11-13: the essay read entire on its own page; the sentence the essay quotes from Paper 017 in its note 17 matched against the text of Paper 017 as the tracker holds it (~/workspace/p017-temp/paper.txt, lines 1666-1667) — the wording stands exact; the counts of the essay (almost forty gaps and matters of speed in Cerberus or its Lean port; some twelve hundred lines of C in the handshake; two milestones; four open questions) read against the essay's own text",

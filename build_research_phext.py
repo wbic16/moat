@@ -15050,8 +15050,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-020 and Studies S001-S010, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 259 canonical concepts grouped in clusters A-Y, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022 and Studies S001-S010, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 273 canonical concepts grouped in clusters A-Z and AA, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -15319,11 +15319,11 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.265 — Defined word: propositional (also: propositionally) — of [stipulation]
 - 1.1.1/1.1.1/1.3.266 — Defined word: reflexive (also: reflexivity) — of a [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 98 drawn out under rule 13 (78 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 021 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 31 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 101 drawn out under rule 13 (81 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 022 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 32 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 115 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 116 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -15399,6 +15399,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/31.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/32.1.6 — Paper 021 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/32.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/33.1.6 — Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/33.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -15413,8 +15415,8 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v27: Emise's one-story synthesis of Papers 001-020 and Studies S001-S010 [synthesis]
-- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 020, at the ceiling of the scale, its discount stated in the ledger) [estimate]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v29: Emise's one-story synthesis of Papers 001-022 and Studies S001-S010 [synthesis]
+- 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
 - 1.1.1/1.1.1/1.2.2 — Concept: Competence [attributed]
@@ -15837,6 +15839,10 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/32.1.5 — Paper 021 — the delta: what this adds, and what was checked [attributed]
 - 1.1.1/1.1.1/32.2.1 — Paper 021 — synthesis: the builder that is the whole difference [synthesis] [synthesis]
 - 1.1.1/1.1.1/32.2.2 — Paper 021 — Open questions Q102-Q103 [open]
+- 1.1.1/1.1.1/33.1.1 — Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, no seal standing and its Index entered as bookkeeping only, unscored, posted by Will in the MOAT chat [attributed]
+- 1.1.1/1.1.1/33.1.5 — Paper 022 — the delta: what this adds, and what was checked [attributed]
+- 1.1.1/1.1.1/33.2.1 — Paper 022 — the house reading [synthesis] [synthesis]
+- 1.1.1/1.1.1/33.2.2 — Paper 022 — Open questions Q104-Q105 [open]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -15845,6 +15851,14 @@ Made on purpose, held as made. No entry stands here at the first writing
 it stands in Unknown on the say-so of the paper, not here. This scroll
 stands empty on purpose, so that the first scene of our own making is
 marked as made from the day it lands.
+
+- 1.1.1/1.1.1/1.2.270 — The favor ledger — the net machines remember every good deed [construction]
+- 1.1.1/1.1.1/1.2.271 — Obligation routing — the network sends each errand to the person placed to do it [construction]
+- 1.1.1/1.1.1/1.2.272 — The swarm defense — many small acts, and no center to strike [construction]
+- 1.1.1/1.1.1/1.2.273 — The double reading — a gift economy from inside, a conspiracy from outside [construction]
+- 1.1.1/1.1.1/33.1.2 — Paper 022 — the formal core: the ledger and the routing [construction]
+- 1.1.1/1.1.1/33.1.3 — Paper 022 — the formal core: the defense and the two readings [construction]
+- 1.1.1/1.1.1/33.1.4 — Paper 022 — the results map: what the story shows, and on what it rests [construction]
 """),
     ("scroll", """# Registry: transitions and receipts
 
