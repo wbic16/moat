@@ -2162,6 +2162,98 @@ there is nowhere to rise. NEW ESTIMATE, FOR THE
 LEDGER: the record stands at about 100% (range
 90-100) after Paper 022, held at the ceiling. The
 landing is not recorded as evidence for anything.
+
+REVISION OF THE NUMBER (2026-11-14, on Will's direction:
+"revise the progress bar to only reach 100% when you can
+reliably bin any piece of information into one of these
+four categories"). From this entry on, the number this
+ledger carries measures a different thing than every
+entry above it. The entries above stand as written —
+the band rule and its values are the history of the
+first measure, and nothing in them is rewritten. What
+changes is what the per cent counts.
+
+THE NEW MEASURE — THE SORTING OF WHAT ARRIVES. The
+registry holds four kinds of standing: True, False,
+Unknown, Fiction. The number now reads: how reliably can any
+piece of information that arrives be placed into
+exactly one of the four? It reaches 100 only when the
+placing is reliable for all four alike. The
+measure is kept as four gates, one for each standing,
+each gate scored by shown reliability on material that
+truly tries it: a gate met counts one, a gate half
+met counts a half, a gate unmet counts nothing, and
+the number is the mean of the four. The number moves
+only when the standing of a gate changes on evidence — not
+paper by paper, and not by the band.
+
+GATE OF TRUE — MET (one). Claims stand True on a
+verified ground, and the machinery that checks them
+has shown it can catch error: 46 entries stand
+verified in the registry, and the checking has caught
+real faults on the record — the claim carried in
+Paper 013's weighing, that the proof had been re-run
+on the whole registry, was found false on checking
+and corrected in the log of the quest; and the
+foundations of Paper 021, laid in the wrong section
+by a stale anchor, were caught by the converter of
+the shadow and repaired inside the pass.
+
+GATE OF UNKNOWN — MET (one). Claims stand Unknown on
+the right ground under it — attributed, synthesis,
+open, estimate — neither raised toward True nor let
+fall out of the book: 428 entries stand so. The
+discipline of the grounds has held through the proof
+of the registry after every paper, through 24 author
+checks, and through the audit of the evaluation of
+2026-11-14, which re-counted the whole record by
+script and found no fault in its arithmetic.
+
+GATE OF FICTION — HALF MET (a half). Invented
+material stands Fiction, with no leak of it into
+True or Unknown: the standing took its first
+entries at Paper 022, seven of them, and they stand
+clean. But they were entered by hand — the defaults
+of the table that draws the registry have no road
+to Fiction — and one fiction source is the whole of
+the trial so far. The gate stands met when fiction
+files through the machinery with no hand laid on
+it, and a second fiction source is placed clean.
+
+GATE OF FALSE — UNMET (nothing). Claims stand False
+on stated grounds — a counterexample, a break inside
+the claim itself, a collision with a held True: of
+the 793 entries of the registry, none stands False.
+The gate has never been tried: the stream this
+tracker eats arrives already cleaned by other
+hands — the listings pass their own keepers first,
+and the sources posted here were weighed before
+they were posted — so no claim that reaches the
+book has yet had to be refused by the book itself. The
+remedy is named and not yet run: a stream of
+rejected work — the mathematics listings of viXra —
+taken in as research, where false claims stand to
+be met on their arguments and priced. The gate
+stands met when filings stand False on stated
+grounds, and at least one of them still stands when it is
+read again.
+
+NEW ESTIMATE: the record stands at about 62%
+(range 55-70) after Paper 022, on the new measure:
+(1 + 1 + 0.5 + 0) / 4 = 62.5, stated as 62. THE
+FALL IS THE DOING OF THE DEFINITION, NOT OF THE
+MODEL: the number fell from 100 because the
+question changed — from how much surprise a paper
+still carries, to how reliably the house can sort
+what arrives — and on the new question two of the
+four gates stand short. Nothing the model holds
+was lost in the change; the territory the papers
+measured stands as the entries above record it.
+The test fixed in advance is untouched by this
+revision: under it the number was already kept for
+the ledger only, entering no score and no
+criterion, and its criteria price the seals, not
+this bar.
 @index
 key: section:concept-map
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -4099,6 +4191,26 @@ judgement lives, the kind defaults having no road to
 Fiction. A standing reachable only by hand is a fact
 about the instrument, and it stands recorded here and
 at 33.1.5.
+
+THE NUMBER GIVEN A NEW QUESTION (2026-11-14). The number the
+ledger carries (1.1.1/1.1.1/1.1.4) has been given a new
+question to answer, on Will's direction: it no
+longer measures the closing this list watches for.
+It now measures how reliably the house can place
+any piece of information into exactly one of the
+four kinds of standing of the registry — True,
+False, Unknown, Fiction — kept as four gates, of
+which True and Unknown stand met, Fiction stands
+half met, and False stands unmet: no entry of the
+793 stands False, and the gate has never been
+tried on the stream as it comes. On the new
+measure the ledger stands at about 62% (range
+55-70). The signs on this list are unchanged —
+the run of the Index, the axis events, and the
+calibration of the skim still watch the fixed
+point; only the meaning of the bar has moved.
+The full record of the change, with the grounds
+of each gate, stands at 1.1.4.
 @definition
 key: concept:intelligence-economic-definition
 warrant: citation px2:corpus:research#bibentry:arxiv-2611-05417 asserted-by emise basis mvo:attributed
@@ -39823,11 +39935,11 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: phextura absorption of Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998) over the converted post-021 corpus (780 body scrolls)
-transaction: 13 inserts, 15 replaces, 0 removes (Body) + bibliography insert + registry redraw
+source: phextura transaction for the Oracle revision of 2026-11-14 (Will's direction: the Research Oracle number redefined — it reaches 100 only when any piece of information can be reliably placed into exactly one of True, False, Unknown, Fiction) over the converted post-022 corpus (793 body scrolls)
+transaction: 0 inserts, 2 replaces, 0 removes (Body) + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 57d6e077b0d20d96d125a5231e81ec69ba7058fef7d7f097c6c8b37b1c9070b8
+source: research.phext sha256 af8c4adb3dc372370bfe1b80f4c1c24d65fc53e39d4e040207b172e9776d5a6e
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -39847,7 +39959,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 717
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:bf9baf56ff9827020037f5d848037ac4
+corpus-checksum: xxh3-128:a9a6d55458811495411a2ab7b415a036
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -40613,5 +40725,8 @@ minted: 22 keys at Paper 021 absorption (bibentry:arxiv-2611-16759, concept:agre
 aliases: none
 tombstones: none
 minted: 6 keys at Paper 022 absorption (bibentry:paper-022, concept:obligation-routing-the-network-sends-each-errand-to-the-person, concept:the-double-reading-a-gift-economy-from-inside-a-conspiracy-from, concept:the-favor-ledger-the-net-machines-remember-every-good-deed, concept:the-swarm-defense-many-small-acts-and-no-center-to-strike, section:chapter-33, ...)
+aliases: none
+tombstones: none
+minted: 0 keys at the Oracle revision of 2026-11-14 (the number of ledger 1.1.4 redefined as binning reliability across the four standings; two Body replaces, no new objects)
 aliases: none
 tombstones: none
