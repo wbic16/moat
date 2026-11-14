@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 41619,
-  "title": "World-model narrative \u2014 v27 (after Paper 020, 2026-11-14)"
+  "chars": 42847,
+  "title": "World-model narrative \u2014 v28 (after Paper 021, 2026-11-14)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 22430,
+  "chars": 23621,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 28810,
+  "chars": 30320,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 61791,
+  "chars": 63319,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 31412,
+  "chars": 34109,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -1325,8 +1325,58 @@
   "title": "The biequivalence \u2014 sorts done without, proved as an equivalence of bicategories"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.260",
+  "chars": 1728,
+  "title": "Propositional dynamic logic \u2014 a logic whose formulas talk about programs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.261",
+  "chars": 1439,
+  "title": "Test-free PDL \u2014 the fragment with the test taken out"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.262",
+  "chars": 1714,
+  "title": "Craig interpolation \u2014 a property of a logic, priced by a shared language"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.263",
+  "chars": 1556,
+  "title": "The counterexample validity \u2014 two sets of formulas that cannot be met, and with nothing between them"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.264",
+  "chars": 1811,
+  "title": "Execution lengths \u2014 a program read by the lengths it can run"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.265",
+  "chars": 1402,
+  "title": "The countermodel \u2014 one model that holds the two sets at two states"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.266",
+  "chars": 1522,
+  "title": "Agreement up to a depth \u2014 two states no shallow formula can part"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.267",
+  "chars": 1376,
+  "title": "The failure, and its spread \u2014 no interpolation without tests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.268",
+  "chars": 1454,
+  "title": "The test at the pre-interpolant \u2014 where the whole logic spends its question mark"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.269",
+  "chars": 1652,
+  "title": "The machine-found counterexample \u2014 a failed repair, turned around"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 3783,
+  "chars": 4030,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -2641,7 +2691,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 55355,
+  "chars": 57433,
   "title": "Area: State machines"
  },
  {
@@ -2651,17 +2701,17 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 8220,
+  "chars": 9045,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 19749,
+  "chars": 20837,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 19811,
+  "chars": 20661,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2673,6 +2723,56 @@
   "coordinate": "1.1.1/1.1.1/1.5.8",
   "chars": 3403,
   "title": "How this Oracle was built \u2014 the structure, plainly (2 of 2)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.9",
+  "chars": 956,
+  "title": "Foundation: Kripke model \u2014 states, steps, and what holds where"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.10",
+  "chars": 882,
+  "title": "Foundation: bisimulation \u2014 states matched step for step"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.11",
+  "chars": 811,
+  "title": "Foundation: semilinear set \u2014 a base, and steps of fixed sizes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.12",
+  "chars": 274,
+  "title": "Defined word: interpolant (also: interpolants) \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.13",
+  "chars": 271,
+  "title": "Defined word: test-free (also: the test-free fragment) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.14",
+  "chars": 391,
+  "title": "Defined word: countermodel (also: countermodels) \u2014 a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.15",
+  "chars": 192,
+  "title": "Defined word: semilinear (also: semilinearity) \u2014 of a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.16",
+  "chars": 228,
+  "title": "Defined word: bisimulation (also: bisimulations) \u2014 a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.17",
+  "chars": 248,
+  "title": "Defined word: propositional (also: propositionally) \u2014 of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.5.18",
+  "chars": 352,
+  "title": "Defined word: reflexive (also: reflexivity) \u2014 of a"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.1",
@@ -3753,5 +3853,50 @@
   "coordinate": "1.1.1/1.1.1/31.3.1",
   "chars": 875,
   "title": "Standoff references \u2014 Paper 020 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.1",
+  "chars": 2398,
+  "title": "Paper 021 \u2014 Propositional Dynamic Logic without tests does not have Craig Interpolation (Gattinger)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.2",
+  "chars": 3014,
+  "title": "Paper 021 \u2014 the formal core: the logic, the property, and the pair with nothing between them"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.3",
+  "chars": 3213,
+  "title": "Paper 021 \u2014 the formal core: lengths, the countermodel, and agreement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.4",
+  "chars": 3374,
+  "title": "Paper 021 \u2014 the results map: what stands proved, and on what it rests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.5",
+  "chars": 8044,
+  "title": "Paper 021 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.6",
+  "chars": 1900,
+  "title": "Paper 021 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.2.1",
+  "chars": 1759,
+  "title": "Paper 021 \u2014 synthesis: the builder that is the whole difference [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.2.2",
+  "chars": 1392,
+  "title": "Paper 021 \u2014 Open questions Q102-Q103"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.3.1",
+  "chars": 669,
+  "title": "Standoff references \u2014 Paper 021 stands on these foundations"
  }
 ]

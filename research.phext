@@ -1076,8 +1076,8 @@ the skim
 on the Index for this one paper — stands in its chapter,
 computed by script.
 
-Paper 021 stays on the logic ground, and founds a cluster
-of its own there: the logic of programs, priced by what
+Paper 021 stays on the logic ground, and a cluster
+of its own is founded there: the logic of programs, priced by what
 can be said between its own formulas. A note from
 Amsterdam takes up the question the proof of 2026 left
 open: full dynamic logic has Craig interpolation — for
@@ -1085,12 +1085,13 @@ every valid reading, a middle formula in the shared
 language — and the fragment with the test taken out, the
 paper shows, does not. The whole failure is carried by
 one validity, on one program and its star, whose two
-sides cannot be met and cannot be parted by any test-free
-middle formula; the model that parts them hides its two
+sides cannot be met, and no test-free
+middle formula can stand between them; the model that
+holds the two sides at two of its states hides its two
 chains from each other so well that no formula of any
 fixed depth can tell its two meeting states apart. And
 the counterexample was found by a machine: a checked
-proof of the whole logic's theorem, with the test struck
+proof of the theorem of the whole logic, with the test struck
 out of its syntax, broke at exactly the definition the
 theorem spends the test on, and the failed repair, turned
 around, handed the search its answer. Ten concepts found
@@ -2049,7 +2050,7 @@ test now running is the instrument that prices the skim, and
 its criteria stand fixed in advance over twelve papers, of
 which this is the first.
 
-THE WEIGHING AFTER THE THIRTEENTH — Paper 021 (2026-11-14,
+THE NEXT WEIGHING — Paper 021 (2026-11-14,
 taken in by the quest from the listings of the day). FOR
 THE LEDGER ONLY, under the test fixed in advance: the
 ledger records the band and its step, and the statement
@@ -3269,7 +3270,7 @@ the middle formula that cannot be found — where every
 neighbour cluster holds a logic by what it proves or
 what it means. The calls at the founding: cluster S
 NEIGHBOUR — a logic held as an object with a semantics
-is S's ground since Study S007 (1.2.171), and the new
+is the ground of cluster S since Study S007 (1.2.171), and the new
 logic stands on Kripke ground, not in a category; the
 kinship is of stance, not of machinery, and is priced as
 a neighbour call, not an extension. Cluster F NEIGHBOUR
@@ -3937,9 +3938,9 @@ expanding-mean rules (Index 0.0627, count 10.0 over
 Papers 008-020; the same-cluster rule falling back to
 that global mean, no scored paper standing in the
 founded cluster) miss the Index by 0.0256 and the count
-by 0.0 — the mean's count lands on the filed count
-exactly — their axis Brier at 0.0947. The skim's axis
-Brier stands at 0.0225. On the Index the skim stands
+by 0.0 — the count of the mean lands on the filed count
+exactly — their axis Brier at 0.0947. The axis
+Brier score of the skim stands at 0.0225. On the Index the skim stands
 ahead of every flat rule on this paper, for the first
 time in the sample; on the count it stands behind the
 expanding means. The calibration at n=10, the window
@@ -3948,13 +3949,13 @@ the Index miss stands at 0.0180 — Paper 011's miss
 leaves the window and this paper's 0.0109 enters it.
 The running tally of the sample, against the criteria
 fixed in advance: two papers scored of twelve; the
-Index misses stand at 0.0187 and 0.0109 against the flat
-rule's 0.0037 and 0.0128 — the pooled ratio the first
-criterion prices is not yet a verdict at n=2, and is
+Index misses stand at 0.0187 and 0.0109 against 0.0037 and 0.0128
+for the flat rule — the ratio over the two papers together, which the first
+criterion prices, is not yet a verdict at n=2, and is
 recorded here as a tally, not a reading. Intervals: one
 of two covered. Axis: no axis-positive paper has yet
-arrived in the sample; the axis part stands untested,
-as the protocol provides. Two papers of twelve is a
+arrived in the sample; the axis part stands not yet
+tested, as the protocol provides. Two papers of twelve is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
 # Concept: Intelligence (economic definition)
@@ -16905,7 +16906,7 @@ dead, by hand and by machine prover, until the machine
 halts at the one definition that cannot be repaired.
 From the halting state the goal turns: the failed
 repairs are spent as hints toward a counterexample.
-Gap: the turn is a human's move, not the machine's —
+Gap: the turn is the move of a human, not the machine's —
 nothing in the repair states that the halting point is
 a theorem waiting to be flipped, rather than a repair
 not yet found. Home: 32.1.4; concept 1.2.269. [stated —
@@ -18201,9 +18202,9 @@ University of Amsterdam — modal logic: dynamic
 epistemic logic, model checking, and proofs in Lean —
 who stands among the authors of the work this paper
 answers, the proof that PDL has interpolation and its
-Lean formalization, and whose paper takes that result's
-fragment question and settles it with a counterexample
-found by machine. No tie to phext or to Will found —
+Lean formalization, and whose paper takes the fragment
+question of that result and answers it with a
+counterexample found by machine. No tie to phext or to Will found —
 the paper holds no phext term in its text or its
 references, the archive holds no Gattinger, and no use
 of the work of Will without naming found. One adjacency
