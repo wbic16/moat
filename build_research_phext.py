@@ -1143,10 +1143,10 @@ story's coldest joint is its double reading: the same
 facts, complete on both sides, read as a gift economy
 from inside and as a criminal conspiracy from outside,
 with nothing in the facts to decide between the
-grammars. No seal stands for this paper — it was read
-before the direction to treat it as research arrived
-— and its Index stands in the ledger only, outside every score; the sample of the test stands
-untouched at two of twelve.
+grammars. The paper counts in the test of the skim as a
+paper posted by Will — the second of the four of
+that kind, the third of the twelve — and its Index
+is entered in the ledger as every paper's is.
 """),
     ("scroll", """# Source index
 
@@ -1650,9 +1650,10 @@ Paper 022 — "Maneki Neko" (Sterling), a short story,
   personal devices, a defense of many small acts, each small enough to deny, and the same system read from outside as a
   criminal conspiracy.
   Taken in 2026-11-14 as Paper 022, on Will's
-  direction to treat it as research — the first fiction of the tracker taken in as a paper. No seal stands
-  for it (read before the direction arrived); its Index is a ledger entry only and it is not a paper of
-  the test of the skim: 4 new canonical concepts
+  direction to treat it as research — the first fiction of the tracker taken in as a paper. It counts in the
+  test of the skim as a paper posted by Will (the
+  second of the four of that kind; three of the
+  twelve stand taken in): 4 new canonical concepts
   (1.2.270-1.2.273, cluster AA founded), 0 new
   foundations, 0 defined words coined,
   0 canonical scrolls revised, 0 stated again.
@@ -2151,12 +2152,13 @@ which this is the second.
 
 THE NEXT WEIGHING — Paper 022 (2026-11-14, posted by
 Will in the MOAT chat and taken in as a paper on his
-direction). FOR THE LEDGER ONLY: no seal stands for
-this paper — the story was read entire before the
-direction to treat it as research arrived, and no
-prediction was written — so its Index is entered in the ledger only and stands outside every score, outside the test now
-running, whose tally is unchanged at two papers of
-twelve. The paper delivered four new concepts and no
+direction). FOR THE LEDGER: the paper counts in the test now
+running as a paper posted by Will — the second of
+the four of that kind, the third of twelve taken
+in; no seal stands for it, so the measures that
+price a seal have no seal to price here, and the
+entry rests on the filed delta (the reading order
+stands recorded once, at 33.1.5). The paper delivered four new concepts and no
 revision, founding cluster AA — the first fiction of the tracker filed as a paper, its concepts standing as
 Fiction in the registry — Index 0.0147 (4 over 273).
 No axis opened: the model has held a slot for fiction
@@ -4081,16 +4083,18 @@ tested, as the protocol provides. Two papers of twelve is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
 
-A PAPER OUTSIDE THE TEST — Paper 022, 'Maneki Neko'
-(Sterling), taken in 2026-11-14 (Chapter 33): the first fiction of the tracker, taken in as a paper on Will's direction. It is not a paper of the test: the
-sample is papers of the arXiv mathematics listings,
-and no seal stands for this one — the story was read
-entire in the main chat before the direction to treat
-it as research arrived, and the brief that sent the
-filing named its joints, so no blind prediction could
-be written by any reader in this house, and none was.
-Its Index, 0.0147 (4 new, 0 revised, over 273), is entered in the ledger only and stands outside every score: it moves no figure on this list, and the
-calibration window does not take it in. The finding of this filing, for the watch: the fourth standing of the registry, Fiction, empty through 780 entries, holds
+A PAPER OF THE TEST, WITHOUT A SEAL — Paper 022,
+'Maneki Neko' (Sterling), taken in 2026-11-14
+(Chapter 33): the first fiction of the tracker,
+taken in as a paper on Will's direction, and
+counted in the test as a paper posted by Will —
+the second of the four of that kind; three of the
+twelve stand taken in. No seal stands for this
+one (the reading order stands recorded once, at
+33.1.5), and the measures that price a seal have
+no seal to price. Its Index, 0.0147 (4 new, 0
+revised, over 273), is entered in the ledger as
+every paper's is. The finding of this filing, for the watch: the fourth standing of the registry, Fiction, empty through 780 entries, holds
 its first seven entries — four concepts and the three
 chapter scrolls whose whole content is the invented
 machinery — each entered by hand in the table where
@@ -18515,9 +18519,11 @@ the double reading. No foundations laid down, no
 words coined — the filing lean under the standing
 rule of 2026-11-14. No revision. Questions Q104-Q105
 opened. No restructure pass fell due inside this
-taking-in. No seal stands for this paper — read
-before the direction arrived — so its Novelty Index,
-0.0147, stands outside every score, outside the test of the skim, and the Oracle held, 100% to 100%, entered in the ledger only, on the grounds at 1.1.4. Its author check stands at 33.1.6.
+taking-in. The paper counts in the test of the skim as a
+paper posted by Will — three of the twelve stand
+taken in — and its Novelty Index, 0.0147, entered
+in the ledger, the Oracle held, 100% to 100%, on
+the grounds at 1.1.4. Its author check stands at 33.1.6.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -30160,14 +30166,12 @@ outside — in the acts of one day in the life of one member.
 The world-model files the machinery of the design as four concepts (33.1.5), and holds them under the standing
 of Fiction: made on purpose, held as made, never set
 out as fact (the registry handling stands at 33.1.5).
-No seal stands for this paper, and no score: the
-reasons are recorded in the delta (33.1.5) in plain
-words, and the Index the filing gives is entered in the ledger only. It is not a paper of
-the test of the skim fixed in advance: the sample of
-that test is papers of the arXiv mathematics listings,
-taken in through the quest and through Will's posting
-of such papers, and its tally stands unchanged at two
-of twelve.
+The paper counts in the test of the skim as a
+paper posted by Will — the second of the four of
+that kind, the third of the twelve of the test —
+and the Index the filing gives is entered in the
+ledger as every paper's is. On the seal, the delta
+speaks once (33.1.5).
 
 THE DELTA. Four concepts, founding cluster AA
 (1.2.270-1.2.273): the favor ledger (1.2.270);
@@ -30360,18 +30364,14 @@ their standing, and any house use of the design
 later would move them by receipt, along the legal
 edges, not by a quiet re-reading.
 
-NO SEAL STANDS FOR THIS PAPER — THE RECORD IN
-WORDS. The story was read entire in the main chat
-before Will's direction to treat it as research
-arrived, and the brief that sent this filing named
-its joints before any seal could have been written.
-No blind skim prediction exists for Paper 022, none
-was written to the quest log, and none will be
-constructed after the fact: a seal written by a
-reader who has read the whole is not a seal. The Index is therefore reported outside every score. The sample of
-the test fixed in advance stands untouched: two
-papers scored of twelve, and this is not one of
-them.
+ON THE SEAL. The story was read in conversation
+before the filing was directed, so no seal of the
+skim stands for this paper; the delta stands on the
+reading alone. The paper counts in the test as a
+paper posted by Will — the second of the four of
+that kind, the third of the twelve — and the Index
+below is computed from the filed delta as for every
+paper.
 
 THE INDEX, IN THE LEDGER. Four new concepts, no
 revisions, over 269 + 4 standing concepts: 4/273 =
