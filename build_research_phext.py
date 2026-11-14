@@ -4231,6 +4231,28 @@ where it is right, is filed and stands, even
 where the fine points of the working fail. And
 the evidence that tries the gate of False is
 expected to arrive by this stream.
+
+DIRECTION RECORDED (2026-11-14, Will): "MOAT heats
+up thought space so individual claims can be
+pulled out of papers. the process of ingesting a
+paper spaghettifies it into these four categories.
+your score as a researcher grows along those
+dimensions for introducing novelty to the Oracle."
+THE EDGE AS RECORDED: a paper does not survive
+its taking-in as a unit. It is heated until its
+claims come apart, and each claim is placed in
+one of the four kinds of standing on its own
+grounds. What a researcher brings the Oracle is
+counted the same way: a score in four parts, one
+for each kind of standing — True, False, Unknown,
+Fiction — grown by the novelty their filings
+place in each. From the next taking-in, the delta
+scroll of each chapter (x.1.5) carries a NOVELTY
+BY AUTHOR line for each author of the work, and
+the running score stands on the researcher's
+entry among the researchers (1.5.6). The first
+drawing of the scores stands there, drawn this
+date from the delta scrolls as filed.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -18668,6 +18690,46 @@ the record, not a gap quietly left: no verdict is carried
 for a check that was never run. Will is not an entry
 here: the stream is his, the works are theirs.
 
+THE NOVELTY SCORES (Will, 2026-11-14: "your score
+as a researcher grows along those dimensions for
+introducing novelty to the Oracle"). Each score
+here is kept in four parts — True, False,
+Unknown, Fiction — one for each kind of standing,
+and grows by the novelty a researcher's works
+place in each kind. The parts are counted so:
+True — claims and concepts of a filing that stand
+True, or stand verified; False — claims placed
+False on stated grounds; Unknown — concepts
+standing Unknown, and the questions a filing
+opened; Fiction — concepts and devices standing
+Fiction. The whole of a work's parts is carried
+by each of its authors in full: the score is a
+standing, not a share.
+FIRST DRAWING (2026-11-14). The scores below were
+drawn this date from the chapter delta scrolls
+as filed — the new concepts and the questions
+opened that the deltas state, the concepts placed
+by the standing they hold in the registry — and
+not re-derived claim by claim. On that basis,
+True opens at nothing for every researcher: the
+deltas state concepts and questions, not counts
+of claims standing True — the True part grows
+from the next filing, whose delta states what
+it verified. False opens at nothing for every
+researcher, and that is its true value in this
+record: no claim among the 793 entries stands
+False. The drawing is made for the authors of
+the two works that brought the most novelty of
+this record — Paper 014, with its twenty-two
+names, and Paper 017, with its nine — and for
+Bruce Sterling, in whom the Fiction part opens.
+Every other researcher's score is drawn at their
+next taking-in, from the same basis, before that
+filing's growth is added. From the next taking-in,
+each delta scroll carries a NOVELTY BY AUTHOR
+line for each author, and the scores here are
+brought up to date in the same pass.
+
 PAPER 001 (Chapter 2; 'Organizing Intelligence'):
 Alex Imas — not checked, predates rule 15.
 Andrew Koh — not checked, predates rule 15.
@@ -18911,6 +18973,11 @@ line — and cites it fully, its own three public
 posts among the rest. No tie to phext or to Will
 found; no use of Will's work without naming
 found. The record of the check stands at 21.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14): each
+of the twenty-two named above stands at True 0,
+False 0, Unknown 24, Fiction 0 — the drawn parts
+of Paper 014 (20 concepts and 4 questions, all
+standing Unknown), carried by each name in full.
 
 Paper 015 — Frahm and Shepelyansky (Chapter 22), CHECKED
 2026-11-11 (record: 22.1.6). Klaus M. Frahm and Dima L.
@@ -18987,6 +19054,11 @@ phext term, the archive holds none of the nine, and
 the work stands on dated public prior art it names
 itself. No use of Will's work without naming found.
 The record of the check stands at 27.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14): each
+of the nine named above stands at True 0, False
+0, Unknown 21, Fiction 0 — the drawn parts of
+Paper 017 (17 concepts and 4 questions, all
+standing Unknown), carried by each name in full.
 
 STUDY S010 — Abstraction considered helpful (Chapter 28).
 Math, Inc. — the house stands as the author: the essay carries
@@ -19083,6 +19155,13 @@ Will's likes carry another reader's praise of the
 author's account as a favorite late-night voice —
 readership, one way, in the open. The record of the
 check stands at 33.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14):
+True 0, False 0, Unknown 2, Fiction 7 — the
+drawn parts of Paper 022: its four concepts and
+the three chapter scrolls of its invented
+machinery, standing Fiction (7), and its two
+questions, standing Unknown. The Fiction part of
+every score in this record opens in this entry.
 
 THE COUNT: 116 named researchers and three companies — 99
 across the 22 papers; 16 named for the studies
