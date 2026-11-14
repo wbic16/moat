@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "5d455acf632c783a3fbeae88f45bd91f055d201d786f43cde2c47499ac8f5c9a"
+EXPECTED_SHA = "cf27ac484ce83a13cc35315d33609e714385b96736078d2c9359979a1753ce5b"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -531,10 +531,10 @@ def concept_source(scroll_no):
         return "Study S009 (Terence Tao, 'Lean Grimoire', terrytao.wordpress.com, 2026-11-11)"
     if scroll_no <= 222:
         return "Paper 017 (Google DeepMind document 36, 'AlphaProof Code', 2026-11-10)"
-    if scroll_no <= 236:
-        return "arXiv:2611.17082"
     if scroll_no <= 229:
         return "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
+    if scroll_no <= 236:
+        return "arXiv:2611.17082"
     return "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
 
 

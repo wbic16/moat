@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "5d455acf632c783a3fbeae88f45bd91f055d201d786f43cde2c47499ac8f5c9a",
+ "phext_sha256": "cf27ac484ce83a13cc35315d33609e714385b96736078d2c9359979a1753ce5b",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -1833,7 +1833,7 @@
    "claim": "Concept: Specification engineering — the discipline of the statement",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 230,
@@ -1841,7 +1841,7 @@
    "claim": "Concept: The agreed semantic model — one meaning, held in common",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 231,
@@ -1849,7 +1849,7 @@
    "claim": "Concept: Validated, not verified — a semantics is a definition",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 232,
@@ -1857,7 +1857,7 @@
    "claim": "Concept: Structure lost by lowering — what the lower level cannot say",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 233,
@@ -1865,7 +1865,7 @@
    "claim": "Concept: The envelope of allowed builds — a meaning wider than any one binary",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 234,
@@ -1873,7 +1873,7 @@
    "claim": "Concept: Refinement between two semantics — two meanings, one authority",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 235,
@@ -1881,7 +1881,7 @@
    "claim": "Concept: The loaded definition — intent rides in a hypothesis",
    "status": "Unknown",
    "basis": "attributed",
-   "evidence": "arXiv:2611.17082"
+   "evidence": "Study S010 (Math, Inc., 'Abstraction considered helpful', math.inc/position, 2026)"
   },
   {
    "id": 236,
