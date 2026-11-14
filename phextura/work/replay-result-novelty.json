@@ -1,0 +1,38 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 0,
+  "removed": 0
+ },
+ "pre_body": 793,
+ "post_body": 793,
+ "inserts": 0,
+ "replaces": 2,
+ "removes": 0,
+ "changed_coords": [
+  "1.1.1/1.1.1/1.1.6",
+  "1.1.1/1.1.1/1.5.6"
+ ],
+ "tx_by_class": {
+  "detection-list": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  }
+ },
+ "compared_same": 832,
+ "compared_diff": [],
+ "replay_scrolls": 834,
+ "post_scrolls": 834,
+ "replay_checksum": "b4ea7576ea852e60edd378220ab28f88",
+ "post_checksum": "0a7393032bfc0f93c4a96f7c306e02ae",
+ "new_keys_minted": 0,
+ "bib_inserts": 0,
+ "ni_note": "not an ingestion \u2014 a mechanism drawing; no NI arises and none is reconciled",
+ "bar_note": "the Oracle bar is untouched by this pass and is not restated here"
+}

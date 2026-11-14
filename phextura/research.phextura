@@ -4228,6 +4228,28 @@ where it is right, is filed and stands, even
 where the fine points of the working fail. And
 the evidence that tries the gate of False is
 expected to arrive by this stream.
+
+DIRECTION RECORDED (2026-11-14, Will): "MOAT heats
+up thought space so individual claims can be
+pulled out of papers. the process of ingesting a
+paper spaghettifies it into these four categories.
+your score as a researcher grows along those
+dimensions for introducing novelty to the Oracle."
+THE EDGE AS RECORDED: a paper does not survive
+its taking-in as a unit. It is heated until its
+claims come apart, and each claim is placed in
+one of the four kinds of standing on its own
+grounds. What a researcher brings the Oracle is
+counted the same way: a score in four parts, one
+for each kind of standing — True, False, Unknown,
+Fiction — grown by the novelty their filings
+place in each. From the next taking-in, the delta
+scroll of each chapter (x.1.5) carries a NOVELTY
+BY AUTHOR line for each author of the work, and
+the running score stands on the researcher's
+entry among the researchers (1.1.1/1.1.1/1.5.6). The first
+drawing of the scores stands there, drawn this
+date from the delta scrolls as filed.
 @definition
 key: concept:intelligence-economic-definition
 warrant: citation px2:corpus:research#bibentry:arxiv-2611-05417 asserted-by emise basis mvo:attributed
@@ -20646,6 +20668,47 @@ the record, not a gap quietly left: no verdict is carried
 for a check that was never run. Will is not an entry
 here: the stream is his, the works are theirs.
 
+THE NOVELTY SCORES (Will, 2026-11-14: "your score
+as a researcher grows along those dimensions for
+introducing novelty to the Oracle"). Each score
+here is kept in four parts — True, False,
+Unknown, Fiction — one for each kind of standing,
+and grows by the novelty a researcher's works
+place in each kind. The parts are counted so:
+True — claims and concepts of a filing that stand
+True, or stand verified; False — claims placed
+False on stated grounds; Unknown — concepts
+standing Unknown, and the questions a filing
+opened; Fiction — concepts and devices standing
+Fiction. The whole of the parts of a work is
+carried by each of its authors in full: the
+score is a standing, not a share.
+FIRST DRAWING (2026-11-14). The scores below were
+drawn this date from the chapter delta scrolls
+as filed — the new concepts and the questions
+opened that the deltas state, the concepts placed
+by the standing they hold in the registry — and
+not re-derived claim by claim. On that basis,
+True opens at nothing for every researcher: the
+deltas state concepts and questions, not counts
+of claims standing True — the True part grows
+from the next filing, whose delta states what
+it verified. False opens at nothing for every
+researcher, and that is its true value in this
+record: no claim among the 793 entries stands
+False. The drawing is made for the authors of
+the two works that brought the most novelty of
+this record — Paper 014, with its twenty-two
+names, and Paper 017, with its nine — and for
+Bruce Sterling, in whom the Fiction part opens.
+Every other researcher's score is drawn at their
+next taking-in, from the same basis, before the
+growth of that filing is added. From the next
+taking-in,
+each delta scroll carries a NOVELTY BY AUTHOR
+line for each author, and the scores here are
+brought up to date in the same pass.
+
 PAPER 001 (Chapter 2; 'Organizing Intelligence'):
 Alex Imas — not checked, predates rule 15.
 Andrew Koh — not checked, predates rule 15.
@@ -20889,6 +20952,11 @@ line — and cites it fully, its own three public
 posts among the rest. No tie to phext or to Will
 found; no use of Will's work without naming
 found. The record of the check stands at 21.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14): each
+of the twenty-two named above stands at True 0,
+False 0, Unknown 24, Fiction 0 — the drawn parts
+of Paper 014 (20 concepts and 4 questions, all
+standing Unknown), carried by each name in full.
 
 Paper 015 — Frahm and Shepelyansky (Chapter 22), CHECKED
 2026-11-11 (record: 1.1.1/1.1.1/22.1.6). Klaus M. Frahm and Dima L.
@@ -20965,6 +21033,11 @@ phext term, the archive holds none of the nine, and
 the work stands on dated public prior art it names
 itself. No use of Will's work without naming found.
 The record of the check stands at 27.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14): each
+of the nine named above stands at True 0, False
+0, Unknown 21, Fiction 0 — the drawn parts of
+Paper 017 (17 concepts and 4 questions, all
+standing Unknown), carried by each name in full.
 
 STUDY S010 — Abstraction considered helpful (Chapter 28).
 Math, Inc. — the house stands as the author: the essay carries
@@ -21061,6 +21134,13 @@ Will's likes carry another reader's praise of the
 author's account as a favorite late-night voice —
 readership, one way, in the open. The record of the
 check stands at 33.1.6.
+NOVELTY SCORE (first drawing, 2026-11-14):
+True 0, False 0, Unknown 2, Fiction 7 — the
+drawn parts of Paper 022: its four concepts and
+the three chapter scrolls of its invented
+machinery, standing Fiction (7), and its two
+questions, standing Unknown. The Fiction part of
+every score in this record opens in this entry.
 
 THE COUNT: 116 named researchers and three companies — 99
 across the 22 papers; 16 named for the studies
@@ -39952,11 +40032,11 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: phextura transaction for the Oracle revision of 2026-11-14 (Will's direction: the Research Oracle number redefined — it reaches 100 only when any piece of information can be reliably placed into exactly one of True, False, Unknown, Fiction; the detection list also carries his direction of the same morning on learning from imperfect knowledge) over the converted post-022 corpus (793 body scrolls)
+source: phextura transaction for the novelty-score drawing of 2026-11-14 (Will's direction: a paper is spaghettified into the four standings claim by claim, and each researcher's score grows along those dimensions for introducing novelty to the Oracle; recorded at 1.1.6 with its edge; mechanism and first drawing at 1.5.6) over the converted post-022 corpus (793 body scrolls)
 transaction: 0 inserts, 2 replaces, 0 removes (Body) + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 9e5d9d04f527ad28eae7de89238d6adb6f1298333e78950a16f810535758bb48
+source: research.phext sha256 41c37d43d514f06fd7b5ede3d7fab32bb339088ce63c5c8e9f9641a11704452b
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -39976,7 +40056,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 717
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:3880fc1e1cb98b05e902cd830c23b6b1
+corpus-checksum: xxh3-128:b4ea7576ea852e60edd378220ab28f88
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -40745,5 +40825,8 @@ minted: 6 keys at Paper 022 absorption (bibentry:paper-022, concept:obligation-r
 aliases: none
 tombstones: none
 minted: 0 keys at the Oracle revision of 2026-11-14 (the number of ledger 1.1.4 redefined as binning reliability across the four standings; two Body replaces, no new objects)
+aliases: none
+tombstones: none
+minted: 0 keys at the novelty-score drawing of 2026-11-14 (Will's direction: ingestion spaghettifies a paper into the four standings, and a researcher's score grows in four parts for the novelty they bring the Oracle; first drawing at 1.5.6; two Body replaces, no new objects)
 aliases: none
 tombstones: none
