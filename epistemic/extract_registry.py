@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "57d6e077b0d20d96d125a5231e81ec69ba7058fef7d7f097c6c8b37b1c9070b8"
+EXPECTED_SHA = "afefa551be02b2fe43093ea5db136e32640c9ee4c95ad18ad70ffd5203b0bcff"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -431,6 +431,35 @@ OVERRIDES = {
         "in full (29,539 tweets) for math.inc, Memarian, Sewell, "
         "Lamport, Cerberus, WireGuard, Galois (no hit on any).",
     ),
+    "1.1.1/1.1.1/34.1.2": (
+        "True",
+        "verified",
+        "Study delta whose load-bearing content is the CHECKS RUN "
+        "section: the book read entire in the recovered text (Watson's "
+        "introduction, the fourteen chapters, the glossary scanned); "
+        "the recovery itself checked (three samples against the page "
+        "images, true English prose where the item's own text layer is "
+        "corrupt); the page the link named (leaf 18) pinned from its "
+        "image as page 5 of the introduction; the counts the filing "
+        "states (seven concepts, three words coined, no foundations, "
+        "Restructure Pass #14 at 280 concepts) read against the "
+        "filing itself, 2026-11-14.",
+    ),
+    "1.1.1/1.1.1/34.1.3": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own "
+        "checks run at intake, 2026-11-14: Will's Twitter archive "
+        "searched in full (29,539 tweets and the likes) for "
+        "vimalakirti, kumarajiva and burton watson (no hit on any; "
+        "the Watson hits are IBM's machine and a jest); the recovered "
+        "text of the book searched for the terms of the house (no "
+        "hit; the word scroll once, in its ordinary sense); web "
+        "searched for the translator with phext (no tie — the return "
+        "was his bibliography and his life record); the calendar "
+        "read (the translation of 406 and the English of 1997 both "
+        "long before phext).",
+    ),
     "1.1.1/1.1.1/29.1.6": (
         "True",
         "verified",
@@ -602,6 +631,7 @@ CHAPTER_SOURCE = {
     31: "arXiv:2611.14552",
     32: "arXiv:2611.16759",
     33: "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998, Hayakawa's SF Magazine / The Magazine of Fantasy & Science Fiction)",
+    34: "Study S011 (the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version, MLBD edition)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -670,6 +700,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.16759"
     if scroll_no <= 273:
         return "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998)"
+    if scroll_no <= 280:
+        return "Study S011 (the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version, MLBD edition)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -684,10 +716,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v29: Emise's one-story synthesis of Papers 001-022 and Studies S001-S010",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-022 and Studies S001-S010, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v30: Emise's one-story synthesis of Papers 001-022 and Studies S001-S011",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-022 and Studies S001-S011, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 273 canonical concepts grouped in clusters A-Z and AA, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 280 canonical concepts grouped in clusters A-Z, AA and AB, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -746,6 +778,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/27.1.6": "Paper 017 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/28.1.1": "Study S010 source record: 'Abstraction considered helpful', a position essay of Math, Inc. (math.inc/position), read entire 2026-11-13",
     "1.1.1/1.1.1/28.1.3": "Study S010 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/34.1.1": "Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the scan's own text layer proved corrupt",
+    "1.1.1/1.1.1/34.1.2": "Study S011 delta: seven concepts founding cluster AB, three words coined, no foundations, Restructure Pass #14 run at 280 concepts, no NI (charter rule 12)",
+    "1.1.1/1.1.1/34.1.3": "Study S011 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/29.1.1": "Paper 018 delta: Isotonic least squares is robust to heteroscedasticity, unimodal least squares is not -- seven concepts (1.2.230-1.2.236), no revision, cluster O extended at its own object, taken in as the eleventh paper of the Thirst (rule 17), picked by the quest from the listings of the day",
     "1.1.1/1.1.1/29.1.6": "Paper 018 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/30.1.1": "Paper 019 delta: Fast Computation of the Kippenhahn Hypersurface of a Joint Numerical Range -- eleven concepts (1.2.237-1.2.247), no revision, cluster Y founded (the dual, computed), taken in as the twelfth paper of the Thirst (rule 17), posted by Will in the MOAT chat",
@@ -757,11 +792,11 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/33.1.1": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, counted in the test as a paper posted by Will (the second of the four of that kind, the third of the twelve), posted by Will in the MOAT chat",
     "1.1.1/1.1.1/33.1.6": "Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 101 drawn out under rule 13 (81 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 022",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 32 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 105 drawn out under rule 13 (85 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S011",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 33 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 116 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 118 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
@@ -849,6 +884,8 @@ def classify(coord, text):
             return ("True", "verified", src + "; the post read entire on its own page, and the game read in its core (grimoire.js, read whole as text and closely where the claims of the chapter rest on it) by Emise at the study, 2026-11-13")
         if chapter == 28:
             return ("True", "verified", src + "; the essay read entire on its own page by Emise at the study, 2026-11-13")
+        if chapter == 34:
+            return ("True", "verified", src + "; the book read entire in a text recovered by Emise at the study, 2026-11-14 — the scan's own text layer corrupt (read with the Sanskrit pack over an English book), the book read again by machine from its page images with the English pack on aletheia-core, three samples checked against the page images and found true English prose; the page the link named (leaf 18) pinned from its image")
         return ("True", "verified", src + "; read and measured by Emise at the study, 2026-11-06")
     return ("Unknown", "attributed", src)
 
@@ -860,11 +897,11 @@ def override_evidence(coord):
         "1.1.1/1.1.1/9.1.2": "~/workspace/h5i-repo-study/STUDY.md (Emise's measurements; h5i-error and h5i-wire built locally, 46/46 tests pass)",
         "1.1.1/1.1.1/10.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list read in full; full-text signature scan, zero hits; web search of the lead authors with phext, no tie; ~/workspace/twitter-archive searched for all twelve surnames, no author found)",
         "1.1.1/1.1.1/11.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-07 (reference list of 49 read in full; full-text signature scan, zero hits; web searched for the authors and for Zyphra with phext, no tie; ~/workspace/twitter-archive searched for all six surnames, no author found — the only string hits were 'dawes' inside @rockhardawesome)",
-        "1.1.1/1.1.1/1.5.5": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3), the Oracle ledger (1.1.4) and the concept map and restructuring log (1.1.5) of this phext; every date, title, chapter, Novelty Index, axis flag, Oracle estimate and pass placement compared line by line; re-checked in Restructure Pass #5 (2026-11-09) at the taking-in of Paper 008, whose entry was added from the same records; re-checked in Restructure Pass #6 (2026-11-09) at the taking-in of Paper 010, whose entry was added from the same records; re-checked in Restructure Pass #8 (2026-11-11) at the taking-in of Paper 015, whose entry was added from the same records; re-checked in Restructure Pass #9 (2026-11-12) at the taking-in of Paper 016, whose entry was added from the same records",
+        "1.1.1/1.1.1/1.5.5": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3), the Oracle ledger (1.1.4) and the concept map and restructuring log (1.1.5) of this phext; every date, title, chapter, Novelty Index, axis flag, Oracle estimate and pass placement compared line by line; re-checked in Restructure Pass #5 (2026-11-09) at the taking-in of Paper 008, whose entry was added from the same records; re-checked in Restructure Pass #6 (2026-11-09) at the taking-in of Paper 010, whose entry was added from the same records; re-checked in Restructure Pass #8 (2026-11-11) at the taking-in of Paper 015, whose entry was added from the same records; re-checked in Restructure Pass #9 (2026-11-12) at the taking-in of Paper 016, whose entry was added from the same records; re-checked in Restructure Pass #14 (2026-11-14) at the taking-in of Study S011, whose entry was added from the same records",
         "1.1.1/1.1.1/15.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (all 45 references read in full; full-text signature scan for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits; web: both authors on MIT mathematics pages, a search joining their names to phext found no tie; ~/workspace/twitter-archive searched for blakey and krutowski, no hits)",
         "1.1.1/1.1.1/16.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (all 21 references read in full; full-text signature scan for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits; web: the authors are a standing celestial-mechanics line between Chile and Florida, a search joining their names to phext found no tie; ~/workspace/twitter-archive searched for crespo, vidarte, zapata, abdrabou, no hits)",
         "1.1.1/1.1.1/17.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-09 (all 40 references read in full; full-text signature scan for phext, Bickford, scroll, exocortex, Mirrorborn, zero hits; web: Jain's own page at the University of Washington states this paper's line as his current work, Braun at RIKEN AIP in Imaizumi's team, Imaizumi at Tokyo/RIKEN/Kyoto, a search joining their names to phext found no tie; ~/workspace/twitter-archive searched for imaizumi, saksham, guillaume braun, off-policy, onsager, doubly robust, no hits)",
-        "1.1.1/1.1.1/1.5.6": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3) and the chapter source records (2.1.1, 3.1.1, 4.1.1, 5.1.1, 6.1.1, 7.1.1, 8.1.1, 9.1.1, 10.1.1, 11.1.1, 12.1.1) for names and works, and against the author-check scrolls (10.1.6, 11.1.6, 12.1.3) for the three checks that stand run; re-checked in Restructure Pass #5 (2026-11-09): the Paper 008 entry added from the author check at 15.1.6, and the count of checks that stand run brought to six (Papers 006, 007, 008; Studies S004, S005, S006); re-checked in Restructure Pass #6 (2026-11-09): the Paper 010 entries added from the author check at 17.1.6, and the count of checks that stand run brought to eight (Papers 006, 007, 008, 009, 010; Studies S004, S005, S006); re-checked in Restructure Pass #8 (2026-11-11): the Paper 015 entry added from the author check at 22.1.6, the count of named researchers brought to 96, and the count of checks that stand run brought to thirteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015; Studies S004, S005, S006); re-checked in Restructure Pass #9 (2026-11-12): the Paper 016 entry added from the author check at 24.1.6, the count of named researchers brought to 100, and the count of checks that stand run brought to fifteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016; Studies S004, S005, S006, S007)",
+        "1.1.1/1.1.1/1.5.6": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3) and the chapter source records (2.1.1, 3.1.1, 4.1.1, 5.1.1, 6.1.1, 7.1.1, 8.1.1, 9.1.1, 10.1.1, 11.1.1, 12.1.1) for names and works, and against the author-check scrolls (10.1.6, 11.1.6, 12.1.3) for the three checks that stand run; re-checked in Restructure Pass #5 (2026-11-09): the Paper 008 entry added from the author check at 15.1.6, and the count of checks that stand run brought to six (Papers 006, 007, 008; Studies S004, S005, S006); re-checked in Restructure Pass #6 (2026-11-09): the Paper 010 entries added from the author check at 17.1.6, and the count of checks that stand run brought to eight (Papers 006, 007, 008, 009, 010; Studies S004, S005, S006); re-checked in Restructure Pass #8 (2026-11-11): the Paper 015 entry added from the author check at 22.1.6, the count of named researchers brought to 96, and the count of checks that stand run brought to thirteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015; Studies S004, S005, S006); re-checked in Restructure Pass #9 (2026-11-12): the Paper 016 entry added from the author check at 24.1.6, the count of named researchers brought to 100, and the count of checks that stand run brought to fifteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016; Studies S004, S005, S006, S007); re-checked in Restructure Pass #14 (2026-11-14): the Study S011 entries added from the author check at 34.1.3, the count of named researchers brought to 118, and the count of checks that stand run brought to twenty-five (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016, 017, 018, 019, 020, 021, 022; Studies S004, S005, S006, S007, S008, S009, S010, S011)",
         "1.1.1/1.1.1/12.1.2": "the checks recorded in the scroll itself, run by Emise 2026-11-08 (the article read in full at phrack.org; the shellcode byte string counted from the printed text — 45 characters, 46 bytes with the ending zero byte, matching the article's own assembly listing; the printed runs of examples 2-3 and exploits 2-3 read against the mechanics they are said to show)",
         "1.1.1/1.1.1/13.1.2": "~/workspace/astryx-study/STUDY.md (Emise's study of the repo from its contents, 2026-11-09: the tree of the head counted via the host's index and via the opened copy; the README claims read against the counts; a bounded install attempted and stopped, no test run)",
         "1.1.1/1.1.1/14.1.2": "~/workspace/tinytorch-study/STUDY.md (Emise's study of TinyTorch from its site and code, 2026-11-09: the tree counted; the build surface counted from the sources; the workflow installed and run for module 01 on both the exercise and default paths, the complete gate run end to end, the sequence guard shown)",
@@ -897,6 +934,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/24.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-12 (the full text read in full; full-text signature scan for phext, scroll, exocortex, Mirrorborn, Bickford, phextura, zero hits; the word coordinate ten times, always in its ordinary sense; the reference list read whole, no work of Will's in it; the paper of March 2019, before the public life of phext; web searched for the authors with phext, no tie — the search returned the field's own record, including the public prize list naming the trio's Buchalter Cosmology Prize, third prize for 2019, for this work; ~/workspace/twitter-archive searched for beltran, koivisto, lavinia, heisenberg — no author found; the single heisenberg hit is a jest about a television device, addressed to another man)",
         "1.1.1/1.1.1/28.1.2": "Emise's checks of 2026-11-13: the essay read entire on its own page; the sentence the essay quotes from Paper 017 in its note 17 matched against the text of Paper 017 as the tracker holds it (~/workspace/p017-temp/paper.txt, lines 1666-1667) — the wording stands exact; the counts of the essay (almost forty gaps and matters of speed in Cerberus or its Lean port; some twelve hundred lines of C in the handshake; two milestones; four open questions) read against the essay's own text",
         "1.1.1/1.1.1/28.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-13 (whole-text machine search of the essay for phext, phextura, Bickford, Mirrorborn, Exocortex, SBOR, CYOA, scroll — no hit on any; the reference list read — the field's own line, no work of Will's; web searched for Math, Inc. with phext, no tie; ~/workspace/twitter-archive searched in full, 29,539 tweets, for math.inc, Memarian, Sewell, Lamport, Cerberus, WireGuard, Galois — no hit on any)",
+        "1.1.1/1.1.1/34.1.2": "Emise's reading and recovery of 2026-11-14: the book read entire in the text recovered on aletheia-core (the item's PDF read again from its page images with the English pack after its own text layer proved corrupt — read with the Sanskrit pack over an English book); samples at three points checked against the page images and found true English prose; leaf 18 pinned from its image as page 5 of Watson's introduction; the counts of the filing read against the filing itself; Restructure Pass #14 logged at 1.1.5",
+        "1.1.1/1.1.1/34.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (~/workspace/twitter-archive searched in full — 29,539 tweets and the file of likes — for vimalakirti, kumarajiva, burton watson: no hit on any; the name Watson stands only for IBM's machine and in a jest; the recovered text of the book searched for phext, exocortex, coordinate, lattice, Bickford: no hit on any, the word scroll once in the sense of copies of the sutra; web searched for Burton Watson with phext, no tie; the dates read: Kumarajiva 344-413, the translation of 406, the English translation first published 1997)",
     }[coord]
 
 

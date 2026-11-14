@@ -15388,8 +15388,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022 and Studies S001-S010, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 273 canonical concepts grouped in clusters A-Z and AA, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022 and Studies S001-S011, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 280 canonical concepts grouped in clusters A-Z, AA and AB, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -15656,12 +15656,15 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.264 — Defined word: bisimulation (also: bisimulations) — a [stipulation]
 - 1.1.1/1.1.1/1.3.265 — Defined word: propositional (also: propositionally) — of [stipulation]
 - 1.1.1/1.1.1/1.3.266 — Defined word: reflexive (also: reflexivity) — of a [stipulation]
+- 1.1.1/1.1.1/1.3.267 — Defined word: bodhisattva — one who has set his [stipulation]
+- 1.1.1/1.1.1/1.3.268 — Defined word: sutra — a book that carries a [stipulation]
+- 1.1.1/1.1.1/1.3.269 — Defined word: nondualism — the teaching that [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 101 drawn out under rule 13 (81 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 022 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 32 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 105 drawn out under rule 13 (85 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S011 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 33 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 116 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 118 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -15739,6 +15742,10 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/32.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/33.1.6 — Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/33.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/34.1.1 — Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the scan's own text layer proved corrupt [verified]
+- 1.1.1/1.1.1/34.1.2 — Study S011 delta: seven concepts founding cluster AB, three words coined, no foundations, Restructure Pass #14 run at 280 concepts, no NI (charter rule 12) [verified]
+- 1.1.1/1.1.1/34.1.3 — Study S011 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/34.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -15751,7 +15758,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v29: Emise's one-story synthesis of Papers 001-022 and Studies S001-S010 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v30: Emise's one-story synthesis of Papers 001-022 and Studies S001-S011 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -16023,6 +16030,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.267 — The failure, and its spread — no interpolation without tests [attributed]
 - 1.1.1/1.1.1/1.2.268 — The test at the pre-interpolant — where the whole logic spends its question mark [attributed]
 - 1.1.1/1.1.1/1.2.269 — The machine-found counterexample — a failed repair, turned around [attributed]
+- 1.1.1/1.1.1/1.2.274 — The lay teacher — authority from understanding, not from office [attributed]
+- 1.1.1/1.1.1/1.2.275 — Emptiness — things have no nature of their own, and emptiness is itself empty [attributed]
+- 1.1.1/1.1.1/1.2.276 — Nondualism — the gate that refuses both poles [attributed]
+- 1.1.1/1.1.1/1.2.277 — The silence — the answer that is not a statement [attributed]
+- 1.1.1/1.1.1/1.2.278 — Skillful means — the teaching fitted to the one taught [attributed]
+- 1.1.1/1.1.1/1.2.279 — The emancipation Beyond Comprehension — the large held in the small, and nothing crowded [attributed]
+- 1.1.1/1.1.1/1.2.280 — The illness of compassion — sick because beings are sick [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -16179,6 +16193,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/33.1.5 — Paper 022 — the delta: what this adds, and what was checked [attributed]
 - 1.1.1/1.1.1/33.2.1 — Paper 022 — the house reading [synthesis] [synthesis]
 - 1.1.1/1.1.1/33.2.2 — Paper 022 — Open questions Q104-Q105 [open]
+- 1.1.1/1.1.1/34.2.1 — Study S011 — the house reading [synthesis] [synthesis]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
