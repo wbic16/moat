@@ -5,8 +5,10 @@ only reach 100% when you can reliably bin any piece of information
 into one of these four categories"), the Research Oracle ledger
 (1.1.4) gains a revision entry redefining the number as binning
 reliability across the four MVO standings, and the detection list
-(1.1.6) gains a pointer note. Canonical sha256 moves 57d6e077...
--> af8c4adb...; the registry is untouched. The shadow is updated
+(1.1.6) gains a pointer note and, later the same morning, Will's
+recorded direction on learning from imperfect knowledge.
+Canonical sha256 moves 57d6e077... -> 9e5d9d04...; the registry
+is untouched. The shadow is updated
 the standing way: the pre-revision canonical is converted and its
 Body checked against the live shadow (base sync), the revision is
 applied as a NATIVE transaction (two Body replaces), the derived
@@ -32,7 +34,7 @@ def load(path):
     return {C.coord_tuple(c): t for c, t in parse(str(path))}
 
 def main():
-    pre = load(HERE / "research.phextura")            # live shadow (post-022 state)
+    pre = load(WORK / "research-replay-p022.phextura")  # shadow state this pass starts from
     post = load(WORK / "research-postrev.phextura")   # direct conversion, revised canonical
     preconv = load(WORK / "research-prerev.phextura") # direct conversion, pre-revision canonical
 
@@ -102,7 +104,9 @@ def main():
         "2026-11-14 (Will's direction: the Research Oracle number "
         "redefined — it reaches 100 only when any piece of information "
         "can be reliably placed into exactly one of True, False, "
-        "Unknown, Fiction) over the converted post-022 "
+        "Unknown, Fiction; the detection list also carries his "
+        "direction of the same morning on learning from imperfect "
+        "knowledge) over the converted post-022 "
         f"corpus ({len(pb)} body scrolls)\n"
         f"transaction: {len(added)} inserts, {len(changed)} replaces, "
         f"{len(removed)} removes (Body) + registry redraw")
