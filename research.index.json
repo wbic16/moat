@@ -6,7 +6,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 42847,
+  "chars": 42889,
   "title": "World-model narrative \u2014 v28 (after Paper 021, 2026-11-14)"
  },
  {
@@ -16,17 +16,17 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 30320,
+  "chars": 30304,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 63319,
+  "chars": 63332,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 34109,
+  "chars": 34163,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2655,13 +2655,63 @@
   "title": "Defined word: reconstrual (also: reconstruals) \u2014 a re-reading"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.257",
+  "chars": 956,
+  "title": "Foundation: Kripke model \u2014 states, steps, and what holds where"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.258",
+  "chars": 882,
+  "title": "Foundation: bisimulation \u2014 states matched step for step"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.259",
+  "chars": 811,
+  "title": "Foundation: semilinear set \u2014 a base, and steps of fixed sizes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.260",
+  "chars": 274,
+  "title": "Defined word: interpolant (also: interpolants) \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.261",
+  "chars": 271,
+  "title": "Defined word: test-free (also: the test-free fragment) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.262",
+  "chars": 391,
+  "title": "Defined word: countermodel (also: countermodels) \u2014 a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.263",
+  "chars": 192,
+  "title": "Defined word: semilinear (also: semilinearity) \u2014 of a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.264",
+  "chars": 228,
+  "title": "Defined word: bisimulation (also: bisimulations) \u2014 a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.265",
+  "chars": 248,
+  "title": "Defined word: propositional (also: propositionally) \u2014 of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.266",
+  "chars": 352,
+  "title": "Defined word: reflexive (also: reflexivity) \u2014 of a"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 25044,
+  "chars": 25901,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 40948,
+  "chars": 42210,
   "title": "Registry: True"
  },
  {
@@ -2671,7 +2721,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 44688,
+  "chars": 46754,
   "title": "Registry: Unknown"
  },
  {
@@ -2681,7 +2731,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 25634,
+  "chars": 26473,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -2691,12 +2741,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 57433,
+  "chars": 57438,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 14423,
+  "chars": 15111,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
@@ -2711,7 +2761,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 20661,
+  "chars": 20666,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -2723,56 +2773,6 @@
   "coordinate": "1.1.1/1.1.1/1.5.8",
   "chars": 3403,
   "title": "How this Oracle was built \u2014 the structure, plainly (2 of 2)"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.9",
-  "chars": 956,
-  "title": "Foundation: Kripke model \u2014 states, steps, and what holds where"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.10",
-  "chars": 882,
-  "title": "Foundation: bisimulation \u2014 states matched step for step"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.11",
-  "chars": 811,
-  "title": "Foundation: semilinear set \u2014 a base, and steps of fixed sizes"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.12",
-  "chars": 274,
-  "title": "Defined word: interpolant (also: interpolants) \u2014 the"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.13",
-  "chars": 271,
-  "title": "Defined word: test-free (also: the test-free fragment) \u2014"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.14",
-  "chars": 391,
-  "title": "Defined word: countermodel (also: countermodels) \u2014 a"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.15",
-  "chars": 192,
-  "title": "Defined word: semilinear (also: semilinearity) \u2014 of a"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.16",
-  "chars": 228,
-  "title": "Defined word: bisimulation (also: bisimulations) \u2014 a"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.17",
-  "chars": 248,
-  "title": "Defined word: propositional (also: propositionally) \u2014 of"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.5.18",
-  "chars": 352,
-  "title": "Defined word: reflexive (also: reflexivity) \u2014 of a"
  },
  {
   "coordinate": "1.1.1/1.1.1/2.1.1",

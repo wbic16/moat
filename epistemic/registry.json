@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "6c472b74ba76c2b2fa3acdb7ec35e9932266d86e01620f438d3cb6db221d7ac0",
+ "phext_sha256": "221f83427d954ba9f88f155f91d96ee5bcc0dc819ff3baaf9acd45c632e29cf2",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -4253,6 +4253,86 @@
   },
   {
    "id": 532,
+   "coordinate": "1.1.1/1.1.1/1.3.257",
+   "claim": "Foundation: Kripke model — states, steps, and what holds where",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 533,
+   "coordinate": "1.1.1/1.1.1/1.3.258",
+   "claim": "Foundation: bisimulation — states matched step for step",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 534,
+   "coordinate": "1.1.1/1.1.1/1.3.259",
+   "claim": "Foundation: semilinear set — a base, and steps of fixed sizes",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 535,
+   "coordinate": "1.1.1/1.1.1/1.3.260",
+   "claim": "Defined word: interpolant (also: interpolants) — the",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 536,
+   "coordinate": "1.1.1/1.1.1/1.3.261",
+   "claim": "Defined word: test-free (also: the test-free fragment) —",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 537,
+   "coordinate": "1.1.1/1.1.1/1.3.262",
+   "claim": "Defined word: countermodel (also: countermodels) — a",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 538,
+   "coordinate": "1.1.1/1.1.1/1.3.263",
+   "claim": "Defined word: semilinear (also: semilinearity) — of a",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 539,
+   "coordinate": "1.1.1/1.1.1/1.3.264",
+   "claim": "Defined word: bisimulation (also: bisimulations) — a",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 540,
+   "coordinate": "1.1.1/1.1.1/1.3.265",
+   "claim": "Defined word: propositional (also: propositionally) — of",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 541,
+   "coordinate": "1.1.1/1.1.1/1.3.266",
+   "claim": "Defined word: reflexive (also: reflexivity) — of a",
+   "status": "True",
+   "basis": "stipulation",
+   "evidence": "—"
+  },
+  {
+   "id": 542,
    "coordinate": "1.1.1/1.1.1/1.4.1",
    "claim": "The epistemic registry — what this phext holds, and how surely",
    "status": "True",
@@ -4260,7 +4340,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 533,
+   "id": 543,
    "coordinate": "1.1.1/1.1.1/1.4.2",
    "claim": "Registry: True",
    "status": "True",
@@ -4268,7 +4348,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 534,
+   "id": 544,
    "coordinate": "1.1.1/1.1.1/1.4.3",
    "claim": "Registry: False",
    "status": "True",
@@ -4276,7 +4356,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 535,
+   "id": 545,
    "coordinate": "1.1.1/1.1.1/1.4.4",
    "claim": "Registry: Unknown",
    "status": "True",
@@ -4284,7 +4364,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 536,
+   "id": 546,
    "coordinate": "1.1.1/1.1.1/1.4.5",
    "claim": "Registry: Fiction",
    "status": "True",
@@ -4292,7 +4372,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 537,
+   "id": 547,
    "coordinate": "1.1.1/1.1.1/1.4.6",
    "claim": "Registry: transitions and receipts",
    "status": "True",
@@ -4300,7 +4380,7 @@
    "evidence": "the registry's own pages: Section 4 is the record rendered (charter rule 14); entered here, not listed in its own lists"
   },
   {
-   "id": 538,
+   "id": 548,
    "coordinate": "1.1.1/1.1.1/1.5.1",
    "claim": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
    "status": "True",
@@ -4308,7 +4388,7 @@
    "evidence": "—"
   },
   {
-   "id": 539,
+   "id": 549,
    "coordinate": "1.1.1/1.1.1/1.5.2",
    "claim": "Area: State machines — every machine named in this phext: 98 drawn out under rule 13 (78 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
    "status": "True",
@@ -4316,7 +4396,7 @@
    "evidence": "—"
   },
   {
-   "id": 540,
+   "id": 550,
    "coordinate": "1.1.1/1.1.1/1.5.3",
    "claim": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 021",
    "status": "True",
@@ -4324,7 +4404,7 @@
    "evidence": "—"
   },
   {
-   "id": 541,
+   "id": 551,
    "coordinate": "1.1.1/1.1.1/1.5.4",
    "claim": "Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 31 standoff companions, as one area",
    "status": "True",
@@ -4332,7 +4412,7 @@
    "evidence": "—"
   },
   {
-   "id": 542,
+   "id": 552,
    "coordinate": "1.1.1/1.1.1/1.5.5",
    "claim": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
    "status": "True",
@@ -4340,7 +4420,7 @@
    "evidence": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3), the Oracle ledger (1.1.4) and the concept map and restructuring log (1.1.5) of this phext; every date, title, chapter, Novelty Index, axis flag, Oracle estimate and pass placement compared line by line; re-checked in Restructure Pass #5 (2026-11-09) at the taking-in of Paper 008, whose entry was added from the same records; re-checked in Restructure Pass #6 (2026-11-09) at the taking-in of Paper 010, whose entry was added from the same records; re-checked in Restructure Pass #8 (2026-11-11) at the taking-in of Paper 015, whose entry was added from the same records; re-checked in Restructure Pass #9 (2026-11-12) at the taking-in of Paper 016, whose entry was added from the same records"
   },
   {
-   "id": 543,
+   "id": 553,
    "coordinate": "1.1.1/1.1.1/1.5.6",
    "claim": "Area: Researchers — the 115 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
    "status": "True",
@@ -4348,7 +4428,7 @@
    "evidence": "checked in Restructure Pass #4 (2026-11-08) against the source index (1.1.3) and the chapter source records (2.1.1, 3.1.1, 4.1.1, 5.1.1, 6.1.1, 7.1.1, 8.1.1, 9.1.1, 10.1.1, 11.1.1, 12.1.1) for names and works, and against the author-check scrolls (10.1.6, 11.1.6, 12.1.3) for the three checks that stand run; re-checked in Restructure Pass #5 (2026-11-09): the Paper 008 entry added from the author check at 15.1.6, and the count of checks that stand run brought to six (Papers 006, 007, 008; Studies S004, S005, S006); re-checked in Restructure Pass #6 (2026-11-09): the Paper 010 entries added from the author check at 17.1.6, and the count of checks that stand run brought to eight (Papers 006, 007, 008, 009, 010; Studies S004, S005, S006); re-checked in Restructure Pass #8 (2026-11-11): the Paper 015 entry added from the author check at 22.1.6, the count of named researchers brought to 96, and the count of checks that stand run brought to thirteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015; Studies S004, S005, S006); re-checked in Restructure Pass #9 (2026-11-12): the Paper 016 entry added from the author check at 24.1.6, the count of named researchers brought to 100, and the count of checks that stand run brought to fifteen (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016; Studies S004, S005, S006, S007)"
   },
   {
-   "id": 544,
+   "id": 554,
    "coordinate": "1.1.1/1.1.1/1.5.7",
    "claim": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
    "status": "True",
@@ -4356,89 +4436,9 @@
    "evidence": "—"
   },
   {
-   "id": 545,
+   "id": 555,
    "coordinate": "1.1.1/1.1.1/1.5.8",
    "claim": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 546,
-   "coordinate": "1.1.1/1.1.1/1.5.9",
-   "claim": "Foundation: Kripke model — states, steps, and what holds where",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 547,
-   "coordinate": "1.1.1/1.1.1/1.5.10",
-   "claim": "Foundation: bisimulation — states matched step for step",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 548,
-   "coordinate": "1.1.1/1.1.1/1.5.11",
-   "claim": "Foundation: semilinear set — a base, and steps of fixed sizes",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 549,
-   "coordinate": "1.1.1/1.1.1/1.5.12",
-   "claim": "Defined word: interpolant (also: interpolants) — the",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 550,
-   "coordinate": "1.1.1/1.1.1/1.5.13",
-   "claim": "Defined word: test-free (also: the test-free fragment) —",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 551,
-   "coordinate": "1.1.1/1.1.1/1.5.14",
-   "claim": "Defined word: countermodel (also: countermodels) — a",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 552,
-   "coordinate": "1.1.1/1.1.1/1.5.15",
-   "claim": "Defined word: semilinear (also: semilinearity) — of a",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 553,
-   "coordinate": "1.1.1/1.1.1/1.5.16",
-   "claim": "Defined word: bisimulation (also: bisimulations) — a",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 554,
-   "coordinate": "1.1.1/1.1.1/1.5.17",
-   "claim": "Defined word: propositional (also: propositionally) — of",
-   "status": "True",
-   "basis": "stipulation",
-   "evidence": "—"
-  },
-  {
-   "id": 555,
-   "coordinate": "1.1.1/1.1.1/1.5.18",
-   "claim": "Defined word: reflexive (also: reflexivity) — of a",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
