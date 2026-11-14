@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "fd6c0795a177bc567a80e96c5c97e9e8fb91412df06b39185f14d7c370e0d822",
+ "phext_sha256": "7d4b66fa5eeaf5d24386d08086c73358e67c0b4fc14233241b74f1a256980217",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -5942,7 +5942,7 @@
   {
    "id": 743,
    "coordinate": "1.1.1/1.1.1/31.1.1",
-   "claim": "Paper 020 delta: Piecewise Interpretations in Many-Sorted Logic -- twelve concepts (1.2.248-1.2.259), no revision, cluster S extended, taken in as the first paper scored under the ratified protocol (sample 1 of 12), posted by Will in the MOAT chat",
+   "claim": "Paper 020 delta: Piecewise Interpretations in Many-Sorted Logic -- twelve concepts (1.2.248-1.2.259), no revision, cluster S extended, taken in as the first paper scored under the protocol fixed in advance (sample 1 of 12), posted by Will in the MOAT chat",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2611.14552"
