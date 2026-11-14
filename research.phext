@@ -14482,6 +14482,22 @@ questions, 2 weighed estimates), False 0, Fiction 0. No
 held scroll was carried in a new form. Restructure Pass
 #13 fell due inside the taking-in (the every-five-papers
 trigger) and stands logged at 1.1.5.
+The drawing of Paper 021 adds three plain foundations —
+the Kripke model (1.3.257), bisimulation (1.3.258), and
+the semilinear set (1.3.259) — and coins seven words,
+each with its scroll: interpolant (1.3.260), test-free
+(1.3.261), countermodel (1.3.262), semilinear (1.3.263),
+bisimulation (1.3.264), propositional (1.3.265), and
+reflexive (1.3.266); its name (Gattinger) stands as an
+address in the declared list kept with the tracker. The
+counts of this drawing: the phext stands at 780 scrolls
+and the living registry exact at 780 — True 356 (311 by
+definition, 45 by receipt), Unknown 424 (369 by the
+say-so of a source, 32 reasoned links, 21 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. No restructuring
+pass fell due inside this taking-in; the next falls at
+Paper 025 or 280 canonical concepts.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
@@ -14747,13 +14763,23 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.255 — Defined word: sentential — of sentences; the sentential [stipulation]
 - 1.1.1/1.1.1/1.3.256 — Defined word: reconstrual (also: reconstruals) — a re-reading [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 94 drawn out under rule 13 (74 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 020 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 166 foundations, the Defined Words register (97 coined words), and the 30 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 98 drawn out under rule 13 (78 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 021 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 31 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 114 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 115 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
+- 1.1.1/1.1.1/1.5.9 — Foundation: Kripke model — states, steps, and what holds where [stipulation]
+- 1.1.1/1.1.1/1.5.10 — Foundation: bisimulation — states matched step for step [stipulation]
+- 1.1.1/1.1.1/1.5.11 — Foundation: semilinear set — a base, and steps of fixed sizes [stipulation]
+- 1.1.1/1.1.1/1.5.12 — Defined word: interpolant (also: interpolants) — the [stipulation]
+- 1.1.1/1.1.1/1.5.13 — Defined word: test-free (also: the test-free fragment) — [stipulation]
+- 1.1.1/1.1.1/1.5.14 — Defined word: countermodel (also: countermodels) — a [stipulation]
+- 1.1.1/1.1.1/1.5.15 — Defined word: semilinear (also: semilinearity) — of a [stipulation]
+- 1.1.1/1.1.1/1.5.16 — Defined word: bisimulation (also: bisimulations) — a [stipulation]
+- 1.1.1/1.1.1/1.5.17 — Defined word: propositional (also: propositionally) — of [stipulation]
+- 1.1.1/1.1.1/1.5.18 — Defined word: reflexive (also: reflexivity) — of a [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/3.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/4.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -14825,6 +14851,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/30.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/31.1.6 — Paper 020 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/31.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/32.1.6 — Paper 021 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/32.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -15099,6 +15127,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.257 — Piecewise bi-interpretability — sameness of theories, priced in the bicategory [attributed]
 - 1.1.1/1.1.1/1.2.258 — The sortal replacement — each sort traded for a sortal predicate [attributed]
 - 1.1.1/1.1.1/1.2.259 — The biequivalence — sorts done without, proved as an equivalence of bicategories [attributed]
+- 1.1.1/1.1.1/1.2.260 — Propositional dynamic logic — a logic whose formulas talk about programs [attributed]
+- 1.1.1/1.1.1/1.2.261 — Test-free PDL — the fragment with the test taken out [attributed]
+- 1.1.1/1.1.1/1.2.262 — Craig interpolation — a property of a logic, priced by a shared language [attributed]
+- 1.1.1/1.1.1/1.2.263 — The counterexample validity — two sets of formulas that cannot be met, and with nothing between them [attributed]
+- 1.1.1/1.1.1/1.2.264 — Execution lengths — a program read by the lengths it can run [attributed]
+- 1.1.1/1.1.1/1.2.265 — The countermodel — one model that holds the two sets at two states [attributed]
+- 1.1.1/1.1.1/1.2.266 — Agreement up to a depth — two states no shallow formula can part [attributed]
+- 1.1.1/1.1.1/1.2.267 — The failure, and its spread — no interpolation without tests [attributed]
+- 1.1.1/1.1.1/1.2.268 — The test at the pre-interpolant — where the whole logic spends its question mark [attributed]
+- 1.1.1/1.1.1/1.2.269 — The machine-found counterexample — a failed repair, turned around [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -15244,6 +15282,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/31.1.5 — Paper 020 — the delta: what this adds, and what was checked [attributed]
 - 1.1.1/1.1.1/31.2.1 — Paper 020 — synthesis: the meaning of a translation is a functor; sameness of theories, priced [synthesis] [synthesis]
 - 1.1.1/1.1.1/31.2.2 — Paper 020 — Open questions Q100-Q101 [open]
+- 1.1.1/1.1.1/32.1.1 — Paper 021 delta: Propositional Dynamic Logic without tests does not have Craig Interpolation -- ten concepts (1.2.260-1.2.269), no revision, cluster Z founded (the logic of programs, priced by a failure), taken in as the second paper scored under the protocol fixed in advance (sample 2 of 12), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/32.1.2 — Paper 021 — the formal core: the logic, the property, and the pair with nothing between them [attributed]
+- 1.1.1/1.1.1/32.1.3 — Paper 021 — the formal core: lengths, the countermodel, and agreement [attributed]
+- 1.1.1/1.1.1/32.1.4 — Paper 021 — the results map: what stands proved, and on what it rests [attributed]
+- 1.1.1/1.1.1/32.1.5 — Paper 021 — the delta: what this adds, and what was checked [attributed]
+- 1.1.1/1.1.1/32.2.1 — Paper 021 — synthesis: the builder that is the whole difference [synthesis] [synthesis]
+- 1.1.1/1.1.1/32.2.2 — Paper 021 — Open questions Q102-Q103 [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -15747,6 +15792,21 @@ tracker, and the Lean model was re-checked over the new
 registry the same day — the drawing entered into the model
 in full, its entry count first checked against the count of
 the registry itself — and its instance theorem holds.
+The drawing of Paper 021 (2026-11-14): 29 scrolls entered —
+ten concepts (1.2.260-1.2.269, cluster Z founded), three
+foundations (1.3.257-1.3.259), seven defined words
+(1.3.260-1.3.266), and the nine scrolls of Chapter 32. No
+held scroll was carried in a new form. No restructure pass
+fell due inside the taking-in; the next falls at Paper 025
+or 280 canonical concepts. One entry entered among the
+verified: author check number twenty-three (32.1.6), True
+by receipt. False stands empty still. The registry was
+drawn from the built phext as it then stood; its sha256
+stands in the registry file kept with the tracker, and the
+Lean model was re-checked over the new registry the same
+day — the drawing entered into the model in full, its entry
+count first checked against the count of the registry
+itself — and its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -17159,6 +17219,19 @@ inside the taking-in (the every-five-papers trigger): no
 merges, no splits, no endings. This drawing brings author
 check number 22 (Chapter 31), also True by receipt.
 False still stands empty after 20 papers and ten studies. The
+count of the drawing events stands at 1.4.6.
+
+DRAWING OF PAPER 021 (Paper 021 taken in, 2026-11-14). The
+phext stands at 780 scrolls; the living registry stands exact
+at 780: True 356 (311 by stipulation, 45 by evidence), Unknown
+424 (369 by attribution, 32 by synthesis, 21 open, 2 by
+estimate), False 0, Fiction 0. The drawing added 29 statements
+to the book: ten concepts, three foundations, seven defined
+words, and the nine scrolls of a chapter. No held statement
+was carried in a new form. No restructure pass fell due
+inside the taking-in. This drawing brings author check
+number 23 (Chapter 32), also True by receipt.
+False still stands empty after 21 papers and ten studies. The
 count of the drawing events stands at 1.4.6.
 
 HOW TO WALK IT. The framing and the counts stand at

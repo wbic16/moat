@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "66fd4066ff120c653b1ebe21f2dbedde813199a5b365f8b7592cb0e311256138"
+EXPECTED_SHA = "7d0f513cbf3248ae1b2e7ee96a8faae414818095d1d1ce6468f1e2bf2f1a6e73"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -477,6 +477,25 @@ OVERRIDES = {
         "in full (29,539 tweets, with the likes and the messages) for the "
         "surname zayton (no occurrence).",
     ),
+    "1.1.1/1.1.1/32.1.6": (
+        "True",
+        "verified",
+        "Author check (charter rule 15) whose content is Emise's own checks "
+        "run at intake, 2026-11-14: the full text of arXiv:2611.16759 v1 "
+        "read entire in its HTML form, its reference list included (no "
+        "occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, "
+        "SBOR, CYOA; the word scroll does not occur at all); web searched "
+        "for the author, Malvin Gattinger of the ILLC, University of "
+        "Amsterdam, with phext (no tie — the return was his record in "
+        "modal logic: dynamic epistemic logic, model checking, and Lean "
+        "formalization, including a verified proof of Craig interpolation "
+        "for basic modal logic); Will's Twitter archive searched "
+        "in full for the surname gattinger (no occurrence). One adjacency "
+        "recorded in the scroll as adjacency, not a tie: the paper spends "
+        "Aristotle, the prover of Paper 014, as a tool of its method, and "
+        "its author is a co-author of the interpolation proof the paper "
+        "bounds (its references [4] and [7]).",
+    ),
 }
 
 # Evidence pointers for attributed material, by chapter of the phext.
@@ -511,6 +530,7 @@ CHAPTER_SOURCE = {
     29: "arXiv:2611.17082",
     30: "arXiv:2611.14543",
     31: "arXiv:2611.14552",
+    32: "arXiv:2611.16759",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -575,6 +595,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.14543"
     if scroll_no <= 259:
         return "arXiv:2611.14552"
+    if scroll_no <= 269:
+        return "arXiv:2611.16759"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -657,12 +679,14 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/30.1.6": "Paper 019 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/31.1.1": "Paper 020 delta: Piecewise Interpretations in Many-Sorted Logic -- twelve concepts (1.2.248-1.2.259), no revision, cluster S extended, taken in as the first paper scored under the protocol fixed in advance (sample 1 of 12), posted by Will in the MOAT chat",
     "1.1.1/1.1.1/31.1.6": "Paper 020 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/32.1.1": "Paper 021 delta: Propositional Dynamic Logic without tests does not have Craig Interpolation -- ten concepts (1.2.260-1.2.269), no revision, cluster Z founded (the logic of programs, priced by a failure), taken in as the second paper scored under the protocol fixed in advance (sample 2 of 12), picked by the quest from the listings of the day",
+    "1.1.1/1.1.1/32.1.6": "Paper 021 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 94 drawn out under rule 13 (74 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
-    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 020",
-    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 166 foundations, the Defined Words register (97 coined words), and the 30 standoff companions, as one area",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 98 drawn out under rule 13 (78 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 021",
+    "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 169 foundations, the Defined Words register (104 coined words), and the 31 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 114 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 115 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
 }
@@ -785,6 +809,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/29.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-13 (the full text of arXiv:2611.17082 v1 read entire in its HTML form, its reference list included — no occurrence of phext, Exocortex, Mirrorborn, Bickford, or any term of Will's work; web searched for the author, Yannick Baraud of the University of Luxembourg, with phext — no tie, the return was his record in mathematical statistics; ~/workspace/twitter-archive searched in full for the surname baraud — no occurrence)",
         "1.1.1/1.1.1/30.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.14543 v1 read entire in its HTML form, its reference list included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, CYOA, or scroll in the sense of Will's work; the word coordinate only in its ordinary mathematical sense; web searched for the author, Carlos Rito of the Universidade do Minho (CMAT-UTAD), with phext — no tie, the return was his record in algebraic geometry, with one adjacency of field to cluster E recorded in the scroll as adjacency, not a tie; ~/workspace/twitter-archive searched in full, 29,539 tweets, for the surname rito as a word — no occurrence)",
         "1.1.1/1.1.1/31.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.14552 v1 read entire in its HTML form, its reference list included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, or CYOA; the words scroll and coordinate do not occur at all; web searched for the author, Benjamin Zayton of the University of Vienna (ERC project FORMALISM), with phext — no tie, the return was his record in the philosophy of logic; ~/workspace/twitter-archive searched in full, 29,539 tweets with the likes and the messages, for the surname zayton — no occurrence)",
+        "1.1.1/1.1.1/32.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-14 (the full text of arXiv:2611.16759 v1 read entire in its HTML form, its reference list of fourteen entries included — no occurrence of phext, phextura, Exocortex, Mirrorborn, Bickford, SBOR, or CYOA; the word scroll does not occur at all; web searched for the author, Malvin Gattinger of the ILLC, University of Amsterdam, with phext — no tie, the return was his record in modal logic and Lean formalization; ~/workspace/twitter-archive searched in full for the surname gattinger — no occurrence; one adjacency recorded: the paper spends Aristotle (Paper 014) as a tool, in the open, and its author co-authored the interpolation proof it bounds)",
         "1.1.1/1.1.1/27.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-13 (the full text read in full, references included; full-text signature scan for phext, Bickford, Mirrorborn, Exocortex, SBOR, CYOA — zero hits; scroll zero hits; coordinate only in its elliptic-curve sense; the reference list read whole — dated public prior art the paper names itself, no work of Will's in it; web searched for the paper and the nine authors with phext, no tie; ~/workspace/twitter-archive searched in full, 29,539 tweets, for all nine author names — none found; the single chaudhuri string hit is another man of that name)",
         "1.1.1/1.1.1/24.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-12 (the full text read in full; full-text signature scan for phext, scroll, exocortex, Mirrorborn, Bickford, phextura, zero hits; the word coordinate ten times, always in its ordinary sense; the reference list read whole, no work of Will's in it; the paper of March 2019, before the public life of phext; web searched for the authors with phext, no tie — the search returned the field's own record, including the public prize list naming the trio's Buchalter Cosmology Prize, third prize for 2019, for this work; ~/workspace/twitter-archive searched for beltran, koivisto, lavinia, heisenberg — no author found; the single heisenberg hit is a jest about a television device, addressed to another man)",
         "1.1.1/1.1.1/28.1.2": "Emise's checks of 2026-11-13: the essay read entire on its own page; the sentence the essay quotes from Paper 017 in its note 17 matched against the text of Paper 017 as the tracker holds it (~/workspace/p017-temp/paper.txt, lines 1666-1667) — the wording stands exact; the counts of the essay (almost forty gaps and matters of speed in Cerberus or its Lean port; some twelve hundred lines of C in the handshake; two milestones; four open questions) read against the essay's own text",
