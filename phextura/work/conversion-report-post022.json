@@ -1,6 +1,6 @@
 {
  "source": "research.phext",
- "source_sha256": "7962fa278e1d8ac0a459a4f34d4659d42a92b6b4c9fd383d6924d632d84e31b3",
+ "source_sha256": "57d6e077b0d20d96d125a5231e81ec69ba7058fef7d7f097c6c8b37b1c9070b8",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -10,20 +10,20 @@
   },
   "1.1.1/1.1.1/1.1.2": {
    "cls": "narrative",
-   "src_chars": 44184,
+   "src_chars": 44157,
    "rewrites": 23,
    "key": "section:narrative"
   },
   "1.1.1/1.1.1/1.1.3": {
    "cls": "source-index",
-   "src_chars": 24714,
+   "src_chars": 24712,
    "rewrites": 150,
    "key": "section:source-index"
   },
   "1.1.1/1.1.1/1.1.4": {
    "cls": "oracle-ledger",
-   "src_chars": 31450,
-   "rewrites": 21,
+   "src_chars": 31459,
+   "rewrites": 22,
    "key": "section:oracle-ledger"
   },
   "1.1.1/1.1.1/1.1.5": {
@@ -34,8 +34,8 @@
   },
   "1.1.1/1.1.1/1.1.6": {
    "cls": "detection-list",
-   "src_chars": 35333,
-   "rewrites": 15,
+   "src_chars": 35157,
+   "rewrites": 16,
    "key": "section:detection-list"
   },
   "1.1.1/1.1.1/1.2.1": {
@@ -3292,7 +3292,7 @@
   },
   "1.1.1/1.1.1/1.4.4": {
    "cls": "registry",
-   "src_chars": 47334,
+   "src_chars": 47364,
    "rewrites": 1316,
    "key": "section:registry-unknown"
   },
@@ -3334,7 +3334,7 @@
   },
   "1.1.1/1.1.1/1.5.5": {
    "cls": "area",
-   "src_chars": 21589,
+   "src_chars": 21561,
    "rewrites": 98,
    "key": "section:area-path"
   },
@@ -4708,7 +4708,7 @@
   },
   "1.1.1/1.1.1/33.1.1": {
    "cls": "chapter-record",
-   "src_chars": 2101,
+   "src_chars": 1949,
    "rewrites": 14,
    "key": "section:chapter-33"
   },
@@ -4732,7 +4732,7 @@
   },
   "1.1.1/1.1.1/33.1.5": {
    "cls": "chapter-record",
-   "src_chars": 5077,
+   "src_chars": 4827,
    "rewrites": 8,
    "key": null
   },
@@ -4767,15 +4767,15 @@
   "measurement": 2,
   "fiction-device": 7
  },
- "rewrites": 6896,
+ "rewrites": 6898,
  "out": "phextura/work/research-post022.phextura",
- "out_sha256": "bf8089116bdb9c0c9c50eeb5736c7a3ba7ff8cc757c8012207790a3214fb2fd7",
- "out_bytes": 2137435,
+ "out_sha256": "c48e310a5bf267f63f3f2d3f4edec3f8d9cb90d4bcebd03750648f23caf87307",
+ "out_bytes": 2136897,
  "out_scrolls": 834,
  "body_scrolls": 793,
  "bibentries": 32,
  "keyed_objects": 717,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 0.52
+ "seconds": 0.56
 }

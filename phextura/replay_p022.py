@@ -17,10 +17,12 @@ result is compared against the direct conversion of the
 post-022 tracker. Mirrors replay_p021.py; the live tracker is
 never touched.
 
-Paper 022 carries NO seal (the story was read before the
-research direction arrived): its Novelty Index is computed
-from the filed delta and reconciled here, but it stands
-UNSCORED under the protocol — no prediction exists to score.
+Paper 022 carries NO seal (the story was read in
+conversation before the filing was directed): its Novelty
+Index is computed from the filed delta and reconciled
+here; the paper counts in the test as a Will-posted
+paper, and the seal-dependent measures have no seal to
+price.
 
 Writes work/research-replay-p022.phextura and
 work/replay-result-p022.json; prints the result.
@@ -155,7 +157,7 @@ def main():
     concepts_after = 269 + cc["insert"] - cc["remove"]
     result["ni_from_log"] = (cc["insert"] + 0.5 * cc["replace"]) / concepts_after if concepts_after else None
     result["ni_canonical"] = 4 / 273
-    result["ni_note"] = "no seal stands for Paper 022 — NI reported unscored (read before the research direction)"
+    result["ni_note"] = "no seal stands for Paper 022 — the story was read in conversation before the filing was directed; the delta stands on the reading alone; the paper counts in the test as a Will-posted paper (sample 3 of 12)"
     (WORK / "replay-result-p022.json").write_text(json.dumps(result, indent=1))
     print(json.dumps(result, indent=1))
 
