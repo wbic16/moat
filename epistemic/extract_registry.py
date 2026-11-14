@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "644faac3cac49823b72ce60729fe5f27fe839999df4550bcf595f38a91209efe"
+EXPECTED_SHA = "a51741a21fff270ea0b8c34721357c621e708f66f3b16b8fb809f78ad53776b4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -754,7 +754,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/31.1.6": "Paper 020 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/32.1.1": "Paper 021 delta: Propositional Dynamic Logic without tests does not have Craig Interpolation -- ten concepts (1.2.260-1.2.269), no revision, cluster Z founded (the logic of programs, priced by a failure), taken in as the second paper scored under the protocol fixed in advance (sample 2 of 12), picked by the quest from the listings of the day",
     "1.1.1/1.1.1/32.1.6": "Paper 021 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
-    "1.1.1/1.1.1/33.1.1": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, no seal standing and its Index entered as bookkeeping only, unscored, posted by Will in the MOAT chat",
+    "1.1.1/1.1.1/33.1.1": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, no seal standing and its Index entered in the ledger only, outside every score, posted by Will in the MOAT chat",
     "1.1.1/1.1.1/33.1.6": "Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
     "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 101 drawn out under rule 13 (81 stated, 20 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
