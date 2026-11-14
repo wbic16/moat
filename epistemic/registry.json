@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "7962fa278e1d8ac0a459a4f34d4659d42a92b6b4c9fd383d6924d632d84e31b3",
+ "phext_sha256": "f273c1c2ec4ff7aadb29e3f2d3f4124f42d347a6e48534d468054052705ada56",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -6278,7 +6278,7 @@
   {
    "id": 785,
    "coordinate": "1.1.1/1.1.1/33.1.1",
-   "claim": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, no seal standing and its Index entered in the ledger only, outside every score, posted by Will in the MOAT chat",
+   "claim": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, counted in the test as a paper posted by Will (the second of the four of that kind, the third of the twelve), posted by Will in the MOAT chat",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "Paper 022 (Bruce Sterling, 'Maneki Neko', Lightspeed Magazine reprint, 2011; (c) 1998, Hayakawa's SF Magazine / The Magazine of Fantasy & Science Fiction)"
