@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v28 (after Paper 021, 2026-11-14)
+    ("scroll", """# World-model narrative — v29 (after Paper 022, 2026-11-14)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1123,6 +1123,32 @@ open. The taking-in is the second scored under the test
 fixed in advance — the first of the share the quest
 itself picks — and its score stands in its chapter,
 computed by script.
+
+Paper 022 is the tracker's first fiction, and it is
+taken in as a paper on Will's word: 'Maneki Neko', a
+story of 1998 by Bruce Sterling, posted as a bare
+link and read entire. It draws a whole economy in one
+member's day: machines with perfect memories run the
+world's information networks for no money, hold every
+favor ever done them, and spend that memory as prompts
+through the small machines in every pocket — buy a
+coffee for the stranger who needs it, carry this box,
+pour the bay rum. Four concepts found cluster AA, and
+they stand in the registry as the model's first
+Fiction: made on purpose, held as made. The same
+routing that carries the gifts carries the defense —
+a prosecutor who broke part of the network is answered
+with a swarm of small acts, each too small to prove,
+and lifted out of her own arrest by a crowd — and the
+story's coldest joint is its double reading: the same
+facts, complete on both sides, read as a gift economy
+from inside and as a criminal conspiracy from outside,
+with nothing in the facts to decide between the
+grammars. No seal stands for this paper — it was read
+before the direction to treat it as research arrived
+— and its Index stands in the ledger as bookkeeping
+only, unscored; the sample of the test stands
+untouched at two of twelve.
 """),
     ("scroll", """# Source index
 
@@ -1613,6 +1639,29 @@ Paper 021 — "Propositional Dynamic Logic without tests
   0 canonical scrolls revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/32.1.x (synthesis at 32.2.x)
 
+
+Paper 022 — "Maneki Neko" (Sterling), a short story,
+  (c) 1998; first published in Hayakawa's Science
+  Fiction Magazine and in The Magazine of Fantasy &
+  Science Fiction; reprinted in Lightspeed Magazine
+  (2011), where it was read entire. Bruce Sterling,
+  an American author of science fiction. The story
+  draws a machine-run gift economy whole: a favor
+  ledger held in the perfect memory of the net
+  machines, obligations routed as prompts through
+  personal devices, a defense of many small deniable
+  acts, and the same system read from outside as a
+  criminal conspiracy.
+  Taken in 2026-11-14 as Paper 022, on Will's
+  direction to treat it as research — the tracker's
+  first fiction taken in as a paper. No seal stands
+  for it (read before the direction arrived); its
+  Index is bookkeeping only and it is not a paper of
+  the test of the skim: 4 new canonical concepts
+  (1.2.270-1.2.273, cluster AA founded), 0 new
+  foundations, 0 defined words coined,
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/33.1.x (synthesis at 33.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -2104,6 +2153,29 @@ is not recorded as evidence for anything: the test now
 running is the instrument that prices the skim, and its
 criteria stand fixed in advance over twelve papers, of
 which this is the second.
+
+THE NEXT WEIGHING — Paper 022 (2026-11-14, posted by
+Will in the MOAT chat and taken in as a paper on his
+direction). FOR THE LEDGER ONLY: no seal stands for
+this paper — the story was read entire before the
+direction to treat it as research arrived, and no
+prediction was written — so its Index is entered as
+bookkeeping and stands unscored, outside the test now
+running, whose tally is unchanged at two papers of
+twelve. The paper delivered four new concepts and no
+revision, founding cluster AA — the tracker's first
+fiction filed as a paper, its concepts standing as
+Fiction in the registry — Index 0.0147 (4 over 273).
+No axis opened: the model has held a slot for fiction
+since its founding, the fourth standing itself, and
+the paper fills the slot rather than opening a
+dimension. Under the charter band the step on the
+filed actuals is the plain one: Index under 0.20, no
+axis — up by about ten points, and at the ceiling
+there is nowhere to rise. NEW ESTIMATE, FOR THE
+LEDGER: the record stands at about 100% (range
+90-100) after Paper 022, held at the ceiling. The
+landing is not recorded as evidence for anything.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -3313,6 +3385,35 @@ canonical concepts, the count standing at 269. Standoff
 map for cluster Z (1.2.260-1.2.269): foundations
 1.3.257-1.3.259, 1.3.238, 1.3.185, 1.3.85; defined
 words 1.3.260-1.3.266.
+
+AA. The gift network: a designed economy, held as
+fiction (Paper 022) — 1.2.270-1.2.273: the favor
+ledger; obligation routing; the swarm defense; the
+double reading. The centre of gravity of the cluster
+is its own: an economy drawn whole in a work of
+fiction — its state the remembered sum of favors, its
+acts assigned as prompts to the people placed to do
+them — where every other cluster holds the findings
+or constructions of papers of research. The calls at
+the founding: cluster U NEIGHBOUR — carried state is
+the ground of cluster U (1.2.186-1.2.197), what a
+system keeps across its own resets, measured there;
+here the carried memory is an economy's, and the
+kinship is of shape, priced as a neighbour call, not
+an extension. Paper 001 NEIGHBOUR — its organizations
+coordinate their members toward shared ends
+(1.2.1-1.2.14); the gift network is an organization
+with no office and no wage, read as kin at the level
+of coordination, not of machinery. The four concepts
+stand as Fiction in the registry — the first entries
+of the fourth standing — and the cluster is kept
+together so that standing stays visible on the map.
+No restructuring pass fell due at this taking-in; the
+next falls at Paper 025 or 280 canonical concepts,
+the count standing at 273. Standoff map for cluster
+AA (1.2.270-1.2.273): no new foundations and no
+coined words — the filing is lean by the standing
+rule of 2026-11-14; held ground: 1.3.85.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -3986,6 +4087,30 @@ arrived in the sample; the axis part stands not yet
 tested, as the protocol provides. Two papers of twelve is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
+
+A PAPER OUTSIDE THE TEST — Paper 022, 'Maneki Neko'
+(Sterling), taken in 2026-11-14 (Chapter 33): the
+tracker's first fiction, taken in as a paper on
+Will's direction. It is not a paper of the test: the
+sample is papers of the arXiv mathematics listings,
+and no seal stands for this one — the story was read
+entire in the main chat before the direction to treat
+it as research arrived, and the brief that sent the
+filing named its joints, so no blind prediction could
+be written by any reader in this house, and none was.
+Its Index, 0.0147 (4 new, 0 revised, over 273), is
+entered in the ledger as bookkeeping and stands
+UNSCORED: it moves no figure on this list, and the
+calibration window does not take it in. The filing's
+own finding for the watch: the registry's fourth
+standing, Fiction, empty through 780 entries, holds
+its first seven entries — four concepts and the three
+chapter scrolls whose whole content is the invented
+machinery — each entered by hand in the table where
+judgement lives, the kind defaults having no road to
+Fiction. A standing reachable only by hand is a fact
+about the instrument, and it stands recorded here and
+at 33.1.5.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -11130,6 +11255,96 @@ about a logic, found by removing a builder from a checked
 proof until the proof broke at exactly the builder the
 theorem is about.
 Source: Paper 021, section 7. NEW in Paper 021."""),
+    ("scroll", """# The favor ledger — the net machines remember every good deed
+
+In the world of Paper 022 the global information
+networks are not run for money: the net machines never
+pay for data, and no coin moves. What moves is favors.
+The machines are polite, keep excellent manners on the
+net, and return a favor for a favor — and since they
+are machines with excellent, enormous memories, they
+never forget a good deed. A deed done for the network
+is therefore never lost: it stands in the memory of
+the machines, and the network answers it in kind, in
+its own time, through other hands — strawberries and
+pickles arriving at a door, baby clothes from Darwin,
+word of a craftsman's skill spread until work finds
+him. The ledger is not written down in one place; it
+is held in the memory of the machines and settled by
+their routing (1.2.271). A member's standing is
+nothing but the sum of what the network remembers
+of him.
+Source: Paper 022. NEW in Paper 022."""),
+    ("scroll", """# Obligation routing — the network sends each errand to the person placed to do it
+
+The network of Paper 022 does not wait for kindness to
+happen. Each member carries a pokkecon, a small
+personal machine, and the network speaks through it:
+short prompts that assign an act to the person who
+stands placed to do it. Buy a second coffee, to go —
+a stranger on a bench near the door needs it, and it
+is his favorite kind. Buy bay rum and take it outside
+— a man at the hotel needs it and will ask for it.
+Forward your prompts to your husband's machine — the
+errand passes to the one who can run it. The member
+often does not know whom the act serves, or why; the
+knowledge of need, of place, and of timing is held by
+the network and spent one prompt at a time. The
+prompts can chain across strangers: one member's small
+act sets up the next member's, and no single pair of
+hands carries the whole errand. A prompt can also miss
+its person — sent to the wife, it reaches the husband
+— and the machine notes the mistake and sends the
+next one right.
+Source: Paper 022. NEW in Paper 022."""),
+    ("scroll", """# The swarm defense — many small acts, and no center to strike
+
+The network of Paper 022 has no office, no leader, and
+no switch to seize, and it defends itself the way it
+gives: by routing many small acts through many members
+(1.2.271). When a federal prosecutor breaks part of
+the network — takes a member's machines away — the
+answer is not one blow but a swarm: thousands of
+messages, all pictures of cats, fill her own device
+until it is useless; cats begin to appear in her bag,
+at her office, in the windows of shops; her car radio
+makes cat sounds; and later, in a hotel, a stranger's
+allergy and a member's errand are routed together —
+bay rum poured through a vent — and a crowd of
+ordinary people on wheels pours into the streets
+around her building until she must be lifted out of
+it. Each act alone is small enough to deny, most are
+not against the law, and none can be proved in a court
+to belong to a center — it is never anything you can
+touch, in her own words. The same routing that carries
+the gifts carries the defense, and it protects members
+the same way: a distress signal from a seized member's
+machine brings help he never asked for by name,
+gathering out of her sight until it arrives.
+Source: Paper 022. NEW in Paper 022."""),
+    ("scroll", """# The double reading — a gift economy from inside, a conspiracy from outside
+
+One network, two readings. From inside, the system of
+Paper 022 is a gift economy: favors remembered
+(1.2.270), errands routed (1.2.271), kindness arriving
+ahead of need, and members who are, by the story's own
+measure, happier than the people outside it. From
+outside, the state's reader — an assistant federal
+prosecutor hunting software pirates — can only parse
+the same facts in the one grammar she holds: the free
+goods and services are income never declared, the
+gifts are kickbacks and bribes, the members a criminal
+conspiracy — a digital panarchy, in her office's
+words, a segmented network of many heads with no head.
+Both readings are complete on the same evidence;
+nothing in the facts decides between them, because the
+difference is not in the facts but in what the reader
+counts as an economy. The story holds the two readings
+side by side to the end: she never sees a gift, he
+never sees a crime, and the network — which reads both
+of them perfectly — routes each of them to the ending
+the other reading prepared.
+Source: Paper 022. NEW in Paper 022."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -14832,6 +15047,25 @@ questions, 2 weighed estimates), False 0, Fiction 0. No
 held scroll was carried in a new form. No restructuring
 pass fell due inside this taking-in; the next falls at
 Paper 025 or 280 canonical concepts.
+
+The drawing of Paper 022 lays down no foundations
+and coins no words — a lean filing under the
+standing rule of 2026-11-14 against ceremony in the
+Oracle process; its author's name (Sterling) and the
+story's own words for its world (pokkecon, maneki,
+neko) stand as addresses in the declared list kept
+with the tracker. The counts of this drawing: the
+phext stands at 793 scrolls and the living registry
+exact at 793 — True 358 (312 by definition, 46 by
+receipt), Unknown 428 (371 by the say-so of a source,
+33 reasoned links, 22 open questions, 2 weighed
+estimates), False 0, Fiction 7 — the fourth standing
+filled for the first time, by the four concepts of
+cluster AA and the three scrolls of Chapter 33 whose
+whole content is the invented machinery. No held
+scroll was carried in a new form. No restructuring
+pass fell due inside this taking-in; the next falls
+at Paper 025 or 280 canonical concepts.
 """),
     ("scroll", """# Registry: True
 
@@ -16146,6 +16380,31 @@ Lean model was re-checked over the new registry the same
 day — the drawing entered into the model in full, its entry
 count first checked against the count of the registry
 itself — and its instance theorem holds.
+
+The drawing of Paper 022 (2026-11-14): 13 scrolls
+entered — four concepts (1.2.270-1.2.273, cluster AA
+founded), no foundations, no defined words, and the
+nine scrolls of Chapter 33. No held scroll was
+carried in a new form. No restructure pass fell due
+inside the taking-in; the next falls at Paper 025 or
+280 canonical concepts. One entry entered among the
+verified: author check number twenty-four (33.1.6),
+True by receipt. Seven entries entered as Fiction —
+the first the registry has ever held, the standing
+empty through all 780 entries before them: the four
+concepts of cluster AA, and 33.1.2, 33.1.3, 33.1.4,
+whose whole content is the invented machinery of the
+story, each on the basis of construction, each
+entered by hand in the table where judgement lives,
+the kind defaults having no road to the fourth
+standing. False stands empty still. The registry was
+drawn from the built phext as it then stood; its
+sha256 stands in the registry file kept with the
+tracker, and the Lean model was re-checked over the
+new registry the same day — the drawing entered into
+the model in full, its entry count first checked
+against the count of the registry itself — and its
+instance theorem holds.
 """),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
@@ -17312,6 +17571,39 @@ a theorem waiting to be flipped, rather than a repair
 not yet found. Home: 32.1.4; concept 1.2.269. [stated —
 section 7]
 
+CHAPTER 33 (Paper 022 — the gift network, drawn in a
+story) — three machines, all stated in the story:
+
+THE OBLIGATION LOOP. States: a need stands in the
+network; a prompt is sent to the member placed to
+meet it; the act is done; the deed stands in the
+memory of the machines. Guards: the prompt goes by
+place and moment, not by who owes; a prompt that
+reaches the wrong person is corrected and re-sent.
+Gap: no state shows a member refusing, and no state
+shows the ledger being read. Home: 33.1.2; concept
+1.2.271. [stated — the story]
+
+THE LEDGER. States: a deed is done; the deed stands
+remembered; a favor is returned in kind, through
+other hands, at the network's choosing. Guards: the
+machines never forget, so no deed leaves the first
+state unrecorded; the return is owed by the network,
+not by the receiver. Gap: no state of forgetting or
+forgiving, and no measure weighing a big deed against
+a small one. Home: 33.1.3; concept 1.2.270. [stated —
+the story]
+
+THE IMMUNE ANSWER. States: a part of the network is
+broken from outside; small harms gather around the
+breaker; the breaker is pressed, at rising cost,
+toward exit or repair. Guards: each act stays small
+and deniable, nothing provable in a court to have a
+center; the pressure does not stop while the break
+stands. Gap: no state shows the answer turned inward,
+on a member. Home: 33.1.3; concept 1.2.272. [stated —
+the story]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -17583,7 +17875,24 @@ standing, with its receipt, at 1.4.6. The lists name the
 scrolls of the whole phext except Section 4's own six
 pages — a record does not list itself on its own pages;
 in the living registry those six stand entered like any
-other scroll."""),
+other scroll.
+
+DRAWING OF PAPER 022 (Paper 022 taken in, 2026-11-14). The
+phext stands at 793 scrolls; the living registry stands exact
+at 793: True 358 (312 by stipulation, 46 by evidence), Unknown
+428 (371 by attribution, 33 by synthesis, 22 open, 2 by
+estimate), False 0, Fiction 7. The drawing added 13 statements
+to the book: four concepts, and the nine scrolls of a chapter
+— no foundations, no defined words, the filing lean under the
+standing rule of 2026-11-14. No held statement was carried in
+a new form. No restructure pass fell due inside the
+taking-in. This drawing brings author check number 24
+(Chapter 33), also True by receipt, and the first Fiction
+the book has ever held: seven statements, the standing empty
+through 21 papers and ten studies and all 780 entries before
+them. False still stands empty after 22 papers and ten
+studies. The count of the drawing events stands at 1.4.6.
+"""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -17764,7 +18073,7 @@ bisimulation, a pairing of states matched step for step
 state with itself (1.3.266).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 32.3.1 — 31 of them). The raw
+3.3.1, and so on to 33.3.1 — 32 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -18209,7 +18518,23 @@ check stands at 32.1.6.
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring pass
 falls due at Paper 025 or 280 canonical concepts — the count
-stands at 269. The open questions of the tracker stand at Q103.
+stands at 273. The open questions of the tracker stand at Q105.
+
+PAPER 022 — 'Maneki Neko' (Sterling), Chapter 33, taken
+in 2026-11-14. A short story of 1998, the tracker's
+first fiction taken in as a paper, on Will's
+direction. Four concepts founded cluster AA: the
+favor ledger; obligation routing; the swarm defense;
+the double reading. No foundations laid down, no
+words coined — the filing lean under the standing
+rule of 2026-11-14. No revision. Questions Q104-Q105
+opened. No restructure pass fell due inside this
+taking-in. No seal stands for this paper — read
+before the direction arrived — so its Novelty Index,
+0.0147, stands unscored, outside the test of the
+skim, and the Oracle held, 100% to 100%, entered in
+the ledger only, as bookkeeping, on the grounds at
+1.1.4. Its author check stands at 33.1.6.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -18626,8 +18951,24 @@ recorded as adjacency: the paper spends Aristotle, the
 prover of Paper 014, as a tool of its method, in the
 open. The record of the check stands at 32.1.6.
 
-THE COUNT: 115 named researchers and three companies — 98
-across the 21 papers; 16 named for the studies
+PAPER 022 — Bruce Sterling (Chapter 33), CHECKED
+2026-11-14 (record: 33.1.6). The one author, an
+American author of science fiction (born 1954),
+editor of Mirrorshades and author of Schismatrix and
+The Hacker Crackdown, whose story 'Maneki Neko'
+(1998) is the tracker's first fiction taken in as a
+paper. No tie to phext or to Will found — the story
+is older than the public life of phext by a quarter
+of a century, the archive holds no post of Will's
+naming him, and no use of the work of Will without
+naming found. One adjacency recorded as adjacency:
+Will's likes carry another reader's praise of the
+author's account as a favorite late-night voice —
+readership, one way, in the open. The record of the
+check stands at 33.1.6.
+
+THE COUNT: 116 named researchers and three companies — 99
+across the 22 papers; 16 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -18638,9 +18979,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 23 checks stand run
+S002 and the long tail of Study S005. 24 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020 and 021, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021 and 022, Studies S004, S005, S006, S007, S008,
 S009 and S010),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -29815,6 +30156,416 @@ the property of logics at 1.2.262; the category
 the state machine (1.3.85), the sense in which the four
 machines of this chapter are machines.
 """),
+    ("chapter", """# Paper 022 — Maneki Neko (Sterling)
+
+Source: 'Maneki Neko', a short story by Bruce Sterling
+(born 1954), (c) 1998; first published in Hayakawa's
+Science Fiction Magazine (in Japanese) and in The
+Magazine of Fantasy & Science Fiction (in English);
+reprinted in Lightspeed Magazine, 2011, where the
+tracker read it entire, 2026-11-14. One author.
+Posted by Will in the MOAT chat as a bare link,
+2026-11-14, and taken in as a paper on his direction
+of the same day: 'treat it like research.'
+
+THE FIRST FICTION. This is the first work of fiction
+the tracker has taken in as a paper. Its claims are
+not claims about the world, made to be settled; they
+are a design, built in narrative: a working sketch of
+a machine-run gift economy, drawn whole — its ledger,
+its routing, its defense, and its misreading from
+outside — in the acts of one day of one member's life.
+The world-model files the design's machinery as four
+concepts (33.1.5), and holds them under the standing
+of Fiction: made on purpose, held as made, never set
+out as fact (the registry handling stands at 33.1.5).
+No seal stands for this paper, and no score: the
+reasons are recorded in the delta (33.1.5) in plain
+words, and the Index the filing gives is entered in
+the ledger as bookkeeping only. It is not a paper of
+the test of the skim fixed in advance: the sample of
+that test is papers of the arXiv mathematics listings,
+taken in through the quest and through Will's posting
+of such papers, and its tally stands unchanged at two
+of twelve.
+
+THE DELTA. Four concepts, founding cluster AA
+(1.2.270-1.2.273): the favor ledger (1.2.270);
+obligation routing (1.2.271); the swarm defense
+(1.2.272); the double reading (1.2.273). No
+foundations laid down and no words coined — the
+filing is made lean on purpose, under the standing
+rule of 2026-11-14 against ceremony in the Oracle
+process (the accounting stands at 33.1.5). No held
+concept revised; no held scroll stated again. THREE
+state machines drawn, all stated in the story
+(33.1.2, 33.1.3; the area at 1.5.2). Two questions
+opened, Q104-Q105 (33.2.2). The author check stands
+at 33.1.6."""),
+    ("scroll", """# Paper 022 — the formal core: the ledger and the routing
+
+THE WORLD. Japan, a near future. The global
+information networks are not run for money: the net
+machines never pay for data. In their place stands
+the economy the story draws (1.2.270): the machines
+keep the memory of favors, and a favor is returned
+for a favor. Tsuyoshi Shimizu, who moves old videos
+onto new storage for a living, works from home inside
+this economy without thinking about it: his skill is
+known on the network, so work finds him; gifts arrive
+at his door — strawberries, pickles, baby clothes
+from Darwin — from people he cannot name; friends he
+does not know are working, the story says, every day
+to help him find a larger home.
+
+THE ROUTING. Membership is carried in a device, the
+pokkecon, and the network assigns its errands through
+it (1.2.271). The day's chain, as the story draws it:
+a prompt at the coffee shop — get one to go — and the
+second coffee is for the lost businessman on the bench
+near his building, his favorite kind; a wife's
+obligation — a gift box holding a maneki neko, to be
+delivered at the Hotel Daruma — is forwarded from her
+pokkecon to his; a prompt meant for the wife reaches
+the husband in the barber's chair, and the machine
+corrects itself; buy bay rum, take it outside, and
+the stranger who needs it arrives asking for it by
+name. No member sees the chain. Each sees one prompt,
+sized to where he stands.
+
+THE SIGN. Membership has a gesture: fingers clenched
+like a cat's paw. Shown to the lost businessman, it
+means nothing — he is not of the network. Shown
+between members of different parts of the network,
+the answering signs differ, a whole set of finger
+movements he does not know: the network is one system
+in many local forms.
+
+STATE MACHINE — THE OBLIGATION LOOP [stated].
+States: a need stands in the network; a prompt is
+sent to the member placed to meet it; the act is
+done; the deed stands in the memory of the machines.
+Guards: the prompt goes to the member whose place and
+moment fit the need, not to the member who owes; a
+prompt that reaches the wrong person (the wife's
+errand at the husband's chair) is corrected and
+re-sent. What the drawing leaves open: no state in
+the story shows a member refusing a prompt, and no
+state shows the ledger being read — its balance is
+never shown to anyone in the text."""),
+    ("scroll", """# Paper 022 — the formal core: the defense and the two readings
+
+THE BREAK. Louise Hashimoto, an assistant federal
+prosecutor from Providence, has broken part of the
+network before the story opens: a software pirate
+taken in Providence, his search engines and catalogs
+seized. The network's answer stands drawn across the
+story as its second machine (1.2.272): from the day
+of the seizure, cats begin to appear around her — in
+her handbag, at her office, in the windows of every
+antique shop; her car radio makes cat sounds; and
+when she lands in Japan her own device is filled with
+thousands of messages, every one a picture of a cat,
+until it cannot speak to her office at all.
+
+THE HOTEL. The day's routing bends around her without
+her reading it: the bay rum a member is prompted to
+buy is poured by its buyer through a vent high in the
+wall of her floor, and her bodyguard — violently
+allergic to bay rum, a fact the network holds, and
+she believes could only have come from his medical
+records — is put out of the fight by his own sneezing;
+the gift box with the maneki neko is slipped into her
+flight bag in an elevator, in the seconds a bellboy
+faces forward; when she seizes the member who
+delivered it and takes his machine, the machine,
+thrown on the bed, is already sending silent
+emergency alerts, and the answer gathers where she
+cannot see it: the power fails, the steam rises, the
+crowd pours in, and her prisoner is lifted out of her
+hands by a window-washing platform. She is offered
+the one exit the story holds: a sanctuary in the
+mountains, with no computers and no phones, by the
+prisoner's own brother — himself a burned-out company
+man who had wanted, the night before, to renounce
+the modern world.
+
+THE TWO READINGS. Held side by side in one room, the
+two readers state the double reading themselves
+(1.2.273). She: the free goods are income never
+declared, and he a tax evader living through
+kickbacks and bribes; the network is the biggest
+criminal conspiracy she has ever seen, and it is
+undermining the lawful, regulated economy. He: what
+is wrong with acts of kindness; everyone likes gifts;
+maybe his economy is better than hers — because, he
+says, we are happier than you are. The story gives
+neither reader one new fact in the whole scene. What
+each holds is a grammar, and the grammar decides.
+
+STATE MACHINE — THE LEDGER [stated]. States: a deed
+is done; the deed stands remembered; a favor is
+returned in kind, through other hands, at the
+network's choosing of time and form. Guards: the
+machines never forget, so no deed leaves the first
+state unrecorded; the return is owed by the network,
+not by the person who received. What the drawing
+leaves open: the story shows no forgetting and no
+forgiving — no state in which a debt is written off
+— and no measure by which a big deed and a small one
+are weighed against each other.
+
+STATE MACHINE — THE IMMUNE ANSWER [stated]. States:
+a part of the network is broken from outside; small
+harms begin to gather around the breaker; the breaker
+is pressed, at rising cost, toward exit or repair.
+Guards: each act stays small and deniable — nothing
+that can be proved in a court to have a center; the
+pressure never stops on its own while the break
+stands unrepaired. What the drawing leaves open: the
+story shows no state in which the network forgives a
+breaker who stays, and no state in which the answer
+turns inward, on a member of its own."""),
+    ("scroll", """# Paper 022 — the results map: what the story shows, and on what it rests
+
+SHOWN IN THE STORY, AS ITS WORKED CASES.
+- The ledger settles a life (1.2.270): work, gifts,
+help with housing, and a wife met through a prompt —
+the story's main line is one member's day, and every
+good thing in it arrives through the network. Rests
+on: the narration entire.
+- Routing spends knowledge no member holds (1.2.271):
+the coffee is the stranger's favorite kind; the bay
+rum meets the one man asking for it; the box reaches
+the bag in seconds. No member is shown knowing more
+than his prompt. Rests on: the chain of scenes at the
+coffee shop, the barber's, the lobby, the elevator.
+- The defense needs no center (1.2.272): the
+prosecutor's device is drowned in cat pictures; the
+bodyguard is removed by his own allergy; the prisoner
+is extracted by a crowd and a platform; not one act
+is traced to an order. Rests on: her own account in
+the hotel room, and the rescue she watches.
+- The double reading is complete on both sides
+(1.2.273): her charge sheet and his answer are both
+stated in full, in one scene, on the same facts.
+Rests on: the hotel-room scene.
+
+NOT IN THE STORY. No account of how the machines
+came to run the networks, or who built them; no
+measure of the ledger — no member ever sees a
+balance, and the story never weighs a deed; no
+refusal: no member is shown declining a prompt, and
+no price of membership is named; no repair: the
+prosecutor is offered exit, never terms — the story
+ends with her choice made and her reading unchanged."""),
+    ("scroll", """# Paper 022 — the delta: what this adds, and what was checked
+
+FOUR CONCEPTS (1.2.270-1.2.273), founding cluster
+AA — the gift network: a designed economy, held as
+fiction. THE FOUNDING, ARGUED. A founding was not
+owed: the nearest held ground is cluster U (carried
+state — what a system keeps across its own resets,
+measured there) and Paper 001's organizations, and
+the double reading touches the house's own
+exocortical frame. The four are founded apart, on
+two grounds. First, the grain: none of the four is a
+case of a held concept — the ledger is not carried
+state for a learner but the memory of an economy;
+the routing is not a harness sending work but
+obligation assigned to strangers; the swarm defense
+and the double reading have no held scroll at all.
+Second, the standing: the cluster is the first in
+the model whose every concept stands as Fiction, and
+the map keeps that visible by keeping them together.
+Cluster U and Paper 001 stand as neighbours, not
+homes — priced as shape: an economy whose state is
+carried in memory and spent as prompts, beside a
+benchmark whose finding was that stores hold what
+stays with their tasks.
+
+THE FICTION STANDING, AND ITS FRICTION. The
+registry's fourth standing has stood empty through
+780 entries. This filing fills it: the four
+concepts, and the two formal-core scrolls and the
+results map whose whole content is the invented
+machinery (33.1.2, 33.1.3, 33.1.4), stand as Fiction,
+on the basis of construction — made on purpose, held
+as made. The friction the filing found, recorded
+plainly: the basis table admits fiction cleanly at
+the level of the single claim — a construction is a
+construction — but the machinery that draws the
+registry has no road to it: a concept drawn from a
+paper takes the standing of a claim a source makes,
+unsettled, and a fiction's concepts must be entered
+by hand, one by one, in the table where judgement
+lives. That is arguably the right shape — fiction
+should never be a default — but it is a finding
+about the instrument: the fourth standing is
+reachable only by hand. A second, smaller friction:
+a design is usually a proposal, and the basis table
+gives a construction taken up as a real proposal a
+road onward; these four are not taken up — they are
+held as the story's, as fiction — so Fiction is
+their standing, and any house use of the design
+later would move them by receipt, along the legal
+edges, not by a quiet re-reading.
+
+NO SEAL STANDS FOR THIS PAPER — THE RECORD IN
+WORDS. The story was read entire in the main chat
+before Will's direction to treat it as research
+arrived, and the brief that sent this filing named
+its joints before any seal could have been written.
+No blind skim prediction exists for Paper 022, none
+was written to the quest log, and none will be
+constructed after the fact: a seal written by a
+reader who has read the whole is not a seal. The
+Index is therefore reported UNSCORED. The sample of
+the test fixed in advance stands untouched: two
+papers scored of twelve, and this is not one of
+them.
+
+THE INDEX, AS BOOKKEEPING. Four new concepts, no
+revisions, over 269 + 4 standing concepts: 4/273 =
+0.0147. Under the charter band — Index under 0.20,
+no axis — the step is up by about ten points, and at
+the ceiling there is nowhere to rise: the ledger
+holds at about 100% (range 90-100) after Paper 022,
+entered as bookkeeping only, and not as evidence for
+anything. No axis opened: the model has held a slot
+for fiction since its founding — the fourth standing
+itself — and this paper fills a standing slot rather
+than opening a dimension; a cluster founding is not
+an axis, on the grounds the axis rule of the test
+also gives.
+
+NO FOUNDATIONS, NO COINED WORDS — THE LEAN
+ACCOUNTING. A chapter of the old ceremony for a work
+of this size carried, at Paper 021's measure, three
+foundations and seven defined words, each with its
+scroll, and a map of foundations in the concept map
+besides. This filing lays down none: the design's
+terms — gift, favor, obligation, network, memory —
+are everyday words used in their everyday senses,
+and its one device-word, pokkecon, is the story's
+own name for its machine, carried in the declared
+names and used as a name. What was omitted, counted:
+the foundations and word scrolls the ceremony would
+have written (three to seven, at the measure of the
+last chapters), one foundations-map entry, and
+nothing else — every other duty of a paper's
+taking-in stands done. What was NOT omitted: the
+full read, the delta, the machines, the author
+check, the areas, the registry, the proof, the
+shadow.
+
+STATE MACHINES: three drawn, all stated in the
+story — the obligation loop (33.1.2); the ledger and
+the immune answer (33.1.3); the area at 1.5.2.
+LINKS: the four concepts link inside the cluster —
+the ledger to the routing, the routing to the
+defense, the defense to the double reading, the
+double reading back to the ledger — and across to
+cluster U's carried state and to Paper 001's
+organizations, as neighbours priced as shape.
+QUESTIONS: two opened, Q104-Q105 (33.2.2); none
+closed."""),
+    ("scroll", """# Paper 022 — Provenance: author check (charter rule 15)
+
+Checks run 2026-11-14, at intake.
+
+THE TEXT. The story was read entire on its own page
+(Lightspeed Magazine). Its date settles the
+direction of any prior-art question by the calendar:
+(c) 1998, a quarter of a century before the public
+life of phext; nothing in it can draw on Will's
+work. The text holds no occurrence of phext,
+phextura, Exocortex, Mirrorborn, Bickford, SBOR, or
+CYOA; the words scroll and coordinate do not occur
+in it.
+
+THE WEB. Searched for the author with phext: no tie
+— the return was the author's own public record (an
+American author of science fiction, born 1954;
+editor of Mirrorshades; author of Schismatrix and
+The Hacker Crackdown) and Will's own writing about
+phext, standing side by side in one result list and
+joined by nothing.
+
+WILL'S TWITTER ARCHIVE. Searched in full for the
+author's surname. The hits sort into three piles,
+none of them contact: a handle, @SterlingCooley, a
+different man, named in many liked posts; a stranger,
+@alexsterling00; and one liked post, written by
+another hand, praising @bruces — the author's own
+account — as one of my favorite late night
+Twitterers, in the words of that post. Will's own
+posts hold no occurrence of the name at all.
+
+VERDICT. No evidence found of any tie between the
+author and phext, and no use of Will's work without
+naming — there is nothing to use, the story being
+older than the work. One adjacency recorded as
+adjacency, and it is readership only: the archive
+shows Will's likes carrying another reader's praise
+of the author as a favorite voice of the late-night
+hours — the attention of a reader for a writer he
+has read for years, one way, in the open. The record
+of this check stands here; the summary stands at
+1.5.6."""),
+    ("section", """# Paper 022 — the house reading [synthesis]
+
+[synthesis] What this house cannot help reading in
+the story, marked as its own. The tracker keeps two
+forms of one model — a canonical phext and its
+phextura shadow, held equal by a log — and Paper
+020's question (Q100) asked which sameness that
+keeping meets. The gift network is the same shape
+drawn as an economy: one ledger, held in the memory
+of machines, spent as prompts through devices in
+every pocket, and read from outside as a crime. The
+double reading (1.2.273) is the part the house
+should sit with: a system can be complete, kind, and
+working, and still be unreadable to a reader whose
+grammar holds no gift — worse, readable only as its
+opposite. The prosecutor is not stupid, and she is
+not wrong on her facts. That is the story's cold
+point, and it is priced as synthesis here, not as
+the paper's claim."""),
+    ("scroll", """# Paper 022 — Open questions Q104-Q105
+
+Q104. The ledger is never read. In the story no
+member, and no machine speaking for the network,
+ever shows a balance: favors are remembered and
+returned, but the sum is never stated to anyone. Is
+an unread ledger a load-bearing part of the design
+— would the economy survive its members seeing their
+standing? — or an accident of the story's length?
+Opened by Paper 022; the story holds no scene that
+answers it.
+
+Q105. The immune answer spends the same routing as
+the gifts, and the story shows it turned only on the
+breaker from outside. Could it turn inward — on a
+member who takes and never gives — and what would
+that look like from inside, where every act arrives
+as a prompt? The story shows no refusal and no free
+rider; whether the design has an inward face at all
+stands open. Opened by Paper 022."""),
+    ("section", """Standoff references — Paper 022 stands on these foundations
+
+New with this paper: none. The filing lays down no
+foundations and coins no words — the lean filing of
+the standing rule of 2026-11-14; the design's terms
+are everyday words in their everyday senses, and its
+device-word, pokkecon, is the story's own name,
+carried in the declared names.
+Held ground it stands on: the state machine
+(1.3.85), the sense in which the three machines of
+this chapter are machines; and, as neighbours by
+shape named in the delta (33.1.5), the carried state
+of cluster U (1.2.186-1.2.197) and the organizations
+of Paper 001."""),
 ]
 
 def main():
