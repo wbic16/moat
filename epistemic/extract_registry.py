@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "afefa551be02b2fe43093ea5db136e32640c9ee4c95ad18ad70ffd5203b0bcff"
+EXPECTED_SHA = "c3e6c3c56c44909db9fdebf8c61fd13ffb292cd77cdce60371e42344a7238f48"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -778,7 +778,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/27.1.6": "Paper 017 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/28.1.1": "Study S010 source record: 'Abstraction considered helpful', a position essay of Math, Inc. (math.inc/position), read entire 2026-11-13",
     "1.1.1/1.1.1/28.1.3": "Study S010 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
-    "1.1.1/1.1.1/34.1.1": "Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the scan's own text layer proved corrupt",
+    "1.1.1/1.1.1/34.1.1": "Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the text layer of the scan itself proved corrupt",
     "1.1.1/1.1.1/34.1.2": "Study S011 delta: seven concepts founding cluster AB, three words coined, no foundations, Restructure Pass #14 run at 280 concepts, no NI (charter rule 12)",
     "1.1.1/1.1.1/34.1.3": "Study S011 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/29.1.1": "Paper 018 delta: Isotonic least squares is robust to heteroscedasticity, unimodal least squares is not -- seven concepts (1.2.230-1.2.236), no revision, cluster O extended at its own object, taken in as the eleventh paper of the Thirst (rule 17), picked by the quest from the listings of the day",

@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "afefa551be02b2fe43093ea5db136e32640c9ee4c95ad18ad70ffd5203b0bcff",
+ "phext_sha256": "c3e6c3c56c44909db9fdebf8c61fd13ffb292cd77cdce60371e42344a7238f48",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -6430,7 +6430,7 @@
   {
    "id": 804,
    "coordinate": "1.1.1/1.1.1/34.1.1",
-   "claim": "Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the scan's own text layer proved corrupt",
+   "claim": "Study S011 source record: the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version (MLBD edition), read entire 2026-11-14 in a text recovered by re-OCR after the text layer of the scan itself proved corrupt",
    "status": "True",
    "basis": "verified",
    "evidence": "Study S011 (the Vimalakirti Sutra in Burton Watson's English translation from Kumarajiva's Chinese version, MLBD edition); the book read entire in a text recovered by Emise at the study, 2026-11-14 — the scan's own text layer corrupt (read with the Sanskrit pack over an English book), the book read again by machine from its page images with the English pack on aletheia-core, three samples checked against the page images and found true English prose; the page the link named (leaf 18) pinned from its image"
