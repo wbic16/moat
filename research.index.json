@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 36683,
-  "title": "World-model narrative \u2014 v24 (after Paper 017, 2026-11-13)"
+  "chars": 41619,
+  "title": "World-model narrative \u2014 v27 (after Paper 020, 2026-11-14)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 17895,
+  "chars": 22430,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 24868,
+  "chars": 28810,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 50004,
+  "chars": 61791,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 21042,
+  "chars": 31412,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -266,7 +266,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.48",
-  "chars": 1828,
+  "chars": 2609,
   "title": "Concept: Verification by translation \u2014 prove the model, and the translator is trusted"
  },
  {
@@ -1066,7 +1066,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.208",
-  "chars": 1190,
+  "chars": 2023,
   "title": "Concept: Testing a specification \u2014 a statement can be wrong, and can be caught"
  },
  {
@@ -1140,8 +1140,193 @@
   "title": "Concept: The trusted base, enumerated \u2014 trust, listed and priced"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.223",
+  "chars": 1317,
+  "title": "Concept: Specification engineering \u2014 the discipline of the statement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.224",
+  "chars": 1430,
+  "title": "Concept: The agreed semantic model \u2014 one meaning, held in common"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.225",
+  "chars": 1215,
+  "title": "Concept: Validated, not verified \u2014 a semantics is a definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.226",
+  "chars": 1413,
+  "title": "Concept: Structure lost by lowering \u2014 what the lower level cannot say"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.227",
+  "chars": 1117,
+  "title": "Concept: The envelope of allowed builds \u2014 a meaning wider than any one binary"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.228",
+  "chars": 1279,
+  "title": "Concept: Refinement between two semantics \u2014 two meanings, one authority"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.229",
+  "chars": 1409,
+  "title": "Concept: The loaded definition \u2014 intent rides in a hypothesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.230",
+  "chars": 1400,
+  "title": "The test that prices a candidate \u2014 the l_1-estimator"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.231",
+  "chars": 1067,
+  "title": "Extremal elements and their degree"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.232",
+  "chars": 1644,
+  "title": "The average-moment price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.233",
+  "chars": 1354,
+  "title": "The coincidence \u2014 on the monotone class the two estimators are one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.234",
+  "chars": 1365,
+  "title": "The sign step \u2014 the condition that makes the projection the answer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.235",
+  "chars": 1845,
+  "title": "The loud point \u2014 the one-peak break"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.236",
+  "chars": 2000,
+  "title": "Weighted hearing \u2014 on a line, the placement of the noise picks the winner"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.237",
+  "chars": 1629,
+  "title": "The joint numerical range"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.238",
+  "chars": 1309,
+  "title": "The determinantal polynomial \u2014 the one polynomial of the family"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.239",
+  "chars": 1952,
+  "title": "The algebraic Kippenhahn variety"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.240",
+  "chars": 1392,
+  "title": "Katz's test \u2014 which factors have a hypersurface dual"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.241",
+  "chars": 1191,
+  "title": "The Gauss map \u2014 a point of the variety becomes a point of the dual"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.242",
+  "chars": 1476,
+  "title": "Sampling the dual \u2014 smooth points over finite fields"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.243",
+  "chars": 1580,
+  "title": "The candidate degree \u2014 the kernel's size as a compass"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.244",
+  "chars": 1747,
+  "title": "Completely split primes \u2014 one prime, every root"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.245",
+  "chars": 1780,
+  "title": "Reconstruction across the roots \u2014 from finite fields back to the number field"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.246",
+  "chars": 1921,
+  "title": "Certification of the reconstruction \u2014 the gate of division"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.247",
+  "chars": 2086,
+  "title": "The four certified dual surfaces"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.248",
+  "chars": 2529,
+  "title": "The piecewise translation \u2014 a language rebuilt piece by piece"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.249",
+  "chars": 2355,
+  "title": "The piecewise interpretation \u2014 a translation that carries theorems across"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.250",
+  "chars": 1445,
+  "title": "Provable equivalence \u2014 when two translations count as one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.251",
+  "chars": 2401,
+  "title": "The semantic dual \u2014 a translation read as a way between families of models"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.252",
+  "chars": 2087,
+  "title": "ii-morphisms \u2014 the ways between interpretations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.253",
+  "chars": 1391,
+  "title": "The dual of an ii-morphism \u2014 a natural transformation between the dual maps"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.254",
+  "chars": 2192,
+  "title": "Composition of piecewise interpretations \u2014 end to end, up to isomorphism"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.255",
+  "chars": 2152,
+  "title": "The bicategory of theories \u2014 theories, interpretations and their morphisms as one structure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.256",
+  "chars": 2127,
+  "title": "The reflection principle \u2014 coherence inherited along a faithful reading"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.257",
+  "chars": 1628,
+  "title": "Piecewise bi-interpretability \u2014 sameness of theories, priced in the bicategory"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.258",
+  "chars": 1979,
+  "title": "The sortal replacement \u2014 each sort traded for a sortal predicate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.259",
+  "chars": 2518,
+  "title": "The biequivalence \u2014 sorts done without, proved as an equivalence of bicategories"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 2747,
+  "chars": 3783,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -2230,13 +2415,203 @@
   "title": "Defined word: integrator"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.219",
+  "chars": 618,
+  "title": "Foundation: undefined behaviour \u2014 the acts a language's meaning does not price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.220",
+  "chars": 448,
+  "title": "Defined word: elaboration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.221",
+  "chars": 448,
+  "title": "Defined word: autoverification (also: autoverify)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.222",
+  "chars": 1006,
+  "title": "Foundation: spread that changes from place to place"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.223",
+  "chars": 879,
+  "title": "Foundation: a heavy tail"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.224",
+  "chars": 623,
+  "title": "Foundation: the sign of a number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.225",
+  "chars": 919,
+  "title": "Foundation: one peak \u2014 the unimodal shape"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.226",
+  "chars": 1003,
+  "title": "Foundation: cutting power \u2014 how rich the sets a class cuts are"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.227",
+  "chars": 338,
+  "title": "Defined word: heteroscedastic \u2014 of noise in a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.228",
+  "chars": 302,
+  "title": "Defined word: unimodal \u2014 of a function on an"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.229",
+  "chars": 348,
+  "title": "Defined word: extremal \u2014 of a candidate in a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.230",
+  "chars": 637,
+  "title": "Foundation: complex numbers \u2014 a number with two parts"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.231",
+  "chars": 976,
+  "title": "Foundation: matrix \u2014 a table of numbers; the Hermitian matrix"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.232",
+  "chars": 715,
+  "title": "Foundation: determinant \u2014 the one number of a square table"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.233",
+  "chars": 888,
+  "title": "Foundation: polynomial \u2014 a sum of powers; homogeneous polynomial"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.234",
+  "chars": 825,
+  "title": "Foundation: field \u2014 arithmetic whole; finite field"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.235",
+  "chars": 1000,
+  "title": "Foundation: number field \u2014 fractions over one root"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.236",
+  "chars": 1288,
+  "title": "Foundation: projective space \u2014 directions as points; hyperplane; duality"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.237",
+  "chars": 815,
+  "title": "Foundation: variety \u2014 the zero set of polynomials; hypersurface"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.238",
+  "chars": 1023,
+  "title": "Foundation: interpolation \u2014 the form through the points"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.239",
+  "chars": 1009,
+  "title": "Foundation: irreducible \u2014 a factor that splits no further; a prime that splits completely"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.240",
+  "chars": 1118,
+  "title": "Foundation: remainder-joining \u2014 the Chinese remainder theorem; rational reconstruction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.241",
+  "chars": 357,
+  "title": "Defined word: Hermitian \u2014 of a square table of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.242",
+  "chars": 358,
+  "title": "Defined word: hypersurface \u2014 a variety cut out"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.243",
+  "chars": 429,
+  "title": "Defined word: determinantal \u2014 of a polynomial"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.244",
+  "chars": 1042,
+  "title": "Foundation: sorts and signatures \u2014 the kinds of a language, and what it can say"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.245",
+  "chars": 1057,
+  "title": "Foundation: theory and model \u2014 a closed stock of sentences, and a world that answers them"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.246",
+  "chars": 898,
+  "title": "Foundation: natural transformation \u2014 a way between functors"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.247",
+  "chars": 1130,
+  "title": "Foundation: bicategory \u2014 things, ways, and ways between ways"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.248",
+  "chars": 312,
+  "title": "Defined word: piecewise \u2014 by pieces; done or built one piece"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.249",
+  "chars": 309,
+  "title": "Defined word: sortal \u2014 of a predicate, saying of a thing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.250",
+  "chars": 417,
+  "title": "Defined word: biequivalence (also: biequivalent) \u2014 an"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.251",
+  "chars": 388,
+  "title": "Defined word: isomorphism (also: isomorphisms) \u2014 a way"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.252",
+  "chars": 468,
+  "title": "Defined word: pseudofunctor (also: pseudofunctors) \u2014 a map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.253",
+  "chars": 505,
+  "title": "Defined words: associator, unitor, compositor \u2014 the named"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.254",
+  "chars": 386,
+  "title": "Defined word: interpretable (also: interpretability) \u2014 a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.255",
+  "chars": 310,
+  "title": "Defined word: sentential \u2014 of sentences; the sentential"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.256",
+  "chars": 327,
+  "title": "Defined word: reconstrual (also: reconstruals) \u2014 a re-reading"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 20798,
+  "chars": 25044,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 35740,
+  "chars": 40948,
   "title": "Registry: True"
  },
  {
@@ -2246,7 +2621,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 38014,
+  "chars": 44688,
   "title": "Registry: Unknown"
  },
  {
@@ -2256,7 +2631,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 22028,
+  "chars": 25634,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -2266,27 +2641,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 45465,
+  "chars": 55355,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 11463,
+  "chars": 14423,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 6216,
+  "chars": 8220,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 15652,
+  "chars": 19749,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 16231,
+  "chars": 19811,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -3218,5 +3593,165 @@
   "coordinate": "1.1.1/1.1.1/27.3.1",
   "chars": 1378,
   "title": "Standoff references \u2014 Paper 017 (Chapter 27)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.1",
+  "chars": 2456,
+  "title": "Study S010 \u2014 source record: 'Abstraction considered helpful', a position essay of Math, Inc."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.2",
+  "chars": 3202,
+  "title": "Study S010 \u2014 the delta: what this essay adds to the model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.3",
+  "chars": 1907,
+  "title": "Study S010 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.2.1",
+  "chars": 5399,
+  "title": "Study S010 \u2014 synthesis: the two poles of machine-checked trust [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.3.1",
+  "chars": 1533,
+  "title": "Standoff references \u2014 Study S010 (Chapter 28)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.1",
+  "chars": 2401,
+  "title": "Paper 018 \u2014 Isotonic least squares is robust to heteroscedasticity, unimodal least squares is not (Baraud)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.2",
+  "chars": 4841,
+  "title": "Paper 018 \u2014 the formal core: the test, the price, the coincidence, and the two ways they part"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.3",
+  "chars": 2566,
+  "title": "Paper 018 \u2014 the worked cases: the loud point, computed; the line, computed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.4",
+  "chars": 2412,
+  "title": "Paper 018 \u2014 the results map: what stands proved, and on what it rests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.5",
+  "chars": 3897,
+  "title": "Paper 018 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.6",
+  "chars": 1247,
+  "title": "Paper 018 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.2.1",
+  "chars": 2023,
+  "title": "Paper 018 \u2014 synthesis: two courts, one prisoner released, one condemned [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.2.2",
+  "chars": 2471,
+  "title": "Paper 018 \u2014 Open questions Q94-Q96, and two questions informed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.3.1",
+  "chars": 718,
+  "title": "Standoff references \u2014 Paper 018 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.1",
+  "chars": 2396,
+  "title": "Paper 019 \u2014 Fast Computation of the Kippenhahn Hypersurface of a Joint Numerical Range (Rito)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.2",
+  "chars": 5777,
+  "title": "Paper 019 \u2014 the formal core: the range, its polynomial, and the pipeline that prices the dual"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.3",
+  "chars": 2750,
+  "title": "Paper 019 \u2014 the worked cases: four polynomials of degree four, computed and certified"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.4",
+  "chars": 2628,
+  "title": "Paper 019 \u2014 the results map: what stands proved, and on what it rests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.5",
+  "chars": 5309,
+  "title": "Paper 019 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.6",
+  "chars": 1884,
+  "title": "Paper 019 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.2.1",
+  "chars": 2466,
+  "title": "Paper 019 \u2014 synthesis: the dual, sampled; the equation, certified [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.2.2",
+  "chars": 2398,
+  "title": "Paper 019 \u2014 Open questions Q97-Q99, and one question informed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.3.1",
+  "chars": 1008,
+  "title": "Standoff references \u2014 Paper 019 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.1",
+  "chars": 2351,
+  "title": "Paper 020 \u2014 Piecewise Interpretations in Many-Sorted Logic (Zayton)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.2",
+  "chars": 4514,
+  "title": "Paper 020 \u2014 the formal core: translations, identity, and the semantic dual"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.3",
+  "chars": 4053,
+  "title": "Paper 020 \u2014 the bicategory: composition, and coherence by reflection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.4",
+  "chars": 3458,
+  "title": "Paper 020 \u2014 the results map: what stands proved, and on what it rests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.5",
+  "chars": 9424,
+  "title": "Paper 020 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.6",
+  "chars": 2066,
+  "title": "Paper 020 \u2014 Provenance: author check (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.2.1",
+  "chars": 2578,
+  "title": "Paper 020 \u2014 synthesis: the meaning of a translation is a functor; sameness of theories, priced [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.2.2",
+  "chars": 1691,
+  "title": "Paper 020 \u2014 Open questions Q100-Q101"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.3.1",
+  "chars": 875,
+  "title": "Standoff references \u2014 Paper 020 stands on these foundations"
  }
 ]

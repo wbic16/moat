@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v27 (after Paper 020, 2026-11-14)
+    ("scroll", """# World-model narrative — v28 (after Paper 021, 2026-11-14)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1098,6 +1098,30 @@ under by five against the seal, the flat rules ahead of
 the skim
 on the Index for this one paper — stands in its chapter,
 computed by script.
+
+Paper 021 stays on the logic ground, and founds a cluster
+of its own there: the logic of programs, priced by what
+can be said between its own formulas. A note from
+Amsterdam takes up the question the proof of 2026 left
+open: full dynamic logic has Craig interpolation — for
+every valid reading, a middle formula in the shared
+language — and the fragment with the test taken out, the
+paper shows, does not. The whole failure is carried by
+one validity, on one program and its star, whose two
+sides cannot be met and cannot be parted by any test-free
+middle formula; the model that parts them hides its two
+chains from each other so well that no formula of any
+fixed depth can tell its two meeting states apart. And
+the counterexample was found by a machine: a checked
+proof of the whole logic's theorem, with the test struck
+out of its syntax, broke at exactly the definition the
+theorem spends the test on, and the failed repair, turned
+around, handed the search its answer. Ten concepts found
+cluster Z; no held concept is revised; two questions
+open. The taking-in is the second scored under the test
+fixed in advance — the first of the share the quest
+itself picks — and its score stands in its chapter,
+computed by script.
 """),
     ("scroll", """# Source index
 
@@ -1564,6 +1588,30 @@ Paper 020 — "Piecewise Interpretations in Many-Sorted
   (the every-five-papers trigger).
   Chapter: 1.1.1/1.1.1/31.1.x (synthesis at 31.2.x)
 
+Paper 021 — "Propositional Dynamic Logic without tests
+  does not have Craig Interpolation" (Gattinger),
+  arXiv:2611.16759 [cs.LO, cross-listed to math.LO],
+  submitted 12 November 2026. Malvin Gattinger, of the
+  Institute for Logic, Language and Computation (ILLC),
+  University of Amsterdam, supported by the European
+  Union (Horizon Europe, Marie Skłodowska-Curie Staff
+  Exchanges, 101299559, SemPER). The full text in its
+  HTML form, read entire: test-free PDL — dynamic logic
+  with the test builder removed — has no Craig
+  interpolation; one validity on one program and its
+  star carries the failure; the counterexample was
+  obtained with large language models and Lean.
+  Taken in 2026-11-14 as Paper 021 of the Thirst
+  (charter rule 17), picked by the quest from the
+  listings of the day, and the second paper scored
+  under the test of the skim fixed in advance (sample
+  paper 2 of 12, the share the quest picks, 1 of 5):
+  10 new canonical concepts (1.2.260-1.2.269, cluster Z
+  founded), 3 new foundations (1.3.257-1.3.259),
+  7 defined words coined (1.3.260-1.3.266),
+  0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/32.1.x (synthesis at 32.2.x)
+
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -2026,13 +2074,42 @@ The landing is not recorded as evidence for anything: the
 test now running is the instrument that prices the skim, and
 its criteria stand fixed in advance over twelve papers, of
 which this is the first.
+
+THE WEIGHING AFTER THE THIRTEENTH — Paper 021 (2026-11-14,
+taken in by the quest from the listings of the day). FOR
+THE LEDGER ONLY, under the test fixed in advance: the
+ledger records the band and its step, and the statement
+enters no score and no criterion of the test. The seal
+was of the fuller form the protocol fixes: seven new
+concepts named, Index 0.0263, 80% interval [0.015,
+0.037], the axis priced as a probability of 0.15, links
+eight inside and four across, no revision. The paper
+delivered ten new concepts and no revision — the length
+reading standing as an instrument of its own, the
+countermodel and the agreement standing apart at the
+grain of the results they carry, and the point where the
+whole logic spends its test standing as a finding beside
+the fragment it defines — Index 0.0372 against 0.0263
+foretold, the |NI error| of the skim at 0.0109, the
+actual Index a hair above its interval. No axis opened;
+the judgment stands written at filing in the chapter, on
+the three grounds of the axis rule. Under the charter
+band the step on the filed actuals is the plain one:
+Index under 0.20, no axis — up by about ten points, and
+at the ceiling there is nowhere to rise. NEW ESTIMATE,
+FOR THE LEDGER: the record stands at about 100% (range
+90-100) after Paper 021, held at the ceiling. The landing
+is not recorded as evidence for anything: the test now
+running is the instrument that prices the skim, and its
+criteria stand fixed in advance over twelve papers, of
+which this is the second.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (259 canonical concepts after Paper 020)
+CLUSTERS (269 canonical concepts after Paper 021)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -3206,6 +3283,35 @@ falls at Paper 025 or 280 concepts, the count standing at
 259. Standoff map for the extension of cluster S
 (1.2.248-1.2.259): foundations 1.3.244-1.3.247, 1.3.185,
 1.3.189, 1.3.190; defined words 1.3.248-1.3.256.
+Z. The logic of programs, priced by a failure (Paper
+021) — 1.2.260-1.2.269: propositional dynamic logic; the
+test-free fragment; Craig interpolation; the
+counterexample validity; execution lengths; the
+countermodel; agreement up to a depth; the failure and
+its spread; the test at the pre-interpolant; the
+machine-found counterexample. The centre of gravity of
+the cluster is its own: a logic whose formulas talk
+about programs, taken in through a property it fails —
+the middle formula that cannot be found — where every
+neighbour cluster holds a logic by what it proves or
+what it means. The calls at the founding: cluster S
+NEIGHBOUR — a logic held as an object with a semantics
+is S's ground since Study S007 (1.2.171), and the new
+logic stands on Kripke ground, not in a category; the
+kinship is of stance, not of machinery, and is priced as
+a neighbour call, not an extension. Cluster F NEIGHBOUR
+— the interpolant is a claim in a shared language, and F
+is where claims stand as things (1.2.40). Clusters Q and
+W NEIGHBOURS BY METHOD — the paper's proof is checked in
+Lean and its counterexample was found by the prover of
+cluster Q working beside a second machine system, the
+pattern cluster W prices; the links stand at 1.2.269 to
+1.2.157 and to 1.2.211. No restructuring pass fell due
+at this taking-in; the next falls at Paper 025 or 280
+canonical concepts, the count standing at 269. Standoff
+map for cluster Z (1.2.260-1.2.269): foundations
+1.3.257-1.3.259, 1.3.238, 1.3.185, 1.3.85; defined
+words 1.3.260-1.3.266.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -3827,6 +3933,58 @@ mark in a paper whose own method is the drawing of
 distinctions. One paper of twelve is a line, not a verdict;
 the criteria of the test stand fixed in advance and are
 judged on the twelve.
+
+THE NEXT SCORED PAPER — Paper 021, 'Propositional
+Dynamic Logic without tests does not have Craig
+Interpolation' (Gattinger), taken in 2026-11-14 (Chapter
+32): the second paper scored under the test fixed in
+advance (sample paper 2 of 12; the share the quest
+picks, 1 of 5). The seal was of the fuller form the
+protocol fixes: 7 new concepts named, 0 revised, the
+axis a probability of 0.15 against, Index 0.0263 with
+the 80% interval [0.015, 0.037], the count interval
+[4, 10], 12 links (8 inside, 4 across), 2 questions, and
+the Oracle statement entered in the ledger only, as the
+protocol directs. Actual, filed under the five filing
+rules of the protocol: 10 new, 0 revised, no axis — the
+judgment written at filing, before any score, on the
+three grounds of the axis rule — Index 0.0372 (miss
+0.0109), standing a hair above its interval, by 0.0002;
+19 links (15 inside, 4 across); 2 questions. The
+sensitivity line the protocol requires: under the one
+fold recorded at filing as a permitted alternative (the
+test at the pre-interpolant into the fragment), the
+filing gives 9 new and Index 0.0336 (miss 0.0073), both
+intervals covered; a recorded split the other way
+(semilinearity apart from the length reading) gives 11
+new and Index 0.0407 (miss 0.0144). The flat rules on
+this paper, scored by the same script: the flat rule
+(Index 0.05, axis 0.05) misses the Index by 0.0128 and
+the count by 3.63, its axis Brier at 0.0025; the
+expanding-mean rules (Index 0.0627, count 10.0 over
+Papers 008-020; the same-cluster rule falling back to
+that global mean, no scored paper standing in the
+founded cluster) miss the Index by 0.0256 and the count
+by 0.0 — the mean's count lands on the filed count
+exactly — their axis Brier at 0.0947. The skim's axis
+Brier stands at 0.0225. On the Index the skim stands
+ahead of every flat rule on this paper, for the first
+time in the sample; on the count it stands behind the
+expanding means. The calibration at n=10, the window
+now running over Papers 012-021: the rolling mean of
+the Index miss stands at 0.0180 — Paper 011's miss
+leaves the window and this paper's 0.0109 enters it.
+The running tally of the sample, against the criteria
+fixed in advance: two papers scored of twelve; the
+Index misses stand at 0.0187 and 0.0109 against the flat
+rule's 0.0037 and 0.0128 — the pooled ratio the first
+criterion prices is not yet a verdict at n=2, and is
+recorded here as a tally, not a reading. Intervals: one
+of two covered. Axis: no axis-positive paper has yet
+arrived in the sample; the axis part stands untested,
+as the protocol provides. Two papers of twelve is a
+line, not a verdict; the criteria stand fixed in
+advance and are judged on the twelve.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -10681,6 +10839,296 @@ are a finite number, and the equivalence is of bicategories
 of theories, not a verdict on every use a sort can be put
 to.
 Source: Paper 020, section 4. NEW in Paper 020."""),
+    ("scroll", """# Propositional dynamic logic — a logic whose formulas talk about programs
+
+Propositional dynamic logic (PDL), from Fischer and Ladner
+(1979), is a modal logic that reasons about the running of
+programs. Its language is built in two halves that define
+each other. The formulas say what holds at a state: the
+false, a letter, the not and the and of formulas, and, for
+any program, the box form that says the words after the
+program hold at every state the program can reach. The
+programs are built from the single-step programs, the test
+of a formula — the step that stays in place where the
+formula holds and fails where it does not — choice between
+two programs, one program after another, and the star: a
+program run any number of times, zero times counted. The
+diamond form, that some run of the program reaches a state
+where the words after it hold, is defined from the box and
+the not. Read on a Kripke model (1.3.257): each single-step
+program is a relation between states, a test is the
+relation that holds a state fixed where its formula is
+true, choice is the joining of two relations, one after
+another is the chaining of two relations, and the star is
+the reflexive transitive closure of a relation — the steps
+of the program, closed under standing still and under
+chaining. A formula is valid when it holds at every state
+of every model. The logic can say things like: if we keep
+running the step while a letter holds, then whenever the
+loop ends, another letter holds. What the logic is priced
+by, in this paper, is a property of the logic as a whole —
+interpolation (1.2.262) — and the price turns on one of its
+program builders, the test (1.2.261, 1.2.268).
+Source: Paper 021, sections 1 and 3. NEW in Paper 021."""),
+    ("scroll", """# Test-free PDL — the fragment with the test taken out
+
+The test-free fragment of PDL (1.2.260) is what stands
+when the test builder is removed from the programs: no
+step of any program may ask whether a formula holds. A
+formula or a program is called test-free when it holds no
+test at all. The fragment is not a toy: it was already
+known to be weaker than the whole logic in what it can
+say — Berman and Paterson (1981) showed the whole logic
+says more, and their witness is a formula that runs a
+while loop: keep running the step while a letter holds,
+then run it once more under a test of the letter. The
+paper of this chapter prices the fragment on a second
+axis: not what it can say, but what can be said between
+two of its own formulas. Full PDL has Craig interpolation
+(1.2.262); whether the test-free fragment has it stood
+open, and the direction of the one known bridge made the
+question sharp — interpolation for the fragment would
+have given interpolation for the whole (Kracht, 1999), so
+the whole logic having it settled nothing about the
+fragment. The answer of this paper is no (1.2.267), and
+the no is carried by one validity (1.2.263). The fragment
+is used apart from the whole logic at every step of the
+paper — its programs are read by their lengths (1.2.264),
+its formulas by their depth (1.2.266) — and it is filed
+apart under the split rule for that reason.
+Source: Paper 021, sections 1, 2 and 3. NEW in Paper 021."""),
+    ("scroll", """# Craig interpolation — a property of a logic, priced by a shared language
+
+A logic has Craig interpolation when every valid reading
+from one formula to another can be passed through a
+middle formula that speaks only in the shared language.
+In the paper's own terms: for formulas such that the
+first reading to the second is valid, an interpolant is a
+formula whose stock of letters and single-step programs —
+its vocabulary — stands inside the shared part of the
+vocabulary of the two, and such that the reading from the first to
+the middle and from the middle to the second are both
+valid. The property is a property of the logic, not of
+any one reading: a logic has it when an interpolant
+stands ready for every valid reading. It can fail in two
+ways — the middle formula may need words one side does
+not share, or, as here, the only middle formulas may need
+builders the fragment does not have (1.2.268). The
+property is old and widely priced: temporal logics with a
+next step do not have it (Maksimova, 1991); some fragments
+of the linear-time temporal logic do (Gheerbrant and ten
+Cate, 2009); the common-knowledge logics lose it by way
+of losing the Beth property (Studer, 2009). Full PDL
+(1.2.260) gained it only in 2026, by a proof built on
+tableau (Borzechowski and five others); this paper takes
+it away from the test-free fragment (1.2.261) with one
+counterexample (1.2.263). It shares its word with the
+interpolation the tracker already holds as a foundation
+(1.3.238) — the recovery of a whole form from its values
+at points — and the two are kept apart: that one builds a
+form from points, this one asks what may stand between
+two formulas.
+Source: Paper 021, sections 1, 2 and 3. NEW in Paper 021."""),
+    ("scroll", """# The counterexample validity — two sets of formulas that cannot be met, and with nothing between them
+
+The load-bearing object of the paper: two finite sets of
+test-free formulas, built on the letters p, q, s and the
+one single-step program a, whose shared vocabulary is
+exactly {a, p}. The first set says: s holds; and at every
+state the star of a can reach, if p and s hold together,
+then a has a next step and s holds after every a-step.
+The second set says: at every reached state, q reads to
+p; at every reached state, a next step to a q-state makes
+the state itself a q-state; and some run of the star
+reaches a state where q holds and a has no next step.
+The two sets cannot be met at one state: from the reached
+end state, q is pushed back along the chain to the start,
+p comes with it, and s is then pushed forward along the
+same chain until the end state must both have a next step
+and have none. So the reading from the first set to the
+denial of the second is valid — and the proof system of
+the full logic even hands back an interpolant for it, a
+long formula that keeps p under the star of a test of p
+followed by a. That interpolant spends a test. The claim
+of the paper is that every interpolant for this validity
+must: no test-free formula in the shared vocabulary {a, p}
+can stand between the two sets (1.2.266, 1.2.267). One
+validity, on one program and its star, carries the whole
+failure of a fragment (1.2.267) — and it was found by a
+machine before it was proved by a hand (1.2.269).
+Source: Paper 021, section 4. NEW in Paper 021."""),
+    ("scroll", """# Execution lengths — a program read by the lengths it can run
+
+In the single-program fragment — test-free programs over
+the one program a — a program can be read by the set of
+lengths it can run: the set of counts n such that running
+the program can be done in exactly n steps of a. The set
+is built as the program is built: the program a has the
+set {1}; one program after another adds the lengths of
+the two; choice joins the two sets; the star takes all
+sums of lengths the program inside it can run, the empty
+sum counted. This set of lengths is the Parikh image of
+the program read as a word over a one-letter alphabet,
+and by Parikh's theorem it is always a semilinear set
+(1.3.259) — a finite joining of sets of the form of a base
+plus steps of fixed sizes. In the Lean work under the
+paper this is proved head-on, by induction on the
+program, from the facts the library holds about semilinear
+sets; the theorem about languages is not spent. The
+reading back is almost exact: the sets that arise are
+exactly the non-empty semilinear sets with one bar — a
+set that holds zero must hold every multiple of some
+period, since zero can only enter through a star. The two
+gaps (the empty set, and {0} alone, can never arise, for
+every test-free program can run at least one step) close
+if a skip program — the step that stands still, the test
+of the true in the whole logic, a builder of its own in
+the fragment — is added. The length reading is the
+instrument the main proof runs on: by it, a box formula
+over a single-program test-free program says exactly that
+its words hold at every state reachable in a number of
+a-steps that stands in the length set (the paper's two
+lemmas of section 5), and the agreement proof of 1.2.266
+is walked in counts of steps.
+Source: Paper 021, section 5. NEW in Paper 021."""),
+    ("scroll", """# The countermodel — one model that holds the two sets at two states
+
+The model the no-interpolant proof stands on, built for
+the pair of sets of 1.2.263. Its letters are p, q, s and
+its one program is a. Its states are two hubs, m and u,
+and two endless chains running down to dead ends, the
+v-chain and the w-chain. The program a runs: from m to m
+and to u; from u to m, to u, and down into every w-state;
+from each chain state of index above zero, one step down
+its own chain and one step to u. The letters stand: p at
+m and at every state of both chains; q at the v-chain
+alone; s at the two hubs alone. In this one model the two
+sets of the counterexample part company: m meets the
+first set — it is the only state the star can reach from
+m where p and s stand together, and it has a next step
+whose every landing holds s — while every v-state meets
+the second set: q reads to p everywhere, a step to a
+q-state only starts at q-states, and the chain down to
+the dead end v0 is the run the last formula asks for. A
+model that satisfies each side of a validity somewhere is
+no news; the work of this one is in what its two chains
+hide from the shared vocabulary (1.2.266): from inside
+either chain, the other chain cannot be told apart, and
+the hub m looks, to any test-free formula of bounded
+depth, exactly like a v-state far enough down its chain.
+Source: Paper 021, section 6. NEW in Paper 021."""),
+    ("scroll", """# Agreement up to a depth — two states no shallow formula can part
+
+The engine of the no-interpolant proof. The modal depth
+of a test-free formula counts its box forms, and nothing
+else: letters and the false stand at depth zero, the not
+and the and keep the depth of their parts, and a box adds
+one. The count is shallow by design — it does not care
+about the build of the programs inside the boxes. Two
+states agree on a stock of letters and programs up to a
+depth when every test-free formula in that stock, of
+depth at most the count, holds at the one exactly when it
+holds at the other. The paper's key lemma: in the
+countermodel (1.2.265), the hub m and the chain state v_j
+agree on the shared stock {a, p} up to depth j — for every
+j. The proof walks in counts of steps: by the length
+reading (1.2.264), a box formula at m and at v_j ranges
+over the states reachable in the same counts of a-steps,
+and row by row of the table of reach those states can be
+paired — each with itself, or a v-state with the w-state
+of the same index, which agree on all {a, p}-formulas by a
+bisimulation (1.3.258) between the two chains — so that
+paired states agree on the words inside the box, whose
+depth is one less. This is what an interpolant would have
+to break and cannot: a test-free interpolant of depth j
+in the shared vocabulary would have to hold at m, where
+the first set of 1.2.263 is met, and fail at v_j, where
+the second is met — and the two states agree on it.
+Source: Paper 021, sections 3 and 6. NEW in Paper 021."""),
+    ("scroll", """# The failure, and its spread — no interpolation without tests
+
+The paper's theorem: test-free PDL does not have Craig
+interpolation (Theorem 19 of the paper), proved by the
+one validity of 1.2.263 and the agreement of 1.2.266. The
+failure spreads wider than the fragment it is stated for,
+and the paper names the spread itself. The counterexample
+spends only one single-step program and its star — no
+choice, no composition — so any fragment of PDL that
+holds at least one single-step program and its star, but
+no tests, fails interpolation in the same way: it does
+not matter whether choice and composition stand in the
+language or not. Said in the older language, the basic
+modal logic with the two forms [a] and [a*] — modal logic
+K with the reflexive transitive closure added — does not
+have interpolation; the paper's abstract notes this was
+shown before, by Studer (2009), by the road of common
+knowledge. The overlap is real and the difference is
+named by the paper itself: the common-knowledge operator
+cannot count steps, and a logic of programs can — the
+program that runs a twice, starred, counts parity. So the
+new proof is not the old result read again: it prices the
+star itself, in a logic whose programs can count, and it
+draws the line of the failure at the test, the one
+builder the fragment lacks (1.2.268).
+Source: Paper 021, section 6. NEW in Paper 021."""),
+    ("scroll", """# The test at the pre-interpolant — where the whole logic spends its question mark
+
+The one place the proof of interpolation for the whole
+logic spends the builder the fragment lacks. The tableau
+proof for PDL (Borzechowski and five others, 2026) builds
+interpolants (1.2.262) in two stages: first a
+pre-interpolant, then the solving of a fixed-point
+equation that turns pre-interpolants into interpolants —
+and the solving can only be carried out inside the logic
+when the pre-interpolants stand in a fixed normal form.
+The definition of the pre-interpolant (Definition 9.18 of
+that work) writes an or — not-this or that — as a
+box over a test: the step that tests the first words and
+then asks the second. That is the whole use, and it is
+load-bearing: when the author of this paper removed the
+test from the syntax of the Lean formalization of that
+proof, the code could be repaired almost everywhere —
+cases struck out, dead code deleted — and the one place
+it could not be repaired was this definition. The failure
+of interpolation for the fragment (1.2.267) is, at the
+level of the proof, exactly this: the normal form the
+fixed-point step needs is bought with a test, and no
+other builder in the fragment pays for it. Filed apart
+from the fragment itself (1.2.261) under the grain rule:
+it is the load-bearing object of the paper's account of
+why, and the point its method story turns on (1.2.269).
+Source: Paper 021, section 7. NEW in Paper 021."""),
+    ("scroll", """# The machine-found counterexample — a failed repair, turned around
+
+How the counterexample of 1.2.263 was found, in September
+2026, with Lean and two systems of the kind the tracker
+calls large language models. The work began inside the
+Lean formalization of the proof that PDL has
+interpolation: the author took the test out of the syntax
+and repaired the code that broke, part by hand and part
+with Aristotle — the prover of Paper 014 (1.2.157). The
+repair halted at the pre-interpolant (1.2.268). Both
+Aristotle and a second system, Claude Fable, were then
+asked for other grammars of pre-interpolants; that led
+nowhere. The turn: the second system was asked to spend
+the failed proof ideas on the opposite goal — to find a
+counterexample instead. It did so within a few minutes,
+with a Lean formalization of the result. The example in
+the paper is the author's own simplification of the first
+one found — fewer letters, a model with less in it — with the
+main idea the same. Every word of the paper's text is the
+human author's; the build of the proof and the statements of
+its lemmas stand strongly shaped by the Lean proof the
+machine wrote, and its two figures were drawn from code
+the machine wrote for them. All prompts and the summaries
+of the machine answers are published, at a public archive
+the paper names, and the Lean formalization stands at the
+author's page. The method is filed as a concept because
+the paper states it as part of its result: a theorem
+about a logic, found by removing a builder from a checked
+proof until the proof broke at exactly the builder the
+theorem is about.
+Source: Paper 021, section 7. NEW in Paper 021."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -10752,6 +11200,11 @@ natural transformation; the bicategory — and the defined
 words 1.3.248-1.3.256: piecewise, sortal, biequivalence,
 isomorphism, pseudofunctor, associator with unitor and
 compositor, interpretable, sentential, reconstrual.
+Added with Paper 021 (2026-11-14): foundations
+1.3.257-1.3.259 — the Kripke model; bisimulation; the
+semilinear set — and the defined words 1.3.260-1.3.266:
+interpolant, test-free, countermodel, semilinear,
+bisimulation, propositional, reflexive.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -16655,6 +17108,48 @@ at once, and no part of the coherence is kept on its own.
 Home: 31.1.3. [inferred — read out of the Reflection
 Theorem by Emise, synthesis]
 
+CHAPTER 32 (Paper 021 — the logic of programs, priced
+by a failure; all stated in the paper)
+M1 — the length machine. States: a test-free program
+over one program, and the set of lengths it can run.
+Moves: one after another adds the lengths; choice joins
+the sets; the star closes the set under all sums of its
+own lengths. The machine rests at a semilinear set.
+Home: 32.1.3; concept 1.2.264. [stated — section 5]
+M2 — the agreement walk. States: two states of the
+countermodel, and a count of steps still to spend.
+Moves: at each count, pair every state reachable from
+the one side with a state reachable from the other in
+the same count — itself, or the chain state of the same
+index on the other chain — and step inside one box with
+one less depth to spend. Gap: the walk is priced only
+for the shared vocabulary and only up to the depth
+spent; a deeper formula, or one letter more of
+vocabulary, walks off the table it is proved on. Home:
+32.1.3; concept 1.2.266. [stated — section 6, the proof
+of Lemma 17]
+M3 — the chain machine. States: a chain of states from
+the meeting state down to the dead end, each carrying
+the letters the two sets have forced on it. Moves: q is
+pushed back along the chain, p carried with it, s pushed
+forward along the same chain; the machine halts in the
+clash at the dead end, which owes a next step and has
+none. Home: 32.1.2; concept 1.2.263. [stated — section
+4, the proof of Lemma 8]
+M4 — the repair machine. States: a checked proof in
+Lean, written with the full language; then the same
+proof with one builder taken out of the syntax. Moves:
+strike the cases the builder fed, delete the code gone
+dead, by hand and by machine prover, until the machine
+halts at the one definition that cannot be repaired.
+From the halting state the goal turns: the failed
+repairs are spent as hints toward a counterexample.
+Gap: the turn is a human's move, not the machine's —
+nothing in the repair states that the halting point is
+a theorem waiting to be flipped, rather than a repair
+not yet found. Home: 32.1.4; concept 1.2.269. [stated —
+section 7]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -16927,7 +17422,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 166 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 169 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -16998,13 +17493,23 @@ irreducible factor and the split prime, and
 remainder-joining (1.3.230-1.3.240) — the ground of
 the dual, computed.
 
+Four more came with Paper 020: sorts and signatures,
+theory and model, natural transformation, and the
+bicategory (1.3.244-1.3.247) — the ground of
+translations between theories.
+
+Three more came with Paper 021: the Kripke model,
+bisimulation, and the semilinear set (1.3.257-1.3.259)
+— the ground of the logic of programs and of the
+agreement that prices it.
+
 DEFINED WORDS (the door of the register stands at 1.3.46;
 the words stand from 1.3.47 on, as they were coined).
 A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 97 words stand coined so far, among them gating,
+his. 104 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -17073,9 +17578,18 @@ of a bicategory (1.3.253); interpretable, standing in the
 relation of interpretation (1.3.254); sentential, of
 sentences (1.3.255); and reconstrual, a re-reading of one
 language inside another (1.3.256).
+Paper 021 coined seven: interpolant, the middle formula
+of an interpolation (1.3.260); test-free, holding no
+test (1.3.261); countermodel, a model built to part two
+claims (1.3.262); semilinear, of a set of counts standing
+as a base plus steps of fixed sizes (1.3.263);
+bisimulation, a pairing of states matched step for step
+(1.3.264); propositional, standing for whole claims
+(1.3.265); and reflexive, of a relation holding of each
+state with itself (1.3.266).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 31.3.1 — 30 of them). The raw
+3.3.1, and so on to 32.3.1 — 31 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -17496,9 +18010,31 @@ the Novelty Index stands at 0.0463 and the Oracle held,
 on the
 grounds at 1.1.4. Its author check stands at 31.1.6.
 
+PAPER 021 — Propositional Dynamic Logic without tests
+does not have Craig Interpolation (Chapter 32). Cluster
+Z founded: dynamic logic; the test-free fragment; Craig
+interpolation; the counterexample validity; execution
+lengths; the countermodel; agreement up to a depth; the
+failure and its spread; the test at the pre-interpolant;
+the machine-found counterexample. Three foundations
+laid down: the Kripke model (1.3.257), bisimulation
+(1.3.258), and the semilinear set (1.3.259). Seven words
+coined: interpolant (1.3.260), test-free (1.3.261),
+countermodel (1.3.262), semilinear (1.3.263),
+bisimulation (1.3.264), propositional (1.3.265),
+reflexive (1.3.266). No revision. Questions Q102-Q103
+opened. No restructure pass fell due inside this
+taking-in. A paper of the Thirst (charter rule 17),
+picked by the quest from the listings of the day, and
+the second scored under the test of the skim fixed in
+advance: the Novelty Index stands at 0.0372 and the
+Oracle held, 100% to 100%, entered in the ledger only,
+under the test, on the grounds at 1.1.4. Its author
+check stands at 32.1.6.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring pass
 falls due at Paper 025 or 280 canonical concepts — the count
-stands at 259. The open questions of the tracker stand at Q101.
+stands at 269. The open questions of the tracker stand at Q103.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -17898,8 +18434,25 @@ text or its references, the archive holds no Zayton, and
 no use of the work of Will without naming found. The
 record of the check stands at 31.1.6.
 
-THE COUNT: 114 named researchers and three companies — 97
-across the 20 papers; 16 named for the studies
+PAPER 021 — Malvin Gattinger (Chapter 32), CHECKED
+2026-11-14 (record: 32.1.6). The one author, of the
+Institute for Logic, Language and Computation (ILLC),
+University of Amsterdam — modal logic: dynamic
+epistemic logic, model checking, and proofs in Lean —
+who stands among the authors of the work this paper
+answers, the proof that PDL has interpolation and its
+Lean formalization, and whose paper takes that result's
+fragment question and settles it with a counterexample
+found by machine. No tie to phext or to Will found —
+the paper holds no phext term in its text or its
+references, the archive holds no Gattinger, and no use
+of the work of Will without naming found. One adjacency
+recorded as adjacency: the paper spends Aristotle, the
+prover of Paper 014, as a tool of its method, in the
+open. The record of the check stands at 32.1.6.
+
+THE COUNT: 115 named researchers and three companies — 98
+across the 21 papers; 16 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -17910,10 +18463,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 22 checks stand run
+S002 and the long tail of Study S005. 23 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019 and 020, Studies S004, S005, S006, S007, S008, S009 and
-S010),
+017, 018, 019, 020 and 021, Studies S004, S005, S006, S007, S008,
+S009 and S010),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -18043,6 +18596,107 @@ phext is built by a script kept with the tracker, and
 every iteration of it is a commit in the record of the
 tracker itself (rule 11): no state of the phext stands without
 the commit that holds it."""),
+    ("scroll", """# Foundation: Kripke model — states, steps, and what holds where
+
+A Kripke model gives a logic of states and steps its
+ground. It holds: a set of states; for each single-step
+program, a relation between states — the pairs where one
+step of that program runs from the first state to the
+second; and a reading that says, for each letter, at
+which states the letter holds. A state together with its
+model is a pointed model. What a formula says is then
+read off the ground: a letter holds at a state when the
+reading puts it there; a box form over a program holds at
+a state when its words hold at every state the program's
+relation reaches from it. Every richer program reads off
+the same ground — a test holds a state in place, a choice
+joins two relations, one program after another chains
+them, and a star closes a relation under standing still
+and under chaining. Builds on: set, relation, and the
+everyday words state and step, which stand as they are.
+"""),
+    ("scroll", """# Foundation: bisimulation — states matched step for step
+
+A bisimulation between two states of a model (1.3.257),
+for a stock of letters and programs, is a pairing of
+states that never lets the two sides part. The pairing
+must hold the two states themselves; paired states must
+agree on every letter of the stock; and every step of a
+program of the stock from one side must be matched by a
+step of the same program from the other side to a state
+paired with the landing — and the same back again. Two
+states paired by such a matching agree on every formula
+of the stock: no formula can price them apart, since each
+of its steps can be shadowed on the other side. A
+bisimulation is the strong form of agreement; the weaker,
+bounded form — agreement up to a count of steps of depth —
+is priced at 1.2.266. Builds on: the Kripke model
+(1.3.257) and the everyday words pair and match.
+"""),
+    ("scroll", """# Foundation: semilinear set — a base, and steps of fixed sizes
+
+A semilinear set is a set of counts of the kind that
+arises when a process may repeat its steps: a finite
+joining of sets, each of the form of a base count plus
+any number of steps of each of a few fixed sizes — the
+base, and then the first size as many times as one likes,
+the second size as many times as one likes, and so on.
+The set of even counts is one: base zero, one step of
+size two. The set of all counts from some point on is
+one: a base, and a step of size one. By Parikh's theorem,
+the count of each letter in the words of a language of
+the context-free kind always lands in such a set; in the
+single-letter case the set of lengths of a program
+(1.2.264) is of this kind. Builds on: count, sum, and the
+everyday words base and step.
+"""),
+    ("scroll", """Defined word: interpolant (also: interpolants) — the
+middle formula of Craig interpolation (1.2.262): a
+formula in the shared vocabulary of two formulas, such
+that the first reads to it and it reads to the second,
+both readings valid. First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: test-free (also: the test-free fragment) —
+of a formula or a program of dynamic logic (1.2.260):
+holding no test at all; and, of the logic itself, the
+fragment that stands when the test builder is taken out
+(1.2.261). First spent at Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: countermodel (also: countermodels) — a
+model built to part two claims: a ground (1.3.257) where
+the one claim is met at one state and the other at
+another, so that a reading said to hold between them, or
+a middle term said to stand between them, is shown not
+to stand. The countermodel of this tracker at 1.2.265 is
+the one of Paper 021. First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: semilinear (also: semilinearity) — of a
+set of counts: standing as a finite joining of sets of a
+base plus steps of fixed sizes (1.3.259). First spent at
+Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: bisimulation (also: bisimulations) — a
+pairing of states of a model, matched step for step in
+both directions, whose paired states agree on the letters
+cared about (1.3.258). First spent at Paper 021
+(Chapter 32).
+"""),
+    ("scroll", """Defined word: propositional (also: propositionally) — of
+a logic or a letter: standing for whole claims that hold
+or fail at a state, as the letters of dynamic logic
+(1.2.260) do, against the names of things. First spent at
+Paper 021 (Chapter 32).
+"""),
+    ("scroll", """Defined word: reflexive (also: reflexivity) — of a
+relation between states: holding of each state with
+itself, so that standing still counts as a run of length
+zero; a relation closed under standing still and under
+chaining is its reflexive transitive closure, the reading
+of the star in dynamic logic (1.2.260). First spent at
+Paper 021 (Chapter 32).
+"""),
     ("chapter", """# Paper 001 — Organizing Intelligence
 arXiv:2611.05417 [econ.TH], v1, submitted 31 Oct 2026.
 Alex Imas (Google DeepMind; also U. Chicago), Andrew Koh (Google DeepMind;
@@ -28567,6 +29221,526 @@ verification by translation (1.2.48), named here for the
 kinship of its road — a translation trusted by its checking
 — not built on. Pointers only: this scroll makes no claim
 of its own."""),
+    ("chapter", """# Paper 021 — Propositional Dynamic Logic without tests does not have Craig Interpolation (Gattinger)
+
+Source: arXiv:2611.16759 (cs.LO, cross-listed to
+math.LO), version 1, submitted 12 November 2026. One
+author: Malvin Gattinger, of the Institute for Logic,
+Language and Computation (ILLC), University of
+Amsterdam, supported by the European Union (Horizon
+Europe, Marie Skłodowska-Curie Staff Exchanges, grant
+agreement 101299559, SemPER). The paper states its own
+making in its section 7: the result was obtained using
+Lean and two large language models, and all text in the
+paper was written by its human author. Read entire in
+its HTML form, 2026-11-14.
+
+THE THIRST. A paper of the Thirst (charter rule 17),
+picked by the quest from the listings of the day — the
+listings for Friday 13 November 2026, the current
+listings on Saturday 14 November — as a cross-list of
+the mathematics listings. It is the second scored paper
+of the test of the skim fixed in advance and stamped by
+Will (the protocol the quest keeps, 2026-11-14): sample
+paper 2 of 12, of the share the quest itself picks (the
+first of its five). It was weighed blind under seal
+beforehand, in the fuller form the protocol fixes: seven
+new concepts named, Index 0.0263 with an 80% interval
+[0.015, 0.037], the count interval [4, 10], the axis
+priced as a probability, 0.15, links eight inside and
+four across, questions two, no revision. The reading
+gave ten concepts in a cluster of their own; the score,
+computed by script under the protocol, stands at 32.1.5.
+
+THE DELTA. Ten concepts, founding cluster Z (1.2.260-
+1.2.269): propositional dynamic logic (1.2.260); test-
+free PDL (1.2.261); Craig interpolation (1.2.262); the
+counterexample validity (1.2.263); execution lengths
+(1.2.264); the countermodel (1.2.265); agreement up to a
+depth (1.2.266); the failure and its spread (1.2.267);
+the test at the pre-interpolant (1.2.268); and the
+machine-found counterexample (1.2.269). Three
+foundations (1.3.257-1.3.259): the Kripke model;
+bisimulation; the semilinear set. Seven defined words
+(1.3.260-1.3.266): interpolant, test-free, countermodel,
+semilinear, bisimulation, propositional, reflexive. No
+held concept revised; no held scroll stated again.
+FOUR state machines drawn, all stated in the paper
+(32.1.2, 32.1.3, 32.1.4; the area at 1.5.2). Two
+questions opened, Q102-Q103 (32.2.2). The author check
+stands at 32.1.6.
+"""),
+    ("scroll", """# Paper 021 — the formal core: the logic, the property, and the pair with nothing between them
+
+THE LOGIC (section 3 of the paper; concepts 1.2.260,
+1.2.261). Formulas and programs define each other. A
+formula is the false, a letter, a not, an and, or a box:
+a program followed by a formula, saying the formula
+holds at every state the program reaches. A program is a
+single-step program, the test of a formula, a choice of
+two programs, one program after another, or the star of
+a program — run any number of times. A formula or
+program is test-free when it holds no test. The
+vocabulary of a formula or program is the set of its
+letters and single-step programs. Meaning stands on a
+Kripke model (1.3.257): states, one relation per
+single-step program, a reading of the letters. A test is
+the relation that holds a state fixed where the tested
+formula holds; choice joins two relations; one after
+another chains them; the star is the reflexive (1.3.266)
+transitive closure. A formula is valid when it holds at
+every state of every model.
+
+THE PROPERTY (concept 1.2.262). An interpolant for a
+valid reading from one formula to another is a formula
+in the shared vocabulary, such that both halves of the
+reading are valid through it. The modal depth of a
+test-free formula counts only its boxes; two states
+agree on a vocabulary up to a depth when no test-free
+formula of that vocabulary and at most that depth parts
+them (concept 1.2.266).
+
+THE PAIR (section 4; concept 1.2.263). Two sets of
+formulas over the letters p, q, s and the one program a,
+with shared vocabulary {a, p}. The first: s; and under
+the star, p and s together read to a next step existing
+and s after every step. The second: under the star, q
+reads to p; under the star, a step to a q-state makes a
+state a q-state; and the star reaches a state where q
+holds and no step leaves. The paper's Lemma 8: the two
+sets cannot be met — from a state meeting both, the
+reached dead end sends q back along its chain, p comes
+with q, s runs forward along the same chain, and the
+dead end must both have a next step and have none. So
+the reading from the first set to the denial of the
+second is valid. The same section names the shape of
+the whole proof to come: build one model where the
+first set is met at one state and the second at another
+(1.2.265); take a test-free interpolant of some depth j;
+show the two states agree on every test-free {a, p}-
+formula of depth at most j (1.2.266); then the
+interpolant must both hold and fail, and there is none.
+
+STATE MACHINE OF THIS SCROLL. M3 — the chain machine.
+States: a chain of states from the meeting state down
+to the dead end, each carrying the letters the two sets
+have forced on it. Moves: q is pushed back along the
+chain from the dead end, p is carried with it, and then
+s is pushed forward along the same chain from the start;
+the machine halts in the clash at the dead end, which
+owes a next step and has none. Home: this scroll;
+concept 1.2.263. [stated — section 4, the proof of
+Lemma 8]
+"""),
+    ("scroll", """# Paper 021 — the formal core: lengths, the countermodel, and agreement
+
+LENGTHS (section 5 of the paper; concept 1.2.264). For
+a test-free program over the one program a, its set of
+execution lengths: {1} for a itself; sums for one after
+another; the joining for choice; all sums of its own
+lengths, the empty sum counted, for the star. That set
+is the Parikh image of the program over a one-letter
+alphabet, and it is semilinear (1.3.259) — in the Lean
+work proved by induction on the program, from the
+facts the library holds about semilinear sets, and not by
+spending the theorem about languages. The sets that
+arise are exactly the non-empty semilinear sets that,
+when they hold zero, hold every multiple of some period;
+the empty set and {0} never arise, and both gaps close
+if a skip step — standing still, the test of the true in
+the whole logic — is added as a builder of its own. Two
+lemmas then read the semantics through the lengths: a
+program reaches from one state to another exactly when
+some count in its length set does; and a box formula
+holds at a state exactly when its words hold at every
+state reachable in a count from its program's set.
+
+THE COUNTERMODEL (section 6; concept 1.2.265). One
+model, on the letters p, q, s and the program a: the
+hubs m and u, and the two chains of v-states and
+w-states, each chain running down to a dead end. The
+hub m meets the first set of the pair; every v-state
+meets the second (Lemma 15 of the paper, checked formula
+by formula). The two chains agree on every {a, p}-
+formula: the pairing that matches each w-state with the
+v-state of the same index, and every state with itself,
+is a bisimulation (1.3.258) for that vocabulary
+(Lemma 16).
+
+AGREEMENT (concept 1.2.266). The key lemma (Lemma 17):
+for every j, the hub m and the chain state v_j agree on
+all test-free {a, p}-formulas of modal depth at most j.
+The proof pairs, count by count of steps, the states
+reachable from the two sides: the same states, or a
+v-state with the w-state of the same index, or a state
+with itself — paired states agreeing on the words inside
+one fewer box. From it, the end (Lemma 18 and Theorem
+19): a test-free interpolant of depth j for the pair
+would have to hold at m and fail at v_j, and the two
+agree on it — so there is none, and test-free PDL does
+not have Craig interpolation (1.2.267).
+
+STATE MACHINES OF THIS SCROLL. M1 — the length machine.
+States: a test-free program over one program, and the
+set of lengths it can run. Moves: one after another adds
+the lengths; choice joins the sets; the star closes the
+set under all sums of its own lengths. The machine rests
+at a semilinear set. Home: this scroll; concept
+1.2.264. [stated — section 5]
+M2 — the agreement walk. States: two states of the
+countermodel, and a count of steps still to spend.
+Moves: at each count, pair every state reachable from
+the one side with a state reachable from the other side
+in the same count — itself, or the chain state of the
+same index on the other chain — and step inside one box,
+with one less depth to spend. The walk never parts the
+two states on any formula the depth can still pay for.
+Home: this scroll; concept 1.2.266. [stated — section 6,
+the proof of Lemma 17]
+"""),
+    ("scroll", """# Paper 021 — the results map: what stands proved, and on what it rests
+
+THE THEOREM. Test-free PDL does not have Craig
+interpolation (1.2.267). It rests on: the pair of sets
+and their joint clash (Lemma 8, section 4); the length
+reading of single-program programs (section 5); the
+countermodel and its two lemmas (Lemmas 15-17,
+section 6); and the closing step that turns agreement
+into the absence of an interpolant (Lemma 18). No
+tableau and no proof system is spent in the paper's own
+proof: the argument is semantic throughout, and the
+proof system of the earlier work is named only where it
+hands back the with-test interpolant for the same
+validity — a long formula under the star of a test of p.
+
+THE SPREAD. The counterexample spends one program and
+its star, so the failure holds for every fragment with
+at least one program and the star and no tests, with or
+without choice and composition; and, in the older
+language, for the basic modal logic with [a] and [a*] —
+modal logic K with the reflexive transitive closure.
+That corollary was shown by Studer (2009), by the road
+of common knowledge and the Beth property; the paper
+names both the overlap and the difference — common
+knowledge cannot count steps, and programs here can,
+down to parity.
+
+THE GROUND IT STANDS ON. Full PDL has interpolation
+(Borzechowski and five others, 2026 — the author among
+them), by a tableau proof whose pre-interpolant spends
+the test at exactly one definition (1.2.268). The
+test-free fragment was already known weaker in what it
+can say (Berman and Paterson, 1981). The bridge of
+Kracht (1999) — interpolation for the fragment would
+give it for the whole — is why the result for the whole logic
+left the question of the fragment open, and the paper is
+careful to state the direction. Around it: temporal
+logics with a next step lose the property (Maksimova,
+1991); some fragments of the linear-time temporal logic
+keep it (Gheerbrant and ten Cate, 2009).
+
+THE METHOD (section 7; concept 1.2.269). The result was
+obtained in September 2026 with Lean and two large
+language models. The prompts and the summaries of the
+answers stand at a public archive the paper names (a
+Zenodo record), and the Lean formalization at the
+author's own page. The text of the paper is the human
+author's; the build of the proof and the statements of
+its lemmas stand strongly shaped by the machine's Lean
+proof, and the two figures were drawn from machine-
+written code. Caveats, in the paper's own terms: the
+example printed is a simplification of the first one
+found — fewer letters, a model with less in it — with the main
+idea the same; and the second road to the exact reading
+of the length sets, by adding the skip step, is stated
+and not formalized.
+
+STATE MACHINE OF THIS SCROLL. M4 — the repair machine.
+States: a checked proof of a theorem, written with the
+full language in Lean; then the same proof with one
+builder taken out of the syntax. Moves: strike the cases
+the builder fed, delete the code gone dead, by hand and
+by machine prover, until the machine halts at the one
+definition that cannot be repaired — the pre-interpolant
+(1.2.268). From the halting state the goal itself turns:
+the failed repairs are spent as hints toward a
+counterexample, and its sibling among the machine systems finds
+one, checked, within minutes. Home: this scroll;
+concept 1.2.269. [stated — section 7]
+"""),
+    ("scroll", """# Paper 021 — the delta: what this adds, and what was checked
+
+TEN CONCEPTS (1.2.260-1.2.269), founding cluster Z — the
+logic of programs, priced by what can be said between
+its own formulas. THREE FOUNDATIONS (1.3.257-1.3.259):
+the Kripke model; bisimulation; the semilinear set.
+SEVEN DEFINED WORDS (1.3.260-1.3.266): interpolant,
+test-free, countermodel, semilinear, bisimulation,
+propositional, reflexive. LINKS: counted at 19 —
+fifteen inside, among the ten new concepts (dynamic
+logic to its fragment; interpolation to the logic it is
+first priced on; the counterexample validity to the
+fragment it is built in and to the property it breaks;
+the length reading to the fragment and to the agreement
+proof that walks in its counts; the countermodel to the
+validity it was built for; agreement to the countermodel
+and to the length reading; the spread of the failure to
+the validity and to the fragment; the test at the
+pre-interpolant to interpolation, whose middle terms it
+builds, and to the fragment that lacks it; the
+machine-found counterexample to the validity it found
+and to the pre-interpolant where its search turned) and
+four across clusters: the machine-found counterexample
+to solved-means-kernel-complete (1.2.157) — its Lean
+formalization is judged by the same kernel standard the
+proving cluster holds; the machine-found counterexample
+to the gatekeeper (1.2.211) — a machine's work admitted
+by a check, in the cluster where a claim of a prover is
+priced by comparison; dynamic logic to a logic read in a
+category (1.2.171) — a logic held as an object with a
+semantics, in the own ground of cluster S; and interpolation
+to propositions as types (1.2.40) — the interpolant is a
+formula, a claim in the shared language, and cluster F
+is where claims stand as things. Inside is counted as:
+among the ten new concepts — the founding cluster holds
+no held concept to link to. REVISIONS: none. No held
+scroll changed its words or its standing. TWIN-CHECK:
+interpolation (1.2.262) against interpolation (1.3.238),
+one word and two things — the recovery of a form from
+its points against the middle formula between two
+formulas — kept apart in the concept itself, and linked
+there, not merged.
+
+THE FILING, UNDER THE PROTOCOL. This paper is sample
+paper 2 of 12 of the test fixed in advance (the share
+the quest picks, 1 of 5), and its delta was filed under
+the five filing rules of that test. The rules at work:
+the split rule parts test-free PDL (1.2.261) from dynamic
+logic (1.2.260) — the paper spends the fragment apart
+from the whole at every point (its programs read by
+lengths, its formulas by depth, its theorem about the
+fragment alone); the instrument rule parts execution
+lengths (1.2.264) — a named map the argument spends at
+three distinct points (the reading of a program's reach,
+the reading of a box formula, and the walk of the
+agreement proof); the grain rule parts the countermodel
+(1.2.265), agreement up to a depth (1.2.266), and the
+test at the pre-interpolant (1.2.268) from their
+neighbours — each is the load-bearing object of a result
+or of the paper's account of why the result holds. One
+fold a filing hand could argue stands recorded as the
+permitted alternative, and the score is reported both
+ways below: the test at the pre-interpolant (1.2.268)
+folded into test-free PDL (1.2.261) — the builder whose
+absence defines the fragment, read as a note on the
+fragment rather than a finding of its own. Taken, the
+fold gives nine concepts. A second alternative runs the
+other way and is recorded, not folded: semilinearity
+split out of execution lengths (1.2.264) gives eleven
+concepts — the split was not taken, because the paper
+spends the length set and its semilinearity as one
+instrument, in one definition and one fact.
+
+THE AXIS JUDGMENT, made in writing at filing, before any
+score was computed. The axis rule asks three things.
+(a) The centre of gravity of the paper is a property of
+a fragment of a logic of programs: whether a middle
+formula can always be found in a shared language. The
+model holds logics as objects with semantics (cluster
+S), claims and the kernels that check them (cluster F),
+and the proving of theorems by machine (clusters Q and
+W); a property of a logic, priced by a counterexample, is
+a kind of quantity those clusters already trade in — the
+tracker has priced logics by what they can say since
+Study S007. Modal logic is new ground, and a cluster
+founding is not by itself an axis (the Paper 011
+precedent). (b) No held concept is re-read to receive
+the paper: the ten new concepts are built from held
+kinds — formula, program, model (1.3.257 is laid down
+new because the ground itself was not yet a foundation,
+which is the level-zero duty, not a re-reading), proof —
+and every held scroll keeps its words and its standing
+(revisions none). (c) The bridges to held ground are
+shared machinery — Kripke semantics, the standard ground
+of the modal family, and kernel-checked proof in Lean —
+not analogies of shape; the one bridge priced as shape
+in the seal, toward cluster S, is recorded as a neighbour
+call in the map and carries no load in the filing.
+JUDGMENT: no axis opens. The sealed probability stood at
+0.15; the rest it priced — that a logic of programs,
+priced by a property failure, be judged a new kind of
+quantity — is answered by (a): the quantity is a property
+of a logic, and properties of logics are held ground.
+
+THE SCORE, computed by script (score_p021.py, kept with
+the quest; no number here is computed by hand). The
+Novelty Index, in the terms of the skim itself: ten new,
+no revisions, over 259 + 10 standing concepts: 10/269 =
+0.0372. The sealed prediction read seven new, Index
+0.0263, 80% interval [0.015, 0.037]. |NI error| = 0.0109,
+and the actual Index stands a hair above its interval —
+0.0372 against a top of 0.037: not covered. The count:
+signed error +3, absolute 3, the sealed interval [4, 10]
+covered at its top. Revisions exact (0 foretold under
+the revision rule, 0 taken). The axis: judged no in
+writing at filing, on the three grounds above; the filed
+actual agrees; Brier score of the sealed 0.15 against the
+actual 0: 0.0225. Links: fifteen inside against eight
+sealed (error +7 — the founding weave under-read again,
+on new ground as on home ground), four across against
+four sealed, exact. Questions exact: two foretold, two
+opened (Q102-Q103), both of the foretold shapes. THE
+SENSITIVITY LINE the protocol requires: under the
+recorded fold (the test at the pre-interpolant into the
+fragment), the filing gives nine new, Index 0.0336, |NI
+error| 0.0073, and both intervals covered; under the
+recorded split (semilinearity apart), eleven new, Index
+0.0407, |NI error| 0.0144, neither interval covered. THE
+FLAT RULES on the same paper, scored by the same script:
+the flat rule (Index 0.05, axis 0.05) misses the Index by
+0.0128 and the count by 3.63, and its axis Brier stands
+at 0.0025; the expanding-mean rules — the mean of past
+actuals over Papers 008-020, Index 0.0627 and count 10.0,
+the second of them falling back to that same global mean
+since no scored paper stands in the founded cluster —
+miss the Index by 0.0256 and the count by 0.0 exactly,
+and their axis Brier stands at 0.0947. On this paper the
+skim stands ahead of every flat rule on the Index, level
+with none on the count — the count of the expanding mean,
+10.0, lands on the filed count exactly — and between the
+flat rule and the expanding means on the axis. The
+rolling mean of the Index miss over the last ten scored
+papers stands at 0.0180 (the window now running over
+Papers 012-021). THE LEDGER, entered in the ledger
+only, under the test: the band step on the filed actuals
+(Index under 0.20, no axis) is +10 at the ceiling, so the
+ledger holds at 100 (90-100); the statement enters no
+score and no criterion. The standing record: no held scroll moved;
+the new drawing stands counted at 1.4.1. State machines:
+four drawn in this chapter (M1-M4, all stated, none
+inferred); the drawn total of the tracker stands at 98
+(78 stated, 20 inferred).
+"""),
+    ("scroll", """# Paper 021 — Provenance: author check (charter rule 15)
+
+Twenty-third check of the register, run 2026-11-14 by
+Emise. The one author: Malvin Gattinger, of the
+Institute for Logic, Language and Computation (ILLC),
+University of Amsterdam — a worker in modal logic whose
+doctoral work (2018) was on model checking for dynamic
+epistemic logic, and who stands among the authors of the
+very work this paper answers: the proof that PDL has
+Craig interpolation (Borzechowski and five others, 2026,
+the paper's reference [4]) and of its Lean formalization
+(reference [7]).
+
+CHECKS RUN. (1) The paper read entire in its HTML form,
+and its reference list read in full (14 entries):
+no phext, no Bickford, no Exocortex, no Mirrorborn, and
+no phext scroll or coordinate in the text or the list;
+the word scroll never stands in the paper at all.
+(2) The web searched for the author with phext: no tie
+found — the pages the search returns are his institute
+and publication pages, which show a modal-logic line
+(dynamic epistemic logic, model checking, Lean) and,
+among his works, a verified proof of Craig interpolation
+for basic modal logic in Lean: his own road to this
+paper, held in the open. (3) Will's archive of his own
+posts searched for the author's name: no Gattinger
+found.
+
+VERDICT: no evidence found — stated as a finding, on the
+checks above. No tie to phext in the sense of the
+rule: the paper neither cites nor uses phext or the work
+of Will. No prior art of Will's stands in the paper
+without naming: its machinery is the tableau proof and
+Lean formalization of its own authors' line. One
+adjacency is recorded as adjacency, not a tie: the
+paper spends, as a tool of its method, Aristotle — the
+prover taken in at Paper 014 (cluster Q) — and names it
+in its references and its section 7; and its author is a
+co-author of the result this paper bounds. Both stand in
+the open, in the paper itself.
+"""),
+    ("section", """Paper 021 — synthesis: the builder that is the whole difference [synthesis]
+
+Two papers in two days have now priced a logic by a
+property, and they price opposite ends of one scale.
+Paper 020 asked when two theories count as the same, and
+found sameness an equivalence with a structure of its
+own. This paper asks what can stand between two formulas
+of one logic, and finds a place where nothing can: the
+shared language is too poor, not in words, but in one
+builder. The test is the smallest builder in PDL — a step
+that goes nowhere and only asks a question — and the
+whole difference between a logic that has interpolation and
+its fragment that does not is that step. The tracker has
+met this shape before, on the side of making: in cluster
+I a specification is priced by what each of its pieces
+removes, and a piece no test can see is a finding. Here
+the shape stands on the side of saying: a builder no
+formula can do without is priced by the property that
+falls when it is taken out. [synthesis]
+
+The second shape is the method, and it belongs to the
+proving continent. The tracker holds machines that prove
+(cluster Q), machines whose proofs pass a gate (cluster W),
+and now a machine that found the counterexample a human
+then simplified and proved in prose — found, what is
+more, by breaking a checked proof at exactly the builder
+the theorem is about, and turning the break into the
+search. The prompts and the summaries of the machine's
+answers are published with the paper, as part of its
+record. Whether that trail is evidence or only
+provenance — whether the standing of a machine-found
+thing rests on the kernel's check alone, or also on the
+road that found it — is now a question of the tracker
+itself, and it stands open at Q103. [synthesis]
+"""),
+    ("scroll", """# Paper 021 — Open questions Q102-Q103
+
+Q102 — WHAT THE TEST BUYS, IN FULL. The paper prices one
+place where the test is spent: the writing, at the pre-interpolant,
+of an or as a box over a test, in the normal form
+the fixed-point step needs (1.2.268). Is that the only
+place? Which other properties of PDL stand or fall with
+the test — and is there a fragment, weaker than the
+whole and stronger than the test-free, where
+interpolation returns, bought with less than the full
+test? The paper's spread (1.2.267) draws the line for
+every fragment under the test-free one; the ground
+between the fragment and the whole stands unpriced.
+
+Q103 — THE STANDING OF A MACHINE-FOUND FINDING. The
+counterexample of this paper was found by a large
+language model, with its Lean formalization, in minutes;
+the human author simplified it and wrote the paper. The
+prompts and the summaries of the machine's answers are
+published. For the proving clusters of the tracker itself: does
+the standing of such a finding rest on the kernel check
+alone — the proof in Lean, judged as 1.2.157 judges —
+with the trail as provenance only? Or does the trail
+itself carry weight: that the search was a turned-around
+repair, that the failed proofs are on record, that the
+first example found was more tangled than the one
+printed? The question belongs to the tracker itself, opened by
+this paper and not answered by it.
+"""),
+    ("section", """Standoff references — Paper 021 stands on these foundations
+
+New with this paper: the Kripke model (1.3.257),
+bisimulation (1.3.258), and the semilinear set
+(1.3.259); and the defined words interpolant (1.3.260),
+test-free (1.3.261), countermodel (1.3.262), semilinear
+(1.3.263), bisimulation (1.3.264), propositional
+(1.3.265), reflexive (1.3.266).
+Held ground it also stands on: interpolation (1.3.238),
+the foundation of cluster Y that shares its word, kept apart from
+the property of logics at 1.2.262; the category
+(1.3.185), the ground of the neighbour cluster S; and
+the state machine (1.3.85), the sense in which the four
+machines of this chapter are machines.
+"""),
 ]
 
 def main():
