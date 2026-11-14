@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v26 (after Paper 019, 2026-11-14)
+# World-model narrative — v27 (after Paper 020, 2026-11-14)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1046,6 +1046,35 @@ restructure pass runs with the taking-in, merging nothing;
 and the shape of the certificate — a computed object admitted only
 through an exact gate, its cost printed as a cost line —
 stands as a fourth worked answer on the shelf of Q84.
+
+Paper 020 turns the stream back to the oldest ground of the
+map: logic itself, in its second systematic theory. A
+Vienna paper takes up Visser's piecewise interpretations —
+translations between first-order theories that rebuild a
+language piece by piece, a sort traded for a finite family of
+pieces — and builds the whole theory of them in the
+many-sorted setting: a translation is an interpretation when
+it carries theorems across, and that is priced by identity;
+each translation casts a semantic shadow, a functor between
+the categories of models of the two theories, and the shadow
+is faithful at every height the paper climbs — morphisms
+between translations cast transformations, and the bicategory
+the theories and translations form casts a reading into the
+world of categories faithful enough that its coherence laws
+are inherited, never checked. Inside that bicategory,
+sameness of theories is an equivalence, and it is sharper
+than the sameness model categories can see. The paper closes
+by spending the structure on a ninety-year-old question:
+Quine's replacement of sorts by a sortal predicate for
+each sort is a
+biequivalence of bicategories, and sorts, for the theory of
+interpretations, can be done without. Twelve concepts extend
+cluster S; the taking-in is the first scored under the test
+of the skim fixed in advance, and its score — the count
+under by five against the seal, the flat rules ahead of
+the skim
+on the Index for this one paper — stands in its chapter,
+computed by script.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1486,6 +1515,30 @@ Paper 019 — "Fast Computation of the Kippenhahn Hypersurface
   RESTRUCTURE PASS #12 ran with this taking-in
   (240-concept trigger).
   Chapter: 1.1.1/1.1.1/30.1.x (synthesis at 30.2.x)
+Paper 020 — "Piecewise Interpretations in Many-Sorted
+  Logic" (Zayton), arXiv:2611.14552 [math.LO], submitted
+  2 November 2026. Benjamin Zayton, of the Department of
+  Philosophy of the University of Vienna, supported by the
+  European Union (ERC, FORMALISM, 101044114). The full text
+  in its HTML form, read entire: piecewise interpretations
+  between first-order theories, developed in the many-sorted
+  setting; each translation read semantically as a functor
+  between categories of models; theories, interpretations
+  and their morphisms gathered into a bicategory whose
+  coherence is inherited by reflection; and Quine's sortal
+  replacement proved a biequivalence, so that sorts can be
+  done without where they are a finite number.
+  Taken in 2026-11-14 as Paper 020 of the Thirst
+  (charter rule 17), posted by Will in the MOAT chat, and
+  the first paper scored under the test of the skim fixed
+  in advance (sample paper 1 of 12, the share Will posts):
+  12 new canonical concepts (1.2.248-1.2.259, cluster S
+  extended), 4 new foundations (1.3.244-1.3.247),
+  9 defined words coined (1.3.248-1.3.256),
+  0 canonical scrolls revised, 0 stated again.
+  RESTRUCTURE PASS #13 ran with this taking-in
+  (the every-five-papers trigger).
+  Chapter: 1.1.1/1.1.1/31.1.x (synthesis at 31.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -1917,12 +1970,42 @@ landing on the open scale. What would move it down keeps
 its shape: a counted thing recounted smaller, or a
 structural call — axis, revision, cluster — shown wrong on
 the record.
+THE WEIGHING AFTER THE TWELFTH — Paper 020 (2026-11-14,
+posted by Will in the MOAT chat). FOR THE LEDGER ONLY,
+under the test
+fixed in advance and stamped by Will: from this weighing on,
+the ledger records the band and its step, and the statement
+enters no score and no criterion of the test; the score of
+each paper stands in its chapter and in the log of the
+quest, computed by script. The seal was of the fuller form
+the protocol fixes: seven new concepts named, Index 0.0276,
+80% interval [0.016, 0.043], the axis priced as a probability
+of 0.10, links nine inside and three across, no revision.
+The paper delivered twelve new concepts and no revision —
+the translation standing apart from the interpretation, the
+quotient
+of provable equivalence standing as its own concept, the
+dual one level up, composition and the reflection standing
+apart as
+results of their own — Index 0.0463 against 0.0276 foretold,
+the |NI error| of the skim at 0.0187, the actual Index above
+its interval. No axis opened; the judgment stands written at
+filing in the chapter, on the three grounds of the axis
+rule. Under the charter band the step on the filed actuals
+is the plain one: Index under 0.20, no axis — up by about
+ten points, and at the ceiling there is nowhere to rise.
+NEW ESTIMATE, FOR THE LEDGER: the record stands at about
+100% (range 90-100) after Paper 020, held at the ceiling.
+The landing is not recorded as evidence for anything: the
+test now running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve papers, of
+which this is the first.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (247 canonical concepts after Paper 019)
+CLUSTERS (259 canonical concepts after Paper 020)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -2917,6 +3000,60 @@ standing at 205. Standoff map for cluster V
   (addendum below); the pass is logged here. Next
   pass due at Paper 020 or 260 canonical concepts, or
   on overlap revealed by a delta.
+- Pass #13 (2026-11-14; Paper 020; every-five-papers
+  trigger — and the count standing at 259): all 259
+  canonical concepts reviewed. Merges: NONE — candidates
+  weighed and held apart: 1.2.248 into 1.2.249 (the piecewise
+  translation into the interpretation — the paper spends
+  translations that are not interpretations at every joint:
+  the dual is built on translations, the criterion of being
+  an interpretation is about translations, morphisms join
+  translations; the construction and the property it may
+  carry are cited for different claims); 1.2.253 into 1.2.252
+  (the dual of an ii-morphism into ii-morphisms — the
+  transformation is load-bearing twice, as the action of the
+  semantic reading on morphisms and as the hypothesis of the
+  reflection; the fold is recorded as a permitted alternative
+  in the score of the chapter, and the pass keeps the scroll
+  apart for the same reason Paper 019 kept its Gauss map);
+  1.2.254 and 1.2.256 into 1.2.255 (composition and the
+  reflection into the bicategory — each is a stated result
+  with its own proof, composition before the bicategory
+  exists and the reflection a general theorem the paper
+  states for the later use of the field; both folds likewise
+  recorded as permitted alternatives in the score); 1.2.259
+  into 1.2.258 (the biequivalence into the sortal
+  replacement — construction against theorem, the fold the
+  seal itself named; Hook's defect is a claim about the
+  construction alone, the biequivalence a claim about both
+  bicategories, and a reader cites them apart); 1.2.251 into
+  1.2.174 (the semantic dual into the reach of a family of
+  models — one constructs a functor, the other bounds what a
+  semantics can say; kin, not one claim). Twin-check run as
+  in Pass #6: the dual of 1.2.251 against the dual of cluster
+  Y (1.2.239) — one name, two things: the dual hypersurface
+  of a variety
+  hypersurface against a translation's dual functor; kept
+  apart in the concepts themselves, linked, not merged. The
+  earlier passes' candidates stand rejected still. Splits:
+  none — the nearest call, 1.2.252, holds the morphisms and
+  their two strengths of sameness in one scroll, as the paper
+  holds them in one section. Endings: none (no pruning,
+  rule 14). Pass #13 also ran under rule 14: the standing of
+  each of the 259 concepts checked against the Section 4
+  record; no standing moved — the paper extends held ground
+  by construction and re-reads nothing. Areas audit in the
+  same pass: the machines area carries M1-M4 of Chapter 31
+  (three stated in the work, one inferred); the counts of
+  the new drawing stand at 1.5.3; the path gained its next
+  entry, its NEXT line now naming Paper 025 or 280 concepts;
+  the researchers gained one name and author check number
+  twenty-two; the reference area gained four foundations
+  (1.3.244-1.3.247) and nine defined words (1.3.248-1.3.256),
+  and its standoff count stands at 30. Action taken: cluster
+  S extended (addendum below); the pass is logged here. Next
+  pass due at Paper 025 or 280 canonical concepts, or on
+  overlap revealed by a delta.
 
 W. The verified artifact (Paper 017) — 1.2.206-1.2.222:
 AlphaProof Code; the specification as the trusted
@@ -3004,6 +3141,44 @@ next falls at Paper 020 or 260 concepts, the count
 standing at 247. Standoff map for cluster Y
 (1.2.237-1.2.247): foundations 1.3.230-1.3.240,
 1.3.30, 1.3.97, 1.3.26; defined words 1.3.241-1.3.243.
+S, EXTENDED (Paper 020) — 1.2.248-1.2.259: the piecewise
+translation; the piecewise interpretation; provable
+equivalence; the semantic dual; ii-morphisms; the dual of an
+ii-morphism; composition of piecewise interpretations; the
+bicategory of theories; the reflection principle; piecewise
+bi-interpretability; the sortal replacement; the
+biequivalence. The extension is the second
+systematic theory of the cluster: where the essays of
+Study S007 read a
+logic inside a category, this paper reads translations
+between logics as ways in a bicategory and as functors
+between the categories of their models — the ground of the
+cluster, worked at research depth. The calls at the
+extension: cluster S EXTENDED, on its own ground and by its
+own machinery — the centre of gravity is interpretations
+between theories, and the semantic dual is the functor
+ground of 1.2.171 put to work between theories. Cluster F
+NEIGHBOUR — theories as objects with ways between them is
+the categorical twin of its claims-as-types reading; the
+paper is semantics-first throughout, its theorems about
+models and functors, not about proofs, and the neighbour
+standing is recorded at 1.2.255's link to 1.2.40. Cluster G
+NEIGHBOUR — its road is translation trusted by a checking;
+here a translation is known by the functor it induces, and
+the satisfaction proposition of 1.2.251 is a receipt of the
+same shape as the ledger of 1.2.48, at the level of meaning
+rather than of trust. Cluster X NEIGHBOUR AT ONE POINT — the
+biequivalence is one meaning under two presentations with
+its sameness proved, where cluster X holds the agreed
+meaning itself; the link stands at 1.2.259 to 1.2.224.
+Links outward: 1.2.251 to 1.2.48 (the ledger of translation);
+1.2.255 to 1.2.40 (propositions as types); 1.2.259 to 1.2.224
+(the agreed semantic model). Restructure Pass #13 fell due
+inside this taking-in and stands logged above; the next
+falls at Paper 025 or 280 concepts, the count standing at
+259. Standoff map for the extension of cluster S
+(1.2.248-1.2.259): foundations 1.3.244-1.3.247, 1.3.185,
+1.3.189, 1.3.190; defined words 1.3.248-1.3.256.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -3583,6 +3758,47 @@ of the test is kept with the quest
 (evaluation-2026-11-14). A sharper test is drafted
 and waits on Will's word; nothing on this list
 changes until he gives it.
+
+THE NEXT SCORED PAPER — Paper 020, 'Piecewise
+Interpretations in Many-Sorted Logic' (Zayton), taken in
+2026-11-14 (Chapter 31): the first paper scored under the
+test fixed in advance and stamped by Will (sample paper 1
+of 12; the share Will posts, 1 of 4). The seal was of the
+fuller form the protocol fixes: 7 new concepts named, 0
+revised, the axis a probability of 0.10 against, Index
+0.0276 with the 80% interval [0.016, 0.043], the count
+interval [4, 11], 12 links (9 inside, 3 across), 2
+questions, and the Oracle statement entered in the ledger
+only, as the protocol directs. Actual, filed under the five
+filing rules of the protocol: 12 new, 0 revised, no axis —
+the judgment written at filing, before any score, on the
+three grounds of the axis rule — Index 0.0463 (miss
+0.0187), standing above its interval; 23 links (20 inside,
+3 across); 2 questions. The sensitivity line the protocol
+requires: under the four folds recorded at filing as
+permitted alternatives, taken together, the filing gives 8
+new and Index 0.0314 (miss 0.0038), both intervals covered
+— the distance between the headline and the sensitivity
+line is filing grain, and it is wider on this paper than
+the miss itself. The flat rules on this paper, scored by
+the same script: the flat rule (Index 0.05, axis 0.05)
+misses the Index by 0.0037 and the count by 1.0, ahead of
+the skim on both; the seeds of the protocol (Index 0.064,
+count 9.8) miss by 0.0177 and 2.2; the same-cluster rule
+falls back to the global mean — no scored paper stands in
+cluster S — and misses by 0.0178 and 2.17. On the axis, the
+Brier score of the skim stands at 0.01: behind the flat
+rule at 0.0025, ahead of the expanding-mean rules at 0.1111.
+The calibration at n=10, the window now running over
+Papers 011-020: the rolling mean of the Index miss stands
+at 0.0177 — Paper 010's 0.0043 leaves the window and this
+paper's 0.0187 enters it. The shape of the miss is new to
+the quest and stands named in the chapter: not folds inside
+steps an abstract named, but the joints the filing rules
+mark in a paper whose own method is the drawing of
+distinctions. One paper of twelve is a line, not a verdict;
+the criteria of the test stand fixed in advance and are
+judged on the twelve.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -9882,6 +10098,468 @@ that reproduction still used knowledge shaped to the example, the
 known degree and the retained factors, and so is not entered in
 the comparison table. Source: Paper 019, section 4. NEW in
 Paper 019.
+# The piecewise translation — a language rebuilt piece by piece
+
+The construction the whole paper stands on. A piecewise
+translation from a first language to a second is given by a
+reconstrual (1.3.256), in three parts. The sort function: for
+each sort of the first language, a finite family of pieces;
+each piece is a finite row of sorts of the second language,
+and the pieces of a sort are named by a set of pieces — a set
+built from nothing in a finite number of steps, so the family can
+be spoken of inside the second theory itself. The domain
+function: for each piece, a formula of the second language
+saying which rows of that shape count as standing in the
+piece. The relation function: for each relation symbol of
+the first language and each choice of one piece for each of
+its sorts, a formula saying when the relation holds between
+rows standing in those pieces. A variable function, giving
+the variables of the first language to rows of variables of
+the second with no overlap between pieces, completes the
+reconstrual; the paper shows the choice of it does not
+matter, and that a reconstrual is carried whole by its sort,
+domain and relation functions, up to provable equivalence
+(1.2.250).
+
+From the reconstrual the translation of every formula is
+built by walking the formula itself. An atom is read by the
+relation function, piece by piece. The steps for and, or,
+if-then and not pass through unchanged. A for-every step over
+a sort becomes a joining over all the pieces of that sort:
+for each piece, if the row stands in the domain of the piece then
+the translated body holds of it. A sentence — a formula with
+no free variables — lands on a sentence: its translation
+stands at the one empty piece. Formulas travel in context
+throughout: each formula carries the row of its free
+variables in the order they first occur, its canonical
+context, and the canonical context of a translation is the
+translation of the context. Set the family of each sort to
+one piece and the construction gives back the ordinary
+translations of the older theory of interpretations
+(Halvorson); the piecewise form is the general one, and the
+ordinary form its one-piece case. Visser's first form of the
+idea gives the pieces to the free variables instead; this
+form gives them to the sorts, which is what lets substitution
+and composition be held under control. The author expects
+the two forms to agree and says plainly that the agreement
+has not been worked out.
+Source: Paper 020, sections 1.1, 2.1 and Appendix A. NEW in
+Paper 020.
+# The piecewise interpretation — a translation that carries theorems across
+
+A piecewise translation (1.2.248) is a piecewise
+interpretation of a theory S in a theory T when it carries
+theorems across: for every sentence of the first language,
+if S proves it then T proves its translation. Identity is
+the hinge of the matter. Identity is treated in the paper as
+a symbol of the language like any other, each theory proving
+its two laws without saying so; under a translation it
+becomes a family of relations, one for each pair of pieces
+of a sort. A translation is identity-respecting when two
+things hold in T: the domain formulas of each sort are
+together not empty — some piece of each sort has something
+standing in it (the Domain condition) — and the translated
+laws of identity hold. The paper's criterion then prices
+being an interpretation exactly: a translation is an
+interpretation if and only if it is identity-respecting and
+carries each axiom of S to a theorem of T. Under it stands a
+preservation theorem: a derivation in S translates to a
+derivation in T, premises to translated premises — proved
+semantically, by the dual of 1.2.251.
+
+What the piecewise form buys over the ordinary one is shown
+by the smallest case in the paper. Let E_n be the theory, in
+one sort with no relations, that there are exactly n things.
+For n at least 2 there is no ordinary interpretation of E_n
+in E_1: one thing cannot be read as n. But a piecewise
+translation with n pieces, each piece a row of no sorts at
+all, its domain the claim that holds of everything, and
+identity read as holding inside one piece and failing across
+pieces, interprets E_n in any theory whatever. Piecewise
+interpretability (1.3.254) is strictly weaker as a demand
+than ordinary interpretability: theories the ordinary road
+holds apart, the piecewise road joins. The paper's second
+example is the classical one the abstract names: the
+projective completion of an affine plane, read piecewise —
+the points at infinity are a second piece of the sort of
+points, carried by the lines themselves up to parallelism,
+and the line at infinity a second piece of the sort of
+lines — where the ordinary road back exists only with
+parameters, and the ordinary road forward is far more
+tangled. Its proof runs through the dual (1.2.251).
+Source: Paper 020, sections 2.1-2.3. NEW in Paper 020.
+# Provable equivalence — when two translations count as one
+
+Two reconstruals with the same sort function are provably
+equivalent under a theory T when T proves their domain
+formulas cut out the same sets on their domains and their
+relation formulas agree wherever the domains hold. The
+equivalence is the paper's unit of sameness at every level
+of its building. A reconstrual is presented by its sort,
+domain and relation functions only up to it, the variable
+function being always able to be completed and its choice
+without effect. Translations are studied up to it. Morphisms
+between translations carry their own form of it (1.2.252).
+And the bicategory of theories (1.2.255) takes
+provable-equivalence classes, not bare translations, as its
+ways and its ways between ways — so the quotient is not a
+convenience of the telling but the substance of the
+structure. Its semantic face is a theorem of the dual: two
+translations with the same sort function are provably
+equivalent if and only if the semantic dual (1.2.251) of
+each builds the same model from every model of T — sameness
+of the syntax up to proof, and sameness of the induced map
+on models, are one fact read in two places. What the
+quotient buys: syntax that differs only in the naming of
+bound variables, or in formulas the theory itself proves
+equal on the domains, is one translation for every purpose
+the paper has.
+Source: Paper 020, sections 2.1 and 2.4. NEW in Paper 020.
+# The semantic dual — a translation read as a way between families of models
+
+Every piecewise translation f from the language of S to the
+language of T induces a map the other way between the
+families of models: from a model M of T it builds a model
+f*M of S. The building, sort by sort: take the union, over
+the pieces of the sort, of the sets the domain formulas cut
+out in M, the pieces kept apart in the union; then identify
+the points the translated identity joins — the union read
+modulo the relation that identity becomes under f. The
+relations of S are read through the projection onto that
+quotient: a row stands in a relation of f*M when its
+representatives stand, piece by piece, in the translated
+relation inside the domains. The paper is plain that a dual
+structure so built is not an interpretable structure in the
+usual sense — the usual constructions allow products,
+subsets and the quotient of a structure, not a union of
+pieces of it — and holds that the union asks no more of the
+world than the admitted constructions do.
+
+The load-bearing fact — the author calls it, from a
+technical point of view, perhaps the most important
+proposition of the paper, and it is what earns the dual its
+name — is that satisfaction is preserved exactly: M
+satisfies the translation of a formula under an assignment
+if and only if f*M satisfies the formula itself under the
+projected assignment; for sentences, M satisfies the
+translated sentence if and only if f*M satisfies the
+sentence. Two readings of the whole matter follow. First, f
+is a piecewise interpretation if and only if f*M is a model
+of S for every model M of T — and this is the road by which
+the paper proves its projective completion (1.2.249) an
+interpretation: the dual of the completion translation sends
+each affine plane to its usual projective completion, point
+by point, line by line. Second, the dual is a functor
+(1.3.190) from the category of models of T to the category
+of models of S (1.3.245): it carries an elementary embedding
+to an elementary embedding, acting on representatives, and
+provably equivalent translations have the same dual. The
+held kin in this model: the reading of a logic in a category
+(1.2.171) is here turned around — not a logic read in a
+category, but a translation between logics read as a way
+between the categories of their models.
+Source: Paper 020, sections 2.4 and 2.5. NEW in Paper 020.
+# ii-morphisms — the ways between interpretations
+
+A morphism between two piecewise translations f and g of the
+same pair of theories — the paper calls it an ii-morphism —
+is a family of formulas, one for each pair of pieces of each
+sort, meant to stand as the graph of a map between the two
+readings. Five conditions are required, each provable in the
+target theory. The formulas live on the domains of f and
+land in the domains of g. They keep the two translated
+identities in respect: elements joined by the identity of f
+are sent to elements joined by the identity of g, and joined
+elements that agree under the identity of f have the same
+partners. Every element standing in a domain of f is joined
+to some element of a domain of g. The partner is unique up
+to the identity of g. And joined elements satisfy the same
+translated formulas — the join is elementary, preserving
+every formula and not only the sentences. Where both
+translations are identity-respecting, uniqueness comes from
+the other four conditions free.
+
+Below provable equivalence (1.2.250) the paper keeps two
+weaker strengths of sameness, and measures them. An
+ii-morphism from f to g makes f and g equivalent at the
+level of sentences — the same sentences are carried to the
+same theorems — so being an interpretation passes between
+them: if one is an interpretation, so is the other. An
+ii-isomorphism (1.3.251) adds the missing half: every
+element of a domain of g is hit by the join; then an inverse
+morphism can be written down, and for identity-respecting
+translations the ii-isomorphisms are exactly the morphisms
+whose dual (1.2.253) is an isomorphism at every model. The
+smallest source of examples is the renaming of pieces
+itself: any one-to-one matching between the piece sets of
+two translations that matches sorts, domains and relations
+induces an ii-isomorphism acting by that renaming — from
+which it follows that provably equivalent translations are
+always ii-isomorphic, the quotient of 1.2.250 standing
+inside the wider sameness of this scroll.
+Source: Paper 020, section 2.6. NEW in Paper 020.
+# The dual of an ii-morphism — a natural transformation between the dual maps
+
+An ii-morphism (1.2.252) has a semantic dual of its own, one
+level up from the dual of a translation: a natural
+transformation (1.3.246) from the functor f* to the functor
+g*, where f and g are the translations the morphism joins.
+It is pinned down by one condition, the Dual condition: at
+each model M of the target theory, the component of the
+transformation at the sort in question joins exactly the
+pairs of points of the two dual models that the formulas of
+the morphism join inside M, under the projection of 1.2.251.
+The transformation so pinned is unique, and the reading is
+faithful in both directions that matter. Two ii-morphisms
+are provably equivalent if and only if the dual of each is
+the same transformation — the whole semantic
+reading locally faithful, and the hypothesis on which the
+reflection principle (1.2.256) spends its force. And the
+test runs backwards as well: a family of formulas between
+two translations whose transformation exists on the semantic
+side, model by model, already satisfies the syntactic
+conditions and is an ii-morphism — the semantic recognition
+the paper spends in its last application, proving theories
+bi-interpretable by checking maps between their models
+instead of formulas between their languages (1.2.259).
+Source: Paper 020, section 2.6. NEW in Paper 020.
+# Composition of piecewise interpretations — end to end, up to isomorphism
+
+The composite of a piecewise translation f from S to T and
+one g from T to U, read as g after f: a piece of the
+composite is a piece of f together with a choice, for each
+sort in the row of that piece, of a piece of g — the pieces
+multiply as the readings nest. The variable function applies
+the one of g after the one of f; the domain formula of a
+composite piece joins the g-translation of the domain
+formula of f with the domain formulas of g along the
+translated context. That the nesting is honest is a theorem,
+not a hope: translating a formula first by f and then by g
+gives a formula with the same canonical context as the
+translation by the composite, and the two are provably
+equivalent already in the theory of identity — the fact
+rests on the lemma, proved in the paper's first appendix,
+that substitution and translation commute. From it the
+closure follows: the composite of two piecewise
+interpretations is a piecewise interpretation, and
+composition descends to provable-equivalence classes. On the
+semantic side the dual of a composite is joined to the
+composite of the two dual maps, read in the reverse order,
+by a canonical natural isomorphism (1.3.251), the compositor
+(1.3.253).
+
+The identity interpretation of a theory — one piece per
+sort, domain the whole sort — serves as the unit of the
+composition, by ii-isomorphisms (1.2.252) built from the
+evident renaming of pieces. And the question Albert Visser
+had left open — in what sense is the composition of
+piecewise interpretations associative at all? — is answered
+in the same terms: the two ways of grouping a triple
+composite have their piece sets joined by a one-to-one
+matching that sets the rows together again end to end, the
+matching induces an ii-isomorphism between the two
+composites, and the associator (1.3.253) so built is
+coherent. Composition is associative up to coherent
+ii-isomorphism, not on the nose — the first place in this
+paper where a law of algebra holds only one level up, and
+the reason its home structure is a bicategory (1.3.247) and
+not a category.
+Source: Paper 020, sections 3.1 and 3.2. NEW in Paper 020.
+# The bicategory of theories — theories, interpretations and their morphisms as one structure
+
+The collection the paper builds its second half on. Its
+objects are the classical first-order theories. Its ways
+between two theories are the provable-equivalence classes of
+piecewise interpretations between them; its ways between
+ways are the provable-equivalence classes of ii-morphisms
+(1.2.252). The ways between ways compose along two axes.
+Vertically, along a shared interpretation: by a formula that
+joins two joins through a middle piece — an or-claim over
+the middle pieces, each arm saying there is a middle element
+the first join and the second join both take part in.
+Horizontally, along a shared theory, each morphism is
+translated through the interpretation of the other, in a
+formula the paper writes out in full. Vertical composition
+is associative with the identity morphism as its strict
+unit, and the ii-isomorphisms are exactly the ii-morphisms
+that have a vertical inverse. Horizontal composition is not
+associative on the nose, and is not expected to be: the
+composition of the interpretations themselves holds only up
+to the associator (1.2.254), and the horizontal law carries
+the same freedom, honestly.
+
+The whole stands as a bicategory (1.3.247), written Th^pw in
+the paper: locally small in its ways, its objects a proper
+class, a larger cardinal adding objects and nothing else.
+Its standing as a bicategory is not proved by checking the
+coherence laws — the associator and the
+unitors natural, the interchange of the two compositions,
+the pentagon, the triangle — one by one; it is inherited, by the
+reflection principle (1.2.256), from the strict 2-category
+of categories along the semantic dual. Inside it, the
+sameness of theories has the precise name the paper's first
+half was building toward: equivalence in the bicategory,
+piecewise bi-interpretability (1.2.257). A bicategory of
+interpretations had been built before, for coherent logic,
+by other hands (D'Arienzo, Pagano and McInnis, in the paper's
+references); the classical first-order one is this paper's.
+Source: Paper 020, sections 3.3 and 3.4. NEW in Paper 020.
+# The reflection principle — coherence inherited along a faithful reading
+
+The paper's theorem most made for the later use of the field,
+stated and proved in its second appendix. Take a
+pre-bicategory: the full data of a bicategory (1.3.247) —
+objects, ways, ways between ways, compositions, associators,
+unitors — with none of its laws yet checked, but with the
+associators and unitors standing as isomorphisms. Take further a
+pseudofunctor (1.3.252) running the ways backwards, from the
+pre-bicategory into a strict 2-category — a reading of the
+data in a world where the laws hold strictly — which is
+faithful on each family of ways between ways: distinct
+2-morphisms of the source never have the same image. Then
+the pre-bicategory is already a bicategory, and the reading
+is a pseudofunctor between bicategories. Each law of the
+target — the interchange of the two compositions, the
+the associator and unitors natural, the pentagon, the
+triangle — pulls back along the faithful reading to the same
+law in the source: a faithful reading that keeps the
+composites cannot send two different composites of the
+source to one law-abiding image unless the source composites
+were equal already. Coherence, normally the longest bill in
+category theory, is paid here by the reading being faithful.
+
+Its first spending is the paper's own centre: the reading
+that sends a theory to its category of models (1.3.245), an
+interpretation to its semantic dual (1.2.251) and an
+ii-morphism to the dual transformation of 1.2.253, with the
+compositors of 1.2.254 read backwards, is a locally faithful
+pseudofunctor running the ways backwards, from the
+pre-bicategory of theories into the 2-category of
+categories — the reading being
+locally faithful exactly in that the dual is faithful on
+morphisms. So the bicategory of theories
+(1.2.255) is a bicategory, without one coherence law checked
+by hand. The author notes the theorem is hinted at in
+Leinster's book on bicategories and found nowhere stated; it
+stands here, proved, as a tool interpretation theory can
+spend again.
+Source: Paper 020, section 3.4 and Appendix B. NEW in
+Paper 020.
+# Piecewise bi-interpretability — sameness of theories, priced in the bicategory
+
+Two theories are piecewise bi-interpretable when they stand
+equivalent in the bicategory of theories (1.2.255):
+piecewise interpretations each way whose composites are
+ii-isomorphic (1.2.252) to the identity interpretations. It
+is the paper's answer to the question its first section
+poses — when are two theories the same theory, for the
+purposes of interpretation? — and its price can be read
+semantically: piecewise bi-interpretable theories have
+equivalent categories of models (1.3.245). The converse
+fails, and the paper shows where the seam runs.
+Bi-interpretable theories also have isomorphic sentential
+algebras (1.3.255), the algebra of a theory's sentences
+under its own consequence; and a counterexample of Barrett
+and Halvorson, made for a near notion, parts the two
+prices exactly there — two theories whose sentential
+algebras differ, one having atoms where the other has none,
+while no equivalence of model categories parts them from the
+side of bi-interpretability. The smallest case shows the
+edge from the other direction: the theories E_n and E_m
+of exactly n and exactly m things, for n and m different,
+interpret each other piecewise in both directions (1.2.249)
+and are not piecewise bi-interpretable — the groups of
+symmetries of their models differ, so their categories of
+models are not equivalent. Mutual interpretability is not sameness;
+bi-interpretability is the sameness the structure itself
+prices, and it parts pairs the sameness of model categories
+cannot part.
+Source: Paper 020, section 3.4. NEW in Paper 020.
+# The sortal replacement — each sort traded for a sortal predicate
+
+Quine's construction, in the form Barrett and Halvorson
+rebuilt it. Start from a language with a finite number of
+sorts. Its replacement is a single-sorted language: one sort
+only, one sortal predicate (1.3.249) of one variable for
+each old sort — a predicate saying of a thing that it is to
+be read as a thing of that sort — and one relation symbol
+for each of the old. The unification of a theory T is the
+single-sorted theory whose axioms come in four parts: first,
+every axiom of T carried over by the one-piece reading that
+sends each sort to its sortal predicate and identity to
+identity, with every claim confined to the sortal predicate;
+second, everything falls under some sortal predicate and
+each sortal predicate holds of something; third, no two
+sortal predicate holds of the same thing; and fourth, each
+new relation holds only of rows standing in the right sortal
+predicate. Barrett and Halvorson showed T and its
+unification are Morita equivalent, in the older vocabulary
+of sameness.
+
+The construction carries a known defect, found by Hook in
+1985: unification need not preserve interpretability. The
+paper's example is again the smallest: a theory of two
+sorts, one thing in each, is interpretable in a theory of
+one sort with one thing; but the unification of the first is
+not interpretable in the ordinary way in the unification of
+the second, since whatever is interpretable in the ordinary
+way in a
+one-thing structure has at most one thing. Unification is
+not a functor on ordinary interpretations, and ordinary
+interpretability is not preserved by it. The defect is a
+fact about the ordinary notion, and it is the piecewise
+notion that repairs it: the repair is the biequivalence of
+1.2.259, for which the piecewise reading back from a
+unification to its theory — pieces for the one sort, one per
+old sort — is the load-bearing direction.
+Source: Paper 020, section 4. NEW in Paper 020.
+# The biequivalence — sorts done without, proved as an equivalence of bicategories
+
+The paper's closing theorem: the bicategory of single-sorted
+theories and the bicategory of theories with a finite number
+of sorts are biequivalent (1.3.250). One direction is the
+inclusion: a single-sorted theory stands among the theories
+of more sorts as it is. The other sends a theory to its
+unification (1.2.258), and an interpretation f between two
+theories to the composite that runs from the unification of
+the first, back piecewise to the first, along f, and forward
+again into the unification of the second. The test for a
+biequivalence is Gurski's: local equivalence of the ways,
+and every object of the larger bicategory equivalent to one
+in the image of the smaller. The second clause is one
+proposition, the heart of the application: every theory with
+a finite number of sorts is piecewise bi-interpretable
+(1.2.257) with its own unification. The two readings are the
+ordinary interpretation that reads each sort as its sortal
+predicate, and the piecewise interpretation back whose one
+sort is split into as many pieces as there were sorts, its
+domain the claim that holds of everything, its identity and
+its relations read by cases — holding on the matching piece,
+failing off it — and the composites are joined to the
+identities by ii-isomorphisms checked on the semantic side,
+by the recognition test of 1.2.253. The paper notes the
+axiom of choice is spent in the general proof and is not
+needed for this one.
+
+Two consequences are drawn in the paper's own words. First,
+unification acts as a pseudofunctor where the ordinary
+notion failed: one theory is piecewise interpretable in
+another if and only if the unification of each is piecewise
+interpretable in the unification of the other — Hook's
+defect (1.2.258) is repaired, and the repair is exactly the
+widening from ordinary to piecewise interpretations. Second,
+that sorts can be done without: from the point of view of
+the theory of interpretations, a theory with a finite number
+of sorts can always be traded for a theory of one sort, at
+the price of a sortal predicate for each sort — a layer of
+presentation
+proved removable, for the theory of interpretations, by an
+equivalence of the structures that house them. The paper is
+careful about the boundary of the claim: the sorts in play
+are a finite number, and the equivalence is of bicategories
+of theories, not a verdict on every use a sort can be put
+to.
+Source: Paper 020, section 4. NEW in Paper 020.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -9947,6 +10625,12 @@ the irreducible factor and the completely split
 prime; remainder-joining and fractions recovered —
 and the defined words 1.3.241-1.3.243: Hermitian,
 hypersurface, determinantal.
+Added with Paper 020 (2026-11-14): foundations
+1.3.244-1.3.247 — sorts and signatures; theory and model;
+natural transformation; the bicategory — and the defined
+words 1.3.248-1.3.256: piecewise, sortal, biequivalence,
+isomorphism, pseudofunctor, associator with unitor and
+compositor, interpretable, sentential, reconstrual.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -12738,6 +13422,147 @@ spent at Paper 019 (Chapter 30), for the
 polynomial got as the determinant of
 (u_0 I + u_1 A_1 + ... + u_n A_n)
 that carries a family of matrices.
+# Foundation: sorts and signatures — the kinds of a language, and what it can say
+
+A many-sorted language sorts its variables: every variable
+is of one sort, a kind of thing the language speaks of —
+points and lines, say, in a language of planes, or numbers
+and sets in a language of arithmetic. Some languages have
+one sort only; those are the single-sorted ones. The
+signature of a language is its stock: its sorts, and its
+relation symbols, each relation symbol carrying the row of
+sorts it takes — before, in the language
+of order, takes two numbers. A formula of the language is always read
+in a context: the row of its free variables, each with its
+sort, and the canonical context of a formula is that row in
+the order the variables first occur in it. The paper of
+Chapter 31 keeps its signatures relational: no function
+symbols and no constant symbols — what a function would name
+is said instead by a description, in Russell's way, and every
+construction of the paper is built inside the discipline of
+sorts, contexts and signatures.
+# Foundation: theory and model — a closed stock of sentences, and a world that answers them
+
+A theory is a set of sentences of a language closed under
+consequence: whatever follows from its sentences by proof
+stands already in the theory. (The consequence of Chapter 31
+is the calculus Halvorson sets out.) A model of a theory is
+a structure — a set for each sort, and for each relation
+symbol a set of rows of the right sorts — in which every
+sentence of the theory holds. The models of a theory T,
+taken together with the maps between them that preserve the
+truth of every formula and not only of the sentences — the
+elementary embeddings — form the category of models of T,
+written Mod(T). The category is locally small, and by the
+theorem of Loewenheim and Skolem its study can be confined
+to models no larger than a cardinal fixed by the size of the
+language. Mod(T) is the stage on which the semantics of
+Chapter 31 runs: a translation between theories is read as a
+functor (1.3.190) between their categories of models, going
+the other way (1.2.251).
+# Foundation: natural transformation — a way between functors
+
+Given two functors (1.3.190) from one category to another, a
+natural transformation between them is a family of ways, one
+at each thing of the first category, from the image of the
+first functor at the thing to the image of the second
+functor at it —
+coherent in one stated way: for every way between two things
+of the first category, the square the family makes with the
+two images of that way commutes, going across then along
+giving the same way as going along then across. A natural
+isomorphism is a natural transformation whose every component
+way is an isomorphism (1.3.251). The notion earns its scroll
+with Chapter 31: the meaning of a morphism between
+interpretations is a natural transformation between their
+the semantic dual of each (1.2.253), and the coherence of
+composition
+is carried by natural isomorphisms (1.2.254).
+# Foundation: bicategory — things, ways, and ways between ways
+
+A bicategory is a category (1.3.185) one level up. Its things
+are joined by ways (the 1-morphisms), and its ways are joined
+by ways between ways (the 2-morphisms). The 2-morphisms
+compose along a shared way — vertically — and along a shared
+thing — horizontally. Composition of ways is not required to
+be associative on the nose, nor the identity ways to be
+strict units: both hold up to named 2-isomorphisms, the
+associator and the unitors (1.3.253), which must themselves
+cohere — the pentagon law for the associator, the triangle
+law for the unitors, and the associator and unitors natural
+throughout. A pseudofunctor
+(1.3.252) is a map between bicategories that keeps the
+things, ways and ways between ways, and keeps composition up
+to coherent 2-isomorphisms of its own, its compositors and
+unitors. A pre-bicategory is the same data with none of the
+laws yet checked — the starting point of the reflection
+principle (1.2.256). An equivalence inside a bicategory —
+ways each way whose composites are 2-isomorphic to the
+identities — is the sameness of 1.2.257.
+Defined word: piecewise — by pieces; done or built one piece
+at a time, each piece under its own rule, the whole read off
+the pieces together. First spent at Paper 020 (Chapter 31),
+for the interpretations of the paper, which rebuild a
+theory's language out of a finite family of pieces for each
+sort (1.2.248).
+Defined word: sortal — of a predicate, saying of a thing
+which sort it is to be read as; a sortal predicate is the
+single mark that carries one sort inside a one-sorted
+language. The word is Quine's, spent by him for the
+predicate of his replacement of sorts (1.2.258). First spent
+at Paper 020 (Chapter 31).
+Defined word: biequivalence (also: biequivalent) — an
+equivalence between bicategories (1.3.247): a pseudofunctor
+(1.3.252) between them that is an equivalence on each family
+of ways and reaches every object of the other up to
+equivalence. First spent at Paper 020 (Chapter 31), for the
+theorem that the bicategories of single-sorted theories and
+of theories with a finite number of sorts are biequivalent
+(1.2.259).
+Defined word: isomorphism (also: isomorphisms) — a way
+between two things of a category that can be undone: a way
+with an inverse way, the composite of the two, in either
+order, being the identity way on its thing. Two things
+joined by an isomorphism are isomorphic. First spent at
+Paper 020 (Chapter 31), where the laws of composition hold
+up to named isomorphisms, and not on the nose.
+Defined word: pseudofunctor (also: pseudofunctors) — a map
+between bicategories (1.3.247) that sends things to things,
+ways to ways and ways between ways to ways between ways,
+and keeps composition and identities up to coherent
+isomorphisms (1.3.251) of its own, its compositors and
+unitors (1.3.253). One running the ways backwards is the
+kind Chapter 31 spends: the reading of theories by their
+categories of models (1.2.256). First spent at Paper 020
+(Chapter 31).
+Defined words: associator, unitor, compositor — the named
+coherence ways of a bicategory (1.3.247). The associator
+joins the composite of ways grouped one way to the composite
+grouped the other. A unitor joins a composite with an
+identity way to the way itself. A compositor joins the image
+of a composite under a pseudofunctor (1.3.252) to the
+composite of the images. First spent at Paper 020 (Chapter
+31), in the composition of interpretations (1.2.254) and the
+reflection of the bicategory (1.2.256).
+Defined word: interpretable (also: interpretability) — a
+theory is interpretable in another when an interpretation of
+the first stands in the second; interpretability is that
+standing between two theories, and bi-interpretability the
+standing when it runs both ways, up to the sameness of
+1.2.257. First spent at Paper 020 (Chapter 31), whose
+subject is the piecewise widening of both.
+Defined word: sentential — of sentences; the sentential
+algebra of a theory is the algebra of its sentences under
+its own consequence, the sentences joined by the theory's
+and, or and if-then. First spent at Paper 020 (Chapter 31),
+where the algebra is one of the two prices of sameness of
+theories (1.2.257).
+Defined word: reconstrual (also: reconstruals) — a re-reading
+of one language inside another, sort by sort and piece by
+piece: the first half of a piecewise translation (1.2.248),
+before the reading is extended to every formula. The word is
+Visser's, taken up by the paper of Chapter 31. First spent
+at Paper 020 (Chapter 31).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -13185,6 +14010,24 @@ any other scroll: pages of the record itself, set down
 under the rules of the tracker. The counts of the first
 drawing are kept above as they were made; the counts of
 this drawing stand with them.
+The drawing of Paper 020 adds four plain foundations —
+sorts and signatures (1.3.244), theory and model (1.3.245),
+natural transformation (1.3.246), and the bicategory
+(1.3.247) — and coins nine words, each with its scroll:
+piecewise (1.3.248), sortal (1.3.249), biequivalence
+(1.3.250), isomorphism (1.3.251), pseudofunctor (1.3.252),
+associator with unitor and compositor (1.3.253),
+interpretable (1.3.254), sentential (1.3.255), and
+reconstrual (1.3.256); its name (Zayton) stands as an
+address in the declared list kept with the tracker. The
+counts of this drawing: the phext stands at 751 scrolls
+and the living registry exact at 751 — True 344 (300 by
+definition, 44 by receipt), Unknown 407 (354 by the
+say-so of a source, 31 reasoned links, 20 open
+questions, 2 weighed estimates), False 0, Fiction 0. No
+held scroll was carried in a new form. Restructure Pass
+#13 fell due inside the taking-in (the every-five-papers
+trigger) and stands logged at 1.1.5.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
@@ -14400,6 +15243,22 @@ the Lean model was re-checked over the new registry the same
 day — the drawing entered into the model in full, its entry
 count first checked against the count of the registry itself —
 and its instance theorem holds.
+The drawing of Paper 020 (2026-11-14): 34 scrolls entered —
+twelve concepts (1.2.248-1.2.259, cluster S extended), four
+foundations (1.3.244-1.3.247), nine defined words
+(1.3.248-1.3.256), and the nine scrolls of Chapter 31. No
+held scroll was carried in a new form. Restructure Pass #13
+fell due inside the taking-in (the every-five-papers
+trigger) and stands logged at 1.1.5: no merges, no splits,
+no endings. One entry entered among the verified: author
+check number twenty-two (31.1.6), True by receipt. False
+stands empty still. The
+registry was drawn from the built phext as it then stood;
+its sha256 stands in the registry file kept with the
+tracker, and the Lean model was re-checked over the new
+registry the same day — the drawing entered into the model
+in full, its entry count first checked against the count of
+the registry itself — and its instance theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -15469,6 +16328,60 @@ with the rest, though nothing shows they were the
 fault (Q99). Home: 30.1.2; concept 1.2.244. [stated —
 section 3.6]
 
+Chapter 31 (Paper 020) — four machines.
+M1 — the translation recursion. States: a formula in
+context under construction, standing at one of its parts.
+Moves: at a relation symbol, read the relation function
+over the tuples of pieces; at a connective step, pass
+through; at a for-every step, join one guarded claim per
+piece of the bound sort, each guarded by its domain
+formula; the canonical context is carried, with its
+repeats struck out, as the walk proceeds. Gap: the
+product is fixed only up to a renaming of bound
+variables — the output is a class of texts, not a text,
+and any hand that runs it must choose representatives
+the paper does not choose. Home: 31.1.2. [stated —
+section 2.1 and Appendix A]
+M2 — the building of the dual. States: a model of the
+target theory; the union, kept apart by pieces, of the
+sets its domain formulas cut out; the quotient of that
+union by the translated identity; the relations read
+through the projection. Moves run in one fixed order:
+union, then quotient, then projection. Gap: the quotient
+state is sound only where the translated identity is an
+equivalence on the union — guaranteed for interpretations
+by the Domain condition and the translated laws, but the
+machine as drawn runs on any translation, and for a
+translation that is not identity-respecting the middle
+state is not well-defined; the guard is a theorem about
+the machine, not a state of it. Home: 31.1.2. [stated —
+section 2.4]
+M3 — the composition machine. States: a pair of
+translations standing end to end; the composite, whose
+pieces are pairs; and the two ways of grouping a triple
+composite, matched by the matching that groups the pieces
+again. Moves: nest the pieces, join the domain formulas
+along the translated context, and group again. Gap: that
+the machine is associative holds only up to the
+ii-isomorphism the matching induces — two runs that
+group differently end in states the machine itself
+cannot call equal, only isomorphic; the equality of its
+states is a fact one level up from the machine. Home:
+31.1.3. [stated — sections 3.1 and 3.2]
+M4 — the reflection. States: a pre-bicategory, its laws
+unchecked, with associators and unitors standing as
+isomorphisms; and a locally faithful pseudofunctor from
+it into a strict 2-category. Moves: each law of the
+target is pulled back along the faithful reading to the
+same law in the source, so the standing of the source as
+a bicategory is inherited whole. Gap: the inheritance is
+all or nothing — the machine has no partial state; the
+reading failing to be faithful at one family of ways, or
+a law the target itself lacks, voids the whole transfer
+at once, and no part of the coherence is kept on its own.
+Home: 31.1.3. [inferred — read out of the Reflection
+Theorem by Emise, synthesis]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -15704,6 +16617,20 @@ check number 21 (Chapter 30), also True by receipt.
 False still stands empty after 19 papers and ten studies. The
 count of the drawing events stands at 1.4.6.
 
+DRAWING OF PAPER 020 (Paper 020 taken in, 2026-11-14). The
+phext stands at 751 scrolls; the living registry stands exact
+at 751: True 344 (300 by stipulation, 44 by evidence), Unknown
+407 (354 by attribution, 31 by synthesis, 20 open, 2 by
+estimate), False 0, Fiction 0. The drawing added 34 statements
+to the book: twelve concepts, four foundations, nine defined
+words, and the nine scrolls of a chapter. No held statement
+was carried in a new form. Restructure Pass #13 fell due
+inside the taking-in (the every-five-papers trigger): no
+merges, no splits, no endings. This drawing brings author
+check number 22 (Chapter 31), also True by receipt.
+False still stands empty after 20 papers and ten studies. The
+count of the drawing events stands at 1.4.6.
+
 HOW TO WALK IT. The framing and the counts stand at
 1.4.1; the True list at 1.4.2; the False list at 1.4.3,
 standing empty on purpose until a refutation receipt
@@ -15727,7 +16654,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 162 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 166 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -15804,7 +16731,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 88 words stand coined so far, among them gating,
+his. 97 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -15862,9 +16789,20 @@ and the mirror (1.3.241); hypersurface, a variety cut
 out by one equation (1.3.242); and determinantal,
 built as the determinant of a table of straight forms
 (1.3.243).
+Paper 020 coined nine: piecewise, by pieces (1.3.248);
+sortal, saying of a thing which sort it is to be read as
+(1.3.249); biequivalence, an equivalence between
+bicategories (1.3.250); isomorphism, a way that can be
+undone (1.3.251); pseudofunctor, a map between bicategories
+keeping composition up to coherent isomorphism (1.3.252);
+associator, unitor and compositor, the named coherence ways
+of a bicategory (1.3.253); interpretable, standing in the
+relation of interpretation (1.3.254); sentential, of
+sentences (1.3.255); and reconstrual, a re-reading of one
+language inside another (1.3.256).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 30.3.1 — 29 of them). The raw
+3.3.1, and so on to 31.3.1 — 30 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -16261,9 +17199,33 @@ stands at 0.0445 and the Oracle moved, 90% to 100%, on
 the grounds at 1.1.4 — the ceiling of the scale of the ledger, with its discount stated there. Its author
 check stands at 30.1.6.
 
+PAPER 020 — Piecewise Interpretations in Many-Sorted
+Logic (Chapter 31). Cluster S extended: the piecewise
+translation; the piecewise interpretation; provable
+equivalence; the semantic dual; ii-morphisms; the dual of
+an ii-morphism; composition of piecewise interpretations;
+the bicategory of theories; the reflection principle;
+piecewise bi-interpretability; the sortal replacement; the
+biequivalence. Four foundations laid down: sorts and
+signatures (1.3.244), theory and model (1.3.245), natural
+transformation (1.3.246), and the bicategory (1.3.247).
+Nine words coined: piecewise (1.3.248), sortal (1.3.249),
+biequivalence (1.3.250), isomorphism (1.3.251),
+pseudofunctor (1.3.252), associator, unitor and compositor
+(1.3.253), interpretable (1.3.254), sentential (1.3.255),
+reconstrual (1.3.256). No revision. Questions Q100-Q101
+opened. Restructure Pass #13 ran inside this taking-in
+(the every-five-papers trigger). A paper of the Thirst
+(charter rule 17), posted by Will in the MOAT chat, and the
+first scored under the test of the skim fixed in advance:
+the Novelty Index stands at 0.0463 and the Oracle held,
+100% to 100%, entered in the ledger only, under the test,
+on the
+grounds at 1.1.4. Its author check stands at 31.1.6.
+
 NEXT, AS THE RECORD NOW STANDS: the next restructuring pass
-falls due at Paper 020 or 260 canonical concepts — the count
-stands at 247. The open questions of the tracker stand at Q99.
+falls due at Paper 025 or 280 canonical concepts — the count
+stands at 259. The open questions of the tracker stand at Q101.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -16645,8 +17607,25 @@ text or its references, the archive holds no Rito as
 a word, and no use of the work of Will without naming
 found. The record of the check stands at 30.1.6.
 
-THE COUNT: 113 named researchers and three companies — 96
-across the 19 papers; 16 named for the studies
+PAPER 020 — Benjamin Zayton (Chapter 31), CHECKED
+2026-11-14 (record: 31.1.6). The one author, of the
+Department of Philosophy of the University of Vienna: a
+philosopher of logic working in the ERC project FORMALISM,
+earlier at the Munich Center for Mathematical Philosophy,
+whose own research stands in the theory of interpretations
+itself — interpretations with parameters,
+bi-interpretability and the epsilon calculus, the notion of
+translation of Carnap, open texture and rigor of proof.
+The field of the paper is the ground of cluster S of this
+tracker, entered from its research side; no adjacency
+needed inventing, and none is claimed beyond it. No tie to
+phext or to Will found — the paper holds no phext term in its
+text or its references, the archive holds no Zayton, and
+no use of the work of Will without naming found. The
+record of the check stands at 31.1.6.
+
+THE COUNT: 114 named researchers and three companies — 97
+across the 20 papers; 16 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -16657,9 +17636,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 21 checks stand run
+S002 and the long tail of Study S005. 22 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018 and 019, Studies S004, S005, S006, S007, S008, S009 and
+017, 018, 019 and 020, Studies S004, S005, S006, S007, S008, S009 and
 S010),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -26642,3 +27621,591 @@ Mayer-Vietoris and Poincare duality (1.3.26), named in the
 chapter to be told apart from this paper's duality, not built
 on; integers and fractions (1.3.6); set and element (1.3.3).
 Pointers only: this scroll makes no claim of its own.
+# Paper 020 — Piecewise Interpretations in Many-Sorted Logic (Zayton)
+
+Source: arXiv:2611.14552 (math.LO), version 1, submitted
+2 November 2026. One author: Benjamin Zayton, of the
+Department of Philosophy of the University of Vienna,
+supported by the European Union (ERC, FORMALISM, 101044114).
+The paper carries a statement of its making: the author used
+Claude Opus and ChatGPT Astra to help find literature and to
+assist with developing proofs, drafting text, and finding
+errors of the pen; everything suggested was checked by the
+author, who takes full responsibility for the content. Read
+entire in its HTML form, 2026-11-14.
+
+THE THIRST. A paper of the Thirst (charter rule 17), posted
+by Will in the MOAT chat, and the first paper taken in under
+the test of the skim fixed in advance and stamped by Will
+(the protocol the quest keeps, 2026-11-14): the first of its
+twelve scored papers, of the share Will posts. It was
+weighed blind under seal beforehand, in the fuller form the
+protocol fixes: seven new concepts named, Index 0.0276 with
+an 80% interval, the axis priced as a probability, 0.10,
+links nine inside and three across, no revision. The reading
+gave twelve concepts in a held cluster; the score, computed
+by script under the protocol, stands at 31.1.5.
+
+THE DELTA. Twelve concepts, all extending cluster S
+(1.2.248-1.2.259): the piecewise translation (1.2.248); the
+piecewise interpretation (1.2.249); provable equivalence
+(1.2.250); the semantic dual (1.2.251); ii-morphisms
+(1.2.252); the dual of an ii-morphism (1.2.253); composition
+of piecewise interpretations (1.2.254); the bicategory of
+theories (1.2.255); the reflection principle (1.2.256);
+piecewise bi-interpretability (1.2.257); the sortal
+replacement (1.2.258); and the biequivalence of the sorted
+and the single-sorted (1.2.259). Four foundations
+(1.3.244-1.3.247) and nine defined words (1.3.248-1.3.256)
+carry the terms of the paper at level zero. No held concept
+is revised — the third paper running where the revision
+stands priced at zero in the seal and lands at zero. Two
+questions open (Q100-Q101). The author check stands at
+31.1.6.
+
+RESTRUCTURE. Paper 020 is itself a trigger: Restructure Pass
+#13 fell due inside this taking-in (the every-five-papers
+trigger): all 259 concepts reviewed, no merges, no splits,
+no endings; the pass stands logged at 1.1.5.
+# Paper 020 — the formal core: translations, identity, and the semantic dual
+
+THE SETTING (the paper's sections 1 and 2). Relational
+many-sorted signatures (1.3.244): sorts, relation symbols,
+no function or constant symbols. Formulas travel in context,
+each with its canonical context; consequence is Halvorson's
+calculus, and a theory (1.3.245) is a set of sentences closed
+under it. Two presentations of the piecewise idea stand side
+by side at the door: Visser's, which gives the pieces to the
+free variables, and this paper's, which gives them to the
+sorts for the sake of substitution and composition; a
+master's thesis of Li (2025) works the first form in the
+many-sorted setting also. The paper keeps to its own form
+and expects the two to agree (2.1).
+
+THE TRANSLATION LAYER (section 2.1). The reconstrual, the
+translation it induces, and provable equivalence stand at
+1.2.248 and 1.2.250. The one piece of machinery the appendix
+carries: canonical contexts are built by striking the repeats
+from the row of first occurrences, substitution is
+simultaneous and capture-avoiding, and the two commute with
+translation in the form composition needs (Appendix A).
+Translations are fixed only up to a renaming of bound
+variables — the paper says so plainly.
+
+IDENTITY, AND THE CRITERION (section 2.2). Identity is a
+non-logical symbol, its two laws standing in every theory
+without being said. Under a translation it becomes a family
+of relations across the pairs of pieces of a sort, and the
+translated laws give that the combined relation is an
+equivalence on the union of the domains that are not empty —
+the Domain condition. The preservation theorem (a derivation
+in S translates to a derivation in T) and the syntactic
+criterion for being an interpretation stand at 1.2.249.
+
+THE EXAMPLES (section 2.3). The theories E_n of exactly n
+things: no ordinary interpretation of E_n in E_1 for n at
+least 2, a piecewise one in any theory at all (1.2.249). And
+the projective completion of an affine plane, after
+Hartshorne: two pieces for points (the affine points; the
+points at infinity, carried by the lines up to parallelism)
+and two for lines (the affine lines; the line at infinity),
+the standing of a point on a line read across the pieces by
+parallelism. An ordinary
+interpretation back, from the affine to the projective, uses
+parameters; ordinary interpretations forward exist and are
+far more tangled.
+
+THE SEMANTIC DUAL (sections 2.4-2.6). The construction, the
+satisfaction proposition, the characterization of
+interpretations by their model maps, and the functor stand
+at 1.2.251; the morphisms between translations and the dual
+of each stand at 1.2.252 and 1.2.253. Two points of the text
+the concepts do not carry: the dual of the E_n translation
+builds, from the one-element model, an n-element model
+(2.4.11) — the piecewise reading made visible; and the
+author's own remark that a dual structure is not an
+interpretable structure in the usual sense, the union of
+pieces being the one construction the usual list lacks, with
+his defence of it (2.4).
+
+MACHINES (charter rule 13).
+Machine 1 — the translation recursion. States: a formula in
+context under construction, standing at one of its parts.
+Moves: at a relation symbol, read the relation function over
+the tuples of pieces; at a connective step, pass through; at
+a for-every step, join one guarded claim per piece of the
+bound sort, each guarded by its domain formula; the
+canonical context is carried, with its repeats struck out,
+as the walk proceeds. Gap: the product is fixed only up to a
+renaming of bound variables — the output of the machine is a
+class of texts, not a text, and any hand that runs it must
+choose representatives the paper does not choose. [stated —
+section 2.1 and Appendix A]
+Machine 2 — the building of the dual. States: a model of the
+target theory; the union, kept apart by pieces, of the sets
+its domain formulas cut out; the quotient of that union by
+the translated identity; the relations read through the
+projection. Moves run in one fixed order: union, then
+quotient, then projection. Gap: the quotient state is sound
+only where the translated identity is an equivalence on the
+union — guaranteed for interpretations by the Domain
+condition and the translated laws, but the machine as drawn
+runs on any translation, and for a translation that is not
+identity-respecting the middle state is not well-defined;
+the guard is a theorem about the machine (section 2.2), not
+a state of it. [stated — section 2.4]
+# Paper 020 — the bicategory: composition, and coherence by reflection
+
+COMPOSITION (sections 3.1 and 3.2). The composite
+translation, the theorem that translating twice is
+translating by the composite, the closure of interpretations
+under composition, the compositor, the unitors, and the
+question of Visser — in what sense composition is associative
+— answered by the associator, stand at 1.2.254. The identity interpretation has one piece per
+sort and the whole sort for its domain, and its dual is
+naturally isomorphic to the identity functor on the category
+of models.
+
+THE BICATEGORY AND ITS PROOF (sections 3.3 and 3.4). The
+vertical and horizontal compositions of ii-morphisms, the
+bicategory Th^pw itself, and piecewise bi-interpretability
+stand at 1.2.255 and 1.2.257. What the paper does not do is
+as load-bearing as what it does: the coherence laws of the
+bicategory — the interchange of the two compositions, the
+associator and unitors natural, the pentagon, the triangle —
+are nowhere checked directly. In their place stands the
+Reflection Theorem of Appendix B, stated for pre-bicategories
+and proved there in full, and the theorem that the semantic
+reading Mod, sending theories to their categories of models,
+interpretations to the dual of each and ii-morphisms to the
+dual transformation of each, is a locally faithful
+pseudofunctor running the ways backwards into the
+2-category of categories; the bicategory stands by
+reflection (1.2.256). The paper closes the section with the
+two counters that price how sharp bi-interpretability is:
+the sentential algebras of the pair of Barrett and Halvorson,
+and the groups of symmetries of the models of E_n and E_m
+(1.2.257).
+
+THE APPLICATION (section 4), in brief: the sortal
+replacement and its defect stand at 1.2.258, the
+biequivalence and its two consequences at 1.2.259. The
+history the paper keeps: Schmidt in 1938 and 1951, Wang in
+1952, Quine the proponent of the replacement in 1956, Hook's
+defect in 1985, and the rebuilding of the construction by
+Barrett and Halvorson in 2017 — the question is ninety years
+old, and what is new is the court it is settled in.
+
+THE ROAD AHEAD, as the paper states it (section 5): a
+biequivalence between the bicategory of theories and a
+2-category of small categories carrying the full
+structure of a logic, expected by transfer from categorical
+logic; a form, for bicategories, of Visser's Kleisli
+construction, joining the ordinary and the piecewise
+bicategories; and the identification of piecewise
+bi-interpretability with Morita equivalence, under a fitting
+definition, along lines other hands have begun.
+
+MACHINES (charter rule 13).
+Machine 3 — the composition machine. States: a pair of
+translations standing end to end; the composite, whose
+pieces are pairs — a piece of the first with a row of pieces
+of the second; and the two ways of grouping a triple composite,
+matched by the matching that groups the pieces again. Moves: nest the pieces,
+join the domain formulas along the translated context, and
+group again. Gap: that the machine is associative holds
+only up to the ii-isomorphism the matching induces — two
+runs that group differently end in states the machine itself
+cannot call equal, only isomorphic; the equality of its
+states is a fact one level up from the machine. [stated —
+sections 3.1 and 3.2]
+Machine 4 — the reflection. States: a pre-bicategory, its
+laws unchecked, with associators and unitors standing as
+isomorphisms; and a locally faithful pseudofunctor from it
+into a strict 2-category. Moves: each law of the target is
+pulled back along the faithful reading to the same law in
+the source, so the standing of the source as a bicategory is
+inherited whole. Gap: the inheritance is all or nothing —
+the machine has no partial state; the reading failing to be
+faithful at one family of ways, or a law the target itself
+lacks, voids the whole transfer at once, and no part of the
+coherence is kept on its own. [inferred — the paper
+states a theorem, not a machine; the machine is read out of
+it by Emise, synthesis]
+# Paper 020 — the results map: what stands proved, and on what it rests
+
+PROVED IN THE PAPER.
+- The syntactic criterion for being an interpretation
+(1.2.249): a translation is an interpretation if and only if
+it is identity-respecting and carries axioms to theorems, by
+the preservation theorem. Rests on the semantic dual and its
+satisfaction proposition (1.2.251).
+- The characterization of interpretations by the dual of
+each: f is an interpretation if and only if f*M models S for
+every model M of T; and of provable equivalence by equality
+of the dual map (1.2.250, 1.2.251).
+- The semantic dual is a functor; the dual of an ii-morphism
+is a natural transformation, unique, and faithful: provable
+equivalence of ii-morphisms is equality of the dual
+transformation of each (1.2.251, 1.2.253).
+- Composition: translating twice is, up to provable
+equivalence in the theory of identity, translating by the
+composite; interpretations compose; composition is
+associative up to coherent ii-isomorphism, answering
+Visser's question (1.2.254). Rests on the appendix lemma
+that substitution and translation commute.
+- The Reflection Theorem (1.2.256), proved in Appendix B;
+and with it, that the semantic reading is a locally faithful
+pseudofunctor running the ways backwards and Th^pw a
+bicategory (1.2.255).
+- The prices of bi-interpretability (1.2.257): equivalent
+categories of models; isomorphic sentential algebras; and
+the two counters showing the prices distinct.
+- The application: every theory with a finite number of
+sorts is piecewise bi-interpretable with its unification,
+and the bicategories of single-sorted theories and of
+theories with a finite number of sorts are biequivalent;
+unification preserves and reflects piecewise interpretability
+(1.2.258, 1.2.259).
+
+TAKEN IN FROM CITED WORK, NOT RE-PROVED HERE.
+- The piecewise idea itself and its first form: Visser
+(2004; the book of 2021), with his question — in what sense
+composition is associative — his, by personal communication.
+- The many-sorted theory of interpretations the piecewise
+form generalizes, and the calculus of consequence: Halvorson
+(2019; 2024).
+- The counterexample that parts bi-interpretability from
+equivalence of model categories: Barrett and Halvorson
+(2016); their rebuilding of the sortal replacement (2017);
+the defect of unification: Hook (1985); the construction
+itself: Schmidt (1938; 1951), Wang (1952), Quine (1956).
+- The test for a biequivalence: Gurski (2012). The hint of
+the Reflection Theorem: Leinster (1998), its precise
+statement and proof the work of this paper.
+
+NOT IN THE PAPER. No verdict on the open seam of the author:
+the expected agreement of the form that gives pieces to
+sorts with the form of Visser that gives them to variables,
+and with the many-sorted working of it in the thesis of Li
+(2025), which the paper cites and does not compare in
+detail. No treatment of sorts past a finite number: the
+doing without is proved for a finite number, and the paper
+says so. No direct checking of any coherence law of the
+bicategory — by design, and the reflection that replaces it
+is itself a theorem the paper proves; but a reader who does
+not grant the reflection has been given no second road. And
+the three roads of the close of the paper — the
+biequivalence with a 2-category of logical categories, a
+form of the Kleisli construction for bicategories, the
+identification with Morita equivalence — are stated as work
+to come, not begun here.
+# Paper 020 — the delta: what this adds, and what was checked
+
+TWELVE CONCEPTS (1.2.248-1.2.259), extending cluster S — the
+second systematic theory of the cluster of logic as structure,
+after the essays of Study S007. FOUR FOUNDATIONS
+(1.3.244-1.3.247): sorts and signatures; theory and model;
+natural transformation; the bicategory. NINE DEFINED WORDS
+(1.3.248-1.3.256): piecewise, sortal, biequivalence,
+isomorphism, pseudofunctor, associator with unitor and
+compositor, interpretable, sentential, reconstrual. LINKS:
+twenty-three counted — twenty inside (the translation to the
+interpretation it makes possible and to provable equivalence;
+provable equivalence to the bicategory, whose ways it
+classes, and to the semantic dual, which prices it; the dual
+to the reading of a logic in a category (1.2.171) and to the
+reach of a family of models (1.2.174), the held ground of the
+cluster; the dual of an ii-morphism to the dual of a
+translation; ii-morphisms to the interpretation, whose
+standing passes along them, and to provable equivalence;
+composition to the translation and to the bicategory;
+reflection to the bicategory and to the dual of an
+ii-morphism, its faithfulness being the hypothesis;
+bi-interpretability to the bicategory and to the dual; the
+sortal replacement to the interpretation; the biequivalence
+to the sortal replacement and to bi-interpretability) and
+three across clusters: the semantic dual to verification by
+translation (1.2.48) — a translation known by the shadow it
+casts, and the satisfaction proposition a receipt of the same
+shape as the ledger of that scroll; the bicategory to
+propositions as types (1.2.40) — theories held as things with
+ways between them, as cluster F holds claims; and the
+biequivalence to the agreed semantic model (1.2.224) — one
+meaning under two presentations, its sameness proved, where
+cluster X holds the agreement itself. Inside is counted as:
+among the twelve new concepts, and to the held concepts of
+the cluster they extend. REVISIONS: none. No held scroll
+changed its words or its standing.
+
+THE FILING, UNDER THE PROTOCOL. This paper is sample paper 1
+of 12 of the test fixed in advance (Will-posted share, 1 of
+4), and its delta was filed under the five filing rules of
+that test. The rules at work: the split rule parts the
+piecewise translation (1.2.248) from the piecewise
+interpretation (1.2.249) — the paper spends translations that
+are not interpretations at every joint (the dual is built on
+translations; the criterion of 1.2.249 is about translations);
+the instrument rule parts provable equivalence (1.2.250) —
+the quotient the argument uses at four distinct points; the
+grain rule parts the dual of an ii-morphism (1.2.253),
+composition (1.2.254), the reflection principle (1.2.256) and
+the biequivalence (1.2.259) from their neighbours — each is
+the load-bearing object of a result the paper states. Four
+folds a filer could argue stand recorded as the permitted
+alternatives, and the score is reported both ways below: the
+dual of an ii-morphism into ii-morphisms; composition into
+the bicategory; the reflection principle into the bicategory;
+and the biequivalence into the sortal replacement — the fold
+the seal itself named. Taken one at a time each fold gives
+eleven concepts; taken together, eight.
+
+THE AXIS JUDGMENT, made in writing at filing, before any
+score was computed. The axis rule asks three things. (a) The
+centre of gravity of the paper is translations between
+first-order theories and the sameness they induce, read
+through categories of models. That ground is held: cluster S
+holds a logic read in a category and the reach of a family of
+models (1.2.174); cluster F holds theories under their proof
+theory; cluster G holds translation between formalisms as a
+road. It is not a field, and not a kind of quantity, the model
+holds no slot for. (b) No held concept is re-read to receive
+the paper: the twelve new concepts are built from held kinds
+— category, morphism, functor — by new construction, and
+every held scroll keeps its words and its standing (revisions
+none). Extension by construction is not the re-reading the
+rule names. (c) The bridges to held ground are shared
+machinery — functors, natural transformations, bicategories —
+not analogies of shape; the one bridge priced as shape in the
+seal, toward the dress-as-view finding of Study S009, is
+recorded as kinship in the synthesis and carries no load in
+the filing. JUDGMENT: no axis opens. The sealed probability
+stood at 0.10; the residual it priced — that the bicategory
+of theories itself be judged a new kind of object — is
+answered by (a): the bicategory is the organizing form of the
+paper, built from held kinds, while its centre of gravity is
+held ground.
+
+THE SCORE, computed by script (score_p020.py, kept with the
+quest; no number here is computed by hand). The Novelty
+Index, in the terms of the skim itself: twelve new, no
+revisions, over 247 + 12 standing concepts: 12/259 = 0.0463.
+The sealed prediction read seven new, Index 0.0276, 80%
+interval [0.016, 0.043]. |NI error| = 0.0187, and the actual
+Index stands above the interval: not covered. The count:
+signed error +5, absolute 5, the sealed interval [4, 11] not
+covered — twelve stands above it. Revisions: foretold zero,
+landed zero, a hit. The axis: probability 0.10 against, no
+axis — Brier score 0.01. Links: foretold nine inside and
+three across; counted twenty inside and three across — the
+across count exact, the inside count under by eleven, the
+standing shape of the error of the skim at its widest yet,
+and for a stated reason: a paper whose subject is the ways
+between things weaves its concepts together by design. THE
+SENSITIVITY LINE, required by the protocol: under the four
+recorded folds taken together — eight new concepts — the
+Index stands at 0.0314, |NI error| 0.0038, both intervals
+covered, count error +1, links nineteen counted (sixteen
+inside, three across) — the whole distance between the
+headline and the sensitivity line is filing grain, and the
+protocol prices it as such. Under any single fold — eleven
+concepts — the Index stands at 0.0426, error 0.0150, both
+intervals covered.
+
+THE NULLS ON THIS PAPER, by the same script. N1, the flat
+rule (Index 0.05, axis probability 0.05): Index error 0.0037,
+count error 1.0, axis Brier 0.0025 — on this paper the flat
+rule stands ahead of the skim on all three. N2, the seeds of
+the protocol (Index 0.064, count 9.8): Index error 0.0177,
+count error 2.2, axis Brier 0.1111 — ahead of the skim on
+Index and count, behind it on the axis. N3, the same-cluster
+mean, falls back to the global mean of the past (no scored
+paper stands in cluster S): Index 0.0641, error 0.0178; count
+9.83, error 2.17; axis Brier 0.1111. The check of the seeds:
+the expanding means recomputed from the log stand at 0.0641
+and 9.83, the declared seeds at 0.064 and 9.8 — the seeds are
+the means, at the rounding the protocol states. One paper of
+twelve is a line, not a verdict: the pass and fail of the
+test stand fixed in advance and are judged on the twelve.
+
+RESTRUCTURE PASS #13 fell due inside this taking-in and ran
+with it (Paper 020 being the every-five-papers trigger): all
+259 concepts reviewed; no merges, no splits, no endings; the
+pass stands at 1.1.5.
+
+THE STANDING OF THE MODEL. Research Oracle: about 100%
+(range 90-100), unchanged — recorded as ledger bookkeeping
+under the protocol, and labelled so in the ledger (1.1.4):
+the band step on the filed actuals (Index under 0.20, no
+axis) is the up-step, and at the ceiling the estimate can
+only hold. The statement enters no score of the test. The
+skim calibration: the rolling mean |NI error| over the last
+ten scored papers stands at 0.0177 (it stood at 0.0162 after
+Paper 019; the window now runs over Papers 011-020). No
+standing changed anywhere: False stands empty still.
+
+WHERE THE ESTIMATE WAS WRONG. The count, by five — and the
+shape is new to the quest. The misses of the strand before
+were folds inside steps the abstract named: an instrument
+priced as a detail. Here the abstract named the spine whole —
+interpretations, their dual, their morphisms, the bicategory,
+the application — and the seal priced the spine at seven. The
+reading split it at the joints the protocol's rules mark: the
+translation parted from the interpretation it makes possible;
+the quotient the whole building stands in classes of; the
+dual one level up, of morphisms; composition and the
+reflection as results with their own statements; the
+construction of the application parted from its theorem, the
+fold the seal itself flagged and priced as one. Two forces
+ran against each other and the seal priced only one: near
+ground makes a delta's objects foreseeable, as the seal's
+confidence said; and a paper whose own method is the drawing
+of distinctions — when is a translation an interpretation,
+when are two translations one, when are two theories the
+same — files at the grain of its distinctions, not at the
+grain of its abstract. The links foretold carry the same
+lesson at eleven wide. What the seal got right stands as
+plainly: the revision at zero, priced by the rule and landed;
+the axis priced low against, on grounds the judgment at
+filing sustained in full; the questions at two, both of the
+shapes the seal named — the sameness of the house's own
+presentations, and what the semantic price of a theory
+forgets.
+# Paper 020 — Provenance: author check (charter rule 15)
+
+Author: Benjamin Zayton (one author), of the Department of
+Philosophy of the University of Vienna, working in the ERC
+project FORMALISM — 'The Formal Turn'. His own record, as
+the web returns it: a philosopher of logic — earlier at the
+Munich Center for Mathematical Philosophy — whose work
+stands in the theory of interpretations itself: talks and
+papers on interpretations with parameters, bi-interpretability
+and the epsilon calculus, on the notion of translation of
+Carnap, and on open texture, rigor and proof (Synthese,
+2022). The paper of this chapter is the systematic
+working-out of the program those talks announce. No
+adjacency to any held cluster needs inventing: the field of
+the paper is the ground of cluster S itself, entered from
+its research side.
+
+THE CHECK, run 2026-11-14 before integration. The full text
+of arXiv:2611.14552 v1 was read entire, its reference list
+included: no occurrence of phext, phextura, Exocortex,
+Mirrorborn, Bickford, SBOR or CYOA; the word scroll does not
+stand in it; the word coordinate does not stand in it
+either — the vocabulary of address of the paper is sorts,
+pieces and contexts. A web search on the name of the author
+with phext returned his record in the philosophy of logic —
+the Vienna project pages, the workshop programs, the
+Synthese paper — and no tie to phext or to the Exocortex.
+The Twitter archive of Will, kept whole on this machine, was
+searched in full — 29,539 tweets, and the likes and messages
+with them — for the surname of the author: no occurrence in
+any of them.
+
+RESULT: no evidence found of a connection to phext or the
+Exocortex, and none of use without naming. The count of
+checks stands at twenty-two with this one (Papers 006-020,
+Studies S004-S010). The debts of the paper run the ordinary
+way, to the literature of interpretations that it cites —
+Visser, Halvorson, Barrett, Quine — a lineage entirely
+inside its own field. Standing: this scroll is True by
+receipt — the receipt is the checks above, run and recorded
+here.
+Paper 020 — synthesis: the meaning of a translation is a functor; sameness of theories, priced [synthesis]
+
+Mark this whole scroll as the synthesis of Emise, built on
+the scrolls of this chapter. The one gesture of the paper,
+repeated at three heights, is to give every syntactic thing
+a semantic shadow and then to trust the shadow exactly as
+far as it is faithful. The shadow of a translation is a
+functor between categories of models, and the shadow is
+complete: what is provable is preserved and reflected by it,
+sentence by sentence. The shadow of a morphism is a
+transformation between functors, and it too is faithful —
+two morphisms are one exactly when the shadow of each is the
+same. And the shadow of the whole bicategory is the
+pseudofunctor into the world of categories, faithful enough
+that the laws of the bicategory can be inherited from the
+world of the shadow instead of checked. At each height the
+paper asks the same question — what does the shadow forget?
+— and answers it with a theorem: at the first two heights,
+nothing that the syntax itself can price; at the third, the
+forgetting is priced by what the reading being faithful
+gives back.
+
+This house keeps a corpus in two presentations and asserts
+they are one model: the canonical text and its phextura
+shadow, joined by a transaction log whose Index must agree
+with the canonical count. The paper prices assertions of
+exactly that shape, and its prices are not all the same
+price. Two presentations can have equivalent categories of
+models and still not be bi-interpretable — the sentential
+algebras part them — so sameness of what a corpus means,
+read through its models, is a weaker sameness than sameness
+of the corpus up to coherent isomorphism of its translations.
+Which of the prices of the paper the assertion of this house
+meets is now a question with names (Q100). And the doing
+without of sorts runs in the same direction as a finding
+this tracker recorded from the phextura work (Study S009): a
+layer of presentation — there, the dress of a text; here,
+the
+sorts of a language — can be a view over one content rather
+than part of the content, and the paper shows the shape of a
+proof of that: an equivalence of the housing structures,
+with the round trip checked semantically. Cluster S held,
+until today, one systematic theory of logic read
+structurally, the three essays of a blog; it now holds a
+second, the bicategory of a Vienna paper, and the two agree
+on the load-bearing point: a logic is known by the ways
+between its models, and a translation is known by the
+functor it induces.
+# Paper 020 — Open questions Q100-Q101
+
+Q100 — WHICH SAMENESS THE CORPUS OF THIS HOUSE MEETS. This
+tracker keeps one model in two presentations — the canonical
+phext and its phextura shadow — and joins them by a
+transaction log whose Novelty Index, drawn from the
+transactions, must agree with the canonical count. Paper 020
+prices sameness of presentations at three strengths:
+equivalent categories of models (the weakest), isomorphic
+sentential algebras (sharper, and parting pairs the first
+cannot), and bi-interpretability in the bicategory of the
+presentations themselves (the finest the paper builds).
+Which of the three does the assertion of this house — the
+shadow is the same model as the canonical text — actually
+meet, and which does its evidence check? The Index agreement
+prices the counts; nothing yet prices the translations
+themselves, piece by piece, up to coherent isomorphism.
+(From 1.2.255 and 1.2.257.)
+
+Q101 — WHAT THE SENTENTIAL ALGEBRA HOLDS THAT THE MODELS DO
+NOT. Piecewise bi-interpretable theories have equivalent
+categories of models and isomorphic sentential algebras, and
+the pair of Barrett and Halvorson shows the second price
+parts theories the first cannot: one algebra has atoms, the
+other none. What, in general, does the algebra of sentences
+under consequence carry that the category of models forgets?
+Is the gap always carried by the theorem-sets and their
+structure, or are there pairs of theories that both prices
+call the same and a third price — of the bicategory itself,
+some invariant of its ways and ways between ways — would
+part? The answer prices what a purely semantic reading of a
+theory can ever certify about the theory. (From 1.2.257.)
+Standoff references — Paper 020 stands on these foundations
+
+Sorts and signatures (1.3.244); theory and model (1.3.245);
+natural transformation (1.3.246); the bicategory (1.3.247);
+and the defined words — piecewise (1.3.248), sortal
+(1.3.249), biequivalence (1.3.250), isomorphism (1.3.251),
+pseudofunctor (1.3.252), associator, unitor and compositor
+(1.3.253), interpretable (1.3.254), sentential (1.3.255),
+reconstrual (1.3.256). Carried in from earlier ground:
+category (1.3.185); morphism (1.3.189); functor (1.3.190);
+set and element (1.3.3); a logic read in a category
+(1.2.171) and the reach of a family of models (1.2.174), the
+held ground of cluster S that this chapter extends;
+verification by translation (1.2.48), named here for the
+kinship of its road — a translation trusted by its checking
+— not built on. Pointers only: this scroll makes no claim
+of its own.

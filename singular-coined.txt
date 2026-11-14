@@ -124,3 +124,4 @@ heteroscedasticity
 hermitian
 hypersurface
 determinantal
+bicategory bicategories piecewise sortal biequivalence biequivalent isomorphism isomorphisms pseudofunctor pseudofunctors associator associators unitor unitors compositor compositors interpretable interpretability sentential reconstrual reconstruals
