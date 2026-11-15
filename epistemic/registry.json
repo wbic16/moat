@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "920bc4ea958c146ed3d1c1e7b2ff4ce1551bccfd7d286790212ede08aeb1d715",
+ "phext_sha256": "e44fd9899abda8b8dbe8063b980982f5c5449671f7b27469211ab49e8a811d2b",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -6607,9 +6607,9 @@
    "id": 826,
    "coordinate": "1.1.1/1.1.1/36.1.1",
    "claim": "Study S013 source record: Hexagon (hexagonmath.org), the repository of the Hexagon Mathematics Foundation — what it is in its own words, who stands behind it, the terms of a deposit, and the permanence of versions, read 2026-11-15",
-   "status": "Unknown",
-   "basis": "attributed",
-   "evidence": "Study S013 (Hexagon, hexagonmath.org — the repository of the Hexagon Mathematics Foundation, announced 2026-10-05)"
+   "status": "True",
+   "basis": "verified",
+   "evidence": "Study S013 (Hexagon, hexagonmath.org — the repository of the Hexagon Mathematics Foundation, announced 2026-10-05); the site read by Emise at the study, 2026-11-15 — the front page and the About page entire (the foundation, its officers, the screen, the terms of a deposit, the permanence of versions), the lists of works by month, the page of all works, the search page where the two labels are defined, and the announcement of 2026-10-05 on the executive director's own site"
   },
   {
    "id": 827,
@@ -6646,7 +6646,7 @@
   {
    "id": 831,
    "coordinate": "1.1.1/1.1.1/36.2.1",
-   "claim": "House reading — Study S013 [synthesis]",
+   "claim": "Study S013 — the house reading [synthesis]",
    "status": "Unknown",
    "basis": "synthesis",
    "evidence": "the scroll itself, labelled [synthesis] in its heading"
