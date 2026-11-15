@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "e44fd9899abda8b8dbe8063b980982f5c5449671f7b27469211ab49e8a811d2b",
+ "phext_sha256": "be2890c09803ff960ec410a000d556384404a7bcae5b348942a8de781cefa1d3",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -6614,15 +6614,15 @@
   {
    "id": 827,
    "coordinate": "1.1.1/1.1.1/36.1.2",
-   "claim": "Study S013 distillation: the mechanism — the two disclosure labels in the search page's own words and their independence, the screen of three automatic checks under a human moderator, the obvious-defect clause, and the search facets read as the account of a deposit",
+   "claim": "Study S013 distillation: the mechanism — the two disclosure labels in the own words of the search page and their independence, the screen of three automatic checks under a human moderator, the obvious-defect clause, and the search facets read as the account of a deposit",
    "status": "True",
    "basis": "verified",
-   "evidence": "Emise's reading of 2026-11-15: the About page and the search page of the repository read entire; the two labels taken in the search page's own words; the screen's three automatic checks, the human moderator over them, the obvious-defect clause and the limits of the gate as the About page states them; the facets of the search read off the page itself"
+   "evidence": "Emise's reading of 2026-11-15: the About page and the search page of the repository read entire; the two labels taken in the own words of the search page; the screen's three automatic checks, the human moderator over them, the obvious-defect clause and the limits of the gate as the About page states them; the facets of the search read off the page itself"
   },
   {
    "id": 828,
    "coordinate": "1.1.1/1.1.1/36.1.3",
-   "claim": "Study S013 worked core: the deposit population as counted (1,061 works by the site's count; the lists by month as floors; the newest ten counted exactly on both label axes) and two deposits read closely — the Riemann equivalence that states its own limit, and the Yang--Mills construction on sixteen certified assumptions that do not yield the mass gap",
+   "claim": "Study S013 worked core: the deposit population as counted (1,061 works by the count the site itself gives; the lists by month as floors; the newest ten counted exactly on both label axes) and two deposits read closely — the Riemann equivalence that states its own limit, and the Yang--Mills construction on sixteen certified assumptions that do not yield the mass gap",
    "status": "True",
    "basis": "verified",
    "evidence": "Emise's counts of 2026-11-15, from the pages as read: the page of all works states 1,061 works; the lists by month counted as read (September 37, the identifiers to 2609.00152; October 128, to 2610.00249; November at least 223 read before the reading of the page ended, the identifiers seen to 2611.00496); the newest ten counted exactly — provenance 1 human, 3 mix, 6 AI; understanding 2 all, 6 some, 2 none; number theory four of the ten; the two deposits read on their own pages (2611.00496v1: ten pages, DOI 10.5281/zenodo.24247902, the abstract's own statement of its limit, the numerical checks on the first five known zeros; 2611.00492v1: 81 pages, the sixteen certified inputs named, the non-implication of the mass gap and the reduction to the single rate (MG), as the work itself states them)"
