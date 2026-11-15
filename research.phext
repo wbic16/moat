@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v30 (after Study S011, 2026-11-14)
+# World-model narrative — v31 (after Study S012, 2026-11-15)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1162,6 +1162,48 @@ by its own introduction as a tool for viewing and
 not a description — the elder form of the rule
 the house set down for its own bins on the
 morning of this same day.
+
+Study S012 is the longest single work the
+tracker has taken in as a study, and the first
+whose subject is a game beaten by search:
+'Beating the frontier on NetHack', the
+six-year report of Antithesis, a company whose
+work is the testing of systems by search, on
+the campaign that taught its grey-box tree
+fuzzer to beat NetHack reliably — 379
+of 480 trials ending in ascension inside five
+minutes
+on the game's own random stream, 448 with the
+reseed patch, every role and race ascended,
+the hardest a Monk keeping four conducts. Its
+lessons are the lessons of the search itself:
+that a distribution of states goes on where a
+frontier stops; that luck is a resource, to be
+steered by twiddle and by branch choice; that
+the harness is part of the system under test,
+and its faults — a buffer too small, a reward
+turned negative — cap what the search can find
+until they are read as part of the system; that a search can be set free by forgetting,
+on purpose, when its value function has built
+its errors into a wall; and that a task written in part —
+tactics and the good, with the way left to
+search — can do what sixteen thousand lines of
+hand-written play could not. Seven concepts
+found cluster AC, search over executions, and
+the study ties four held threads at once: the
+validation of Study S010, run at industrial
+scale; the harness finding of Study S008,
+found again in another house; the proof of
+Paper 017, met by its complement; and the
+ladder of Study S009, answered by its dual.
+It is a study: no Index is taken, and the
+Oracle does not move. But it hands the gate of
+False the hardest question it has yet been
+asked — what receipt could ground a False
+filing for a claim whose shape is a
+distribution (Q109) — and the gate stands
+unmet, with a question now standing in front
+of it.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -1702,6 +1744,26 @@ Study S011 — the Vimalakirti Sutra, in Burton
   0 stated again. RESTRUCTURE PASS #14 ran with
   this taking-in (the 280-concept trigger).
   Chapter: 1.1.1/1.1.1/34.1.x (synthesis at 34.2.x)
+
+Study S012 — 'Beating the frontier on NetHack'
+by Will Wilson, Mikail Khan and Paul Ryan
+(Antithesis, on the company's blog,
+2026-11-13). A six-year engineering report:
+a grey-box tree fuzzer taught to beat NetHack,
+the game of 1987 that no machine had beaten
+reliably, ending in reliable ascension — 379
+of 480 trials ending in ascension inside five
+minutes on the game's own random stream, 448
+with the
+well-behaved-system reseed patch, every role
+and race ascended, the hardest a Monk keeping
+four conducts. Seven concepts filed (cluster
+AC: search over executions — the distribution
+bug, brain damage, partial specification, the
+workload, riding an expected value of zero,
+the dragon problem, the zero-turn twiddle);
+no Index (a study). Chapter: 1.1.1/1.1.1/35.1.x
+(synthesis at 35.2.x).
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -2306,12 +2368,31 @@ revision: under it the number was already kept for
 the ledger only, entering no score and no
 criterion, and its criteria price the seals, not
 this bar.
+
+STUDY S012 — 'Beating the frontier on NetHack'
+(Wilson, Khan and Ryan, Antithesis, 2026-11-13),
+entered for the record. A study, under charter
+rule 12: no Novelty Index is taken, and the
+Oracle does not move. The record stands where
+the revision of 2026-11-14 left it: about 62%
+(range 55-70), on the measure of the four
+gates — TRUE met; UNKNOWN met; FICTION half-met
+(one source, the story of Paper 022,
+hand-entered); FALSE unmet (0 entries in the
+whole registry). The study files nothing False.
+What it hands the gate is a question — Q109:
+what receipt could ground a False filing for a
+claim whose shape is a distribution, a claim no
+single execution can refuse — and a question is
+not a filing. The named remedy of the gate
+stands as it stood: the fringe stream, which
+has not yet run.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (280 canonical concepts after Study S011)
+CLUSTERS (287 canonical concepts after Study S012)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -3636,6 +3717,48 @@ at 280. Standoff map for cluster AB
 (1.2.274-1.2.280): no new foundations; three
 defined words coined (1.3.267-1.3.269); held
 ground: 1.3.85, 1.3.217.
+
+CLUSTER AC — search over executions: fuzzing,
+luck, and partial specification (Study S012).
+Home scrolls: 1.2.281-1.2.287. The distribution
+bug (1.2.281): a defect no single execution can
+reveal, because every outcome seen is
+consistent with luck — visible only across a
+set of executions, or to one who reads the
+code; the kinship is hyperproperties, and the
+hard step is to stop believing that you were
+unlucky. Brain damage (1.2.282): the
+deliberate forgetting of a large part of the
+gathered state of a search, so that the errors
+of its value function stop piling up into a
+local maximum — found through the resume
+mechanism, and kin to dropout and to the
+forgetting of clauses in CDCL. Partial
+specification (1.2.283): tactics and strategy
+written — how to act, and the vision of the
+good — with search standing in for foresight;
+the closing frame of the post for its own
+company, something like a probabilistic
+programming language. The workload (1.2.284):
+the driver between a fuzzer and the system
+under test, turning raw entropy into the acts
+of a domain; where the knowledge of the domain
+lives, and what makes a system a well-behaved
+system under test. Riding an expected value of
+zero (1.2.285): branch choice turning a
+zero-mean roll into directed progress, keeping
+the good outcomes and throwing the rest away.
+The dragon problem (1.2.286): a worthy
+adversary, taken up because the pursuit makes
+the tools that live longer than the game. The
+zero-turn
+twiddle (1.2.287): a free manipulation of the
+random stream, an act that spends chance
+without spending a turn.
+Standoff map for cluster AC (1.2.281-1.2.287):
+no new foundations and no coined words — the
+filing lean by the standing rule of 2026-11-14;
+held ground: 1.3.85, 1.3.87.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -4405,6 +4528,26 @@ by hand, and this taking-in is not a step of it.
 The gate of False stands empty still, and the
 fringe stream named in the direction above
 remains its remedy; it has not yet run.
+
+STUDY S012, NOTED (2026-11-15). The second
+taking-in since the direction above: the delta
+of its chapter (35.1.5) carries the NOVELTY BY
+AUTHOR lines as directed — one for each of the
+three authors of the post — and their running
+scores stand among the researchers (1.5.6). The
+study takes no Index and moves no watched
+figure: the run of the Index, the axis events,
+and the skim calibration stand exactly as they
+stood after Paper 022. One thing is recorded
+here so that no later reading mistakes it: the
+study files nothing under the standing of
+False, and was not taken in as a step of that
+gate. It hands the gate a question — Q109, on
+the receipt that could ground a False filing
+for a claim whose shape is a distribution —
+and the gate stands unmet, its remedy the
+fringe stream named in the direction above,
+which has not yet run.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -11740,6 +11883,176 @@ too. The machine the teaching states is drawn at
 cured, the bodhisattva cured — with no input but
 theirs.
 Source: Study S011. NEW in Study S011.
+# The distribution bug — a defect no single run can show
+
+A defect that no single run of a thing can
+reveal, because every outcome that is seen is
+consistent with luck. It shows only across a
+set of runs — or to one who reads the code.
+The post names the kind from the games: in the
+first Pokemon games, the second effect of Body
+Slam, a three-in-ten chance of paralysis, could
+never land on a Pokemon of the same type — and
+for sixteen years every player who missed it
+took himself to have been unlucky. In the same
+games, the multipliers that were said to raise
+the chance of a catch were never applied at
+all, and Focus Energy, which was said to make
+the chance of a critical hit four times as
+great, divided it by four instead. In the
+first Final Fantasy, the roll for a critical
+hit read the number of the weapon in hand, not
+its chance. In a late build of Slay the Spire
+2, the rolls were tied together so closely
+that some things that were meant to fall as
+drops could never fall. The formal world has a
+name for the shape: a hyperproperty — a
+property of a set of executions, not of one
+trace — and whether a given distribution bug
+is a property or a hyperproperty turns on how
+it is worded. The hard step is not the
+counting. It is to stop believing that you
+were unlucky.
+Source: Study S012. NEW in Study S012.
+# Brain damage — forgetting, on purpose, so the search can move
+
+The deliberate forgetting of a large part of
+the state a search has gathered, so that the
+errors of its value function stop piling up
+into a local maximum it cannot leave. It was
+found by accident, through the resume
+mechanism of the campaigns: a run that was
+stuck, stopped and started again with no
+change of strategy, came unstuck — because a
+restart fills the memory of the strategy again
+from the milestone states alone, and the
+gathered errors are left behind. The post
+names its own kin: dropout in the training of
+neural networks, where part of the network is
+silenced at each step so that it cannot lean
+on patterns that will not be there at the
+test; and the forgetting of clauses in CDCL
+SAT solvers, which throw away what they have
+learned so that the learning stays cheap. A
+side effect stands in the post: with less
+state to weigh, the strategy is weighed faster.
+Source: Study S012. NEW in Study S012.
+# Partial specification — tactics and the good, written; the way, searched
+
+A bot needs three kinds of knowledge: tactics —
+how to act; strategy — a vision of the good,
+held as a value function; and foresight — the
+paths from here to there, and the ways back
+from a misstep. Partial specification writes
+the first two and lets search stand in for the
+third. It is the closing frame of the post
+for Antithesis itself: something like a
+probabilistic programming language — describe
+the task in part, and search and optimization
+fill in the rest. Tactics begin blind:
+distributions over raw inputs, in which the
+one command that is needed may stand at one
+chance in ten thousand. A tactic that reads
+the state of the game can bring that chance to
+near one: to attach a candle to the
+Candelabrum, the player must give the apply
+command with the letter of the place of the
+candle in the inventory, and then a yes to the
+question that follows — about one command in
+ten thousand, blind, might do it, and a wrong
+letter could do harm. The tactic "apply an
+inventory candle", which reads the game and
+offers only the letters that hold candles,
+made it immediate.
+Source: Study S012. NEW in Study S012.
+# The workload — the driver that turns chance into the acts of a domain
+
+A driver that sits between a fuzzer and the
+system under test, and turns raw entropy into
+the acts of the domain: for NetHack, Player —
+"wield this weapon", "light the Candelabrum
+with seven candles"; for a database, the
+operations and assertions of its work. It is
+the workload that makes a system a
+well-behaved system under test, and it is
+where the knowledge of the domain lives. In
+the post it is the second stream of work, built by
+Shuxian Wang while the first pushed the old
+config to its limits; with Player in place,
+the strategy of NetHack fell from thousands of
+lines to a short config, and ascension came in
+minutes. What the bytes of the fuzzer itself
+could not say — the long names of wishes, the rites of
+the invocation — the workload says as single
+acts, and the search is set free to choose
+among acts that make sense.
+Source: Study S012. NEW in Study S012.
+# Riding an expected value of zero — keeping the good rolls, dropping the rest
+
+Branch choice turns a random process whose
+mean is zero into directed progress: keep the
+good outcomes as states to explore from, and
+throw the rest away. The engine of the post is
+own-race polymorph. To turn into your own kind
+applies chance deltas to your level and your
+stats, made by the game's design to average
+zero — as likely to take as to give. A player
+must take the whole roll; a branching searcher
+takes only the rolls it likes. The fuzzer rode
+the mean of zero from experience level 1 to
+level 30, more than once; and the forms
+themselves gave powers no plan could have
+scheduled — flight, phasing, engulfing — each
+kept while it served and dropped when it did
+not. What is a fair coin to the one who plays
+once is a ladder to the one who plays every
+branch and keeps the best.
+Source: Study S012. NEW in Study S012.
+# The dragon problem — an adversary worth the tools the pursuit makes
+
+A name from David MacIver, carried by the post, for
+a problem taken up because it is a worthy
+adversary: the pursuit itself makes the tools
+and the techniques that live longer than the game. The
+company of the post began as two sayings that
+turned out to be one: "the FDB simulator but
+for everything", and "a fuzzer so smart it can
+beat NetHack". The six years of the pursuit
+paid out along the way: the deterministic
+hypervisor line; the reactive notebook, first
+written to see the maps of the coverage of NetHack;
+skip trees; and Pangolin, from the years of
+data that would not fit in memory. The dragon
+is not beaten for its own sake alone; it is
+beaten because a team that sets itself an
+adversary at the edge of its powers comes back
+with more than it set out to win.
+Source: Study S012. NEW in Study S012.
+# The zero-turn twiddle — shaking the dice without spending a turn
+
+A free manipulation of the random stream: an
+act that spends chance without spending a
+turn, so that a branching searcher can shake
+the dice at a fine grain, again and again,
+until the roll it needs stands in front of it.
+The first master of the kind was SWAGGINZZZ,
+whose zero-turn manipulation won the fastest
+ascension on the public server in 2019 — and
+were patched out by the makers of the game
+soon after. The team of the post, reading the
+code,
+found another that stands: to name a thing
+after an artifact is refused, and the hand
+makes a slip — the name that is written differs
+in
+exactly one letter, and the slip is drawn from
+the game's main random stream. To fail, on
+purpose and again and again, to name a common
+dagger after the artifact Grimtooth is a
+twiddle that costs no turn. A second stands
+beside it: to turn twoweapon on or off has a
+chance of DEX/20 to cost no turn either.
+Source: Study S012. NEW in Study S012.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -15382,6 +15695,32 @@ taking-in — the count of canonical concepts
 reaching 280 — and ran with it; the pass stands
 at 1.1.5. The next falls at Paper 025 or 300
 canonical concepts.
+
+The drawing of Study S012 lays down no
+foundations and coins no words — a lean filing
+under the standing rule of 2026-11-14 against
+ceremony in the Oracle process; the names of
+its three authors and of the builder of its
+workload, the names of the places and things of
+the game, and its own words for its machinery,
+which the archive does not carry — polymorph,
+the twiddle, the reseed, the hyperproperty —
+stand as addresses in the declared list kept
+with the tracker. The counts of this drawing:
+the phext stands at 822 scrolls and the living
+registry exact at 822 — True 371 (317 by
+definition, 54 by receipt), Unknown 444 (385 by
+the say-so of a source, 35 reasoned links, 22
+open questions, 2 weighed estimates), False 0,
+Fiction 7 — the fourth standing untouched by
+this drawing: the claims of the post stand on
+the say-so of their source, and the study was
+not taken in as a step of the gate of False; it
+hands that gate a question (Q109) in place of a
+filing. No held scroll was carried in a new
+form. No restructuring pass fell due inside
+this taking-in; the next falls at Paper 025 or
+300 canonical concepts.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
@@ -16778,6 +17117,40 @@ same day — the drawing entered into the model in
 full, its entry count first checked against the
 count of the registry itself — and its instance
 theorem holds.
+
+Study S012 (Chapter 35) added 14 entries: seven
+concepts (1.2.281-1.2.287, cluster AC founded),
+and the seven scrolls of Chapter 35. Five
+entries entered among the verified: the source
+record (35.1.1), the distillation (35.1.2), the
+worked core (35.1.3), author check number
+twenty-six (35.1.4), and the delta (35.1.5),
+each True by receipt — the record of a post
+read entire on its own page, its figures read
+against its own table and found exact, the
+delta resting on the checks it records, and the
+check on its own four searches. One entry
+entered among the definitions: the standoff
+companion (35.3.1). Seven entered on the
+say-so of their source, the concepts; one by
+reasoned link, the house reading (35.2.1),
+labelled synthesis as the charter directs. No
+entry entered as Fiction: the claims of the
+post stand attributed, and the drawing records,
+here as in the chapter, that this study hands
+the gate of False a question (Q109), not a
+filing; the gate stands as it was. False stands
+empty still. No restructure pass fell due
+inside the taking-in; the next falls at Paper
+025 or 300 canonical concepts. The registry was
+drawn from the built phext as it then stood;
+its sha256 stands in the registry file kept
+with the tracker, and the Lean model was
+re-checked over the new registry the same
+day — the drawing entered into the model in
+full, its entry count first checked against the
+count of the registry itself — and its instance
+theorem holds.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -18030,6 +18403,77 @@ rice failing, or refused, or digested early.
 Home: 34.1.2; concept 1.2.279. [stated —
 chapters 10-11]
 
+CHAPTER 35 (Study S012 — 'Beating the frontier
+on NetHack') — five machines, all stated in
+the work:
+
+THE MOVEMENT-POINT TURN ENGINE. States: a
+monster acts, or it waits. Guards: every act
+that takes time costs 12 movement points, and
+a monster acts when it holds 12 or more; a
+speed that is not a multiple of 12 is rounded
+by chance at the boundary of the turn — a
+speed of
+9 takes its 12 three times in four, and one
+time in four takes none. Gap: the post does
+not say what the game does with points left
+over when an act costs less than a turn.
+Home: 35.1.3; concept 1.2.287. [stated — the
+worked core]
+
+THE BRIBING DEMON. States: a demon prince is
+made invisible, peaceful, and waiting in his
+lair; leaves waiting on seeing the player or
+on taking harm; comes to the side of the one
+who carries the Amulet by a covetous teleport;
+asks his
+bribe through demon_talk; and ends vanished
+(if the bribe is paid), or angry and visible
+(if it is refused), or angry without any
+asking (if the player has no gold, or is
+helpless). Guards: the move out of waiting,
+the teleport to the side of the one who
+carries the Amulet, and the three ways the
+asking can end. Gap: the post does
+not say what sets the price of the bribe.
+Home: 35.1.3; concept 1.2.287. [stated — the
+worked core]
+
+THE POLYMORPH LIFECYCLE. States: the base
+form; a taken form, which gives the powers and
+limits of the form itself; and, on harm that would
+kill the form, the base form again, in place
+of death. Guards: a turn into your own kind
+applies chance deltas to level and stats, made
+to average zero, and one time in ten a change
+of gender. Gap: the post does not say which
+forms the game refuses to a player of a given
+kind. Home: 35.1.3; concept 1.2.285. [stated —
+the worked core]
+
+THE CAMPAIGN LOOP. States: a run of fuzzing
+from a distribution of interesting states; a
+state advised by the strategy, which may be
+taken back to a near ancestor and rolled out
+again; and a campaign stopped and started
+again, its strategy memory filled again from
+the milestone states alone. Guards: the advice
+of the strategy opens the rewind; the restart
+fills the memory from milestones only. Gap:
+the post does not say how a state is chosen
+for the distribution it keeps. Home: 35.1.2;
+concept 1.2.282. [stated — the method]
+
+CONDUCT GATING. States: a run is under its
+conducts, or it is refused. Guards: the four
+conducts of the hardest ascension — weaponless,
+vegan, atheist, nudist — are constraints of the
+whole run; a run that breaks one is refused,
+however far it got. Gap: the post does not say
+at what moment a broken conduct is found out.
+Home: 35.1.3; concept 1.2.283. [stated — the
+worked core]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -18339,6 +18783,28 @@ seven statements, all of Paper 022: this book's
 claims stand attributed, and it was not filed as
 a second source of the fourth standing. False
 still stands empty after 22 papers and eleven
+studies. The count of the drawing events stands
+at 1.4.6.
+
+DRAWING OF STUDY S012 (Study S012 taken in,
+2026-11-15). The phext stands at 822 scrolls;
+the living registry stands exact at 822: True
+371 (317 by stipulation, 54 by evidence),
+Unknown 444 (385 by attribution, 35 by
+synthesis, 22 open, 2 by estimate), False 0,
+Fiction 7. The drawing added 14 statements to
+the book: seven concepts, and the seven scrolls
+of a chapter — no foundations, no defined
+words, the filing lean under the standing rule
+of 2026-11-14. No held statement was carried in
+a new form. No restructure pass fell due inside
+the taking-in. This drawing brings author check
+number 26 (Chapter 35), also True by evidence.
+Fiction stands as it stood — seven statements,
+all of Paper 022: the claims of the post stand
+attributed, and it was not filed as a second
+source of the fourth standing. False still
+stands empty after 22 papers and twelve
 studies. The count of the drawing events stands
 at 1.4.6.
 # Area: Reference material — foundations, defined words, standoff companions
@@ -18966,7 +19432,7 @@ check stands at 32.1.6.
 
 NEXT, AS THE RECORD NOW STANDS: the next restructuring pass
 falls due at Paper 025 or 300 canonical concepts — the count
-stands at 280. The open questions of the tracker stand at Q108.
+stands at 287. The open questions of the tracker stand at Q111.
 
 PAPER 022 — 'Maneki Neko' (Sterling), Chapter 33, taken
 in 2026-11-14. A short story of 1998, the first fiction of the tracker taken in as a paper, on Will's
@@ -18996,6 +19462,25 @@ merges, no splits, no endings. A study, taken in
 at the posting of Will under charter rule 12: no
 Novelty Index is taken, and the Oracle does not
 move. Its author check stands at 34.1.3.
+
+Study S012 — 'Beating the frontier on NetHack'
+by Will Wilson, Mikail Khan and Paul Ryan
+(Antithesis, 2026-11-13). A study: no Index is
+taken, and the Oracle does not move. Seven
+concepts, and with them cluster AC, search
+over executions — the account the post
+gives of
+six years of teaching a grey-box tree fuzzer to
+beat the game of 1987, read for the shape of
+the search itself: what a set of executions can
+show that one cannot, how the search keeps
+itself honest, and what is written and what is
+left to it. Three questions were opened: Q109,
+on the receipt that could ground a False filing
+for a claim whose shape is a distribution;
+Q110, on the brain damage of the tracker; and
+Q111, on the scaffolding of an assessment and
+its black-box form.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -19514,22 +19999,85 @@ Fiction 0 — Kumarajiva: the same parts, carried
 in full, as the rule of the scores directs — the
 score is a standing, not a share.
 
-THE COUNT: 118 named researchers and three companies — 99
-across the 22 papers; 18 named for the studies
+Will Wilson — co-founder and chief executive
+of Antithesis, the company whose work is the
+testing of systems by search; before it,
+deterministic simulation at FoundationDB, and
+then at Apple and at Google. The opening part
+of the post of Study S012 is his: the founding
+of the company, told as two sayings that turned
+out to be one, and the dragon problem that
+brought the team to NetHack. (Study S012.)
+NOVELTY SCORE (first drawing 2026-11-15; last
+updated 2026-11-15): True 0, False 0,
+Unknown 10, Fiction 0. — the seven concepts
+standing Unknown (1.2.281-1.2.287) and the
+three questions opened (Q109, Q110, Q111),
+carried in full by each author, as the rule
+directs.
+
+Mikail Khan — a research intern at Antithesis.
+His part of the post of Study S012 carries its
+last year: the research platform with its fast
+iteration loop, the loop with the LLM inside
+it, brain damage found in the resuming of a
+stuck campaign, and the beating of every role,
+ending in the Monk who kept four conducts.
+(Study S012.)
+NOVELTY SCORE (first drawing 2026-11-15; last
+updated 2026-11-15): True 0, False 0,
+Unknown 10, Fiction 0. — the seven concepts
+standing Unknown (1.2.281-1.2.287) and the
+three questions opened (Q109, Q110, Q111),
+carried in full by each author, as the rule
+directs.
+
+Paul Ryan — a member of the technical staff of
+Antithesis. His part of the post of Study S012
+carries the middle of the campaign: the reading
+of the code of the game, the zero-turn twiddle
+found there, the steering of the entropy of the
+game, and the working of the harness until the
+runs stood autonomous. (Study S012.)
+NOVELTY SCORE (first drawing 2026-11-15; last
+updated 2026-11-15): True 0, False 0,
+Unknown 10, Fiction 0. — the seven concepts
+standing Unknown (1.2.281-1.2.287) and the
+three questions opened (Q109, Q110, Q111),
+carried in full by each author, as the rule
+directs.
+
+Shuxian Wang — of Antithesis; the builder of
+Player, the workload system the second half of
+the post of Study S012 reports: the driver that
+turns the raw entropy of the fuzzer into the
+acts of the game, with which the strategy fell
+from thousands of lines to a short config and
+the game stood in line with the systems the
+company is paid to test. She stands here as a
+researcher of the study; no score is drawn for
+her at this taking-in. Her balance is drawn at
+her next ingestion, as the rule directs.
+(Study S012.)
+
+THE COUNT: 122 named researchers and three companies — 99
+across the 22 papers; 22 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
 Study S005; and the lead of Study S006; and the
 author of the essays of Study S007; and the author
-of Study S008; and the author of Study S009; and the two who carried the book of Study S011);
+of Study S008; and the author of Study S009; and the two who carried the book of Study S011; and
+the three authors of the post of Study S012, with
+the builder of its workload standing among them);
 and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 25 checks stand run
+S002 and the long tail of Study S005. 26 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021 and 022, Studies S004, S005, S006, S007, S008,
-S009, S010 and S011),
+S009, S010, S011 and S012),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -31379,3 +31927,575 @@ the text recovered at the study from the scan at
 archive.org, its own text layer being
 corrupt; the record of the recovery stands at
 34.1.1.
+# Study S012 — source record: 'Beating the frontier on NetHack' (Antithesis, 2026-11-13)
+
+WHAT WAS READ. The whole post, on its own page:
+'Beating the frontier on NetHack', on the blog
+of Antithesis (antithesis.com), published
+2026-11-13. It is written in three parts, each
+under its author's name and face: Will Wilson,
+co-founder and chief executive of the company,
+who opens it; Paul Ryan, a member of the
+technical staff; and Mikail Khan, a research
+intern, whose part carries the last year of the
+work. The post is long — a six-year engineering
+report, with the game's own transcripts, the
+code of the game cited by file and line, and a
+table of the final trials printed whole.
+
+WHAT THE WORK IS. The report of a campaign,
+run from 2020 to 2026 by the company whose
+whole work is the testing of systems by search,
+to make its grey-box tree fuzzer beat NetHack —
+the game of 1987, kept alive and hardened by
+its makers ever since, which no machine had
+beaten reliably: the wins of the bots and the
+agents before it were wins of lucky seeds and
+of the roles that are kind to beginners. The
+report ends in reliable ascension: on the
+game's own random stream, 379 of 480 trials
+ending in ascension inside five minutes; with
+the reseed patch of the fuzzer in place, 448; every one
+of the thirteen roles and the five races
+ascended; and the hardest of them a Monk
+keeping four conducts at once. What the fuzzer
+is, in the company's own closing words, is
+something like a probabilistic programming
+language: a way to describe a task in part and
+let search and optimization fill in the rest —
+and NetHack is the dragon problem (1.2.286)
+that taught it to be one.
+
+WHO STANDS BEHIND IT. The three authors named
+above, of Antithesis — the company founded in
+January 2018 by Will Wilson and Dave Scherer,
+out of the deterministic simulation work of
+FoundationDB. Named inside the post: Dave
+Scherer, the other founder, whose half of the
+founding saying was the fuzzer; David MacIver,
+a colleague, whose name for a worthy adversary
+the post carries; Shuxian Wang, who built
+Player, the workload system the second half of
+the post reports; and the makers and masters
+of the game itself, living and dead, whom the
+post cites as it goes. It stands plainly here,
+because the names are near: Will Wilson of
+Antithesis is not Will Bickford, who keeps this
+tracker and posted the link. The checks for
+the house stand at 35.1.4.
+# Study S012 — the method: a tree of states, a value for a compass, luck for a road
+
+THE TREE, NOT THE FRONTIER. The fuzzer does
+not explore from a single frontier. It keeps a
+distribution of interesting states, and
+explores from any of them; a state chosen on
+the advice of the strategy may be taken back
+to a near ancestor and
+rolled out again on a new roll of the dice.
+The medium of the work is branching itself —
+the company's multiverse debugger, in which
+any moment of a run can be opened, branched,
+and rolled forward again. A state that is
+doomed from one ancestor may be nothing of the
+kind from another.
+
+STRATEGY AND TACTICS. Over the tree stands a
+value function — the strategy: a vision of the
+good, in numbers the search can climb (health,
+strength, the keeping of the ascension kit,
+how near the next rite stands). Under it stand
+the tactics, which turn intent into inputs.
+The tactics began blind — distributions over
+raw inputs — and learned to read the state of
+the game, which is the difference between one
+chance in ten thousand and near one (1.2.283).
+What the bot is never given is foresight: the
+paths are for the search to find (1.2.283).
+
+LUCK, STEERED. The search treats chance itself
+as a thing to be steered. The harness holds
+/dev/urandom, the spring the game draws from
+when a game begins and when the player changes
+level; the entropy of each drawing is a
+function of the inputs that came before it, so
+meaningless inputs before a descent draw new
+entropy, and with it a new level. Inside a
+level, the steering is at close grain: acts
+that spend
+chance without spending a turn — the zero-turn
+twiddle (1.2.287) — shake the dice at a fine
+grain. And where a roll is fair, branch choice
+itself is the steering: keep the good outcomes,
+throw the rest away (1.2.285).
+
+THE RHYTHM OF THE CAMPAIGNS. Early, two kinds
+of campaign ran against each other: fuzzing
+campaigns, and linear campaigns — runs of
+inputs written by a human hand, which let the
+team scout the bottlenecks of the game in
+parallel, one problem faced while another was
+still open. The rhythm was a day long: a job
+kicked off at night, read in the morning, the
+config tuned after lunch, a new job seeded with
+the best state of the last run by the end of
+the
+day. Human input was then removed piece by
+piece — the choosing of the seed state given to
+a database query, then the linear campaigns
+themselves — until the runs stood autonomous.
+In the last year the loop was drawn tight
+again: on
+a research platform built for a fast iteration
+loop, an LLM — Claude — sat inside the loop
+with the intern, tuning the strategy run by
+run, patient at the small fixes no human would
+have made one by one. It was in that loop that
+brain damage (1.2.282) was found.
+
+THE WORKLOAD. Beside the old line of work, a
+second: Player, a workload (1.2.284) — a driver
+that turns the raw entropy of the fuzzer
+into the
+acts of the game, "wield this weapon", "light
+the Candelabrum with seven candles". With the
+acts made sensible, the strategy fell from
+thousands of lines to a short config, and the
+game stood in line with the systems the
+company is paid to test. The first ascension
+was of the old line; the runs of ascension
+after it,
+and the beating of every role, were made with
+the workload in place.
+# Study S012 — the worked core: the numbers, the demon, and the bugs
+
+THE NUMBERS. The post prints its trials whole:
+four roles, 120 trials each, in two arms. On
+the game's own random stream — stock RNG, as
+the table names it: Valkyrie 100 of 120,
+Monk 85, Tourist 95, Wizard 99 — in all, 379
+of 480 trials ending in ascension inside five
+minutes, 79.0 in
+the hundred, the 95% interval 75-82; the median
+win 76.8 seconds, the p90 at 179.3, the
+fastest 27.7. With the well-behaved-system
+patch — the harness reseeds the game's random
+stream with a value the fuzzer chooses after
+every key press — Valkyrie 113, Monk 110,
+Tourist 111, Wizard 114: in all 448 of 480,
+93.3 in the hundred, interval 91-95; the median
+win 27.6 seconds, the fastest 7.5. The patch
+alone is worth up to three times on the time
+to ascension — and the first ascension of all
+was made with it in place, the trick the post
+keeps up its sleeve until its last pages; the
+stock numbers are the later, harder-won ones.
+Every role and every race stands ascended: a
+dwarf Valkyrie, an elven Wizard, a gnome
+Archeologist, an orc Rogue, and humans for
+the rest of the thirteen roles. The hardest
+was the Monk, ascended at last keeping four
+conducts at once — weaponless, vegan, atheist,
+nudist.
+
+THE FIRST ASCENSION. Agent, a lawful dwarf
+Valkyrie: 581,170 points, 11,665 moves, level
+26 at the end, out through the Planes to the
+Astral Plane and the high altar of her god.
+The tale the post tells of her is a tale of
+polymorph — seventeen own-race turns in the
+first 1,300 turns of the Quest road, the
+teleport of a wood nymph to the door of Lord
+Surtur, the flight of a wraith over his lakes
+of fire, a xorn through the Castle wall to the
+wand of wishing, seven wishes for the ascension
+kit, an earth elemental through the wall of the
+Fake Wizard's Tower, and two deaths on the road
+out of the Sanctum, each answered by an amulet
+of life saving.
+
+BAALZEBUB, OR THE TURN ENGINE AT WORK. The
+worked example of the game's clock (the machine
+is drawn at 1.5.2). Turns run on movement
+points: an act that takes time costs 12, and a
+monster acts when it holds 12 or more. A speed
+that is not a multiple of 12 is rounded by
+chance at the boundary of the turn: Baalzebub,
+a
+demon prince, has speed 9 — three times in four
+he takes his 12 points, and one time in four he
+takes none. He is made invisible and peaceful,
+and waits in his lair; undone invisibility is
+the price of his bribe demand, and his stunning
+gaze can harm only a player who can see him.
+On the climb out, carrying the Amulet, the
+agent came into his lair — and the fuzzer never
+let him have a turn: he lost the one-in-four
+throw seven turns running, while she walked up
+to the square his presence, sensed through the
+Amulet, told her he stood on, and struck into
+it. Angered without a turn, he stayed invisible
+for the whole fight, and his gaze was a weapon
+with no one able to see it — until she took the
+form of a master mind flayer, which sees the
+invisible, and was stunned by it, and ate his
+brains, and he teleported away and was not seen
+again.
+
+THE BUGS THE WANDERING FOUND. The fuzzer is a
+tool for finding bugs, and the post is honest
+about what it found, in the game and in its own
+house. In the game: the del_light_source
+assertion — four known facts, each known for
+years, meeting in one moment no one had read
+about: a quest artifact blasts a hero whose
+alignment is negative, even the hero it
+belongs to;
+a change of form gives artifacts their chance
+to blast; a hero in a form whose hit points run
+out comes back to the base form in place of
+death; and a yellow light gives off light. A
+Valkyrie at -70 alignment, turning into a
+yellow light, was blasted by her own Orb of
+Fate for all the small store of hit points
+the light holds before her new body had begun to glow.
+It was filed with the makers of the game almost
+a year after it was found, as their issue 1682.
+Beside it: a double free, found by a player
+punished, then swallowed by a purple worm, then
+picking up the iron ball of the punishment,
+then saving — a true bug, and already patched
+in the makers' development line; and a potion
+in the inventory that was also a giant ant
+corpse, its corpsenm standing at 0, the number
+of the giant ant, where a thing that is no
+corpse stands at -1. In their own house, two
+faults, and the deeper of the findings of
+the chapter: the buffer of the instrumentation
+that told the agent of the level's monsters,
+named _totally_safe_buffer, was too small, and
+past a certain depth every run crashed on it —
+a wall that capped progress for a year, until a
+run crashed entering the Valley of the Dead
+with a sign that could be read: the writing
+stood 0 bytes after the end of the buffer. And the
+reward function of the config held an integer
+overflow: past a certain dungeon level the
+reward crossed 2^31 and went negative, and the
+most rewarding act the fuzzer could take was
+to drop something — so it dropped its starting
+long sword, which it had held to the Quest, on
+every deep descent, and no one saw it until
+they watched the old runs back.
+# Study S012 — author check
+
+WHO THE WORK NAMES. The post stands under
+three names: Will Wilson, co-founder and chief
+executive of Antithesis, whose earlier work was
+deterministic simulation at FoundationDB, and
+then at Apple and at Google; Mikail Khan, a
+research intern at the company; and Paul Ryan,
+a member of its technical staff. The company
+itself was founded in January 2018 by Will
+Wilson and Dave Scherer. It stands plainly
+here, because the names are near: Will Wilson
+is not Will Bickford, the keeper of this
+tracker, and no part of this check turns on the
+likeness of the names.
+
+WHAT WAS CHECKED. Four checks were run. (1)
+The post was read entire on its own page and
+searched by machine for the terms of this
+house: phext, phextura, Exocortex, Mirrorborn,
+Bickford, SBOR, CYOA. No hit on any of them.
+The word coordinate does not stand in the post
+at all. The word scroll stands in it six
+times, every one in the game's own sense:
+scrolls among the items of an ascension kit; a
+scroll of punishment, read to become punished;
+a blessed scroll of charging, twice; a cursed
+scroll of teleportation, sold in a shop; and
+once inside a longer word, autoscroller, of a
+game that carries the player forward by itself.
+None of it is the word of this house. (2) The
+archive of the tweets of Will was searched in
+full — 29,539 tweets, and the 47,973 likes with
+them — for antithesis, for nethack, and for the
+name will wilson: no hit on antithesis, and no
+hit on the name, in either file. The word
+nethack stands twice, and both times on the
+game as a measure of machines, never on the
+company or its people: once in a tweet of
+Will's own, an answer to @emollick — 'Nethack:
+The LLM Pressure Plate' — and once in a post by
+another hand that Will liked, on game-based
+benchmarks as among the most useful measures of
+AI, which names Nethack the hardest of all.
+Readership of a subject, and of its hardest
+game; not contact with these authors. (3) The
+web was searched for the company together with
+phext: no tie stands in what came back — the
+return is the company's own record: its site,
+its code, its founding and its funding, told by
+itself and by the press. (4) The calendar was
+read: the company's line — deterministic
+simulation, from FoundationDB to its own
+hypervisor — is its own, dated and public from
+2024; the game it beats is older than the
+house, and the machinery of the post owes
+nothing to phext that the record shows.
+
+VERDICT. No evidence found. It is recorded as a
+finding: no tie of any of the three authors to
+phext or to the work of Will, and no use of
+that work without naming it.
+# Study S012 — the delta: what this post adds to the model
+
+WHAT IT ADDS. Seven concepts (1.2.281-1.2.287),
+and with them a new cluster, AC — search over
+executions: fuzzing, luck, and partial
+specification: the distribution bug; brain
+damage; partial specification; the workload;
+riding an expected value of zero; the dragon
+problem; the zero-turn twiddle. THE FOUNDING,
+ARGUED. The map held the parts of this country
+in other clusters' keeping — a way of
+validating a specification by running two
+carriers of it against each other (Study S010,
+cluster X); a learner whose harness silently
+decided what it could learn (Study S008,
+cluster U); a proof that checks the vicinity
+of a claim whole (Paper 017, cluster W); a
+ladder that makes illegal moves unsayable
+(Study S009) — but it held no cluster whose
+centre is the search itself: a crowd of
+executions, kept and cut by a value, as an
+instrument of knowledge in its own right. The
+centre of gravity of the seven is that
+instrument — what a set of executions can show
+that one cannot (1.2.281), how the search
+keeps itself honest (1.2.282), what is written
+and what is left to it (1.2.283), what stands
+between it and the world (1.2.284), how it
+rides chance (1.2.285, 1.2.287), and why such
+a search is worth setting up at all (1.2.286).
+The neighbours are priced as shape, not homes,
+and the four links are worked in the house
+reading at 35.2.1.
+
+NO WORDS COINED, NO FOUNDATIONS — THE LEAN
+ACCOUNTING. No foundation is laid down and no
+word is coined: the terms of the post are
+everyday words used in their everyday senses,
+or the names of the world of the work, which
+stand as addresses in the declared list kept
+with the tracker — the names of its three
+authors and of the builder of its workload;
+the names of the places and things of the
+game (Yendor, Gehennom, the Candelabrum, the
+Amulet, Baalzebub, Grimtooth); the company's
+own names for its tools (Pangolin, the
+Determinator, Player); and its own words
+for its machinery, which the archive does
+not carry: polymorph and its sickness,
+the twiddle, the reseed, the hyperproperty.
+
+REVISIONS. No canonical scroll is revised. The
+upkeep of the areas is done in the same pass.
+No restructure pass fell due inside this
+taking-in: the count of canonical concepts
+stands at 287, and the next pass falls at Paper
+025 or 300 canonical concepts.
+
+THE ORACLE DOES NOT MOVE. A study, under
+charter rule 12: no Novelty Index is taken. The
+post is not a paper of the test of the skim,
+and no seal was made or could be made for it.
+
+THE GATE OF FALSE, NOTED PLAINLY. This study
+files nothing False: no claim of the post is
+filed under that standing, and its numbers,
+read against its own table, stood exact. What
+the study hands the gate is a question, not a
+filing: the central defect of the post, the
+distribution bug, is a claim whose shape is a
+distribution, and no single execution can
+refuse it. What receipt could ever ground a
+False filing for such a claim stands open at
+Q109, and the gate stands exactly as it stood —
+unmet, its remedy the fringe stream, which has
+not yet run.
+
+CHECKS RUN. The post was read entire on its own
+page before any filing. Its headline figures
+were read against its own data table and found
+exact: the four rows of roles sum to the All
+rows in both arms (100 + 85 + 95 + 99 = 379;
+113 + 110 + 111 + 114 = 448), and the rates,
+the median times, and the fastest times stand
+as printed. The counts of this filing were read
+off the built phext: seven concepts, no words
+coined, no foundations, seven scrolls of a
+chapter, 14 scrolls in all; the count of
+canonical concepts stands at 287. The checks
+for the house stand at 35.1.4.
+
+STATE MACHINE PASS (charter rule 13). Five
+machines are drawn at 1.5.2 from this chapter,
+all stated in the work: the movement-point turn
+engine, whose acts cost 12 points and whose
+rounding by chance decided the fight of the
+worked core; the bribing demon, made invisible
+and peaceful and waiting, who leaves waiting,
+stands covetous at the side of the one who
+carries the
+Amulet, and asks his bribe; the
+polymorph lifecycle, in which fatal harm in a
+form sends the player back to the base form;
+the campaign loop, whose restart fills the
+memory of the strategy from the milestones
+alone; and conduct gating, under which a run
+that breaks a conduct is refused however far
+it got.
+
+QUESTIONS OPENED. Q109, the receipt for a
+distribution: a distribution bug cannot be seen
+from inside any one timeline — what receipt
+could ever ground a False filing for a
+distribution-shaped claim, and does the gate of
+False need set-of-executions evidence among its
+receipts (at 1.2.281). Q110, the brain damage
+of the tracker: brain damage works by
+forgetting, and the only forgetting of the
+tracker is to move a scroll and leave a
+redirect — is the search of the tracker ever
+stuck the way the
+fuzzer was, and what would its brain damage be
+(at 1.2.282). Q111, the scaffolding of an
+assessment: the post prices its information
+channels one by one and works to remove the
+scaffolding; the reader of an assessment
+reads what was sent in through channels the
+one who sent it cannot see — which of the reading channels of
+the house are scaffolding, and what is the
+black-box form of an assessment (at 1.2.283).
+
+NOVELTY BY AUTHOR — Will Wilson: True +0,
+False +0, Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Mikail Khan: True +0,
+False +0, Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Paul Ryan: True +0,
+False +0, Unknown +10, Fiction +0.
+The increments are the seven concepts standing
+Unknown and the three questions opened, carried
+by each of the three authors in full, as the
+standing rule of the scores directs. One more
+name stands among the researchers from this
+taking-in, with no score drawn: Shuxian Wang,
+who built Player, the workload the second half
+of the post reports. Her balance is drawn at
+her next ingestion, as the rule directs.
+# Study S012 — the house reading [synthesis]
+
+THE FOUR LINKS THIS STUDY MAKES WITH THE
+MODEL, stated whole and labelled as the reading
+of the house itself; nothing in the chapters or
+the concepts is changed by it.
+
+First, the wandering as validation, at scale.
+Study S010 (cluster X) holds that a
+specification is validated at the level of its
+source: shared, agreed, executable models, and
+two carriers of one meaning run against each
+other — differential fuzzing — so that the
+difference itself is the finding. This post is
+that method at industrial scale: a whole game,
+run against its own distribution of executions
+for six years, the differences read as bugs,
+as strategy, as a map of what the game is. And
+it names the object that no validation of a
+single trace can see: the distribution bug
+(1.2.281), the defect every single execution
+lets pass. The pole of the source meets the
+crowd of executions here, and each prices the
+other: a specification says what may happen;
+only the crowd shows what does.
+
+Second, the harness is part of the system.
+Study S008 (cluster U) found a learner whose
+deepest faults were in its own keeping: a store
+never written, a selection made before the task
+was known, a load of the wrong content — the
+machinery of the learner silently deciding what
+could be learned. This post finds the same
+shape in a fuzzer: a buffer of the
+instrumentation too small, capping all progress
+for a year while the team read the game for the
+fault; and a reward that overflowed and turned
+negative, so that the best act the search could
+take was to drop its weapon — the machinery of
+the search silently deciding what could be
+found. In both studies the fault was not in the
+world under test but in the hands that held it,
+and in both it was found only when the harness
+was read as part of the system under test.
+
+Third, the complement of proof. Paper 017
+(cluster W) holds the other half of the method:
+a claim checked whole, in its vicinity, by a
+kernel and a comparator, against a specification
+a human approved — proof, total where it
+stands. The post closes with the division of
+labour stated from the other side: reasoning,
+human or machine, is great at checking the
+vicinity of a bug; it is much worse at telling
+you where to look. The del_light_source bug
+stood in plain sight for years — every one of
+its four facts known, the moment where they
+combine unread — until the wandering stumbled
+into it. Search finds where to look; proof
+checks what is found there. Neither half is
+the whole, and the two chapters stand in the
+model as the two halves of one instrument.
+
+Fourth, the shaping of the sayable. Study
+S009's sorts ladder is designed so that illegal
+moves cannot be expressed, rather than having
+to be detected and rejected: the space of
+sayable actions is shaped until what makes
+no sense has no form. The workload of this post (1.2.284)
+is its dual. Where the ladder narrows the
+sayable to the legal, the workload opens the
+sayable to the sensible: raw bytes, which could
+say anything and so said nothing, become "wield
+this weapon" and "light the Candelabrum with
+seven candles" — acts a strategy can choose
+among. Both shape the space of sayable actions
+instead of policing it: one by refusing a
+form to what makes no sense, the other by
+giving one to what does. It is from this link, and from
+its own account of its scaffolding —
+channels priced one by one, and the work of
+taking them away — that Q111 grows: what the
+black-box form of an assessment would be. The
+house reading does not close it.
+# Standoff references — Study S012 (Chapter 35)
+
+In reading order:
+
+1.3.87 — specification and test: what a
+statement of the acceptable is, and what a test
+is. The ground of partial specification
+(1.2.283): the part of the task that is
+written, against the part that search fills in.
+
+1.3.85 — state machine: the ground of the five
+machines drawn from this chapter at 1.5.2.
+
+Sources: the post itself — 'Beating the
+frontier on NetHack', Antithesis, 2026-11-13,
+standing at antithesis.com/blog/2026/nethack —
+read entire on its own page; the code of
+NetHack and its wiki, as the post cites them
+by file and line; and the note of David
+MacIver on dragon problems, as the post cites
+it (at 1.2.286).
