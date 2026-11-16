@@ -1,32 +1,32 @@
 [
  {
   "coordinate": "1.1.1/1.1.1/1.1.1",
-  "chars": 19175,
+  "chars": 20277,
   "title": "@charter"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 28782,
+  "chars": 46342,
   "title": "@narrative"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 14761,
+  "chars": 28170,
   "title": "@index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 19477,
+  "chars": 36073,
   "title": "@ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 38565,
+  "chars": 77518,
   "title": "@index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 15954,
+  "chars": 39092,
   "title": "@ledger"
  },
  {
@@ -266,7 +266,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.48",
-  "chars": 1289,
+  "chars": 2879,
   "title": "@definition"
  },
  {
@@ -820,8 +820,618 @@
   "title": "@definition"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.159",
+  "chars": 1200,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.160",
+  "chars": 1356,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.161",
+  "chars": 1394,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.162",
+  "chars": 1185,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.163",
+  "chars": 1153,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.164",
+  "chars": 1141,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.165",
+  "chars": 1420,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.166",
+  "chars": 1209,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.167",
+  "chars": 1243,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.168",
+  "chars": 1279,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.169",
+  "chars": 1168,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.170",
+  "chars": 1349,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.171",
+  "chars": 1967,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.172",
+  "chars": 1290,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.173",
+  "chars": 1902,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.174",
+  "chars": 1635,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.175",
+  "chars": 1974,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.176",
+  "chars": 2341,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.177",
+  "chars": 2422,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.178",
+  "chars": 2100,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.179",
+  "chars": 2107,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.180",
+  "chars": 2196,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.181",
+  "chars": 2372,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.182",
+  "chars": 2386,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.183",
+  "chars": 2358,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.184",
+  "chars": 2889,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.185",
+  "chars": 2654,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.186",
+  "chars": 1598,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.187",
+  "chars": 1291,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.188",
+  "chars": 1214,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.189",
+  "chars": 1305,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.190",
+  "chars": 1231,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.191",
+  "chars": 1405,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.192",
+  "chars": 1757,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.193",
+  "chars": 1364,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.194",
+  "chars": 1264,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.195",
+  "chars": 1396,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.196",
+  "chars": 1307,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.197",
+  "chars": 1315,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.198",
+  "chars": 1064,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.199",
+  "chars": 1081,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.200",
+  "chars": 1159,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.201",
+  "chars": 1097,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.202",
+  "chars": 1050,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.203",
+  "chars": 1078,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.204",
+  "chars": 1291,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.205",
+  "chars": 987,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.206",
+  "chars": 1319,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.207",
+  "chars": 1532,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.208",
+  "chars": 2230,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.209",
+  "chars": 1357,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.210",
+  "chars": 1450,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.211",
+  "chars": 1407,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.212",
+  "chars": 1501,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.213",
+  "chars": 1405,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.214",
+  "chars": 1577,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.215",
+  "chars": 1309,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.216",
+  "chars": 1237,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.217",
+  "chars": 1458,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.218",
+  "chars": 1428,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.219",
+  "chars": 1588,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.220",
+  "chars": 1615,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.221",
+  "chars": 1363,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.222",
+  "chars": 1574,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.223",
+  "chars": 1546,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.224",
+  "chars": 1618,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.225",
+  "chars": 1413,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.226",
+  "chars": 1619,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.227",
+  "chars": 1312,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.228",
+  "chars": 1498,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.229",
+  "chars": 1595,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.230",
+  "chars": 1638,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.231",
+  "chars": 1289,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.232",
+  "chars": 1892,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.233",
+  "chars": 1642,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.234",
+  "chars": 1593,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.235",
+  "chars": 2078,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.236",
+  "chars": 2251,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.237",
+  "chars": 1842,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.238",
+  "chars": 1666,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.239",
+  "chars": 2256,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.240",
+  "chars": 1629,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.241",
+  "chars": 1443,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.242",
+  "chars": 1738,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.243",
+  "chars": 1794,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.244",
+  "chars": 2003,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.245",
+  "chars": 2030,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.246",
+  "chars": 2153,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.247",
+  "chars": 2306,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.248",
+  "chars": 2764,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.249",
+  "chars": 2598,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.250",
+  "chars": 1688,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.251",
+  "chars": 2663,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.252",
+  "chars": 2332,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.253",
+  "chars": 1654,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.254",
+  "chars": 2461,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.255",
+  "chars": 2425,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.256",
+  "chars": 2424,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.257",
+  "chars": 1900,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.258",
+  "chars": 2217,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.259",
+  "chars": 2779,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.260",
+  "chars": 1989,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.261",
+  "chars": 1713,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.262",
+  "chars": 1986,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.263",
+  "chars": 1819,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.264",
+  "chars": 2045,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.265",
+  "chars": 1630,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.266",
+  "chars": 1784,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.267",
+  "chars": 1609,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.268",
+  "chars": 1714,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.269",
+  "chars": 1902,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.270",
+  "chars": 1145,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.271",
+  "chars": 1269,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.272",
+  "chars": 1471,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.273",
+  "chars": 1342,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.274",
+  "chars": 1409,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.275",
+  "chars": 1598,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.276",
+  "chars": 1553,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.277",
+  "chars": 1367,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.278",
+  "chars": 1687,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.279",
+  "chars": 1627,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.280",
+  "chars": 1536,
+  "title": "@definition"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 3156,
+  "chars": 4631,
   "title": "@index"
  },
  {
@@ -1046,7 +1656,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.3.46",
-  "chars": 594,
+  "chars": 985,
   "title": "@index"
  },
  {
@@ -1680,13 +2290,498 @@
   "title": "@definition"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.173",
+  "chars": 885,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.174",
+  "chars": 844,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.175",
+  "chars": 1062,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.176",
+  "chars": 1064,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.177",
+  "chars": 1098,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.178",
+  "chars": 1010,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.179",
+  "chars": 874,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.180",
+  "chars": 1038,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.181",
+  "chars": 901,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.182",
+  "chars": 961,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.183",
+  "chars": 545,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.184",
+  "chars": 556,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.185",
+  "chars": 1146,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.186",
+  "chars": 1048,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.187",
+  "chars": 1278,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.188",
+  "chars": 897,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.189",
+  "chars": 565,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.190",
+  "chars": 644,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.191",
+  "chars": 621,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.192",
+  "chars": 556,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.193",
+  "chars": 556,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.194",
+  "chars": 1359,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.195",
+  "chars": 1046,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.196",
+  "chars": 1130,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.197",
+  "chars": 1072,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.198",
+  "chars": 1173,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.199",
+  "chars": 1381,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.200",
+  "chars": 1354,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.201",
+  "chars": 1290,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.202",
+  "chars": 1137,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.203",
+  "chars": 857,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.204",
+  "chars": 677,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.205",
+  "chars": 832,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.206",
+  "chars": 854,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.207",
+  "chars": 820,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.208",
+  "chars": 833,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.209",
+  "chars": 651,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.210",
+  "chars": 676,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.211",
+  "chars": 874,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.212",
+  "chars": 788,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.213",
+  "chars": 926,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.214",
+  "chars": 570,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.215",
+  "chars": 502,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.216",
+  "chars": 556,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.217",
+  "chars": 539,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.218",
+  "chars": 556,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.219",
+  "chars": 811,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.220",
+  "chars": 585,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.221",
+  "chars": 602,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.222",
+  "chars": 1223,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.223",
+  "chars": 1069,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.224",
+  "chars": 773,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.225",
+  "chars": 1136,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.226",
+  "chars": 1205,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.227",
+  "chars": 467,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.228",
+  "chars": 424,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.229",
+  "chars": 482,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.230",
+  "chars": 818,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.231",
+  "chars": 1200,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.232",
+  "chars": 925,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.233",
+  "chars": 1091,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.234",
+  "chars": 1014,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.235",
+  "chars": 1226,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.236",
+  "chars": 1522,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.237",
+  "chars": 1089,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.238",
+  "chars": 1254,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.239",
+  "chars": 1274,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.240",
+  "chars": 1340,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.241",
+  "chars": 480,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.242",
+  "chars": 484,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.243",
+  "chars": 568,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.244",
+  "chars": 1224,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.245",
+  "chars": 1260,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.246",
+  "chars": 1109,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.247",
+  "chars": 1340,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.248",
+  "chars": 447,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.249",
+  "chars": 441,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.250",
+  "chars": 580,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.251",
+  "chars": 513,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.252",
+  "chars": 643,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.253",
+  "chars": 729,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.254",
+  "chars": 513,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.255",
+  "chars": 446,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.256",
+  "chars": 464,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.257",
+  "chars": 1120,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.258",
+  "chars": 1065,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.259",
+  "chars": 987,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.260",
+  "chars": 411,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.261",
+  "chars": 418,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.262",
+  "chars": 541,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.263",
+  "chars": 328,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.264",
+  "chars": 366,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.265",
+  "chars": 387,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.266",
+  "chars": 487,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.267",
+  "chars": 422,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.268",
+  "chars": 352,
+  "title": "@definition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.269",
+  "chars": 441,
+  "title": "@definition"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 18146,
+  "chars": 29747,
   "title": "@registry"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 32422,
+  "chars": 57069,
   "title": "@registry"
  },
  {
@@ -1696,17 +2791,17 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 37495,
+  "chars": 64346,
   "title": "@registry"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.5",
-  "chars": 474,
+  "chars": 1465,
   "title": "@registry"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 17802,
+  "chars": 31622,
   "title": "@registry"
  },
  {
@@ -1716,27 +2811,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 34099,
+  "chars": 63007,
   "title": "@area"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 7284,
+  "chars": 17280,
   "title": "@area"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 5114,
+  "chars": 10350,
   "title": "@area"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 12027,
+  "chars": 23593,
   "title": "@area"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 12711,
+  "chars": 25903,
   "title": "@area"
  },
  {
@@ -2460,6 +3555,491 @@
   "title": "@standoff"
  },
  {
+  "coordinate": "1.1.1/1.1.1/22.1.1",
+  "chars": 2993,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.2",
+  "chars": 5214,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.3",
+  "chars": 2273,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.4",
+  "chars": 2479,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.5",
+  "chars": 3673,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.1.6",
+  "chars": 2874,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.2.1",
+  "chars": 2178,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.2.2",
+  "chars": 1767,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/22.3.1",
+  "chars": 1916,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.1",
+  "chars": 1400,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.2",
+  "chars": 2167,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.1.3",
+  "chars": 1662,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.2.1",
+  "chars": 7602,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/23.3.1",
+  "chars": 2307,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.1",
+  "chars": 3351,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.2",
+  "chars": 6593,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.3",
+  "chars": 3472,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.4",
+  "chars": 3803,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.5",
+  "chars": 4201,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.1.6",
+  "chars": 2528,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.2.1",
+  "chars": 3630,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.2.2",
+  "chars": 2559,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/24.3.1",
+  "chars": 2515,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.1",
+  "chars": 2475,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.2",
+  "chars": 4311,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.1.3",
+  "chars": 2416,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.2.1",
+  "chars": 5047,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/25.3.1",
+  "chars": 2160,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.1",
+  "chars": 2516,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.2",
+  "chars": 2700,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.1.3",
+  "chars": 2298,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.2.1",
+  "chars": 4975,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/26.3.1",
+  "chars": 2054,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.1",
+  "chars": 3389,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.2",
+  "chars": 5490,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.3",
+  "chars": 2425,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.4",
+  "chars": 1990,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.5",
+  "chars": 3617,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.1.6",
+  "chars": 1599,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.2.1",
+  "chars": 3753,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.2.2",
+  "chars": 1956,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/27.3.1",
+  "chars": 1607,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.1",
+  "chars": 2602,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.2",
+  "chars": 3516,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.1.3",
+  "chars": 2017,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.2.1",
+  "chars": 5733,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/28.3.1",
+  "chars": 1738,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.1",
+  "chars": 2733,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.2",
+  "chars": 5089,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.3",
+  "chars": 2730,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.4",
+  "chars": 2588,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.5",
+  "chars": 4229,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.1.6",
+  "chars": 1355,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.2.1",
+  "chars": 2141,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.2.2",
+  "chars": 2620,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/29.3.1",
+  "chars": 995,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.1",
+  "chars": 2764,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.2",
+  "chars": 6061,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.3",
+  "chars": 2914,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.4",
+  "chars": 2852,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.5",
+  "chars": 5593,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.1.6",
+  "chars": 1992,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.2.1",
+  "chars": 2584,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.2.2",
+  "chars": 2571,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/30.3.1",
+  "chars": 1369,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.1",
+  "chars": 2731,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.2",
+  "chars": 4726,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.3",
+  "chars": 4241,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.4",
+  "chars": 3742,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.5",
+  "chars": 9816,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.1.6",
+  "chars": 2174,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.2.1",
+  "chars": 2696,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.2.2",
+  "chars": 1738,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/31.3.1",
+  "chars": 1212,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.1",
+  "chars": 2814,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.2",
+  "chars": 3262,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.3",
+  "chars": 3425,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.4",
+  "chars": 3562,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.5",
+  "chars": 8448,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.1.6",
+  "chars": 2008,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.2.1",
+  "chars": 1877,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.2.2",
+  "chars": 1463,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/32.3.1",
+  "chars": 934,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.1",
+  "chars": 2254,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.2",
+  "chars": 2450,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.3",
+  "chars": 3601,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.4",
+  "chars": 1678,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.5",
+  "chars": 5036,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.1.6",
+  "chars": 1882,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.2.1",
+  "chars": 989,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.2.2",
+  "chars": 893,
+  "title": "@question"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/33.3.1",
+  "chars": 762,
+  "title": "@standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/34.1.1",
+  "chars": 5351,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/34.1.2",
+  "chars": 6599,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/34.1.3",
+  "chars": 2577,
+  "title": "@delta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/34.2.1",
+  "chars": 2271,
+  "title": "@prose +synthesis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/34.3.1",
+  "chars": 1376,
+  "title": "@standoff"
+ },
+ {
   "coordinate": "1.1.1/2.1.1/1.1.1",
   "chars": 287,
   "title": "key: bibentry:arxiv-2611-05417"
@@ -2560,6 +4140,71 @@
   "title": "key: bibentry:arxiv-2510-01346"
  },
  {
+  "coordinate": "1.1.1/2.1.1/1.1.21",
+  "chars": 290,
+  "title": "key: bibentry:arxiv-2611-14039"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.22",
+  "chars": 354,
+  "title": "key: bibentry:study-s007"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.23",
+  "chars": 312,
+  "title": "key: bibentry:arxiv-1903-06830"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.24",
+  "chars": 426,
+  "title": "key: bibentry:arxiv-2611-14505"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.25",
+  "chars": 422,
+  "title": "key: bibentry:study-s009"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.26",
+  "chars": 359,
+  "title": "key: bibentry:paper-017"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.27",
+  "chars": 382,
+  "title": "key: bibentry:study-s010"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.28",
+  "chars": 432,
+  "title": "key: bibentry:arxiv-2611-17082"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.29",
+  "chars": 406,
+  "title": "key: bibentry:arxiv-2611-14543"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.30",
+  "chars": 354,
+  "title": "key: bibentry:arxiv-2611-14552"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.31",
+  "chars": 418,
+  "title": "key: bibentry:arxiv-2611-16759"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.32",
+  "chars": 263,
+  "title": "key: bibentry:paper-022"
+ },
+ {
+  "coordinate": "1.1.1/2.1.1/1.1.33",
+  "chars": 412,
+  "title": "key: bibentry:study-s011"
+ },
+ {
   "coordinate": "1.1.1/3.1.1/1.1.1",
   "chars": 312,
   "title": "media: none declared"
@@ -2571,12 +4216,12 @@
  },
  {
   "coordinate": "1.1.1/5.1.1/1.1.1",
-  "chars": 121473,
+  "chars": 217649,
   "title": "tracker-class: supplement-registry"
  },
  {
   "coordinate": "1.1.1/5.1.1/1.1.2",
-  "chars": 246,
+  "chars": 343,
   "title": "tracker-class: supplement-conversion"
  },
  {
@@ -2596,12 +4241,12 @@
  },
  {
   "coordinate": "1.1.1/6.1.1/1.1.4",
-  "chars": 28736,
+  "chars": 48051,
   "title": "Object table \u2014 index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1."
  },
  {
   "coordinate": "1.1.1/6.1.1/1.1.5",
-  "chars": 734,
+  "chars": 6911,
   "title": "Object table \u2014 ledger (append-only)."
  }
 ]
