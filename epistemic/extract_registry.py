@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "4633c4dde04928ed28de30626ca52fcfd35ae0833d81b5cb05ef05fce8a92a08"
+EXPECTED_SHA = "8eee443de9273c525ed903022d631cc976d36aee0f6bba8880bbbbd657b278a1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -869,6 +869,7 @@ CHAPTER_SOURCE = {
     36: "Study S013 (Hexagon, hexagonmath.org — the repository of the Hexagon Mathematics Foundation, announced 2026-10-05)",
     37: "Fringe F001 (Paul Crowley, 'Cardchoose: simple, fast sampling without replacement', ciphergoth.org, 14 November 2026)",
     38: "Study S014 (Alex Miller, 'Please Implement A Quorum Database', transactional.blog, talk at HPTS'26)",
+    39: "arXiv:2611.17884",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -947,6 +948,8 @@ def concept_source(scroll_no):
         return "Fringe F001 (Paul Crowley, 'Cardchoose', ciphergoth.org, 2026)"
     if scroll_no <= 302:
         return "Study S014 (Alex Miller, 'Please Implement A Quorum Database', transactional.blog, 2026)"
+    if scroll_no <= 316:
+        return "arXiv:2611.17884"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
