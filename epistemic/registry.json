@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "999c32bdb384631c9be142bba3c27b31bdcfb96e6ea515f2d98714b9baceabf7",
+ "phext_sha256": "efbace71bb83c14187e447591e8c5b736c58950e6f9a3f620a40b586d19c3582",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -7270,7 +7270,7 @@
   {
    "id": 909,
    "coordinate": "1.1.1/1.1.1/40.1.3",
-   "claim": "Study S015 worked core: the unseen suite (+19.67% mean held-out gain, no regressions) and its ablation prices, the GPU numbers and their stated boundaries, the estimator's checks, and Emise's spot-check of the published estimator against MiniBatchKMeans at a matched budget",
+   "claim": "Study S015 worked core: the unseen suite (+19.67% mean held-out gain, no regressions) and its ablation prices, the GPU numbers and their stated boundaries, the estimator checks, and Emise's spot-check of the published estimator against MiniBatchKMeans at a matched budget",
    "status": "True",
    "basis": "verified",
    "evidence": "the read recorded in the scroll itself against the staged text of the post (the unseen-suite table and the ablation read whole; the GPU table and the epoch pair read against the repository's README, which carries the same figures), and Emise's spot-check run on aletheia-core 2026-11-16 (~/workspace/s015-temp/run_spotcheck.sh; the run's log on the node at ~/s015-spot.log): the published estimator at its repository head, the digits configuration, three seeds, mean held-out gain +6.40% over MiniBatchKMeans"
