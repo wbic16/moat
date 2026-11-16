@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "4ce23d7aee5cc6ed35f1031d3cb268341efa56b03a2e7fd797a8e8a87b9e0453"
+EXPECTED_SHA = "999c32bdb384631c9be142bba3c27b31bdcfb96e6ea515f2d98714b9baceabf7"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1125,7 +1125,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/38.1.5": "Study S014 delta: eight concepts founding cluster AF, questions Q117-Q119, six state machines, Restructure Pass #15 at the 300-concept trigger, no NI and no Oracle movement (charter rule 12); novelty drawn for Alex Miller, Unknown +11",
     "1.1.1/1.1.1/40.1.1": "Study S015 source record: 's-means: outperforming e-means (which outperforms k-means)' by Şuayp Talha Kocabay (suayptalha.github.io), an evolved revision of Meta's e-means — what it is, who stands behind it, and the shape of its argument, read entire 2026-11-16",
     "1.1.1/1.1.1/40.1.2": "Study S015 distillation: the mechanism — e-means as built in its four parts; the seven-part graph and the guarded judge over eight training datasets; the trajectory of versions v0 to v8; the resulting algorithm stated whole",
-    "1.1.1/1.1.1/40.1.3": "Study S015 worked core: the unseen suite (+19.67% mean held-out gain, no regressions) and its ablation prices, the GPU numbers and their stated boundaries, the estimator's checks, and Emise's spot-check of the published estimator against MiniBatchKMeans at a matched budget",
+    "1.1.1/1.1.1/40.1.3": "Study S015 worked core: the unseen suite (+19.67% mean held-out gain, no regressions) and its ablation prices, the GPU numbers and their stated boundaries, the estimator checks, and Emise's spot-check of the published estimator against MiniBatchKMeans at a matched budget",
     "1.1.1/1.1.1/40.1.4": "Study S015 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/40.1.5": "Study S015 delta: eleven concepts founding cluster AH, four foundations, questions Q123-Q126, three state machines, Restructure Pass #16 at the 320-concept trigger, no NI, no Oracle movement and no novelty drawn (charter rule 12)",
 }
