@@ -16512,14 +16512,33 @@ the transfer, each verified in this filing
 by the proof read and the exact enumeration —
 and one stands Unknown by attribution: the
 problem, as its source states it.
+
+After Study S014 the registry stands exact
+at 860: True 392 (320 by stipulation, 72
+verified), False 0, Unknown 461 (398 by
+attribution, 38 by synthesis, 23 open, 2 by
+estimate), Fiction 7. The seven chapter
+scrolls stand as drawn: the source record,
+the mechanism, the worked core, the author
+check and the delta verified — the talk
+read entire, the census and the exhibits
+read against the talk's own slides, the
+checks as run, the counts of the filing
+read off the built phext; the house reading
+synthesis; the standoff references
+stipulation. Of the eight concepts, all
+stand Unknown by attribution: the family,
+its three criteria, its three exhibits and
+its closing property, as their source
+states them.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022, Fringe F001 and Studies S001-S013, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 294 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD and AE, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022, Fringe F001 and Studies S001-S014, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 302 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE and AF, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -16793,11 +16812,11 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.268 — Defined word: sutra — a book that carries a [stipulation]
 - 1.1.1/1.1.1/1.3.269 — Defined word: nondualism — the teaching that [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 117 drawn out under rule 13 (96 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Fringe F001 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 34 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 123 drawn out under rule 13 (102 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S014 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 37 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 124 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 125 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -16897,6 +16916,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/37.1.5 — Fringe F001 delta: four concepts founding cluster AE; novelty drawn for Paul Crowley (True +3, Unknown +3); the Index 4/294 = 0.0136 in the ledger as bookkeeping; the gate of False examined by a determination and its re-examination and not moved; the bar stands at about 62% [verified]
 - 1.1.1/1.1.1/37.1.6 — Fringe F001 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/37.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/38.1.1 — Study S014 source record: 'Please Implement A Quorum Database' by Alex Miller (transactional.blog), a talk given at HPTS'26 — what it is, who stands behind it, and the shape of its argument, read entire 2026-11-15 [verified]
+- 1.1.1/1.1.1/38.1.2 — Study S014 distillation: the mechanism — CashDB, the running example; the three established families at its test (ABD registers, Megastore-style multi-Paxos, E-Paxos) and the three-item wishlist their failures draw [verified]
+- 1.1.1/1.1.1/38.1.3 — Study S014 worked core: the production census (Raft as pacman; the quorum survivors, mostly dead; Cassandra standing) and the three exhibits judged — QuePaxa 'not yet', RIOT 'probably', Accord 'hell yeah' — with the unordered pool and escrow as the last bag of tricks [verified]
+- 1.1.1/1.1.1/38.1.4 — Study S014 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/38.1.5 — Study S014 delta: eight concepts founding cluster AF, questions Q117-Q119, six state machines, Restructure Pass #15 at the 300-concept trigger, no NI and no Oracle movement (charter rule 12); novelty drawn for Alex Miller, Unknown +11 [verified]
+- 1.1.1/1.1.1/38.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -16909,7 +16934,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v33: Emise's one-story synthesis of Papers 001-022, Fringe F001 and Studies S001-S013 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v34: Emise's one-story synthesis of Papers 001-022, Fringe F001 and Studies S001-S014 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -17199,6 +17224,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.289 — The understanding label — the axis of checking [attributed]
 - 1.1.1/1.1.1/1.2.290 — Screening without judgment — the gate that checks form [attributed]
 - 1.1.1/1.1.1/1.2.291 — Sampling without replacement — the fair choice of a subset [attributed]
+- 1.1.1/1.1.1/1.2.295 — Leaderless replication — agreement with no one in charge [attributed]
+- 1.1.1/1.1.1/1.2.296 — Bounded latency under contention — the price of the leaderless seat [attributed]
+- 1.1.1/1.1.1/1.2.297 — The local snapshot — a consistent read from one replica's own state [attributed]
+- 1.1.1/1.1.1/1.2.298 — Catchup priced by the miss — a returning replica pays for what it missed [attributed]
+- 1.1.1/1.1.1/1.2.299 — Lockstep collaboration — QuePaxa's phases, where proposers carry the best forward [attributed]
+- 1.1.1/1.1.1/1.2.300 — The leading edge — the snapshot as the frontier of the graph [attributed]
+- 1.1.1/1.1.1/1.2.301 — Timestamp-ordered execution — Accord's order, agreed once and read locally [attributed]
+- 1.1.1/1.1.1/1.2.302 — Nil-externality — the operations that need no order [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -17361,6 +17394,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/37.1.1 — Fringe F001 delta and record: Cardchoose — four concepts (1.2.291-1.2.294), cluster AE founded; Will's prior recorded as a prior; the stream's first seal committed before the read; the determination by two independent routes, and the paper cleared [attributed]
 - 1.1.1/1.1.1/37.2.1 — Fringe F001 — the house reading [synthesis] [synthesis]
 - 1.1.1/1.1.1/37.2.2 — Fringe F001 — open questions Q115 (the pair of receipts: what the exact enumeration adds to the proof read) and Q116 (what a venue's rejection measures, that an assessment should price) [open]
+- 1.1.1/1.1.1/38.2.1 — Study S014 — the house reading [synthesis] [synthesis]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -18001,6 +18035,25 @@ built phext as it then stood; the counts of
 this appendix were re-checked against it
 after the drawing. No concept of an earlier
 chapter was revised; no scroll was retired.
+
+STUDY S014 — the study adds eight concepts
+(1.2.295 leaderless replication, 1.2.296
+bounded latency under contention, 1.2.297
+the local snapshot, 1.2.298 catchup priced
+by the miss, 1.2.299 lockstep collaboration,
+1.2.300 the leading edge, 1.2.301
+timestamp-ordered execution, 1.2.302
+nil-externality), founding cluster AF, and
+seven scrolls of Chapter 38. The registry
+was drawn from the built phext as it then
+stood; the counts of this appendix were
+re-checked against it after the drawing.
+The taking-in crossed 300 canonical
+concepts, and Restructure Pass #15 stands
+logged at 1.1.5: no concept was merged,
+split or retired in it, and no standing
+moved. No concept of an earlier chapter was
+revised; no scroll was retired.
 # Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
 This phext is kept in AREAS: five standing indexes, each
@@ -19854,6 +19907,15 @@ adds three, all stated in the paper: the
 urn (37.1.2), the insertion of the first
 proof (37.1.2), and the scan that keeps
 order (37.1.4).
+
+After Study S014: 123 state machines are
+held (102 stated, 21 inferred). The study
+adds six, all stated in the talk: the
+quorum commit (38.1.2), the duelling
+proposers (38.1.2), QuePaxa's lockstep
+(38.1.3), the leading edge (38.1.3),
+Accord's timestamp order (38.1.3), and the
+unordered pool (38.1.3).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
