@@ -17404,8 +17404,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-022, Fringe F001 and Studies S001-S014, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 302 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE and AF, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-023, Fringe F001 and Studies S001-S014, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 316 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF and AG, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -17687,9 +17687,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.276 — Defined word: tier — a level of certification, priced by the strength of the certifying system a statement about a logic requires: plain, or strengthened by a universe. [stipulation]
 - 1.1.1/1.1.1/1.3.277 — Defined word: rank — of a set in the cumulative universe: the first stage at which it appears as a subset; a bound on rank is a bound on how much of the universe a construction spends. [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 123 drawn out under rule 13 (102 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S014 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 37 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 127 drawn out under rule 13 (106 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 023 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 172 foundations, the Defined Words register (112 coined words), and the 38 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
 - 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 125 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
@@ -17812,7 +17812,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v34: Emise's one-story synthesis of Papers 001-022, Fringe F001 and Studies S001-S014 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v35: Emise's one-story synthesis of Papers 001-023, Fringe F001 and Studies S001-S014 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]

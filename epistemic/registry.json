@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "8eee443de9273c525ed903022d631cc976d36aee0f6bba8880bbbbd657b278a1",
+ "phext_sha256": "dda9a6a6c1d88c9f6146824988f46d3f19b341247f53e7654240f4ead7cd8162",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -14,7 +14,7 @@
   {
    "id": 2,
    "coordinate": "1.1.1/1.1.1/1.1.2",
-   "claim": "World-model narrative v34: Emise's one-story synthesis of Papers 001-022, Fringe F001 and Studies S001-S014",
+   "claim": "World-model narrative v35: Emise's one-story synthesis of Papers 001-023, Fringe F001 and Studies S001-S014",
    "status": "Unknown",
    "basis": "synthesis",
    "evidence": "the narrative scroll itself (1.1.1/1.1.1/1.1.2), labelled synthesis by charter rule 4"
@@ -22,7 +22,7 @@
   {
    "id": 3,
    "coordinate": "1.1.1/1.1.1/1.1.3",
-   "claim": "Source index: the record of Papers 001-022, Fringe F001 and Studies S001-S014, checked at ingestion",
+   "claim": "Source index: the record of Papers 001-023, Fringe F001 and Studies S001-S014, checked at ingestion",
    "status": "True",
    "basis": "verified",
    "evidence": "checked against the arXiv records at ingestion, 2026-11-05/06"
@@ -38,7 +38,7 @@
   {
    "id": 5,
    "coordinate": "1.1.1/1.1.1/1.1.5",
-   "claim": "Concept map: the 302 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE and AF, with the restructuring log",
+   "claim": "Concept map: the 316 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF and AG, with the restructuring log",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -4854,7 +4854,7 @@
   {
    "id": 607,
    "coordinate": "1.1.1/1.1.1/1.5.2",
-   "claim": "Area: State machines — every machine named in this phext: 123 drawn out under rule 13 (102 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+   "claim": "Area: State machines — every machine named in this phext: 127 drawn out under rule 13 (106 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -4862,7 +4862,7 @@
   {
    "id": 608,
    "coordinate": "1.1.1/1.1.1/1.5.3",
-   "claim": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S014",
+   "claim": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 023",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
@@ -4870,7 +4870,7 @@
   {
    "id": 609,
    "coordinate": "1.1.1/1.1.1/1.5.4",
-   "claim": "Area: Reference material — the 169 foundations, the Defined Words register (107 coined words), and the 37 standoff companions, as one area",
+   "claim": "Area: Reference material — the 172 foundations, the Defined Words register (112 coined words), and the 38 standoff companions, as one area",
    "status": "True",
    "basis": "stipulation",
    "evidence": "—"
