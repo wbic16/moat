@@ -17374,6 +17374,29 @@ stand Unknown by attribution: the family,
 its three criteria, its three exhibits and
 its closing property, as their source
 states them.
+
+After Paper 023 the registry stands exact
+at 891: True 401 (329 by stipulation, 72
+verified), False 0, Unknown 483 (418 by
+attribution, 39 by synthesis, 24 open, 2 by
+estimate), Fiction 7. The nine chapter
+scrolls stand as drawn: the lead, the
+formal core in two scrolls, the results
+map, the delta and the author check
+attributed — the paper read entire in HTML
+form, its results map read against its own
+summary table, the checks as run; the
+house reading synthesis; the open
+questions open; the standoff references
+stipulation. Of the fourteen concepts, all
+stand Unknown by attribution: the
+embedding, the two tiers, the completeness,
+the one-individual model, the footprint
+audit, the Dedekind axiom, the infinity
+sentences, the countermodel, the carrier
+obstruction, the free choice, the two
+interfaces, the realization and the rank
+bound, as their source states them.
 """),
     ("scroll", """# Registry: True
 
