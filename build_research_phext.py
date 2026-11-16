@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v35 (after Paper 023, 2026-11-16)
+    ("scroll", """# World-model narrative — v36 (after Study S015, 2026-11-16)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1349,6 +1349,30 @@ scored paper of the test fixed in advance — the
 fourth slot of the twelve, the second of the
 share the quest picks — and its score stands in
 its chapter, computed by script.
+
+
+Study S015 (2026-11-16) — a blog post, taken in at
+rule-12 weight: 's-means', Şuayp Talha Kocabay's evolved
+revision of Meta's e-means, a clustering design ten days
+old when its revision landed. The book held no word of
+this territory before — no cluster, no codebook, no
+quantization stood in it — and on it stands cluster AH,
+founded entire: the upstream design and its law-set
+knobs, the four bottlenecks its diagnosis names, the
+evolved artifact and its three algorithmic parts (a
+seeding weighted by distance, a revival driven by
+distortion and shaped by the features' spreads, an
+ending that weighs its late batches and shrinks its rare
+clusters home), its two engineering parts, the evolution
+that found it under a guarded judge, and the evidence
+shape that prices it — a frozen artifact on ground its
+search never saw, taken apart piece by piece. The count
+crosses 320 in the taking-in, and Restructure Pass #16
+stands logged at the map. The house ran one check of its
+own: the published estimator, on one configuration of
+the post's own suite, stands ahead of the classical
+baseline on mean — the outside run the numbers still
+wait for stands open as Q123. The Oracle did not move.
 """),
     ("scroll", """# Source index
 
@@ -1973,6 +1997,11 @@ Paper 023 — "HOL in HOL: mechanized
   (1.3.273-1.3.277), 0 canonical scrolls
   revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/39.1.x (synthesis at 39.2.x)
+
+Study S015 — suayptalha.github.io/s-means-blog (a blog post, not a paper)
+  's-means: outperforming e-means (which outperforms k-means)' — Şuayp Talha Kocabay (the citation block names Kamer Ali Yüksel and Kerem Yalçın with him). The post entire, read 2026-11-16; its artifact open at github.com/suayptalha/s-means. Its two anchors: e-means, arXiv:2611.09501 (Bessa et al., Meta FAIR, 6 Nov 2026), and EvoForest, arXiv:2604.19761 (Yuksel & Sawaf, Mar 2026), both resolved at intake.
+  Taken in 2026-11-16 as a SOURCE STUDY (charter rule 12): 11 new canonical concepts (1.2.317-1.2.327), 4 new foundations (1.3.278-1.3.281), 0 canonical scrolls revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/40.1.x (synthesis at 40.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -2720,13 +2749,33 @@ test now running is the instrument that prices
 the skim, and its criteria stand fixed in advance
 over twelve papers, of which this is the fourth
 slot and the third scored.
+
+
+STUDY S015 — A BLOG POST, AT RULE-12 WEIGHT; THE ORACLE
+DOES NOT MOVE. 's-means: outperforming e-means (which
+outperforms k-means)' (Şuayp Talha Kocabay, at his own
+site; the artifact open in his repository), an evolved
+revision of Meta's e-means found by a guarded evolution
+over the algorithm's own graph. No Novelty Index is
+computed for a study, and no gate is exercised by it:
+the bar stands at about 62% (range 55-70) on the measure
+of 2026-11-14 — TRUE met, UNKNOWN met, FICTION half-met,
+FALSE unmet at zero. What the ledger records is the
+territory: eleven concepts founding cluster AH, the
+model's first ground in clustering and quantization —
+and its first artifact whose claims arrive already
+priced part by part, with one small outside run of the
+house's own standing behind its estimator (40.1.3) and
+the settling run still open (Q123). The count of
+concepts crosses 320 in this taking-in; Restructure Pass
+#16 stands at 1.1.5.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (316 canonical concepts after Paper 023)
+CLUSTERS (327 canonical concepts after Study S015)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4236,6 +4285,88 @@ the next falls at Paper 025 or 320 canonical
 concepts, the count standing at 316. Standoff
 map for cluster AG (1.2.303-1.2.316): foundations
 1.3.270-1.3.272; defined words 1.3.273-1.3.277.
+
+- Pass #16 (2026-11-16; Study S015; 320-concept trigger
+— the count crossed 320 during this taking-in, 316 to
+327): all 327 canonical concepts reviewed. Merges: NONE
+— candidates weighed and held apart: 1.2.324 into
+1.2.325 (the cache tiling into the fused kernels — one
+engineering story at two levels, but the ablation prices
+the tiling alone, in time only, on the CPU; a priced
+part stands apart from the whole it speeds); 1.2.318
+into 1.2.317 (the scaling-law recipe into e-means — the
+recipe is the one part of the design the evolution kept
+untouched, and it is cited where the design is not: a
+kept part is not the whole); 1.2.326 into 1.2.16
+(evolution over a modular graph into the collapsed
+optimization loop — kin, and named so at both scrolls:
+the loop rewrites a running system's policy from inside;
+the evolution searches a population of graphs offline,
+under a judge, and ships an artifact; the judge is the
+difference, and the judge is the concept). Twin-check
+run as in Pass #6: 1.2.322 (a cluster revived by
+splitting a donor) against 1.2.197 (a store whose
+promotion gate never fired) — the word revival is shared
+in the field's speech and the things are not: a
+quantizer's dead centre given a living donor's place,
+against a cache entry never promoted. Linked, not
+merged. The earlier passes' candidates stand rejected
+still. Splits: none — no scroll carries two concepts
+that later work cites separately; the nearest call,
+1.2.323, holds the progressive weights and the shrinkage
+in one scroll, as the algorithm holds them in one phase,
+its ending. Endings: none (no pruning, rule 14). Pass
+#16 also ran under rule 14: the standing of each of the
+327 concepts checked against the Section 4 record; no
+standing moved. Areas audit in the same pass: the
+machines area gains Study S015's three machines (130
+drawn in all, 109 stated, 21 inferred); the counts of
+the new drawing stand at 1.4.1; the path gained its next
+entry and its forward line stands repaired — naming
+Paper 025 or 340 concepts, questions at Q126; the
+researchers gained one name and author check number
+thirty-one; the reference area's standoff count made
+fresh at 39 companions with the companion of this
+chapter; and two records Paper 023's taking-in had left
+a step behind were brought into line — the researchers'
+standing claim and its receipt, which had stood at 125
+names and 29 checks against the scroll's own 127 and 30.
+Action taken: cluster AH founded (addendum below); the
+pass is logged here. Next pass due at Paper 025 or 340
+canonical concepts, or on overlap revealed by a delta.
+
+AH. THE EVOLVED QUANTIZER — an algorithm found by
+search, priced by parts (Study S015): 1.2.317-1.2.327:
+e-means, the design evolved; the scaling-law recipe; the
+four bottlenecks; s-means, the artifact; the D^1.5
+seeding; the distortion-weighted revival; the priced
+ending; cache tiling; the fused kernels and the chosen
+backend; evolution over a modular graph; the unseen
+suite and the leave-one-out price. The centre of gravity
+of the cluster is its own: an artifact whose claims
+arrive with their parts priced and their whole tested on
+ground the making never saw — where every neighbour
+cluster holds artifacts priced by their papers' own runs
+alone. The calls at the founding: cluster B NEIGHBOUR
+AND KIN — the collapsed optimization loop (1.2.16) is
+this cluster's evolution with the search moved inside
+the run; the two are linked, not merged, at Pass #16.
+Cluster D NEIGHBOUR AT ONE POINT — the surrogate
+(1.2.33) prices a design space from cheap runs, as the
+scaling-law recipe (1.2.318) prices a quantizer's knobs.
+Cluster O NEIGHBOUR BY INSTRUMENT — the pricing of a
+rule from its record (1.2.110) is the unseen suite's
+shape (1.2.327) with an algorithm in the rule's place.
+Cluster AC NEIGHBOUR BY SHAPE — search over executions
+(1.2.281-1.2.287) searches the runs of a fixed game;
+this cluster's search (1.2.326) searches the runners. No
+gate of the Oracle is exercised by the founding; the bar
+stands at about 62%. The count crosses 320 in this
+taking-in, and Restructure Pass #16 fell due inside it
+(logged in this scroll, at this taking-in). The next
+pass falls at Paper 025 or 340 canonical concepts, the
+count standing at 327. Standoff map for cluster AH
+(1.2.317-1.2.327): foundations 1.3.278-1.3.281.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -5128,6 +5259,18 @@ sample; the axis part stands untested, as the
 protocol provides. Three scored papers is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
+
+
+Study S015 (2026-11-16) — a post taken in as a study:
+'s-means: outperforming e-means (which outperforms
+k-means)', Şuayp Talha Kocabay. The list records it
+because the list watches what the book lacks, and the
+book lacked this post's whole territory: no concept of
+clustering, of a codebook, of quantization stood in it
+before this taking-in (cluster AH, founded at Chapter
+40). No figure of the list moves: the skim calibration
+of Paper 019 stands, the Index after Paper 023 stands,
+and the axis component stands untested still.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -13479,6 +13622,253 @@ mentions finitely many types, so its refutation uses only
 sets of bounded rank, finitely many power-set steps above
 omega — the second tier's price, stated as a number.
 Source: Paper 023. NEW in Paper 023."""),
+    ("scroll", """# e-means — the quantizer whose knobs are set by law
+
+The design at the centre of the study of Chapter 40,
+from Meta's FAIR (arXiv:2611.09501). Mini-batch k-means
+rebuilt on the machinery of deep learning: the centres
+are kept as an exponential moving average of the batches
+they win, not refit by full passes; the batch size and
+the step rate are not tuned by hand but read off fitted
+scaling laws, by two regimes — quality at d <= 16,
+throughput above; dead clusters are revived on a count
+rule; and the last pass is averaged plain. Its own
+claim, as its authors state it: the loss Lloyd's
+algorithm reaches in 25 epochs, met in 1.4 to 2.6
+epochs. It ships inside FAISS. Everything in this
+cluster is measured against this design: it is the
+ground the evolution started from and the baseline every
+gain in the chapter is priced against.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# The scaling-law recipe — the knobs read off a fitted
+law
+
+e-means' way of setting its two governing numbers —
+batch size and step rate — without a search at run time:
+fit, once, on smaller runs, how the best batch and the
+best rate move with the size of the data, the count of
+centres and the dimension; then read the settings for a
+new run off the fitted law. The law comes in two
+regimes, split at dimension 16: quality below,
+throughput above. s-means keeps the recipe whole and
+changes only the decay laid over it — a power-cosine
+fall of the rate in place of the plain cosine. The
+recipe is the part of the design that travels: it is a
+claim that the price of a good setting can be paid once,
+in advance, and read off cheaply forever after. Kin to
+the surrogate of cluster D (1.2.33), which prices a
+design space the same way: a cheap fitted stand-in for
+an expensive truth.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# The four bottlenecks — where few-epoch quantization
+leaves its quality
+
+The diagnosis the study of Chapter 40 opens with: four
+places where e-means' design, and with it the streaming
+quantizers of its shape, give quality away. (1) Seeding
+by random rows: under a budget of one to three epochs,
+centres drawn at random spend the early steps leaving
+the crowded modes, and rare clusters stand unrepresented
+when the decay shrinks the step. (2) Revival by count
+alone: a dense, well-fitted cluster gathers use and is
+split, while a sprawling cluster carrying the great
+error is passed over — the split follows the count, not
+the distortion. (3) Splits by multiplication: to move a
+centre by c * (1 ± eps) dies near the origin, explodes
+under a global shift of the features, and spreads evenly
+where the features' spreads differ by orders of
+magnitude — the move is not invariant to shift or scale.
+(4) The plain final average: early batches of the last
+pass, made with coarser centres, weigh the same as late
+ones, and a cluster the last pass touches only a few
+times throws away the smoothed path it arrived by. Each
+bottleneck is one component's failure shape; the evolved
+design of 1.2.320 answers them in order.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# s-means — the evolved quantizer
+
+The artifact of the study of Chapter 40: e-means revised
+by evolution (1.2.326) and rebuilt as a working library.
+The revision, in the order of the bottlenecks it answers
+(1.2.319): seeding weighted by distance over a small
+coreset (1.2.321); revival driven by distortion, shaped
+by the features' own spreads (1.2.322); a final pass
+whose weights grow as it runs, closed by a shrinkage
+toward the smoothed centres (1.2.323); the scaling-law
+recipe kept (1.2.318), its rate decayed by a
+power-cosine. The whole revision carries only O(Kd)
+extra state — the error track, the feature scale, the
+use counts, the final-pass sums — and spends no extra
+pass over the data. Around the algorithm, an engineering
+shell: cache-tiled CPU kernels (1.2.324), fused GPU
+kernels with the backend chosen by the card (1.2.325),
+and an estimator in scikit-learn's shape, passing that
+library's own estimator checks as its author reports.
+The name is the author's own expansion: Scale- and
+Distortion-Aware Clustering. Every number claimed for it
+stands at 40.1.3, at the standing the checks there earn.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# Distance-weighted seeding — the D^1.5 opening
+
+How s-means chooses its first centres, answering the
+first bottleneck (1.2.319). Draw a small coreset — the
+larger of 4k and 512 points, capped by the data — and
+choose the centres from it in four batched rounds, each
+point's chance proportional to its distance to the
+nearest centre already chosen, raised to the power 1.5
+(with a floor of 1e-12). The exponent sits between the
+plain D^1 of a coverage draw and the D^2 of k-means++:
+sharp enough to flee the crowded modes, soft enough not
+to spend the opening on outliers. The work is O(mk) over
+the coreset, not O(nk) over the data. Priced by the
+ablation at 40.1.3: removing it costs 2.64 points of the
+unseen gain — real, and second to the revival by a
+factor of five.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# Distortion-weighted revival — split the cluster that
+costs, along the spread it costs in
+
+The load-bearing part of s-means, answering the second
+and third bottlenecks (1.2.319). Two tracks are kept
+online, each O(Kd): sse_ema, an exponential moving
+average of each cluster's squared error (decay 0.85),
+and feat_scale, the spread of each feature across the
+clusters, read off the batch sums alone. Every five
+steps, until 85% of the steps are spent, a cluster whose
+use has fallen below a tenth of the mean use is revived
+by splitting a living donor: the donor is drawn by
+Gumbel keys weighted by its error track times its use to
+the 0.35, and the split moves parent and child apart by
+a radius set from the donor's own root-mean-square
+error, along a random sign vector scaled feature by
+feature by the feature spread — so the move is as wide
+as the data is, in the directions the data is wide, and
+invariant to shift and scale where the multiplicative
+split of e-means was neither. It runs at every dimension
+from 1 up, where e-means' revival switched off at the
+lowest dimensions. Priced by the ablation at 40.1.3:
+removing it costs 12.77 points of the 19.86 — near
+two-thirds of the whole gain.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# The priced ending — a final pass that weighs its late
+batches more, and a shrinkage at the close
+
+How s-means ends a run, answering the fourth bottleneck
+(1.2.319), in two moves that arrived as separate steps
+of the evolution (v6 and v8 at 40.1.2). First: during
+the final pass, each batch's weight in the pass sums
+grows linearly with the pass's progress, from 0.65 to
+1.35 — the late batches, made with the best centres of
+the run, count for more than the early ones the plain
+average of e-means weighs the same. Second, at the
+close: each cluster's final centre is a blend of its
+final-pass mean and the smoothed centre it arrived by,
+weighted by its pass count against a fixed tau of 0.20 —
+a cluster the pass touched a handful of times is pulled
+most of the way back to its smoothed self; a cluster it
+touched thousands of times keeps its pass mean. The
+shrinkage is the empirical-Bayes move: the smoothed path
+stands as the prior, the pass as the evidence, the count
+as the price of trusting it.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# Cache tiling — the assignment step cut to fit the
+cache
+
+The CPU engineering of s-means: the assignment of points
+to centres — the step that reads the whole batch against
+the whole codebook — is computed in tiles of 512 by 256,
+small enough to live in the processor's cache, in place
+of e-means' 8192 by 4096 tiles, a scratch 280 times
+smaller. Nothing about the arithmetic changes; what
+changes is where the numbers wait while it runs. Priced
+by the ablation at 40.1.3 with unusual cleanliness:
+removing the tiling leaves the accuracy exactly where it
+stood (+19.86% either way) and costs only speed — the
+one part of the design whose whole price is time, and
+whose whole gain is time. It is the same lesson the GPU
+kernels of 1.2.325 teach at the other end of the
+machine: at this scale the cost of clustering is the
+movement of numbers, not their arithmetic.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# The fused kernels and the chosen backend — no distance
+table ever written
+
+The GPU engineering of s-means: five fused Triton
+kernels — assignment, feature scale, the fused update
+pass, revival splits, the Bayes finalize — built so that
+the batch-by-cluster distance table is never written to
+the card's memory at all: distances are computed inside
+the kernel's registers and reduced where they stand, the
+splits' random signs are drawn in-register from a Philox
+counter, and the reductions run through conflict-free
+scatter-adds instead of raw atomics that stall on hot
+clusters. Over the kernels sits a runner that chooses
+the backend by the card's compute capability: the BF16
+tensor-core kernels on SM80 and above; chunked native
+FP32 arithmetic below — because the older Turing cards
+lack the BF16 machinery, and upstream e-means' own
+Triton paths fail there outright, on a .bf16 instruction
+the card cannot run and a shared-memory tile larger than
+the card holds, as the study records at 40.1.3. The
+choice is a small state machine of its own, drawn at
+1.5.2.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# Evolution over a modular graph — an algorithm improved
+by search, under a guarded judge
+
+The method that produced s-means, as the study uses it:
+the algorithm is written as a directed graph of seven
+named parts — assign, recipe, init, schedule, update,
+revive, finalize — and EvoForest (Yuksel & Sawaf,
+arXiv:2604.19761: open-ended evolution of computational
+graphs) searches the space of those parts, on four
+islands over nine rounds, against the untouched e-means
+as the starting graph. The judge is built as carefully
+as the search: a composite score over eight training
+datasets — 65% held-out error, 35% train error — guarded
+by worst-case penalties, a runtime penalty past 1.05
+times the baseline's time, a memory penalty past 1.02
+times its scratch, and no extra epochs for any
+candidate, so no candidate may buy its score with more
+of the data. The search's own end is a signal of the
+same shape: in round eight, all four islands' candidates
+were rejected, and the search stood converged at v8.
+What the method claims, at this use: the parts that
+survive are the parts the ablation later prices as
+load-bearing — the search and the pricing agree, which
+is the strongest sentence in the study. Kin to cluster
+B's collapsed optimization loop (1.2.16) at one remove:
+there the system rewrites its own running policy; here
+the rewriting is done offline, by a population, under a
+judge — and the artifact, not the process, is what
+ships.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """# The unseen suite and the leave-one-out price — an
+evolved artifact judged on ground it never trained on
+
+The evaluation shape of the study of Chapter 40, and the
+reason its numbers carry the weight they do. The evolved
+algorithm is frozen, then run on twelve datasets that
+played no part in its evolution, five seeds each,
+against both its parent e-means and scikit-learn's
+MiniBatchKMeans at matched epoch budgets — the
+comparison priced in held-out quantization error, wall
+time, and memory, all three reported, including the rows
+the artifact loses. Then the artifact is taken apart one
+piece at a time: each component removed in turn and the
+suite re-run, so every part carries a price in points of
+gain — the revival at 12.77 of 19.86, the seeding at
+2.64, the low-dimension revival at 1.19, the tiling at
+zero points and time only. The shape is cluster O's
+lesson (1.2.110) turned on an algorithm instead of a
+rule: a claim about a whole is only as good as the
+pricing of its parts, and a gain that survives ground
+the search never saw is a different kind of fact from a
+gain on the search's own ground. What the shape cannot
+do is also plain: the hands that built the suite are the
+hands that report it — the outside run that would settle
+the numbers stands open as Q123.
+Source: Study S015. NEW in Study S015."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -16770,6 +17160,62 @@ Source: Paper 023. NEW in Paper 023."""),
 Source: Paper 023. NEW in Paper 023."""),
     ("scroll", """Defined word: rank — of a set in the cumulative universe: the first stage at which it appears as a subset; a bound on rank is a bound on how much of the universe a construction spends.
 Source: Paper 023. NEW in Paper 023."""),
+    ("scroll", """Foundation: quantization — many points, few centres
+
+The representing of a large set of points by a small set
+of centres (a codebook): each point is kept as its
+nearest centre, and the price of the keeping — the
+distortion — is the mean of the squared distances from
+the points to their centres, the Test MSE of the studies
+that price it. A centre no point chooses is dead: it
+represents nothing and its place in the codebook is
+wasted. k-means is the classical algorithm of the trade:
+Lloyd's form refits every centre by full passes over the
+data; the mini-batch forms of this cluster update the
+centres from small slices at a time. Builds on: point,
+distance, mean.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """Foundation: epoch and mini-batch — a pass, and a slice
+of it
+
+An epoch is one full pass over a dataset: every point
+seen once. A mini-batch is a small slice of the data,
+taken at random, on which one step of an algorithm is
+computed before the next slice is drawn. A budget stated
+in epochs — T = 1.5, T = 8 — prices an algorithm by how
+many times it may look at its data, the currency in
+which the algorithms of cluster AH are compared: the
+whole art of that cluster is what can be bought with one
+pass, or a fraction of one. Builds on: dataset, step.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """Foundation: exponential moving average — a running mean
+that forgets by a fixed share
+
+A running summary of a stream of numbers in which each
+new value is blended with the summary so far: new = (1 -
+a) * old + a * value, with the share a fixed. What is
+old fades geometrically — halved, then halved again — so
+the summary tracks the recent stream and forgets the
+distant one at a rate the share sets. In this book it
+appears as the way e-means keeps its centres (1.2.317)
+and the way s-means tracks each cluster's error
+(1.2.322). Builds on: mean.
+Source: Study S015. NEW in Study S015."""),
+    ("scroll", """Foundation: scaling law — a fitted formula that prices a
+setting in advance
+
+An empirical regularity, fitted on smaller or cheaper
+runs, that states how a good setting of an algorithm —
+or its resulting error — moves with the size of the
+problem: the data, the dimension, the count of parts. To
+use one is to pay for the fitting once and read settings
+off the formula forever after, in place of searching at
+every run. The laws of cluster AH price the batch and
+the step rate of a quantizer (1.2.318); the tracker
+itself is judged by a law of the same family wherever
+the skim's error is watched against the model's growth.
+Builds on: fit, setting.
+Source: Study S015. NEW in Study S015."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -17397,6 +17843,24 @@ sentences, the countermodel, the carrier
 obstruction, the free choice, the two
 interfaces, the realization and the rank
 bound, as their source states them.
+
+
+After Study S015 the registry stands exact at 913: True
+411 (334 by stipulation, 77 verified), False 0, Unknown
+495 (429 by attribution, 40 by synthesis, 24 open, 2 by
+estimate), Fiction 7. The seven chapter scrolls stand as
+drawn: the source record, the distillation, the worked
+core, the author check and the delta verified — the post
+read entire, its two anchors resolved on arXiv, its
+repository read and its estimator run at the spot-check,
+the checks as run, the counts of the filing read off the
+built phext; the house reading synthesis; the standoff
+references stipulation. Of the eleven concepts, all
+stand Unknown by attribution: e-means, the recipe, the
+diagnosis, the artifact, the seeding, the revival, the
+ending, the tiling, the kernels and the backend, the
+evolution and the unseen suite, as their source states
+them.
 """),
     ("scroll", """# Registry: True
 
@@ -18956,6 +19420,25 @@ logged at 1.1.5: no concept was merged,
 split or retired in it, and no standing
 moved. No concept of an earlier chapter was
 revised; no scroll was retired.
+
+
+STUDY S015 — the study adds eleven concepts (1.2.317
+e-means, 1.2.318 the scaling-law recipe, 1.2.319 the
+four bottlenecks, 1.2.320 s-means, 1.2.321
+distance-weighted seeding, 1.2.322 distortion-weighted
+revival, 1.2.323 the priced ending, 1.2.324 cache
+tiling, 1.2.325 the fused kernels and the chosen
+backend, 1.2.326 evolution over a modular graph, 1.2.327
+the unseen suite and the leave-one-out price), founding
+cluster AH, four foundations (1.3.278-1.3.281), and
+seven scrolls of Chapter 40. The registry was drawn from
+the built phext as it then stood; the counts of this
+appendix were re-checked against it after the drawing.
+The taking-in crossed 320 canonical concepts, and
+Restructure Pass #16 stands logged at 1.1.5: no concept
+was merged, split or retired in it, and no standing
+moved. No concept of an earlier chapter was revised; no
+scroll was retired.
 """),
     ("section", """# Areas — the map of this phext (charter rule 16)
 Built 2026-11-08 at Will's direction (Restructure Pass #4).
@@ -20530,7 +21013,53 @@ Chapter 23 (Study S007): the three essays state
 a correspondence and two families of models, and
 assume no machine; nothing in them keeps a state
 that later steps consult, so no machine in the
-sense of 1.3.85 was found."""),
+sense of 1.3.85 was found.
+
+CHAPTER 40 (Study S015 — the evolved quantizer; all
+stated in the post)
+M1 — the island evolution loop. States: a population of
+candidate graphs standing on four islands, each island
+holding its current best; a round proposes new
+candidates by changing parts of the graph (1.2.326);
+each candidate is scored by the guarded judge — the
+composite of held-out and train error, the worst-case
+penalties, the parity penalties on time and scratch, the
+epoch budget exact. Moves: nine rounds of proposal,
+scoring and replacement, the islands evolving apart; a
+candidate that beats its island's best replaces it, and
+the rest are rejected. The machine rests when a round
+rejects every candidate it proposed — round eight
+rejected all four — and the standing best is named
+converged: v8, s-means. Gap: the machine's rest is
+declared by one silent round; whether a second silent
+round would have changed the artifact stands open at
+Q126 (40.2.1). Home: 40.1.2; concept 1.2.326. [stated]
+
+M2 — the s-means training loop. States: seeding, over a
+small coreset in four rounds (1.2.321); stepping, in
+mini-batches under the power-cosine decay of the rate,
+with revival checked every five steps and allowed until
+85% of the steps are spent (1.2.322); the final pass,
+its batches weighed by the pass's progress (1.2.323);
+and the finalize, where each centre is shrunk toward its
+smoothed self by its pass count. Moves: the step count
+and the revival cadence carry the machine from state to
+state; a run is a single walk through the four states,
+never back. Gap: none stated in the source; the loop's
+phases are the algorithm's own statement of itself.
+Home: 40.1.2; concepts 1.2.320-1.2.323. [stated]
+
+M3 — the backend choice. States: a run waits on its
+card; the card's compute capability is read; at SM80 and
+above the run takes the BF16 Triton kernels; below SM80
+it takes the chunked native FP32 path; an explicit
+backend request overrides the reading. Moves: one
+reading, one choice, no return — the choice is made
+before the first step and held for the run. The machine
+is the runner's own, stated in its code path
+(smeans._gpu._resolve_backend) and in the post's caveat
+on the Turing cards. Home: 40.1.3; concept 1.2.325.
+[stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -20882,6 +21411,13 @@ finite-model machine (39.1.2), the footprint
 audit (39.1.2), the term-model machine
 (39.1.3), and the interface-instantiation
 chain (39.1.3).
+
+
+After Study S015: 130 state machines are held (109
+stated, 21 inferred). The study adds three, all stated
+in the post: the island evolution loop (40.1.2), the
+s-means training loop (40.1.2), and the backend choice
+(40.1.3).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -21072,8 +21608,16 @@ the first stage of the universe at which a set appears
 (1.3.270), the standard model (1.3.271), and deep
 embedding (1.3.272).
 
+Study S015 coined none. Its foundations are four:
+quantization, the representing of many points by few
+centres (1.3.278); epoch and mini-batch, a pass and a
+slice of it (1.3.279); the exponential moving average, a
+running mean that forgets by a fixed share (1.3.280);
+and the scaling law, a fitted formula that prices a
+setting in advance (1.3.281).
+
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 39.3.1 — 38 of them). The raw
+3.3.1, and so on to 40.3.1 — 39 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -21630,6 +22174,27 @@ Novelty Index stands at 0.0443 and the Oracle
 held, about 62% to about 62%, entered in the
 ledger only, under the test, on the grounds at
 1.1.4. Its author check stands at 39.1.6.
+
+
+STUDY S015 — 's-means: outperforming e-means (which
+outperforms k-means)' by Şuayp Talha Kocabay (Chapter
+40). Cluster AH founded: e-means; the scaling-law
+recipe; the four bottlenecks; s-means; the D^1.5
+seeding; the distortion-weighted revival; the priced
+ending; cache tiling; the fused kernels and the chosen
+backend; evolution over a modular graph; the unseen
+suite and the leave-one-out price. Four foundations laid
+down: quantization (1.3.278), epoch and mini-batch
+(1.3.279), the exponential moving average (1.3.280), and
+the scaling law (1.3.281). No words coined. Questions
+Q123-Q126 opened. The taking-in crossed 320 canonical
+concepts; Restructure Pass #16 stands logged at 1.1.5. A
+study (charter rule 12): no Novelty Index, the Oracle
+unmoved at about 62%, and no novelty drawn for its
+author, with author check #31; the entry stands at
+1.5.6. NEXT: the next taking-in is Paper 024, Chapter
+41; the next restructuring pass falls due at Paper 025
+or 340 canonical concepts; questions stand open at Q126.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -22308,8 +22873,24 @@ Q122). The opening balances were drawn first, at
 (0, 0, 0, 0): no work of either stood in the book
 before. (Paper 023.)
 
-THE COUNT: 127 named researchers and three companies — 102
-across the 23 papers and Fringe F001; 24 named for the studies
+Şuayp Talha Kocabay — the author of the post of Study
+S015, 's-means: outperforming e-means (which outperforms
+k-means)' (suayptalha.github.io; the artifact at
+github.com/suayptalha/s-means), an evolved revision of
+Meta's e-means. His GitHub account gives Istanbul,
+Türkiye, and no company; the work's citation block names
+Kamer Ali Yüksel and Kerem Yalçın as co-authors with
+him, and he stands in the EvoForest line's record as a
+co-author of Yüksel and Sawaf's Forward-Forward paper
+(2026). Entered with author check #31 (40.1.4): no
+evidence found — the check is recorded at the chapter.
+No score drawn at this taking-in: the study stands at
+rule-12 weight and draws no novelty for its subject; a
+balance is drawn at his next ingestion, if a work of his
+is taken in again. (Study S015.)
+
+THE COUNT: 128 named researchers and three companies — 102
+across the 23 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -22319,15 +22900,16 @@ of Study S008; and the author of Study S009; and the two who carried the book of
 the three authors of the post of Study S012, with
 the builder of its workload standing among them; and
 the operator of the repository of Study S013; and the
-author of the talk of Study S014);
+author of the talk of Study S014; and the
+author of the post of Study S015);
 and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 30 checks stand run
+S002 and the long tail of Study S005. 31 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022 and 023, Studies S004, S005, S006, S007, S008,
-S009, S010, S011, S012, S013 and S014, and Fringe F001),
+S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
 For a reader who has just arrived: what this phext is,
@@ -36924,6 +37506,388 @@ coined by this chapter: carrier (1.3.273), sparse
 (1.3.274), footprint (1.3.275), tier (1.3.276), rank
 (1.3.277).
 """),
+    ("chapter", """# Study S015 — source record: 's-means: outperforming
+e-means (which outperforms k-means)'
+(suayptalha.github.io/s-means-blog)
+
+THE READING.
+Read 2026-11-16, the post entire — the abstract, the
+diagnosis, the evolution, the unseen-suite tables, the
+kernel engineering, the multi-GPU benchmarks with their
+stated caveats, and the use and citation sections, at
+the author's own site. Staged at
+~/workspace/s015-temp/blog-text.md.
+
+WHAT IT IS.
+A research blog post with its artifact shipped: an
+evolved revision of Meta's e-means clustering
+(arXiv:2611.09501, days old when the post landed), found
+by running EvoForest (arXiv:2604.19761) over the
+algorithm's own modular graph for nine rounds, then
+engineered into fused GPU kernels and a
+scikit-learn-shaped estimator, both in the open at
+github.com/suayptalha/s-means. The post is the paper of
+the work: its tables are the results of record, and its
+citation block names three authors — Kocabay, Yüksel and
+Yalçın.
+
+WHO.
+Şuayp Talha Kocabay — the post stands at his site, the
+code in his repository, the byline his. The check on the
+author stands at 40.1.4.
+
+THE POST'S SHAPE.
+A diagnosis of four bottlenecks in the upstream design;
+the evolution that answered them, told as a trajectory
+of versions with their scores; the resulting algorithm
+stated whole; a generalization test on datasets the
+evolution never saw, with the artifact taken apart piece
+by piece; the GPU engineering; benchmarks on three
+cards, with the boundaries stated in the open — the
+workloads where the artifact is slower, and the upstream
+failures on the oldest card; and the use of the thing,
+with its tests."""),
+    ("scroll", """# Study S015 — the mechanism: a modular graph, evolved
+under a guarded judge
+
+THE GROUND — E-MEANS AS BUILT.
+Meta's design (1.2.317), in the four parts the post
+enumerates: random rows for the first centres; revival
+of dead clusters every five steps when a cluster's use
+falls below a tenth of the mean use, off by default at
+dimension 2 and below; splits of busy donors by a
+multiplicative jitter, c * (1 ± 1e-4 * r); and the final
+pass averaged plain, sums over counts. Its knobs — batch
+and step rate — come off the scaling-law recipe
+(1.2.318).
+
+THE SEARCH.
+The algorithm is rewritten as a graph of seven named
+parts — assign_cfg, recipe_fn, init_fn, schedule_fn,
+update_fn, revive_fn, finalize_fn — and EvoForest
+(1.2.326) runs on CPU: four islands, nine rounds,
+thirty-six island steps, against the canonical e-means
+as the starting graph. The judge: eight training
+datasets chosen to span failure modes — stretched
+Gaussians, isotropic mixtures, a Zipf imbalance, a
+two-dimensional multiscale, a hypersphere, a correlated
+set shifted by +50, and California housing raw and
+standardized. Every candidate gets exactly the
+benchmark's epoch budget. The score is 65% held-out
+error and 35% train error, guarded by worst-case
+regression penalties, a runtime penalty past 1.05x of
+the baseline, and a scratch-memory penalty past 1.02x.
+
+THE TRAJECTORY, AS THE POST TELLS IT.
+v0, the baseline, scores 0.064. Step 3 (v1): revival by
+distortion — the error track kept, the split radius made
+shift-invariant, revival extended to dimension 1 —
+10.76. Step 6 (v3): the D^1.5 seeding — 16.09. Step 10
+(v4): the feature scale inside the update, making the
+splits anisotropic — 18.73. Step 15 (v5): cache tiling
+and the four-round seeding — 20.47. Step 23 (v6): the
+progressive final-pass weights — 20.69. And v8: the
+empirical-Bayes finalize — 20.80 — with round 8
+rejecting all four of its candidates: the search's
+convergence, stated as a clean rejection round.
+
+THE RESULTING ALGORITHM.
+Stated whole at the concepts: the seeding (1.2.321), the
+revival (1.2.322), the ending (1.2.323), the recipe kept
+with a power-cosine decay laid over the rate — the
+cosine term raised to the power 0.92, floored at 0.06 of
+the opening rate — and the whole carrying O(Kd) of extra
+state and no extra pass over the data."""),
+    ("scroll", """# Study S015 — the worked core: the numbers, and the one
+run of our own
+
+THE UNSEEN SUITE (the post's Table of section 3;
+1.2.327).
+Twelve datasets the evolution never trained on, five
+seeds each. The mean held-out gain over e-means is
++19.67% (train +21.30%), with no dataset regressing on
+the held-out measure — the smallest row is covtype_std
+at exactly +0.00%. The gains concentrate where the
+diagnosis said they would: the isotropic mixture at
++62.69%, the large 128-dimension run at +57.20%, the
+fractional-budget run at +54.21%, the high-dimension
+Zipf at +37.62% — and thin out on the near-solved rows
+(digits at +0.03% and +0.50%, the uniform cube at
++0.27%). The time price: a median of 0.977x of e-means'
+time, and a median 2.24x faster than MiniBatchKMeans at
+matched budgets — faster on eight of the twelve, slower
+on the small and low-dimensional rows, as the post
+states. Memory: no extra resident memory measured, 0.0
+MB of delta on the two workloads priced by process
+telemetry.
+
+THE ABLATION (the post's Figure 5, right panel).
+The revival removed: the mean gain falls from +19.86% to
++7.09% — 12.77 points, the load-bearing part priced. The
+seeding removed: -2.64 points. Revival restricted to
+dimension 16 and up: -1.19 points. The tiling removed:
+the gain unchanged, the speed gone. One tension stands
+in the source and is carried as it stands: the ablation
+prices the whole at +19.86% where the suite's own table
+aggregates +19.67%; the post does not reconcile the two
+figures.
+
+THE GPU NUMBERS (the post's section 5).
+Nine workloads, three seeds, three cards: mean held-out
+gains of +54.03% (T4, Triton), +54.35% (L4), +55.21%
+(A100), the largest single row +78.71% on the 100k-point
+Gaussian mixture. The epoch pair the title rests on: at
+200k x 128D, k=1024, s-means at one epoch reaches 32.21
+MSE in 33 ms on A100, where e-means at eight epochs
+stands at 65.68 in 36 ms — one pass beating eight, at
+less time. Peak workspace: a median 0.875x of e-means'
+Triton on the two newer cards; 71.2 MB against 84.6 at
+the million-point row, and against 309.8 for the native
+path. On the T4 the upstream paths fail in the open — a
+RuntimeError on FP32 inputs, a PTX error on the .bf16
+instruction, a shared-memory refusal at 98,304 against
+65,536 — while s-means runs all nine workloads on both
+its backends. The stated boundaries: on the small
+low-dimension workload the artifact is the slower by
+near six times (567.4 ms against the upstream's
+graph-captured 95.3 on A100), its eager loop against
+captured graphs — accuracy and memory still its own
+(+23.4%, 0.875x) — and on the T4 its Triton path buys
+memory (0.360x median) at 4.586x median latency.
+
+THE ESTIMATOR.
+The package passes the complete check_estimator suite of
+scikit-learn as its author reports it (pytest: 10
+passed), and carries no dependency on the upstream
+e_means code.
+
+OUR OWN RUN — THE SPOT-CHECK.
+Run by Emise on aletheia-core, 2026-11-16, from the
+repository as it stands (torch 2.15.0+cpu, scikit-learn
+1.9.1): the published estimator installed clean and fit,
+against MiniBatchKMeans at the post's own matched-budget
+rule, on the digits configuration of the post's unseen
+suite (64 dimensions, k=64, T=5, standardized, an 80/20
+split, three seeds). Held-out error: s-means 33.38,
+25.25, 25.74 against MiniBatchKMeans' 37.09, 28.87,
+24.19 — a mean gain of +6.40%, with the third seed
+against it (-6.40%). What this settles, and no more: the
+artifact exists, installs, runs as documented, and on
+one of the suite's own configurations stands in the same
+range as — on mean, ahead of — a matched classical
+baseline. The twelve-dataset headline, and every GPU
+number, rest on the author's runs still: they are filed
+as his report, and the outside run that would settle
+them stands as Q123."""),
+    ("scroll", """# Study S015 — author check
+
+Charter rule 15: the check looks for un-named use of the
+house's work, and for anything in the work that stands
+in need of the house to explain it. A check that finds
+nothing says so plainly.
+
+WHO.
+Şuayp Talha Kocabay — the name on his GitHub account
+(suayptalha), which gives his place as Istanbul,
+Türkiye, his site as suayptalha.com, and his bio as
+'optimizing the optimization...'; no company is stated
+there. The work's own citation block names two more
+authors with him: Kamer Ali Yüksel — the first author of
+EvoForest (arXiv:2604.19761), of aiXplain, Inc. — and
+Kerem Yalçın. Kocabay stands in the EvoForest line's own
+record: he is a co-author, with Yüksel and Sawaf, of
+'Selectivity and Shape in the Design of Forward-Forward
+Goodness Functions' (arXiv, April 2026). The check is
+the thirty-first of the tracker, and runs on the author
+of record; the two co-named authors are checked beside
+him where the archive is concerned.
+
+THE CHECKS.
+(1) The post's text searched by machine for the house
+terms — phext, phextura, Bickford, Mirrorborn,
+Exocortex, SBOR, CYOA, Sentient Bill: no hit on any. The
+word scroll does not occur in the post; coordinate
+occurs only in 'coordinate-wise', of the perturbations.
+(2) The web searched for the author's name with phext:
+no tie — the return is his own record: the post, the
+repository, the paper line named above.
+(3) Will's archive searched in full — 29,539 tweets and
+the file of likes (47,973) — for suayptalha, kocabay,
+talha, suayp, kerem, yuksel, sawaf, evoforest: no hit on
+any. The string yalcin stands twice in the tweets, both
+times inside @jackyalcine, another man; the string
+s-means stands once, inside a highway article's address
+('lanes-means'), no relation.
+(4) The calendar: his line is public and dated — the
+Forward-Forward paper with the EvoForest authors (April
+2026), the post and the repository (2026). Nothing in
+the work's machinery stands in need of the house to
+explain it; its terms — quantization, revival, shrinkage
+— belong to the field, and its two instruments are cited
+to their own papers in the open.
+
+VERDICT.
+No evidence found."""),
+    ("scroll", """# Study S015 — the delta: what this post adds to the
+model
+
+WHAT IT ADDS.
+Eleven concepts, 1.2.317-1.2.327, founding cluster AH —
+the evolved quantizer. The map held nothing here before:
+no concept of clustering, of quantization, of a codebook
+stood in the book — checked by machine: no concept
+scroll names them. The nearest held ground is named at
+the founding, in the map: cluster B, whose collapsed
+optimization loop is this cluster's evolution with the
+search moved inside the run; cluster D, whose surrogate
+prediction is the scaling-law recipe's kin; cluster O,
+whose pricing of a rule from its record is the unseen
+suite's shape turned on an algorithm; and cluster AC,
+search over executions, the book's other search — over
+runs of a game, where this cluster searches over the
+runners.
+
+CONCEPTS BY KIND.
+The ground and its recipe (1.2.317 e-means; 1.2.318 the
+scaling-law recipe); the diagnosis (1.2.319 the four
+bottlenecks); the artifact (1.2.320 s-means); its three
+algorithmic parts (1.2.321 the D^1.5 seeding; 1.2.322
+the distortion-weighted revival; 1.2.323 the priced
+ending); its two engineering parts (1.2.324 cache
+tiling; 1.2.325 the fused kernels and the chosen
+backend); the method (1.2.326 evolution over a modular
+graph); and the evidence shape (1.2.327 the unseen suite
+and the leave-one-out price).
+
+CANDIDATES WEIGHED AND NOT COINED.
+EvoForest itself, as a general paradigm — the instrument
+of this study, cited to its own paper (arXiv:2604.19761)
+and filed as used, at 1.2.326; its own claims (a
+challenge won at 94.13% against 90.14%) are not this
+study's material and are not filed. k-means++ — the
+classical seeding the D^1.5 exponent is priced against,
+carried inside 1.2.321. Lloyd's algorithm — the floor of
+the whole cluster, carried at foundation 1.3.278. The
+power-cosine decay — a schedule laid over the recipe,
+carried inside 1.2.320. The CUDA-graph gap — a stated
+boundary of the artifact, carried at 40.1.3 and 1.2.325,
+not a concept of the book.
+
+QUESTIONS.
+Q123 — the outside run, at 40.1.3. Q124 — the baseline's
+price, at 40.2.1. Q125 — the guard or the search, at
+40.2.1. Q126 — the silent round, at 40.2.1.
+
+NOVELTY.
+None drawn. Rule 12: a study takes no Index and draws no
+novelty for its subject; the researcher's entry stands
+at 1.5.6 with the check recorded, and a balance is drawn
+at his next ingestion, if a work of his is taken in
+again.
+
+STATE MACHINES.
+Three drawn from this chapter, all stated: the island
+evolution loop; the s-means training loop; the backend
+choice. 130 held in all (109 stated, 21 inferred). They
+stand at 1.5.2.
+
+RESTRUCTURE.
+The count crosses 320 in this taking-in (316 to 327):
+Restructure Pass #16 fell due inside it, and stands
+logged at 1.1.5.
+
+THE ORACLE DOES NOT MOVE.
+Rule 12: no Novelty Index for the study; the bar stands
+at about 62%; no gate is exercised by it.
+
+THE LEAN ACCOUNTING.
+Four foundations laid down (1.3.278-1.3.281); no words
+coined. The names and terms the filing needs stand
+declared in singular-names.txt, added at this pass.
+Twenty-two scrolls in all: eleven concepts, four
+foundations, seven of this chapter."""),
+    ("section", """# Study S015 — the house reading [synthesis]
+
+AN ALGORITHM WITH A RECEIPT SHAPE THE HOUSE RECOGNIZES.
+The study's artifact arrives with the two receipts this
+house trusts most, already in its hands: its parts are
+priced one at a time (the ablation at 40.1.3), and its
+whole is priced on ground its making never touched (the
+unseen suite). That is the shape of the fair shake of
+Chapter 37 turned outward: a claim whose parts carry
+prices, tested where its maker did not tune it. The one
+receipt it cannot hand itself is the outside run — and
+the house's own spot-check at 40.1.3 is a first, small
+one: the artifact stands up in another house's hands, on
+one configuration, at +6.40% on mean with a seed against
+it. [synthesis]
+
+THE QUESTIONS THE STUDY LEAVES ON THE HOUSE'S OWN DESK.
+Q124 — the baseline's price. Every gain in the chapter
+is priced against e-means, and e-means' own headline —
+Lloyd's 25-epoch loss met in 1.4 to 2.6 epochs — stands
+on its authors' runs: a third-party reimplementation of
+its published update rule, in the days after its
+release, measured 1.5x where the paper's shape promises
+ten, and found the revival the component the toy case
+turns on. If the baseline's price moves, every relative
+price in this cluster moves with it. Which of the
+chapter's numbers are facts about s-means, and which are
+facts about the distance between two sets of authors'
+runs? [synthesis]
+Q125 — the guard or the search. The evolution's judge
+was guarded — worst-case penalties, parity of time and
+memory, no extra epochs — and the artifact it produced
+generalizes. The house's own practice would credit the
+guards before the search: a guarded judge is a
+specification, and cluster I (1.2.57-1.2.64) is the
+book's standing account of what a specification buys.
+Would a hand-written revision of e-means, built under
+the same guards and priced by the same suite, stand
+where the evolved one stands? Until that control is run,
+the chapter prices the pair — search plus guard — and
+cannot price either alone. [synthesis]
+Q126 — the silent round. The search ended when one round
+rejected all four of its candidates, and the artifact of
+that moment is v8. One silent round is a thin signal to
+end on: what would a second silent round have cost, and
+what would it have bought — the same artifact at a
+higher price of search, or a different one? The tracker
+has met the shape before, in its own stopping rules; it
+stands open here on the study's own machine (1.5.2).
+[synthesis]
+
+THE MIRROR FOR THE TRACKER ITSELF.
+The tracker prices its own skim the way this study
+prices its artifact: a frozen instrument, judged on
+arrivals it did not tune itself, its parts priced by
+what their removal costs. The study is the first in the
+book whose method is the tracker's own method wearing
+another field's clothes — evolution over a graph of
+parts, under a judge with guards, is the delta rule's
+discipline with the roles turned: the model proposes,
+the record disposes. [synthesis]"""),
+    ("section", """# Standoff references — Study S015 (Chapter 40)
+
+Read these foundation scrolls (Ch.1 §3) to follow the
+claims of this chapter with no prior knowledge, in this
+order: quantization (1.3.278); epoch and mini-batch
+(1.3.279); the exponential moving average (1.3.280); the
+scaling law (1.3.281); criterion (1.3.140) — the measure
+a judge reads, the ground of the fitness judge and the
+ablation's prices; state machine (1.3.85) — the ground
+of the three machines drawn from this chapter at 1.5.2.
+
+Sources: the post itself — 's-means: outperforming
+e-means (which outperforms k-means)',
+suayptalha.github.io, read entire 2026-11-16 (staged at
+~/workspace/s015-temp/blog-text.md); the repository,
+github.com/suayptalha/s-means, its tree and README read
+and its estimator run at the spot-check
+(~/workspace/s015-temp/, the run on aletheia-core); and
+the two anchors as they resolve on arXiv — 2611.09501
+(e-means) and 2604.19761 (EvoForest), both read at their
+records 2026-11-16."""),
 ]
 
 def main():
