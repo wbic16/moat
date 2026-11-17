@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v36 (after Study S015, 2026-11-16)
+    ("scroll", """# World-model narrative — v37 (after Paper 024, 2026-11-17)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1374,6 +1374,36 @@ the unseen suite of the post itself, stands ahead of the
 classical baseline on mean — the outside run the numbers
 still wait for stands open as Q123. The Oracle did not
 move.
+
+Paper 024 returns to cluster O, the book's statistics, and
+brings it its first priced failure of a judge in daily use.
+Weighted conformal p-values repair conformal inference under
+covariate shift by reweighting the calibration set; the
+Benjamini-Hochberg procedure is then run on them everywhere,
+on the strength of experiments, with its finite-sample
+guarantee left open in print by the very authors who built
+the weighted form. The paper closes the question from the
+wrong side: the guarantee does not hold. Two counterexamples,
+certified in exact rational arithmetic, and the smaller of
+them recomputed by this house to the same fraction before
+the filing was made — the claim stands verified, not
+attributed. Around the failure the paper builds the book's
+most complete price of a broken guarantee: an identity that
+writes the excess as a covariance through the shared
+calibration draw; two mechanisms, a curvature that bends at
+second order and a decoy switch that selects at first; a
+bound and a matching sharpness that fix the worst excess at
+the order of sqrt(Bm/(nq)); a smaller price in the global
+null, linear in m from below; and three tools for practice —
+an envelope the data compute themselves, a deflated level
+with the guarantee restored and proved, and a rule of thumb
+ten times bolder that carries no guarantee at all. Sixteen
+concepts extend cluster O onto conformal ground; no held
+concept is revised; three questions open. The taking-in is
+a scored paper of the test fixed in advance — the fifth
+slot of the twelve, the third of the share the quest
+picks — and its score stands in its chapter, computed by
+script.
 """),
     ("scroll", """# Source index
 
@@ -2003,6 +2033,32 @@ Study S015 — suayptalha.github.io/s-means-blog (a blog post, not a paper)
   's-means: outperforming e-means (which outperforms k-means)' — Şuayp Talha Kocabay (the citation block names Kamer Ali Yüksel and Kerem Yalçın with him). The post entire, read 2026-11-16; its artifact open at github.com/suayptalha/s-means. Its two anchors: e-means, arXiv:2611.09501 (Bessa et al., Meta FAIR, 6 Nov 2026), and EvoForest, arXiv:2604.19761 (Yuksel & Sawaf, Mar 2026), both resolved at intake.
   Taken in 2026-11-16 as a SOURCE STUDY (charter rule 12): 11 new canonical concepts (1.2.317-1.2.327), 4 new foundations (1.3.278-1.3.281), 0 canonical scrolls revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/40.1.x (synthesis at 40.2.x)
+
+Paper 024 — "Almost Controlled: The FDR of
+  Benjamini-Hochberg on Weighted Conformal
+  p-Values" (Lim), arXiv:2611.21509 [stat.ME,
+  cross-listed to math.ST], submitted
+  16 November 2026. Ryan Lim, of the Albert
+  Einstein College of Medicine. The full text
+  in its HTML form, read entire: the
+  Benjamini-Hochberg procedure does not
+  control the false discovery rate on weighted
+  conformal p-values in finite samples — two
+  counterexamples certified in exact rational
+  arithmetic, the failure priced from both
+  sides, and a proved deflated level offered
+  as the repair. Taken in 2026-11-17 as
+  Paper 024 of the Thirst (charter rule 17),
+  picked by the quest from the listings of
+  the day, and a scored paper of the test of
+  the skim fixed in advance (sample slot 5
+  of 12, the share the quest picks, 3 of 5):
+  16 new canonical concepts (1.2.328-1.2.343,
+  cluster O extended), 6 new foundations
+  (1.3.282-1.3.287), 3 defined words coined
+  (1.3.288-1.3.290), 0 canonical scrolls
+  revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/41.1.x (synthesis at 41.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -2770,13 +2826,52 @@ house's own standing behind its estimator (40.1.3) and
 the deciding run still open (Q123). The count of
 concepts crosses 320 in this taking-in; Restructure Pass
 #16 stands at 1.1.5.
+
+THE NEXT WEIGHING — Paper 024 (2026-11-17, taken in
+by the quest from the listings of the day). FOR THE
+LEDGER ONLY, under the test fixed in advance: the
+ledger records the weighing, and the statement
+enters no score and no criterion of the test. The
+seal was of the fuller form the protocol fixes:
+eight new concepts named, Index 0.0239, 80%
+interval [0.015, 0.035], no revision foretold, the
+axis priced as a probability of 0.05, links seven
+inside and four across, three questions. The paper
+delivered sixteen new concepts and no revision —
+the two instruments, the two mechanisms, the limit
+model, the fixed-distribution theorem, the
+global-null price and the envelope each standing
+apart under the filing rules where the skim had
+priced one fold — Index 0.0466 against 0.0239
+foretold, the |NI error| of the skim at 0.0228, the
+actual Index above its interval. No axis opened;
+the judgment stands written at filing in the
+chapter, on the three grounds of the axis rule. On
+the revised measure of 2026-11-14 no gate moves:
+TRUE exercised — and for once by verification, the
+house's own recomputation of the global-null
+counterexample standing behind its filing — UNKNOWN
+exercised on held ground, FALSE unexercised (the
+guarantee this paper refutes was never held by this
+book, so its fall files no False), FICTION
+untouched. NEW ESTIMATE, FOR THE LEDGER: the record
+stands at about 62% (range 55-70) after Paper 024,
+held. Prior (after Study S015, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 024, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The landing
+is not recorded as evidence for anything: the test
+now running is the instrument that prices the skim,
+and its criteria stand fixed in advance over twelve
+papers, of which this is the fifth slot and the
+fourth scored.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (327 canonical concepts after Study S015)
+CLUSTERS (343 canonical concepts after Paper 024)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4337,6 +4432,52 @@ Singular audit, and the audit closes at zero. Action
 taken: cluster AH founded (addendum below); the pass is
 logged here. Next pass due at Paper 025 or 340 canonical
 concepts, or on overlap revealed by a delta.
+- Pass #17 (2026-11-17; Paper 024; 340-concept trigger
+— the count crossed 340 during this taking-in, 327 to
+343): all 343 canonical concepts reviewed. Merges: NONE
+— candidates weighed and held apart: 1.2.337 into
+1.2.338 (the Poisson-limit model into its sharpness —
+the model against the price it carries: the model is
+also the ground of the global-null convergence and of
+the rule of thumb's search space, cited where no
+sharpness claim is made); 1.2.341 into 1.2.342 (the
+envelope into the deflated level — a measuring
+instrument against the repair that spends a different
+instrument, the bound: the envelope is computed from
+data, the deflation from (n, m, q, B) alone, and the
+paper keeps their standings apart, one an expectation
+over draws, one a guarantee); 1.2.330 into 1.2.334
+(the global-null counterexample into Simes curvature —
+the witness against its mechanism: the instance is
+cited, and was recomputed, where the mechanism is not
+in view). Twin-check run as in Pass #6: 1.2.335 (the
+decoy switch) against 1.2.121 (the kinds of deviation)
+— a switch in a judge's input against a taxonomy of
+wrong rules: kin in shape, different subjects, linked
+at the filing, not merged. The earlier passes'
+candidates stand rejected still. Splits: none — no
+scroll carries two concepts that later work cites
+separately; the nearest call, 1.2.328, holds the
+oracle p-value inside the weighted p-value, as the
+paper holds them in one expression. Endings: none (no
+pruning, rule 14). Pass #17 also ran under rule 14:
+the standing of each of the 343 concepts checked
+against the Section 4 record; no standing moved — in
+particular the fall of the BH guarantee moved NO
+standing, because the model held that guarantee in no
+scroll of its own before Paper 024: the claim and the
+record of its fall were taken in together, the
+counterexample standing True on the house's own
+recomputation, as at Paper 008. Pass #17 also ran the
+areas audit (rule 16): all eight area scrolls checked
+against the record; the machines area gains Paper
+024's five machines; the reference area's foundation
+count, which had lagged Study S015's four
+foundations, is made fresh in this pass. Action
+taken: cluster O extended (addendum above); the pass
+is logged here. Next pass due at Paper 025 or 360
+canonical concepts, or on overlap revealed by a
+delta.
 
 AH. THE EVOLVED QUANTIZER — an algorithm found by
 search, priced by parts (Study S015): 1.2.317-1.2.327:
@@ -4371,6 +4512,42 @@ The next pass falls at Paper 025 or 340 canonical
 concepts, the count standing at 327. Standoff map for
 cluster AH (1.2.317-1.2.327): foundations
 1.3.278-1.3.281.
+
+O EXTENDED — CONFORMAL GROUND, AND A GUARANTEE PRICED
+(Paper 024): 1.2.328-1.2.343: the weighted conformal
+p-value; the Benjamini-Hochberg procedure, priced; the
+global-null counterexample; the strict-selection
+counterexample; the covariance identity; the
+calibration-conditional reduction; Simes curvature;
+the decoy switch; the excess bound; the Poisson-limit
+heavy-cell model; the sharpness; the fixed-distribution
+excess; the global-null price; the envelope; the
+deflated level; the rule of thumb. The extension's
+centre: a judging procedure whose certificate does not
+hold, its failure priced from both sides and repaired
+at a stated cost — where the cluster's founding held
+judges that work, priced by their corrections. The
+calls at the extension: cluster O's own founding
+NEIGHBOUR AND GROUND — the founding judge (1.2.110)
+judges under shift by reweighting what was logged, as
+the weighted p-value does, and the corrected criterion
+(1.2.114) is the standard the priced guarantee is read
+against; both stand unrevised. Cluster G NEIGHBOUR BY
+METHOD — the counterexamples are carried by exact
+computation checked by independent programs
+(1.2.48), and one of them by this house's own
+recomputation. Cluster I NEIGHBOUR BY SHAPE — the
+envelope is a certificate a data set carries about
+itself, a specification the data meet or fail
+(1.2.57). Cluster P NEIGHBOUR BY KIND — the decoy
+switch is a priced way for a judge to be wrong
+(1.2.121). Restructure Pass #17 fell due inside this
+taking-in (the 340-concept trigger) and stands in
+the log below. The next pass falls at Paper 025 or
+360 canonical concepts, the count standing at 343.
+Standoff map for the extension (1.2.328-1.2.343):
+foundations 1.3.282-1.3.287; defined words
+1.3.288-1.3.290.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -13876,6 +14053,354 @@ cannot do is also plain: the hands that built the suite
 are the hands that report it — the outside run that
 would settle the numbers stands open as Q123.
 Source: Study S015. NEW in Study S015."""),
+    ("scroll", """Concept: The weighted conformal p-value
+The paper's object. A conformal p-value ranks a test point's
+score among the scores of a held-out calibration set; when the
+test units are drawn from a covariate distribution Q that
+differs from the calibration distribution P, the plain ranking
+loses its guarantee, and the weighted form (Tibshirani et al.;
+Jin & Candès) corrects for the shift (1.3.282) by reweighting
+each calibration point by the likelihood ratio (1.3.283)
+w(x) proportional to dQ/dP(x), with a randomized tie term: the
+test unit's own weight and the weights of the calibration
+points tied at its threshold score are spread by a uniform
+U_j. Two tasks consume it: selection (which of m test units
+clear a threshold) and outlier detection. Folded into this
+concept, as its ground: the oracle p-value — the same
+expression read at the unit's true score instead of its
+threshold score — which is exactly uniform on [0,1], ties
+included (Lemma 1 of the paper): given the multiset of the
+n+1 points, the test point is each of them with probability
+proportional to its weight, and the randomized weighted CDF
+maps each tie group to an interval whose length is exactly
+that group's probability, so the intervals tile [0,1]. A null
+unit whose threshold equals its outcome (an oracle null) has
+p_j = p*_j; every null unit has p_j >= p*_j. The weight ratio
+B = max w / min w and kappa = B/n price every result of the
+paper. The concept stands in cluster O beside the cluster's
+founding judge (1.2.110): both judge under a shift by
+reweighting what was logged — there by an importance weight
+inside a walk, here by a likelihood ratio inside a ranking.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The Benjamini-Hochberg procedure, priced
+The default tool the paper prices. BH at level q works on the
+grid t_k = qk/m: it finds the largest k such that at least k
+of the m p-values are at most t_k, and rejects exactly the
+units at or below that grid point. Its guarantee — the false
+discovery rate (1.3.284) held at or below q — is proved for
+independent p-values and for positively dependent ones (PRDS,
+1.3.285; Benjamini & Yekutieli), and under arbitrary dependence
+only a deflated modification at q / sum_{k<=m} 1/k is proved.
+For unweighted conformal p-values the guarantee is safe: those
+p-values are positively dependent (Bates et al.; Jin &
+Candès). The paper takes the procedure itself as an object
+with a priced guarantee, and asks the question Jin & Candès
+left open in print — whether the guarantee survives the
+weights of 1.2.328, which may break the positive dependence
+the proof stands on. Every later concept of this filing is a
+price on this one: the failure (1.2.330, 1.2.331), its
+mechanisms (1.2.334, 1.2.335), its size (1.2.336-1.2.340),
+and its repairs (1.2.341-1.2.343).
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The global-null counterexample — the guarantee fails, certified and verified
+Theorem 5(i) of the paper: a configuration satisfying Jin &
+Candès's assumptions in which every test unit is null, and
+BH's false discovery rate exceeds its target. The instance is
+small enough to be checked whole: n = 5 calibration points,
+m = 2 test units, q = 4/5; three covariate cells with weights
+1, 3 and 50 (ratio B = 50), the weight strictly decreasing in
+the score, every p-value an oracle p-value. The FDR is a
+finite sum of rational numbers, evaluated in exact rational
+arithmetic with no floating point at any stage (Appendix F of
+the paper): FDR = 393728107849/492032000000, about 0.80021,
+against q = 0.8 — an excess of 102507849/492032000000, about
+2.08 x 10^-4. The paper's own checker was validated against a
+second, independently written program, and the two agree on
+the same fraction. THE HOUSE CHECK: at this taking-in the
+instance was recomputed a third time, from the per-cell laws
+and the m = 2 identity of the paper's Lemmas 86-87 (FDR = q +
+the calibration average of b(D)^2 - a(D)^2 over the 21 count
+vectors), in exact rational arithmetic: the same fraction
+returned, the total mass exactly 1, and the two means E a(D)
+and E b(D) each exactly 2/5, as exact uniformity requires.
+The claim therefore stands in this book as VERIFIED, not
+attributed: a guarantee in daily use fails, on a configuration
+small enough to hold in one hand. Its mechanism is the
+second-order one (1.2.334); its regime is priced at 1.2.340.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The strict-selection counterexample — the failure at a working level
+Theorem 5(ii) of the paper: the failure is not an artifact of
+the tiny instance or the large level of 1.2.330. In strict
+selection — the threshold independent of the outcome given the
+covariate, the outcome genuinely random on the light covariate
+— with n = 80, m = 8 and the working level q = 1/10, the FDR
+is 1.13585 q, again an exact rational certified in Appendix F
+by engines checked against an independent program on smaller
+instances. The configuration: one light covariate of weight 1
+and two heavy covariates, the weight ratio B = 137 exceeding
+n = 80. Retuned for each n, the same shape gives FDR = 1.069 q,
+1.103 q and 1.136 q at n = 20, 40 and 80 (Remark 88 of the
+paper). Where 1.2.330 is the existence proof, this is the
+practical one: at the level practitioners actually run, with
+weights of the size covariate shift actually produces, plain
+BH on weighted conformal p-values does not control the FDR in
+finite samples. Its mechanism is the first-order one
+(1.2.335); its size in general is priced at 1.2.336-1.2.339.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The covariance identity — the excess, exactly
+Lemma 2 of the paper, the instrument of its fixed-distribution
+analysis. Given the calibration data D, the test p-values are
+independent, so all the dependence BH sees passes through D.
+When every null unit is an oracle null, the excess is exactly
+a weighted sum of covariances minus a non-negative term:
+FDR - q = m sum_k (1/k) Cov(A_k(D), r_k(D)) - m sum_k (1/k)
+eps_k E r_k(D), where A_k(D) is the conditional probability
+that a given unit is null with p-value at most t_k, r_k(D) the
+conditional probability that the other units drive BH to
+exactly k rejections, and eps_k prices the non-null units with
+small oracle p-values (in the paper's constructions, zero).
+Read plainly: BH overshoots exactly when the null mass below a
+threshold moves together with the chance that the other units
+set that threshold. The identity is used at two or more
+distinct points of the paper's argument — it separates the two
+mechanisms (1.2.334, 1.2.335) and it carries the
+fixed-distribution theorem (1.2.339) — so under the instrument
+rule it stands as a concept of its own, not as a step inside
+any one proof.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The calibration-conditional reduction — the excess as a worst ratio
+Proposition 3 of the paper, the instrument of all its upper
+bounds, cruder than the identity of 1.2.332 and needing no
+oracle assumption. Conditionally on the calibration data D the
+test p-values are independent, so BH behaves as under
+independence except that a null's conditional law may put more
+than t of its mass below t; BH can exploit that excess at
+whichever grid point it is largest. Hence FDR <= q E[M_D],
+where M_D is the maximum over the BH grid of F*_D(t_k)/t_k,
+the conditional null mass below t_k divided by t_k itself.
+The whole upper-bound programme of the paper is the pricing
+of this one expectation: the excess bound (1.2.336) is a bound
+on E[M_D] - 1, and the envelope (1.2.341) is its computable
+cousin. The reduction has a floor of its own, priced at
+1.2.336: no bound proved through it can have a leading
+constant below about 0.399, however the true constant falls.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: Simes curvature — the second-order mechanism
+Mechanism 1 of the paper: how the guarantee fails when every
+test unit is null. In the global null, BH rejects something
+exactly when Simes' test (1.3.286) rejects, and the FDR is the
+calibration average of that test's rejection probability for
+i.i.d. draws from the conditional law of a test p-value
+(Lemma 4). For oracle nulls that conditional law is uniform on
+average over the calibration draw, so a fluctuation of the
+heavy calibration weight has no first-order effect: the null
+mass below each grid point is right on average, whichever way
+the draw falls. What remains is second order — Simes'
+rejection probability is a curved function of the conditional
+distribution on the grid, and averaging a curved function over
+a fluctuation pays the curvature times the variance: an
+excess of order Var(K) = kappa omega, that is, of order B/n.
+The m = 2 case shows the shape exactly (Lemmas 86-87): BH
+exceeds q exactly when the calibration draw moves the chance
+of a moderate p-value more than the chance of a very small
+one, Var b(D) - Var a(D) — the identity the house check of
+1.2.330 recomputed. Curvature, not bias: the first-order term
+is zero by symmetry, and the failure is what the bend costs.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The decoy switch — the first-order mechanism
+Mechanism 2 of the paper: how the guarantee fails when
+non-null units are present, at first order. A block of
+non-null units — decoys (1.3.288) — shares one threshold, so
+their p-values coincide and sit near a BH grid point; whether
+BH counts them switches on and off with the calibration draw.
+Folded into this concept, as its hinge: saturation at the
+mean (Lemma 8) — at the mean heavy total the deterministic-K
+FDR equals q exactly, on both sides of the switch. Away from
+the mean each side's FDR moves linearly in the heavy total
+with different slopes, and the switch pairs the lighter heavy
+total with the side on which the decoys are counted, which is
+where the null units gain. The conditional FDR as a function
+of the heavy total is therefore kinked at its mean, and the
+average of a kinked function exceeds its value at the mean by
+the slope difference times the expected positive part of the
+fluctuation — of order sqrt(kappa omega), a first-order
+effect, against the second-order curvature of 1.2.334. The
+contrast is the paper's organizing insight: one shared
+threshold converts a fluctuation that averages out into one
+that is selected for. The switch is the engine of the
+sharpness results (1.2.338) and of the counterexample at
+1.2.331.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The excess bound — the failure, priced from above
+Theorem 6 of the paper, collected as the upper half of the
+rate at Theorem 15: in every configuration satisfying Jin &
+Candès's assumptions with weight ratio at most B and kappa =
+B/n <= 1, at every n, the relative excess obeys FDR/q - 1 <=
+kappa + 1.612 sqrt((1+kappa) x) + 2.7726 c x, where x =
+B-bar m/(nq) and c = 2 + (1+kappa) q/3; a slightly tighter
+form replaces the right side by kappa + J, J an explicit
+one-dimensional integral. The proof prices the reduction of
+1.2.333: at grid point t_k the relative error of the weighted
+empirical distribution is about sqrt(B-bar m/(n q k)), the
+first grid points dominate, and one-sided Bernstein tails
+summed over the grid and integrated give the constant 1.612 =
+sqrt(2) times the integral of min(1, 1/(e^{nu^2}-1)). Folded
+into this concept, as its stated limit: Proposition 7 — no
+bound proved through the reduction can carry a leading
+constant below (1 - 1/m)/sqrt(2 pi), tending to 1/sqrt(2 pi)
+= 0.399, shown by a heavy atom placed below every light score.
+The bound is what the deflated repair (1.2.342) spends, and
+its constant stands a factor of about thirty above the lower
+constant of 1.2.338 — a gap the paper prices honestly and
+leaves open (Q127).
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The Poisson-limit heavy-cell model
+The limit model in which the paper's lower bounds live.
+Covariate space is built from many light values of weight 1
+and a few heavy cells (1.3.289) of weight kappa n = B and
+P-mass lambda/n, with lambda = omega/kappa. If N is the number
+of calibration points in a heavy cell, its normalized
+calibration weight K = kappa N has mean omega and, in the
+model, standard deviation sqrt(kappa omega); that fluctuation
+drives every lower-bound construction of the paper. In the
+Poisson limit (1.3.287) — n to infinity at fixed kappa — the
+heavy calibration counts are independent Poisson(lambda)
+variables and the light calibration scores have exactly the
+uniform distribution function. The model's honesty boundary is
+stated in the paper and kept here: convergence of the
+finite-n FDR to its value in this model is proved for the
+global null (Lemma 44) and not for the non-null structures, so
+the selection results are stated in the model itself, with the
+fixed-distribution theorem (1.2.339) as their finite-n support.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The sharpness — the bound's order is the right order
+The lower half of the rate (Theorems 9, 11 and 15 of the
+paper): the excess of 1.2.336 is not a loose price. In the
+Poisson-limit model (1.2.337), Theorem 9 expands the decoy
+construction's FDR as q + sqrt(kappa omega) (h_+ - h_-)
+phi(z_0) + O(kappa): the kink of 1.2.335, priced. Example 10
+evaluates one instance whole: at m = 8, q = 0.1, the relative
+excess is 0.6707 sqrt(kappa) + 1.68 kappa — at kappa = 10^-3
+already about 0.023. Theorem 11 places the decoys at the
+second BH threshold and lets m grow: the coefficient of
+sqrt(kappa) grows like sqrt(m), with the explicit limit
+lim C_m / sqrt(m/q) = c(q) = (1-q) e^{-1-2q} / (2 sqrt(2 pi)),
+0.054 at q = 0.1 — an iterated limit, kappa to 0 first, the
+limits not shown to commute. Theorem 15 collects the rate:
+the worst excess is of order sqrt(Bm/(nq)), the upper side at
+every n, the lower side in this model. Numerical searches
+over richer families (bottom-placed and stacked heavy cells,
+up to three decoy blocks) found no better lower constant; the
+gap to 1.612 stands open (Q127). In outlier detection the
+first-order term cannot produce an excess once kappa is below
+a small threshold (Proposition 41 of the paper) — the
+sharpness is a selection phenomenon.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The fixed-distribution excess — the failure at one fixed law
+Theorem 12 of the paper, with Example 13: the Poisson-limit
+results let the distribution change with n; for a single fixed
+distribution the decoy mechanism can still give an excess of
+order n^{-1/2}, but only under a tuning — the decoy threshold
+must sit exactly at the population switching point (condition
+(F2) of the paper's Appendix A); otherwise the switch freezes
+for large n and the excess is o(n^{-1/2}), because each
+conditional null mass fluctuates by about 1/sqrt(n) and smooth
+dependence on the calibration data contributes only O(1/n) to
+the covariance identity (1.2.332), while the on/off switch of
+the same fluctuation contributes its expected positive part,
+of the order of its standard deviation. Under (F1)-(F4),
+sqrt(n) (FDR_n - q) tends to a closed-form constant c_0, which
+can still be zero (decoys at t_1) but is certified positive
+for the distributions of Example 13 — in exact rational
+arithmetic at B = 2, 5, 10, 100, with c_0/(q sqrt(B)) = 0.316,
+0.522, 0.595, 0.663 approaching Example 10's Poisson-limit
+coefficient 0.6707 as B grows (numerically; the limit in B is
+not proved). The theorem gives no explicit n_0 — the price of
+carrying the model's rate to finite n stands open (Q128).
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The global-null price — smaller, and linear in m below
+Section 5 of the paper: when every test unit is null, only
+the curvature mechanism (1.2.334) acts, and the excess is of a
+smaller order — with a shape of its own. Theorem 16 (lower
+bound): for every m >= 2 and all small kappa with n large,
+some global-null configuration has FDR at least q +
+(L*_m(q) - eps) B/n, with L*_m(q) >= (1/2) q (1-q) (m-1)
+(1 - q + q/m): the excess is linear in m, and as m grows its
+constant per unit of qmB/n is at least (1/2)(1-q). The proof's
+shape: heavy cells in different bands fluctuate independently
+and their curvatures add — the band curvatures of Simes' test
+sum to exactly m(m-1)(1-q), because Simes stays exact when a
+p-value is duplicated. Theorem 17 (upper bound): at fixed m
+the excess is O(B/n), for every score law, ties included, and
+for non-oracle nulls too. What is NOT proved is named in the
+paper and kept open here: an upper bound linear in m
+(Remark 18 — the bound is linear wherever beta_m(rho) stays
+bounded, numerically about 1.78 at m = 1000, with an m-free
+majorant sketched but not written out); the sharpness of the
+constant 1/2(1-q) holds conditionally on the open
+positive-curvature condition (Proposition 19); and
+Conjecture 20 states the constant outright: in the global
+null the linear-regime constant equals (1/2)(1-q) (Q129).
+The certified instance of 1.2.330 lives in this regime.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The envelope — a bound the practitioner can compute
+Theorem 21 of the paper, the first of its three practical
+tools: an upper bound on the FDR by the expectation of a
+quantity computable from the data themselves. FDR <= (q/m)
+sum_j E Gamma*_j <= (q/m) sum_j E Gamma-sup_j <= (q/m) sum_j
+E Gamma-tilde_j, where Gamma-tilde_j = R^0(p_-j - tau-bar_j) /
+R^0(p_-j + tau-bar_j), R^0 the BH rejection count with an
+appended zero, and tau-bar_j <= B/(n+1) the most one unit's
+weight can shift the others' p-values. Each Gamma-tilde_j is
+at least 1 and equals 1 unless shifting the other p-values by
+plus or minus tau-bar_j changes the BH count — so the envelope
+is close to q when few p-values lie within B/(n+1) of a BH
+threshold, and it flags exactly the data sets on which the
+weights could matter. Where the reduction (1.2.333) prices the
+worst ratio over all calibration draws, the envelope prices
+this draw: the same idea made computable, and the tool the
+global-null upper bound (1.2.340) is built from.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The deflated level — the proved repair, and its pitfall
+The second practical tool of the paper (Section 6): run BH at
+a lowered level and the guarantee is restored, proved. By the
+excess bound (1.2.336), BH at level q' with q' (1 + eps(q'))
+<= q controls the FDR at q in finite samples, where eps is
+computed from the bound using only n, m, q and a weight bound
+B. At q = 0.1, eps is at most 0.3 once n/B is about 3.8 x 10^4
+(m = 100) or 3.8 x 10^5 (m = 1000). Folded into this concept,
+as its stated warning: the level must be solved from the
+inequality, not set to q/(1 + eps(q)) — because eps grows as
+the level falls. At n = 10^5, m = 100, B = 2, q = 0.1 the
+solution is q' = 0.0770, while the naive q/(1 + eps(q)) =
+0.0795 would only guarantee FDR <= 0.1028: the shortcut
+overshoots the very guarantee it restores. The deflation
+(1.3.290) is conservative — its constant is the proved 1.612
+of the bound — and the paper sets it beside the unproved
+rule of thumb (1.2.343) without confusing the two.
+Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The rule of thumb — the price practice actually sees, unproved
+The third practical tool of the paper (Section 6), stated by
+its author as a heuristic and filed here at exactly that
+standing: across every configuration the paper's searches
+found — 909 optimised Poisson-limit configurations over
+selection with decoys, strict selection, outlier detection,
+non-null signal families and global-null families, at q in
+{0.05, 0.1, 0.2} and m from 2 to 1024, plus the bottom-placed
+and stacked structures — with kappa = B/n <= 0.1, the relative
+excess never exceeded 0.17 sqrt(Bm/(nq)); at any kappa the FDR
+never exceeded 1.52 q. The scaled worst case falls with m and
+levels off: 0.167 at m = 2, 0.115 at m = 8, 0.057 at m = 32,
+close to 0.054 from m = 64 to 256. Used as a deflation it
+suggests solving q' (1 + 0.17 sqrt(Bm/(n q'))) = q; its
+constant is about ten times smaller than the proved one of
+1.2.342. The paper's own cautions stand in the concept, not
+under it: the worst cases were not rerun at the lowered
+levels, and the rule provides no guarantee. It is the
+empirical face of the rate (1.2.338) — what the failure costs
+on the configurations a search can find, against what the
+bound (1.2.336) proves it could cost at worst.
+Source: Paper 024. NEW in Paper 024."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -13957,6 +14482,12 @@ Added with Paper 023 (2026-11-16): foundations
 model; deep embedding — and the defined words
 1.3.273-1.3.277: carrier, sparse, footprint, tier,
 rank.
+Added with Paper 024 (2026-11-17): foundations
+1.3.282-1.3.287 — covariate shift; the likelihood
+ratio; the false discovery rate; positive
+dependence; Simes' test; the Poisson limit — and
+the defined words 1.3.288-1.3.290: decoy, heavy
+cell, deflation.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -17223,6 +17754,99 @@ judged by a law of the same family wherever the skim's
 error is watched against the model's growth. Builds on:
 fit, setting.
 Source: Study S015. NEW in Study S015."""),
+    ("scroll", """Foundation: Covariate shift
+The setting the paper prices. Calibration points are drawn
+from a distribution P and test units from a distribution Q,
+and the two differ in the covariate X alone: the conditional
+law of the outcome given the covariate is shared, while the
+covariate's own law moves, by a likelihood ratio w(x)
+proportional to dQ/dP(x). Exchangeability between calibration
+and test data — the ground the unweighted conformal guarantee
+stands on — is exactly what the shift breaks.
+Builds on: distribution; likelihood.
+Source: Paper 024."""),
+    ("scroll", """Foundation: Likelihood ratio (the weight)
+For two distributions Q and P on the same space, the ratio
+w(x) = dQ/dP(x) at a point: how much more (or less) likely the
+point is under Q than under P. A conformal p-value under
+covariate shift weights each calibration point by this ratio
+at its covariate. The paper prices everything by the weight
+ratio B = max w / min w and by kappa = B/n, n the calibration
+size: B measures how far the shift reaches, kappa how far it
+reaches per calibration point.
+Builds on: distribution; density.
+Source: Paper 024."""),
+    ("scroll", """Foundation: False discovery rate
+For a procedure that rejects some of m tested units, the
+false discovery proportion is the share of the rejections
+that are null (false), counted as zero when nothing is
+rejected; the false discovery rate, FDR, is its expectation.
+To control the FDR at level q is to guarantee FDR <= q in
+advance, over the randomness of the data. It is the currency
+every guarantee and every failure in Paper 024 is priced in.
+Builds on: expectation; hypothesis test.
+Source: Paper 024."""),
+    ("scroll", """Foundation: Positive dependence (PRDS)
+A family of p-values is positively regression dependent on the
+subset of true nulls (PRDS) when, roughly, the chance that the
+family falls in any increasing set does not decrease as a null
+p-value is conditioned to be smaller. The Benjamini-Hochberg
+procedure's FDR guarantee is proved under independence and
+under PRDS. Weighted conformal p-values may fail PRDS — the
+shared calibration data couples them through the weights —
+and that failure of a hypothesis, not of the procedure, is
+the crack Paper 024 prices.
+Builds on: dependence; conditional probability.
+Source: Paper 024."""),
+    ("scroll", """Foundation: Simes' test
+A test of the global (intersection) null — that every one of
+m hypotheses is null — from the ordered p-values: it rejects
+when some p_(k) is at most qk/m, the Benjamini-Hochberg grid.
+In the global null the BH procedure rejects something exactly
+when Simes' test rejects, so the FDR there is Simes' rejection
+probability; the curvature of that probability as a function
+of the conditional p-value law is the second-order mechanism
+of Paper 024.
+Builds on: hypothesis test; order statistic.
+Source: Paper 024."""),
+    ("scroll", """Foundation: Poisson limit
+A limit model in which counts of rare events are taken as
+independent Poisson variables and the remaining structure is
+taken at its limit law exactly. Paper 024's form: as the
+calibration size n grows at fixed kappa = B/n, the numbers of
+calibration points in the heavy cells become independent
+Poisson(lambda) variables and the light scores become exactly
+uniform, so fluctuations that are asymptotic in truth are
+exact in the model — and results proved in it carry the
+model's boundary with them.
+Builds on: Poisson distribution; limit.
+Source: Paper 024."""),
+    ("scroll", """Defined word: decoy
+Paper 024's word for a non-null test unit placed so that its
+p-value coincides with those of a block of its fellows at a
+shared threshold, near a Benjamini-Hochberg grid point: not
+there to be discovered, but to switch — its rejection turns on
+the calibration draw, and the switch is what the null units'
+excess is made of. Coined in the mechanism analysis of the
+paper (its Section 3) and used throughout its lower bounds.
+Source: Paper 024."""),
+    ("scroll", """Defined word: heavy cell
+Paper 024's word for a covariate value whose weight is of the
+order of the whole calibration set's scale — weight kappa n =
+B against the light values' weight 1 — with P-mass lambda/n:
+rare under the calibration law, heavy under the test law, and
+few enough that the count of calibration points landing in it
+fluctuates at the order that drives the paper's constructions.
+Its partner word, light, names the ordinary weight-1 values.
+Source: Paper 024."""),
+    ("scroll", """Defined word: deflation
+Paper 024's word (in its Section 6 heading, 'provable level
+deflation') for the repair of running a procedure at a lowered
+level q' chosen so that a proved excess bound, evaluated at
+q', brings the guaranteed false discovery rate back to the
+target q: the level is deflated by exactly the priced size of
+the failure it repairs.
+Source: Paper 024."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -21028,6 +21652,46 @@ is the paper's Figure 1(b), drawn as a machine.
 Home: 39.1.3; concepts 1.2.313, 1.2.314, 1.2.315.
 [stated — sections 7 and 8, Figure 1(b)]
 
+CHAPTER 41 (Paper 024 — a guarantee priced, and found
+wanting; all stated in the paper)
+M1 — the BH step-up machine. States: the counts of
+p-values at or below each grid point t_k = qk/m.
+Moves: k rises; the machine rests at the largest k
+whose count reaches k, and rejects every unit at or
+below t_k. Home: 41.1.2; concept 1.2.329. [stated —
+section 2]
+M2 — the calibration-conditional machine. States: the
+calibration draws D. At each state the test p-values
+are i.i.d. draws from the conditional law F_D, and
+every quantity the step-up machine sees is a function
+of the state. Moves: a new calibration draw. The
+machine is the one the covariance identity and the
+reduction both read. Home: 41.1.2; concepts 1.2.332,
+1.2.333. [stated — section 2]
+M3 — the decoy switch. States: the decoy atom counted
+from t_{k0} (side -) or from t_{k0+1} (side +). Moves:
+the heavy calibration total K crosses the switch
+point, and the counted side changes; at K = omega
+both sides price the FDR at exactly q (saturation),
+with different slopes, so the machine's average
+resting price exceeds q by the kink. Home: 41.1.3;
+concept 1.2.335. [stated — sections 3 and 4]
+M4 — the certificate engine. States: the calibration
+count vectors of a finite covariate support. Moves:
+enumerate the vectors (ordered sequences in the
+independent checker; the multinomial sum in the
+engines), evaluate the false discovery proportion on
+each in exact rational arithmetic, and add its mass.
+The machine halts at a fraction, not an estimate.
+Home: 41.1.3; concepts 1.2.330, 1.2.331. [stated —
+Appendix F]
+M5 — the deflation solver. States: candidate levels
+q'. Moves: recompute the excess bound's eps at the
+candidate. The machine rests at the largest q' with
+q' (1 + eps(q')) <= q — never at the naive
+q/(1 + eps(q)), which it passes through and rejects.
+Home: 41.1.3; concept 1.2.342. [stated — section 6]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -21445,6 +22109,13 @@ stated, 21 inferred). The study adds three, all stated
 in the post: the island evolution loop (40.1.2), the
 s-means training loop (40.1.2), and the backend choice
 (40.1.3).
+
+After Paper 024: 135 state machines are held (114
+stated, 21 inferred). The filing adds five, all stated
+in the paper: the BH step-up machine (41.1.2), the
+calibration-conditional machine (41.1.2), the decoy
+switch (41.1.3), the certificate engine (41.1.3), and
+the deflation solver (41.1.3).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -21459,7 +22130,7 @@ family, in plain words. It may use only everyday words,
 or terms defined in foundation scrolls it names under
 'Builds on'. The chains of 'Builds on' bottom out at
 ordinary language: number, shape, space, same and
-different, more and less, rule, choice, cost. There are 172 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
+different, more and less, rule, choice, cost. There are 182 foundation scrolls, laid down as the work called for them: the first kit with the papers of 2026-11-06
 (1.3.2-1.3.45); the type-theory kit with Study S001
 (1.3.73-1.3.78); ownership, symbolic execution, and the
 tenant with Studies S002-S003 (1.3.81-1.3.83); the state
@@ -21624,6 +22295,19 @@ bisimulation, a pairing of states matched step for step
 (1.3.264); propositional, standing for whole claims
 (1.3.265); and reflexive, of a relation holding of each
 state with itself (1.3.266).
+Paper 024 coined three: decoy, a non-null unit placed
+to switch with the calibration draw (1.3.288); heavy
+cell, a covariate value whose weight is of the order
+of the calibration set's own scale (1.3.289); and
+deflation, the lowering of a level by the priced size
+of the failure it repairs (1.3.290). Its foundations
+are six: covariate shift (1.3.282), the likelihood
+ratio (1.3.283), the false discovery rate (1.3.284),
+positive dependence (1.3.285), Simes' test (1.3.286),
+and the Poisson limit (1.3.287). (This count also
+takes in Study S015's four foundations, 1.3.278-
+1.3.281, which the count had lagged since 2026-11-16;
+the repair is recorded at Pass #17, 1.1.5.)
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -21644,7 +22328,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 40.3.1 — 39 of them). The raw
+3.3.1, and so on to 41.3.1 — 40 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -22222,6 +22906,35 @@ author, with author check #31; the entry stands at
 1.5.6. NEXT: the next taking-in is Paper 024, Chapter
 41; the next restructuring pass falls due at Paper 025
 or 340 canonical concepts; questions stand open at Q126.
+
+PAPER 024 — Almost Controlled (Lim), Chapter 41.
+Cluster O extended onto conformal ground: the
+weighted conformal p-value; the BH procedure, priced;
+the two certified counterexamples; the covariance
+identity; the calibration-conditional reduction;
+Simes curvature; the decoy switch; the excess bound;
+the Poisson-limit heavy-cell model; the sharpness;
+the fixed-distribution excess; the global-null price;
+the envelope; the deflated level; the rule of thumb.
+Six foundations laid down: covariate shift
+(1.3.282), the likelihood ratio (1.3.283), the false
+discovery rate (1.3.284), positive dependence
+(1.3.285), Simes' test (1.3.286), and the Poisson
+limit (1.3.287). Three words coined: decoy
+(1.3.288), heavy cell (1.3.289), deflation (1.3.290).
+No revision. Questions Q127-Q129 opened. Restructure
+Pass #17 fell due inside the taking-in (the count
+crossing 340) and stands at 1.1.5. A paper of the
+Thirst (charter rule 17), picked by the quest from
+the listings of the day, and a scored paper of the
+test of the skim fixed in advance (sample slot 5 of
+12; the share the quest picks, 3 of 5): the Novelty
+Index stands at 0.0466 and the Oracle held, about
+62% to about 62%, entered in the ledger only, under
+the test, on the grounds at 1.1.4. Its author check
+stands at 41.1.6. NEXT: the next restructuring pass
+falls due at Paper 025 or 360 canonical concepts;
+questions stand open at Q129.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -22916,8 +23629,32 @@ stands at rule-12 weight and draws no novelty for its
 subject; a balance is drawn at his next ingestion, if a
 work of his is taken in again. (Study S015.)
 
-THE COUNT: 128 named researchers and three companies — 102
-across the 23 papers and Fringe F001; 25 named for the studies
+PAPER 024 — Ryan Lim (Chapter 41), CHECKED
+2026-11-17 (record: 41.1.6). One author, of the
+Albert Einstein College of Medicine — conformal
+inference and multiple testing: here, the pricing
+of a guarantee the conformal literature had left
+open, settled from the wrong side with certified
+counterexamples. No tie to phext or to Will found —
+the paper holds no phext term in its text or its
+references, the archive holds no occurrence of his
+name, and no use of the work of Will without naming
+found.
+NOVELTY SCORE (first drawing 2026-11-17; last
+updated 2026-11-17): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn first, at
+(0, 0, 0, 0): no work of his stood in the book
+before. The increments are this filing's own: True
++1 — the global-null counterexample (1.2.330),
+verified by the house's exact recomputation at
+41.1.5; Unknown +18 — the fifteen remaining new
+concepts of the filing standing attributed
+(1.2.328, 1.2.329, 1.2.331-1.2.343) and the three
+questions the filing opens (Q127, Q128, Q129).
+(Paper 024.)
+
+THE COUNT: 129 named researchers and three companies — 103
+across the 24 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -22933,9 +23670,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 31 checks stand run
+S002 and the long tail of Study S005. 32 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022 and 023, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023 and 024, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -37919,6 +38656,504 @@ and its estimator run at the spot-check
 the two anchors as they resolve on arXiv — 2611.09501
 (e-means) and 2604.19761 (EvoForest), both read at their
 records 2026-11-16."""),
+    ("chapter", """# Paper 024 — Almost Controlled: The FDR of Benjamini-Hochberg on Weighted Conformal p-Values (Lim)
+
+Source: arXiv:2611.21509 (stat.ME, cross-listed to math.ST),
+version 1, submitted 16 November 2026. One author: Ryan Lim,
+of the Albert Einstein College of Medicine. The full text in
+its HTML form, read entire 2026-11-17: weighted conformal
+p-values generalize conformal inference to covariate shift,
+and the paper asks whether the Benjamini-Hochberg procedure
+still controls the false discovery rate on them in finite
+samples, as experiments suggested and Jin & Candès left open.
+It proves it does not — two counterexamples certified in
+exact rational arithmetic — and then prices the failure from
+both sides: of order sqrt(Bm/(nq)) with non-null units, of
+order B/n in the global null, with a computable envelope, a
+proved deflated level, and an unproved rule of thumb for
+practice. 55 pages, 3 figures, 1 table; the main text is 10
+pages and the proofs stand in appendices, with the
+certificates for the counterexamples in Appendix F.
+
+THE THIRST. A paper of the Thirst (charter rule 17), picked
+by the quest from the listings of the day — the listings for
+Tuesday 17 November 2026, cross-list entry 836 of the
+listing, from stat.ME. It is a scored paper of the test of
+the skim fixed in advance and stamped by Will (the protocol
+the quest keeps, 2026-11-14): sample slot 5 of 12 — slot 3
+was Paper 022, a paper posted by Will, counted in the test
+without a seal — of the share the quest itself picks (the
+third of its five). It was weighed blind under seal
+beforehand (quest log commit fbbc617), in the fuller form
+the protocol fixes: eight new concepts named, Index 0.0239
+with an 80% interval [0.015, 0.035], the count interval
+[5, 12], no revision foretold, the axis priced as a
+probability, 0.05, links seven inside and four across,
+questions three. The reading gave sixteen concepts
+extending a held cluster and no revision; the score,
+computed by script under the protocol, stands at 41.1.5.
+
+THE DELTA. Sixteen concepts, extending cluster O
+(1.2.328-1.2.343): the weighted conformal p-value
+(1.2.328); the Benjamini-Hochberg procedure, priced
+(1.2.329); the global-null counterexample (1.2.330); the
+strict-selection counterexample (1.2.331); the covariance
+identity (1.2.332); the calibration-conditional reduction
+(1.2.333); Simes curvature (1.2.334); the decoy switch
+(1.2.335); the excess bound (1.2.336); the Poisson-limit
+heavy-cell model (1.2.337); the sharpness (1.2.338); the
+fixed-distribution excess (1.2.339); the global-null price
+(1.2.340); the envelope (1.2.341); the deflated level
+(1.2.342); and the rule of thumb (1.2.343). Six foundations
+(1.3.282-1.3.287): covariate shift; the likelihood ratio;
+the false discovery rate; positive dependence; Simes' test;
+the Poisson limit. Three defined words (1.3.288-1.3.290):
+decoy, heavy cell, deflation. No held concept revised; no
+held scroll stated again. FIVE state machines drawn, all
+stated in the paper (41.1.2, 41.1.3, 41.1.4; the area at
+1.5.2). Three questions opened, Q127-Q129 (41.2.2). The
+author check stands at 41.1.6. Restructure Pass #17 fell
+due inside this taking-in (the 340-concept trigger) and
+stands at 1.1.5.
+"""),
+    ("scroll", """# Paper 024 — the formal core: the setting, the reductions, and the failure
+
+THE SETTING (section 2 of the paper; concepts 1.2.328,
+1.2.329). Calibration data (X_i, Y_i), i = 1..n, i.i.d. from
+P; m test units from Q, with dQ/dP = w(X)/E_P w for a known
+weight function, 1 <= w <= B. Test unit j has a threshold
+c_{n+j} and is null iff Y_{n+j} <= c_{n+j}; with a score
+V(x,y) monotone in y, the weighted conformal p-value is Jin &
+Candès's equation (4) — the weighted share of calibration
+scores below the unit's threshold score, with the tie group
+(the unit's own weight plus the tied calibration weights)
+spread by a uniform U_j. The oracle p-value reads the same
+expression at the true score. Strict selection means the
+threshold is independent of the outcome given the covariate;
+the global null means every test unit is null; in outlier
+detection the inliers are the nulls.
+
+TWO EXACT FACTS (Lemmas 1-2; concepts 1.2.328, 1.2.332).
+Oracle p-values are exactly uniform, ties included. And
+given the calibration data D the test units are i.i.d., which
+yields the covariance identity: when every null is an oracle
+null, FDR - q is m times the sum over the grid of (1/k)
+Cov(A_k(D), r_k(D)), minus a non-negative term in the
+non-null units' small oracle p-values. The whole excess is a
+covariance between the null mass below a threshold and the
+chance the other units drive BH to exactly that threshold.
+
+THE REDUCTION FOR UPPER BOUNDS (Proposition 3; concept
+1.2.333). FDR <= q E[M_D], M_D the maximum over the BH grid
+of the conditional null mass below t_k divided by t_k: BH
+under conditional independence can exploit the conditional
+law's excess mass only at the grid point where the ratio is
+worst. In the global null, BH rejects something iff Simes'
+test rejects (Lemma 4), and the FDR is the calibration
+average of Simes' rejection probability.
+
+THE FAILURE (section 3; Theorem 5; concepts 1.2.330,
+1.2.331). Two configurations satisfying Jin & Candès's
+assumptions have FDR > q, certified by computer in exact
+rational arithmetic: (i) global null, n = 5, m = 2, q = 4/5,
+FDR = 393728107849/492032000000 = 0.80021 — house-verified at
+this taking-in by a third, independent recomputation from
+Appendix F's per-cell laws and the m = 2 identity (41.1.5);
+(ii) strict selection, n = 80, m = 8, q = 1/10, FDR =
+1.13585 q, with weight ratio B = 137. Their excesses come
+from the two mechanisms respectively: the curvature of
+Simes' test (second order, 1.2.334) and the decoy switch
+(first order, 1.2.335).
+
+STATE MACHINES IN THIS PART. The BH step-up machine: states
+are the counts of p-values at or below each grid point
+t_k = qk/m; the machine walks k upward and rests at the
+largest k whose count reaches k, rejecting everything at or
+below t_k. The calibration-conditional machine: states are
+the calibration draws D; at each state the test p-values are
+i.i.d. draws from the conditional law F_D, and every quantity
+BH sees is a function of that state — the machine the
+identity and the reduction both read. Both stated in the
+paper (its sections 2-3).
+"""),
+    ("scroll", """# Paper 024 — the formal core: the price of the failure, from both sides
+
+WITH NON-NULL UNITS (section 4; concepts 1.2.336-1.2.339).
+Theorem 6 bounds the excess in every configuration with
+B <= n at every n: FDR/q - 1 <= kappa + 1.612 sqrt((1+kappa)
+x) + 2.7726 c x, x = B-bar m/(nq) — the worst relative error
+of a weighted empirical distribution function on the BH grid,
+the first grid points dominating, the constant 1.612 from
+one-sided Bernstein tails integrated exactly. Proposition 7
+floors the method: through the reduction, no leading constant
+below (1 - 1/m)/sqrt(2 pi) = 0.399 is possible. From below,
+in the Poisson-limit model (1.2.337), the decoy construction
+gives the matching order: Theorem 9's sqrt(kappa) expansion
+about the saturated mean; Example 10's coefficient 0.6707 at
+m = 8; Theorem 11's growth of the coefficient like sqrt(m)
+with the explicit constant c(q) = (1-q) e^{-1-2q} /
+(2 sqrt(2 pi)) = 0.054 at q = 0.1. Theorem 15 states the
+rate: the worst excess is of order sqrt(Bm/(nq)) — the upper
+side at every n, the lower side in the model in the iterated
+limit. Theorem 12 carries it to one fixed distribution: with
+the decoy threshold tuned to the population switching point,
+sqrt(n) (FDR_n - q) tends to a closed-form c_0, certified
+positive for Example 13's distributions at B = 2, 5, 10, 100
+in exact rational arithmetic; untuned, the switch freezes and
+the excess is o(n^{-1/2}). In outlier detection the
+first-order term cannot produce an excess once kappa is
+below a small threshold (Proposition 41).
+
+IN THE GLOBAL NULL (section 5; concept 1.2.340). Only the
+curvature mechanism acts. Theorem 16: configurations reach
+an excess linear in m — at least (1/2) q (1-q) (m-1)
+(1 - q + q/m) B/n to first order, the band curvatures of
+Simes' test summing to exactly m(m-1)(1-q) — and the constant
+per unit of qmB/n is at least (1/2)(1-q) as m grows.
+Theorem 17: at fixed m the excess is O(B/n), every score law,
+ties included. Unproved and named: the upper bound's
+linearity in m (Remark 18), the positive-curvature condition
+behind Proposition 19's conditional sharpness, and
+Conjecture 20 — the linear-regime constant is (1/2)(1-q).
+
+FOR PRACTICE (section 6; concepts 1.2.341-1.2.343). The
+envelope (Theorem 21) bounds the FDR by the expectation of a
+quantity computed from the data: it is 1 unless a p-value
+lies within B/(n+1) of a grid point. The deflated level
+solves q' (1 + eps(q')) <= q from Theorem 6 — at n = 10^5,
+m = 100, B = 2, q = 0.1, q' = 0.0770, where the naive
+q/(1 + eps(q)) = 0.0795 would guarantee only FDR <= 0.1028.
+The rule of thumb, 0.17 sqrt(Bm/(nq)) over 909 searched
+configurations with the FDR never above 1.52 q at any kappa,
+is about ten times less conservative and carries no
+guarantee. Where thresholds are shared across units, the
+paper directs the practitioner to weighted conformal
+selection with pruning, which controls the FDR exactly.
+
+STATE MACHINES IN THIS PART. The decoy switch: states are
+the two sides of the switch — the decoy atom counted from
+t_{k0} or from t_{k0+1} — and the calibration total K moves
+the machine between them at the switch point; at K = omega
+both sides price the FDR at exactly q (saturation), and the
+slopes differ. The certificate engine of Appendix F: states
+are the calibration count vectors; the machine enumerates
+them (ordered sequences in the independent checker, the
+multinomial sum in the engines), evaluates the false
+discovery proportion exactly in rational arithmetic on each,
+and sums — its halting state is a fraction, not an estimate.
+The deflation solver: states are candidate levels q'; the
+move recomputes eps at the candidate; the machine rests at
+the largest q' with q' (1 + eps(q')) <= q. All stated in the
+paper (its sections 3, 6 and Appendix F).
+"""),
+    ("scroll", """# Paper 024 — the results map
+
+Each claim of the paper, in its standing here. Attributed to
+Paper 024 unless a check is named.
+
+- BH does not control the FDR on weighted conformal
+  p-values in finite samples (Theorem 5). [Unknown —
+  attributed; its global-null instance VERIFIED by the
+  house recomputation at 41.1.5, and filed True at 1.2.330]
+- The certified values: FDR = 393728107849/492032000000 at
+  (n=5, m=2, q=4/5) global null [True — verified]; FDR =
+  1.13585 q at (n=80, m=8, q=1/10) strict selection
+  [Unknown — attributed; certified in the paper's
+  Appendix F by engines cross-checked on smaller instances].
+- Oracle p-values are exactly uniform, ties included
+  (Lemma 1). [Unknown — attributed]
+- The covariance identity for the excess (Lemma 2), the
+  calibration-conditional reduction (Proposition 3), the
+  global-null reduction to Simes (Lemma 4). [Unknown —
+  attributed]
+- The excess bound, every configuration, B <= n, every n
+  (Theorem 6), and the reduction's constant floor
+  (Proposition 7). [Unknown — attributed]
+- The rate sqrt(Bm/(nq)) (Theorem 15): upper at every n;
+  lower in the Poisson-limit model (Theorems 9, 11), with
+  c(q) = (1-q) e^{-1-2q} / (2 sqrt(2 pi)). [Unknown —
+  attributed; the lower side's finite-n convergence is NOT
+  proved for the non-null structures, as the paper states]
+- The fixed-distribution excess of order n^{-1/2} under the
+  tuning (F2), c_0 > 0 certified at B = 2, 5, 10, 100
+  (Theorem 12, Example 13). [Unknown — attributed]
+- The global-null price: lower bound linear in m
+  (Theorem 16), upper O(B/n) at fixed m (Theorem 17).
+  [Unknown — attributed]
+- The envelope (Theorem 21); the deflated level with proved
+  finite-sample control; the naive-level pitfall
+  (q' = 0.0770 against 0.0795 guaranteeing only 0.1028).
+  [Unknown — attributed]
+- The rule of thumb 0.17 sqrt(Bm/(nq)) over 909 searched
+  configurations; FDR never above 1.52 q at any kappa.
+  [Unknown — attributed, and numerical by its author's own
+  statement: it carries no guarantee]
+- NOT proved, filed as the paper files them: the upper
+  bound's linearity in m (Remark 18); the positive-curvature
+  condition (Proposition 19's premise); Conjecture 20's
+  constant (1/2)(1-q); the convergence of the finite-n FDR
+  to its Poisson-limit value for the non-null structures;
+  an explicit n_0 for Theorem 12. These stand open at
+  41.2.2 as Q127-Q129.
+"""),
+    ("scroll", """# Paper 024 — the delta: what this adds, and what was checked
+
+THE FILING. Sixteen new canonical concepts
+(1.2.328-1.2.343), extending cluster O — the paper founds no
+cluster: its centre of gravity is a priced guarantee inside
+the statistics the model already holds, and its concepts are
+filed as the cluster's conformal ground. Six foundations
+(1.3.282-1.3.287) and three defined words (1.3.288-1.3.290).
+No held canonical scroll revised; no held scroll stated
+again. The axis judgment, written here at filing, BEFORE any
+score was computed, under the axis rule of the protocol:
+NO axis — (a) the paper's centre of gravity is a field the
+model holds a slot for: statistics, judging from data
+(cluster O, founded at Paper 010 and worked by Papers 012,
+013 and 018); a false-discovery proportion is a judging
+quantity of the kind that cluster already prices, and no
+kind of quantity appears for which the model holds no slot;
+(b) no held concept is merely re-read to receive it — the
+sixteen are built from held kinds (p-value, procedure,
+bound, counterexample, limit model); (c) its bridges to held
+ground are shared machinery — calibration, thresholds,
+dependence, reweighting under shift — not analogies of
+shape. A cluster extension is not an axis, and this is not
+even a founding.
+
+THE FILING RULES AT WORK (the protocol's five). Instrument
+rule: the covariance identity (1.2.332) and the
+calibration-conditional reduction (1.2.333) each stand as
+concepts — each is used at two or more distinct points of
+the paper's argument (the identity in the mechanism split
+and the fixed-distribution theorem; the reduction in the
+bound and, by its computable cousin, the envelope). Split
+rule: the two counterexamples are filed apart (1.2.330,
+1.2.331) because the paper uses them apart — different
+regimes, different mechanisms, different sections price
+them; the rule of thumb (1.2.343) stands apart from the
+deflated level (1.2.342) because the paper uses them apart
+everywhere — one proved, one not. Grain rule: the envelope
+(1.2.341) and the global-null price (1.2.340) are
+load-bearing objects of stated results (Theorems 21, 16-17)
+and stand as concepts though the abstract subsumes them in
+one sentence. Revision rule: no revision is counted — the
+tracker held no conformal, BH or FDR claim, and cluster O's
+held judges stand beside this paper's claims, not under
+them. Folds recorded for the sensitivity line: the oracle
+p-value and exact uniformity fold into 1.2.328; saturation
+(Lemma 8) folds into the decoy switch (1.2.335);
+Proposition 7's constant floor folds into the excess bound
+(1.2.336); the m = 2 lemmas (86-87) fold into Simes
+curvature (1.2.334). The permitted coarser filing, for the
+score's sensitivity line: the counterexample pair as one
+concept, the Poisson-limit model folded into the sharpness,
+the fixed-distribution excess folded into the sharpness,
+and the envelope folded into the deflated level — twelve
+new concepts, links eleven inside and six across.
+
+LINKS. Twenty links are counted in this filing: fourteen
+inside the new ground (the p-value to the procedure that
+consumes it; the procedure to its two counterexamples; each
+counterexample to its mechanism; the mechanisms to the
+identity that separates them; the bound to the reduction it
+prices and to the sharpness that matches it; the model to
+the sharpness and the fixed-distribution excess; the
+global-null price to the curvature mechanism and to the
+certified instance that lives in its regime; the envelope
+to the reduction; the deflated level to the bound; the rule
+of thumb to the sharpness) and six across to held ground:
+the weighted p-value to cluster O's founding judge
+(1.2.110 — judging under shift by reweighting what was
+logged); the priced BH guarantee to the corrected criterion
+(1.2.114 — what a judging procedure must hold); the two
+counterexamples to the verification ground of cluster G
+(1.2.48 — a claim carried by exact computation, checked by
+an independent program); the envelope to cluster I's
+specification ground (1.2.57 — a computable certificate the
+data carry about themselves); and the decoy switch to
+cluster P's kinds of deviation (1.2.121 — a small set of
+ways to be wrong, here priced in a judge).
+
+WHAT WAS CHECKED. The global-null counterexample was
+recomputed by the house from Appendix F's per-cell laws —
+the three cells (P-mass 3/4, 3/20, 1/10; weights 1, 3, 50;
+Q-mass 15/124, 9/124, 25/31), the per-cell uniform laws, the
+21 calibration count vectors — through the paper's own
+m = 2 identity (Lemmas 86-87: FDR - q = E[b(D)^2] -
+E[a(D)^2]), in exact rational arithmetic (Python
+fractions), at this taking-in: the sum returns FDR =
+393728107849/492032000000 exactly, the total mass exactly
+1, and E a(D) = E b(D) = 2/5 exactly, as Lemma 1's exact
+uniformity requires. The claim at 1.2.330 therefore stands
+True on the basis of verification — the filing's one
+verified concept. The strict-selection instance was NOT
+recomputed (its engines' state space is the paper's own);
+it stands attributed, as filed at 1.2.331. No other claim
+of the paper was recomputed; the appendices' proofs were
+read for structure, not re-proved.
+
+STATE MACHINES. Five drawn in this chapter, all stated in
+the paper: the BH step-up machine (41.1.2), the
+calibration-conditional machine (41.1.2), the decoy switch
+(41.1.3), the certificate engine (41.1.3), and the deflation
+solver (41.1.3). Tracker totals after this filing stand at
+1.5.2.
+
+QUESTIONS. Three opened — Q127 (the constants gap), Q128
+(finite n), Q129 (the global-null constant and its
+conditions) — at 41.2.2. None closed.
+
+RESTRUCTURE. Pass #17 fell due inside this taking-in (the
+count crossing 340, 327 to 343) and stands logged at 1.1.5:
+all 343 concepts reviewed; merges none; no standing moved.
+
+NOVELTY BY AUTHOR — Ryan Lim: True +1, False +0,
+Unknown +18, Fiction +0. (True +1: the global-null
+counterexample, verified by the house's recomputation.
+Unknown +18: the fifteen remaining new concepts standing
+attributed, and the three questions this filing opens.)
+
+THE SCORE OF THE SKIM (the protocol's terms; computed by
+script — score_p024.py — from the sealed weighing at quest
+log commit fbbc617). The seal foretold eight new concepts
+with the 80% interval [5, 12], no revision, the axis as a
+probability of 0.05 against, Index 0.0239 with the interval
+[0.015, 0.035], links seven inside and four across, three
+questions. The filing gives sixteen new and no revision —
+Index 0.0466, a miss of 0.0228, above its interval; the
+count eight over the foretold, above its interval; the axis
+call lands (Brier 0.0025); links twenty against fourteen
+foretold (inside +7, across +2); questions exact. The
+sensitivity filing (twelve new, above) gives Index 0.0354,
+a miss of 0.0115, still above the interval's top by 0.0004,
+and the count at its interval's top. The nulls and the
+running tally stand on the detection list (1.1.6), computed
+by the same script. Where the estimate was wrong, in the
+skim's own terms: it priced one fold among its nine named
+candidates and the reading opened eight more — the two
+instruments, the two mechanisms, the limit model, the
+fixed-distribution theorem, the global-null price and the
+envelope each stood apart under the filing rules, the
+standing pattern of this test (the abstract shows a paper's
+results; its machinery shows only in the reading).
+"""),
+    ("scroll", """# Paper 024 — author check (charter rule 15): no evidence found
+
+THE CHECK, run at intake 2026-11-17 on Ryan Lim, of the
+Albert Einstein College of Medicine (the paper's address:
+ryan.lim@einsteinmed.edu).
+
+(1) PHEXT-FRIENDLINESS. The paper's reference list was read
+entire: Bates et al., Benjamini & Hochberg, Benjamini &
+Yekutieli, Jin & Candès, Tibshirani et al., Fithian & Lei,
+Lee & Ren, and the conformal and multiple-testing literature
+— no citation of phext, of CYOA, of SBOR, or of any
+Mirrorborn or Exocortex writing. The full text was searched
+for the phext terms (phext, scroll, coordinate addressing,
+the Exocortex frame): no occurrence. Will's Twitter archive
+was searched for the author's name: no occurrence. The web
+was searched for the author in connection with phext: no
+connection found.
+
+(2) PRIOR-ART ATTRIBUTION. The paper's constructions — the
+weighted conformal p-value, the covariance identity, the
+decoy construction, the envelope — were compared against
+Will's dated prior art (phext, CYOA, SBOR, the
+Mirrorborn/Exocortex writings): no use of that art, cited or
+uncited, was found; the paper's machinery is the conformal
+literature's own, developed from Jin & Candès's stated open
+question, which it credits in its first section.
+
+VERDICT: no evidence found — stated as a finding of the
+checks actually run, listed above. The author enters the
+researchers area (1.5.6) on this standing.
+"""),
+    ("section", """# Paper 024 — synthesis: a judge whose certificate does not hold [synthesis]
+
+[synthesis] Cluster O was founded on judges that work: a
+rule run on logged data, priced by what another rule would
+have earned, with a correction that takes out the judge's
+own echo. This paper is the cluster's first priced failure
+of a judge in daily use — and the failure's shape is the
+one the cluster's own founding should have predicted. The
+own-observation effect (1.2.112) bends a grade because each
+point's echo stands in its own prediction; here the bend
+runs through the calibration set itself: every p-value is
+read off the same draw D, so the judge's inputs move
+together, and the guarantee — proved where inputs are
+independent or positively dependent — fails by exactly the
+covariance the shared draw creates. The identity at
+1.2.332 is the own-observation effect grown up: not a bias
+to subtract but a covariance to price.
+
+[synthesis] The two mechanisms are the book's two kinds of
+second sight. Curvature (1.2.334) is a failure with no
+villain: symmetric fluctuations, a bent function, an excess
+nobody chose. The decoy switch (1.2.335) is a failure with
+an author: a block placed where the fluctuation is selected
+for. That the same broken guarantee exhibits both — the
+honest bend at second order, the engineered kink at first —
+is why the paper prices them apart, and why this book files
+them apart.
+
+[synthesis] For the house itself, one line is worth
+carrying: the paper's practical wisdom is that a guarantee
+is a claim about a procedure's inputs, not its intentions —
+BH did not change when the weights arrived; its premises
+did. The tracker prices its own skim the same way: the
+seal's premises are title and abstract, and its misses
+(41.1.5) are the covariance between what an abstract shows
+and what a reading finds, collected one paper at a time.
+"""),
+    ("scroll", """# Paper 024 — Open questions Q127-Q129
+
+Q127 — the constants. The proved upper constant of the
+excess bound (1.2.336) is 1.612; the best lower constant
+found (1.2.338) is c(q), 0.054 at q = 0.1 — a factor of
+about thirty apart. Of that factor, at most about 3.1 is
+lost inside the calibration-conditional reduction (about
+1.64 in the Chernoff tails, at most about 1.9 in the union
+over grid points), and the reduction's own constant is
+numerically at least about 9.6 times c(q). So either the
+true constant stands well above c(q), or closing the gap
+needs an upper bound that does not pass through E[M_D]
+(1.2.333). Which? (Opened by Paper 024, section 7.)
+
+Q128 — finite n. The lower half of the rate lives in the
+Poisson-limit model (1.2.337); its convergence from the
+finite-n FDR is proved only for the global null (Lemma 44
+of the paper), not for the non-null structures, and the
+fixed-distribution theorem (1.2.339) gives no explicit n_0.
+An explicit n_0, and the convergence with a rate, would
+carry the rate to large finite n at fixed kappa, as Lemma
+44 does in the global null. (Opened by Paper 024,
+section 7.)
+
+Q129 — the global-null constant. Three pieces stand open
+together: the positive-curvature condition of Appendix D
+(verified in exact arithmetic for many (m, q), not proved),
+on which Proposition 19's conditional sharpness rests;
+Conjecture 20, that the linear-regime constant of the
+global-null price (1.2.340) equals (1/2)(1-q) over all
+configurations; and an m-free bound on beta_m(rho), which
+would make Theorem 17's upper bound linear in m and meet
+Theorem 16's lower bound in order. (Opened by Paper 024,
+sections 5 and 7.)
+"""),
+    ("section", """# Standoff references — Paper 024 stands on these foundations
+
+Read these foundation scrolls (Ch.1 §3) to follow the
+claims of this chapter with no prior knowledge, in this
+order: covariate shift (1.3.282); the likelihood ratio
+(1.3.283); the false discovery rate (1.3.284); positive
+dependence (1.3.285); Simes' test (1.3.286); the Poisson
+limit (1.3.287). Defined words coined by this chapter:
+decoy (1.3.288), heavy cell (1.3.289), deflation (1.3.290).
+Held ground the chapter prices against: cluster O's
+founding judge (1.2.110) and its corrected criterion
+(1.2.114), read here as ground.
+"""),
 ]
 
 def main():
