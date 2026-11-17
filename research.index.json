@@ -6,22 +6,22 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 53981,
-  "title": "World-model narrative \u2014 v36 (after Study S015, 2026-11-16)"
+  "chars": 55617,
+  "title": "World-model narrative \u2014 v37 (after Paper 024, 2026-11-17)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 30046,
+  "chars": 31122,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 42486,
+  "chars": 44305,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 81080,
+  "chars": 85159,
   "title": "Concept map and restructuring log"
  },
  {
@@ -1665,8 +1665,88 @@
   "title": "The unseen suite and the leave-one-out price \u2014 an"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.328",
+  "chars": 1688,
+  "title": "Concept: The weighted conformal p-value"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.329",
+  "chars": 1141,
+  "title": "Concept: The Benjamini-Hochberg procedure, priced"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.330",
+  "chars": 1566,
+  "title": "Concept: The global-null counterexample \u2014 the guarantee fails, certified and verified"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.331",
+  "chars": 1148,
+  "title": "Concept: The strict-selection counterexample \u2014 the failure at a working level"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.332",
+  "chars": 1192,
+  "title": "Concept: The covariance identity \u2014 the excess, exactly"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.333",
+  "chars": 1004,
+  "title": "Concept: The calibration-conditional reduction \u2014 the excess as a worst ratio"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.334",
+  "chars": 1293,
+  "title": "Concept: Simes curvature \u2014 the second-order mechanism"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.335",
+  "chars": 1343,
+  "title": "Concept: The decoy switch \u2014 the first-order mechanism"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.336",
+  "chars": 1308,
+  "title": "Concept: The excess bound \u2014 the failure, priced from above"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.337",
+  "chars": 1094,
+  "title": "Concept: The Poisson-limit heavy-cell model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.338",
+  "chars": 1319,
+  "title": "Concept: The sharpness \u2014 the bound's order is the right order"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.339",
+  "chars": 1321,
+  "title": "Concept: The fixed-distribution excess \u2014 the failure at one fixed law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.340",
+  "chars": 1449,
+  "title": "Concept: The global-null price \u2014 smaller, and linear in m below"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.341",
+  "chars": 1049,
+  "title": "Concept: The envelope \u2014 a bound the practitioner can compute"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.342",
+  "chars": 1049,
+  "title": "Concept: The deflated level \u2014 the proved repair, and its pitfall"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.343",
+  "chars": 1281,
+  "title": "Concept: The rule of thumb \u2014 the price practice actually sees, unproved"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 4229,
+  "chars": 4482,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3070,6 +3150,51 @@
   "title": "Foundation: scaling law \u2014 a fitted formula that prices a"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.282",
+  "chars": 548,
+  "title": "Foundation: Covariate shift"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.283",
+  "chars": 549,
+  "title": "Foundation: Likelihood ratio (the weight)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.284",
+  "chars": 504,
+  "title": "Foundation: False discovery rate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.285",
+  "chars": 621,
+  "title": "Foundation: Positive dependence (PRDS)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.286",
+  "chars": 533,
+  "title": "Foundation: Simes' test"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.287",
+  "chars": 584,
+  "title": "Foundation: Poisson limit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.288",
+  "chars": 463,
+  "title": "Defined word: decoy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.289",
+  "chars": 477,
+  "title": "Defined word: heavy cell"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.290",
+  "chars": 371,
+  "title": "Defined word: deflation"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 32775,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
@@ -3106,27 +3231,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 75571,
+  "chars": 77448,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 19250,
+  "chars": 19544,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 9902,
+  "chars": 10574,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 26457,
+  "chars": 27851,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 32900,
+  "chars": 33944,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -4563,5 +4688,50 @@
   "coordinate": "1.1.1/1.1.1/40.3.1",
   "chars": 978,
   "title": "Standoff references \u2014 Study S015 (Chapter 40)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.1",
+  "chars": 3204,
+  "title": "Paper 024 \u2014 Almost Controlled: The FDR of Benjamini-Hochberg on Weighted Conformal p-Values (Lim)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.2",
+  "chars": 3058,
+  "title": "Paper 024 \u2014 the formal core: the setting, the reductions, and the failure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.3",
+  "chars": 3771,
+  "title": "Paper 024 \u2014 the formal core: the price of the failure, from both sides"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.4",
+  "chars": 2393,
+  "title": "Paper 024 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.5",
+  "chars": 7356,
+  "title": "Paper 024 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.1.6",
+  "chars": 1415,
+  "title": "Paper 024 \u2014 author check (charter rule 15): no evidence found"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.2.1",
+  "chars": 1854,
+  "title": "Paper 024 \u2014 synthesis: a judge whose certificate does not hold [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.2.2",
+  "chars": 1651,
+  "title": "Paper 024 \u2014 Open questions Q127-Q129"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/41.3.1",
+  "chars": 593,
+  "title": "Standoff references \u2014 Paper 024 stands on these foundations"
  }
 ]

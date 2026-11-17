@@ -982,3 +982,14 @@ quantizers
 codebook
 shrinkage
 coreset
+benjamini
+hochberg
+yekutieli
+fithian
+candès
+lim
+einsteinmed
+bernstein
+chernoff
+simes
+poisson

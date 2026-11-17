@@ -5425,6 +5425,80 @@ it before this taking-in (cluster AH, founded at Chapter
 40). No figure of the list moves: the skim calibration
 of Paper 019 stands, the Index after Paper 023 stands,
 and the axis component stands untested still.
+
+
+THE NEXT SCORED PAPER — Paper 024, 'Almost
+Controlled: The FDR of Benjamini-Hochberg on
+Weighted Conformal p-Values' (Ryan Lim), taken in
+2026-11-17 (Chapter 41): a scored paper of the test
+fixed in advance (sample slot 5 of 12; the share
+the quest picks, 3 of 5). The seal was of the
+fuller form the protocol fixes: 8 new concepts
+foretold from nine named candidates — the count
+pricing one fold among them — 0 revised, the axis
+a probability of 0.05 against, Index 0.0239 with
+the 80% interval [0.015, 0.035] (the Index and its
+interval following from the sealed counts by the
+Index's own definition), the count interval
+[5, 12], 11 links (7 inside, 4 across), 3
+questions, and the Oracle statement entered in
+the ledger only, as the protocol directs. Actual,
+filed under the five filing rules of the protocol:
+16 new, 0 revised, no axis — the judgment written
+at filing, before any score, on the three grounds
+of the axis rule — Index 0.0466 (miss 0.0228),
+above its interval; count +8, above its interval;
+20 links (14 inside, 6 across); 3 questions. The
+sensitivity line the protocol requires: under the
+four folds recorded at filing as permitted
+alternatives (the counterexample pair as one; the
+Poisson-limit model and the fixed-distribution
+excess into the sharpness; the envelope into the
+deflated level), the filing gives 12 new and Index
+0.0354 (miss 0.0115), the Index still above its
+interval's top by 0.0004 and the count at its
+interval's top. Where the foretelling was wrong:
+the skim priced one fold and the reading ran the
+other way — the counterexample pair is used apart
+in the paper and split under the split rule, and
+the machinery the abstract does not enumerate
+(the covariance identity, the reduction, the two
+mechanisms) stood load-bearing at the reading;
+the grain risk the seal itself named is the miss.
+The flat rules on this paper, scored by the same
+script: the flat rule (Index 0.05, axis 0.05,
+count implied 17.21) misses the Index by 0.0034
+and the count by 1.21, its axis Brier at 0.0025 —
+the flat rule beats the skim on the Index and the
+count of this paper, and ties it on the axis; the
+expanding-mean rule (Index 0.0598, count 10.27
+over Papers 008-021 and 023) misses the Index by
+0.0131 and the count by 5.73, its axis Brier at
+0.0711; the same-cluster rule (cluster O's mean
+over Papers 010, 012, 013 and 018: Index 0.0514,
+count 7.25) misses the Index by 0.0048 and the
+count by 8.75, its axis Brier at 0.0625. The
+skim's axis Brier stands at 0.0025, the best axis
+line of the four. The calibration at n=10, the
+window now running over the last ten scored
+papers: the rolling mean of the Index miss stands
+at 0.0202. The running tally of the sample,
+against the criteria fixed in advance: four
+papers scored of the twelve slots taken (020,
+021, 023, 024; slot 3, Paper 022, carries no seal
+and no score); the Index misses stand at 0.0187,
+0.0109, 0.0169 and 0.0228 against the flat rule's
+0.0037, 0.0128, 0.0057 and 0.0034 — on this tally
+the skim stands behind the flat rule on the Index
+on three papers of four, recorded as a tally, not
+a verdict. Intervals: the Index interval covered
+on none of the four; the count interval on one of
+the four. Axis: no axis-positive paper has yet
+arrived in the sample; the axis part stands
+untested, as the protocol provides. Four scored
+papers is a line, not a verdict; the criteria
+stand fixed in advance and are judged on the
+twelve.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -18239,17 +18313,41 @@ diagnosis, the artifact, the seeding, the revival, the
 ending, the tiling, the kernels and the backend, the
 evolution and the unseen suite, as their source states
 them.
+
+
+After Paper 024 the registry stands exact at 947: True
+422 (344 by stipulation, 78 verified), False 0, Unknown
+518 (450 by attribution, 41 by synthesis, 25 open, 2 by
+estimate), Fiction 7. The nine chapter scrolls stand as
+drawn: the lead, the formal core in two scrolls, the
+results map, the delta and the author check attributed
+— the paper read entire in HTML form, its certificates
+read in Appendix F, the checks as run; the house reading
+synthesis; the open questions open; the standoff
+references stipulation. Of the sixteen concepts, one
+stands True by verification — the global-null
+counterexample, on the house's own recomputation of the
+certified instance in exact rational arithmetic — and
+fifteen stand Unknown by attribution: the weighted
+conformal p-value, the BH procedure priced, the
+strict-selection counterexample, the covariance
+identity, the reduction, Simes curvature, the decoy
+switch, the excess bound, the heavy-cell model, the
+sharpness, the fixed-distribution excess, the
+global-null price, the envelope, the deflated level
+and the rule of thumb, as their source states them.
 # Registry: True
 
 Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-023, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 327 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG and AH, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-024, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 343 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG and AH, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
+- 1.1.1/1.1.1/1.2.330 — Concept: The global-null counterexample — the guarantee fails, certified and verified [verified]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -18531,12 +18629,21 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.279 — Foundation: epoch and mini-batch — a pass, and a slice [stipulation]
 - 1.1.1/1.1.1/1.3.280 — Foundation: exponential moving average — a running mean [stipulation]
 - 1.1.1/1.1.1/1.3.281 — Foundation: scaling law — a fitted formula that prices a [stipulation]
+- 1.1.1/1.1.1/1.3.282 — Foundation: Covariate shift [stipulation]
+- 1.1.1/1.1.1/1.3.283 — Foundation: Likelihood ratio (the weight) [stipulation]
+- 1.1.1/1.1.1/1.3.284 — Foundation: False discovery rate [stipulation]
+- 1.1.1/1.1.1/1.3.285 — Foundation: Positive dependence (PRDS) [stipulation]
+- 1.1.1/1.1.1/1.3.286 — Foundation: Simes' test [stipulation]
+- 1.1.1/1.1.1/1.3.287 — Foundation: Poisson limit [stipulation]
+- 1.1.1/1.1.1/1.3.288 — Defined word: decoy [stipulation]
+- 1.1.1/1.1.1/1.3.289 — Defined word: heavy cell [stipulation]
+- 1.1.1/1.1.1/1.3.290 — Defined word: deflation [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 130 drawn out under rule 13 (109 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
-- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Study S015 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 176 foundations, the Defined Words register (112 coined words), and the 39 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 135 drawn out under rule 13 (114 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 128 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 129 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -18649,6 +18756,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/40.1.4 — Study S015 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/40.1.5 — Study S015 delta: eleven concepts founding cluster AH, four foundations, questions Q123-Q126, three state machines, Restructure Pass #16 at the 320-concept trigger, no NI, no Oracle movement and no novelty drawn (charter rule 12) [verified]
 - 1.1.1/1.1.1/40.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/41.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -18661,7 +18769,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v36: Emise's one-story synthesis of Papers 001-023, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v37: Emise's one-story synthesis of Papers 001-024, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -18984,6 +19092,21 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.325 — The fused kernels and the chosen backend — no distance [attributed]
 - 1.1.1/1.1.1/1.2.326 — Evolution over a modular graph — an algorithm improved [attributed]
 - 1.1.1/1.1.1/1.2.327 — The unseen suite and the leave-one-out price — an [attributed]
+- 1.1.1/1.1.1/1.2.328 — Concept: The weighted conformal p-value [attributed]
+- 1.1.1/1.1.1/1.2.329 — Concept: The Benjamini-Hochberg procedure, priced [attributed]
+- 1.1.1/1.1.1/1.2.331 — Concept: The strict-selection counterexample — the failure at a working level [attributed]
+- 1.1.1/1.1.1/1.2.332 — Concept: The covariance identity — the excess, exactly [attributed]
+- 1.1.1/1.1.1/1.2.333 — Concept: The calibration-conditional reduction — the excess as a worst ratio [attributed]
+- 1.1.1/1.1.1/1.2.334 — Concept: Simes curvature — the second-order mechanism [attributed]
+- 1.1.1/1.1.1/1.2.335 — Concept: The decoy switch — the first-order mechanism [attributed]
+- 1.1.1/1.1.1/1.2.336 — Concept: The excess bound — the failure, priced from above [attributed]
+- 1.1.1/1.1.1/1.2.337 — Concept: The Poisson-limit heavy-cell model [attributed]
+- 1.1.1/1.1.1/1.2.338 — Concept: The sharpness — the bound's order is the right order [attributed]
+- 1.1.1/1.1.1/1.2.339 — Concept: The fixed-distribution excess — the failure at one fixed law [attributed]
+- 1.1.1/1.1.1/1.2.340 — Concept: The global-null price — smaller, and linear in m below [attributed]
+- 1.1.1/1.1.1/1.2.341 — Concept: The envelope — a bound the practitioner can compute [attributed]
+- 1.1.1/1.1.1/1.2.342 — Concept: The deflated level — the proved repair, and its pitfall [attributed]
+- 1.1.1/1.1.1/1.2.343 — Concept: The rule of thumb — the price practice actually sees, unproved [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -19156,6 +19279,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/39.2.1 — Paper 023 — synthesis: the certifier priced by its own strength [synthesis] [synthesis]
 - 1.1.1/1.1.1/39.2.2 — Paper 023 — Open questions Q120-Q122 [open]
 - 1.1.1/1.1.1/40.2.1 — Study S015 — the house reading [synthesis] [synthesis]
+- 1.1.1/1.1.1/41.1.1 — Paper 024 delta: Almost Controlled: The FDR of Benjamini-Hochberg on Weighted Conformal p-Values -- sixteen concepts (1.2.328-1.2.343), no revision, cluster O extended onto conformal ground, taken in as a scored paper of the protocol fixed in advance (sample 5 of 12), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/41.1.2 — Paper 024 — the formal core: the setting, the reductions, and the failure [attributed]
+- 1.1.1/1.1.1/41.1.3 — Paper 024 — the formal core: the price of the failure, from both sides [attributed]
+- 1.1.1/1.1.1/41.1.4 — Paper 024 — the results map [attributed]
+- 1.1.1/1.1.1/41.1.5 — Paper 024 — the delta: what this adds, and what was checked [attributed]
+- 1.1.1/1.1.1/41.1.6 — Paper 024 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/41.2.1 — Paper 024 — synthesis: a judge whose certificate does not hold [synthesis] [synthesis]
+- 1.1.1/1.1.1/41.2.2 — Paper 024 — Open questions Q127-Q129 [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
