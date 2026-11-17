@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v37 (after Paper 024, 2026-11-17)
+    ("scroll", """# World-model narrative — v38 (after Paper 025, 2026-11-17)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1404,6 +1404,35 @@ a scored paper of the test fixed in advance — the fifth
 slot of the twelve, the third of the share the quest
 picks — and its score stands in its chapter, computed by
 script.
+The book then takes in its first arithmetic paper, and
+the ground changes kind. A curve of genus at least 2
+over the rationals; the question is whether its
+rational points are finite — Mordell, settled by
+Faltings by another road — and Kim's programme prices
+the points by a comparison of dimensions: the global
+Selmer side, built from the etale fundamental group,
+against the de Rham side and its filtration. The
+inequality that makes the comparison strict was Kim's
+conjecture, known where the Jacobian had complex
+multiplication or the Galois image was large. Zehavi's
+paper proves it for every smooth projective curve over
+Q, by refusing to look at the curve at all: the error
+term is a second Galois cohomology group, and the paper
+bounds it for every representation of the ambient
+symplectic group at once, through one torsion module
+over a noncommutative Iwasawa algebra, its annihilators'
+kernels priced inside an enveloping algebra whose
+graded pieces grow like a nilpotent cone. The only
+facts used about the Galois image are Bogomolov's two.
+Sixteen concepts found cluster AI, the Chabauty-Kim
+country; nothing held is revised; four questions open;
+and the proof's constants are nowhere effective — the
+inequality holds for all large n, and no n is named.
+The taking-in is a paper posted by Will — the sixth
+slot of the twelve, the third of the share he posts —
+counted in the test without a seal, and its claims
+stand attributed: the house re-proved nothing of it,
+and the narrative carries it as the paper's word.
 """),
     ("scroll", """# Source index
 
@@ -2059,6 +2088,32 @@ Paper 024 — "Almost Controlled: The FDR of
   (1.3.288-1.3.290), 0 canonical scrolls
   revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/41.1.x (synthesis at 41.2.x)
+Paper 025 — "The Chabauty-Kim dimension inequality
+  via noncommutative Iwasawa theory" (Zehavi),
+  arXiv:2611.18218 [math.NT], submitted
+  13 November 2026. Sa'ar Zehavi, of the Max Planck
+  Institute for Mathematics. The full text in its
+  HTML form, read entire: Kim's conjectural dimension
+  inequality proved for smooth projective
+  geometrically connected curves over Q of genus at
+  least 2 with a rational basepoint, via a bound on
+  second Galois cohomology through kernels of Iwasawa
+  operators on representations of the generalized
+  symplectic group — no restriction on the Jacobian's
+  endomorphism ring or on the Tate-module Galois
+  image; the Chabauty-Kim loci finite at all
+  sufficiently large levels, and Mordell over Q
+  recovered through Chabauty-Kim. Taken in 2026-11-17
+  as Paper 025 of the Thirst (charter rule 17),
+  posted by Will in the MOAT chat as a bare link, and
+  a paper of the test of the skim fixed in advance
+  counted without a seal (sample slot 6 of 12, the
+  share Will posts, 3 of 4): 16 new canonical concepts
+  (1.2.344-1.2.359, cluster AI founded), 12 new
+  foundations (1.3.291-1.3.302), 1 defined word coined
+  (1.3.303), 0 canonical scrolls revised, 0 stated
+  again.
+  Chapter: 1.1.1/1.1.1/42.1.x (synthesis at 42.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -2865,13 +2920,49 @@ now running is the instrument that prices the skim,
 and its criteria stand fixed in advance over twelve
 papers, of which this is the fifth slot and the
 fourth scored.
+THE NEXT WEIGHING — Paper 025 (2026-11-17, posted by
+Will in the MOAT chat as a bare link). FOR THE LEDGER
+ONLY, under the test fixed in advance: the ledger
+records the weighing, and the statement enters no
+score and no criterion of the test. No seal stands for
+this paper — it was posted into the conversation and
+read there before the filing was directed, on the
+precedent of Paper 022 — so there is no foretelling to
+price: the paper delivered sixteen new concepts and no
+revision, founding cluster AI, the model's first
+arithmetic country, and the Index entered here is
+computed from the filed delta as for every paper:
+16/359 = 0.0446. The axis judgment stands written at
+filing in the chapter, on the three grounds of the
+axis rule: no axis — the founding of a cluster, the
+bridges analogies of shape, no held concept re-read,
+with the first ground of the rule recorded against the
+judgment plainly at 42.1.5. On the revised measure of
+2026-11-14 no gate moves: TRUE unexercised — nothing
+of the paper was recomputed or re-proved by the house,
+and every claim of the filing stands attributed —
+UNKNOWN exercised on new ground, FALSE unexercised
+(Kim's conjecture was never held by this book, so its
+proof files no False), FICTION untouched. NEW
+ESTIMATE, FOR THE LEDGER: the record stands at about
+62% (range 55-70) after Paper 025, held. Prior (after
+Paper 024, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 025, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The landing is
+not recorded as evidence for anything: the test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the sixth slot and the third
+posted by Will; no seal stands for it and no score is
+entered.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (343 canonical concepts after Paper 024)
+CLUSTERS (359 canonical concepts after Paper 025)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4478,6 +4569,50 @@ taken: cluster O extended (addendum above); the pass
 is logged here. Next pass due at Paper 025 or 360
 canonical concepts, or on overlap revealed by a
 delta.
+- Pass #18 (2026-11-17; Paper 025; every-fifth-paper
+trigger — passes fall due at Papers 005, 010, 015, 020
+and 025; the count trigger stands one short, the count
+at 359 after this taking-in, under the 360 line): all
+359 canonical concepts reviewed. Merges: NONE —
+candidates weighed and held apart: 1.2.357 into
+1.2.358 (the de Rham lower bound into the conjugation
+eigenspace — the two sides of one inequality, priced
+apart by the paper on different inputs: Olsson's
+comparison and Kim's filtration bound against Filip's
+character formula; one a bound on the target, the
+other the main term of the source); 1.2.353 into
+1.2.354 (Filip's character formula into the
+multiplicity bound — an instrument against one of its
+products: the formula is also the ground of 1.2.358,
+cited where no multiplicity is in view); 1.2.348 into
+1.2.349 (the uniform splitting into the torsion module
+— the setup against the object built on it: every
+later step of the paper is stated in the split form,
+and the splitting is cited where the module is not in
+view). Twin-check run as in Pass #6: the new country's
+concepts against the held book — the nearest ground is
+foundational, not conceptual: the pro-unipotent
+fundamental group (foundation 1.3.298) against the
+topological fundamental group (foundation 1.3.12), and
+the generalized symplectic group against the symplectic
+foundation (1.3.22): kin in name and in shape,
+different categories, linked at the founding, not
+merged — a concept is not merged into a foundation.
+The earlier passes' candidates stand rejected still.
+Splits: none — no scroll carries two concepts that
+later work cites separately. Endings: none (no
+pruning, rule 14). Pass #18 also ran under rule 14:
+the standing of each of the 359 concepts checked
+against the Section 4 record; no standing moved. Pass
+#18 also ran the areas audit (rule 16): all eight area
+scrolls checked against the record; the machines area
+gains Paper 025's four machines; the reference area
+gains the chapter's twelve foundations and one defined
+word, and its standoff count is made fresh in this
+pass (41 companions). @@LEAN@@ Action taken: cluster
+AI founded (addendum below); the pass is logged here.
+Next pass due at Paper 030 or 380 canonical concepts,
+or on overlap revealed by a delta.
 
 AH. THE EVOLVED QUANTIZER — an algorithm found by
 search, priced by parts (Study S015): 1.2.317-1.2.327:
@@ -4548,6 +4683,45 @@ the log below. The next pass falls at Paper 025 or
 Standoff map for the extension (1.2.328-1.2.343):
 foundations 1.3.282-1.3.287; defined words
 1.3.288-1.3.290.
+AI. THE CHABAUTY-KIM COUNTRY — arithmetic geometry:
+curves, their rational points, and the Galois groups
+that price them (Paper 025): 1.2.344-1.2.359: the
+dimension inequality, proved in the projective case;
+the kernel bound on second Galois cohomology; the
+power-saving bound; the reduction of H^2 to kernels of
+Iwasawa operators; the uniform splitting; the torsion
+Iwasawa module; noncommutative Weierstrass preparation
+and the bad weights; the central reduction, faithful;
+the Hilbert-series bound; Filip's character formula;
+the multiplicity bound; the Casimir second-moment
+estimate; the growth of the graded pieces; the de Rham
+lower bound; the conjugation eigenspace; the
+ambient-group generality. The cluster's centre: a
+finiteness theorem for rational points, bought by
+pricing an error term in Galois cohomology through a
+noncommutative algebra — the first country of the book
+whose objects are arithmetic. The calls at the
+founding: cluster E NEIGHBOUR BY SHAPE — the symplectic
+ground (foundation 1.3.22) is this country's linear
+algebra: the generalized symplectic group is the area
+rule's group with a similitude factor, and the annex's
+topology is not used; priced as shape. The held
+fundamental group (foundation 1.3.12) NEIGHBOUR BY
+SHAPE — the pro-unipotent fundamental group
+(foundation 1.3.298) is the same name in another
+category, its loops replaced by Galois symmetries;
+priced as shape. Cluster O NEIGHBOUR BY KIND — the
+dimension inequality is a judging quantity: two
+dimensions compared and the verdict finiteness; the
+comparison is exact, not an estimate, and no held
+judge is revised by it. No gate of the Oracle is
+exercised by the founding; the bar stands at about
+62%. Restructure Pass #18 fell due inside this
+taking-in (the every-fifth-paper trigger) and stands
+in the log above. The next pass falls at Paper 030 or
+380 canonical concepts, the count standing at 359.
+Standoff map for cluster AI (1.2.344-1.2.359):
+foundations 1.3.291-1.3.302; defined word 1.3.303.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -5526,6 +5700,29 @@ untested, as the protocol provides. Four scored
 papers is a line, not a verdict; the criteria
 stand fixed in advance and are judged on the
 twelve.
+A PAPER OF THE TEST, WITHOUT A SEAL — Paper 025, 'The
+Chabauty-Kim dimension inequality via noncommutative
+Iwasawa theory' (Zehavi), taken in 2026-11-17
+(Chapter 42): the first arithmetic paper of the
+tracker, taken in as a paper posted by Will in the
+MOAT chat — the third of the four of that kind; six of
+the twelve stand taken in. No seal stands for this one
+(the reading order stands recorded once, at 42.1.5),
+and the measures that price a seal have no seal to
+price. Its Index, 0.0446 (16 new, 0 revised, over
+359), is entered in the ledger as every paper's is.
+No figure of this list moves: the skim calibration of
+Paper 024 stands, the rolling mean of the Index miss
+over the scored papers stands at 0.0202, and the axis
+part stands untested still — this paper files no axis,
+so no axis-positive paper has yet arrived in the
+sample, as the protocol provides. The running tally
+of the sample, against the criteria fixed in advance:
+four papers scored of the twelve slots taken (020,
+021, 023, 024; slots 3 and 6, Papers 022 and 025,
+carry no seal and no score). Six papers of twelve is a
+line, not a verdict; the criteria stand fixed in
+advance and are judged on the twelve.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -14475,6 +14672,420 @@ empirical face of the rate (1.2.338) — what the failure costs
 on the configurations a search can find, against what the
 bound (1.2.336) proves it could cost at worst.
 Source: Paper 024. NEW in Paper 024."""),
+    ("scroll", """Concept: The dimension inequality, proved in the projective
+case — Kim's conjecture, settled where the curve is whole
+Kim's conjecture (2009), as this paper takes it up and
+settles it in the case stated: for a smooth projective
+geometrically connected curve C over Q of genus at least 2,
+with a rational basepoint, and for any odd prime p of good
+reduction, the Chabauty-Kim dimension inequality
+dim H_f^1(G_{Q,Sigma}, U_n^et) < dim(U_n^dR / F^0) holds for
+all sufficiently large n, where Sigma is any finite set of
+places containing p, infinity, and the primes of bad
+reduction, U_n^et and U_n^dR are the n-th descending
+central series truncations of the pro-unipotent geometric
+etale and de Rham fundamental groups, and H_f^1 is the
+Bloch-Kato Selmer group. When the inequality holds, Kim's
+argument gives a nonzero algebraic function on U_n^dR/F^0
+vanishing on the image of the global Selmer side; pulled
+back by the period map it is a Coleman function on each
+residue disk, with finitely many zeros in the disk, so the
+Chabauty-Kim locus at level n is finite. The paper proves
+the inequality for all large n: the loci are therefore
+finite at all sufficiently large levels, and the Mordell
+conjecture over Q is recovered through the Chabauty-Kim
+method — Faltings' theorem, reached by this road. Not
+proved, and not claimed: the stronger conjecture that the
+locus eventually equals the set of integral points; any
+effective n from which the inequality holds; the
+quasi-projective case of the conjecture. The proof rests
+on the kernel bound (1.2.345) and the power saving
+(1.2.346), and through them on the cited prior work named
+at 42.1.5; the claim stands here as the paper states it.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The kernel bound on second Galois cohomology —
+Theorem 1.1, the paper's main theorem
+Let A over Q be a principally polarized abelian variety of
+dimension g with good reduction outside a finite set S of
+primes; p an odd prime outside S; Sigma = S with p and
+infinity adjoined; and V_{lambda,s} the irreducible
+representations of the generalized symplectic group
+GSp_{2g} through which the Tate-module representation
+factors — lambda a highest weight for Sp_{2g}, s the
+weight of the centre, d_lambda the dimension of the
+representation, D = 2g^2 + g the dimension of Sp_{2g}, and
+||lambda||^2 the sum of the squares of the parts of
+lambda. Theorem 1.1: there is a finite set of weights
+E inside Z such that for every s outside E,
+dim H^2(G_{Q,Sigma}, V_{lambda,s}) is at most a constant
+times the smaller of d_lambda and
+(1 + ||lambda||)^{D-g-1} / d_lambda; the first bound, by
+d_lambda alone, holds for every s. Read plainly: the
+second cohomology with coefficients in any symplectic
+representation is never larger than the representation
+itself, and — away from finitely many bad weights — is
+much smaller when the representation is large: the
+numerator grows with lambda at the rate the central
+reduction's graded pieces grow (1.2.352), and the division
+by d_lambda is the density step, the kernel's share of
+the whole representation. The trivial bound is read off
+the reduction (1.2.347) at once; the nontrivial bound is
+the paper's core, proved in its section 3. The implied
+constant is not made effective anywhere; it absorbs the
+number of generators of the Iwasawa module (1.2.349).
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The power-saving bound — Theorem 1.4, the price
+of the error term in the graded pieces
+For the curve of 1.2.344, let n (the paper's frak n) be
+the Lie algebra of the etale pro-unipotent fundamental
+group, L its associated graded, L_n the n-th graded
+piece — a finite-dimensional representation of
+G_{Q,Sigma} — and b_n the dimension of L_n. Theorem 1.4:
+there is a constant A = A(p, S, C) such that for all
+n at least 1, dim H^2(G_{Q,Sigma}, L_n) < A b_n
+n^{-1/(D+1)}, with D as in 1.2.345. The H^2 that Kim's
+reduction leaves unpaid is not merely smaller than the
+main term; it is smaller by a power of n. The assembly:
+L_n splits as a direct sum of the pieces V_{lambda,n}
+with multiplicities m_n(lambda); the multiplicities are
+priced by 1.2.354, the large weights are controlled by
+the second moment (1.2.355), and Theorem 1.1 is applied
+piece by piece, its trivial and nontrivial bounds
+balanced at ||lambda|| about R sqrt(n) with
+R = n^{1/(2(D+1))} — the small weights cost
+b_n R^{D-1} / sqrt(n), the large weights cost b_n R^{-2},
+and the two meet at the stated exponent. Against the
+growth of b_n (1.2.356) it is this power saving that
+makes the dimension inequality of 1.2.344 strict for all
+large n. A discrepancy inside the paper's own text is
+filed at 42.2.2 as Q133: the restatement of this theorem
+in the paper's section 4.1 prints the exponent
+-1/(2(D+1)); the statement in section 1, the summary,
+and both computations of the balance give -1/(D+1), and
+the concept is filed at the proved exponent.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The reduction of H^2 to kernels of Iwasawa
+operators — Theorem 2.18 and its corollary, the bridge
+The paper's bridge from Galois cohomology to algebra.
+Fix the tower of 1.2.348 and the module X of 1.2.349:
+F = K_c, Gamma = Gal(K_infinity / F). For any
+finite-dimensional Q_p-representation W of G_{F,Sigma_F}
+whose action factors through Gamma, Theorem 2.18 gives
+the dual of H^2(G_{F,Sigma_F}; W) as Hom_Gamma(X, W^vee(1))
+— the space of Gamma-maps out of the one module X, into
+the Tate-twisted dual. Corollary 2.19 first passes from
+Q down to F: by Hochschild-Serre, H^2 over Q is an
+invariants subspace of H^2 over F, so every
+dim H^2(G_{Q,Sigma}, W) is at most
+dim Hom_Gamma(X, W^vee(1)). Choosing generators
+x_1, ..., x_q of X, each with an annihilator delta_i in
+the Iwasawa algebra, evaluation at the generators embeds
+Hom_Gamma(X, W) into the direct sum of the kernels
+ker delta_i restricted to W — the paper's display (13).
+Every question about the size of a second cohomology
+group thereby becomes a question about the kernel of an
+operator on a representation: the trivial bound of
+Theorem 1.1 is read off the embedding at once, and
+everything hard in the paper is the pricing of those
+kernels. The reduction is used at every later point of
+the argument, so under the instrument rule it stands as
+a concept of its own.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The uniform splitting — Theorem 2.4, the setup
+that gives the Iwasawa algebra a centre to specialize
+Let Gamma_{A,p} be the image of the Tate-module
+representation of the abelian variety A. The only facts
+about it the paper uses are Bogomolov's two (both cited;
+the first in Pink's form): the image is open in its own
+Zariski closure (Theorem 2.2), and the Lie algebra of the
+closure's identity component contains the scalars
+(Theorem 2.3). Theorem 2.4, proved in the paper: for all
+large c, the level-c congruence subgroup Gamma(c) is a
+uniform pro-p group, and it splits as a direct product
+Gamma(c) = Z_c x H_c, where Z_c = (1 + p^c Z_p) times the
+identity is the scalar part and H_c = Gamma(c) met with
+Sp_{2g}(Z_p). The splitting uses only that a similitude
+in 1 + p^c Z_p has a unique square root when p is odd
+(Hensel). The tower is then fixed: K_a = Q(A[p^a]),
+K_infinity their union, F = K_c, Gamma = Gamma(c). In
+the split form the completed group ring of Gamma is a
+noncommutative power-series ring Z_p[[H_c]][[T]] with
+T = gamma_0 - 1 a central coordinate
+(Schneider-Teitelbaum, cited), and a representation of
+pure weight s is one on which the centre acts through
+the specialization T maps to (1 + p^c)^s - 1 in p Z_p.
+The module, the operators, and their kernels at a weight
+are all stated in this split form; the splitting is the
+setup every later step of the paper is written in.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The torsion Iwasawa module — one module that
+carries the whole family's H^2
+X is the rational form of cal X = H^2_Iw(K_infinity / F;
+Z_p(1)): the inverse limit, over the finite layers
+between F and K_infinity, of the second Galois
+cohomology with Tate-twist coefficients, under
+corestriction — Iwasawa cohomology in Lim's formalism
+(cited). Two facts about it are proved in the paper.
+Finite generation (Proposition 2.14): X is finitely
+generated over the rational Iwasawa algebra Lambda, by
+the Iwasawa Shapiro lemma, compact Nakayama, the
+finiteness of H^2 with finite coefficients (Milne,
+cited), and p-cohomological dimension at most 2 for odd
+p. Torsionness (Proposition 2.17): X is torsion over
+Lambda, by Lim's criterion (Theorem 2.16, cited), which
+reduces it to the vanishing of H^2 over the top of the
+tower with mu_{p^infinity} coefficients; that vanishing
+is proved by Kummer theory — the group is a colimit of
+the p-primary parts of Brauer groups, killed by
+adjoining p-power roots of unity, the local invariant
+maps doing the bookkeeping, and the archimedean places
+contributing nothing because p is odd and the Brauer
+group of R is Z/2. Torsionness is what gives every
+generator of X an annihilator in Lambda, and the
+annihilators are the operators whose kernels Theorem
+1.1 prices (through the reduction, 1.2.347): a single
+finitely generated torsion module carries every H^2 of
+the family at once.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: Noncommutative Weierstrass preparation and the
+bad weights — Proposition 2.21 and Corollary 2.22
+An annihilator delta of a generator of X may vanish at
+some weights, and the kernel bound needs an operator
+that vanishes at none. Proposition 2.21, the paper's
+noncommutative Weierstrass preparation: any nonzero
+delta in Z_p[[H_c]][[T]] factors as delta = P eta, with
+P a polynomial in T over Z_p and eta in the same ring
+such that eta(t) is nonzero in Z_p[[H_c]] for every t in
+p Z_p. Corollary 2.22: with E(delta) the set of weights
+s in Z at which P((1 + p^c)^s - 1) = 0 — a finite set,
+the roots of the one polynomial — ker delta and ker eta
+agree on every module of pure weight s outside E(delta).
+The finite exceptional set E of Theorem 1.1 is the union
+of the E(delta_i) over the annihilators of the
+generators. The bad weights are therefore not a property
+of the curve's arithmetic: they are the roots of
+finitely many polynomials the module hands over, which
+is why no member of E is computed anywhere in the paper
+and none needs to be — at the weight s = n of the
+application, all sufficiently large n stand clear of it.
+The preparation is applied to every annihilator before
+any kernel is priced, so under the instrument rule it
+stands as a concept of its own.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The central reduction, and its faithfulness —
+Theorem 3.24 and Corollary 3.26, the step that keeps a
+nonzero operator nonzero
+To price ker eta on V_{lambda,s}, the paper moves the
+operator out of the Iwasawa algebra: through the Lazard
+comparison map from Z_p[[H_c]] into the completed
+universal enveloping algebra U-hat of the symplectic
+Lie algebra h = Lie(Sp_{2g, Z_p}), and then into the
+central reduction R_lambda = U / (c_i - zeta_lambda(c_i)
+for i = 1..g), the quotient through which U's action on
+V_{lambda,s} factors — the c_i the generators of the
+centre Z of U (Z = Z_p[c_1, ..., c_g], by the
+Harish-Chandra computation, Ardakov-Wadsley, cited), and
+zeta_lambda the central character. The composed map
+pi_mu (at the parameter mu of the weight) is injective
+(Corollary 3.26), because the affinoid Verma module is
+faithful as a module over the Iwasawa algebra (Theorem
+3.24, Ardakov-Wadsley, cited). Hence the central
+reduction eta_{lambda,s} of a nonzero operator eta is
+nonzero in R-hat_lambda. The point is load-bearing: a
+kernel priced inside R_lambda is a kernel of the
+operator itself, not of a shadow that might have
+collapsed to zero on the way down, and every dimension
+counted in 1.2.352 counts the operator's own kernel.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The Hilbert-series bound on the central
+reduction — Propositions 3.33 and 3.34, the count that
+gives Theorem 1.1 its exponent
+Modulo p, the central reduction R-bar_lambda =
+R_lambda / p R_lambda is a domain, and its associated
+graded ring is S(h_k) / (q-bar_1, ..., q-bar_g): the
+polynomial ring on the symplectic Lie algebra over the
+field with p elements, cut down by the g reduced central
+generators (Proposition 3.34, on the Harish-Chandra
+computation of Ardakov-Wadsley, cited) — the coordinate
+ring of the nilpotent cone, of Krull dimension D - g.
+Hence dim gr_m R-bar_lambda grows at most like
+m^{D-g-1} (Proposition 3.33), with the bound independent
+of lambda although R_lambda itself depends on lambda.
+The kernel is counted off this growth. After clearing
+the maximal p-power, theta = p^{-v} eta_{lambda,s} has
+nonzero reduction lying in filtration degree at most d,
+with d independent of (lambda, s) (Lemma 3.28, by
+compactness of the weight space). Jacobson density
+(cited) makes U surject onto End V_{lambda,s} already
+at PBW filtration length 2D ceil(||lambda||) (Claim
+3.32), so dim ker theta on V_{lambda,s}, times d_lambda,
+is a difference of two filtration-piece dimensions of
+R-bar_lambda (Proposition 3.29) — a sum of d consecutive
+graded pieces at height about ||lambda||, each of size
+at most (1 + ||lambda||)^{D-g-1}. Dividing by d_lambda
+gives the nontrivial bound of 1.2.345.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: Filip's character formula for the graded
+pieces — Theorem 4.7, the analytic handle on L_n
+The character of L_n, restricted to the compact
+symplectic group USp(2g), is computed from the character
+of the standard representation V alone: chi_n(u) =
+(1/n) sum over d dividing n of mu(n/d) P_d(chi_V(u^{n/d})),
+where mu is the Moebius function and P_d(x) =
+((x + sqrt(x^2 - 4))/2)^d + ((x - sqrt(x^2 - 4))/2)^d is
+a rescaled Chebyshev polynomial (Filip, cited as Theorem
+4.7 of the paper). The graded piece L_n is the n-th
+piece of the free Lie algebra on V, modulo the single
+quadratic relation dual to the Weil pairing (Corwin-
+Zehavi, cited), and the formula is the paper's one
+analytic handle on it: a character sum with cancellation
+built in. It is used at two distinct points of the
+argument — the multiplicity bound (1.2.354), by
+orthogonality of characters on the compact group, and
+the conjugation eigenspace (1.2.358), by the trace at
+complex conjugation — so under the instrument rule it
+stands as a concept of its own, not as a step inside
+either proof.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The multiplicity bound — Proposition 4.9, no
+piece of L_n is thick
+Write L_n as the direct sum over highest weights lambda
+of V_{lambda,n} with multiplicity m_n(lambda).
+Proposition 4.9: for every n at least 1 and every
+lambda, m_n(lambda) is at most a constant times
+d_lambda b_n n^{-D/2}, with D as in 1.2.345. The proof
+is character theory on the compact group USp(2g):
+orthogonality writes the multiplicity as an integral of
+chi_n against an irreducible character, and the engine
+is the first-moment estimate — the integral of |chi_n|
+over USp(2g) against the probability Haar measure is at
+most a constant times b_n n^{-D/2} — read off Filip's
+formula (1.2.353); the estimate itself is folded into
+this concept, as the paper folds it into the
+proposition's proof. Read plainly: no irreducible piece
+occurs in L_n with anything near its dimension's share
+of the whole; each V_{lambda,n} is a thin slice of L_n,
+thinner by the factor n^{-D/2}. It is this thinness
+that lets the per-piece bounds of Theorem 1.1 be summed
+over all lambda without losing the power saving of
+1.2.346.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The Casimir second-moment estimate —
+Proposition 4.14, the large weights priced by their own
+weight
+Proposition 4.14: the sum over lambda of m_n(lambda)
+d_lambda ||lambda||^2 is at most a constant times n b_n
+— the multiplicities of 1.2.354, weighted by dimension
+and by the squared size of the weight, total no more
+than n times the whole graded piece. The proof prices
+the Casimir operator C = -sum X_i^2 at the identity:
+its eigenvalue on V_lambda is c_lambda = (1/2) sum_j
+lambda_j^2 + sum_j (g - j + 1) lambda_j (Etingof, cited
+as Theorem 4.13), which is comparable to ||lambda||^2,
+and its trace on L_n is computed from Filip's formula
+(1.2.353); the eigenvalue formula is folded into this
+concept, as the paper folds it into the estimate's
+proof. In the assembly of Theorem 1.4 the estimate is
+the large-weight control: by Rankin's trick, the total
+dimension carried by the weights above the split
+R sqrt(n) is at most the second moment divided by
+R^2 n, so the tail costs b_n R^{-2} — the price the
+balance at R = n^{1/(2(D+1))} spends against the small
+weights' b_n R^{D-1} / sqrt(n).
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The growth of the graded pieces — Proposition
+4.5, alpha to the n over n
+Proposition 4.5: b_n is asymptotic to alpha^n / n, with
+alpha = g + sqrt(g^2 - 1) — the ratio tends to 1, in the
+paper's notation of its Notation 4.4. Two facts inside
+the one line carry the end of the proof of 1.2.344.
+First, alpha > g: the main term, the sum of the b_k for
+k up to n, outgrows the g^n that the de Rham filtration
+costs in 1.2.357. Second, the discount 1/n is the
+free-Lie-algebra discount, the Moebius inversion inside
+Filip's formula (1.2.353) made visible as a growth rate.
+The genus-1 boundary is the paper's own check (Remark
+4.6): for an elliptic curve alpha = 1 and b_n = 0 for
+n at least 2 — the growth collapses entirely, as it
+must, since genus at least 2 is exactly where the
+Chabauty-Kim method of this paper lives.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The de Rham lower bound — Proposition 4.15,
+the right side of the inequality priced from below
+Proposition 4.15: dim U_n^dR / F^0 is at least a constant
+times (the sum of b_k for k up to n) minus g^n. The
+right side of the dimension inequality is the whole sum
+of the graded pieces, less a term exponential in the
+genus alone. Two cited inputs carry the proof: dim
+U_n^dR equals the sum of the b_k, by Olsson's comparison
+between the etale and de Rham fundamental groups (cited
+through Corwin-Zehavi); and dim F^0 gr_k U is at most
+g^k, Kim's bound on the zero step of the Hodge
+filtration (cited). Against the growth of 1.2.356 —
+alpha^n / n with alpha > g — the subtracted g^n is of
+smaller order: the de Rham side is, to main order, the
+full sum of the b_k. That is the mark the Selmer side
+must be beaten below, and it is beaten by the half of
+1.2.358 together with the power saving of 1.2.346. The
+paper prices the two sides of its inequality in two
+separate propositions on different inputs, and the
+filing keeps them apart under the split rule: this
+concept is the right side; 1.2.358 is the left side's
+main term.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The conjugation eigenspace — Proposition 4.16,
+half of every graded piece is odd
+Proposition 4.16: dim L_k^- = b_k / 2 + O(alpha^{k/2} / k),
+where L_k^- is the -1 eigenspace of complex conjugation
+on L_k and alpha is as in 1.2.356 — to main order,
+exactly half of each graded piece is odd under
+conjugation. Through the Euler characteristic formula
+(Milne, cited), dim H^1(G_{Q,Sigma}, L_k) =
+dim H^2(G_{Q,Sigma}, L_k) + dim L_k^-, the H^0 term
+vanishing by purity of weight; so the Selmer side's main
+term is the half-sum (1/2) sum b_k, against the de Rham
+side's full sum in 1.2.357, and the dimension inequality
+is won at the level of main terms before the power
+saving of 1.2.346 is spent at all. The concept is filed
+with the author's own judgment attached (Remark 4.17):
+the proposition is redundant for the conjecture — Kim's
+Hodge-type argument already gives dim L_k^- = b_k / 2
+exactly at odd k — and is included as elegant and of
+independent interest, for the uniform bound at every k.
+The error term is written with the variable of the
+proof's n in the paper's statement where k is meant;
+the content — an error negligible against b_k — is
+unambiguous, and no question is opened on it.
+Source: Paper 025. NEW in Paper 025."""),
+    ("scroll", """Concept: The ambient-group generality — no condition on
+the Jacobian, because the proof never asks about it
+The paper's headline generality: the dimension
+inequality of 1.2.344 is proved with no restriction on
+the geometric endomorphism ring of the Jacobian and no
+restriction on the image of the Galois representation
+on the Tate module. The cases the earlier literature
+reached — complex multiplication Jacobians, open image —
+are not hypotheses here, and neither are the Bloch-Kato
+or Fontaine-Mazur conjectures, which Kim's earlier
+deduction of the inequality had assumed and this paper
+assumes nowhere. The route that buys the generality:
+every representation priced is a representation of the
+ambient generalized symplectic group GSp_{2g}, through
+which the Tate-module representation factors because
+Galois preserves the similitude line of the Weil
+pairing; and the only facts used about the image itself
+are Bogomolov's two (1.2.348). From those two the
+uniform splitting is built, and after it nothing in the
+kernel bound looks at the curve again: the Hilbert-
+series bound (1.2.352) is independent of lambda, the
+filtration degree of Lemma 3.28 is independent of
+(lambda, s), and every dependence on the abelian variety
+is absorbed into the generator and annihilator data of
+the one module X (1.2.349) — into the implied constants,
+and into A(p, S, C) of 1.2.346. The generality is not a
+case check run at the end; it is the proof never asking
+the question.
+Source: Paper 025. NEW in Paper 025."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -14562,6 +15173,13 @@ ratio; the false discovery rate; positive
 dependence; Simes' test; the Poisson limit — and
 the defined words 1.3.288-1.3.290: decoy, heavy
 cell, deflation.
+Added with Paper 025 (2026-11-17): foundations
+1.3.291-1.3.302 — algebraic curve; rational point;
+the Galois group; Galois cohomology; p-adic
+numbers; abelian variety; the Jacobian; the
+pro-unipotent fundamental group; the Selmer group;
+the Iwasawa algebra; de Rham cohomology; the Tate
+module — and the defined word 1.3.303: etale.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -17921,6 +18539,183 @@ q', brings the guaranteed false discovery rate back to the
 target q: the level is deflated by exactly the priced size of
 the failure it repairs.
 Source: Paper 024."""),
+    ("scroll", """Foundation: algebraic curve
+A variety of dimension one: the set of points, in finitely
+many coordinates, where a fixed family of polynomials all
+vanish, with the room of a line — bent, possibly crossing
+itself, possibly with cusps, but one-dimensional throughout.
+A curve over Q is one whose polynomials have rational
+coefficients. Its genus (1.3.10) counts its handles in the
+complex picture: genus 0 is a sphere, genus 1 a torus, and
+genus at least 2 is where Paper 025 works.
+Builds on: variety; dimension; genus.
+Source: Paper 025."""),
+    ("scroll", """Foundation: rational point
+A point of a curve or variety whose coordinates are all
+rational numbers — ratios of whole numbers, the rationals
+being the field Q. The Diophantine question of a curve over
+Q is which rational points it has. The Mordell conjecture
+(Faltings' theorem) says a curve of genus at least 2 over Q
+has only finitely many; the Chabauty-Kim method of Paper
+025 prices the set of rational (and integral) points by
+embedding it into a p-adic space and cutting it down there.
+Builds on: algebraic curve.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Galois group
+The group of symmetries of the algebraic numbers over Q:
+the bijections of the field of all algebraic numbers that
+fix every rational number and respect addition and
+multiplication — equivalently, the permutations of the
+roots of all rational polynomials that respect every
+polynomial relation among them. Written G_Q; with a finite
+set Sigma of places adjoined, G_{Q,Sigma} is the quotient
+through which every extension unramified outside Sigma
+factors — the Galois group as Paper 025 uses it, acting on
+Tate modules and cohomology. A representation of a Galois
+group is a way for it to act by linear maps on a vector
+space, and most of arithmetic geometry is the study of a
+few such actions.
+Builds on: group.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Galois cohomology
+Cohomology (1.3.14) taken of a Galois group with
+coefficients in one of its representations W: the derived
+bookkeeping of taking invariants under the group. H^0 is
+the invariants themselves. H^1 classifies the twists of W
+and the torsors under it — in arithmetic, the global
+classes that local conditions then cut down to Selmer
+groups (1.3.299). H^2 carries the obstructions and the
+duality: Poitou-Tate and the Euler characteristic formula
+price H^1 by H^0, H^2 and a local term, which is the shape
+Kim's reduction gives the Chabauty-Kim inequality, and the
+H^2 is the term Paper 025 bounds.
+Builds on: cohomology; Galois group.
+Source: Paper 025."""),
+    ("scroll", """Foundation: p-adic numbers
+For a prime p — a whole number divisible only by 1 and
+itself — the p-adic numbers Q_p are the completion of the
+rationals in the p-adic measure of size, where a number is
+small when a high power of p divides it. Every p-adic
+number is an infinite series a_0 + a_1 p + a_2 p^2 + ...
+with digits in 0..p-1, possibly with finitely many
+negative powers first; Q_p is a field, and its integers
+Z_p are the series with no negative powers. A prime of a
+curve's bad reduction, an auxiliary prime of good
+reduction, and the whole linear algebra of Paper 025 —
+Tate modules, Iwasawa algebras, fundamental groups — live
+over Q_p and Z_p.
+Builds on: limit.
+Source: Paper 025."""),
+    ("scroll", """Foundation: abelian variety
+A variety that is also a group, with the group operations
+given by polynomial maps and the variety projective — a
+complete algebraic group. Elliptic curves are the abelian
+varieties of dimension 1. A principal polarization is a
+distinguished isomorphism to the dual variety, which puts
+a Weil pairing on the torsion points and makes the
+Tate-module representation symplectic. Paper 025 works
+with a principally polarized abelian variety A over Q of
+dimension g, and in the application A is the Jacobian
+(1.3.297) of the curve.
+Builds on: variety; group.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Jacobian
+The Jacobian of a curve C of genus g is the g-dimensional
+abelian variety attached to C whose points are the divisor
+classes of degree zero on C — formal sums of points, modulo
+the divisors of rational functions. The curve embeds in its
+Jacobian once a basepoint is chosen, and the rational
+points of the curve are studied through it: in the
+Chabauty-Kim method the Jacobian is the ambient abelian
+variety A of Paper 025, its Tate module (1.3.302) carries
+the symplectic Galois representation, and conditions on
+the Jacobian — its endomorphism ring, its Galois image —
+are exactly the conditions this paper does without.
+Builds on: algebraic curve; abelian variety; genus.
+Source: Paper 025."""),
+    ("scroll", """Foundation: pro-unipotent fundamental group
+The fundamental group (1.3.12) has arithmetic forms. The
+etale fundamental group of a curve over Q-bar is the group
+of symmetries of all its finite covers at once; its
+pro-unipotent completion over Q_p — the largest quotient
+built as iterated extensions of the trivial representation
+— is U^et, with its Galois action. Its de Rham twin U^dR
+is built from vector bundles with integrable connection
+instead of covers, and carries a Hodge filtration F and a
+Frobenius. The truncations U_n = U / U^{n+1} by the
+descending central series are finite-dimensional at each
+level n, and Kim's method compares the two through them:
+the etale side receives the global points, the de Rham
+side prices them.
+Builds on: fundamental group.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Selmer group
+The subgroup of a Galois cohomology group H^1 cut out by
+local conditions: the global classes whose image at every
+place of Q satisfies a condition fixed in advance there.
+The Bloch-Kato form, written H_f^1, takes the condition
+at p to be the crystalline classes and away from p the
+unramified ones. In the Chabauty-Kim diagram the Selmer
+side H_f^1(G_{Q,Sigma}, U_n^et) is where the global points
+land, and the dimension inequality of Paper 025 is the
+comparison of its dimension against the de Rham side
+U_n^dR / F^0.
+Builds on: Galois cohomology.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Iwasawa algebra
+The completed group ring of a pro-p group Gamma: formal
+sums of group elements with coefficients in Z_p, completed
+so that infinite sums converge p-adically; inverting p
+gives the rational form Lambda. When Gamma splits as a
+product with a central Z_p factor, the algebra is a
+noncommutative power-series ring Z_p[[H]][[T]] with the
+central coordinate T recording the weight. The algebras
+are noetherian domains (Lim, cited in Paper 025), so their
+modules have ranks and torsion as over a commutative ring.
+A module over an Iwasawa algebra packages a whole tower's
+cohomology into one object; Paper 025's module X (1.2.349)
+is the package whose annihilators price every H^2.
+Builds on: Galois group; ring; p-adic numbers.
+Source: Paper 025."""),
+    ("scroll", """Foundation: de Rham cohomology
+Cohomology (1.3.14) computed by differential forms: closed
+forms modulo exact ones, over a field of characteristic
+zero. For a curve over Q_p it is a finite-dimensional
+vector space with a Hodge filtration, and its fundamental-
+group form U^dR (1.3.298) is the linear-algebraic shadow of
+the curve on the analytic side of Kim's diagram: the
+quotient U_n^dR / F^0 is a space of periods and Coleman
+functions, and its dimension is the right side of the
+Chabauty-Kim inequality.
+Builds on: cohomology.
+Source: Paper 025."""),
+    ("scroll", """Foundation: Tate module
+The Tate module of an abelian variety A at a prime p is
+the inverse limit of the groups of p-power torsion points
+A[p^a] as a grows, the maps between levels being
+multiplication by p: a free Z_p-module of rank 2g (g the
+dimension of A) on which the Galois group acts. Tensored
+with Q_p it is the representation V of Paper 025. The
+Weil pairing on the torsion points makes V symplectic —
+it carries a bilinear form the Galois action preserves up
+to the cyclotomic similitude factor — which is why the
+representation factors through the generalized symplectic
+group GSp_{2g}.
+Builds on: abelian variety; p-adic numbers; limit.
+Source: Paper 025."""),
+    ("scroll", """Defined word: etale
+The adjective of the etale fundamental group and etale
+cohomology: the theory algebraic geometry builds from
+finite covers of a variety, in the position covering-space
+theory holds for spaces — Galois groups in the part of
+fundamental groups, and cohomology with coefficients in
+torsion or p-adic systems in the part of ordinary
+cohomology. Paper 025's U^et is the pro-unipotent form of
+the etale fundamental group, and etale cohomology of a
+number field is Galois cohomology (1.3.294). The word is
+entered in the register because the tracker's texts use it
+as an ordinary word from this paper on.
+Source: Paper 025."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -18589,6 +19384,33 @@ switch, the excess bound, the heavy-cell model, the
 sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
+The counts at the drawing of Paper 025 (2026-11-17,
+Restructure Pass #18 run with the taking-in): the
+phext stands at 985 scrolls and the living registry
+exact at 985 — True 436 (358 by definition, 78 by
+receipt), Unknown 542 (472 by the say-so of a source,
+42 reasoned links, 26 open questions, 2 weighed
+estimates), False 0, Fiction 7. The additions of the
+drawing: sixteen concepts, twelve foundations, one
+defined word, and the nine scrolls of a chapter —
+thirty-eight first entries. No held scroll was carried
+in a new form, and no standing moved: the sixteen
+concepts stand Unknown by attribution, as their source
+states them — the dimension inequality, the kernel
+bound, the power-saving bound, the reduction, the
+uniform splitting, the module, the preparation, the
+central reduction, the Hilbert-series bound, the
+character formula, the multiplicity bound, the second
+moment, the growth, the de Rham bound, the eigenspace
+and the generality. The chapter's own scrolls stand as
+their kinds stand: the record, the two formal cores,
+the results map, the delta and the author check
+attributed — the paper read entire in HTML form, the
+checks as run; the house reading synthesis; the open
+questions open; the standoff references stipulation.
+Nothing the model carries has yet been found against,
+and it still holds no worked example of its own
+making.
 """),
     ("scroll", """# Registry: True
 
@@ -21823,6 +22645,55 @@ q' (1 + eps(q')) <= q — never at the naive
 q/(1 + eps(q)), which it passes through and rejects.
 Home: 41.1.3; concept 1.2.342. [stated — section 6]
 
+CHAPTER 42 (Paper 025 — a dimension inequality proved
+by pricing an error term; three stated in the paper,
+one inferred)
+M1 — the Iwasawa tower. States: the finite layers E
+between F and K_infinity in the tower
+K_infinity = Q(A[p^infinity]) over F = K_c. Moves:
+corestriction from each layer's second cohomology to
+the layer below; the machine's rest state is the
+inverse limit, the module cal X, in which every layer
+stands at once. Gap: none stated in the paper; the
+limit is the definition of Iwasawa cohomology there.
+Home: 42.1.2. [stated]
+
+M2 — the descending central series tower. States: the
+truncations U_n = U / U^{n+1} of the pro-unipotent
+fundamental group, etale and de Rham. Moves: the
+quotient maps U_{n+1} to U_n, and the maps they induce
+on the Selmer schemes and the de Rham quotients of
+Kim's diagram. The machine acquires the dimension
+inequality at some state and keeps it at every later
+state. Gap: no effective state of acquisition is
+given — no n_0 is computed anywhere in the paper; the
+gap stands open at Q130. Home: 42.1.2. [stated]
+
+M3 — the weight specialization. States: the weights
+s in Z. Moves: at each state the central coordinate of
+the Iwasawa algebra specializes, T to
+(1 + p^c)^s - 1, and the prepared operator eta acts as
+eta(t_s) in Z_p[[H_c]]. The finite bad-weight set E
+marks the states where ker delta and ker eta part
+company; outside E the machine's reading is the kernel
+bound of Theorem 1.1. Gap: E is proved finite and
+never listed; its members are the roots of the
+annihilators' polynomials (1.2.350). Home: 42.1.3.
+[stated]
+
+M4 — the two-bound balance. States: the split radii R.
+Moves: below R sqrt(n) the nontrivial kernel bound
+prices the pieces of L_n, with the multiplicities of
+1.2.354; above it the trivial bound prices them, with
+the tail controlled by the second moment of 1.2.355
+through Rankin's trick. The machine rests where the
+two costs meet, at R = n^{1/(2(D+1))}, and the resting
+cost is the exponent of Theorem 1.4. Gap: none in the
+machine itself; its constants are the paper's, and
+ineffective as there. The paper runs the balance twice
+without drawing it as a machine; the drawing is the
+house's. Home: 42.1.3. [inferred]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -22247,6 +23118,12 @@ in the paper: the BH step-up machine (41.1.2), the
 calibration-conditional machine (41.1.2), the decoy
 switch (41.1.3), the certificate engine (41.1.3), and
 the deflation solver (41.1.3).
+After Paper 025: 139 state machines are held (117
+stated, 22 inferred). The filing adds four: the
+Iwasawa tower (42.1.2), the descending central series
+tower (42.1.2), and the weight specialization
+(42.1.3), stated in the paper, and the two-bound
+balance (42.1.3), inferred.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -22438,7 +23315,16 @@ positive dependence (1.3.285), Simes' test (1.3.286),
 and the Poisson limit (1.3.287). (This count also
 takes in Study S015's four foundations, 1.3.278-
 1.3.281, which the count had lagged since 2026-11-16;
-the repair is recorded at Pass #17, 1.1.5.)
+the repair is recorded at Pass #17, 1.1.5.) Paper 025 coined one: etale, the adjective of the
+covers theory of varieties (1.3.303). Its foundations
+are twelve: algebraic curve (1.3.291), rational point
+(1.3.292), the Galois group (1.3.293), Galois
+cohomology (1.3.294), p-adic numbers (1.3.295),
+abelian variety (1.3.296), the Jacobian (1.3.297), the
+pro-unipotent fundamental group (1.3.298), the Selmer
+group (1.3.299), the Iwasawa algebra (1.3.300), de
+Rham cohomology (1.3.301), and the Tate module
+(1.3.302).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -22459,7 +23345,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 41.3.1 — 40 of them). The raw
+3.3.1, and so on to 42.3.1 — 41 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -23066,6 +23952,41 @@ the test, on the grounds at 1.1.4. Its author check
 stands at 41.1.6. NEXT: the next restructuring pass
 falls due at Paper 025 or 360 canonical concepts;
 questions stand open at Q129.
+PAPER 025 — The Chabauty-Kim dimension inequality via
+noncommutative Iwasawa theory (Zehavi), Chapter 42.
+Cluster AI founded — the Chabauty-Kim country: the
+dimension inequality, proved in the projective case;
+the kernel bound on second Galois cohomology; the
+power-saving bound; the reduction of H^2 to kernels of
+Iwasawa operators; the uniform splitting; the torsion
+Iwasawa module; noncommutative Weierstrass preparation
+and the bad weights; the central reduction, faithful;
+the Hilbert-series bound; Filip's character formula;
+the multiplicity bound; the Casimir second-moment
+estimate; the growth of the graded pieces; the de Rham
+lower bound; the conjugation eigenspace; the
+ambient-group generality. Twelve foundations laid
+down: algebraic curve (1.3.291), rational point
+(1.3.292), the Galois group (1.3.293), Galois
+cohomology (1.3.294), p-adic numbers (1.3.295),
+abelian variety (1.3.296), the Jacobian (1.3.297), the
+pro-unipotent fundamental group (1.3.298), the Selmer
+group (1.3.299), the Iwasawa algebra (1.3.300), de
+Rham cohomology (1.3.301), and the Tate module
+(1.3.302). One word coined: etale (1.3.303). No
+revision. Questions Q130-Q133 opened. Restructure
+Pass #18 fell due inside the taking-in (the
+every-fifth-paper trigger) and stands at 1.1.5. A
+paper of the Thirst (charter rule 17), posted by Will
+in the MOAT chat as a bare link, and a paper of the
+test of the skim fixed in advance counted without a
+seal (sample slot 6 of 12; the share Will posts, 3 of
+4): the Novelty Index stands at 0.0446 and the Oracle
+held, about 62% to about 62%, entered in the ledger
+only, under the test, on the grounds at 1.1.4. Its
+author check stands at 42.1.6. NEXT: the next
+restructuring pass falls due at Paper 030 or 380
+canonical concepts; questions stand open at Q133.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -23783,9 +24704,28 @@ concepts of the filing standing attributed
 (1.2.328, 1.2.329, 1.2.331-1.2.343) and the three
 questions the filing opens (Q127, Q128, Q129).
 (Paper 024.)
+PAPER 025 — Sa'ar Zehavi (Chapter 42), CHECKED
+2026-11-17 (record: 42.1.6). One author, of the Max
+Planck Institute for Mathematics — arithmetic
+geometry: here, Kim's conjecture for projective curves
+settled through noncommutative Iwasawa theory. No tie
+to phext or to Will found — the paper holds no phext
+term in its text or its references, the web holds no
+link of his name to phext or to Will, the archive
+holds no occurrence of his name, and no use of the
+work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-17; last
+updated 2026-11-17): True 0, False 0, Unknown 20,
+Fiction 0. The opening balance was drawn first, at
+(0, 0, 0, 0): no work of his stood in the book
+before. The increments are this filing's own: Unknown
++20 — the sixteen new concepts of the filing standing
+attributed (1.2.344-1.2.359) and the four questions
+the filing opens (Q130, Q131, Q132, Q133). (Paper
+025.)
 
-THE COUNT: 129 named researchers and three companies — 103
-across the 24 papers and Fringe F001; 25 named for the studies
+THE COUNT: 130 named researchers and three companies — 104
+across the 25 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -23801,9 +24741,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 32 checks stand run
+S002 and the long tail of Study S005. 33 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023 and 024, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024 and 025, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -39285,6 +40225,657 @@ Held ground the chapter prices against: cluster O's
 founding judge (1.2.110) and its corrected criterion
 (1.2.114), read here as ground.
 """),
+    ("chapter", """# Paper 025 — The Chabauty-Kim dimension inequality via
+noncommutative Iwasawa theory (Zehavi)
+
+Source: arXiv:2611.18218 [math.NT], submitted 13 Nov
+2026; read in full (the HTML form) 2026-11-17. One
+author: Sa'ar Zehavi, of the Max Planck Institute for
+Mathematics. Posted by Will in the MOAT chat as a bare
+link, 2026-11-17, and taken in as a paper on the
+standing direction of that chat.
+
+THE TEST. The paper counts in the test of the skim as a
+paper posted by Will — the third of the four of that
+kind, the sixth of the twelve of the test — and no seal
+of the skim stands for it: the paper was posted into
+the conversation and read there, and the delta stands
+on the reading alone, on the precedent of Paper 022
+(the delta speaks once, at 42.1.5). The Index the
+filing gives is entered in the ledger as every paper's
+is.
+
+THE PAPER. Kim's conjecture for curves, open since
+2009 outside special cases, is proved for smooth
+projective geometrically connected curves over Q of
+genus at least 2: the dimension inequality holds for
+all sufficiently large n, at any odd prime of good
+reduction, with no condition on the Jacobian's
+endomorphism ring or on the Galois image, and neither
+of the conjectures Kim's earlier deduction assumed.
+The engine is a bound on second Galois cohomology,
+proved for every representation of the ambient
+generalized symplectic group at once, through
+noncommutative Iwasawa theory. The paper carries an AI
+declaration (its section 1, after the
+acknowledgements), recorded here as part of the
+record: the general strategy is the author's, or
+perhaps Coates and Kim's; the reduction of H^2
+dimensions to kernels of Iwasawa operators was carried
+out independently by the author about a year before
+this draft; the development of the nontrivial kernel
+bound and its application to the power-saving bound
+was carried out through a lengthy back-and-forth
+interaction with GPT 6 Astra (OpenAI, Ultra mode),
+after which a dense shorter draft was generated with
+Astra's help; and this draft was later written by the
+author without any use of LLMs, including without
+consulting the older version, except perhaps for
+discussions of standard ambient theory and the
+gathering of references. The tracker files the paper's
+claims as the author's, attributed, as it files every
+claim.
+
+THE DELTA. Sixteen concepts, founding cluster AI
+(1.2.344-1.2.359): the dimension inequality, proved in
+the projective case (1.2.344); the kernel bound on
+second Galois cohomology (1.2.345); the power-saving
+bound (1.2.346); the reduction of H^2 to kernels of
+Iwasawa operators (1.2.347); the uniform splitting
+(1.2.348); the torsion Iwasawa module (1.2.349);
+noncommutative Weierstrass preparation and the bad
+weights (1.2.350); the central reduction, faithful
+(1.2.351); the Hilbert-series bound (1.2.352); Filip's
+character formula (1.2.353); the multiplicity bound
+(1.2.354); the Casimir second-moment estimate
+(1.2.355); the growth of the graded pieces (1.2.356);
+the de Rham lower bound (1.2.357); the conjugation
+eigenspace (1.2.358); the ambient-group generality
+(1.2.359). Twelve foundations (1.3.291-1.3.302) and
+one defined word coined (1.3.303). No held concept
+revised; no held scroll stated again. FOUR state
+machines drawn — three stated in the paper, one
+inferred by the house (42.1.2, 42.1.3; the area at
+1.5.2). Four questions opened, Q130-Q133 (42.2.2).
+The author check stands at 42.1.6."""),
+    ("scroll", """# Paper 025 — the formal core: the setting, the tower,
+and the reduction to kernels
+
+THE SETTING (section 1 of the paper; concepts 1.2.344,
+1.2.359). C over Q is smooth, projective, geometrically
+connected, of genus g at least 2, with a rational
+basepoint b; p is an odd prime of good reduction; Sigma
+contains p, infinity, and the primes of bad reduction.
+Kim's diagram sends the S-integral points of the model
+of C into the p-adic points, and below, the global
+Selmer scheme H_f^1(G_{Q,Sigma}, U_n^et) by localization
+at p into H_f^1(G_{Q_p}, U_n^et), which the Bloch-Kato
+logarithm identifies with U_n^dR / F^0. The dimension
+condition (2) is dim H_f^1 < dim U_n^dR / F^0. When it
+holds, a nonzero algebraic function on U_n^dR / F^0
+vanishing on the image of the Selmer side pulls back by
+Kim's period map to a Coleman function on each residue
+disk, whose zeros are finite — Kim's finiteness
+argument, reproduced in the paper from Kim's section 3.
+The same section gives the reduction the whole paper
+serves: with L = gr Lie(U^et), the Selmer side is at
+most the sum over k up to n of dim H^1(G_{Q,Sigma}, L_k)
+(the closed embedding of H_f^1 into H^1 and induction
+along the descending central series), and the Euler
+characteristic formula (Milne, cited) prices each
+dim H^1(L_k) as dim H^2(L_k) + dim L_k^-, the H^0
+vanishing by purity of weight. Everything therefore
+rests on a power-saving bound for dim H^2(G_{Q,Sigma},
+L_n), and on the two side estimates (1.2.357, 1.2.358).
+
+THE AMBIENT SETTING (sections 1-2; concepts 1.2.345,
+1.2.348). For the H^2 bound the paper works with a
+principally polarized abelian variety A over Q of
+dimension g, good reduction outside S (in the
+application, the Jacobian of C). Its Tate module
+V = T_p A tensored with Q_p carries the Weil pairing,
+so the Galois representation factors through
+GSp(V, omega) = GSp_{2g}(Q_p). The irreducible
+representations V_{lambda,s} of GSp_{2g} — lambda a
+highest weight for Sp_{2g}, s the central weight — are
+the coefficients of Theorem 1.1. The tower
+K_a = Q(A[p^a]), K_infinity the union, F = K_c for the
+fixed large c of the uniform splitting (1.2.348), has
+Gamma = Gal(K_infinity / F) = Z_c x H_c, and over it
+the Iwasawa algebras Omega = Z_p[[Gamma]] and
+Lambda = Omega[1/p], noetherian domains (Lim, cited).
+
+THE MODULE AND THE REDUCTION (section 2; concepts
+1.2.349, 1.2.347). The Iwasawa cohomology module
+cal X = H^2_Iw(K_infinity / F; Z_p(1)) is finitely
+generated (Proposition 2.14) and torsion (Proposition
+2.17, by Lim's criterion and the Brauer-group
+vanishing). Its rational form X, through the duality
+of Theorem 2.18 and the Hochschild-Serre step of
+Corollary 2.19, turns every dim H^2(G_{Q,Sigma}, W)
+into a space of Gamma-maps out of X, and the choice of
+generators with annihilators delta_i embeds that space
+into the sum of the kernels ker delta_i on W (display
+(13) of the paper). The trivial bound of Theorem 1.1 —
+dim H^2 at most a constant times d_lambda, for every
+weight — is Proposition 2.20, read off the embedding.
+
+STATE MACHINES IN THIS PART. The Iwasawa tower: states
+are the finite layers E between F and K_infinity; the
+moves are corestriction maps from each layer's H^2 to
+the layer below; the machine's rest state is the
+inverse limit, the module cal X, in which every layer's
+cohomology stands at once. Stated in the paper (its
+section 2.2, the definition of Iwasawa cohomology).
+The descending central series tower: states are the
+truncations U_n = U / U^{n+1} of the pro-unipotent
+fundamental group, for U^et and U^dR alike; the moves
+are the quotient maps U_{n+1} to U_n and the maps they
+induce on Selmer schemes and de Rham quotients; the
+dimension inequality is a property the machine acquires
+at some state n and keeps at every later state. Gap:
+the paper gives no effective state at which the
+acquisition happens — no n_0 is computed, and the gap
+is filed as Q130. Stated in the paper (its Definition
+1.2 and section 1.1)."""),
+    ("scroll", """# Paper 025 — the formal core: the kernel bound, the
+character theory, and the assembly
+
+THE NONTRIVIAL BOUND (sections 2.3 and 3; concepts
+1.2.350, 1.2.351, 1.2.352). Theorem 3.1 prices
+ker eta on V_{lambda,s} at (1 + ||lambda||)^{D-g-1} /
+d_lambda, for eta prepared by the noncommutative
+Weierstrass preparation (1.2.350) so that eta(t) is
+nonzero at every specialization; off the finite
+bad-weight set E, ker delta = ker eta. The proof runs
+in five steps (the paper's section 1.2.1): (I) the
+preparation itself; (II) the Lazard comparison and the
+central reduction, injective by affinoid Verma
+faithfulness, so eta_{lambda,s} is nonzero (1.2.351);
+(III) clearing p-powers, the reduction of theta lies in
+filtration degree at most d, independent of (lambda, s)
+(Lemma 3.28); (IV) Jacobson density turns the kernel's
+dimension, times d_lambda, into a difference of
+filtration pieces of R-bar_lambda (Proposition 3.29);
+(V) the Hilbert series of the graded ring, of Krull
+dimension D - g, prices each piece at
+(1 + ||lambda||)^{D-g-1} (1.2.352). Section 3.3
+assembles Theorem 1.1: E the union of the E(delta_i),
+finite; for s outside E both bounds hold.
+
+THE CHARACTER THEORY (section 4.1; concepts 1.2.353,
+1.2.354, 1.2.355, 1.2.356). L is the free Lie algebra
+on V modulo the one quadratic relation dual to the
+cup product (Corwin-Zehavi, cited), so L_n is pure of
+weight n and splits into the V_{lambda,n} with
+multiplicities m_n(lambda). Filip's character formula
+(1.2.353) gives chi_n on USp(2g) from chi_V; from it,
+the multiplicity bound (1.2.354) by orthogonality and
+the first-moment estimate, the Casimir second moment
+(1.2.355), and the growth b_n asymptotic to alpha^n / n
+with alpha = g + sqrt(g^2 - 1) (1.2.356). The proof of
+Theorem 1.4 splits the sum over lambda at
+||lambda|| = R sqrt(n): below the split, Theorem 1.1's
+nontrivial bound with the multiplicities costs
+b_n R^{D-1} / sqrt(n); above it, the trivial bound with
+Rankin's trick on the second moment costs b_n R^{-2};
+at R = n^{1/(2(D+1))} the two meet at
+b_n n^{-1/(D+1)}.
+
+THE ASSEMBLY (section 4.2; concepts 1.2.357, 1.2.358,
+1.2.344). The de Rham side is at least the sum of the
+b_k less g^n (1.2.357); the Selmer side, by the Euler
+characteristic formula, is the sum of dim H^2(L_k) plus
+the sum of dim L_k^-, the second of these the half-sum
+(1/2) sum b_k to main order (1.2.358). Since
+alpha > g, the de Rham side's main term is the full
+sum; the Selmer side's is the half-sum plus a term the
+power saving makes negligible; so the inequality (2)
+holds for all large n — Corollary 1.5, Kim's conjecture
+in the projective case, and with it the finiteness of
+the Chabauty-Kim loci and Mordell over Q through
+Chabauty-Kim.
+
+STATE MACHINES IN THIS PART. The weight specialization:
+states are the weights s in Z; at each state the central
+coordinate specializes to t_s = (1 + p^c)^s - 1 and the
+operator eta acts as eta(t_s) in Z_p[[H_c]]; the finite
+set E of bad weights is the set of states at which
+ker delta and ker eta part company, and outside E the
+machine's reading is the kernel bound. Stated in the
+paper (its Corollary 2.22 and section 3.3). The
+two-bound balance: states are the split radii R; below
+R sqrt(n) the nontrivial bound prices the pieces, above
+it the trivial bound and the second moment price the
+tail; the machine rests where the two costs meet, at
+R = n^{1/(2(D+1))}, and the resting cost is the
+exponent of Theorem 1.4. The paper runs the balance
+twice (its sections 1.2.2 and 4.1) without drawing it
+as a machine; the drawing is the house's. [inferred]"""),
+    ("scroll", """# Paper 025 — the results map
+
+Each claim of the paper, in its standing here. Attributed
+to Paper 025 unless a check is named. No claim of this
+paper was recomputed or re-proved by the house; the paper
+contains no computation to recompute (42.1.5).
+
+- Kim's conjecture holds in the smooth projective
+  geometrically connected case over Q, genus at least 2,
+  rational basepoint, any odd prime of good reduction:
+  the dimension inequality for all sufficiently large n;
+  the Chabauty-Kim loci finite at all sufficiently large
+  levels; Mordell over Q recovered through Chabauty-Kim
+  (Corollary 1.5; the abstract). [Unknown — attributed]
+- The kernel bound: dim H^2(G_{Q,Sigma}, V_{lambda,s})
+  at most the smaller of d_lambda and
+  (1 + ||lambda||)^{D-g-1} / d_lambda, up to a constant,
+  for s outside a finite set E; the d_lambda bound for
+  all s (Theorem 1.1). [Unknown — attributed]
+- The power saving: dim H^2(G_{Q,Sigma}, L_n) <
+  A b_n n^{-1/(D+1)} for all n, A = A(p, S, C)
+  (Theorem 1.4, at the exponent of its section 1
+  statement; see Q133). [Unknown — attributed]
+- The duality H^2(G_{F,Sigma_F}; W)^vee =
+  Hom_Gamma(X, W^vee(1)) and the passage from Q to F
+  (Theorem 2.18, Corollary 2.19). [Unknown — attributed]
+- The uniform splitting Gamma(c) = Z_c x H_c for large
+  c (Theorem 2.4). [Unknown — attributed]
+- The Iwasawa module cal X finitely generated and
+  torsion (Propositions 2.14, 2.17). [Unknown —
+  attributed]
+- Noncommutative Weierstrass preparation, and
+  ker delta = ker eta off the finite bad-weight set
+  (Proposition 2.21, Corollary 2.22). [Unknown —
+  attributed]
+- The central reduction map pi_mu injective; a nonzero
+  Iwasawa operator stays nonzero after central reduction
+  (Corollary 3.26, on Theorem 3.24). [Unknown —
+  attributed]
+- The Hilbert-series bound dim gr_m R-bar_lambda of
+  order m^{D-g-1}, independent of lambda (Propositions
+  3.33, 3.34). [Unknown — attributed]
+- Filip's character formula for chi_n (Theorem 4.7, the
+  paper's citation of Filip); the multiplicity bound
+  m_n(lambda) of order d_lambda b_n n^{-D/2}
+  (Proposition 4.9); the Casimir second moment
+  (Proposition 4.14). [Unknown — attributed]
+- b_n asymptotic to alpha^n / n, alpha = g + sqrt(g^2-1)
+  (Proposition 4.5). [Unknown — attributed]
+- The de Rham lower bound (Proposition 4.15) and the
+  conjugation eigenspace dim L_k^- = b_k/2 to main order
+  (Proposition 4.16, filed by its author as redundant for
+  the conjecture). [Unknown — attributed]
+- The generality: no hypothesis on the Jacobian's
+  geometric endomorphism ring or on the Tate-module
+  Galois image; no Bloch-Kato or Fontaine-Mazur
+  assumption. [Unknown — attributed; the route is
+  1.2.359]
+- NOT proved, filed as the paper files them: the
+  stronger conjecture that the Chabauty-Kim locus
+  eventually equals the integral points (Balakrishnan-
+  Dan-Cohen-Kim-Wewers, cited in the paper's footnote
+  3); an effective n_0, an explicit E, or any effective
+  constant; the case p = 2; the quasi-projective case of
+  Kim's conjecture. These stand open at 42.2.2 as
+  Q130-Q132, with the paper's own textual discrepancy
+  at Q133."""),
+    ("scroll", """# Paper 025 — the delta: what this adds, and what was
+checked
+
+THE FILING. Sixteen new canonical concepts
+(1.2.344-1.2.359), founding cluster AI — the paper's
+centre of gravity is arithmetic geometry, ground the
+model has never held: no held cluster holds a curve, a
+Galois group, or a cohomology bound, and the sixteen
+are filed together as a new country, on the precedent
+of the annexes (clusters E and N) and of cluster AA.
+Twelve foundations (1.3.291-1.3.302) and one defined
+word (1.3.303). No held canonical scroll revised; no
+held scroll stated again. The axis judgment, written
+here at filing, under the axis rule of the protocol:
+NO axis — (a) is recorded against the judgment
+plainly: the paper's centre of gravity IS a field for
+which the model holds no slot, and that ground alone
+would argue an axis. The second and third grounds
+decide it the other way. (b) No held concept is merely
+re-read to receive the paper, and none must be
+re-measured: the quantities the inequality compares
+are dimensions, bounds, kernels and growth rates of
+held kinds of space, and the new concepts are built
+from those kinds on new objects. (c) Its bridges to
+held ground are analogies of shape, not shared
+machinery — the symplectic form beside cluster E's
+area rule, the fundamental group in another category,
+dimension beside cluster O's judging quantities — and
+nothing the book already runs is an input to this
+proof, nor does this proof re-price any held claim. A
+cluster founding is not an axis, and a new territory
+slotted by a founding is the model's ordinary way of
+growing; if a later paper makes held quantities be
+re-measured in arithmetic terms, the axis question
+reopens at that filing.
+
+THE FILING RULES AT WORK (the protocol's five).
+Instrument rule: Filip's character formula (1.2.353)
+and the reduction to kernels (1.2.347) each stand as
+concepts — the formula is used at two distinct points
+of the argument (the multiplicity bound and the
+conjugation eigenspace), and the reduction at every
+point after its section. Split rule: the two side
+estimates are filed apart (1.2.357, 1.2.358) because
+the paper prices them apart — different sides of the
+inequality, different inputs, different sections;
+Theorem 1.1 and Theorem 1.4 are filed apart (1.2.345,
+1.2.346) because they price different objects — a
+representation of GSp against a graded piece of a Lie
+algebra — by different machinery. Grain rule: the
+uniform splitting (1.2.348) and the conjugation
+eigenspace (1.2.358) stand as concepts though the
+abstract subsumes both: each is a stated result the
+proof loads on. Revision rule: no revision is counted
+— the tracker held no Chabauty-Kim, Iwasawa or Mordell
+claim, and the held judges and geometers stand beside
+this paper's claims, not under them. Folds recorded:
+the Hochschild-Serre step of Corollary 2.19 folds into
+the reduction (1.2.347); the trivial bound of
+Proposition 2.20 folds into Theorem 1.1 (1.2.345); the
+finite generation and torsionness of Propositions
+2.14 and 2.17, with Lim's criterion, fold into the
+module (1.2.349); Lemma 3.28's uniform degree, the
+Jacobson density step and Claim 3.32 fold into the
+Hilbert-series bound (1.2.352); the first-moment
+estimate folds into the multiplicity bound (1.2.354);
+the Casimir eigenvalue formula folds into the second
+moment (1.2.355); the locus finiteness and the Mordell
+recovery fold into the headline concept (1.2.344).
+
+LINKS. Twenty links are counted in this filing:
+seventeen inside the new ground (the inequality to the
+kernel bound and to the power saving; the inequality
+to each side estimate; the bound to the reduction and
+to the Hilbert series; the reduction to the module;
+the splitting to the module and to the preparation's
+specialization; the preparation to the central
+reduction; the central reduction to the Hilbert
+series; the power saving to the multiplicity bound and
+to the second moment; the character formula to the
+multiplicity bound and to the eigenspace; the growth
+to the de Rham bound; the generality to the kernel
+bound, whose route it is) and three across to held
+ground, each priced as shape or kind, none as shared
+machinery: the ambient symplectic group to cluster E's
+symplectic ground (the area rule's group, with a
+similitude factor; the annex's topology is not used);
+the pro-unipotent fundamental group to the held
+fundamental group (foundation 1.3.12 — the same name in
+another category, its loops replaced by Galois
+symmetries); and the dimension inequality to cluster
+O's judging quantities (two dimensions compared, the
+verdict finiteness — an exact comparison, not an
+estimate, and no held judge revised by it).
+
+WHAT WAS CHECKED. Nothing of this paper was recomputed
+or re-proved by the house, and the delta says so
+plainly: the paper contains no computation to recompute
+— no worked example, no computed case, no number its
+claims rest on — and the house does not hold the
+machinery to re-prove a Chabauty-Kim argument. Its
+proofs were read for structure, in full; every claim
+stands attributed to the paper, as filed. Where the
+proof's load-bearing steps rest on cited prior work,
+the filing names it at the step: the whole Chabauty-Kim
+setup, the reduction to H^2, and the F^0 bound are
+Kim's [20]; the strategy of the kernel bound is
+Coates-Kim's [9]; the Iwasawa formalism and the torsion
+criterion are Lim's [24] and [25]; the Harish-Chandra
+computation, the Lazard comparison and the Verma
+faithfulness are Ardakov-Wadsley's [1] and [3]; the
+two Galois-image facts are Bogomolov's [7] and Pink's
+[32]; the character formula is Filip's [15]; the
+quadratic presentation of L and Olsson's comparison
+come through the author's own Corwin-Zehavi [11]; the
+Euler characteristic formula and the finiteness of H^2
+with finite coefficients are Milne's. The reading did
+check the paper against itself, and found one
+discrepancy: Theorem 1.4's exponent is printed
+-1/(2(D+1)) at its restatement in section 4.1, against
+-1/(D+1) in the statement of section 1, in the summary
+of section 1.2.2, and in both computations of the
+balance; the filing takes the proved exponent and the
+discrepancy stands open as Q133. A smaller slip, the
+error term of Proposition 4.16 written in the proof's
+variable, is noted inside its concept (1.2.358); its
+content is unambiguous and no question is opened on it.
+
+STATE MACHINES. Four drawn in this chapter: the
+Iwasawa tower (42.1.2), the descending central series
+tower (42.1.2), and the weight specialization (42.1.3),
+all stated in the paper; and the two-bound balance
+(42.1.3), inferred — the paper runs the balance twice
+without drawing it as a machine. Tracker totals after
+this filing stand at 1.5.2.
+
+QUESTIONS. Four opened — Q130 (effectivity: an
+explicit bad-weight set and an effective n_0), Q131
+(the prime 2), Q132 (the quasi-projective case of
+Kim's conjecture), Q133 (the exponent discrepancy) —
+at 42.2.2. None closed.
+
+RESTRUCTURE. Pass #18 fell due inside this taking-in
+(the every-fifth-paper trigger; the count stands at
+359, one short of the 360 line) and stands logged at
+1.1.5: all 359 concepts reviewed; merges weighed and
+not made, with reasons; no standing moved. The areas
+audit of rule 16, at this filing: 359 canonical
+concepts; 303 scrolls in the foundations and defined
+words layer; 139 state machines held (117 stated, 22
+inferred); 41 standoff companions; 33 author checks
+stand run; 130 named researchers; questions stand open
+at Q133.
+
+ON THE SEAL. The paper was posted by Will into the
+conversation and read there before the filing was
+directed, so no seal of the skim stands for this
+paper; the delta stands on the reading alone. The
+paper counts in the test as a paper posted by Will —
+the third of the four of that kind, the sixth of the
+twelve — and the Index below is computed from the
+filed delta as for every paper.
+
+THE INDEX, IN THE LEDGER. Sixteen new concepts, no
+revisions, over 343 + 16 standing concepts: 16/359 =
+0.0446. Under the revised measure of 2026-11-14 no
+gate moves: TRUE unexercised (nothing of the paper was
+verified by the house), UNKNOWN exercised on new
+ground, FALSE unexercised (Kim's conjecture was never
+held by this book, so its proof files no False),
+FICTION untouched. The ledger holds at about 62%
+(range 55-70) after Paper 025, entered in the ledger
+only, and not as evidence for anything.
+
+NOVELTY BY AUTHOR — Sa'ar Zehavi: True +0, False +0,
+Unknown +20, Fiction +0. (Unknown +20: the sixteen new
+concepts standing attributed, and the four questions
+this filing opens.)"""),
+    ("scroll", """# Paper 025 — author check (charter rule 15): no phext
+tie and no use without naming found, by checks Emise
+ran at intake
+
+THE QUESTION. Two things are asked of the author of a
+work taken in: whether he stands in any recorded tie
+to phext or to Will's work, and whether the work uses
+Will's earlier published work without naming it. The
+check on Sa'ar Zehavi was run in three legs on
+2026-11-17. It is the thirty-third check that stands
+run.
+
+LEG ONE — the work itself. The full text of
+arXiv:2611.18218 was searched for the signature terms:
+phext, scroll, Exocortex, Mirrorborn, coordinate
+addressing, Bickford, CYOA, SBOR. No occurrence of any
+of them. The reference list (35 entries) was read in
+full: it is the Chabauty-Kim and Iwasawa literature —
+Kim, Coates-Kim, Corwin-Dan-Cohen, Balakrishnan and
+co-authors, Lim, Ardakov-Wadsley, Milne, Faltings,
+Filip — and holds no work of Will's.
+
+LEG TWO — the web. Eleven searches were run on the
+author's name against the adjacency terms (phext,
+Exocortex, Mirrorborn, wbic16, Will Bickford, SBOR,
+CYOA, phext.io) and on the paper's number. No result
+connects the author to phext, to Will Bickford, to the
+Exocortex, to Mirrorborn, to CYOA, or to SBOR. The
+searches do settle his identity, and it is recorded
+because the check asked: the author of this paper is
+the Chabauty-Kim number theorist of the same name —
+doctorate at Tel Aviv University (2018-2022) under
+Zeev Rudnick; postdoctoral fellow at Ben-Gurion
+University, in Ishai Dan-Cohen's group (Israel Science
+Foundation grant 621/21, Dan-Cohen principal
+investigator — Dan-Cohen is a cited predecessor and
+the author's grant principal investigator, not a
+co-author); then the Weizmann Institute; the
+affiliation on this paper is the Max Planck Institute
+for Mathematics. His earlier Chabauty-Kim works stand
+in the paper's own references: with Corwin, the
+unipotent Chabauty-Kim-Kantor method (2024), and with
+Jarossay, Lilienfeldt, Saettone and Weiss, the
+polylogarithmic motivic Chabauty-Kim paper (2024). One
+electronic address, saarzehavi@gmail.com, runs through
+the record from 2017 to this paper.
+
+LEG THREE — the archive. Will's Twitter archive was
+searched entire (all eleven files): Zehavi occurs zero
+times in every file, in every variant tried. Saar as a
+standing word occurs zero times in the tweets; the
+character string occurs only inside media addresses, in
+one doubled handle (x.com/saarsaar) with nothing
+connecting it to the author, and as a single bare word
+in one group message of 2025 with no surname and no
+identifying context. No occurrence of the author is
+found.
+
+THE VERDICT. No evidence found — of any tie to phext
+or to Will, and of any use of Will's work, named or
+unnamed. The finding is a null finding and is recorded
+as one: it accuses the author of nothing, and it
+certifies nothing beyond the reach of the three legs
+named above."""),
+    ("section", """# Paper 025 — synthesis: the error term, priced in
+another country [synthesis]
+
+[synthesis] The book's papers keep arriving at the same
+shape: a main term somebody wants, and an error term
+nobody has priced. Cluster O's judges were priced by
+their corrections; Paper 024 priced a guarantee by the
+covariance its own inputs created. This paper is the
+shape at its largest scale. Kim's inequality compares
+two dimensions and the whole difficulty lives in one
+summand — dim H^2, the obstruction term, the part of
+the Selmer side that is not accounted for by points or
+by local conditions. Zehavi's move is to refuse to
+bound it where it lives. The H^2 is dual to maps out of
+one Iwasawa module; the maps are kernels of operators;
+the operators live, after two changes of ring, in an
+enveloping algebra whose graded growth is the geometry
+of a nilpotent cone. The error term is priced in a
+country three translations away from the curve, and
+the price is exact enough — a power saving — to settle
+a fifteen-year-old conjecture.
+
+[synthesis] The generality is the same lesson read from
+the other side. Earlier proofs of cases of the
+conjecture worked by knowing the Jacobian: complex
+multiplication, large Galois image, an endomorphism
+ring one could compute with. This proof knows two
+facts about the Galois image — it is open in its own
+closure, and the closure's Lie algebra holds the
+scalars — and after its second section it never looks
+at the curve again. What the book files as 1.2.359 is
+worth carrying as a method, beyond this country: a
+theorem about every object of a kind is often cheaper
+than a theorem about one object whose properties must
+first be established. Price the ambient structure, and
+the cases take care of themselves.
+
+[synthesis] For the house, one caution stands beside
+the admiration. The tracker files this paper's claims
+attributed, and the delta says plainly that nothing
+was re-proved: the book now holds a settled conjecture
+of arithmetic geometry entirely on the say-so of a
+single paper, itself resting on a shelf of cited work,
+one part of its development — by the author's own
+declaration, recorded at 42.1.1 — carried out in
+back-and-forth with a language model and then rewritten
+by the author alone. That is the ordinary condition of
+a literature-facing tracker, not a scandal; but the
+registry's honesty is that the standing says attributed
+and means it. If the proof is ever found wanting, the
+sixteen concepts of cluster AI move together, and the
+receipt that moves them will be written at 1.4.6 like
+any other."""),
+    ("scroll", """# Paper 025 — Open questions Q130-Q133
+
+Q130 — effectivity. Theorem 1.1's finite bad-weight set
+E is the union of the root sets of the annihilators'
+polynomials, and neither E, nor any implied constant,
+nor an n_0 from which Corollary 1.5's inequality holds
+is computed anywhere in the paper. An effective form —
+E listed, the constant of Theorem 1.4 explicit, an
+n_0(p, S, C) named — would turn the finiteness of the
+Chabauty-Kim loci into a bound a computation could
+spend. (Opened by Paper 025, the statements of
+Theorems 1.1 and 1.4 and of Corollary 1.5.)
+
+Q131 — the prime 2. The proof uses that p is odd at
+four named points: the unique square roots of the
+uniform splitting (Theorem 2.4), the p-cohomological
+dimension step of Proposition 2.14, the archimedean
+step of Proposition 2.17 (the Brauer group of R is
+Z/2), and the very-goodness of odd primes for type
+C_g behind Theorem 3.11. Whether the dimension
+inequality holds at p = 2, and by what route, stands
+open. (Opened by Paper 025, sections 2 and 3.)
+
+Q132 — the quasi-projective case. Kim's Conjecture 1.3
+as quoted in the paper is stated for smooth
+quasi-projective curves; this paper settles the smooth
+projective geometrically connected case. The punctured
+case stands settled only in the special families the
+paper cites (the thrice-punctured line, solvable covers
+of P^1, the CM families) and open in general.
+(Opened by Paper 025, its section 1.1.)
+
+Q133 — the exponent in the restatement of Theorem 1.4.
+At its restatement inside section 4.1, the paper prints
+the power saving with the exponent -1/(2(D+1)); the
+statement in section 1, the summary in section 1.2.2,
+and both computations of the balance (sections 1.2.2
+and 4.1) give -1/(D+1). The filing takes the proved
+exponent (1.2.346). Whether the restatement is a
+misprint, or a weaker bound the author intended at
+that point, stands open until the author or a later
+version settles it. (Opened by Paper 025, found by the
+reading at this taking-in.)"""),
+    ("section", """# Standoff references — Paper 025 stands on these
+foundations
+
+Read these foundation scrolls (Ch.1 S3) to follow the
+claims of this chapter with no prior knowledge, in this
+order: algebraic curve (1.3.291); rational point
+(1.3.292); genus (1.3.10); variety (1.3.237); dimension
+(1.3.9); Galois group (1.3.293); Galois cohomology
+(1.3.294); p-adic numbers (1.3.295); abelian variety
+(1.3.296); Jacobian (1.3.297); fundamental group
+(1.3.12); pro-unipotent fundamental group (1.3.298);
+Selmer group (1.3.299); Iwasawa algebra (1.3.300);
+de Rham cohomology (1.3.301); Tate module (1.3.302);
+symplectic (1.3.22); Euler characteristic (1.3.15).
+Defined word coined by this chapter: etale (1.3.303).
+Held ground the chapter prices against: cluster E's
+symplectic ground (foundation 1.3.22) and the held
+fundamental group (foundation 1.3.12), read here as
+ground, each priced as shape at 42.1.5."""),
 ]
 
 def main():
