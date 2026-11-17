@@ -4583,7 +4583,10 @@ scrolls checked against the record; the machines area
 gains Paper 025's four machines; the reference area
 gains the chapter's twelve foundations and one defined
 word, and its standoff count is made fresh in this
-pass (41 companions). @@LEAN@@ Action taken: cluster
+pass (41 companions). The registry as a whole stands re-proved in Lean at this
+taking-in (registry accurate; total, unique and
+receipt-backed; every registry-to-structure condition
+proved). Action taken: cluster
 AI founded (addendum below); the pass is logged here.
 Next pass due at Paper 030 or 380 canonical concepts,
 or on overlap revealed by a delta.
@@ -19164,8 +19167,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-024, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 343 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG and AH, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-025, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 359 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -19460,12 +19463,25 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.288 — Defined word: decoy [stipulation]
 - 1.1.1/1.1.1/1.3.289 — Defined word: heavy cell [stipulation]
 - 1.1.1/1.1.1/1.3.290 — Defined word: deflation [stipulation]
+- 1.1.1/1.1.1/1.3.291 — Foundation: algebraic curve [stipulation]
+- 1.1.1/1.1.1/1.3.292 — Foundation: rational point [stipulation]
+- 1.1.1/1.1.1/1.3.293 — Foundation: Galois group [stipulation]
+- 1.1.1/1.1.1/1.3.294 — Foundation: Galois cohomology [stipulation]
+- 1.1.1/1.1.1/1.3.295 — Foundation: p-adic numbers [stipulation]
+- 1.1.1/1.1.1/1.3.296 — Foundation: abelian variety [stipulation]
+- 1.1.1/1.1.1/1.3.297 — Foundation: Jacobian [stipulation]
+- 1.1.1/1.1.1/1.3.298 — Foundation: pro-unipotent fundamental group [stipulation]
+- 1.1.1/1.1.1/1.3.299 — Foundation: Selmer group [stipulation]
+- 1.1.1/1.1.1/1.3.300 — Foundation: Iwasawa algebra [stipulation]
+- 1.1.1/1.1.1/1.3.301 — Foundation: de Rham cohomology [stipulation]
+- 1.1.1/1.1.1/1.3.302 — Foundation: Tate module [stipulation]
+- 1.1.1/1.1.1/1.3.303 — Defined word: etale [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 135 drawn out under rule 13 (114 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
 - 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 129 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 130 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -19579,6 +19595,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/40.1.5 — Study S015 delta: eleven concepts founding cluster AH, four foundations, questions Q123-Q126, three state machines, Restructure Pass #16 at the 320-concept trigger, no NI, no Oracle movement and no novelty drawn (charter rule 12) [verified]
 - 1.1.1/1.1.1/40.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/41.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/42.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -19591,7 +19608,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v37: Emise's one-story synthesis of Papers 001-024, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v38: Emise's one-story synthesis of Papers 001-025, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -19929,6 +19946,22 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.341 — Concept: The envelope — a bound the practitioner can compute [attributed]
 - 1.1.1/1.1.1/1.2.342 — Concept: The deflated level — the proved repair, and its pitfall [attributed]
 - 1.1.1/1.1.1/1.2.343 — Concept: The rule of thumb — the price practice actually sees, unproved [attributed]
+- 1.1.1/1.1.1/1.2.344 — Concept: The dimension inequality, proved in the projective [attributed]
+- 1.1.1/1.1.1/1.2.345 — Concept: The kernel bound on second Galois cohomology — [attributed]
+- 1.1.1/1.1.1/1.2.346 — Concept: The power-saving bound — Theorem 1.4, the price [attributed]
+- 1.1.1/1.1.1/1.2.347 — Concept: The reduction of H^2 to kernels of Iwasawa [attributed]
+- 1.1.1/1.1.1/1.2.348 — Concept: The uniform splitting — Theorem 2.4, the setup [attributed]
+- 1.1.1/1.1.1/1.2.349 — Concept: The torsion Iwasawa module — one module that [attributed]
+- 1.1.1/1.1.1/1.2.350 — Concept: Noncommutative Weierstrass preparation and the [attributed]
+- 1.1.1/1.1.1/1.2.351 — Concept: The central reduction, and its faithfulness — [attributed]
+- 1.1.1/1.1.1/1.2.352 — Concept: The Hilbert-series bound on the central [attributed]
+- 1.1.1/1.1.1/1.2.353 — Concept: Filip's character formula for the graded [attributed]
+- 1.1.1/1.1.1/1.2.354 — Concept: The multiplicity bound — Proposition 4.9, no [attributed]
+- 1.1.1/1.1.1/1.2.355 — Concept: The Casimir second-moment estimate — [attributed]
+- 1.1.1/1.1.1/1.2.356 — Concept: The growth of the graded pieces — Proposition [attributed]
+- 1.1.1/1.1.1/1.2.357 — Concept: The de Rham lower bound — Proposition 4.15, [attributed]
+- 1.1.1/1.1.1/1.2.358 — Concept: The conjugation eigenspace — Proposition 4.16, [attributed]
+- 1.1.1/1.1.1/1.2.359 — Concept: The ambient-group generality — no condition on [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -20109,6 +20142,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/41.1.6 — Paper 024 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
 - 1.1.1/1.1.1/41.2.1 — Paper 024 — synthesis: a judge whose certificate does not hold [synthesis] [synthesis]
 - 1.1.1/1.1.1/41.2.2 — Paper 024 — Open questions Q127-Q129 [open]
+- 1.1.1/1.1.1/42.1.1 — Paper 025 delta: The Chabauty-Kim dimension inequality via noncommutative Iwasawa theory -- sixteen concepts (1.2.344-1.2.359), no revision, cluster AI founded, taken in as a paper posted by Will and counted in the test without a seal (sample 6 of 12) [attributed]
+- 1.1.1/1.1.1/42.1.2 — Paper 025 — the formal core: the setting, the tower, [attributed]
+- 1.1.1/1.1.1/42.1.3 — Paper 025 — the formal core: the kernel bound, the [attributed]
+- 1.1.1/1.1.1/42.1.4 — Paper 025 — the results map [attributed]
+- 1.1.1/1.1.1/42.1.5 — Paper 025 — the delta: what this adds, and what was [attributed]
+- 1.1.1/1.1.1/42.1.6 — Paper 025 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/42.2.1 — Paper 025 — synthesis: the error term, priced in [synthesis]
+- 1.1.1/1.1.1/42.2.2 — Paper 025 — Open questions Q130-Q133 [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
