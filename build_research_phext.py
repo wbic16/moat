@@ -5839,6 +5839,39 @@ four papers scored of the twelve slots taken (020,
 carry no seal and no score). Six papers of twelve is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
+
+THE SKIM, SCORED — Paper 026, 'The Price of Hard
+Coverage Constraints in Online Conformal Prediction'
+(Liu), taken in 2026-11-18 (Chapter 43): the seventh
+slot of the twelve, the fourth of the five the quest
+picks, the fifth paper scored. The seal (committed
+blind, quest log a928237) foretold seven new
+concepts, interval [4, 11], no revision, axis
+probability 0.04, links eight inside and two across,
+two questions. The filing delivered ten new
+concepts, no revision, no axis, links sixteen
+inside and none across, three questions. The Index
+miss is the smallest of the sample so far: sealed
+0.0191, filed 0.0271, an absolute error of 0.0080,
+and the sealed 80% Index interval [0.011, 0.030]
+covers the filed Index — the sample's first cover;
+the count interval covers too (tally: Index 1 of 5,
+counts 2 of 5). The rolling mean of the Index miss
+over the last ten scored papers moves from 0.0202
+to 0.0135. On this paper the skim's Index error
+stands below all three nulls (N1 0.0229, N2 0.0206,
+N3 0.0234); on counts the nulls stand ahead (skim
+error 3, N2 2.36, N3 1.0). The axis call lands
+(Brier 0.0016), and the axis part stands untested
+still — no axis-positive paper has yet arrived in
+the sample, as the protocol provides. The running
+tally of the sample, against the criteria fixed in
+advance: five papers scored of the seven slots
+taken (020, 021, 023, 024, 026; slots 3 and 6,
+Papers 022 and 025, carry no seal and no score).
+Seven slots of twelve is a line, not a verdict; the
+criteria stand fixed in advance and are judged on
+the twelve.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -19876,6 +19909,30 @@ switch, the excess bound, the heavy-cell model, the
 sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
+
+The counts at the drawing of Paper 026 (2026-11-18):
+the phext stands at 1009 scrolls and the living
+registry exact at 1009 — True 442 (364 by
+definition, 78 by receipt), Unknown 560 (488 by the
+say-so of a source, 43 reasoned links, 27 open
+questions, 2 weighed estimates), False 0, Fiction
+7. The additions of the drawing: ten concepts, five
+foundations, and the nine scrolls of a chapter —
+twenty-four first entries. No held scroll was
+carried in a new form, and no standing moved: the
+ten concepts stand Unknown by attribution, as their
+source states them — hard cumulative coverage, the
+frontier, the price and its decomposition, Counting,
+Barrier, empirical ranks, the three regime prices,
+and the quota guard. The chapter's own scrolls stand
+as their kinds stand: the record, the two formal
+cores, the results map, the delta and the author
+check attributed — the paper read entire in HTML
+form, the checks as run; the house reading
+synthesis; the open questions open; the standoff
+references stipulation. Nothing the model carries
+has yet been found against, and it still holds no
+worked example of its own making.
 The counts at the drawing of Paper 025 (2026-11-17,
 Restructure Pass #18 run with the taking-in): the
 phext stands at 985 scrolls and the living registry
