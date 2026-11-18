@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 55617,
-  "title": "World-model narrative \u2014 v37 (after Paper 024, 2026-11-17)"
+  "chars": 57144,
+  "title": "World-model narrative \u2014 v38 (after Paper 025, 2026-11-17)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 31122,
+  "chars": 32390,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 44305,
+  "chars": 46093,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 85159,
+  "chars": 89593,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 44412,
+  "chars": 49015,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -1745,8 +1745,88 @@
   "title": "Concept: The rule of thumb \u2014 the price practice actually sees, unproved"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.344",
+  "chars": 1726,
+  "title": "Concept: The dimension inequality, proved in the projective"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.345",
+  "chars": 1635,
+  "title": "Concept: The kernel bound on second Galois cohomology \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.346",
+  "chars": 1560,
+  "title": "Concept: The power-saving bound \u2014 Theorem 1.4, the price"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.347",
+  "chars": 1377,
+  "title": "Concept: The reduction of H^2 to kernels of Iwasawa"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.348",
+  "chars": 1442,
+  "title": "Concept: The uniform splitting \u2014 Theorem 2.4, the setup"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.349",
+  "chars": 1461,
+  "title": "Concept: The torsion Iwasawa module \u2014 one module that"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.350",
+  "chars": 1316,
+  "title": "Concept: Noncommutative Weierstrass preparation and the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.351",
+  "chars": 1287,
+  "title": "Concept: The central reduction, and its faithfulness \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.352",
+  "chars": 1447,
+  "title": "Concept: The Hilbert-series bound on the central"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.353",
+  "chars": 1107,
+  "title": "Concept: Filip's character formula for the graded"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.354",
+  "chars": 1129,
+  "title": "Concept: The multiplicity bound \u2014 Proposition 4.9, no"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.355",
+  "chars": 1140,
+  "title": "Concept: The Casimir second-moment estimate \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.356",
+  "chars": 865,
+  "title": "Concept: The growth of the graded pieces \u2014 Proposition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.357",
+  "chars": 1168,
+  "title": "Concept: The de Rham lower bound \u2014 Proposition 4.15,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.358",
+  "chars": 1243,
+  "title": "Concept: The conjugation eigenspace \u2014 Proposition 4.16,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.359",
+  "chars": 1505,
+  "title": "Concept: The ambient-group generality \u2014 no condition on"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 4482,
+  "chars": 4815,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3195,13 +3275,78 @@
   "title": "Defined word: deflation"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.291",
+  "chars": 536,
+  "title": "Foundation: algebraic curve"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.292",
+  "chars": 539,
+  "title": "Foundation: rational point"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.293",
+  "chars": 756,
+  "title": "Foundation: Galois group"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.294",
+  "chars": 680,
+  "title": "Foundation: Galois cohomology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.295",
+  "chars": 692,
+  "title": "Foundation: p-adic numbers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.296",
+  "chars": 601,
+  "title": "Foundation: abelian variety"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.297",
+  "chars": 713,
+  "title": "Foundation: Jacobian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.298",
+  "chars": 787,
+  "title": "Foundation: pro-unipotent fundamental group"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.299",
+  "chars": 594,
+  "title": "Foundation: Selmer group"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.300",
+  "chars": 769,
+  "title": "Foundation: Iwasawa algebra"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.301",
+  "chars": 549,
+  "title": "Foundation: de Rham cohomology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.302",
+  "chars": 668,
+  "title": "Foundation: Tate module"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.303",
+  "chars": 637,
+  "title": "Defined word: etale"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 32775,
+  "chars": 35234,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 53227,
+  "chars": 55168,
   "title": "Registry: True"
  },
  {
@@ -3211,7 +3356,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 54299,
+  "chars": 59199,
   "title": "Registry: Unknown"
  },
  {
@@ -3231,27 +3376,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 77448,
+  "chars": 79643,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 19544,
+  "chars": 19819,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 10574,
+  "chars": 11044,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 27851,
+  "chars": 29637,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 33944,
+  "chars": 34855,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -4733,5 +4878,50 @@
   "coordinate": "1.1.1/1.1.1/41.3.1",
   "chars": 593,
   "title": "Standoff references \u2014 Paper 024 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.1",
+  "chars": 3406,
+  "title": "Paper 025 \u2014 The Chabauty-Kim dimension inequality via"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.2",
+  "chars": 3946,
+  "title": "Paper 025 \u2014 the formal core: the setting, the tower,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.3",
+  "chars": 3558,
+  "title": "Paper 025 \u2014 the formal core: the kernel bound, the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.4",
+  "chars": 3125,
+  "title": "Paper 025 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.5",
+  "chars": 8501,
+  "title": "Paper 025 \u2014 the delta: what this adds, and what was"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.1.6",
+  "chars": 2872,
+  "title": "Paper 025 \u2014 author check (charter rule 15): no phext"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.2.1",
+  "chars": 2552,
+  "title": "Paper 025 \u2014 synthesis: the error term, priced in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.2.2",
+  "chars": 1980,
+  "title": "Paper 025 \u2014 Open questions Q130-Q133"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/42.3.1",
+  "chars": 889,
+  "title": "Standoff references \u2014 Paper 025 stands on these"
  }
 ]

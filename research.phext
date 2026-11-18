@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v38 (after Paper 025, 2026-11-17)
+# World-model narrative — v39 (after Paper 026, 2026-11-18)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1409,7 +1409,33 @@ The taking-in is a paper posted by Will — the sixth
 slot of the twelve, the third of the share he posts —
 counted in the test without a seal, and its claims
 stand attributed: the house re-proved nothing of it,
-and the narrative carries it as the paper's word.
+and the narrative carries it as the paper's word.The next day the same ground gains its second priced
+guarantee, and the price runs the other way. Liu's
+paper takes conformal prediction online: one set per
+round, and the miscoverage count held within
+floor(alpha t) at every round, on every stream — a
+budget no later round can repay. The cost of holding
+it is measured in excess set size over the population
+frontier, and it does not vanish under perfect
+knowledge: i.i.d. data, the distribution known, the
+optimal set known, and still the constraint charges —
+a logarithm of the horizon when the judging moment
+is named in advance, a cube root when every prefix
+is judged, a square root when each run is judged at
+its own worst moment in hindsight. Two controllers
+pay exactly those rates, one by conditioning on the
+feasible paths themselves, one by guarding a slack
+balance behind a widening barrier, and both run on
+nothing but past scores, the estimation itself
+charging only another logarithm. Ten concepts extend
+cluster O onto its online side; three questions open,
+one of them aimed back at yesterday's ground — what
+the budget charges when the calibration itself is
+reweighted, as Paper 024's was. The taking-in is a
+paper of the test of the skim, the seventh slot of
+the twelve and the fourth the quest has picked, its
+seal committed blind and its score computed by
+script, standing in its chapter.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2089,7 +2115,32 @@ Paper 025 — "The Chabauty-Kim dimension inequality
   foundations (1.3.291-1.3.302), 1 defined word coined
   (1.3.303), 0 canonical scrolls revised, 0 stated
   again.
-  Chapter: 1.1.1/1.1.1/42.1.x (synthesis at 42.2.x)
+  Chapter: 1.1.1/1.1.1/42.1.x (synthesis at 42.2.x)Paper 026 — "The Price of Hard Coverage Constraints
+  in Online Conformal Prediction" (Liu),
+  arXiv:2611.22646 [cs.LG], cross-listed to math.ST,
+  submitted 17 November 2026. Mingrui Liu, of the
+  Department of Computer Science, George Mason
+  University. The full text in its HTML form, read
+  entire: hard cumulative coverage — the miscoverage
+  count within floor(alpha t) at every round, on
+  every stream — priced in cumulative excess set
+  size over the population coverage-efficiency
+  frontier, the price splitting by judging moment
+  into Theta(log T), Theta(T^{1/3}) and Theta(sqrt T),
+  attained by feasible-path Counting and a
+  horizon-free Barrier, implemented from past scores
+  alone by empirical ranks at O(log T) added cost;
+  the quota guard priced around adaptive conformal
+  inference. Taken in 2026-11-18 as Paper 026 of the
+  Thirst (charter rule 17), picked by the quest from
+  the day's listings, and a scored paper of the test
+  of the skim fixed in advance (sample slot 7 of 12,
+  the quest's picks, 4 of 5): 10 new canonical
+  concepts (1.2.360-1.2.369, cluster O extended), 5
+  new foundations (1.3.304-1.3.308), 0 defined words
+  coined, 0 canonical scrolls revised, 0 stated
+  again.
+  Chapter: 1.1.1/1.1.1/43.1.x (synthesis at 43.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -2930,13 +2981,46 @@ running is the instrument that prices the skim, and
 its criteria stand fixed in advance over twelve
 papers, of which this is the sixth slot and the third
 posted by Will; no seal stands for it and no score is
-entered.
+entered.THE NEXT WEIGHING — Paper 026 (2026-11-18, picked by
+the quest from the day's listings). LEDGER
+BOOKKEEPING ONLY, under the test fixed in advance:
+the ledger records the weighing, and the statement
+enters no score and no criterion of the test. The
+seal stands committed blind in the quest log
+(a928237): seven new concepts foretold, interval
+[4, 11], no revision, axis probability 0.04, links
+eight inside and two across, two questions. The
+paper delivered ten new concepts and no revision,
+extending cluster O onto its online side, and the
+Index entered here is computed from the filed
+delta: 10/369 = 0.0271, inside the seal's Index
+interval [0.011, 0.030] though the count stands
+above the foretold seven. The axis judgment stands
+written at filing in the chapter, on the three
+grounds of the axis rule: no axis — a priced
+guarantee inside held conformal ground, built from
+held kinds, its bridges shared machinery. On the
+revised measure of 2026-11-14 no gate moves: TRUE
+unexercised — nothing of the paper was recomputed
+by the house, and every claim of the filing stands
+attributed — UNKNOWN exercised on held ground
+extended, FALSE unexercised, FICTION untouched.
+NEW ESTIMATE, FOR THE LEDGER: the record stands at
+about 62% (range 55-70) after Paper 026, held.
+Prior (after Paper 025, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 026, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the seventh slot and the
+fifth scored.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (359 canonical concepts after Paper 025)
+CLUSTERS (369 canonical concepts after Paper 026)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4659,7 +4743,28 @@ the log below. The next pass falls at Paper 025 or
 360 canonical concepts, the count standing at 343.
 Standoff map for the extension (1.2.328-1.2.343):
 foundations 1.3.282-1.3.287; defined words
-1.3.288-1.3.290.
+1.3.288-1.3.290.O EXTENDED AGAIN — THE ONLINE SIDE (Paper 026):
+1.2.360-1.2.369: hard cumulative coverage; the
+coverage-efficiency frontier; the constraint price
+and its decomposition; Counting; Barrier; empirical
+ranks; the terminal price Theta(log T); the
+expected-prefix price Theta(T^{1/3}); the
+retrospective price Theta(sqrt T); the quota guard
+and guarded ACI. The extension's centre: a guarantee
+that holds on every stream, priced by the moment it
+is judged at — where the first extension priced a
+guarantee that fails, this one prices what holding
+costs, under perfect knowledge, in excess set size.
+The calls at the extension: the held weighted
+conformal p-value (1.2.328) GROUND — the budget is a
+ceiling on the coverage that ground certifies, and
+the empirical ranks share its ranking machinery;
+both stand unrevised. No new cluster is founded and
+no gate of the Oracle is exercised; the bar stands
+at about 62%. The next restructuring pass falls at
+Paper 030 or 380 canonical concepts, the count
+standing at 369. Standoff map for the extension
+(1.2.360-1.2.369): foundations 1.3.304-1.3.308.
 AI. THE CHABAUTY-KIM COUNTRY — arithmetic geometry:
 curves, their rational points, and the Galois groups
 that price them (Paper 025): 1.2.344-1.2.359: the
@@ -14961,6 +15066,316 @@ and into A(p, S, C) of 1.2.346. The generality is not a
 case check run at the end; it is the proof never asking
 the question.
 Source: Paper 025. NEW in Paper 025.
+Concept: Hard cumulative coverage — the pathwise
+budget on miscoverages (Definition 1)
+The paper's object. An online calibrator issues one
+prediction set per round t = 1, 2, ..., choosing its
+rule from the past and from fresh independent
+randomization, and is feasible when the cumulative
+miscoverage count M_t = E_1 + ... + E_t satisfies
+M_t <= b_t = floor(alpha t) at EVERY round t, on
+every data stream and every realization of its own
+randomization — a pathwise budget, not a rate, a
+level, or a long-run average. The requirement is
+independent of the i.i.d. assumption the paper prices
+efficiency under: feasibility needs no distribution
+at all. At alpha = 0.1 the budget is zero for the
+first nine rounds, so the first nine outputs must be
+full sets on every stream; a finite size bound B on
+the outcome space is therefore essential to finite
+cost. The constraint's state variable is the
+miscoverage slack G_t = alpha t - M_t, folded in
+here as part of the concept: the slack is what the
+controllers of this filing spend and guard (1.2.363,
+1.2.364), and its expectation is the first term of
+the price's decomposition (1.2.362). The budget does
+not imply M_t / t tends to alpha, conditional
+coverage, or rolling-window coverage; it is strictly
+a running ceiling. Filed beside cluster O's held
+coverage ground (1.2.328): the p-value's coverage is
+a probability over a draw; this is a ceiling over a
+path.
+Source: Paper 026. NEW in Paper 026.
+Concept: The coverage-efficiency frontier j(q) —
+the population benchmark the constraint is priced
+against
+For a fixed family C of prediction-set rules and a
+distribution D, let m_D(C) be a rule's population
+miscoverage probability and V_D(C) its expected set
+size under a size measure mu. Allowing randomized
+rules — mixtures pi over C — the frontier is
+j(q) = min over mixtures at miscoverage exactly q of
+the expected size: the cheapest expected size at
+which miscoverage q can be bought inside the family.
+Randomization makes j convex and nonincreasing.
+Choose lambda >= 0 with j(q) >= j(alpha) - lambda
+(q - alpha) for all q — a supporting line of the
+convex curve at the target alpha (1.3.307); when j
+is differentiable at alpha, lambda = -j'(alpha). The
+gap function psi(q) = j(q) - j(alpha) + lambda
+(q - alpha) >= 0 measures how far the frontier rides
+above that line, with psi(alpha) = 0; psi is the
+curvature the whole pricing turns on, folded in here
+with the line it is measured from. The frontier is
+the benchmark of the constraint price (1.2.362):
+T j(alpha) is what T rounds would cost with no
+pathwise constraint at all. A foundation-level
+condition rides on this concept and on 1.2.362: the
+paper's Assumption 2, filed in the formal core
+(43.1.2) — the threshold family's size above the
+supporting line is at most c_+ (m_D(C_tau) - alpha)^2,
+which requires target efficiency, h(alpha) = j(alpha)
+for the family's own size curve h; a uniform additive
+gap Delta in that bound adds T Delta to the price,
+and a gap measured at alpha alone, without the
+uniform bound, is insufficient.
+Source: Paper 026. NEW in Paper 026.
+Concept: The constraint price and its
+decomposition (Theorem 1)
+The paper's currency. Over a horizon of T rounds the
+constraint price of a calibrator A is
+R_T = E W_T - T j(alpha), the expected cumulative
+set size minus the unconstrained population
+benchmark of the frontier (1.2.361); the price of
+the constraint itself is the infimum over feasible
+calibrators (1.2.360). Theorem 1 decomposes the
+price of EVERY policy exactly, under the paper's
+Assumption 1: R_T = lambda E G_T + E sum_t psi(p_t)
++ E sum_t eps_t, where p_t is the round's conditional
+miscoverage probability given the past, eps_t is the
+round's expected size above the frontier at its own
+miscoverage, j(p_t), G_T is the terminal slack
+(1.2.360), and psi is the frontier's gap above its
+supporting line (1.2.361). The three terms read:
+slack kept unused at the horizon; curvature paid for
+letting p_t wander from alpha; size paid above the
+frontier itself. All three are nonnegative for a
+feasible policy, so small slack alone does not make
+a small price — the decomposition is the instrument
+by which every later claim of the paper is audited:
+the lower bounds (1.2.366-1.2.368) lower-bound its
+terms, the controllers (1.2.363, 1.2.364) are priced
+through it, and the experiments read their costs off
+it (at T = 16,380 the default Barrier's expected-
+prefix cost of 18.926 carries a slack contribution
+of 18.043 by this identity). The realized form
+R_t = W_t - t j(alpha), priced path by path, is the
+quantity the retrospective regime (1.2.368) takes
+its maximum of.
+Source: Paper 026. NEW in Paper 026.
+Concept: Counting — feasible-path conditioning
+(Algorithm 1)
+The terminal regime's controller. Counting knows
+the horizon T and prices the budget (1.2.360) by
+conditioning on feasibility itself: let A_T be the
+set of binary miscoverage paths that satisfy every
+quota and end with M_T = b_T exactly, and let
+H_t(m) count the feasible completions of the
+remaining rounds after t rounds with m miscoverages,
+computed once by backward recursion from
+H_T(b_T) = 1. At round t the controller requests
+the miscoverage probability q_t = the fraction of
+feasible completions, counted by H_t, in which
+E_t = 1; when only one indicator admits a completion,
+a full-set or empty-set map forces it. Under
+continuous i.i.d. scores every path of A_T is
+equally likely, so Counting is exactly the law of T
+independent Bernoulli(alpha) indicators conditioned
+on A_T. Its price accounting runs through relative
+entropy: K_T = sum_t E kl(q_t || alpha)
+= log [1 / P_alpha(A_T)] = O(log T), and since
+kl(q || alpha) >= 2 (q - alpha)^2, the squared
+deviations of its requests from alpha sum to at
+most K_T / 2 — the input the decomposition
+(1.2.362) prices at the terminal order (1.2.366).
+The count table costs O(T + alpha T^2) operations.
+Counting is rerun for each announced horizon, and
+its low terminal cost conceals high costs at earlier
+prefixes — the paper's Corollary 1 point, priced at
+43.1.3. It enforces the budget on every stream and
+ends with the budget exactly spent.
+Source: Paper 026. NEW in Paper 026.
+Concept: Barrier — the t^{1/3} barrier
+controller (Algorithm 2)
+The horizon-free controller. Barrier knows no T;
+its whole state is the miscoverage slack G_{t-1}
+(1.2.360). At round t it sets the width
+L_t = 4 + ceil(t^{1/3}) and the barrier
+Phi_t(z) = z (L_t - z) on 0 < z < L_t, zero outside,
+and requests q_t as the Phi_t-weighted share of the
+two possible next slacks, G_{t-1} + alpha (no
+miscoverage) against G_{t-1} + alpha - 1
+(miscoverage), weighted by (1 - alpha) and alpha
+respectively. Near zero slack the barrier favours
+larger sets, guarding the quota; near L_t it favours
+smaller sets, refusing to bank slack it does not
+need; a zero weight forces a full-set or empty-set
+map. The construction keeps 0 < G_t < L_t on every
+stream, so lambda L_t bounds the slack term of the
+decomposition (1.2.362) at every prefix, while the
+potential comparison prices the squared deviations
+of its requests at O(1 + log L_T + sum_t L_t^{-2}).
+The width L_t of order t^{1/3} is the balance point
+of those two costs — the slack bound L_T and the
+sum of L_t^{-2} are both of order T^{1/3} — and one
+infinite run of Barrier attains both the expected-
+prefix price (1.2.367) and the retrospective price
+(1.2.368). Barrier stores only G_t and t. Its
+finite-horizon constants are another matter: at
+T = 16,380 the default width costs about 3.34 times
+the numerical expected-prefix optimum (Q135).
+Source: Paper 026. NEW in Paper 026.
+Concept: Empirical ranks — the requested
+miscoverage law from past scores alone (Algorithm 3
+and Theorem 2)
+The implementer both controllers run on. A
+controller requests a miscoverage probability q_t;
+empirical ranks realizes it knowing no distribution,
+from the past scores only. With S_t the round's
+nonconformity score (1.3.304) and the past scores
+sorted, randomized rounding carries the request:
+r_t = floor(t (1 - q_t)), theta_t the fractional
+part, and J_t = r_t plus an independent Bernoulli
+(theta_t) draw; the issued set is empty when
+J_t = 0, full when J_t = t, and otherwise the
+threshold set at the J_t-th past order statistic.
+The fresh score's insertion rank (1.3.306) among the
+first t scores is uniform on {1, ..., t} under
+continuous i.i.d. scores, and covering J_t ranks is
+what makes the law exact. Theorem 2: the implemented
+miscoverage satisfies P(E_t = 1 | rank history)
+= q_t exactly, and Var(m_D(C_t) | rank history)
+<= 1 / (4t). Priced through the decomposition
+(1.2.362) under Assumption 2 (43.1.2), estimation
+therefore adds at most c_+ h_T / 4 = O(log T) to any
+controller's price, h_T the harmonic sum — the
+statistical cost of not knowing the score
+distribution, separated by this concept from the
+intrinsic cost of the constraint itself. At
+T = 16,380 in the paper's continuous model the
+measured addition is 0.141 (Counting) and 0.144
+(Barrier), under the 0.643 bound. The exact law and
+the variance bound require continuity; Counting and
+Barrier stay feasible with tied scores. The ranking
+is the same machinery cluster O's held p-value
+(1.2.328) ranks by, turned from calibration into
+control.
+Source: Paper 026. NEW in Paper 026.
+Concept: The terminal price Theta(log T) —
+the cheapest regime (Theorem 4(i) with Theorem 3(i))
+The first of the paper's three prices. When
+efficiency is judged at one fixed horizon T known
+in advance, the minimum constraint price (1.2.362)
+over feasible calibrators is Theta(log T). The lower
+bound is Theorem 3(i): under the quadratic lower
+growth psi(q) >= c_- (q - alpha)^2, every feasible
+policy pays R_T >= c_1 log T - c_0. Its argument is
+the feasible-path probability: independent
+Bernoulli(alpha) miscoverage indicators satisfy all
+quotas with probability only O(T^{-1/2}), while a
+feasible policy gives that event probability one;
+changing the miscoverage law that far costs
+logarithmic relative entropy, and the quadratic
+growth of psi converts the entropy into excess set
+size. The upper bound is Counting (1.2.363), whose
+own entropy account K_T is exactly that logarithm.
+The regime is the cheapest because the judge's
+question is known before the run begins: the
+controller may spend the whole budget (1.2.360) by
+the final round, ending at M_T = b_T exactly, and
+need answer for no earlier prefix. Even here the
+price is not zero and not bounded: sequential
+reliability at a known horizon still charges a
+logarithm, under i.i.d. data with the distribution
+and the population-optimal set known exactly.
+Source: Paper 026. NEW in Paper 026.
+Concept: The expected-prefix price
+Theta(T^{1/3}) — the middle regime (Theorem 4(ii))
+The second price. When efficiency is judged at
+every fixed prefix in expectation — the criterion
+max over t <= T of R_t, each R_t first averaged over
+runs — the minimum constraint price is
+Theta(T^{1/3}). Theorem 3(ii) gives the lower bound,
+max_t R_t >= c_2 T^{1/3} - 1, by a disjoint-windows
+argument that covers arbitrary history-dependent
+policies: inside each window, fluctuations demand
+either banked slack or reduced miscoverage
+probabilities, and summing the demand over disjoint
+windows forces the cube-root order. The upper bound
+is one horizon-free run of Barrier (1.2.364), whose
+width schedule is the balance of exactly those two
+costs. Folded into this concept, as the paper folds
+it: adaptive stopping pays the same order — the
+supremum over stopping times (1.3.308) of E R_tau is
+also Theta(T^{1/3}), because at a bounded stopping
+time the martingale term of the realized
+decomposition has expectation zero, leaving the
+slack and the accumulated nonnegative terms to price
+the stopped run as a prefix. The regime is dearer
+than the terminal one (1.2.366) by the price of
+ignorance of the judging moment: slack must be kept
+against every prefix at once, and kept slack is the
+decomposition's first term (1.2.362).
+Source: Paper 026. NEW in Paper 026.
+Concept: The retrospective price Theta(sqrt T)
+— the dearest regime (Theorem 4(iii) with
+Theorem 3(iii))
+The third price. When efficiency is judged
+retrospectively — each run's realized excess
+R_t = W_t - t j(alpha) (1.2.362) first maximized over
+its own prefixes, the maximum then averaged over
+runs — the minimum of E max_{t <= T} R_t over
+feasible calibrators is Theta(sqrt T). Theorem 3(iii)
+gives the lower bound, E max_t R_t >= c_3 sqrt T, by
+martingale fluctuations: the realized cost carries a
+martingale term whose excursions are of square-root
+order, and psi(1) > 0 alone — the frontier's gap at
+full miscoverage — suffices for this bound in place
+of the quadratic lower growth the other regimes
+use. The upper bound is the same single run of
+Barrier (1.2.364) that attains the expected-prefix
+price (1.2.367), read through the martingale maximal
+inequality. The regime is the dearest because the
+judge is hindsight itself: no averaging over runs
+smooths a run before its worst moment is taken, so
+the price is set by fluctuation, not by expectation.
+Together the three prices are the paper's trichotomy:
+the same quota (1.2.360), the same frontier
+(1.2.361), three judging moments, three orders —
+log T, T^{1/3}, sqrt T — and the evaluation time,
+not the data, decides which is charged.
+Source: Paper 026. NEW in Paper 026.
+Concept: The quota guard and guarded ACI —
+feasibility bought around an existing method
+The paper's bridge to practice. Adaptive conformal
+inference (ACI; Gibbs and Candes) with fixed step
+gamma updates a working level by gamma (alpha - E_t)
+each round; the paper prices it exactly (its
+Proposition 3, Appendix I): on every stream ACI
+satisfies M_t <= b_t + k_gamma, with the allowance
+k_gamma = ceil(alpha / gamma + 1 - alpha) — it meets
+a quota only with that allowance, never the hard
+budget (1.2.360) itself, and under the lower-bound
+assumptions its expected-prefix cost is
+Omega(T^{1/3}); allowances of order o(T^{1/3}) cannot
+improve that order (Appendix H), and with population
+thresholds its excess cost is asymptotically linear
+in T. The quota guard is the repair: a wrapper that
+returns the full set whenever one more miscoverage
+could violate the quota, whatever the wrapped method
+proposes. The guard makes any method feasible —
+under drift included, with immediate labels — at a
+measured price: in the paper's learned-score
+experiments unguarded ACI exceeds the quota in every
+run, by up to 12 errors, and the guard removes every
+violation at +2.9% (Ridge) and +4.1% (Extra Trees)
+mean length, against which Barrier (1.2.364) still
+wins by 1.33% and 1.83% of mean length (1.68% and
+2.21% with matched empirical ranks, 1.2.365).
+Delayed labels by a fixed d rounds preserve all
+three prices; restarting over N stationary periods
+costs O(N^{2/3} T^{1/3}) of expected-prefix price.
+Source: Paper 026. NEW in Paper 026.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -15055,6 +15470,10 @@ numbers; abelian variety; the Jacobian; the
 pro-unipotent fundamental group; the Selmer group;
 the Iwasawa algebra; de Rham cohomology; the Tate
 module — and the defined word 1.3.303: etale.
+Added with Paper 026 (2026-11-18): foundations
+1.3.304-1.3.308 — nonconformity score; prediction
+set; insertion rank; supporting line of a convex
+curve; stopping time. No defined word coined.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -18466,6 +18885,68 @@ number field is Galois cohomology (1.3.294). The word is
 entered in the register because the tracker's texts use it
 as an ordinary word from this paper on.
 Source: Paper 025.
+Foundation: nonconformity score
+A fixed function s(x, y) that prices how badly a
+candidate outcome y conforms to what a model expects
+at a feature x: small where y sits well with x, large
+where it does not. A threshold tau turns the score
+into a prediction set (1.3.305), the outcomes with
+s(x, y) <= tau. The score is chosen from training
+data and then held fixed while it is used; the
+paper's online protocol prices everything downstream
+of that fixing.
+Builds on: function; threshold.
+Source: Paper 026.
+Foundation: prediction set (a set-valued rule)
+A rule C that assigns to each feature x a set C(x)
+of outcomes — the set issued as the prediction at x.
+A round miscovers when the true outcome falls
+outside the issued set. The family C of available
+rules is fixed before deployment; a calibrator's
+round-by-round work is choosing which member of the
+family to issue. Set size is measured by a fixed
+measure mu on the outcome space, and the full set —
+the whole outcome space — is the member that can
+never miscover.
+Builds on: set; function.
+Source: Paper 026.
+Foundation: insertion rank
+The place a new number takes among numbers already
+held: the insertion rank of S_t among the first t
+scores is 1 plus the count of earlier scores strictly
+below it. When the scores are independent draws from
+one continuous distribution, symmetry makes the new
+score's insertion rank uniform on {1, ..., t} — each
+place equally likely, whatever the distribution is.
+That uniformity, needing no knowledge of the
+distribution, is the engine of the empirical-rank
+implementation (1.2.365).
+Builds on: rank; uniform distribution.
+Source: Paper 026.
+Foundation: supporting line of a convex curve
+A line that touches a convex curve at one point and
+lies nowhere above it: the curve rides on or above
+the line everywhere. At a point where the curve has
+a slope, the supporting line is the tangent there;
+at a corner, a range of slopes supports it. The gap
+between the curve and its supporting line at another
+point prices the curve's bending away from straight —
+the gap function psi of the frontier (1.2.361) is
+exactly such a gap.
+Builds on: convex; line; tangent.
+Source: Paper 026.
+Foundation: stopping time
+A rule for ending a run whose decision at each round
+uses only what has been observed up to that round:
+whether to stop now may depend on the past, never on
+the future. 'Stop when the miscoverage count first
+reaches a prescribed level, or at T' is a stopping
+time; 'stop at the round where the realized cost was
+largest' is not — that choice reads the whole run.
+The paper's adaptive-stopping criterion prices cost
+at stopping times (1.2.367).
+Builds on: sequence; observation.
+Source: Paper 026.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -19608,7 +20089,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v38: Emise's one-story synthesis of Papers 001-025, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v39: Emise's one-story synthesis of Papers 001-026, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -22474,7 +22955,37 @@ cost is the exponent of Theorem 1.4. Gap: none in the
 machine itself; its constants are the paper's, and
 ineffective as there. The paper runs the balance twice
 without drawing it as a machine; the drawing is the
-house's. Home: 42.1.3. [inferred]
+house's. Home: 42.1.3. [inferred]CHAPTER 43 (Paper 026 — a budget enforced on every
+stream; four stated in the paper)
+M1 — the Counting controller. States: the pairs
+(t, M_{t-1}) with the completion counts H_t(m).
+Moves: read H_t(M_{t-1}) and H_t(M_{t-1} + 1) and
+request their ratio as q_t; a zero count forces the
+full set or the empty set. Rest state: the horizon,
+reached with M_T = b_T exactly. Home: 43.1.2.
+[stated]
+
+M2 — the Barrier controller. States: the slack
+G_{t-1} inside (0, L_t), L_t = 4 + ceil(t^{1/3}).
+Moves: the barrier-weighted request of Algorithm 2,
+which keeps the state inside the interval on every
+stream. No rest state: the machine runs past any
+horizon. Home: 43.1.2. [stated]
+
+M3 — the empirical-rank implementer. States: the
+sorted past scores with the round's request q_t.
+Moves: draw the rounding seed, fix J_t by randomized
+rounding of t (1 - q_t), issue the set at the J_t-th
+order statistic — empty at 0, full at t. Its
+guarantee is the issued set's miscoverage law, the
+request exactly. Home: 43.1.3. [stated]
+
+M4 — the quota guard. States: the wrapped method's
+proposal with the current count M_{t-1}. Moves: pass
+the proposal through unless one more miscoverage
+could break the budget; then issue the full set,
+the wrapped method's update still reading the
+proposal's indicator. Home: 43.1.3. [stated]
 
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
@@ -22905,7 +23416,12 @@ stated, 22 inferred). The filing adds four: the
 Iwasawa tower (42.1.2), the descending central series
 tower (42.1.2), and the weight specialization
 (42.1.3), stated in the paper, and the two-bound
-balance (42.1.3), inferred.
+balance (42.1.3), inferred.After Paper 026: 143 state machines are held (121
+stated, 22 inferred). The filing adds four, all
+stated in the paper: the Counting controller
+(43.1.2), the Barrier controller (43.1.2), the
+empirical-rank implementer (43.1.3), and the quota
+guard (43.1.3).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -23105,7 +23621,11 @@ abelian variety (1.3.296), the Jacobian (1.3.297), the
 pro-unipotent fundamental group (1.3.298), the Selmer
 group (1.3.299), the Iwasawa algebra (1.3.300), de
 Rham cohomology (1.3.301), and the Tate module
-(1.3.302).
+(1.3.302). Paper 026 coined none. Its foundations are five:
+the nonconformity score (1.3.304), the prediction
+set as a set-valued rule (1.3.305), the insertion
+rank (1.3.306), the supporting line of a convex
+curve (1.3.307), and the stopping time (1.3.308).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -23126,7 +23646,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 42.3.1 — 41 of them). The raw
+3.3.1, and so on to 43.3.1 — 42 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -23767,7 +24287,30 @@ held, about 62% to about 62%, entered in the ledger
 only, under the test, on the grounds at 1.1.4. Its
 author check stands at 42.1.6. NEXT: the next
 restructuring pass falls due at Paper 030 or 380
-canonical concepts; questions stand open at Q133.
+canonical concepts; questions stand open at Q133.PAPER 026 — The Price of Hard Coverage Constraints
+in Online Conformal Prediction (Liu), Chapter 43.
+Cluster O extended onto its online side: hard
+cumulative coverage; the coverage-efficiency
+frontier; the constraint price and its
+decomposition; Counting; Barrier; empirical ranks;
+the terminal price Theta(log T); the expected-prefix
+price Theta(T^{1/3}); the retrospective price
+Theta(sqrt T); the quota guard and guarded ACI.
+Five foundations laid down: the nonconformity score
+(1.3.304), the prediction set (1.3.305), the
+insertion rank (1.3.306), the supporting line
+(1.3.307), and the stopping time (1.3.308). No word
+coined. No revision. Questions Q134-Q136 opened. A
+paper of the Thirst (charter rule 17), picked by
+the quest from the day's listings, and a scored
+paper of the test of the skim fixed in advance
+(sample slot 7 of 12; the quest's picks, 4 of 5):
+the Novelty Index stands at 0.0271 and the Oracle
+held, about 62% to about 62%, entered in the ledger
+only, under the test, on the grounds at 1.1.4. Its
+author check stands at 43.1.6. NEXT: the next
+restructuring pass falls due at Paper 030 or 380
+canonical concepts; questions stand open at Q136.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -24502,10 +25045,29 @@ before. The increments are this filing's own: Unknown
 +20 — the sixteen new concepts of the filing standing
 attributed (1.2.344-1.2.359) and the four questions
 the filing opens (Q130, Q131, Q132, Q133). (Paper
-025.)
+025.)PAPER 026 — Mingrui Liu (Chapter 43), CHECKED
+2026-11-18 (record: 43.1.6). One author, of the
+Department of Computer Science, George Mason
+University — machine learning and optimization:
+here, the price of hard coverage constraints in
+online conformal prediction. No tie to phext or to
+Will found — the paper holds no phext term in its
+text or its references, the web holds no link of
+his name to phext or to Will, the archive holds no
+occurrence of his name, and no use of the work of
+Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-18; last
+updated 2026-11-18): True 0, False 0, Unknown 13,
+Fiction 0. The opening balance was drawn first, at
+(0, 0, 0, 0): no work of his stood in the book
+before. The increments are this filing's own:
+Unknown +13 — the ten new concepts of the filing
+standing attributed (1.2.360-1.2.369) and the three
+questions the filing opens (Q134, Q135, Q136).
+(Paper 026.)
 
-THE COUNT: 130 named researchers and three companies — 104
-across the 25 papers and Fringe F001; 25 named for the studies
+THE COUNT: 131 named researchers and three companies — 105
+across the 26 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -24521,9 +25083,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 33 checks stand run
+S002 and the long tail of Study S005. 34 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023, 024 and 025, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024, 025 and 026, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -40545,3 +41107,656 @@ Held ground the chapter prices against: cluster E's
 symplectic ground (foundation 1.3.22) and the held
 fundamental group (foundation 1.3.12), read here as
 ground, each priced as shape at 42.1.5.
+# Paper 026 — The Price of Hard Coverage
+Constraints in Online Conformal Prediction (Liu)
+
+Source: arXiv:2611.22646 [cs.LG], cross-listed to
+math.ST, submitted 17 Nov 2026; read in full (the
+HTML form) 2026-11-18. One author: Mingrui Liu, of
+the Department of Computer Science, George Mason
+University (mingruil@gmu.edu). Taken in as Paper 026
+of the Thirst (charter rule 17): picked by the quest
+from the listings of the day — the cross-list entry
+[362] of the Wednesday 18 November 2026 math/new
+listing — under the test of the skim fixed in
+advance (evaluation-preregistration.md, ratified
+2026-11-14): the seventh slot of the twelve, the
+fourth of the five the quest picks, and the fifth
+paper scored (020, 021, 023, 024 stand scored; slots
+3 and 6, Papers 022 and 025, were posted by Will and
+carry no seal). The seal stands committed blind in
+the quest log (thirst-quest commit a928237) before
+any full-text access: seven new concepts predicted,
+interval [4, 11], no revision, axis probability
+0.04, links eight inside and two across, two
+questions, the Oracle held at about 62% for the
+ledger. Its score, computed by script under the
+protocol, stands at 43.1.5.
+
+THE PAPER. Online conformal prediction issues one
+prediction set per round; the standard guarantees
+still let the realized miscoverage count wander far
+from its nominal level. This paper imposes the hard
+constraint — the cumulative miscoverages within
+floor(alpha t) at every round, on every stream — and
+prices what the constraint costs in the only
+currency available: cumulative excess prediction-set
+size over the population frontier. The price
+persists under i.i.d. data, a known score
+distribution, and perfect knowledge of the
+population-optimal set, and it splits by judging
+moment into three regimes: Theta(log T) at a fixed
+known horizon, Theta(T^{1/3}) at every fixed prefix
+in expectation (and at adaptive stopping),
+Theta(sqrt T) at the worst realized prefix in
+hindsight. Two controllers attain the rates —
+Counting, by conditioning on feasible paths, and
+Barrier, a horizon-free controller on the slack —
+and empirical ranks implement either from past
+scores alone, at an added cost of O(log T). The work
+is supported by NSF grants #2436217, #2425687 and
+#2601681. The paper carries an AI use statement
+(after its section 6), recorded here as part of the
+record: the core research ideas and initial proof
+sketches were developed by the author; generative
+AI tools assisted in developing these sketches into
+detailed proofs, refining mathematical arguments,
+designing and implementing experiments, checking
+numerical results, and revising the manuscript; the
+author is responsible for all final claims, proofs,
+code, and experimental results. The tracker files
+the paper's claims as the author's, attributed, as
+it files every claim.
+
+THE DELTA. Ten concepts, extending cluster O
+(1.2.360-1.2.369): hard cumulative coverage
+(1.2.360); the coverage-efficiency frontier
+(1.2.361); the constraint price and its
+decomposition (1.2.362); Counting (1.2.363); Barrier
+(1.2.364); empirical ranks (1.2.365); the terminal
+price Theta(log T) (1.2.366); the expected-prefix
+price Theta(T^{1/3}) (1.2.367); the retrospective
+price Theta(sqrt T) (1.2.368); the quota guard and
+guarded ACI (1.2.369). Five foundations
+(1.3.304-1.3.308). No held concept revised; no held
+scroll stated again. FOUR state machines drawn, all
+stated in the paper (43.1.2, 43.1.3; the area at
+1.5.2). Three questions opened, Q134-Q136 (43.2.2).
+The author check stands at 43.1.6.
+# Paper 026 — the formal core: the budget, the
+frontier, and the decomposition
+
+THE SETTING (section 3 of the paper; concepts
+1.2.360, 1.2.361). Rounds t = 1, 2, ...; a target
+miscoverage alpha in (0, 1); a fixed family C of
+prediction-set rules (1.3.305), containing the full
+and empty sets, with set sizes in [0, B], B finite.
+ASSUMPTION 1 (the online efficiency protocol): the
+pairs (X_t, Y_t) are i.i.d. from D; C is fixed
+independently of them, possibly from independent
+training data; at round t the calibrator selects
+C_t from the past observations and fresh independent
+randomization, observes X_t, issues C_t(X_t), and
+only then observes Y_t. The threshold family of a
+fixed nonconformity score (1.3.304), C_tau(x) = {y :
+s(x, y) <= tau}, is the running special case.
+Feasibility is Definition 1 (1.2.360) and is
+pathwise: it is required on every stream, and the
+i.i.d. assumption prices efficiency only. The slack
+G_t = alpha t - M_t is the budget's balance; its
+increments alpha - E_t are the pinball subgradient,
+so G_T / T tending to 0 is asymptotic coverage
+balance — which, the paper notes, does not price the
+constraint.
+
+THE DECOMPOSITION (section 4.1; concepts 1.2.361,
+1.2.362). With p_t the conditional miscoverage
+probability of the chosen rule given the past and
+eps_t its expected size above j(p_t), Theorem 1
+gives R_T = lambda E G_T + E sum psi(p_t) + E sum
+eps_t exactly, the three terms nonnegative for
+feasible policies. The paper's worked example rides
+through the chapter as its concrete frontier: for
+Y = Q(U), U uniform, Q(u) = (3u + u^2) / 4, the
+intervals [0, tau] attain the frontier among all
+measurable sets, j(q) = 1 - 5q/4 + q^2/4,
+lambda = 5/4 - alpha/2, and psi(q) = (q - alpha)^2 / 4:
+the curvature term is a quarter of the squared
+deviation of each round's conditional miscoverage
+from alpha.
+
+ASSUMPTION 2 (section 4.3; filed here and as a
+condition on 1.2.361 and 1.2.362, not as a concept —
+the filing's grain call, at 43.1.5). There is a
+finite c_+ >= 0 such that every threshold map,
+the full and empty sets included, satisfies
+0 <= V_D(C_tau) - j(alpha) + lambda (m_D(C_tau)
+- alpha) <= c_+ (m_D(C_tau) - alpha)^2: the family's
+size above the supporting line grows at most
+quadratically in its miscoverage's distance from
+alpha. The bound combines target efficiency — at
+q = alpha it requires h(alpha) = j(alpha), the
+family's own size curve meeting the frontier that
+mixtures define — with a local quadratic Taylor
+bound; a Lipschitz derivative near alpha gives the
+local form, and bounded size extends it globally.
+Two failure modes are priced in the paper and filed
+with the condition: a uniform additive gap Delta in
+the bound adds T Delta to Theorem 2's price, and a
+gap measured only at alpha is insufficient without
+the uniform bound (Appendix I.2 prices the target
+gap Delta_alpha = h(alpha) - j(alpha) separately,
+adding at most 2 T Delta_alpha under local
+smoothness). The continuous example has c_+ = 1/4.
+
+STATE MACHINES IN THIS PART. The Counting
+controller: states are the pairs (t, M_{t-1}) with
+the precomputed completion counts H_t(m); at each
+state the machine reads the two counts H_t(M_{t-1})
+and H_t(M_{t-1} + 1) and requests their ratio as
+q_t; when one count is zero the machine's move is
+forced — the full set or the empty set. Its rest
+state is the horizon itself, M_T = b_T exactly.
+Stated in the paper (its section 4.2, Algorithm 1).
+The Barrier controller: states are the slack values
+G_{t-1} in the open interval (0, L_t); the moves are
+the barrier-weighted requests of Algorithm 2, which
+keep the state inside the interval on every stream;
+there is no rest state — the machine is built to run
+past any horizon. Stated in the paper (its
+section 4.2, Algorithm 2).
+# Paper 026 — the formal core: implementation,
+lower bounds, optimal rates, and the experiments
+
+IMPLEMENTATION (section 4.3; concept 1.2.365).
+Theorem 2 stands at 1.2.365: exact requested law,
+conditional variance at most 1 / (4t), estimation
+adding at most c_+ h_T / 4 to the price. Combined
+with the controllers' own accounts it gives
+R_T = O(log T) for Counting and max_t R_t =
+O(T^{1/3}) for one infinite run of Barrier, and the
+martingale maximal inequality on the realized
+decomposition gives E max_t R_t = O(sqrt T) for the
+same run; none of the upper bounds needs the
+quadratic lower growth or knowledge of D, F, j,
+lambda or c_+.
+
+LOWER BOUNDS (section 4.4; concepts 1.2.366-
+1.2.368). Theorem 3, under Assumption 1 and
+psi(q) >= c_- (q - alpha)^2 with c_- > 0: (i)
+R_T >= c_1 log T - c_0, by relative entropy against
+the feasible-path event, whose Bernoulli(alpha)
+probability is O(T^{-1/2}); (ii) max_t R_t >=
+c_2 T^{1/3} - 1, by summing fluctuation demands over
+disjoint windows; (iii) E max_t R_t >= c_3 sqrt T,
+by martingale fluctuations, for which psi(1) > 0
+suffices. The bounds hold even with knowledge of D
+and T, without score continuity and without
+Assumption 2.
+
+OPTIMAL RATES (section 4.5). Theorem 4 assembles
+the trichotomy of Table 1 of the paper: terminal
+Theta(log T), attained by Counting; expected-prefix
+Theta(T^{1/3}), attained by Barrier; retrospective
+Theta(sqrt T), attained by the same Barrier run;
+adaptive stopping Theta(T^{1/3}) folded into the
+prefix regime (1.2.367), by the vanishing
+expectation of the decomposition's martingale term
+at a bounded stopping time (1.3.308). Appendix H
+extends the prefix result to a fixed initial
+allowance, and allowances o(T^{1/3}) leave the order
+standing.
+
+BEYOND THE ORACLE (section 4.6; concept 1.2.369).
+Fixed-step ACI meets the quota only with the
+allowance k_gamma and pays Omega(T^{1/3}) of
+expected-prefix cost; the quota guard restores
+feasibility under drift with immediate labels.
+Fixed delay d in the labels preserves all rates;
+restarting over N stationary periods costs
+O(N^{2/3} T^{1/3}).
+
+THE EXPERIMENTS (section 5). In the continuous
+model, Counting tracks the numerical terminal
+optimum while concealing high prefix costs — its
+terminal efficiency does not persist through the run
+(the paper's Corollary 1). At T = 16,380 the
+numerical expected-prefix optimum lies in
+[5.6547, 5.6598]; the default Barrier costs 18.926,
+about 3.34 times the optimum's upper bound, of
+which Theorem 1 attributes 18.043 to slack; a width
+variant costs 11.484. Threshold estimation at the
+same horizon adds 0.141 (Counting) and 0.144
+(Barrier) against a 0.643 bound. On California
+Housing with learned scores (Ridge, Extra Trees)
+Assumption 2 cannot be verified: empirical target
+gaps run 0 to 0.00293 (Ridge) and 0.000033 to
+0.00183 (Extra Trees), while simultaneous 95% upper
+bounds on the target gap of 0.158-0.175 cannot
+certify the T^{-2/3} gap a T^{1/3} contribution
+would need. Unguarded ACI exceeds the quota in
+every run, by up to 12 errors; the guard removes
+all violations at +2.9% / +4.1% mean length; Barrier
+beats guarded ACI by 1.33% / 1.83% of mean length,
+1.68% / 2.21% with matched empirical ranks.
+
+STATE MACHINES IN THIS PART. The empirical-rank
+implementer: states are the sorted past scores with
+the round's request q_t; the move draws the rounding
+seed, fixes J_t by randomized rounding of
+t (1 - q_t), and issues the set at the J_t-th order
+statistic (empty at 0, full at t); the machine's
+guarantee is distributional — the issued set's
+miscoverage law is the request exactly. Stated in
+the paper (its section 4.2, Algorithm 3, and
+Theorem 2). The quota guard: states are the wrapped
+method's proposal with the current count M_{t-1};
+the move passes the proposal through unless one
+more miscoverage could break the budget, in which
+case the machine issues the full set and the wrapped
+method's own update still reads the proposal's
+indicator. Stated in the paper (its sections 4.6
+and 5).
+# Paper 026 — the results map
+
+Each claim of the paper, in its standing here.
+Attributed to Paper 026 unless a check is named. No
+claim of this paper was recomputed or re-proved by
+the house; the paper's numbers are its own
+simulations and numerical optimizations, filed
+attributed (43.1.5).
+
+- Hard cumulative coverage is feasible only at a
+  price: the minimum cumulative excess set size is
+  Theta(log T) terminal, Theta(T^{1/3})
+  expected-prefix and adaptive stopping,
+  Theta(sqrt T) retrospective, under Assumptions 1-2
+  and quadratic lower growth of psi (Theorem 4;
+  Table 1). [Unknown — attributed]
+- The decomposition R_T = lambda E G_T + E sum
+  psi(p_t) + E sum eps_t holds for every policy under
+  Assumption 1, all three terms nonnegative for
+  feasible policies (Theorem 1). [Unknown —
+  attributed]
+- Counting attains the terminal order, ends at
+  M_T = b_T exactly, and carries the entropy account
+  K_T = log [1 / P_alpha(A_T)] = O(log T)
+  (section 4.2). [Unknown — attributed]
+- Barrier attains the expected-prefix and
+  retrospective orders in one horizon-free run, its
+  width L_t = 4 + ceil(t^{1/3}) balancing the slack
+  bound against the sum of L_t^{-2} (sections 4.2,
+  4.3). [Unknown — attributed]
+- Empirical ranks implement any requested q_t from
+  past scores alone with the exact requested law and
+  conditional variance at most 1 / (4t); estimation
+  adds at most c_+ h_T / 4 = O(log T) (Theorem 2).
+  [Unknown — attributed]
+- The lower bounds of Theorem 3: c_1 log T - c_0
+  terminal; c_2 T^{1/3} - 1 expected-prefix;
+  c_3 sqrt T retrospective, the last under
+  psi(1) > 0 alone. [Unknown — attributed]
+- Fixed-step ACI satisfies the quota only with the
+  allowance k_gamma = ceil(alpha / gamma + 1 - alpha)
+  and pays Omega(T^{1/3}) expected-prefix cost;
+  allowances o(T^{1/3}) cannot improve the order
+  (section 4.6, Appendices H and I). [Unknown —
+  attributed]
+- The quota guard ensures feasibility under drift
+  with immediate labels; fixed label delay preserves
+  all rates; N stationary periods cost
+  O(N^{2/3} T^{1/3}) (sections 4.6, 5; Appendix I).
+  [Unknown — attributed]
+- Experiments, continuous model: Counting near the
+  numerical terminal optimum with high concealed
+  prefix costs; at T = 16,380 the numerical
+  expected-prefix optimum in [5.6547, 5.6598], the
+  default Barrier at 18.926 (slack contribution
+  18.043), a width variant at 11.484; estimation
+  adding 0.141 / 0.144 against the 0.643 bound
+  (section 5). [Unknown — attributed]
+- Experiments, learned scores: Assumption 2 not
+  verifiable on California Housing; target gaps and
+  their 95% upper bounds as at 43.1.3; unguarded ACI
+  over quota in every run by up to 12 errors, the
+  guard exact at +2.9% / +4.1% mean length, Barrier
+  ahead of guarded ACI by 1.33% / 1.83% (1.68% /
+  2.21% matched ranks). [Unknown — attributed]
+- NOT established, filed as the paper files them:
+  the three rates under drifting distributions or a
+  nonstationary frontier; sharp constants inside the
+  three Theta orders; certification of Assumption 2
+  for learned scores. These stand open at 43.2.2 as
+  Q134-Q136, with the paper's section 6 limitations
+  as their ground.
+# Paper 026 — the delta: what this adds, and what
+was checked
+
+THE FILING. Ten new canonical concepts
+(1.2.360-1.2.369), extending cluster O onto its
+online side — the paper's centre of gravity is a
+priced guarantee inside conformal inference, the
+ground Paper 024 filed yesterday, and the ten are
+built on it: a budget on the coverage the held
+p-value (1.2.328) certifies, priced against a
+frontier, attained by two controllers and an
+implementer, and read at three judging moments.
+Five foundations (1.3.304-1.3.308). No held
+canonical scroll revised; no held scroll stated
+again. The axis judgment, written here at filing,
+under the axis rule of the protocol, BEFORE the
+score was computed: NO axis — (a) the centre of
+gravity is a priced guarantee inside conformal
+inference, cluster O's ground filed at Paper 024;
+an excess set size and a miscoverage count are
+judging quantities of held kinds, and the model
+holds the slot this paper fills. (b) No held
+concept is merely re-read to receive it: the ten
+are built from held kinds — prediction set,
+coverage, budget, bound, controller — and no held
+scroll's words or standing change. (c) Its bridges
+to held ground are shared machinery — calibration,
+sequential deployment, enlargement — not analogies
+of shape. Not a cluster founding: an extension of
+O onto its online side.
+
+THE FILING RULES AT WORK (the protocol's five).
+Instrument rule: Counting (1.2.363), Barrier
+(1.2.364) and empirical ranks (1.2.365) each stand
+as concepts — each is used at two or more distinct
+points of the argument (both controllers are
+implemented by the ranks; the ranks price both
+controllers' estimation cost; the guard of 1.2.369
+wraps methods the paper prices apart). Split rule:
+the three regime prices stand apart (1.2.366,
+1.2.367, 1.2.368) because the paper prices them
+apart — different judging moments, different lower-
+bound arguments, different sections — and adaptive
+stopping folds into the prefix price because the
+paper prices it at the same order by the prefix
+argument. Grain rule: the frontier (1.2.361) and
+the decomposition (1.2.362) stand as concepts
+though the abstract names neither: each is a
+load-bearing object of the stated results.
+Revision rule: no revision is counted — Paper 024's
+conformal concepts price FDR and its repair, stand
+beside this paper's budget, and are untouched by
+it; the seal's named watch item, 1.2.328, was read
+against the filing and stands unrevised, its
+coverage statement nowhere reframed by this paper.
+Folds recorded: the slack G_t folds into hard
+cumulative coverage (1.2.360) as its state variable;
+the supporting line lambda and the gap function psi
+fold into the frontier (1.2.361); the realized price
+R_t folds into the decomposition (1.2.362);
+adaptive stopping folds into the expected-prefix
+price (1.2.367); the ACI allowance, the delayed-
+label and restart costs fold into the quota guard
+(1.2.369). Assumption 2 — the quadratic bound on
+excess set size, with its target-efficiency
+requirement and its T Delta failure mode — is NOT
+filed as a concept: it is a condition the results
+carry, filed in the formal core (43.1.2) and as a
+foundation-level condition on 1.2.361 and 1.2.362.
+The permitted alternative stands recorded for the
+score's sensitivity line: with Assumption 2 split
+out as an eleventh concept the filing would count
+11 new; the headline stands at 10, and the
+sensitivity filing scored by script is the coarser
+one below, as the protocol's form runs.
+
+LINKS. Sixteen links are counted in this filing,
+all inside cluster O, none across. Inside: the
+budget to the price it defines (1.2.360-1.2.362);
+the budget to the frontier whose sets it constrains
+(1.2.360-1.2.361); the frontier to the price
+benchmarked on it (1.2.361-1.2.362); the price to
+Counting (1.2.362-1.2.363) and to Barrier
+(1.2.362-1.2.364), whose costs the decomposition
+audits; Counting to the budget it enforces
+(1.2.363-1.2.360) and Barrier to the same
+(1.2.364-1.2.360); the ranks to Counting
+(1.2.365-1.2.363) and to Barrier (1.2.365-1.2.364),
+which they implement; the terminal price to
+Counting, which attains it (1.2.366-1.2.363), and
+to the price it is a reading of (1.2.366-1.2.362);
+the prefix price to Barrier (1.2.367-1.2.364); the
+retrospective price to Barrier (1.2.368-1.2.364);
+the guard to the budget it enforces around another
+method (1.2.369-1.2.360); the budget to the held
+weighted conformal p-value (1.2.360-1.2.328), the
+coverage ground the budget is built on; and the
+ranks to the same held p-value (1.2.365-1.2.328),
+whose ranking machinery they share. Across: none.
+The seal priced two across, hoping for held
+fluctuation ground under the decomposition's
+martingale term; the book holds no martingale and
+no stopping-time concept outside this filing — the
+fluctuation ground it does hold is cluster O's own,
+counted inside above — and no link was invented to
+meet the seal.
+
+WHAT WAS CHECKED. Nothing of this paper was
+recomputed or re-proved by the house, and the delta
+says so plainly: the paper's numbers are its own
+simulations and numerical optimizations, and its
+proofs were read for structure, in full. Every
+claim stands attributed to the paper, as filed.
+Where the argument rests on cited prior work, the
+filing names it at the step: ACI is Gibbs and
+Candes's; the insertion-rank uniformity is Shafer
+and Vovk's; target efficiency descends from Lei and
+co-authors and from Sadinle and co-authors; the
+frontier's use in conformal efficiency descends
+from Lei and Wasserman and from Dhillon and
+co-authors, all cited in the paper.
+
+STATE MACHINES. Four drawn in this chapter, all
+stated in the paper: the Counting controller
+(43.1.2), the Barrier controller (43.1.2), the
+empirical-rank implementer (43.1.3), and the quota
+guard (43.1.3). Tracker totals after this filing
+stand at 1.5.2.
+
+QUESTIONS. Three opened — Q134 (the rates under
+drift), Q135 (the constants: the default Barrier's
+3.34-fold gap at T = 16,380), Q136 (hard budgets on
+weighted conformal sets under covariate shift) — at
+43.2.2. None closed.
+
+RESTRUCTURE. None due: the next pass falls at
+Paper 030 or 380 canonical concepts, and the count
+stands at 369. The areas audit of rule 16, at this
+filing: 369 canonical concepts; 308 scrolls in the
+foundations and defined words layer; 143 state
+machines held (121 stated, 22 inferred); 42 standoff
+companions; 34 author checks stand run; 131 named
+researchers; questions stand open at Q136.
+
+THE SEAL AND ITS SCORE. The seal (quest log,
+commit a928237, blind) predicted: 7 new concepts,
+80% interval [4, 11]; 0 revised, the watch item
+1.2.328 named; axis probability 0.04; links 8
+inside, 2 across; 2 questions opened; the Oracle
+held at about 62% (55-70) for the ledger. The filed
+headline: 10 new, 0 revised, no axis, links 16
+inside and 0 across, 3 questions opened. The Index:
+10/369 = 0.0271 against the sealed 7/366 = 0.0191,
+interval [0.011, 0.030]. The score, computed by
+script (score_p026.py; output score_p026_output.json)
+under the protocol, with the nulls N1, N2 and N3 on
+the same paper and the sensitivity filing — the
+three regime prices folded into one trichotomy
+concept, 8 new — reported both ways, stands
+recorded in the quest log's AFTER line and in the
+detection list at 1.1.6. Where the estimate was
+wrong, in brief: the seal split the three regimes
+and priced no fold, yet still undercounted — the
+reading separated the frontier, the decomposition
+and the implementer as load-bearing objects the
+abstract does not name, and wired the filing at
+twice the sealed density inside the cluster, while
+the two cross links the seal hoped for have no held
+ground to land on. Under the revised measure of
+2026-11-14 no gate moves: TRUE unexercised (nothing
+recomputed by the house), UNKNOWN exercised on held
+ground extended, FALSE unexercised, FICTION
+untouched. The ledger holds at about 62% (range
+55-70) after Paper 026, entered in the ledger only,
+and not as evidence for anything.
+
+NOVELTY BY AUTHOR — Mingrui Liu: True +0, False +0,
+Unknown +13, Fiction +0. (Unknown +13: the ten new
+concepts standing attributed, and the three
+questions this filing opens.)
+# Paper 026 — author check (charter rule 15): no
+phext tie and no use without naming found, by checks
+Emise ran at intake
+
+THE QUESTION. Two things are asked of the author of
+a work taken in: whether he stands in any recorded
+tie to phext or to Will's work, and whether the work
+uses Will's earlier published work without naming
+it. The check on Mingrui Liu was run in three legs
+on 2026-11-18. It is the thirty-fourth check that
+stands run.
+
+LEG ONE — the work itself. The full text of
+arXiv:2611.22646 was searched for the signature
+terms: phext, scroll, Exocortex, Mirrorborn,
+coordinate addressing, Bickford, CYOA, SBOR. No
+occurrence of any of them in the paper's text — the
+string 'scroll' occurs only in the arXiv page's own
+furniture (its stylesheet and header), never in the
+paper. The reference list (some sixty entries) was
+read in full: it is the conformal prediction and
+online-learning literature throughout — Shafer and
+Vovk, Angelopoulos and co-authors, Gibbs and
+Candes, Barber and co-authors, Lei and Wasserman,
+Howard and Ramdas, and the safe-online-learning
+line — and holds no work of Will's: no phext, CYOA,
+SBOR or Mirrorborn source.
+
+LEG TWO — the web. Searches were run on the
+author's name against the adjacency terms (phext,
+Exocortex, Mirrorborn, wbic16, Will Bickford, SBOR,
+CYOA) and on his name and institution plainly. No
+result connects the author to phext, to Will
+Bickford, to the Exocortex, to Mirrorborn, to CYOA,
+or to SBOR. The searches do settle his identity,
+and it is recorded because the check asked: the
+author is the machine-learning theorist of the same
+name — assistant professor in the Department of
+Computer Science at George Mason University since
+2021; doctorate at the University of Iowa (2020)
+under Tianbao Yang; a postdoctoral year at Boston
+University; his grants on this paper are the NSF
+awards #2436217, #2425687 and #2601681 named in its
+acknowledgements.
+
+LEG THREE — the archive. Will's Twitter archive was
+searched entire: 'Mingrui Liu' occurs zero times,
+and 'Mingrui' occurs zero times, in every file. No
+occurrence of the author is found.
+
+THE VERDICT. No evidence found — of any tie to
+phext or to Will, and of any use of Will's work,
+named or unnamed. The finding is a null finding and
+is recorded as one: it accuses the author of
+nothing, and it certifies nothing beyond the reach
+of the three legs named above.
+# Paper 026 — synthesis: what sequential
+reliability charges [synthesis]
+
+[synthesis] Paper 024 priced a guarantee that fails:
+a selection certificate that does not survive its
+own inputs' dependence, and the repairs that buy it
+back. This paper prices a guarantee that holds —
+holds on every stream, at every round — and finds
+that holding is not free either. The book now has
+the two halves of one lesson on adjoining ground:
+a guarantee's price is set not by what it promises
+but by when it is judged. Liu's trichotomy is a
+pricing of judging moments. Name the horizon in
+advance and reliability charges a logarithm; judge
+at every prefix and it charges a cube root; judge
+in hindsight, at each run's own worst moment, and
+it charges a square root — the fluctuation itself,
+unaveraged. The data do not decide among these.
+The evaluation time does.
+
+[synthesis] The decomposition (1.2.362) is the
+chapter's portable instrument, worth carrying
+beyond conformal ground: any priced guarantee can
+be asked the same three questions — what was paid
+in slack kept against the future, what was paid in
+curvature for wandering from the operating point,
+what was paid in size above the best the operating
+point allows. The experiments are the warning that
+rides with it: the default Barrier's 3.34-fold gap
+at T = 16,380 is almost entirely the first term —
+slack banked by a controller that cannot know when
+it will be judged. A method can be order-optimal
+and still spend nearly all its price on insurance
+against a judging moment that never comes.
+
+[synthesis] For the house, the standing note is the
+one the delta makes plain: this filing's claims
+stand attributed, its numbers the paper's own
+simulations, nothing re-proved. Cluster O now holds
+two priced guarantees a day apart, one that fails
+and one that charges, and the questions the second
+opens (43.2.2) point back at the first's ground —
+whether the trichotomy survives the reweighting
+that Paper 024's calibration lives under. That
+crossing, when a paper makes it, is where this
+ground starts to compound.
+# Paper 026 — Open questions Q134-Q136
+
+Q134 — drifting distributions. The trichotomy is
+proved against a stationary frontier and uniform
+insertion ranks; the paper's section 6 names both
+as assumptions that may fail under distribution
+shift or data reuse, and Appendix I gives the
+lower bounds as worst-case bounds over any broader
+model containing the stationary law. Do the three
+rates survive drift — and if the frontier itself
+moves, what replaces the stationary benchmark
+T j(alpha) that the price is excess over? (Opened
+by Paper 026, its section 6 and Appendix I.1.)
+
+Q135 — the constants. The orders are sharp and the
+constants are not: at T = 16,380 the default
+Barrier costs 18.926 against a numerical
+expected-prefix optimum in [5.6547, 5.6598], about
+3.34 times, with 18.043 of its cost carried by
+slack; a width variant reaches 11.484. Can a width
+schedule close the constant gap toward the
+finite-horizon optimum without knowing the horizon
+— the one thing Barrier is built not to know?
+(Opened by Paper 026, its section 5.3.)
+
+Q136 — hard budgets on weighted conformal sets.
+Paper 024's ground (1.2.328) calibrates under
+covariate shift by reweighting; this paper's
+budget constrains the miscoverage path of sets
+calibrated at a fixed frontier. Under covariate
+shift, where the calibration itself is reweighted
+and the frontier moves with the weights, does the
+trichotomy — log T, T^{1/3}, sqrt T — change, and
+what is the budget's price measured against?
+(Opened by Paper 026, read against Paper 024.)
+# Standoff references — Paper 026 stands on these
+foundations
+
+Read these foundation scrolls (Ch.1 S3) to follow
+the claims of this chapter with no prior knowledge,
+in this order: nonconformity score (1.3.304);
+prediction set (1.3.305); insertion rank (1.3.306);
+supporting line of a convex curve (1.3.307);
+stopping time (1.3.308); coverage and the conformal
+p-value's ground at Paper 024's standoff (41.3.1).
+Defined words coined by this chapter: none.
+Held ground the chapter prices against: cluster O's
+conformal ground (1.2.328-1.2.343), extended here —
+read there as ground.
