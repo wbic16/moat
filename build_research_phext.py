@@ -19902,8 +19902,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-025, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 359 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-026, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 369 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -20211,12 +20211,17 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.301 — Foundation: de Rham cohomology [stipulation]
 - 1.1.1/1.1.1/1.3.302 — Foundation: Tate module [stipulation]
 - 1.1.1/1.1.1/1.3.303 — Defined word: etale [stipulation]
+- 1.1.1/1.1.1/1.3.304 — Foundation: nonconformity score [stipulation]
+- 1.1.1/1.1.1/1.3.305 — Foundation: prediction set (a set-valued rule) [stipulation]
+- 1.1.1/1.1.1/1.3.306 — Foundation: insertion rank [stipulation]
+- 1.1.1/1.1.1/1.3.307 — Foundation: supporting line of a convex curve [stipulation]
+- 1.1.1/1.1.1/1.3.308 — Foundation: stopping time [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 135 drawn out under rule 13 (114 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 143 drawn out under rule 13 (121 stated, 22 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
 - 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 130 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 131 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -20331,6 +20336,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/40.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/41.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/42.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/43.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -20345,7 +20351,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v38: Emise's one-story synthesis of Papers 001-025, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v39: Emise's one-story synthesis of Papers 001-026, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -20699,6 +20705,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.357 — Concept: The de Rham lower bound — Proposition 4.15, [attributed]
 - 1.1.1/1.1.1/1.2.358 — Concept: The conjugation eigenspace — Proposition 4.16, [attributed]
 - 1.1.1/1.1.1/1.2.359 — Concept: The ambient-group generality — no condition on [attributed]
+- 1.1.1/1.1.1/1.2.360 — Concept: Hard cumulative coverage — the pathwise [attributed]
+- 1.1.1/1.1.1/1.2.361 — Concept: The coverage-efficiency frontier j(q) — [attributed]
+- 1.1.1/1.1.1/1.2.362 — Concept: The constraint price and its [attributed]
+- 1.1.1/1.1.1/1.2.363 — Concept: Counting — feasible-path conditioning [attributed]
+- 1.1.1/1.1.1/1.2.364 — Concept: Barrier — the t^{1/3} barrier [attributed]
+- 1.1.1/1.1.1/1.2.365 — Concept: Empirical ranks — the requested [attributed]
+- 1.1.1/1.1.1/1.2.366 — Concept: The terminal price Theta(log T) — [attributed]
+- 1.1.1/1.1.1/1.2.367 — Concept: The expected-prefix price [attributed]
+- 1.1.1/1.1.1/1.2.368 — Concept: The retrospective price Theta(sqrt T) [attributed]
+- 1.1.1/1.1.1/1.2.369 — Concept: The quota guard and guarded ACI — [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -20887,6 +20903,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/42.1.6 — Paper 025 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
 - 1.1.1/1.1.1/42.2.1 — Paper 025 — synthesis: the error term, priced in [synthesis]
 - 1.1.1/1.1.1/42.2.2 — Paper 025 — Open questions Q130-Q133 [open]
+- 1.1.1/1.1.1/43.1.1 — Paper 026 delta: The Price of Hard Coverage Constraints in Online Conformal Prediction -- ten concepts (1.2.360-1.2.369), no revision, cluster O extended onto its online side, taken in as a scored paper of the protocol fixed in advance (sample 7 of 12), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/43.1.2 — Paper 026 — the formal core: the budget, the [attributed]
+- 1.1.1/1.1.1/43.1.3 — Paper 026 — the formal core: implementation, [attributed]
+- 1.1.1/1.1.1/43.1.4 — Paper 026 — the results map [attributed]
+- 1.1.1/1.1.1/43.1.5 — Paper 026 — the delta: what this adds, and what [attributed]
+- 1.1.1/1.1.1/43.1.6 — Paper 026 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/43.2.1 — Paper 026 — synthesis: what sequential [synthesis]
+- 1.1.1/1.1.1/43.2.2 — Paper 026 — Open questions Q134-Q136 [open]
 """),
     ("scroll", """# Registry: Fiction
 

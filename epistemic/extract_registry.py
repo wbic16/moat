@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "26543314aa69c4d4cd734e893ea6aa1247064469c3d25b46e6b16bfd4bd06e73"
+EXPECTED_SHA = "499be03d4e55afcbdd3822be210248b8c549b71b35b045116bd0895290600290"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -937,6 +937,7 @@ CHAPTER_SOURCE = {
     40: "Study S015 (Şuayp Talha Kocabay, 's-means: outperforming e-means (which outperforms k-means)', suayptalha.github.io/s-means-blog; artifact at github.com/suayptalha/s-means)",
     41: "arXiv:2611.21509",
     42: "arXiv:2611.18218",
+    43: "arXiv:2611.22646",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1023,6 +1024,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.21509"
     if scroll_no <= 359:
         return "arXiv:2611.18218"
+    if scroll_no <= 369:
+        return "arXiv:2611.22646"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1037,10 +1040,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v38: Emise's one-story synthesis of Papers 001-025, Fringe F001 and Studies S001-S015",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-025, Fringe F001 and Studies S001-S015, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v39: Emise's one-story synthesis of Papers 001-026, Fringe F001 and Studies S001-S015",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-026, Fringe F001 and Studies S001-S015, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 359 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 369 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -1123,11 +1126,11 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/33.1.1": "Paper 022 delta: Maneki Neko — four concepts (1.2.270-1.2.273), no revision, cluster AA founded (the gift network: a designed economy, held as fiction), the first fiction taken in as a paper, counted in the test as a paper posted by Will (the second of the four of that kind, the third of the twelve), posted by Will in the MOAT chat",
     "1.1.1/1.1.1/33.1.6": "Paper 022 author check (charter rule 15): no phext tie and no use without naming found — the calendar answering the direction — by checks Emise ran at intake",
     "1.1.1/1.1.1/1.5.1": "Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural)",
-    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 135 drawn out under rule 13 (114 stated, 21 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
+    "1.1.1/1.1.1/1.5.2": "Area: State machines — every machine named in this phext: 143 drawn out under rule 13 (121 stated, 22 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found",
     "1.1.1/1.1.1/1.5.3": "Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024",
     "1.1.1/1.1.1/1.5.4": "Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area",
     "1.1.1/1.1.1/1.5.5": "Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4",
-    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 130 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
+    "1.1.1/1.1.1/1.5.6": "Area: Researchers — the 131 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check",
     "1.1.1/1.1.1/1.5.7": "How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing",
     "1.1.1/1.1.1/1.5.8": "How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives",
     "1.1.1/1.1.1/37.1.1": "Fringe F001 delta and record: Cardchoose — four concepts (1.2.291-1.2.294), cluster AE founded; Will's prior recorded as a prior; the stream's first seal committed before the read; the determination by two independent routes, and the paper cleared",
@@ -1151,6 +1154,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/41.1.6": "Paper 024 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/42.1.1": "Paper 025 delta: The Chabauty-Kim dimension inequality via noncommutative Iwasawa theory -- sixteen concepts (1.2.344-1.2.359), no revision, cluster AI founded, taken in as a paper posted by Will and counted in the test without a seal (sample 6 of 12)",
     "1.1.1/1.1.1/42.1.6": "Paper 025 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/43.1.1": "Paper 026 delta: The Price of Hard Coverage Constraints in Online Conformal Prediction -- ten concepts (1.2.360-1.2.369), no revision, cluster O extended onto its online side, taken in as a scored paper of the protocol fixed in advance (sample 7 of 12), picked by the quest from the listings of the day",
+    "1.1.1/1.1.1/43.1.6": "Paper 026 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
