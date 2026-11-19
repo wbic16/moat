@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v41 (after Paper 028, 2026-11-19)
+    ("scroll", """# World-model narrative — v42 (after Paper 029, 2026-11-19)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1518,6 +1518,37 @@ in is the ninth slot of the test's twelve and
 the last of the scan's five picks: a seal stands
 for it, and its score is computed by script in
 the same pass.
+
+Then a paper arrives that is not mathematics
+at all, and prices the book's own clothing.
+Pemberton's Invisible XML treats any parsable
+format as if it were XML: parse the text with
+a grammar, serialise the parse tree, keep
+only the nodes the grammar marks — and the
+consequences unfold in order. What the
+grammar elides, the serialisation cannot
+restore, so round-tripping is faithful in
+meaning and not always in characters. Earley
+parsing becomes a machine of forked processes
+in a position-ordered queue, sharing
+sub-processes between parents. Any
+representation with the same parse tree is
+equivalent, so the external form is
+relatively unimportant; a grammar normalised
+— implicit terminals deleted, refinements
+expanded, dead rules dropped — is a data
+schema, its semicolons unions, its commas
+structs, its repetitions lists; and formats
+convert by parsing with one grammar and
+serialising with another. Ten concepts found
+cluster AK, the format country — the first
+ground in the book whose subject is
+representation itself. The taking-in is a
+paper Will posted, outside the test's sample:
+no seal stands for it, and no score is
+entered. The count crosses four hundred with
+it, and Restructure Pass #20 runs inside the
+taking-in.
 """),
     ("scroll", """# Source index
 
@@ -2281,6 +2312,39 @@ extended), 3 new foundations (1.3.314-1.3.316),
 canonical scrolls revised, 0 stated again.
 Chapter: 1.1.1/1.1.1/45.1.x (synthesis at
 45.2.x)
+
+Paper 029 — "Data Just Wants to Be
+Format-Neutral" (Pemberton), Proc. XML Prague
+2016, Prague, pp. 109-120, ISBN
+978-80-906259-0-7; the full text as posted on
+the author's page at CWI, read entire. Steven
+Pemberton, of CWI, Amsterdam. Invisible XML:
+any parsable format treated as XML by parsing
+with a grammar and serialising the parse
+tree, keeping the marked nodes;
+round-tripping semantically identical but not
+character-identical where elided material is
+unrecorded; Earley parsing as a serialised
+parallel processor; representation neutrality
+— representations with the same parse tree
+are equivalent; the normalised grammar as a
+data schema (unions, structs, lists); subset
+of normalised grammars with the same root as
+one-way compatibility; conversion by parsing
+with one grammar and serialising with
+another. Taken in 2026-11-19 as Paper 029, a
+paper Will posted in the MOAT chat, outside
+the test of the skim fixed in advance (the
+strata of the sample complete: Will's posts
+at Paper 027, the scan's picks at Paper 028):
+10 new canonical concepts (1.2.395-1.2.404,
+cluster AK founded), 3 new foundations
+(1.3.318-1.3.320), 1 defined word coined
+(1.3.321: refinement), 0 canonical scrolls
+revised, 0 stated again. Restructure Pass #20
+fell in this taking-in (the count at 404,
+over the 400 line). Chapter:
+1.1.1/1.1.1/46.1.x (synthesis at 46.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -3227,13 +3291,50 @@ criteria stand fixed in advance over twelve
 papers, of which this is the ninth slot; the
 score for this paper follows by script in the
 same pass.
+
+THE NEXT WEIGHING — Paper 029 (2026-11-19, a
+paper Will posted). LEDGER BOOKKEEPING ONLY:
+this paper stands outside the test fixed in
+advance — the sample's strata are complete
+(Will's posts at Paper 027, the scan's picks
+at Paper 028) and the far stratum is the
+scan's to fill — so no seal stands for it and
+no score is entered; the ledger records the
+weighing as it does for every paper. The
+Index entered here is computed from the filed
+delta: 10/404 = 0.0248, a founding — cluster
+AK, the format country: grammars, parse
+trees, and the neutrality of representations,
+ground the book has never held. The axis
+judgment stands written at filing in the
+chapter, on the three grounds of the axis
+rule: no axis — the centre of gravity is a
+field the model held no slot for, recorded
+plainly against the judgment, but the paper's
+moves are of kinds the model holds
+(specification, derivation, translation,
+identity relative to the representation), no
+held claim is an input or is re-priced, and
+the bridges are analogies of shape. On the
+revised measure of 2026-11-14 no gate moves:
+TRUE unexercised — nothing of the paper was
+recomputed by the house, and every claim of
+the filing stands attributed — UNKNOWN
+exercised on new ground, FALSE unexercised,
+FICTION untouched. NEW ESTIMATE, FOR THE
+LEDGER: the record stands at about 62% (range
+55-70) after Paper 029, held. Prior (after
+Paper 028, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current
+(after Paper 029, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜.
+The bar is ledger bookkeeping, not
+calibration evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (394 canonical concepts after Paper 028)
+CLUSTERS (404 canonical concepts after Paper 029)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4938,6 +5039,65 @@ founded (addendum below); the pass is logged here.
 Next pass due at Paper 030 or 400 canonical
 concepts, or on overlap revealed by a delta.
 
+- Pass #20 (2026-11-19; Paper 029; count
+trigger — the count at 404 after this
+taking-in, over the 400 line; the
+every-fifth-paper trigger stands at Paper
+035): all 404 canonical concepts reviewed.
+Merges: NONE — candidates weighed and held
+apart: 1.2.401 into 1.2.402 (grammar
+normalisation into the schema it yields — a
+procedure against its product: the schema is
+also read directly off grammars the procedure
+never ran on in the paper's own subset
+corollary, and normalisation is spent where
+no schema is in view, in the round-trip
+pricing of 1.2.397's repair); 1.2.398 into
+1.2.397 (serialisation by tree walking into
+round-tripping and its limit — the instrument
+against the property it serves: the walk is
+also the second half of conversion (1.2.404),
+spent where no round trip is in view, and the
+limit is a statement about information, not
+about the walk); 1.2.403 into 1.2.400 (the
+subset corollary into representation
+neutrality — the paper states it as a
+corollary, but it is spent apart, as the
+compatibility test conversion consumes, where
+neutrality itself is not in view). Twin-check
+run as in Pass #6: the new country's concepts
+against the held book — the nearest ground is
+a shared move, not a shared concept:
+translation beside cluster G's functional
+translation (1.2.48), derivation beside
+cluster F's typing judgment (1.3.74),
+specification beside clusters I and X,
+identity-relative-to-the-instrument beside
+cluster E's founding lesson — each priced as
+shape at the founding (46.1.5), linked there,
+not merged. The earlier passes' candidates
+stand rejected still. Splits: none — no
+scroll carries two concepts that later work
+cites separately. Endings: none (no pruning,
+rule 14). Pass #20 also ran under rule 14:
+the standing of each of the 404 concepts
+checked against the Section 4 record; no
+standing moved. Pass #20 also ran the areas
+audit (rule 16): all eight area scrolls
+checked against the record; the machines area
+gains Paper 029's four machines; the
+reference area gains the chapter's three
+foundations and one defined word, and its
+standoff count is made fresh in this pass (45
+companions). The registry as a whole stands
+re-proved in Lean at this taking-in (registry
+accurate; total, unique and receipt-backed;
+every registry-to-structure condition
+proved). Action taken: cluster AK founded
+(addendum below); the pass is logged here.
+Next pass due at Paper 035 or 420 canonical
+concepts, or on overlap revealed by a delta.
+
 AH. THE EVOLVED QUANTIZER — an algorithm found by
 search, priced by parts (Study S015): 1.2.317-1.2.327:
 e-means, the design evolved; the scaling-law recipe; the
@@ -5132,6 +5292,52 @@ extension; the bar stands at about 62%. Standoff
 map for the extension (1.2.382- 1.2.394):
 foundations 1.3.314-1.3.316; defined word
 1.3.317.
+
+AK. THE FORMAT COUNTRY — grammars, parse
+trees, and the neutrality of representations
+(Paper 029): 1.2.395-1.2.404: Invisible XML;
+marking, the ^ that decides what the
+serialisation keeps; round-tripping and its
+limit; serialisation by tree walking, and
+parsing a parse tree; Earley parsing as a
+serialised parallel processor; representation
+neutrality; grammar normalisation; the
+normalised grammar as a data schema; the
+subset corollary; format conversion. The
+cluster's centre: a format is its grammar,
+and its data the grammar's parse trees —
+everything else is clothing, priced as
+clothing. The calls at the founding: cluster
+G NEIGHBOUR BY SHAPE — the functional
+translation (1.2.48) moves a program between
+representations to prove things about it;
+this cluster's conversion moves a document
+between representations and prices nothing
+about it: a shared move, two purposes; priced
+as shape. Cluster F NEIGHBOUR BY SHAPE — the
+typing rules and the judgment (1.2.42,
+1.3.74) are grammar-driven derivations in the
+service of proofs; this cluster's derivations
+are in the service of documents; priced as
+shape. Clusters I and X NEIGHBOUR BY SHAPE —
+specification as an artifact that fixes what
+counts: there, what an agent must produce and
+what a meaning is agreed to be; here, what a
+document is at all; priced as shape. Cluster
+E NEIGHBOUR BY SHAPE — its founding lesson is
+identity relative to the instrument that
+reads a manifold; representation neutrality
+(1.2.400) is that lesson in the country of
+text: identity relative to the parse; priced
+as shape. No gate of the Oracle is exercised
+by the founding; the bar stands at about 62%.
+Restructure Pass #20 fell due inside this
+taking-in (the count trigger, the count at
+404 over the 400 line) and stands in the log
+above. The next pass falls at Paper 035 or
+420 canonical concepts. Standoff map for
+cluster AK (1.2.395-1.2.404): foundations
+1.3.318-1.3.320; defined word 1.3.321.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -16548,6 +16754,248 @@ theorem for spherical free boundary flow in
 arbitrary codimension; the one-dimensional
 analogue is their own [20]. Source: Paper 028.
 NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: Invisible XML (ixml) — a method for
+treating any parsable format as if it were
+XML. Parse the external form with a
+general-purpose parsing algorithm, using a
+grammar of the format, and serialise the
+resulting parse tree as XML: the document
+enters an XML pipeline without its author
+writing XML. The parsing can be undone, so
+the XML can be serialised back to the
+original format — round-tripping. The grammar
+is written in a 1-level van Wijngaarden
+grammar, a variant of BNF: rules of
+alternatives of terminals and non-terminals,
+with the mark ^ deciding what the
+serialisation keeps (1.2.396). The founding
+concept of cluster AK: the paper's whole
+country is the claim that a format is its
+grammar, and its data the grammar's parse
+trees. Source: Paper 029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: marking — the ^ of an ixml grammar,
+the mark that decides what the serialisation
+keeps. A non-terminal or terminal marked ^ in
+the grammar is required to show up in the
+final XML serialisation; an unmarked one is
+elided — it structures the parse without
+surviving it. In the paper's expression
+grammar, expr, sum, prod, letter and digit
+are marked, while term and factor are not:
+the serialisation of a×(3+b) keeps
+<expr><prod><letter>a</letter><sum>... and
+drops the scaffolding between. Marking is the
+grammar's one discretionary act, and
+everything the paper prices later is priced
+off it: what is elided is what round-tripping
+cannot promise to restore (1.2.397), and
+normalisation deletes exactly the unmarked
+terminals (1.2.401). Source: Paper 029. NEW
+in Paper 029."""),
+    ("scroll", """
+
+Concept: round-tripping and its limit — the
+return of generated XML to its original
+format by serialisation, and the exact point
+where the return stops being faithful. With
+the parse tree in hand the return is exact
+(1.2.398). From the serialisation alone it is
+semantically identical but not necessarily
+character-identical: material the grammar
+elided and the serialisation never recorded
+cannot be recovered. The paper's witness: a
+grammar allowing several sorts of brackets
+with no separate meaning gives (b+1) and
+{b+1} the identical serialisation, so no
+serialiser can tell which stood in the
+original — and nested double brackets cannot
+even be inferred. The repair the paper
+prices: effective information about the
+elided characters has to appear in the
+serialisation, for instance by splitting one
+factor rule into marked pexpr and bexpr
+rules, so the distinction is carried as
+structure. What is not recorded is not
+restored: the limit is information, not
+effort. Source: Paper 029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: serialisation by tree walking, and
+parsing a parse tree — the two directions
+between a parse tree and its text.
+Serialisation with the tree in hand is a
+depth-first walk: at a terminal, copy it to
+the output; at a non-terminal, recurse — the
+paper gives it as a five-line program. The
+hard direction is the general case, where
+only the XML serialisation survives: the tree
+must be re-created by parsing the
+serialisation itself with the original
+grammar. The matching rules are the paper's:
+a marked terminal must be present in the XML,
+as must a marked nonterminal, which is then
+treated as a nonterminal of the original
+parse; an unmarked terminal is assumed
+present; an unmarked nonterminal is treated
+as any nonterminal. The rebuilt tree then
+serialises by the walk. The paper notes, and
+leaves unpriced, that this second parse can
+itself be ambiguous (Q146). Source: Paper
+029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: Earley parsing as a serialised
+parallel processor — the paper's recasting of
+the Earley algorithm [earley] from a state
+chart to a machine of processes. Each rule is
+a process: its right-hand side a series of
+instructions for matching the input from the
+current position, executed sequentially. A
+rule with several alternatives forks into a
+sub-process per alternative, each from the
+same start position. Processes sit in a queue
+ordered by input position: all processes for
+position n run before any for n+1. A process
+that matches a symbol pauses and joins the
+queue for n+1; one that finishes its
+instructions succeeds and returns to its
+parent; one that meets an unexpected symbol
+fails and returns. A rule succeeds if any
+alternative does; several can, if the grammar
+is ambiguous. The sharing clause is the
+machine's heart: a rule already queued for a
+position is not queued again but linked — a
+process can have more than one parent, and on
+its success all its parents must be
+restarted. Source: Paper 029. NEW in Paper
+029."""),
+    ("scroll", """
+
+Concept: representation neutrality — the
+paper's central consequence: from the point
+of view of ixml, any external representation
+of a format is equivalent as long as it has
+the same parse tree, so the external
+representation of any format is relatively
+unimportant; it is the data represented that
+matters, and in particular the resulting
+parse tree. The paper spends the claim on its
+own grammar: the ixml grammar is exhibited in
+two notations — its own colon-and-semicolon
+form and a BNF-like form with ::= and angle
+brackets — both describing, and using, the
+format described, with the same serialised
+parse tree either way. The one repercussion
+is priced in the same breath: at delivery one
+must declare not only the syntax of the
+document being parsed but the syntax of that
+syntax, if it is not the standard one — the
+paper's mediatype example carries both.
+Neutrality moves the declaration up one
+level; it does not abolish it (Q148). Source:
+Paper 029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: grammar normalisation — the
+procedure that turns an ixml grammar into the
+definition of its own parse trees. For each
+symbol in every rule: if it is an implicit
+terminal, delete it; if it is a refinement,
+replace it with the definition of that
+refinement enclosed in brackets, unless the
+refinement is already part of it — that is,
+unless it is recursive. Then delete all rules
+that are no longer used. The paper runs the
+procedure on its expression grammar, where
+every rule collapses onto the one surviving
+choice (^letter; ^digit; ^prod; ^div; ^sum;
+^diff), and on a fragment of the ixml grammar
+for itself, where rule: @name, colon,
+definition, stop becomes rule: @name,
+(^alternative)+ by substitution and deletion
+in stages. What survives is only what the
+serialisation can contain: the parse-tree
+definition, which the paper then reads as a
+schema (1.2.402). Source: Paper 029. NEW in
+Paper 029."""),
+    ("scroll", """
+
+Concept: the normalised grammar as a data
+schema — the paper's reading of
+normalisation's output. The resulting
+parse-tree definition is essentially a
+definition of the data structure for the
+internal representation of the document: in
+other words, a form of schema. Read as
+data-structuring, the normalised rules are
+type definitions: semicolons represent
+unions, commas represent structs, and
+repetitions represent lists. The grammar of a
+format and the schema of its data are
+therefore not two artifacts that must be kept
+in agreement; the schema is the grammar,
+normalised — derived by a procedure
+(1.2.401), not designed beside it. The
+paper's worked endpoint is the parse-tree
+description of the ixml grammar fragment
+itself: ixml: (^rule)+; rule: @name,
+(^alternative)+; alternative: a repetition of
+the six term kinds — a schema of grammars,
+written in the grammar's own output form.
+Source: Paper 029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: the subset corollary — the paper's
+compatibility test between formats. A
+corollary of representation neutrality
+(1.2.400): if a format has a normalised
+grammar that is a subset of another format's
+normalised grammar, and the two have the same
+root node, then the first language is
+compatible with the second — but not the
+other way round. Compatibility is one-way
+inclusion of parse-tree definitions: every
+tree the smaller grammar licenses is a tree
+the larger one licenses, so data written in
+the first can be received as data of the
+second, and the reverse direction is exactly
+what the asymmetry denies. The corollary
+prices formats against each other without any
+document changing hands: the comparison is
+made on the normalised grammars — the schemas
+of 1.2.402 — alone. The paper states the
+corollary without a procedure for deciding
+the subset relation (Q147). Source: Paper
+029. NEW in Paper 029."""),
+    ("scroll", """
+
+Concept: format conversion — the paper's
+closing construction: since external
+representation is no longer important,
+transforming one format to another, as long
+as their normalised grammars are compatible,
+is parsing with one grammar and serialising
+with another. The parse tree is the pivot:
+the first grammar reads the source text into
+the shared tree, the second grammar's
+serialisation (1.2.398) writes the same tree
+out in the target clothing. The paper's
+instance is reflexive — transforming an ixml
+grammar itself into a different
+representation of a grammar — but the
+construction is general: any two formats
+whose normalised grammars stand in the subset
+relation of 1.2.403, or share the parse-tree
+definition outright, convert into each other
+by this one move, with no format-specific
+converter written. Conversion is not a
+programme per pair of formats; it is the
+technique of 1.2.395 read in both directions
+at once. Source: Paper 029. NEW in Paper 029."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -16657,6 +17105,9 @@ principal normal and the split of the second
 fundamental form; free boundary and the
 conormal — and the defined word 1.3.317:
 conormal.
+Added with Paper 029 (2026-11-19): foundations
+1.3.318-1.3.320 — grammar; parse tree; schema —
+and the defined word 1.3.321: refinement.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -20423,6 +20874,81 @@ literature's, the register entry is the
 tracker's, fixing which vector the boundary
 arguments of Paper 028 differentiate along.
 Source: Paper 028."""),
+    ("scroll", """
+
+Foundation: grammar A set of rules for
+building strings. Each rule names a
+non-terminal — a symbol that stands for a
+structure — and gives its definition as one
+or more alternatives; each alternative is a
+sequence of terminals (literal characters or
+character ranges, the atoms that actually
+appear in a string) and non-terminals. A
+string belongs to the language of the grammar
+when the start symbol's definition can be
+expanded, rule by rule, until only terminals
+remain and they spell the string. Grammars
+are how a format says what its documents are:
+change the rules and you change which strings
+count as documents at all. Builds on:
+function, variable, input, output (1.3.2, as
+the book's standing ground for named things
+and their values). Source: Paper 029."""),
+    ("scroll", """
+
+Foundation: parse tree The tree of a
+derivation. To parse a string against a
+grammar is to expand the start symbol into
+the string by the grammar's rules; the parse
+tree records that expansion: the root is the
+start symbol, each interior node is a
+non-terminal expanded by one rule, its
+children are the symbols of the chosen
+alternative in order, and the leaves, read
+left to right, are the terminals — the string
+itself. One string can have several parse
+trees when the grammar is ambiguous, and one
+parse tree can be the tree of several strings
+when parts of the expansion leave no trace in
+the leaves. The tree, not the string, is
+where the structure lives. Builds on: grammar
+(1.3.318); tree (1.3.95). Source: Paper 029."""),
+    ("scroll", """
+
+Foundation: schema A definition of the shapes
+that data may take. A schema names
+structures: a union (a value is one of these
+kinds), a struct (a value is these parts, in
+this order, under these names), a list (a
+value is a repetition of one kind), and
+leaves of primitive kinds such as strings and
+numbers. Data conforms to a schema when its
+shape is one the schema licenses; a schema is
+checked against data, and data is read
+through it. A schema is a grammar with the
+clothing removed: it prices the shape of the
+thing, not the characters that carry it.
+Builds on: grammar (1.3.318); parse tree
+(1.3.319). Source: Paper 029."""),
+    ("scroll", """
+
+Defined word: refinement In the sense of
+Paper 029: a non-terminal whose rule exists
+only to give structure to other definitions —
+a name under which a piece of a definition is
+gathered so that definitions can be built
+from it — and which grammar normalisation
+therefore expands away in place, replacing
+each use by its definition, unless the
+refinement is recursive. Not the everyday
+sense of making finer: a refinement here is
+not an improvement of a definition but a
+joint in it, and normalisation deletes
+exactly the joints. Coined here as a defined
+word of the book: the word is the paper's,
+the register entry is the tracker's, fixing
+which non-terminals the normalisation of
+1.2.401 spends. Source: Paper 029."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -24727,6 +25253,65 @@ bound back off the correction. Rest state: the
 estimates themselves, consumed by the blowup
 machine. Home: 45.1.3. [inferred]
 
+
+CHAPTER 46 (Paper 029 — the format country;
+four stated in the paper, none inferred) M1 —
+the Earley process machine. States: a process
+of the parse — queued at an input position,
+running its rule's instructions, paused into
+the next position's queue, succeeded, failed.
+Moves: a rule's process executes its
+right-hand side sequentially; alternatives
+fork it, one sub-process each from the same
+start; a matched symbol pauses it into the
+queue for position n+1, all of position n
+running before any of n+1; finishing succeeds
+and returns to the parent, an unexpected
+symbol fails and returns; a rule already
+queued at a position is linked, not
+duplicated, so a process holds several
+parents and its success restarts them all.
+Rest states: the top-level process succeeded
+— the input is parsed — or every process
+failed. Home: 46.1.3. [stated]
+
+M2 — the tree-walk serialiser. States: a node
+of the parse tree under the walk, and the
+output so far. Moves: depth-first — at a
+terminal, copy it to the output; at a
+non-terminal, recurse into its children in
+order. Rest state: the root's walk complete,
+the output the original text. The machine is
+the paper's own five-line program, stated as
+code. Home: 46.1.3. [stated]
+
+M3 — the parse-tree parser. States: a grammar
+rule being matched against an XML
+serialisation, and the partial tree rebuilt
+so far. Moves: a marked terminal and a marked
+nonterminal must be found present in the XML
+— the nonterminal then matched as a
+nonterminal of the original parse; an
+unmarked terminal is assumed present; an
+unmarked nonterminal is matched as any
+nonterminal. Rest states: a complete rebuilt
+tree, fit for the serialiser — or, the paper
+notes without pricing, one of several, the
+match being ambiguous (Q146). Home: 46.1.3.
+[stated]
+
+M4 — the normalisation machine. States: a
+grammar under the procedure, rule by rule.
+Moves: at each symbol — an implicit terminal
+is deleted; a refinement is replaced by its
+definition in brackets, unless the refinement
+is already part of it, being recursive; when
+every rule is processed, the rules no longer
+used are deleted. Rest state: the normalised
+grammar — the parse-tree definition, read by
+the filing as the format's schema (1.2.402).
+Home: 46.1.3. [stated]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -25181,6 +25766,14 @@ boundary exclusion machine (45.1.3), the
 rescaling-to-ancient-limit machine (45.1.3), and
 the corrected-derivative machine (45.1.3),
 inferred.
+
+After Paper 029: 155 state machines are held
+(131 stated, 24 inferred). The filing adds
+four, all stated in the paper: the Earley
+process machine (46.1.3), the tree-walk
+serialiser (46.1.3), the parse-tree parser
+(46.1.3), and the normalisation machine
+(46.1.3).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -25399,6 +25992,13 @@ curvature flow (1.3.314), the principal normal
 and the split of the second fundamental form
 (1.3.315), and free boundary and the conormal
 (1.3.316).
+
+Paper 029 coined one: the word refinement
+(1.3.321), in Pemberton's sense — a
+non-terminal whose rule exists only to
+structure other definitions. Its foundations
+are three: grammar (1.3.318), parse tree
+(1.3.319), and schema (1.3.320).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -25419,7 +26019,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 45.3.1 — 44 of them). The raw
+3.3.1, and so on to 46.3.1 — 45 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -26140,10 +26740,35 @@ Index stands at 0.0330 and the Oracle held,
 about 62% to about 62%, entered in the ledger
 only, under the test, on the grounds at 1.1.4.
 Its author check stands at 45.1.6. No
-restructuring pass fell in this taking-in. NEXT:
-the next restructuring pass falls due at Paper
-030 or 400 canonical concepts; questions stand
-open at Q144.
+restructuring pass fell in this taking-in. PAPER 029 — Data Just Wants to Be
+Format-Neutral (Pemberton), Chapter 46.
+Cluster AK founded — the format country:
+Invisible XML; marking; round-tripping and
+its limit; serialisation by tree walking, and
+parsing a parse tree; Earley parsing as a
+serialised parallel processor; representation
+neutrality; grammar normalisation; the
+normalised grammar as a data schema; the
+subset corollary; format conversion. Three
+foundations laid down: grammar (1.3.318),
+parse tree (1.3.319), and schema (1.3.320).
+One word coined: refinement (1.3.321), in the
+paper's sense. No revision. Questions
+Q145-Q148 opened. A paper Will posted in the
+MOAT chat, outside the test of the skim fixed
+in advance (the sample stands at nine of
+twelve; the strata of Will's posts and of the
+scan's picks are complete, and the far
+stratum stands open): no seal and no score;
+the Novelty Index stands at 0.0248 and the
+Oracle held, about 62% to about 62%, entered
+in the ledger only, on the grounds at 1.1.4.
+Its author check stands at 46.1.6.
+Restructure Pass #20 ran inside this
+taking-in on the count trigger (404 over the
+400 line). NEXT: the next restructuring pass
+falls due at Paper 035 or 420 canonical
+concepts; questions stand open at Q148.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -26961,8 +27586,37 @@ filing standing attributed (1.2.382-1.2.394) and
 the four questions the filing opens (Q141, Q142,
 Q143, Q144). (Paper 028.)
 
-THE COUNT: 134 named researchers and three companies — 108
-across the 28 papers and Fringe F001; 25 named for the studies
+PAPER 029 — Steven Pemberton (Chapter 46),
+CHECKED 2026-11-19 (record: 46.1.6). The
+paper's one author, of CWI, Amsterdam — the
+Dutch national research centre for
+mathematics and informatics: co-designer of
+ABC, the forerunner of Python, and of HTML,
+CSS, XHTML, XForms and RDFa in the W3C, whose
+HTML and XForms groups he chaired for a
+decade; the ixml community group is his
+current chair, and Invisible XML his own
+technique, of 2013. No tie to phext or to
+Will found: the paper's text and its five
+references hold no phext term and no work of
+Will's — and its line (1982, 2013, 2016)
+predates phext's dated record entire; the web
+returns his record and no adjacency; Will's
+archive holds no occurrence of his name, of
+Invisible XML, of ixml, or of Wijngaarden.
+NOVELTY SCORE (first drawing 2026-11-19; last
+updated 2026-11-19): True 0, False 0, Unknown
+14, Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of his stood
+in the book before. The increments are this
+filing's own: Unknown +14 — the ten new
+concepts of the filing standing attributed
+(1.2.395-1.2.404) and the four questions the
+filing opens (Q145, Q146, Q147, Q148). (Paper
+029.)
+
+THE COUNT: 135 named researchers and three companies — 109
+across the 29 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -26978,9 +27632,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 36 checks stand run
+S002 and the long tail of Study S005. 37 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027 and 028, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028 and 029, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -44763,6 +45417,679 @@ critical points (1.3.97, 1.3.119, 1.3.124,
 1.3.4). The chapter's own concepts stand at
 1.2.382-1.2.394 (cluster AJ, extended); its two
 theorems are spent nowhere else in the book yet."""),
+    ("chapter", """
+
+# Paper 029 — Data Just Wants to Be
+Format-Neutral (Pemberton)
+
+Source: Steven Pemberton, "Data Just Wants to
+Be Format-Neutral", Proc. XML Prague 2016,
+Prague, Czech Republic, pp. 109-120, ISBN
+978-80-906259-0-7; the full text as posted by
+the author at
+homepages.cwi.nl/~steven/Talks/2016/02-12-prague/data.html,
+read entire from that page 2026-11-19 (a
+proceedings PDF stands at
+archive.xmlprague.cz; the posted HTML is the
+primary source). One author: Steven
+Pemberton, of CWI, Amsterdam — the Dutch
+national research centre for mathematics and
+informatics. Taken in as Paper 029: a paper
+Will posted in the MOAT chat, outside the
+test of the skim fixed in advance — the
+sample stands at nine of its twelve slots,
+the stratum of Will's posts completed at
+Paper 027 and the scan's picks at Paper 028,
+so no seal stands for this paper and no score
+is entered; the filing is an ordinary
+taking-in under the charter. The Novelty
+Index is computed from the filed delta and
+entered in the ledger, as every paper's is;
+the axis judgment stands written at filing in
+the chapter (46.1.5), on the three grounds of
+the axis rule. Not an arXiv paper and not
+mathematics proper: a paper of formats and
+parsing, filed in its own terms, neither
+apologised for nor forced into a mathematical
+mould.
+
+THE PAPER. Its claim is that a format is its
+grammar. Invisible XML (ixml), the author's
+technique first presented at Balisage in
+2013, treats any parsable format as if it
+were XML: parse the document with a grammar
+of the format — a 1-level van Wijngaarden
+grammar, the author's own notation of 1982 —
+and serialise the parse tree as XML, keeping
+only the nodes the grammar marks. The parse
+can be undone, so data round-trips between
+its own clothing and the XML pipeline. From
+that one construction the paper draws its
+consequences in order: round-tripping is
+semantically identical but not
+character-identical where elided material
+went unrecorded; Earley parsing is a
+serialised parallel processor of forked,
+position-queued, parent-sharing processes;
+any representation with the same parse tree
+is equivalent, so the external form is
+relatively unimportant; a grammar normalised
+by deleting implicit terminals, expanding
+refinements and deleting unused rules is a
+data schema — unions, structs and lists; a
+subset of normalised grammars with the same
+root is one-way compatibility; and conversion
+between compatible formats is parsing with
+one grammar and serialising with another. The
+references are five: the author's own ixml
+paper of 2013 and two-level-grammar paper of
+1982, BNF, the Earley algorithm, and Aho and
+Ullman's parsing text of 1972. The paper's
+claims rest on its worked constructions, and
+the delta (46.1.5) prices each at the basis
+it actually carries."""),
+    ("scroll", """
+
+# Paper 029 — the formal core: the technique
+and the serialisation problem
+
+THE ESSENCE (concept 1.2.395). An XML
+document is no more than the parse tree of
+some external form. So: parse the external
+form with a general-purpose parsing
+algorithm, and serialise the resulting parse
+tree as XML. Any parsable object can then be
+injected into an XML pipeline, while its
+author keeps the format they prefer.
+
+THE GRAMMAR (foundations 1.3.318, 1.3.319;
+concept 1.2.396). The format used is a
+1-level van Wijngaarden grammar [vwf], a
+variant of BNF [bnf]: each rule a
+non-terminal, a colon, a definition of
+alternatives separated by semicolons, each
+alternative a comma-separated list of
+non-terminals and quoted terminals, a
+bracketed character range as shorthand. The
+one device needing explanation is the mark ^,
+which marks the non-terminals required to
+show up in the final XML serialisation. The
+paper's expression grammar:
+
+    expression: ^expr.
+    expr: term; ^sum; ^diff.
+    sum: expr, "+", term.
+    diff: expr, "-", term.
+    term: factor; ^prod; ^div.
+    prod: term, "×", factor.
+    div: term, "÷", factor.
+    factor: ^letter; ^digit; "(", expr, ")".
+    letter: ^["a"-"z"].
+    digit: ^["0"-"9"].
+
+Parsing a×(3+b) with it and serialising all
+nodes gives the full tree as XML, scaffolding
+included; serialising only the marked nodes
+gives the paper's kept form:
+<expr><prod><letter>a</letter><sum><digit>3</digit><letter>b</letter></sum></prod></expr>.
+The unmarked term and factor structured the
+parse and do not survive it.
+
+SERIALISATION BACK, AND ITS PROBLEM (concept
+1.2.397). In general the input form and the
+generated XML are isomorphic, and returning
+is just serialisation — the paper returns a
+CSS snippet to CSS with four lines of CSS,
+and shows the attribute form of the same XML
+round-tripped the same way. The expression
+case is harder: eliding term, factor and expr
+loses context, and a serialiser working from
+the XML alone must infer what the tree no
+longer says — a <sum> directly under a <prod>
+must have been bracketed in the original, but
+whether it wore two pairs of brackets cannot
+be inferred at all. The alternative the paper
+takes: treat the grammar as the specification
+of a presentation language for the parse
+tree, and walk tree and grammar together
+(46.1.3)."""),
+    ("scroll", """
+
+# Paper 029 — the formal core: the
+processors, and the consequences
+
+SERIALISATION BY TREE WALKING (concept
+1.2.398). With the parse tree that generated
+the XML, serialising back is trivial — a
+depth-first traversal copying each terminal
+to the output:
+
+    serialise(t)=
+       for node in children(t):
+          select:
+             terminal(node): output(node)
+             nonterminal(node): serialise(node)
+
+Without the tree, the tree must be re-created
+by parsing the XML serialisation with the
+original grammar: a marked terminal must be
+present in the XML, as must a marked
+nonterminal, which is then treated as a
+nonterminal in the original algorithm; a
+non-marked terminal is assumed present; an
+unmarked nonterminal is treated the same as
+any nonterminal. That parsing can itself
+produce an ambiguous result.
+
+THE EARLEY MACHINE (concept 1.2.399). The
+literature calls Earley parsing [earley] a
+state-chart algorithm [aho]; the paper
+recasts it as a serialised parallel
+processor. A rule is a process, its
+right-hand side instructions executed
+sequentially from the current position;
+alternatives fork the process, one
+sub-process per alternative from the same
+start. Processes queue ordered by input
+position — all of position n before any of
+n+1 — and a process that matches a symbol
+pauses into the queue for n+1; one that
+finishes succeeds, one that meets an
+unexpected symbol fails, each returning to
+its parent rule. A rule already queued for a
+position is not added again but linked to the
+queued version: a process can have more than
+one parent, and if it succeeds all its
+parents must be restarted. With an ambiguous
+grammar — the paper's div: "i"; div, "÷", div
+— the string i÷i÷i parses both as i÷(i÷i) and
+as (i÷i)÷i, and both alternatives succeed.
+
+REPRESENTATION NEUTRALITY (concept 1.2.400).
+A major consequence: the external
+representation of any format is relatively
+unimportant — it is the data represented that
+matters, and in particular the resulting
+parse tree; any external representation is
+equivalent as long as it has the same parse
+tree. The paper exhibits its own grammar in a
+second notation — <ixml> ::= (^<rule>)+, and
+so on — noting that the two fragments both
+describe and use the format described. The
+one repercussion: at delivery one must
+declare not only the document's syntax but
+the syntax of that syntax, when it is not the
+standard one; the paper's mediatype carries
+both.
+
+NORMALISATION AND THE SCHEMA (concepts
+1.2.401, 1.2.402; foundations 1.3.320; the
+word at 1.3.321). To find a grammar's parse
+tree, process it: for each symbol in every
+rule, delete it if it is an implicit
+terminal; if it is a refinement, replace it
+with the refinement's definition in brackets,
+unless the refinement is already part of it —
+recursive; then delete all rules no longer
+used. The expression grammar collapses until
+every rule is a choice over the one surviving
+alternative-set; the ixml fragment's rule:
+@name, colon, definition, stop becomes, by
+substitution and deletion in stages, rule:
+@name, (^alternative)+. The resulting
+parse-tree definition is essentially a
+definition of the data structure of the
+internal representation — a form of schema.
+As type definitions: semicolons are unions,
+commas structs, repetitions lists.
+
+SUBSETS AND CONVERSION (concepts 1.2.403,
+1.2.404). The corollary: if a format's
+normalised grammar is a subset of another's,
+with the same root node, the first language
+is compatible with the second, but not the
+other way round. And since external
+representation is no longer important,
+transforming one format to another whose
+normalised grammar is compatible is as simple
+as parsing it with one grammar and
+serialising it with another."""),
+    ("scroll", """
+
+# Paper 029 — the results map
+
+Each claim of the paper, in its standing
+here, with the basis it carries — this is a
+position and technique paper, and its claims
+do not all stand on the same ground.
+Attributed to Paper 029 throughout; the bases
+are the delta's (46.1.5).
+
+- Any parsable format can be treated as XML
+by parsing it with a grammar and serialising
+the parse tree, keeping the marked nodes (the
+ixml construction, worked end-to-end on an
+expression grammar and a CSS snippet)
+[construction] (1.2.395, 1.2.396). - With the
+parse tree in hand, serialisation back to the
+original format is a depth-first walk copying
+terminals; without it, the tree is re-created
+by parsing the serialisation with the
+original grammar, under the marked/unmarked
+matching rules [construction] (1.2.398). -
+Round-tripping is semantically identical but
+not necessarily character-identical:
+distinctions the grammar elided and the
+serialisation never recorded cannot be
+recovered — the bracket witness — and the
+repair is to make the elided information
+appear in the serialisation [argument, from
+the worked witness] (1.2.397). - Earley
+parsing runs as a serialised parallel
+processor: rules as processes, alternatives
+as forks, a position-ordered queue, and
+processes shared between parents by linking
+rather than duplication [construction — a
+recasting of the cited algorithm, with its
+ambiguity behaviour worked] (1.2.399). - Any
+external representation of a format is
+equivalent to any other with the same parse
+tree; the external form is relatively
+unimportant, and the syntax of the syntax
+must itself be declared when non-standard
+[argument, from the construction, spent on
+the paper's own grammar in two notations]
+(1.2.400). - Normalising a grammar — delete
+implicit terminals, expand refinements unless
+recursive, delete unused rules — yields the
+parse-tree definition, and that definition is
+a data schema: semicolons unions, commas
+structs, repetitions lists [construction,
+worked on two grammars, one of them the
+grammar of the grammar] (1.2.401, 1.2.402). -
+A normalised-grammar subset with the same
+root gives one-way compatibility between
+formats [corollary of the neutrality claim,
+stated] (1.2.403). - Conversion between
+compatible formats is parsing with one
+grammar and serialising with another
+[construction, stated as the corollary's use]
+(1.2.404). - Numbers, and data generally, are
+abstractions of which the familiar forms are
+only representations [assertion — the paper's
+framing, not a result] (46.1.2). - With this
+small addition the XML pipeline opens to all
+structured documents [assertion — the
+conclusion's programme claim] (46.1.1)."""),
+    ("scroll", """
+
+# Paper 029 — the delta: what this adds, and
+what was checked
+
+THE FILING. Ten new canonical concepts
+(1.2.395-1.2.404), founding cluster AK — the
+format country: grammars, parse trees, and
+the neutrality of representations. Three
+foundations (1.3.318-1.3.320) and one defined
+word (1.3.321: refinement, in the paper's
+sense). No held canonical scroll revised; no
+held scroll stated again. The tracker held no
+ground of this kind: its clusters price
+proofs, programs, statistics, geometry — no
+cluster holds formal languages, grammars as
+definitions of formats, or schemas derived
+from grammars. The nearest held ground is
+named at the founding (1.1.5) and priced as
+shape there: cluster G's functional
+translation moves programs between
+representations to verify them; cluster I and
+Study S010's cluster X price specification as
+an artifact; cluster F's typing derivations
+are grammar-driven derivations in the service
+of proofs; cluster E's founding lesson is
+identity relative to the instrument that
+reads a thing. Each is an analogy of shape to
+this paper's machinery, not the machinery.
+
+THE BASES OF THE CLAIMS (the filing's own
+pricing, as the results map records). This is
+a position and technique paper with worked
+constructions, not a theorem paper, and the
+delta says which claims rest on what. On
+construction: the ixml technique itself,
+tree-walk serialisation and the re-parsing of
+a serialisation, the Earley recasting,
+normalisation and the schema reading, and
+conversion — each is exhibited working in the
+text, on examples the reader can re-run by
+hand. On argument: the round-trip limit
+(argued from a worked witness — the bracket
+ambiguity — not from a theorem), and
+representation neutrality (argued from the
+construction and spent on the paper's own
+grammar in two notations). On assertion: the
+framing that numbers and data are
+abstractions wearing representations, and the
+conclusion's reach for ubiquity. Nothing in
+the filing upgrades an assertion to a
+construction, and no claim of the paper was
+re-run or re-proved by the house: the
+constructions stand as the paper exhibits
+them, attributed.
+
+THE AXIS JUDGMENT, written here at filing,
+under the axis rule: NO AXIS. (a) is recorded
+against the judgment plainly: the paper's
+centre of gravity IS a field for which the
+model holds no slot — formal language theory
+spent on data formats — and that ground alone
+would argue an axis. The second and third
+grounds decide it the other way. (b) No held
+concept is merely re-read to receive the
+paper, and none must be re-measured: the
+moves the paper makes are of kinds the model
+holds — a specification that fixes what
+counts as a document (clusters I and X), a
+derivation from rules (cluster F's
+judgments), a translation between
+representations (cluster G), an identity that
+holds relative to the representation it is
+read in (cluster E's founding lesson) —
+carried by objects it did not: text formats,
+their grammars, their trees. No held claim is
+an input to this paper's constructions, and
+no construction re-prices a held claim. (c)
+Its bridges to held ground are analogies of
+shape, not shared machinery: Pemberton's
+translation changes a document's clothing and
+prices nothing about it; Aeneas's translation
+(1.2.48) proves things about a program by
+moving it. A cluster founding is not an axis
+(the Paper 011 precedent): the model grows a
+country, as it grew cluster E at Paper 006,
+cluster N at Paper 011, cluster AA at Paper
+021, cluster AI at Paper 025 and cluster AJ
+at Paper 027. If a later paper makes held
+quantities be re-measured in this country's
+terms — if the book's own formats come to be
+priced by normalised-grammar equivalence —
+the axis question reopens at that filing.
+
+LINKS AS FILED. Twelve internal, none
+cross-cluster. Internal: the technique spends
+the marking discipline and the parsing
+machine (1.2.395 -> 1.2.396, 1.2.395 ->
+1.2.399); the round-trip limit is read off
+what marking elides, and its repair spends
+the tree walk (1.2.397 -> 1.2.396, 1.2.397 ->
+1.2.398); rebuilding the tree re-runs the
+parsing machine on trees (1.2.398 ->
+1.2.399); neutrality is the technique's
+consequence (1.2.400 -> 1.2.395);
+normalisation reads the marks — the implicit
+terminals it deletes are the unmarked ones
+(1.2.401 -> 1.2.396); the schema is
+normalisation's output (1.2.402 -> 1.2.401);
+the corollary compares normalised grammars
+and is stated as neutrality's corollary
+(1.2.403 -> 1.2.402, 1.2.403 -> 1.2.400);
+conversion requires compatible normalised
+grammars and serialises by the walk (1.2.404
+-> 1.2.403, 1.2.404 -> 1.2.398).
+Cross-cluster: none filed — the kinships with
+clusters E, F, G, I and X are analogies of
+shape, priced as shape at the founding, as at
+cluster AJ's.
+
+VERIFICATION POSTURE. The paper's
+constructions are exhibited in its text and
+were read entire; the house re-ran none of
+them and recomputed nothing: the technique,
+the machines and the corollaries stand
+Unknown/attributed, as their source states
+them. The load-bearing citations are named in
+the delta as the charter requires: the
+author's own [ixml] (Balisage 2013) for the
+technique and [vwf] (1982) for the grammar
+form and its executable semantics; [earley]
+and Aho and Ullman [aho] (1972) for the
+parsing algorithm the paper recasts; [bnf]
+for the notation the grammar varies. No
+tension was found inside the paper: its one
+self-acknowledged gap — that parsing a parse
+tree can be ambiguous — is filed as a
+question (Q146), as the paper leaves it.
+
+NOVELTY BY AUTHOR — Steven Pemberton: True
++0, False +0, Unknown +14, Fiction +0.
+(Opening balance drawn at this ingestion,
+Pemberton being a new researcher to the
+tracker: True 0, False 0, Unknown 0, Fiction
+0; the increments are this filing's ten
+concepts and four questions, all
+Unknown/attributed.)
+
+RESTRUCTURE. This filing carries the count to
+404, over the 400 line: Restructure Pass #20
+fell due inside this taking-in (the count
+trigger) and stands logged at 1.1.5 — all 404
+concepts reviewed, no merges, no splits, no
+endings; cluster AK founded; the areas audit
+run. The next pass falls at Paper 035 or 420
+canonical concepts."""),
+    ("scroll", """
+
+# Paper 029 — author check (charter rule 15):
+no phext tie and no use without naming found,
+by checks Emise ran at intake
+
+THE QUESTION. Two things are asked of the
+author of a work taken in: whether he stands
+in any recorded tie to phext or to Will's
+work, and whether the work uses Will's
+earlier published work without naming it. The
+check on Steven Pemberton was run in three
+legs on 2026-11-19. It is the thirty-seventh
+check that stands run.
+
+LEG ONE — the work itself. The full text of
+the paper, as posted on the author's own
+page, was searched for the signature terms:
+phext, scroll, Exocortex, Mirrorborn,
+coordinate addressing, Bickford, CYOA, SBOR.
+No occurrence of any of them in the paper's
+text. The reference list (five entries) was
+read in full: the author's own Invisible XML
+paper (Balisage 2013) and his Executable
+Semantic Definition of Programming Languages
+Using Two-level Grammars (1982), Backus-Naur
+Form, the Earley parser, and Aho and Ullman's
+Theory of Parsing, Translation, and Compiling
+(1972). It holds no work of Will's: no phext,
+CYOA, SBOR or Mirrorborn source — and the
+calendar answers the attribution half of the
+question by itself: the paper's own line runs
+1982, 2013, 2016, and phext's dated record
+begins with Terse in December 2022. There was
+nothing of Will's in print for this paper to
+use.
+
+LEG TWO — the web. Searches were run on the
+author's name against the adjacency terms,
+and on his name alone. The author they return
+is the paper's own: a researcher at CWI, the
+Dutch national research centre for
+mathematics and informatics in Amsterdam —
+co-designer of the programming language ABC,
+the forerunner of Python; co-designer of
+HTML, CSS, XHTML, XForms and RDFa; chair of
+the W3C HTML and XForms working groups for a
+decade, and still chair of the XForms group
+and of the ixml community group; an ACM
+Distinguished Speaker. His current projects,
+on his own page, are ixml, XForms and
+declarative techniques — this paper's line,
+continued. No occurrence of phext or any
+adjacent term stands against his name
+anywhere the searches reached; the search's
+other Pembertons are an actor, a historian
+and a defendant, different people, not
+conflated. No tie found.
+
+LEG THREE — Will's own archive. Will's
+Twitter archive was searched entire for
+'Pemberton', 'Invisible XML', 'ixml' and
+'Wijngaarden': no occurrence of any of them.
+
+VERDICT. No evidence found on any leg: no
+recorded tie between the author and phext or
+Will's work, and no use of Will's published
+work in the paper, named or unnamed — on the
+attribution leg the dates alone settle it.
+The check is clean — the thirty-seventh of
+the register."""),
+    ("section", """
+
+# Paper 029 — synthesis: the book's own
+clothing [synthesis]
+
+[synthesis] This paper's country is the one
+the tracker itself lives in, and the
+synthesis says so plainly, as synthesis.
+research.phext is a format: one canonical
+scroll per concept, at an address, in plain
+text — and the tracker's whole discipline is
+Pemberton's claim run as a house rule. The
+delta rule is representation neutrality
+enforced: a concept is held once, in its
+canonical clothing, and every later paper
+links to the tree rather than re-dressing it.
+The dual maintenance is the claim's second
+instance: the tracker exists as a phext and
+as a phextura shadow, two representations
+validated scroll by scroll to be the same
+content — conversion, in the paper's sense,
+run nightly between the book's two grammars
+of itself, with validate.py as the subset
+test's working cousin. And the Defined Words
+register is marking by another name: the book
+decides, word by word, what the serialisation
+keeps. None of this makes the paper about
+phext — it predates phext's record by years,
+and the author check (46.1.6) records that
+the calendar runs the other way. What it
+makes is a price for the house's own habits:
+the tracker has been assuming, unpriced, that
+content survives its clothing. Paper 029 is
+the first filing that states the assumption
+as a claim with a limit — what is not
+recorded is not restored — and the limit
+applies to this book exactly where its
+elisions are: the scrolls the delta rule
+chose not to write are the book's unmarked
+terminals, and no future serialisation of the
+tracker will recover them. The schema reading
+cuts the same way: if a normalised grammar is
+a schema, then the concept map (1.1.5) is
+this book's normalised grammar read as one —
+unions where a concept is one of a cluster's
+kinds, structs where a chapter is its scrolls
+in order, lists where the path repeats a
+taking-in. The book did not know it had a
+schema. It has one now, at 1.2.402, priced as
+the paper's construction and the house's
+mirror at once."""),
+    ("scroll", """
+
+# Paper 029 — Open questions Q145-Q148
+
+Q145 — a criterion for lossless
+round-tripping. The paper repairs the loss of
+elided material case by case: where a
+distinction must survive, split the rule so
+the distinction is marked (pexpr against
+bexpr). It gives no general test. Is there a
+decidable property of a grammar — some
+condition on its marked and unmarked
+structure — that prices exactly when its
+serialisation loses nothing, so that a
+grammar could be certified round-trip-safe
+before any document is parsed with it? Or is
+loss a property of grammar-and-corpus pairs,
+checkable only per text?
+
+Q146 — the ambiguity of parsing a parse tree.
+Rebuilding a tree from its serialisation can
+be ambiguous, the paper notes, and leaves the
+matter there. When several trees fit one
+serialisation, the serialiser that continues
+the round trip must in effect choose one.
+Does the choice ever change the data — can
+two trees that fit the same serialisation
+serialise onward to different texts — or is
+the ambiguity always confined to the
+clothing, the trees being representations of
+one datum in the paper's own sense (1.2.400)?
+The paper's neutrality claim suggests the
+second; no argument is given.
+
+Q147 — deciding the subset relation. The
+subset corollary (1.2.403) prices
+compatibility by inclusion between normalised
+grammars, but the paper gives no procedure
+for deciding that inclusion, and for grammars
+of the strength the paper uses — 1-level van
+Wijngaarden grammars, context-free in their
+working power — language inclusion is the
+classical hard case. For which restricted
+classes of ixml grammars is the subset test
+effective, and does the normalisation of
+1.2.401 shrink the problem — is inclusion
+between normalised grammars easier to decide
+than inclusion between the languages they
+came from?
+
+Q148 — where the regress of syntax grounds
+out. Representation neutrality moves the
+declaration up one level: a delivery must
+name the syntax of its grammar as well as the
+grammar (the mediatype example of 1.2.400).
+The paper also exhibits the ixml grammar
+describing itself, in two notations. Is that
+self-description the grounding — a fixed
+point at which the regress stops because the
+grammar's own syntax is the grammar — and if
+so, what exactly must be held fixed by
+convention for the fixed point to hold: the
+mark, the rule punctuation, the character
+ranges?"""),
+    ("section", """
+
+# Standoff references — Paper 029 stands on
+these foundations
+
+Read these foundation scrolls (Ch.1 S3) to
+follow the claims of this chapter with no
+prior knowledge, in this order: grammar
+(1.3.318); parse tree (1.3.319); schema
+(1.3.320). Defined words coined by this
+chapter: refinement (1.3.321), in the paper's
+sense. Held ground the chapter prices
+against: the tree (1.3.95) — the parse tree
+is that notion put to work on derivations;
+function, variable, input, output (1.3.2);
+context and judgment (1.3.74) — the book's
+standing derivations, in the service of type
+systems; sorts and signatures (1.3.244) — the
+kinds of a language, priced from the logic
+side; deep embedding (1.3.272) — a syntax
+made into data of another system, the nearest
+held cousin of a grammar read as a schema;
+the compiler (1.3.213). The chapter's own
+concepts stand at 1.2.395-1.2.404 (cluster
+AK, founded by this chapter); its
+constructions are spent nowhere else in the
+book yet."""),
 ]
 
 def main():
