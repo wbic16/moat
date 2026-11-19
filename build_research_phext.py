@@ -4839,7 +4839,10 @@ the record; the machines area gains Paper 027's
 four machines; the reference area gains the
 chapter's four foundations and one defined word,
 and its standoff count is made fresh in this pass
-(43 companions). @@LEAN@@ Action taken: cluster AJ
+(43 companions). The registry as a whole stands re-proved in Lean at this
+taking-in (registry accurate; total, unique and
+receipt-backed; every registry-to-structure condition
+proved). Action taken: cluster AJ
 founded (addendum below); the pass is logged here.
 Next pass due at Paper 030 or 400 canonical
 concepts, or on overlap revealed by a delta.
