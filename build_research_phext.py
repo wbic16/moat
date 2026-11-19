@@ -6220,14 +6220,34 @@ grain, Index 0.0231; fourteen at the finer,
 0.0354), and the score is reported both ways.
 SCORE: computed by script in this same pass from
 the filed record, with the null predictors
-beside it, and entered in the quest log — the
-figures stand there, not on this list. The
+beside it (score_p028.py; the full record stands
+in the quest log). The Index miss: sealed
+0.0231, filed 0.0330, an absolute error of
+0.0099, and the sealed 80% Index interval
+[0.013, 0.035] covers the filed Index — the
+sample's second cover (tally: Index 2 of 6,
+counts 3 of 6; the count interval covers too,
+thirteen filed against the sealed five to
+fourteen). The rolling mean of the Index miss
+over the last ten scored papers moves from
+0.0135 to 0.0123. On this paper the skim's
+Index error stands below all three nulls (N1
+0.0170, N2 0.0113, N3 0.0241 — N3 at its
+global-mean fallback, no scored paper having
+yet been filed in this cluster); on counts the
+expanding-mean null stands ahead of the skim
+(N2 error 1.0 against the skim's 4), while the
+coarser sensitivity filing — nine concepts,
+Index 0.0231 — would have scored the Index and
+the count exactly, and the finer split
+(fourteen, Index 0.0354) misses the Index
+interval by four ten-thousandths. The axis
+Brier stands at 0.0025 on the sealed 0.05. The
 running tally of the sample, against the
 criteria fixed in advance: nine slots taken of
-twelve; six papers scored once this pass's
-script runs (020, 021, 023, 024, 026, 028; slots
-3, 6 and 8, Papers 022, 025 and 027, carry no
-seal and no score); the far stratum (three
+twelve; six papers scored (020, 021, 023, 024,
+026, 028; slots 3, 6 and 8, Papers 022, 025 and
+027, carry no seal and no score); the far stratum (three
 picks) still stands open, so no axis-positive
 paper has yet arrived in the sample and the axis
 part stands untested, as the protocol provides.
