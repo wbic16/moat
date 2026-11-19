@@ -6,22 +6,22 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 60005,
-  "title": "World-model narrative \u2014 v40 (after Paper 027, 2026-11-19)"
+  "chars": 61119,
+  "title": "World-model narrative \u2014 v41 (after Paper 028, 2026-11-19)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 34869,
+  "chars": 36199,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 49309,
+  "chars": 50838,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 94801,
+  "chars": 95926,
   "title": "Concept map and restructuring log"
  },
  {
@@ -1935,8 +1935,73 @@
   "title": "Concept: Theorem 1.2 \u2014 the space of low-entropy"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.382",
+  "chars": 1014,
+  "title": "Concept: quadratic convexity \u2014 the paper's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.383",
+  "chars": 1144,
+  "title": "Concept: Andrews-Baker quadratic pinching \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.384",
+  "chars": 1103,
+  "title": "Concept: admission beyond the critical ratio \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.385",
+  "chars": 952,
+  "title": "Concept: the sharpness products \u2014 convexity in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.386",
+  "chars": 1133,
+  "title": "Concept: preservation of quadratic convexity \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.387",
+  "chars": 1088,
+  "title": "Concept: closed-case convergence \u2014 quadratic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.388",
+  "chars": 1074,
+  "title": "Concept: the dimension split \u2014 where quadratic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.389",
+  "chars": 1008,
+  "title": "Concept: spherical free boundary mean curvature"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.390",
+  "chars": 1028,
+  "title": "Concept: the spherical conormal identities \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.391",
+  "chars": 1014,
+  "title": "Concept: preservation of quadratic pinching"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.392",
+  "chars": 1031,
+  "title": "Concept: the planarity estimate carried to the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.393",
+  "chars": 1029,
+  "title": "Concept: the derivative corrections \u2014 gradient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.394",
+  "chars": 1163,
+  "title": "Concept: free-boundary convergence \u2014 quadratic"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 5219,
+  "chars": 5445,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3500,6 +3565,26 @@
   "title": "Defined word: link"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.314",
+  "chars": 858,
+  "title": "Foundation: mean curvature flow A smooth one-"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.315",
+  "chars": 941,
+  "title": "Foundation: the principal normal and the split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.316",
+  "chars": 821,
+  "title": "Foundation: free boundary and the conormal A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.317",
+  "chars": 514,
+  "title": "Defined word: conormal The unit vector at a"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 37714,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
@@ -3536,27 +3621,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 82956,
+  "chars": 84974,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 20426,
+  "chars": 20758,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 11538,
+  "chars": 11771,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 32198,
+  "chars": 33508,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 36709,
+  "chars": 38395,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5173,5 +5258,50 @@
   "coordinate": "1.1.1/1.1.1/44.3.1",
   "chars": 1059,
   "title": "Standoff references \u2014 Paper 027 stands on these"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.1",
+  "chars": 2638,
+  "title": "Paper 028 \u2014 Quadratic Convexity for Closed and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.2",
+  "chars": 1396,
+  "title": "Paper 028 \u2014 the formal core: the condition and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.3",
+  "chars": 1918,
+  "title": "Paper 028 \u2014 the formal core: preservation and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.4",
+  "chars": 1972,
+  "title": "Paper 028 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.5",
+  "chars": 6405,
+  "title": "Paper 028 \u2014 the delta: what this adds, and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.1.6",
+  "chars": 2673,
+  "title": "Paper 028 \u2014 author check (charter rule 15): no"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.2.1",
+  "chars": 1603,
+  "title": "Paper 028 \u2014 synthesis: a condition the flow"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.2.2",
+  "chars": 2065,
+  "title": "Paper 028 \u2014 Open questions Q141-Q144"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/45.3.1",
+  "chars": 995,
+  "title": "Standoff references \u2014 Paper 028 stands on"
  }
 ]

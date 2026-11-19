@@ -6165,6 +6165,48 @@ slots 3, 6 and 8, Papers 022, 025 and 027, carry no
 seal and no score). Eight papers of twelve is a
 line, not a verdict; the criteria stand fixed in
 advance and are judged on the twelve.
+
+A PAPER OF THE TEST, SEALED AND FILED — Paper
+028, 'Quadratic Convexity for Closed and Free
+Boundary High Codimension Mean Curvature Flow'
+(Nguyen & Vogiatzi), taken in 2026-11-19
+(Chapter 45): the second paper of cluster AJ,
+taken in as a pick of the day's scan — the fifth
+of the five of that kind; the stratum of the
+scan's picks completes with it, and nine of the
+twelve stand taken in. The seal stands in the
+quest log, committed blind before any full-text
+access: nine new concepts foreseen (interval 5
+to 14), no revision, the axis at probability
+0.05, the Index at 0.0231 (interval 0.013 to
+0.035), twelve links within the cluster and two
+across, three questions. FILED ACTUALS, entered
+here at filing: thirteen new concepts
+(1.2.382-1.2.394), no revision, no axis (the
+judgment written at 45.1.5, on the three
+grounds), the Index 13/394 = 0.0330, seventeen
+links within the cluster and none across, four
+questions opened (Q141-Q144). The sensitivity
+alternative stands recorded in the delta as the
+protocol requires (nine concepts at the coarser
+grain, Index 0.0231; fourteen at the finer,
+0.0354), and the score is reported both ways.
+SCORE: computed by script in this same pass from
+the filed record, with the null predictors
+beside it, and entered in the quest log — the
+figures stand there, not on this list. The
+running tally of the sample, against the
+criteria fixed in advance: nine slots taken of
+twelve; six papers scored once this pass's
+script runs (020, 021, 023, 024, 026, 028; slots
+3, 6 and 8, Papers 022, 025 and 027, carry no
+seal and no score); the far stratum (three
+picks) still stands open, so no axis-positive
+paper has yet arrived in the sample and the axis
+part stands untested, as the protocol provides.
+Nine papers of twelve is a line, not a verdict;
+the criteria stand fixed in advance and are
+judged on the twelve.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -20777,6 +20819,38 @@ sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
 
+The counts at the drawing of Paper 028
+(2026-11-19): the phext stands at 1061
+scrolls and the living registry exact at
+1061 — True 453 (375 by
+definition, 78 by receipt), Unknown 601 (525 by
+the say-so of a source, 45 reasoned links, 29
+open questions, 2 weighed estimates),
+False 0, Fiction 7. The additions of the
+drawing: thirteen concepts, three foundations,
+one defined word, and the nine scrolls of a
+chapter — twenty-six first entries. No held
+scroll was carried in a new form, and no
+standing moved: the thirteen concepts stand
+Unknown by attribution, as their source states
+them — quadratic convexity, the Andrews-Baker
+pinching it extends, the admission beyond the
+critical ratio, the sharpness products, the
+preservation of the condition, the two
+convergences, the dimension split, the free
+boundary theatre, its conormal identities, its
+pinching range, the planarity estimate and the
+derivative corrections. The chapter's own
+scrolls stand as their kinds stand: the record,
+the two formal cores, the results map, the delta
+and the author check attributed — the paper read
+entire in HTML form, the checks as run; the
+house reading synthesis; the open questions
+open; the standoff references stipulation.
+Nothing the model carries has yet been found
+against, and it still holds no worked example of
+its own making.
+
 The counts at the drawing of Paper 027 (2026-11-19,
 Restructure Pass #19 run with the taking-in): the
 phext stands at 1035 scrolls and the living
@@ -20862,8 +20936,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-026, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 369 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH and AI, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-027, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 381 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI and AJ, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -21176,6 +21250,15 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.306 — Foundation: insertion rank [stipulation]
 - 1.1.1/1.1.1/1.3.307 — Foundation: supporting line of a convex curve [stipulation]
 - 1.1.1/1.1.1/1.3.308 — Foundation: stopping time [stipulation]
+- 1.1.1/1.1.1/1.3.309 — Foundation: mean curvature and the second [stipulation]
+- 1.1.1/1.1.1/1.3.310 — Foundation: smooth submanifold [stipulation]
+- 1.1.1/1.1.1/1.3.311 — Foundation: retraction and homotopy [stipulation]
+- 1.1.1/1.1.1/1.3.312 — Foundation: convex function [stipulation]
+- 1.1.1/1.1.1/1.3.313 — Defined word: link [stipulation]
+- 1.1.1/1.1.1/1.3.314 — Foundation: mean curvature flow A smooth one- [stipulation]
+- 1.1.1/1.1.1/1.3.315 — Foundation: the principal normal and the split [stipulation]
+- 1.1.1/1.1.1/1.3.316 — Foundation: free boundary and the conormal A [stipulation]
+- 1.1.1/1.1.1/1.3.317 — Defined word: conormal The unit vector at a [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 143 drawn out under rule 13 (121 stated, 22 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -21297,6 +21380,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/41.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/42.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/43.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/44.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/45.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -21309,7 +21394,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v41: Emise's one-story synthesis of Papers 001-028, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v40: Emise's one-story synthesis of Papers 001-027, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -21673,6 +21758,31 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.367 — Concept: The expected-prefix price [attributed]
 - 1.1.1/1.1.1/1.2.368 — Concept: The retrospective price Theta(sqrt T) [attributed]
 - 1.1.1/1.1.1/1.2.369 — Concept: The quota guard and guarded ACI — [attributed]
+- 1.1.1/1.1.1/1.2.370 — Concept: Colding-Minicozzi entropy — the Gaussian [attributed]
+- 1.1.1/1.1.1/1.2.371 — Concept: The regular hypercone and its link — the [attributed]
+- 1.1.1/1.1.1/1.2.372 — Concept: Self-expanders — the cone, resolved by its [attributed]
+- 1.1.1/1.1.1/1.2.373 — Concept: Ding's existence theorem — every regular [attributed]
+- 1.1.1/1.1.1/1.2.374 — Concept: Yao's uniqueness at small entropy — one [attributed]
+- 1.1.1/1.1.1/1.2.375 — Concept: White regularity with Guo's sharpening — [attributed]
+- 1.1.1/1.1.1/1.2.376 — Concept: Convexity of the squared distance — one [attributed]
+- 1.1.1/1.1.1/1.2.377 — Concept: Theorem 1.1 — a cone of entropy near 1 has [attributed]
+- 1.1.1/1.1.1/1.2.378 — Concept: Bernstein-Wang compactness and the entropy [attributed]
+- 1.1.1/1.1.1/1.2.379 — Concept: Asymptotic graphicality — the expander [attributed]
+- 1.1.1/1.1.1/1.2.380 — Concept: The trace at infinity and the expander [attributed]
+- 1.1.1/1.1.1/1.2.381 — Concept: Theorem 1.2 — the space of low-entropy [attributed]
+- 1.1.1/1.1.1/1.2.382 — Concept: quadratic convexity — the paper's [attributed]
+- 1.1.1/1.1.1/1.2.383 — Concept: Andrews-Baker quadratic pinching — the [attributed]
+- 1.1.1/1.1.1/1.2.384 — Concept: admission beyond the critical ratio — [attributed]
+- 1.1.1/1.1.1/1.2.385 — Concept: the sharpness products — convexity in [attributed]
+- 1.1.1/1.1.1/1.2.386 — Concept: preservation of quadratic convexity — [attributed]
+- 1.1.1/1.1.1/1.2.387 — Concept: closed-case convergence — quadratic [attributed]
+- 1.1.1/1.1.1/1.2.388 — Concept: the dimension split — where quadratic [attributed]
+- 1.1.1/1.1.1/1.2.389 — Concept: spherical free boundary mean curvature [attributed]
+- 1.1.1/1.1.1/1.2.390 — Concept: the spherical conormal identities — the [attributed]
+- 1.1.1/1.1.1/1.2.391 — Concept: preservation of quadratic pinching [attributed]
+- 1.1.1/1.1.1/1.2.392 — Concept: the planarity estimate carried to the [attributed]
+- 1.1.1/1.1.1/1.2.393 — Concept: the derivative corrections — gradient [attributed]
+- 1.1.1/1.1.1/1.2.394 — Concept: free-boundary convergence — quadratic [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -21869,6 +21979,22 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/43.1.6 — Paper 026 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
 - 1.1.1/1.1.1/43.2.1 — Paper 026 — synthesis: what sequential [synthesis]
 - 1.1.1/1.1.1/43.2.2 — Paper 026 — Open questions Q134-Q136 [open]
+- 1.1.1/1.1.1/44.1.1 — Paper 027 delta: Topological Properties of Cones with Small Entropy -- twelve concepts (1.2.370-1.2.381), no revision, cluster AJ founded, taken in as a paper posted by Will and counted in the test without a seal (sample 8 of 12) [attributed]
+- 1.1.1/1.1.1/44.1.2 — Paper 027 — the formal core: entropy, cones, and [attributed]
+- 1.1.1/1.1.1/44.1.3 — Paper 027 — the formal core: the two theorems and [attributed]
+- 1.1.1/1.1.1/44.1.4 — Paper 027 — the results map [attributed]
+- 1.1.1/1.1.1/44.1.5 — Paper 027 — the delta: what this adds, and what [attributed]
+- 1.1.1/1.1.1/44.1.6 — Paper 027 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/44.2.1 — Paper 027 — synthesis: the cone is known by its [synthesis]
+- 1.1.1/1.1.1/44.2.2 — Paper 027 — Open questions Q137-Q140 [open]
+- 1.1.1/1.1.1/45.1.1 — Paper 028 delta: Quadratic Convexity for Closed and Free Boundary High Codimension Mean Curvature Flow -- thirteen concepts (1.2.382-1.2.394), no revision, cluster AJ extended, taken in as a scored paper of the protocol fixed in advance (sample 9 of 12), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/45.1.2 — Paper 028 — the formal core: the condition and [attributed]
+- 1.1.1/1.1.1/45.1.3 — Paper 028 — the formal core: preservation and [attributed]
+- 1.1.1/1.1.1/45.1.4 — Paper 028 — the results map [attributed]
+- 1.1.1/1.1.1/45.1.5 — Paper 028 — the delta: what this adds, and [attributed]
+- 1.1.1/1.1.1/45.1.6 — Paper 028 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/45.2.1 — Paper 028 — synthesis: a condition the flow [synthesis]
+- 1.1.1/1.1.1/45.2.2 — Paper 028 — Open questions Q141-Q144 [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing

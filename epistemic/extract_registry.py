@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "53099d0f6a96e35427dd25348718f77709a440c0745c56b3f8078d3e72c9ef32"
+EXPECTED_SHA = "217b4c8321caafade75acac4a4fe1ac1f69393aae4361a65ce0b6315abd0034d"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -939,6 +939,7 @@ CHAPTER_SOURCE = {
     42: "arXiv:2611.18218",
     43: "arXiv:2611.22646",
     44: "arXiv:2611.24863",
+    45: "arXiv:2611.24246",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1029,6 +1030,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.22646"
     if scroll_no <= 381:
         return "arXiv:2611.24863"
+    if scroll_no <= 394:
+        return "arXiv:2611.24246"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1161,6 +1164,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/43.1.6": "Paper 026 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/44.1.1": "Paper 027 delta: Topological Properties of Cones with Small Entropy -- twelve concepts (1.2.370-1.2.381), no revision, cluster AJ founded, taken in as a paper posted by Will and counted in the test without a seal (sample 8 of 12)",
     "1.1.1/1.1.1/44.1.6": "Paper 027 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/45.1.1": "Paper 028 delta: Quadratic Convexity for Closed and Free Boundary High Codimension Mean Curvature Flow -- thirteen concepts (1.2.382-1.2.394), no revision, cluster AJ extended, taken in as a scored paper of the protocol fixed in advance (sample 9 of 12), picked by the quest from the listings of the day",
+    "1.1.1/1.1.1/45.1.6": "Paper 028 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
