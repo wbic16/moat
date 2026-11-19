@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v40 (after Paper 027, 2026-11-19)
+    ("scroll", """# World-model narrative — v41 (after Paper 028, 2026-11-19)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1492,6 +1492,32 @@ space. The taking-in is the eighth slot of the
 test's twelve and the last of the papers Will
 posts: no seal stands for it, and no score is
 entered.
+
+The next day the same country gets its dynamics.
+Nguyen and Vogiatzi price a sign the flow cannot
+spend: quadratic convexity, a pointwise
+condition on the curvature tensor that mixes
+convexity in the mean curvature's own direction
+with control of everything orthogonal to it,
+wider than the Andrews-Baker pinching it extends
+and sharp against the products that are convex
+in that direction yet collapse onto a circle.
+The flow keeps the sign — inside by a maximum
+principle, at the spherical boundary by a
+second, different instrument, the conormal
+identities — and what keeps the sign must end
+round: a point for closed submanifolds, a
+hemisphere in one determined plane for those
+meeting a sphere freely, the book's first
+boundary and its first theorem of that kind in
+arbitrary codimension. Thirteen concepts extend
+cluster AJ; the country Paper 027 founded as
+statics — what smallness forces — gains its
+dynamics: what preservation forces. The taking-
+in is the ninth slot of the test's twelve and
+the last of the scan's five picks: a seal stands
+for it, and its score is computed by script in
+the same pass.
 """),
     ("scroll", """# Source index
 
@@ -2225,6 +2251,36 @@ Paper 027 — "Topological Properties of Cones with
   coined (1.3.313: link), 0 canonical scrolls
   revised, 0 stated again.
   Chapter: 1.1.1/1.1.1/44.1.x (synthesis at 44.2.x)
+Paper 028 — "Quadratic Convexity for Closed and
+Free Boundary High Codimension Mean Curvature
+Flow" (Nguyen & Vogiatzi), arXiv:2611.24246
+[math.DG], submitted 18 November 2026. Huy The
+Nguyen, of the School of Mathematical Sciences,
+Queen Mary University of London, and Artemis A.
+Vogiatzi, of the Copenhagen Centre for Geometry
+and Topology, University of Copenhagen. The
+full text in its HTML form, read entire:
+quadratic convexity — quantitative convexity in
+the mean curvature direction with control of
+the full second fundamental form — is preserved
+by high codimension mean curvature flow, and
+forces convergence to a round point for closed
+submanifolds (n >= 5) and to a round hemisphere
+in a determined (n+1)-plane for spherical free
+boundary submanifolds (n >= 4); ordinary
+quadratic pinching is preserved at the free
+boundary on the range the boundary imposes.
+Taken in 2026-11-19 as Paper 028 of the Thirst
+(charter rule 17), a pick of the day's scan,
+and a paper of the test of the skim fixed in
+advance (sample slot 9 of 12; the scan's picks,
+5 of 5 — the stratum completes): 13 new
+canonical concepts (1.2.382-1.2.394, cluster AJ
+extended), 3 new foundations (1.3.314-1.3.316),
+1 defined word coined (1.3.317: conormal), 0
+canonical scrolls revised, 0 stated again.
+Chapter: 1.1.1/1.1.1/45.1.x (synthesis at
+45.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -3136,13 +3192,48 @@ its criteria stand fixed in advance over twelve
 papers, of which this is the eighth slot; five
 stand scored (020, 021, 023, 024, 026) and three
 carry no seal and no score (022, 025, 027).
+
+THE NEXT WEIGHING — Paper 028 (2026-11-19, a
+pick of the day's scan). LEDGER BOOKKEEPING
+ONLY, under the test fixed in advance: the
+ledger records the weighing, and the statement
+enters no score and no criterion of the test.
+The seal for this paper stands in the quest log,
+committed blind before any full-text access; its
+score is computed by script in the same pass and
+stands in the quest log, not here. The Index
+entered here is computed from the filed delta:
+13/394 = 0.0330, an extension of cluster AJ —
+the country's second paper, its first dynamics.
+The axis judgment stands written at filing in
+the chapter, on the three grounds of the axis
+rule: no axis — the centre of gravity is a field
+the model holds a slot for, nothing held is re-
+read or re-priced, and the bridges are shared
+machinery. On the revised measure of 2026-11-14
+no gate moves: TRUE unexercised — nothing of the
+paper was recomputed by the house, and every
+claim of the filing stands attributed — UNKNOWN
+exercised on held ground extended, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE,
+FOR THE LEDGER: the record stands at about 62%
+(range 55-70) after Paper 028, held. Prior
+(after Paper 027, ~62%, 55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜.
+Current (after Paper 028, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger bookkeeping, not
+calibration evidence. The test now running is
+the instrument that prices the skim, and its
+criteria stand fixed in advance over twelve
+papers, of which this is the ninth slot; the
+score for this paper follows by script in the
+same pass.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (381 canonical concepts after Paper 027)
+CLUSTERS (394 canonical concepts after Paper 028)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -5014,6 +5105,33 @@ line) and stands in the log above. The next pass
 falls at Paper 030 or 400 canonical concepts.
 Standoff map for cluster AJ (1.2.370-1.2.381):
 foundations 1.3.309-1.3.312; defined word 1.3.313.
+
+Extended at Paper 028 (1.2.382-1.2.394): the
+country gains its dynamics — quadratic
+convexity; Andrews-Baker quadratic pinching;
+admission beyond the critical ratio; the
+sharpness products; preservation of quadratic
+convexity; closed-case convergence to a round
+point; the dimension split; spherical free
+boundary mean curvature flow; the spherical
+conormal identities; preservation of quadratic
+pinching at the free boundary; the planarity
+estimate carried to the boundary; the derivative
+corrections; free-boundary convergence to a
+round hemisphere. The cluster's centre, widened:
+Paper 027 priced what smallness forces (a cone's
+topology, read off its resolution); Paper 028
+prices what preservation forces (a flow's
+ending, read off a sign it cannot spend). The
+bridges of the extension to held ground are
+shared machinery — the same flow, the same
+maximum principle family — not analogies of
+shape; the axis judgment stands at 45.1.5. No
+gate of the Oracle is exercised by the
+extension; the bar stands at about 62%. Standoff
+map for the extension (1.2.382- 1.2.394):
+foundations 1.3.314-1.3.316; defined word
+1.3.317.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -16035,6 +16153,339 @@ inside L(epsilon) — the paper raises and leaves
 open (Q138). Filed as the paper's claim, on an
 attributed basis.
 Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+
+Concept: quadratic convexity — the paper's
+curvature condition, priced by the quantity
+F_eps For kappa > 0 and eps >= 0, with nu =
+H/|H| the principal normal where |H| > 0, h =
+<A, nu> the second fundamental form in that
+direction, lambda_1 the smallest eigenvalue of
+h, and A^- the part of A orthogonal to nu: F_eps
+= |H| lambda_1 - (n-1)/2 (lambda_1^2 + |A^-|^2)
++ kappa [ (1/(n-1) - eps) |H|^2 - |A|^2 ].
+Quadratic convexity is F_eps > 0, read as
+positivity of |H|^2 F_eps, extended continuously
+by zero where H = 0. The condition combines
+quantitative convexity in the mean curvature
+direction (the lambda_1 terms) with control of
+the full second fundamental form (the pinching
+bracket). Both theorems of the paper run at
+kappa = 14/5, a value the preservation estimates
+force. The founding concept of this paper's
+filing: cluster AJ's held conditions price
+entropy, a global quantity; this one is
+pointwise and algebraic, a condition on the
+curvature tensor at a point. Source: Paper 028.
+NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: Andrews-Baker quadratic pinching — the
+predecessor condition, |A|^2 <= |H|^2/(n-1) The
+condition of Andrews and Baker [1]: for a
+compact connected submanifold without boundary,
+n >= 4, with mean curvature vector initially
+nowhere zero, |A|^2 <= (1/(n-1)) |H|^2 is
+preserved by mean curvature flow, the flow
+contracts to a point in finite time, and the
+rescaled immersions converge to a round sphere
+in an (n+1)-plane. The ratio 1/(n-1) is the
+critical quadratic ratio of this paper: strict
+Andrews-Baker pinching on a compact initial
+submanifold implies quadratic convexity F_eps >
+0 for sufficiently small eps > 0 (Lemma 2.1 of
+the paper), and the paper's separate free-
+boundary preservation result (1.2.391) is stated
+for this same family of inequalities, where the
+critical coefficient survives only in dimensions
+4 <= n <= 9. Filed apart from quadratic
+convexity (1.2.382): the paper spends the
+predecessor at three distinct points — the
+implication into F_eps, the late-time restart of
+the closed proof, and the free-boundary range —
+the instrument rule's test, met. Source: Paper
+028 (citing Andrews-Baker). NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: admission beyond the critical ratio —
+quadratic convexity reaches tensors pinching
+excludes, and prices convexity quantitatively
+The algebraic chain of the paper's Section 2:
+|A|^2 <= |H|^2/(n-1) implies F_0 >= 0, and F_0
+>= 0 implies h >= 0 — convexity in the mean
+curvature direction. The middle condition is
+strictly wider than the first: F_0 > 0 can hold
+for curvature tensors beyond the critical
+quadratic ratio, so the preservation theorem for
+F_eps enlarges the class the Andrews-Baker
+inequality permits while keeping quantitative
+convexity: for fixed eps > 0, F_eps >= 0 implies
+h >= [kappa eps / (1 + 2 kappa/(n-1))] |H| g
+wherever |H| > 0, a bound that excludes the
+round cylinder, whose lambda_1 is 0. The
+condition still imposes more than convexity:
+even at A^- = 0, positive definite tensors of
+trace one near diag(1, 0, ..., 0) have F_0 < 0
+for n >= 4. Filed apart from the condition
+itself (1.2.382) under the grain rule: the
+abstract states the admission apart, and the
+quantitative bound is a stated result the
+convergence proofs spend. Source: Paper 028. NEW
+in Paper 028."""),
+    ("scroll", """
+
+Concept: the sharpness products — convexity in
+the principal direction alone does not round off
+The family M_r = S^{n-1}(r) x S^1(1) in R^{n+2},
+n >= 4, 0 < r < 1. On M_r the form h is positive
+definite — the submanifold is strictly convex in
+its principal normal direction — yet its mean
+curvature flow collapses at the first singular
+time onto a circle of positive radius, not to a
+round point. The paper computes F_0 < 0 on M_r,
+with F_0/|H|^2 tending to 0 from below as r -> 0
+and |A|^2/|H|^2 tending to the critical ratio
+1/(n-1). Hence for every delta > 0 there are
+compact initial submanifolds with F_0 > -delta
+|H|^2 whose flows do not converge to round
+points: the sign condition F_eps > 0 is sharp
+for closed flows, against perturbations of
+exactly this shape. The paper asserts no
+optimality of kappa or of a fixed eps, and no
+sharpness for flows with spherical free boundary
+— the gap stands as Q143. Source: Paper 028. NEW
+in Paper 028."""),
+    ("scroll", """
+
+Concept: preservation of quadratic convexity —
+the invariant both convergence theorems spend
+Quadratic convexity, once held, is kept: if
+F_eps > 0 initially (kappa = 14/5, eps fixed and
+small) then F_eps > 0 at every later time, in
+the closed case and at the spherical free
+boundary alike. The proof is a first-zero
+argument in two theatres. In the interior
+(Section 3 of the paper), at a possible first
+zero of F_eps the reaction terms and the
+gradient terms are estimated separately, and
+with kappa = 14/5 their sum gives the
+differential inequality the tensor maximum
+principle spends. At the boundary (Section 7),
+the conormal derivative of an upper support for
+F_eps at a possible first boundary zero has the
+excluding sign, computed from the spherical
+conormal identities (1.2.390), so the first zero
+cannot sit on the boundary either. One
+preservation, two theatres: filed as one concept
+under the split rule, since the paper never
+spends the theatres apart — each convergence
+theorem consumes the whole invariant. The
+sensitivity alternative, filed split, stands in
+the delta (45.1.5). Source: Paper 028. NEW in
+Paper 028."""),
+    ("scroll", """
+
+Concept: closed-case convergence — quadratic
+convexity rounds a closed submanifold to a point
+Theorem 1.1 of the paper. Let the flow be the
+maximal smooth mean curvature flow of a compact
+connected manifold without boundary, n >= 5,
+codimension m >= 2 (the statement also covers m
+= 1). For n >= 8 assume F_eps > 0 initially; for
+5 <= n <= 7 assume in addition |A|^2 < c_n |H|^2
+with c_n = 3(n+1)/(2n(n+2)). Then F_eps > 0 is
+preserved (1.2.386), T is finite, the flow
+contracts to a point q, and (F -
+q)/sqrt(2n(T-t)) converges in C^infinity to a
+parametrisation of the unit round n-sphere in a
+fixed (n+1)-dimensional linear subspace. Proof
+shape: finite time from the |F|^2 identity;
+blowup at the running maximum of |H|; the
+ancient limit is convex in a fixed (n+1)-plane,
+strictly convex by the preserved bound, compact,
+hence a family of shrinking round spheres; at a
+late time the whole submanifold satisfies strict
+Andrews-Baker pinching (1.2.383) and that
+theorem finishes. Corollary: critical pinching
+evolves to a round point for n >= 4. Source:
+Paper 028. NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: the dimension split — where quadratic
+convexity supplies its own quadratic bound, and
+where one must be assumed beside it Both
+convergence theorems divide at n = 8. For n >=
+8, quadratic convexity with kappa = 14/5 itself
+gives |A|^2 < (4/3n) |H|^2 (Section 2 of the
+paper), the quadratic control the curvature
+estimates spend, and no second hypothesis is
+needed. Below the split the bound does not
+follow, and each theorem assumes its own: the
+closed theorem, for 5 <= n <= 7, assumes |A|^2 <
+c_n |H|^2 with c_n = 3(n+1)/(2n(n+2)); the free
+boundary theorem, for 4 <= n <= 7, assumes |A|^2
+< (4/3n) |H|^2. Below the theorems' floors the
+picture changes again: for 2 <= n <= 4 the
+additional pinching of the closed theorem
+coincides with strict Andrews-Baker pinching, so
+no new statement is made there. Filed as its own
+concept under the grain rule: the split is a
+load-bearing clause of both stated theorems, not
+a remark — each side of it carries a different
+hypothesis, and the low dimensions it leaves out
+stand as Q141. Source: Paper 028. NEW in Paper
+028."""),
+    ("scroll", """
+
+Concept: spherical free boundary mean curvature
+flow — the boundary theatre of cluster AJ A
+compact manifold with nonempty boundary flows by
+mean curvature inside the closed ball
+Bbar_R^{n+m}, its boundary constrained to the
+sphere S_R^{n+m-1} and meeting it orthogonally
+at every time. The orthogonal meeting is the
+free boundary condition: it kills the boundary
+term in the first variation of area, so the flow
+remains the gradient flow of area with the
+boundary riding on the fixed sphere. The outward
+unit conormal along the boundary is mu = F/R.
+Cluster AJ's held ground before this paper is
+boundaryless — cones, links and expanders in
+open space; this setting is the cluster's first
+boundary, and the paper's second theatre: its
+identities (1.2.390), its pinching range
+(1.2.391) and its convergence theorem (1.2.394)
+all live here, in arbitrary codimension (m >= 2
+in Theorem 1.3), where the codimension-one
+theory (Stahl, Buckland, Edelen) stood alone
+before. Source: Paper 028. NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: the spherical conormal identities — the
+boundary's curvature bookkeeping Lemma 4.1 of
+the paper. Along a spherical free boundary, in
+the boundary frame with e_n = mu: A_{a mu} = 0
+for a < n; R nabla_{e_a} mu = e_a; R
+nabla^perp_mu H = H; and the conormal
+derivatives of the second fundamental form are R
+(nabla_mu A)_{ab} = delta_{ab} A_{mu mu} -
+A_{ab} and R (nabla_mu A)_{mu mu} = 2H - n A_{mu
+mu}. These identities are the paper's boundary
+instrument: they are spent at three distinct
+points of the argument — the pinching
+calculation of Section 4 (the identity (4.3)
+behind 1.2.391), the planarity sign of Section 5
+(1.2.392), and the boundary exclusion of Section
+7 (the boundary leg of 1.2.386) — and so stand
+as a concept of their own under the instrument
+rule, not folded into any one of their products.
+Everything the sphere gives the proof is in
+these five lines: the boundary is not a wall the
+estimates stop at, but a source of exact
+identities the estimates consume. Source: Paper
+028. NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: preservation of quadratic pinching
+under spherical free boundary flow — and the
+range the boundary imposes Proposition 4.2 of
+the paper. For P = |A|^2 - c|H|^2 on a spherical
+free boundary flow, n >= 2: P <= 0 is preserved
+whenever 9/(8n) <= c <= 4/(3n), both endpoints
+included. The range is the boundary's doing: the
+conormal identities give (R/2) d_mu P = -P -
+n|A_{mu mu} - (3/2n)H|^2 + (9/(4n) - 2c)|H|^2 at
+the boundary, whose sign at P = 0 forces the
+lower endpoint, while the interior evolution
+forces the upper one. The critical Andrews-Baker
+coefficient 1/(n-1) lies inside the range
+exactly for 4 <= n <= 9; for n >= 10 it falls
+below the lower endpoint and this proof's sign
+fails there — whether preservation itself fails
+there stands as Q142. Under strict initial
+pinching the same machinery gives an additive
+gap (Lemma 4.3 of the paper), which keeps |H|
+bounded away from zero along the flow — the
+ground the derivative estimates (1.2.393) stand
+on. Source: Paper 028. NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: the planarity estimate carried to the
+boundary — the part of A orthogonal to H dies in
+blowups Planarity prices how far a high-
+codimension submanifold sits from lying in an
+(n+1)-plane: the quotient built from A^-, the
+part of the second fundamental form orthogonal
+to the mean curvature direction. In the interior
+the estimate is Naff's, spent by Lynch and
+Nguyen; Section 5 of the paper extends it to the
+spherical free boundary, by reading the sign of
+the planarity quotient's conormal derivative
+from the identities at 1.2.390. The product the
+proofs consume: in every curvature blowup the
+A^- component disappears, so blowup limits are
+hypersurface-like — convex bodies in an
+(n+1)-plane — in the boundary theatre as in the
+closed one. Spent at two distinct points: the
+ancient-limit classification behind the free
+boundary convergence (1.2.394), and, through the
+cited interior form, the closed blowup of
+1.2.387. An instrument under the rule, filed
+apart from both products. Source: Paper 028. NEW
+in Paper 028."""),
+    ("scroll", """
+
+Concept: the derivative corrections — gradient
+estimates for A up to the free boundary Section
+6 of the paper. The maximum principle does not
+bound nabla A or nabla^2 A at a free boundary
+directly; the paper builds corrections to the
+curvature derivatives — auxiliary quantities
+whose boundary behaviour the conormal identities
+(1.2.390) control — so that the corrected
+quantities satisfy maximum principle arguments
+up to the boundary. The products are estimates
+of the shape of Theorem 6.3: |nabla A|^2 <= C
+(|A|^2 + R^-2)^2 on the whole flow, with C
+depending on n, m, the initial submanifold and
+R, and its second derivative companion. These
+bounds are the ground on which smooth blowup
+limits up to the boundary exist at all (Section
+8, with the compactness of Appendix A): without
+them the free boundary convergence theorem
+(1.2.394) has no limits to classify. A
+construction spent at several points of one
+argument and consumed by the next — an
+instrument, filed as its own concept. Source:
+Paper 028. NEW in Paper 028."""),
+    ("scroll", """
+
+Concept: free-boundary convergence — quadratic
+convexity rounds a free boundary submanifold to
+a hemisphere in one determined plane Theorem 1.3
+of the paper. Let the flow be the maximal smooth
+spherical free boundary flow (1.2.389) of a
+compact connected manifold, n >= 4, m >= 2, with
+F_eps > 0 initially and, for 4 <= n <= 7, |A|^2
+< (4/3n)|H|^2 initially (the split at 1.2.388).
+Then F_eps > 0 is preserved (1.2.386), T is
+finite, the flow contracts to a point q on the
+supporting sphere, and (F - q)/sqrt(2n(T-t))
+converges in C^infinity up to the free boundary
+to the unit round hemisphere {x in V: |x| = 1,
+<x, q> <= 0} in a fixed (n+1)-dimensional linear
+subspace V containing q/R — one plane,
+determined by the flow, not by the blowup
+sequence: Section 8 classifies the ancient
+limits as shrinking round hemispheres (Lynch-
+Nguyen rigidity, by reflection) and the
+quantitative planarity estimate (1.2.392)
+controls the plane's drift near extinction. The
+authors state it as the first such convergence
+theorem for spherical free boundary flow in
+arbitrary codimension; the one-dimensional
+analogue is their own [20]. Source: Paper 028.
+NEW in Paper 028."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -16138,6 +16589,12 @@ Added with Paper 027 (2026-11-19): foundations
 fundamental form; smooth submanifold; retraction
 and homotopy; convex function — and the defined
 word 1.3.313: link.
+Added with Paper 028 (2026-11-19): foundations
+1.3.314-1.3.316 — mean curvature flow; the
+principal normal and the split of the second
+fundamental form; free boundary and the
+conormal — and the defined word 1.3.317:
+conormal.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -19825,6 +20282,85 @@ tracker holds no other sense yet. The word is
 entered in the register because the tracker's texts
 use it as an ordinary word from this paper on.
 Source: Paper 027."""),
+    ("scroll", """
+
+Foundation: mean curvature flow A smooth one-
+parameter family of immersions F(., t): M^n ->
+R^{n+m} moving by its mean curvature vector: d_t
+F = Delta_{g(t)} F = H, where g(t) is the
+induced metric and H the trace of the second
+fundamental form. It is the gradient flow of the
+area functional: along a closed flow, d/dt Area
+= - integral |H|^2, so area is spent at the rate
+the curvature prescribes. The flow exists
+smoothly on a maximal interval [0, T); the
+questions the tracker prices are what curvature
+information survives the flow, and what shape
+stands at T. Special trajectories: hypersurfaces
+standing still (H = 0, the minimal ones), and
+the self-similar ones — shrinkers, expanders
+(1.2.372) — that solve the flow by scaling.
+Builds on: mean curvature and the second
+fundamental form (1.3.309); smooth submanifold
+(1.3.310). Source: Paper 028."""),
+    ("scroll", """
+
+Foundation: the principal normal and the split
+of the second fundamental form In codimension
+above one the second fundamental form A takes
+values in the normal bundle, and no single
+normal direction is given. Where the mean
+curvature vector does not vanish, it chooses
+one: the principal normal nu = H/|H|. Writing h
+= <A, nu>, a symmetric bilinear form on the
+tangent space — the second fundamental form read
+in the mean curvature direction, with
+eigenvalues the principal curvatures in that
+direction, the smallest of them lambda_1 — the
+form splits as A = h nu + A^-, where A^- is the
+part of A orthogonal to nu, pricing everything
+the mean curvature direction does not see.
+lambda_1 >= 0 is convexity in the mean curvature
+direction. Where H = 0 the split is not defined,
+and quantities built from it are read by
+continuous extension. Builds on: mean curvature
+and the second fundamental form (1.3.309);
+eigenvalue. Source: Paper 028."""),
+    ("scroll", """
+
+Foundation: free boundary and the conormal A
+submanifold with boundary has a free boundary on
+a supporting hypersurface when its boundary lies
+on the support and meets it orthogonally at
+every point: the boundary is free to slide along
+the support, and the orthogonal meeting is the
+condition that keeps a variational flow a
+gradient flow (no boundary term in the first
+variation). Along the boundary, the conormal mu
+is the unit vector tangent to the submanifold
+and normal to its boundary — the direction in
+which boundary derivatives are taken. For a
+spherical support of radius R centred at the
+origin, mu = F/R along the boundary, and the
+geometry of the sphere enters the flow's
+bookkeeping through exact identities in mu
+(1.2.390). Builds on: smooth submanifold
+(1.3.310); the sphere (1.3.4). Source: Paper
+028."""),
+    ("scroll", """
+
+Defined word: conormal The unit vector at a
+boundary point of a submanifold that lies in the
+submanifold's tangent space and points outward,
+normal to the boundary inside that tangent
+space. Derivatives along it are the boundary's
+normal derivatives; at a spherical free boundary
+it is mu = F/R (1.3.316). Coined here as a
+defined word of the book: the word is the
+literature's, the register entry is the
+tracker's, fixing which vector the boundary
+arguments of Paper 028 differentiate along.
+Source: Paper 028."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -21029,7 +21565,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v40: Emise's one-story synthesis of Papers 001-027, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v41: Emise's one-story synthesis of Papers 001-028, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -23996,6 +24532,55 @@ entropy to be exactly 1. Rest state: the hyperplane
 condition, so the loop's only exit is the bound it
 proves: ||A|| < kappa. Home: 44.1.3. [inferred]
 
+
+CHAPTER 45 (Paper 028 — a sign the flow keeps;
+three stated in the paper, one inferred) M1 —
+the first-zero preservation machine. States: the
+values of F_eps along a mean curvature flow,
+interior points first. Moves: suppose a first
+zero arrives; at it, the reaction terms and the
+gradient terms of the evolution are estimated
+apart, and at kappa = 14/5 their sum has the
+sign the tensor maximum principle forbids at a
+first zero — so no first zero arrives, and the
+state F_eps > 0 is invariant. Rest states: none
+reached in finite time; the machine's output is
+the invariance itself. Home: 45.1.3. [stated]
+
+M2 — the boundary exclusion machine. States: an
+upper support for F_eps at a boundary point of a
+spherical free boundary flow. Moves: compute the
+support's conormal derivative from the spherical
+conormal identities; the sign excludes a first
+zero on the boundary, so the preservation
+machine's state survives contact with the wall.
+Fixed data: the sphere's radius and the identity
+mu = F/R. Home: 45.1.3. [stated]
+
+M3 — the rescaling-to-ancient-limit machine.
+States: a flow near its finite extinction time,
+rescaled at the running maximum of |H|. Moves:
+rescale, take smooth limits (up to the boundary
+in the free theatre), classify the ancient limit
+— shrinking round spheres closed, shrinking
+round hemispheres at the boundary — then return:
+global convergence, a late-time restart under
+critical pinching, and the planarity control
+that makes the limiting plane one plane. Rest
+states: the round point and the round
+hemisphere. Home: 45.1.3. [stated]
+
+M4 — the corrected-derivative machine. States:
+the curvature derivatives nabla A and nabla^2 A
+along a free boundary flow. Moves: correct each
+derivative by an auxiliary quantity whose
+boundary behaviour the conormal identities
+control, until the corrected quantity satisfies
+a maximum principle up to the boundary; read the
+bound back off the correction. Rest state: the
+estimates themselves, consumed by the blowup
+machine. Home: 45.1.3. [inferred]
+
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
 one prompt held fixed, stories written, features drawn
@@ -24441,6 +25026,15 @@ squared-distance level-set machine (44.1.3), the
 retraction homotopy Psi (44.1.3), and the
 compactness-contradiction loop of Step 1 (44.1.3),
 inferred.
+
+After Paper 028: 151 state machines are held
+(127 stated, 24 inferred). The filing adds four,
+three stated in the paper and one inferred: the
+first-zero preservation machine (45.1.3), the
+boundary exclusion machine (45.1.3), the
+rescaling-to-ancient-limit machine (45.1.3), and
+the corrected-derivative machine (45.1.3),
+inferred.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -24652,6 +25246,13 @@ and the second fundamental form (1.3.309), the
 smooth submanifold (1.3.310), retraction and
 homotopy (1.3.311), and the convex function
 (1.3.312).
+
+Paper 028 coined one: the word conormal
+(1.3.317). Its foundations are three: mean
+curvature flow (1.3.314), the principal normal
+and the split of the second fundamental form
+(1.3.315), and free boundary and the conormal
+(1.3.316).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -24672,7 +25273,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 44.3.1 — 43 of them). The raw
+3.3.1, and so on to 45.3.1 — 44 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -25365,9 +25966,38 @@ Index stands at 0.0315 and the Oracle held, about
 the test, on the grounds at 1.1.4. Its author check
 stands at 44.1.6. Restructure Pass #19 ran inside
 this taking-in on the count trigger (381 over the
-380 line). NEXT: the next restructuring pass falls
-due at Paper 030 or 400 canonical concepts;
-questions stand open at Q140.
+380 line). PAPER 028 — Quadratic Convexity for Closed and
+Free Boundary High Codimension Mean Curvature
+Flow (Nguyen & Vogiatzi), Chapter 45. Cluster AJ
+extended — the country's dynamics: quadratic
+convexity; Andrews-Baker quadratic pinching;
+admission beyond the critical ratio; the
+sharpness products; preservation of quadratic
+convexity; closed-case convergence; the
+dimension split; spherical free boundary flow;
+the spherical conormal identities; preservation
+of quadratic pinching at the free boundary;
+planarity carried to the boundary; the
+derivative corrections; free-boundary
+convergence. Three foundations laid down: mean
+curvature flow (1.3.314), the principal normal
+and the split (1.3.315), and free boundary and
+the conormal (1.3.316). One word coined:
+conormal (1.3.317). No revision. Questions
+Q141-Q144 opened. A paper of the Thirst (charter
+rule 17), a pick of the day's scan, and a paper
+of the test of the skim fixed in advance (sample
+slot 9 of 12; the scan's picks, 5 of 5): a seal
+stands for it in the quest log, and its score is
+computed by script in the same pass; the Novelty
+Index stands at 0.0330 and the Oracle held,
+about 62% to about 62%, entered in the ledger
+only, under the test, on the grounds at 1.1.4.
+Its author check stands at 45.1.6. No
+restructuring pass fell in this taking-in. NEXT:
+the next restructuring pass falls due at Paper
+030 or 400 canonical concepts; questions stand
+open at Q144.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -26146,8 +26776,47 @@ standing attributed (1.2.370-1.2.381) and the four
 questions the filing opens (Q137, Q138, Q139, Q140).
 (Paper 027.)
 
-THE COUNT: 132 named researchers and three companies — 106
-across the 27 papers and Fringe F001; 25 named for the studies
+PAPER 028 — Huy The Nguyen (Chapter 45), CHECKED
+2026-11-19 (record: 45.1.6). One of two authors,
+of the School of Mathematical Sciences, Queen
+Mary University of London — geometric analysis:
+here, quadratic convexity for high codimension
+mean curvature flow, closed and with spherical
+free boundary. No tie to phext or to Will found
+— the paper holds no phext term in its text or
+its references, the web holds no link of his
+name to phext or to Will, the archive holds no
+occurrence of his name, and no use of the work
+of Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-19; last updated
+2026-11-19): True 0, False 0, Unknown 17,
+Fiction 0. The opening balance was drawn first,
+at (0, 0, 0, 0): no work of his stood in the
+book before. The increments are this filing's
+own: Unknown +17 — the thirteen new concepts of
+the filing standing attributed (1.2.382-1.2.394)
+and the four questions the filing opens (Q141,
+Q142, Q143, Q144). (Paper 028.)
+
+PAPER 028 — Artemis A. Vogiatzi (Chapter 45),
+CHECKED 2026-11-19 (record: 45.1.6). One of two
+authors, of the Copenhagen Centre for Geometry
+and Topology, University of Copenhagen —
+geometric analysis: the same work. No tie to
+phext or to Will found, on the same checks.
+NOVELTY SCORE (first drawing 2026-11-19; last
+updated 2026-11-19): True 0, False 0, Unknown
+17, Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of hers stood in
+the book before. The increments are this
+filing's own, carried whole, as the rule stands:
+Unknown +17 — the thirteen new concepts of the
+filing standing attributed (1.2.382-1.2.394) and
+the four questions the filing opens (Q141, Q142,
+Q143, Q144). (Paper 028.)
+
+THE COUNT: 134 named researchers and three companies — 108
+across the 28 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -26163,9 +26832,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 35 checks stand run
+S002 and the long tail of Study S005. 36 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023, 024, 025, 026 and 027, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027 and 028, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -43412,6 +44081,542 @@ the hypersurface in the algebraic sense (1.3.237,
 The chapter's own concepts stand at 1.2.370-1.2.381
 (cluster AJ); its two theorems are spent nowhere
 else in the book yet."""),
+    ("chapter", """
+
+# Paper 028 — Quadratic Convexity for Closed and
+Free Boundary High Codimension Mean Curvature
+Flow (Nguyen & Vogiatzi)
+
+Source: arXiv:2611.24246v1 [math.DG], submitted
+18 November 2026; read in full (the HTML form)
+2026-11-19. Two authors: Huy The Nguyen, of the
+School of Mathematical Sciences, Queen Mary
+University of London (h.nguyen@qmul.ac.uk), and
+Artemis A. Vogiatzi, of the Copenhagen Centre
+for Geometry and Topology, University of
+Copenhagen (aav@math.ku.dk). Taken in as Paper
+028 of the Thirst (charter rule 17): a pick of
+the day's scan of the new mathematics listings,
+under the test of the skim fixed in advance
+(evaluation-preregistration.md, ratified
+2026-11-14): the ninth slot of the twelve, the
+fifth and last of the five picks of the scan,
+sealed blind before any full-text access (the
+seal stands in the quest log). The Novelty Index
+is computed from the filed delta and entered in
+the ledger, as every paper's is; the axis
+judgment stands written at filing in the chapter
+(45.1.5), on the three grounds of the protocol's
+axis rule. The paper carries an AI disclosure —
+LLMs used to assist with checking arguments and
+calculations, identifying literature and
+revising the exposition, the authors taking full
+responsibility for the content — recorded here
+neutrally, as the disclosures of Papers 025 and
+026 were.
+
+THE PAPER. One day after the book's first
+differential geometry arrived (Paper 027), its
+second paper lands in the same country and gives
+the flow there its first law. Quadratic
+convexity is a pointwise curvature condition for
+mean curvature flow in high codimension: a
+combination of quantitative convexity in the
+mean curvature direction with control of the
+full second fundamental form, priced by the
+quantity F_eps. It is strictly wider than the
+Andrews-Baker quadratic pinching it extends — it
+admits curvature tensors beyond the critical
+ratio — and it is preserved by the flow. For
+closed submanifolds of dimension n >= 5 the flow
+then contracts in finite time to a round point;
+for submanifolds of dimension n >= 4 with
+spherical free boundary it contracts to a round
+hemisphere in one uniquely determined
+(n+1)-plane — stated by the authors as the first
+such convergence theorem for spherical free
+boundary flow in arbitrary codimension. Ordinary
+quadratic pinching is also preserved at the free
+boundary, in a range the boundary itself
+imposes. The paper's references run to twenty-
+three entries, the mean curvature flow
+literature throughout, the authors' own earlier
+work among it. Nothing in the paper was
+recomputed by the house: the filing stands on an
+attributed basis throughout."""),
+    ("scroll", """
+
+# Paper 028 — the formal core: the condition and
+its algebra
+
+THE SETTING (foundations 1.3.309, 1.3.314,
+1.3.315; concept 1.2.389 for the boundary
+theatre). Immersions F: M^n -> R^{n+m} move by
+mean curvature flow, d_t F = Delta F = H, H the
+trace of the vector-valued second fundamental
+form A. Where |H| > 0 the principal normal nu =
+H/|H| splits A = h nu + A^-, h a symmetric form
+with smallest eigenvalue lambda_1.
+
+THE CONDITION (concept 1.2.382). For kappa > 0
+and eps >= 0, F_eps = |H| lambda_1 - (n-1)/2
+(lambda_1^2 + |A^-|^2) + kappa [ (1/(n-1) - eps)
+|H|^2 - |A|^2 ], and quadratic convexity is
+F_eps > 0, read through |H|^2 F_eps extended by
+zero where H vanishes. Both theorems run at
+kappa = 14/5.
+
+THE ALGEBRA (Section 2 of the paper; concepts
+1.2.383, 1.2.384, 1.2.385, 1.2.388). The chain:
+critical pinching implies F_0 >= 0 implies h >=
+0; strict pinching on a compact initial
+submanifold implies F_eps > 0 for small eps
+(Lemma 2.1); F_eps >= 0 prices h from below by
+[kappa eps / (1 + 2 kappa/(n-1))] |H|, excluding
+the round cylinder. For n >= 8 the condition
+itself yields |A|^2 < (4/3n) |H|^2 at kappa =
+14/5; below 8 each theorem assumes a quadratic
+bound beside it — the dimension split. The
+products S^{n-1}(r) x S^1(1), convex in the
+principal direction with F_0 < 0 approaching the
+critical ratio from the failing side, show the
+sign condition sharp for closed flows."""),
+    ("scroll", """
+
+# Paper 028 — the formal core: preservation and
+the two convergences
+
+PRESERVATION (concept 1.2.386; the boundary
+instrument at 1.2.390). At a first interior zero
+of F_eps, the reaction terms and gradient terms
+of its evolution are estimated apart (Sections
+3.3-3.4 of the paper); at kappa = 14/5 the sum
+is the differential inequality of Section 3.5,
+and the tensor maximum principle keeps F_eps
+positive inside. At the boundary, the conormal
+derivative of an upper support for F_eps at a
+possible first zero (Section 7, on the boundary
+derivative lemma) has the excluding sign: the
+first zero cannot sit on the boundary. The
+invariant is whole.
+
+THE BOUNDARY MACHINERY (concepts 1.2.391,
+1.2.392, 1.2.393). The conormal identities give
+preservation of ordinary pinching exactly on
+9/(8n) <= c <= 4/(3n), and an additive gap under
+strict pinching that keeps |H| away from zero.
+The planarity quotient's conormal derivative
+extends the planarity estimate to the boundary,
+so A^- dies in blowups. Corrections to nabla A
+and nabla^2 A make the maximum principle bound
+them up to the boundary (Theorem 6.3 and its
+companion), with the compactness and
+continuation of Appendix A behind them.
+
+THEOREM 1.1 (concept 1.2.387). Closed, n >= 5:
+preservation, finite extinction, rescaled
+convergence to the unit round sphere in a fixed
+(n+1)-plane — by blowup to a convex ancient
+limit in one plane, shrinking round spheres by
+Huisken-Sinestrari, and a late-time restart of
+Andrews-Baker once |A|^2/|H|^2 -> 1/n.
+
+THEOREM 1.3 (concept 1.2.394). Free boundary, n
+>= 4, m >= 2: preservation, finite extinction to
+a point of the sphere, rescaled convergence up
+to the boundary to the unit round hemisphere in
+one determined (n+1)-plane — the ancient limits
+classified as shrinking round hemispheres
+(Lynch-Nguyen rigidity, by reflection), the
+plane's drift controlled by quantitative
+planarity until the plane is the flow's own."""),
+    ("scroll", """
+
+# Paper 028 — the results map
+
+Each claim of the paper, in its standing here.
+Attributed to Paper 028 unless a check is named.
+No claim of this paper was recomputed or re-
+proved by the house; the filing stands
+attributed throughout (45.1.5).
+
+- Quadratic convexity is preserved by high
+  codimension mean curvature flow, closed and at
+  a spherical free boundary alike, at   kappa =
+  14/5 (Sections 3 and 7; 1.2.386). - A closed
+  quadratically convex submanifold,   n >= 5
+  (with the split's extra pinching for   5 <= n
+  <= 7), contracts in finite time to a   round
+  point (Theorem 1.1; 1.2.387). - A free
+  boundary quadratically convex   submanifold, n
+  >= 4, m >= 2 (extra pinching   for 4 <= n <=
+  7), contracts to a round   hemisphere in a
+  uniquely determined   (n+1)-plane — the first
+  such theorem in   arbitrary codimension, as
+  the authors state   it (Theorem 1.3; 1.2.394).
+  - Strict Andrews-Baker pinching implies
+  quadratic convexity, and quadratic convexity
+  admits tensors beyond the critical ratio with
+  a quantitative convexity bound (Lemma 2.1 and
+  Section 2; 1.2.383, 1.2.384). - The sign of
+  F_eps is sharp for closed flows:   the
+  products S^{n-1}(r) x S^1(1) are convex in
+  the principal direction, fail the sign, and do
+  not round off (Section 1; 1.2.385). - Ordinary
+  quadratic pinching is preserved   under
+  spherical free boundary flow exactly on   the
+  filed range 9/(8n) <= c <= 4/(3n),   endpoints
+  included (Proposition 4.2; 1.2.391). - For n
+  >= 8 quadratic convexity supplies the
+  quadratic bound (4/3n) itself; below, the
+  bounds are hypotheses (Section 2; 1.2.388). -
+  The conormal identities, the planarity
+  extension and the corrected derivative
+  estimates hold as stated (Lemma 4.1, Sections
+  5-6; 1.2.390, 1.2.392, 1.2.393). - Nothing is
+  claimed for closed n < 5 or free   boundary n
+  < 4 under quadratic convexity   alone (Q141),
+  and sharpness is claimed for   closed flows
+  only (Q142, Q143)."""),
+    ("scroll", """
+
+# Paper 028 — the delta: what this adds, and
+what was checked
+
+THE FILING. Thirteen new canonical concepts
+(1.2.382-1.2.394), extending cluster AJ — the
+flow of Paper 027's country gains its dynamics:
+a preserved curvature condition, its two
+convergence theorems, its boundary theatre and
+the machinery the boundary consumes. Three
+foundations (1.3.314-1.3.316) and one defined
+word (1.3.317: conormal). No held canonical
+scroll revised; no held scroll stated again. The
+seal's two watch items were checked and stand
+unrevised: foundation 1.3.309 prices the same
+quantities in codimension one, and this paper's
+vector-valued forms stand beside it in the new
+foundation 1.3.315 — a use and an extension by a
+new scroll, not a change of the held scroll's
+words or standing; and 1.2.376's convexity
+prices position on an expander, where quadratic
+convexity prices curvature — the two convexities
+stand apart, as the seal foresaw.
+
+THE AXIS JUDGMENT, written here at filing, under
+the axis rule of the protocol: NO AXIS. (a) The
+paper's centre of gravity is mean curvature flow
+— a field for which the model holds a slot:
+cluster AJ was founded at Paper 027 on this
+machinery, and a preserved curvature condition
+is a quantity of AJ's held kind. The ground
+fails. (b) No held concept is merely re-read to
+receive the paper: the new concepts are built
+from held kinds — the flow (1.3.314, on
+1.3.309's quantities), the second fundamental
+form split by its own mean direction, convexity,
+convergence to a round shape — and no held claim
+is re-priced: the entropy country of Paper 027
+is untouched by a paper that never mentions
+entropy. (c) Its bridges to held ground are
+shared machinery, not analogies of shape: the
+same flow, the same maximum principle family,
+the same round-shape endings as Paper 027's
+country already holds. A second paper in a one-
+day-old cluster is an extension, not an axis —
+the Paper 026 precedent on cluster O. The sealed
+probability was 0.05; the judgment is entered
+before any score is computed, as the protocol
+requires.
+
+THE FILING RULES AT WORK (the protocol's section
+3). Instrument rule: the conormal identities
+(1.2.390), the planarity estimate (1.2.392) and
+the derivative corrections (1.2.393) each stand
+as concepts — each is spent at two or more
+distinct points of the argument (the identities
+in Sections 4, 5 and 7; planarity in both
+theatres' blowups; the corrections in Section
+8's limits and Appendix A's continuation). Split
+rule: preservation (1.2.386) stands as one
+concept though it is proved in two theatres,
+because the paper never spends the theatres
+apart — each theorem consumes the whole
+invariant; the sharpness products (1.2.385)
+stand apart from the admission (1.2.384) because
+the paper spends them apart: one is spent in the
+algebra of Section 2, the other in the sharpness
+argument of Section 1, against a different
+conclusion. Grain rule: concepts at the grain of
+the paper's stated results — the condition, the
+two theorems, the pinching range, the split, the
+three instruments — nothing at section grain.
+Revision rule: no held scroll revised, as above.
+Axis rule: judged above, in writing, before any
+score.
+
+THE SENSITIVITY ALTERNATIVE (recorded as the
+protocol requires, where the rules left a
+choice). The filing above counts thirteen. A
+coarser grain the rules also permit — folding
+the three instruments (1.2.390, 1.2.392,
+1.2.393) into the theorems that consume them,
+and the sharpness products (1.2.385) into the
+admission (1.2.384) — files nine new concepts,
+the seal's own nine shapes, at a Novelty Index
+of 9/390 = 0.0231. A finer split the rules also
+permit — preservation filed per theatre
+(interior and boundary apart) — files fourteen
+at 14/395 = 0.0354. The headline filing is the
+thirteen, and the score is to be reported both
+ways, headline first.
+
+LINKS AS FILED. Seventeen internal, none cross-
+cluster. Internal: pinching implies the
+condition (1.2.383 -> 1.2.382); the admission
+reads the condition and the pinching (1.2.384 ->
+1.2.382, 1.2.384 -> 1.2.383); the products test
+the admission and the condition (1.2.385 ->
+1.2.384, 1.2.385 -> 1.2.382); preservation keeps
+the condition and spends the boundary identities
+(1.2.386 -> 1.2.382, 1.2.386 -> 1.2.390); each
+convergence consumes preservation and the split
+(1.2.387 -> 1.2.386, 1.2.387 -> 1.2.388, 1.2.394
+-> 1.2.386, 1.2.394 -> 1.2.388); the identities
+belong to the boundary theatre (1.2.390 ->
+1.2.389); the pinching range spends the
+identities and is read against the critical
+coefficient (1.2.391 -> 1.2.390, 1.2.391 ->
+1.2.383); planarity and the corrections are
+consumed by the free boundary convergence
+(1.2.392 -> 1.2.394, 1.2.393 -> 1.2.394); the
+closed proof spends planarity through its cited
+interior form (1.2.387 -> 1.2.392). Cross-
+cluster: none filed — the round endings' kinship
+with cluster N's attractors and cluster E's
+canonical forms is analogy of shape, priced as
+shape at Paper 027's founding and not counted
+here, as there.
+
+VERIFICATION POSTURE. The paper carries no
+computation the house could repeat, and the
+house recomputed nothing: its theorems, its
+cited pillars and its instruments stand
+Unknown/attributed, as their source states them.
+The load-bearing citations are named in the
+delta as the charter requires: Andrews and Baker
+[1] for the pinching and the reaction estimate;
+Huisken [11] and Huisken-Sinestrari [12];
+Hamilton [9] for compactness; Lynch [14], Lynch
+and Nguyen [15, 16] and Naff [19] for planarity
+and the ancient limits; the authors' own [20]
+for the one-dimensional analogue; Solonnikov
+[21] behind Appendix A.
+
+NOVELTY BY AUTHOR — Huy The Nguyen: True +0,
+False +0, Unknown +17, Fiction +0. (Opening
+balance drawn at this ingestion, Nguyen being a
+new researcher to the tracker: True 0, False 0,
+Unknown 0, Fiction 0; the increments are this
+filing's thirteen concepts and four questions,
+all Unknown/attributed.) NOVELTY BY AUTHOR —
+Artemis A. Vogiatzi: True +0, False +0, Unknown
++17, Fiction +0. (Opening balance drawn at this
+ingestion, Vogiatzi being a new researcher to
+the tracker: True 0, False 0, Unknown 0, Fiction
+0; the increments are the same filing's, carried
+whole by each author, as the rule stands.)
+
+RESTRUCTURE. This filing carries the count to
+394: no trigger falls — the next pass stands due
+at Paper 030 or 400 canonical concepts, and
+neither is reached. No pass runs in this taking-
+in."""),
+    ("scroll", """
+
+# Paper 028 — author check (charter rule 15): no
+phext tie and no use without naming found, by
+checks Emise ran at intake
+
+THE QUESTION. Two things are asked of the
+authors of a work taken in: whether they stand
+in any recorded tie to phext or to Will's work,
+and whether the work uses Will's earlier
+published work without naming it. The check on
+Huy The Nguyen and Artemis A. Vogiatzi was run
+in three legs on 2026-11-19. It is the thirty-
+sixth check that stands run.
+
+LEG ONE — the work itself. The full text of
+arXiv:2611.24246 was searched for the signature
+terms: phext, scroll, Exocortex, Mirrorborn,
+coordinate addressing, Bickford, CYOA, SBOR. No
+occurrence of any of them in the paper's text.
+The reference list (twenty-three entries) was
+read in full: it is the mean curvature flow
+literature throughout — Andrews and Baker,
+Huisken, Hamilton, Stahl, Buckland, Edelen,
+Lynch, Naff, Chow, and the authors' own earlier
+papers, three of Nguyen's with Lynch and the
+pair's joint curve shortening paper [20] — and
+holds no work of Will's: no phext, CYOA, SBOR or
+Mirrorborn source.
+
+LEG TWO — the web. Searches were run on each
+author's name against the adjacency terms. The
+authors they return are the paper's own: Nguyen,
+a Reader in Mathematics at Queen Mary University
+of London (PhD, Australian National University,
+2008; Max Planck, Warwick and Queensland before
+Queen Mary in 2017), whose record is geometric
+flows — Ricci flow and mean curvature flow, the
+high codimension theory with Lynch among it; and
+Vogiatzi, a postdoc at the Copenhagen Centre for
+Geometry and Topology, mentored by Niels Martin
+Moeller, who took her PhD at Queen Mary under
+Nguyen's supervision, her record the same field
+— high codimension flow and its singularity
+models, two of her papers with Nguyen. The
+doctoral line between the two authors is the
+paper's own: supervisor and student, now at
+separate institutions. No occurrence of phext or
+any adjacent term stands against either name
+anywhere the searches reached; the search's
+other Artemis is a different person (an Artemios
+Vogiatzi of Patras, information systems) and was
+not conflated. No tie found.
+
+LEG THREE — Will's own archive. Will's Twitter
+archive was searched entire for 'Vogiatzi', 'Huy
+The Nguyen' and both mailboxes: no occurrence of
+any of them. The string 'Artemis' occurs in the
+archive only inside the handle of an unrelated
+account (ArtemisConsort), which is not the
+author.
+
+VERDICT. No evidence found on any leg: no
+recorded tie between either author and phext or
+Will's work, and no use of Will's published work
+in the paper, named or unnamed. The check is
+clean — the thirty-sixth of the register."""),
+    ("section", """
+
+# Paper 028 — synthesis: a condition the flow
+cannot spend [synthesis]
+
+[synthesis] Paper 027 priced what a cone of
+small entropy must look like; this paper prices
+what a flowing submanifold must keep. The shape
+is the same shape the book keeps meeting under
+rule 13: find a quantity the dynamics cannot
+cross, and the ending is read off the quantity.
+Entropy was such a quantity for the cone —
+monotone, spent downward, its floor forcing
+topology. Quadratic convexity is one of a
+different kind: not a number the flow spends but
+a sign the flow keeps, a cone in curvature space
+the trajectory cannot leave, whose geometry at
+the end is a round point or a hemisphere. The
+book has this shape at three scales now — a
+monotone number, a preserved sign, and, at the
+tracker's own scale, the Oracle's bins, which
+are also a kept partition rather than a spent
+budget. What the synthesis adds is the boundary
+lesson, which is new here: at a boundary,
+preservation is two theorems, not one — the
+interior inequality and the conormal sign are
+different mathematics, and a condition that
+survives inside can still die at the wall, as
+ordinary pinching nearly does: its critical
+coefficient survives the boundary only in
+dimensions 4 to 9. The wall is not an edge case
+of the interior argument; it is a second
+instrument, with its own identities, and the
+paper's real construction is that the two
+instruments agree on F_eps. Cluster AJ is two
+papers old and already has the shape of a
+country: a statics (Paper 027: what smallness
+forces) and a dynamics (Paper 028: what
+preservation forces), sharing one flow."""),
+    ("scroll", """
+
+# Paper 028 — Open questions Q141-Q144
+
+Q141 — the low dimensions under quadratic
+convexity alone. The closed theorem starts at n
+= 5 and the free boundary theorem at n = 4; for
+2 <= n <= 4 the closed theorem's extra pinching
+is the strict Andrews-Baker condition itself, so
+nothing new is said there, and no free boundary
+statement is made below n = 4. Does quadratic
+convexity alone still round off in the low
+dimensions — closed n = 2, 3, 4 and free
+boundary n = 2, 3 — or does a product-like
+obstruction of the sharpness family's shape
+stand there first?
+
+Q142 — the critical coefficient at the free
+boundary in high dimensions. Preservation of P
+<= 0 is proved for 9/(8n) <= c <= 4/(3n); the
+Andrews-Baker coefficient 1/(n-1) falls below
+the range for n >= 10, where the boundary
+identity (4.3) no longer gives the sign at P =
+0. Is that a failure of the proof or of
+preservation: does a spherical free boundary
+flow in dimension n >= 10 with |A|^2 <=
+|H|^2/(n-1) initially somewhere break the
+pinching, or does a different argument keep it?
+
+Q143 — sharpness at the free boundary. The sign
+condition's sharpness is established for closed
+flows, by the product family of 1.2.385, and the
+paper asserts no sharpness for flows with
+spherical free boundary. Is the sign sharp there
+too — is there a free boundary family, convex in
+the principal direction, failing the sign by
+less than any delta, whose flow does not
+converge to a hemisphere — and are the pinching
+range's endpoints 9/(8n) and 4/(3n) themselves
+sharp, or artefacts of the two signs that
+produced them?
+
+Q144 — necessity, and the price of the
+constants. Quadratic convexity is sufficient for
+the round endings it forces. Is some weakening
+of it necessary — must a high codimension flow
+that rounds off to a point or a hemisphere from
+an open set of initial data satisfy a condition
+of F_eps's shape — and can the proof's constants
+be made effective: an explicit eps in terms of
+the initial data, or a reason the chosen kappa =
+14/5 is the value the estimates need rather than
+one they tolerate?"""),
+    ("section", """
+
+# Standoff references — Paper 028 stands on
+these foundations
+
+Read these foundation scrolls (Ch.1 S3) to
+follow the claims of this chapter with no prior
+knowledge, in this order: mean curvature and the
+second fundamental form (1.3.309); mean
+curvature flow (1.3.314); the principal normal
+and the split of the second fundamental form
+(1.3.315); free boundary and the conormal
+(1.3.316). Defined words coined by this chapter:
+conormal (1.3.317). Held ground the chapter
+prices against: the smooth submanifold
+(1.3.310); the convex function (1.3.312) — a
+different convexity, priced apart at the
+extension (45.1.5); the sphere and its
+dimensions (1.3.4, 1.3.9, 1.3.10); compactness
+and sequential compactness (1.3.186); the
+variational ground — a functional and its
+critical points (1.3.97, 1.3.119, 1.3.124,
+1.3.127); limits and the supremum (1.3.236,
+1.3.4). The chapter's own concepts stand at
+1.2.382-1.2.394 (cluster AJ, extended); its two
+theorems are spent nowhere else in the book yet."""),
 ]
 
 def main():

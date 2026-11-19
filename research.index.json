@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 58507,
-  "title": "World-model narrative \u2014 v39 (after Paper 026, 2026-11-18)"
+  "chars": 60005,
+  "title": "World-model narrative \u2014 v40 (after Paper 027, 2026-11-19)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 33659,
+  "chars": 34869,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 47699,
+  "chars": 49309,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 90683,
+  "chars": 94801,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 50569,
+  "chars": 51816,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -1875,8 +1875,68 @@
   "title": "Concept: The quota guard and guarded ACI \u2014"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.370",
+  "chars": 1112,
+  "title": "Concept: Colding-Minicozzi entropy \u2014 the Gaussian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.371",
+  "chars": 958,
+  "title": "Concept: The regular hypercone and its link \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.372",
+  "chars": 976,
+  "title": "Concept: Self-expanders \u2014 the cone, resolved by its"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.373",
+  "chars": 899,
+  "title": "Concept: Ding's existence theorem \u2014 every regular"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.374",
+  "chars": 912,
+  "title": "Concept: Yao's uniqueness at small entropy \u2014 one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.375",
+  "chars": 951,
+  "title": "Concept: White regularity with Guo's sharpening \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.376",
+  "chars": 1056,
+  "title": "Concept: Convexity of the squared distance \u2014 one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.377",
+  "chars": 1463,
+  "title": "Concept: Theorem 1.1 \u2014 a cone of entropy near 1 has"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.378",
+  "chars": 1046,
+  "title": "Concept: Bernstein-Wang compactness and the entropy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.379",
+  "chars": 903,
+  "title": "Concept: Asymptotic graphicality \u2014 the expander"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.380",
+  "chars": 1059,
+  "title": "Concept: The trace at infinity and the expander"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.381",
+  "chars": 1658,
+  "title": "Concept: Theorem 1.2 \u2014 the space of low-entropy"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 5007,
+  "chars": 5219,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3415,8 +3475,33 @@
   "title": "Foundation: stopping time"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.309",
+  "chars": 794,
+  "title": "Foundation: mean curvature and the second"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.310",
+  "chars": 682,
+  "title": "Foundation: smooth submanifold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.311",
+  "chars": 836,
+  "title": "Foundation: retraction and homotopy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.312",
+  "chars": 728,
+  "title": "Foundation: convex function"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.313",
+  "chars": 677,
+  "title": "Defined word: link"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 36357,
+  "chars": 37714,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
@@ -3451,27 +3536,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 80951,
+  "chars": 82956,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 20077,
+  "chars": 20426,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 11291,
+  "chars": 11538,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 30805,
+  "chars": 32198,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 35775,
+  "chars": 36709,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5043,5 +5128,50 @@
   "coordinate": "1.1.1/1.1.1/43.3.1",
   "chars": 581,
   "title": "Standoff references \u2014 Paper 026 stands on these"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.1",
+  "chars": 2299,
+  "title": "Paper 027 \u2014 Topological Properties of Cones with"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.2",
+  "chars": 1710,
+  "title": "Paper 027 \u2014 the formal core: entropy, cones, and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.3",
+  "chars": 2343,
+  "title": "Paper 027 \u2014 the formal core: the two theorems and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.4",
+  "chars": 2055,
+  "title": "Paper 027 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.5",
+  "chars": 4885,
+  "title": "Paper 027 \u2014 the delta: what this adds, and what"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.1.6",
+  "chars": 2142,
+  "title": "Paper 027 \u2014 author check (charter rule 15): no"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.2.1",
+  "chars": 1621,
+  "title": "Paper 027 \u2014 synthesis: the cone is known by its"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.2.2",
+  "chars": 2295,
+  "title": "Paper 027 \u2014 Open questions Q137-Q140"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/44.3.1",
+  "chars": 1059,
+  "title": "Standoff references \u2014 Paper 027 stands on these"
  }
 ]

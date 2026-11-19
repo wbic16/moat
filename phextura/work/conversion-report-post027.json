@@ -1,6 +1,6 @@
 {
  "source": "../research.phext",
- "source_sha256": "27952451c691decb496213e11d2513cd479d5c1224a9de603c3cef54a5fae4a9",
+ "source_sha256": "53099d0f6a96e35427dd25348718f77709a440c0745c56b3f8078d3e72c9ef32",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -28,7 +28,7 @@
   },
   "1.1.1/1.1.1/1.1.5": {
    "cls": "concept-map",
-   "src_chars": 94642,
+   "src_chars": 94801,
    "rewrites": 819,
    "key": "section:concept-map"
   },
@@ -6221,13 +6221,13 @@
  },
  "rewrites": 8977,
  "out": "work/research-post027.phextura",
- "out_sha256": "ab32c9f1061990b1b4529a5aeb44bcad11d06ce455cdc6ab62d38d599c9190ce",
- "out_bytes": 2898493,
+ "out_sha256": "36eee3d390542279359c32de307b2c4bdb16b41115af9c2cd19544be5a38470a",
+ "out_bytes": 2898652,
  "out_scrolls": 1087,
  "body_scrolls": 1035,
  "bibentries": 43,
  "keyed_objects": 894,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 1.37
+ "seconds": 1.11
 }
