@@ -476,3 +476,4 @@ guarantee's
 unaveraged
 first's
 calibrates
+sample's

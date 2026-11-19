@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v39 (after Paper 026, 2026-11-18)
+    ("scroll", """# World-model narrative — v40 (after Paper 027, 2026-11-19)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1461,6 +1461,37 @@ paper of the test of the skim, the seventh slot of
 the twelve and the fourth the quest has picked, its
 seal committed blind and its score computed by
 script, standing in its chapter.
+The next day the book leaves the sciences of
+measurement for pure shape. Doan's paper asks what
+a cone's cross-section can look like when the cone
+is nearly as simple as a cone can be — its entropy,
+a supremized Gaussian area that the flow only ever
+spends, within a hair of the hyperplane's floor —
+and the answer is rigid: the cross-section is a
+sphere, and the whole space of such cross-sections
+folds down onto the round ones, the equators, which
+sit inside it as a projective space. Nothing is
+proved by touching the cone: a canonical smoothing
+of it, the self-expander, is built from the work of
+others — existence from Ding, uniqueness from Yao,
+regularity from White sharpened by Guo, the space
+of such smoothings from Bernstein and Wang — and
+the cone's topology is read off the smoothing's
+squared distance, strictly convex, one minimum,
+spheres all the way out to the link at infinity.
+Twelve concepts found cluster AJ, the book's first
+country of differential geometry, its bridges to
+held ground three shared words — entropy, curvature,
+minimal — each naming a different quantity there
+than here, and priced as shape so the difference
+stands on the record. Four questions open, one of
+them the paper's own parting gift: whether the fold
+it builds is a deformation retraction, or only a
+retraction whose middle steps may step outside the
+space. The taking-in is the eighth slot of the
+test's twelve and the last of the papers Will
+posts: no seal stands for it, and no score is
+entered.
 """),
     ("scroll", """# Source index
 
@@ -2169,6 +2200,31 @@ Paper 026 — "The Price of Hard Coverage Constraints
   coined, 0 canonical scrolls revised, 0 stated
   again.
   Chapter: 1.1.1/1.1.1/43.1.x (synthesis at 43.2.x)
+Paper 027 — "Topological Properties of Cones with
+  Small Entropy" (Doan), arXiv:2611.24863 [math.DG],
+  submitted 18 November 2026. Lam Doan, of the
+  Department of Mathematics, Johns Hopkins
+  University. The full text in its HTML form, read
+  entire: a regular cone of Colding-Minicozzi
+  entropy within epsilon(n) of 1 has a spherical
+  link, and the space of such links retracts onto
+  the equatorial spheres with vanishing relative
+  homotopy — proved through the cone's unique
+  self-expander: Ding existence, Yao uniqueness,
+  White regularity with Guo's sharpening, the
+  Bernstein-Wang compactness, entropy coincidence,
+  asymptotic graphicality and trace theory, and the
+  strict convexity of the squared distance on the
+  expander. Taken in 2026-11-19 as Paper 027 of the
+  Thirst (charter rule 17), posted by Will, and a
+  paper of the test of the skim fixed in advance
+  (sample slot 8 of 12; Will's posted papers, 4 of
+  4 — the stratum completes): 12 new canonical
+  concepts (1.2.370-1.2.381, cluster AJ founded), 4
+  new foundations (1.3.309-1.3.312), 1 defined word
+  coined (1.3.313: link), 0 canonical scrolls
+  revised, 0 stated again.
+  Chapter: 1.1.1/1.1.1/44.1.x (synthesis at 44.2.x)
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -3046,13 +3102,47 @@ running is the instrument that prices the skim, and
 its criteria stand fixed in advance over twelve
 papers, of which this is the seventh slot and the
 fifth scored.
+THE NEXT WEIGHING — Paper 027 (2026-11-19, posted
+by Will). LEDGER BOOKKEEPING ONLY, under the test
+fixed in advance: the ledger records the weighing,
+and the statement enters no score and no criterion
+of the test. No seal stands for this paper and no
+score is entered: it is the eighth slot of the
+twelve and the fourth of Will's posted papers,
+which carry no seal and no score (the precedent of
+Papers 022 and 025) — Will's posted stratum
+completes with this paper. The Index entered here
+is computed from the filed delta: 12/381 = 0.0315,
+a founding on new ground, the paper's twelve
+concepts the first of their country. The axis
+judgment stands written at filing in the chapter,
+on the three grounds of the axis rule: no axis — a
+cluster founding on ground the model has never
+held, its bridges analogies of shape, nothing held
+re-measured or re-priced. On the revised measure of
+2026-11-14 no gate moves: TRUE unexercised —
+nothing of the paper was recomputed by the house,
+and every claim of the filing stands attributed —
+UNKNOWN exercised on new ground, FALSE
+unexercised, FICTION untouched. NEW ESTIMATE, FOR
+THE LEDGER: the record stands at about 62% (range
+55-70) after Paper 027, held. Prior (after Paper
+026, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. Current (after Paper 027, ~62%,
+55-70): 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
+bookkeeping, not calibration evidence. The test now
+running is the instrument that prices the skim, and
+its criteria stand fixed in advance over twelve
+papers, of which this is the eighth slot; five
+stand scored (020, 021, 023, 024, 026) and three
+carry no seal and no score (022, 025, 027).
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (369 canonical concepts after Paper 026)
+CLUSTERS (381 canonical concepts after Paper 027)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -4707,6 +4797,53 @@ AI founded (addendum below); the pass is logged here.
 Next pass due at Paper 030 or 380 canonical concepts,
 or on overlap revealed by a delta.
 
+- Pass #19 (2026-11-19; Paper 027; count trigger —
+the count at 381 after this taking-in, over the 380
+line; the every-fifth-paper trigger stands at Paper
+030): all 381 canonical concepts reviewed. Merges:
+NONE — candidates weighed and held apart: 1.2.373
+into 1.2.374 (Ding existence into Yao uniqueness —
+the two halves of one object's theory, priced apart
+by the paper on different hypotheses: existence is
+spent for every cone and starts both theorems,
+uniqueness only at small entropy, and the
+retraction consumes uniqueness where existence is
+not in view); 1.2.378 into 1.2.381 (Bernstein-Wang
+compactness into the retraction theorem — an
+instrument against one of its products: the
+compactness is also the ground of Step 1's
+contradiction at 1.2.377, cited where no retraction
+is in view); 1.2.379 into 1.2.380 (the asymptotic
+graphicality into the trace theory — a decay
+estimate against the operator theory that spends
+it: the estimate is also what the t-to-1 limit
+reads directly, where no operator is in view).
+Twin-check run as in Pass #6: the new country's
+concepts against the held book — the nearest ground
+is a shared word, not a shared concept: the entropy
+of 1.2.370 against cluster O's conformal ground (a
+supremized Gaussian area against a coverage
+probability), curvature beside the connection
+curvature (foundation 1.3.195), minimality beside
+cluster E's symplectic sense — each priced as shape
+at the founding (44.1.5), linked there, not merged.
+The earlier passes' candidates stand rejected
+still. Splits: none — no scroll carries two
+concepts that later work cites separately.
+Endings: none (no pruning, rule 14). Pass #19 also
+ran under rule 14: the standing of each of the 381
+concepts checked against the Section 4 record; no
+standing moved. Pass #19 also ran the areas audit
+(rule 16): all eight area scrolls checked against
+the record; the machines area gains Paper 027's
+four machines; the reference area gains the
+chapter's four foundations and one defined word,
+and its standoff count is made fresh in this pass
+(43 companions). @@LEAN@@ Action taken: cluster AJ
+founded (addendum below); the pass is logged here.
+Next pass due at Paper 030 or 400 canonical
+concepts, or on overlap revealed by a delta.
+
 AH. THE EVOLVED QUANTIZER — an algorithm found by
 search, priced by parts (Study S015): 1.2.317-1.2.327:
 e-means, the design evolved; the scaling-law recipe; the
@@ -4838,6 +4975,42 @@ in the log above. The next pass falls at Paper 030 or
 380 canonical concepts, the count standing at 359.
 Standoff map for cluster AI (1.2.344-1.2.359):
 foundations 1.3.291-1.3.302; defined word 1.3.303.
+AJ. THE SMALL-ENTROPY COUNTRY — differential
+geometry: cones, their entropies, and the mean
+curvature flow that resolves them (Paper 027):
+1.2.370-1.2.381: Colding-Minicozzi entropy; the
+regular hypercone and its link; self-expanders;
+Ding existence; Yao uniqueness at small entropy;
+White regularity with Guo's sharpening; the
+convexity of the squared distance and its unique
+minimum; the spherical-link theorem; Bernstein-Wang
+compactness and the entropy coincidence; asymptotic
+graphicality; the trace at infinity and the
+expander operator; the retraction of the link
+space. The cluster's centre: topology bought by
+smallness — a cone whose entropy sits near its
+floor is resolved by a canonical smoothing, and
+everything about the cone is read off the
+resolution. The calls at the founding: cluster O
+NEIGHBOUR BY SHAPE — the entropy of 1.2.370 shares
+the word with cluster O's information quantities
+and nothing else: a supremized Gaussian area
+against a coverage probability or a code length;
+priced as shape. The connection curvature
+(foundation 1.3.195) NEIGHBOUR BY SHAPE — a
+different tensor on a different object, the same
+word for bending; priced as shape. Cluster E
+NEIGHBOUR BY SHAPE — minimality in the symplectic
+sense against mean curvature zero: a shared word,
+two vanishing conditions on unrelated structures;
+priced as shape. No gate of the Oracle is exercised
+by the founding; the bar stands at about 62%.
+Restructure Pass #19 fell due inside this taking-in
+(the count trigger, the count at 381 over the 380
+line) and stands in the log above. The next pass
+falls at Paper 030 or 400 canonical concepts.
+Standoff map for cluster AJ (1.2.370-1.2.381):
+foundations 1.3.309-1.3.312; defined word 1.3.313.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -15545,6 +15718,294 @@ Delayed labels by a fixed d rounds preserve all
 three prices; restarting over N stationary periods
 costs O(N^{2/3} T^{1/3}) of expected-prefix price.
 Source: Paper 026. NEW in Paper 026."""),
+    ("scroll", """
+Concept: Colding-Minicozzi entropy — the Gaussian
+area, supremized over centres and scales
+The paper's smallness hypothesis. For a hypersurface
+Sigma in R^{n+1} the Gaussian area is
+F(Sigma) = (4pi)^{-n/2} integral over Sigma of
+e^{-|x|^2/4}; the entropy is the supremum of the
+Gaussian areas of all translates and dilates of
+Sigma. It is at least 1 for every hypersurface, and
+equals 1 exactly for a hyperplane; it is invariant
+under dilation and translation, and by Huisken's
+monotonicity formula it never increases under mean
+curvature flow — a measure of geometric complexity
+that the flow itself spends down. A cone's entropy
+is the entropy of its link's cone, and the paper's
+whole hypothesis is that this number sits within
+epsilon(n) of its floor: lambda(C) < 1 + epsilon(n).
+Filed as the founding quantity of cluster AJ. The
+word is shared with cluster O's ground and the
+information-theoretic entropy of the stream's first
+papers; the quantity is not — a supremized Gaussian
+area against a code length or a coverage law —
+priced as shape at the founding (44.1.5).
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: The regular hypercone and its link — the
+object whose topology is priced
+A cone C in R^{n+1} over a subset L of the unit
+sphere S^n: the union of the rays through L. The
+cone is regular when L is a smooth submanifold
+(1.3.310) — the cone is then smooth everywhere
+except the vertex, its only singularity. The link
+L(C) = C intersect S^n is that smooth (n-1)-manifold
+itself (the word at 1.3.313), and its topology is
+the paper's question: a general regular cone's link
+can carry nontrivial topology, and the paper prices
+exactly how close the entropy (1.2.370) must sit to
+1 before the link is forced to be a sphere. The
+flat cone — the hyperplane through the origin — has
+the equatorial sphere S^{n-1} as its link, and the
+space of all links of low-entropy cones is the
+paper's second object (1.2.381). The cone is a cone
+in the geometer's sense throughout: dilation-
+invariant, ruled by rays from the vertex.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Self-expanders — the cone, resolved by its
+own flow
+A smooth hypersurface Sigma satisfying
+H = (1/2)<x, n> at every point: the mean curvature
+(1.3.309) balanced against the position vector's
+normal component. Its dilates Sigma_t = sqrt(t)
+Sigma then solve mean curvature flow, with Sigma_0
+the cone Sigma is asymptotic to — the flow emerging
+from the conical singularity, modelled exactly.
+Sigma is asymptotic to a cone C when, outside large
+balls, Sigma is a graph over C whose height divided
+by |x| tends to zero. Expanders are the critical
+points of the weighted area E(Sigma) = integral of
+e^{|x|^2/4} over Sigma. They are not unique in
+general: Bernstein and Wang found cones carrying at
+least three distinct expanders, of different
+topologies — which is why existence (1.2.373) and
+uniqueness at low entropy (1.2.374) are separate
+load-bearing facts in this filing, and why the
+paper's theorems are small-entropy theorems.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Ding's existence theorem — every regular
+cone has a minimizing expander (Theorem 2.1)
+The paper's starting point, quoted from Ding's
+work: for every regular cone C in R^{n+1} there
+exists a smooth self-expander (1.2.372) asymptotic
+to C. Two properties of the expander Ding builds
+are used downstream and are folded in here because
+the paper never separates them from the existence:
+it has multiplicity one, and it minimizes the
+weighted area E among the hypersurfaces asymptotic
+to C — the variational construction is what buys
+both. Existence alone would not serve the paper:
+the argument of Section 3 runs on one chosen
+expander per cone, and the retraction of Section 4
+needs the choice to be canonical, which existence
+cannot give and uniqueness (1.2.374) does. Filed as
+the paper states it: a cited theorem, load-bearing,
+on an attributed basis.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Yao's uniqueness at small entropy — one
+cone, one expander
+The second load-bearing citation: there is
+epsilon(n) > 0 such that a regular cone with
+entropy (1.2.370) below 1 + epsilon(n) carries
+exactly one smooth self-expander (1.2.372)
+asymptotic to it. Guo observed the fact; Yao proved
+it, by way of Bernstein and Wang's degree theory
+for the min-max construction of expanders. The
+uniqueness is what the paper spends everywhere:
+Section 3 may speak of THE expander of a
+low-entropy cone, price its curvature (1.2.377,
+Step 1), and read the cone's link off its end; and
+Section 4's retraction is defined by choosing, for
+each link, the sphere-sections of its one expander
+— a choice that exists only because the expander is
+unique. At general entropy the statement is false
+(1.2.372): uniqueness is a small-entropy phenomenon,
+like everything else in the paper.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: White regularity with Guo's sharpening —
+near-flat density forces a flat graph
+White's regularity theorem, in the form the paper
+quotes (Theorem 2.2): a stationary integral
+varifold whose Gaussian density is close enough to
+1 in the ball of radius 2 is, in the ball of radius
+1, a graph over its tangent plane with C^{2,alpha}
+norm at most a constant C. The sharpening is Guo's,
+and it is the part the paper's Step 1 actually
+spends: C can be taken arbitrarily small as the
+entropy excess epsilon tends to zero, by way of
+Colding and Minicozzi's theorem that a multiplicity-
+one tangent flow of entropy close to 1 lies close to
+a multiplicity-one hyperplane. Without the
+sharpening the blow-up argument of Theorem 1.1
+would bound the expander's curvature by some
+constant; with it, the curvature is below any
+constant prescribed in advance — the smallness the
+convexity step (1.2.376) is priced against.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Convexity of the squared distance — one
+minimum, and the level sets are spheres
+The engine of Theorem 1.1. On the unique expander
+Sigma of a low-entropy cone, with the curvature
+bound ||A|| < kappa in hand (1.2.377, Step 1), the
+function f = |x|^2 restricted to Sigma has Hessian
+Hess f (X, Y) = 2<X, Y> + 2<x, A(X, Y)>, and the
+expander equation <x, n> = 2H turns this into the
+lower bound Hess f >= (2 - 4 kappa |H|) g — strictly
+positive once kappa is small, since |H| is itself
+bounded by the curvature. So f is a strictly convex
+function (1.3.312), and it is proper; a proper
+strictly convex function has exactly one critical
+point, its global minimum, and the paper places
+that minimum within c kappa of the origin (at the
+origin itself after the translation of Section 4).
+One critical point is the whole topology: by the
+Morse lemma the level sets of f change only at
+critical points, so every level set above the
+minimum is a sphere, out to infinity — where the
+level sets become the link (1.2.371).
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Theorem 1.1 — a cone of entropy near 1 has
+a spherical link
+The paper's first theorem, as its statement reads:
+there exists epsilon(n) > 0 such that any regular
+cone C in R^{n+1}, n >= 2, with entropy lambda(C) <
+1 + epsilon(n) has its link L(C) diffeomorphic to
+S^{n-1}. The proof, in three steps: take the cone's
+unique expander (1.2.374). Step 1 — its second
+fundamental form is bounded by any prescribed kappa,
+for epsilon small: else a sequence of expanders with
+entropy tending to 1 and curvature somewhere at
+least kappa, translated so the bad point sits at
+the origin, converges by compactness and White
+regularity (1.2.375) to a flow of entropy exactly 1,
+a hyperplane, whose curvature is zero — the
+contradiction. Step 2 — the squared distance on the
+expander is strictly convex with one minimum
+(1.2.376). Step 3 — the Morse lemma carries the
+spherical level sets out to infinity, and the link
+is read off there. The wording stands as a question
+of the filing (Q137): the theorem's statement says
+diffeomorphic, while the abstract and Section 3's
+own statement and conclusion say a topological
+sphere. The hypothesis is the whole content: at
+larger entropy, links of other topologies exist.
+epsilon(n) is not effective — the proof is by
+contradiction and compactness, and no explicit value
+is computed (Q139). Filed as the paper's claim, on
+an attributed basis: nothing in it was recomputed
+by the house.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Bernstein-Wang compactness and the entropy
+coincidence — limits of expanders stay expanders,
+at the same entropy
+Two cited facts of the Bernstein-Wang theory, filed
+together because the paper's continuity arguments
+spend them as one tool. Compactness (Theorem 2.3 of
+the filing): a sequence of self-expanders
+asymptotic to regular cones of bounded entropy has
+a subsequence converging to a self-expander
+asymptotic to the limit cone — the space of
+expanders over low-entropy cones is closed under
+the limits the arguments take. Entropy coincidence
+(Lemma 3.5 of the cited work): a cone and the
+expander asymptotic to it have the same entropy,
+lambda(C) = lambda(Sigma) — so a limit taken on the
+expander side stays inside the low-entropy class on
+the cone side, and the class L(epsilon) of links
+(1.2.381) is carried along. The retraction's
+continuity at interior times is exactly these two
+facts spent together; Step 1 of Theorem 1.1 spends
+the compactness half against White regularity
+(1.2.375).
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Asymptotic graphicality — the expander
+decays onto its cone like 1/|x| (Proposition 2.4)
+A cited proposition of Bernstein and Wang, in the
+form the paper uses: a self-expander asymptotic to
+a regular cone is, outside a sufficiently large
+ball, a graph over the cone, with height and
+gradient decaying as |f| + |grad f| <= M |x|^{-1},
+the constant M depending on the expander. The decay
+is the t = 1 leg of Theorem 1.2: the retraction is
+built from sphere-sections of the expander at
+radius r(t) = r/(1-t), and as t tends to 1 the
+sections escape to infinity, where this estimate
+says the expander and its cone agree to first
+order — so the sections converge to the link
+itself, and the homotopy is continuous at its
+endpoint. Without a rate, asymptotic agreement
+alone would give the limit but not the continuity
+of the family; the 1/|x| is what is spent.
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: The trace at infinity and the expander
+operator — solving on the expander with data at
+infinity
+The analytic tool of Theorem 1.2's last leg, from
+Bernstein and Wang's operator theory. For maps into
+a manifold that are asymptotically homogeneous of
+degree d, the trace at infinity tr^d_infinity(u) is
+the 0-homogeneous limit map read off by rescaling,
+u(Rx)/R^d as R grows — the map's value at infinity,
+as a boundary condition at an end rather than at a
+boundary. The drift operator of an expander,
+L = Delta + (1/2) x . grad - (1/2) on functions and
+its Jacobi-type form L_E on maps, is the
+linearization the theory solves: Corollary 5.8 of
+the cited work produces solutions with prescribed
+trace at infinity. The paper spends it thus: a
+sphere-section of the expander, read as a map, and
+the link of its cone have the same trace at
+infinity — both are the expander's own end read at
+two scales — and the operator theory turns that
+coincidence into the convergence the retraction
+needs at t = 1 (with 1.2.379).
+Source: Paper 027. NEW in Paper 027."""),
+    ("scroll", """
+Concept: Theorem 1.2 — the space of low-entropy
+links retracts onto the equatorial spheres
+The paper's second theorem. Let L(epsilon) be the
+space of links of regular cones of entropy below
+1 + epsilon, in the C^{2,alpha} topology, and E the
+equatorial spheres inside it, homeomorphic to
+RP^n. For epsilon small there is a retraction
+Psi : L(epsilon) x [0,1] -> L(epsilon) onto E, and
+the inclusion of pairs (L(epsilon), E) into (H, E)
+— H the space of the cones themselves — induces
+the zero map on every relative homotopy group
+pi_N, N >= 1. The construction: for each link, take
+the unique expander (1.2.374), translate it so its
+squared-distance minimum (1.2.376) sits at the
+origin, and let Psi(L, t) be its sphere-section at
+radius r/(1-t), with Psi(L, 1) = L; the flat cone's
+expander is the hyperplane, whose sections are
+equators at every radius, so E is fixed throughout
+— a retraction, proved continuous at interior times
+by compactness and the entropy coincidence
+(1.2.378) and at t = 1 by the asymptotic
+graphicality and the trace theory (1.2.379,
+1.2.380). The method is the cited analogy of Gromov
+and of Li-Yau: do not shrink the link; shrink a
+canonical resolution of it. The vanishing of the
+relative homotopy maps is the retraction's own
+corollary — the inclusion factors through the
+homotopy — and is filed inside this concept, never
+used apart in the paper: a filing choice, recorded
+in the delta (44.1.5). Whether Psi is a deformation
+retraction — whether its intermediate values stay
+inside L(epsilon) — the paper raises and leaves
+open (Q138). Filed as the paper's claim, on an
+attributed basis.
+Source: Paper 027. NEW in Paper 027."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -15643,6 +16104,11 @@ Added with Paper 026 (2026-11-18): foundations
 1.3.304-1.3.308 — nonconformity score; prediction
 set; insertion rank; supporting line of a convex
 curve; stopping time. No defined word coined.
+Added with Paper 027 (2026-11-19): foundations
+1.3.309-1.3.312 — mean curvature and the second
+fundamental form; smooth submanifold; retraction
+and homotopy; convex function — and the defined
+word 1.3.313: link.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -19241,6 +19707,95 @@ The paper's adaptive-stopping criterion prices cost
 at stopping times (1.2.367).
 Builds on: sequence; observation.
 Source: Paper 026."""),
+    ("scroll", """
+Foundation: mean curvature and the second
+fundamental form
+For a hypersurface Sigma with unit normal n, the
+second fundamental form A is the normal part of the
+ambient derivative: A(X, Y) = <nabla_X Y, n> n for
+tangent fields X, Y — the rate at which the surface
+bends away from its tangent plane, direction by
+direction. The mean curvature H is its trace, the
+sum of the principal curvatures; the paper's sign
+convention is H = -(div_Sigma n) n, the normal
+pointing inward where Sigma bounds a domain. A
+hypersurface is minimal exactly when H = 0. The
+norm ||A|| prices total bending; the paper's first
+step is a bound on it (||A|| < kappa), and the
+expander equation H = (1/2)<x, n> is a prescription
+of H by position.
+Builds on: smooth submanifold; tangent space;
+trace.
+Source: Paper 027."""),
+    ("scroll", """
+Foundation: smooth submanifold
+A subset of Euclidean space that is locally, near
+each of its points, the graph of a smooth function
+over its tangent plane — equivalently a smoothly
+embedded manifold of some dimension k <= n. A
+hypersurface is the codimension-one case, k = n in
+R^{n+1}: the case that carries a unit normal, a
+second fundamental form and a mean curvature
+(1.3.309). Properly embedded means the submanifold
+meets every compact set in a compact piece of
+itself, so its ends go to infinity and stay there;
+the paper's hypersurfaces, cones and expanders are
+all properly embedded in this sense.
+Builds on: subset; graph of a function; tangent
+space.
+Source: Paper 027."""),
+    ("scroll", """
+Foundation: retraction and homotopy
+A retraction of a space X onto a subspace A is a
+continuous map r : X -> A that is the identity on
+A: every point of A is fixed, and every point of X
+is carried into A. A deformation retraction is a
+homotopy — a continuous family of maps of X,
+parametrized by [0, 1] — from the identity to a
+retraction, holding A fixed throughout; it is the
+stronger statement, since the intermediate maps
+must remain maps of X into itself. Homotopy groups
+pi_N(X, A) measure the maps of N-dimensional balls
+into X with boundary in A, up to such families; a
+map of pairs inducing the zero map on all of them
+carries no relative class across. The paper proves
+a retraction with the vanishing, and leaves the
+deformation form open (44.2.2, Q138).
+Builds on: continuous map; identity map; subspace.
+Source: Paper 027."""),
+    ("scroll", """
+Foundation: convex function
+A smooth function f on a Riemannian manifold is
+convex when its Hessian — the symmetric bilinear
+form Hess f (X, Y) = <nabla_X grad f, Y> — is
+positive semidefinite at every point, and strictly
+convex when it is positive definite. A strictly
+convex function has at most one critical point,
+which is then its global minimum; if in addition f
+is proper — its sublevel sets are compact, so f
+grows toward infinity along every escape — the
+minimum exists and the level sets above it are all
+of one topological type, changing only where
+critical points occur. The paper's squared distance
+on an expander is the working example (1.2.376).
+Builds on: Hessian; critical point; level set.
+Source: Paper 027."""),
+    ("scroll", """
+Defined word: link
+The link of a cone C in R^{n+1} is its intersection
+with the unit sphere, L(C) = C intersect S^n: the
+(n-1)-dimensional cross-section that determines the
+cone, since the cone is the union of the rays
+through it. Paper 027's theorems are statements
+about links — that a low-entropy cone's link is a
+sphere, and that the space of such links retracts
+onto the equatorial ones. The word is the geometer's
+link of a conical singularity, not the knot-
+theorist's link of disjoint closed curves; the
+tracker holds no other sense yet. The word is
+entered in the register because the tracker's texts
+use it as an ordinary word from this paper on.
+Source: Paper 027."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -20416,7 +20971,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v39: Emise's one-story synthesis of Papers 001-026, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v40: Emise's one-story synthesis of Papers 001-027, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -23336,6 +23891,52 @@ the proposal through unless one more miscoverage
 could break the budget; then issue the full set,
 the wrapped method's update still reading the
 proposal's indicator. Home: 43.1.3. [stated]
+CHAPTER 44 (Paper 027 — a cone resolved by its flow;
+three stated in the paper, one inferred)
+M1 — mean curvature flow, with entropy as its
+spent quantity. States: properly embedded
+hypersurfaces Sigma_t in R^{n+1}. Moves:
+(∂x/∂t)^normal = H, the mean curvature vector; by
+Huisken's monotonicity the Colding-Minicozzi entropy
+never increases along a trajectory. Rest states:
+the hyperplanes — entropy exactly 1, the floor,
+where the flow stands still. Self-similar
+trajectories: the expanders, Sigma_t = sqrt(t)
+Sigma, leaving a cone at t = 0. Home: 44.1.2.
+[stated]
+
+M2 — the squared-distance level-set machine.
+States: the level sets of f = |x|^2 on the unique
+expander of a low-entropy cone, from its single
+critical point upward. Moves: raise the level; the
+topology of the level set can change only at a
+critical point, and f — strictly convex, proper —
+has exactly one, its global minimum. Rest state:
+none finite: the machine runs out to infinity,
+where the level sets arrive at the link of the
+cone. Home: 44.1.3. [stated]
+
+M3 — the retraction homotopy Psi. States: pairs
+(L, t), L a link in L(epsilon), t in [0, 1]. Moves:
+replace L by the sphere-section of its unique
+expander (translated minimum at the origin) at
+radius r/(1-t); at t = 1 the state is L itself.
+Fixed states: every equatorial sphere, at every t —
+the flat cone's expander is a hyperplane, whose
+sections are equators at all radii. Rest states:
+the equators at t = 0's end of the family — the
+image of the retraction. Home: 44.1.3. [stated]
+
+M4 — the compactness-contradiction loop of Step 1.
+States: a sequence of expanders with entropy
+tending to 1 and curvature somewhere at least
+kappa, translated to put the bad point at the
+origin. Moves: pass to a subsequence (compactness);
+read the limit flow; monotonicity forces its
+entropy to be exactly 1. Rest state: the hyperplane
+— curvature zero, contradicting the state's entry
+condition, so the loop's only exit is the bound it
+proves: ||A|| < kappa. Home: 44.1.3. [inferred]
 
 SWEPT, NO MACHINE FOUND
 Chapter 4 (Paper 003): its way of working is one pass —
@@ -23774,6 +24375,14 @@ stated in the paper: the Counting controller
 (43.1.2), the Barrier controller (43.1.2), the
 empirical-rank implementer (43.1.3), and the quota
 guard (43.1.3).
+After Paper 027: 147 state machines are held (124
+stated, 23 inferred). The filing adds four, three
+stated in the paper and one inferred: mean curvature
+flow with its entropy descent (44.1.2), the
+squared-distance level-set machine (44.1.3), the
+retraction homotopy Psi (44.1.3), and the
+compactness-contradiction loop of Step 1 (44.1.3),
+inferred.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -23979,6 +24588,12 @@ the nonconformity score (1.3.304), the prediction
 set as a set-valued rule (1.3.305), the insertion
 rank (1.3.306), the supporting line of a convex
 curve (1.3.307), and the stopping time (1.3.308).
+ Paper 027 coined one: the word link, of a cone
+(1.3.313). Its foundations are four: mean curvature
+and the second fundamental form (1.3.309), the
+smooth submanifold (1.3.310), retraction and
+homotopy (1.3.311), and the convex function
+(1.3.312).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -23999,7 +24614,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 43.3.1 — 42 of them). The raw
+3.3.1, and so on to 44.3.1 — 43 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -24666,6 +25281,35 @@ only, under the test, on the grounds at 1.1.4. Its
 author check stands at 43.1.6. NEXT: the next
 restructuring pass falls due at Paper 030 or 380
 canonical concepts; questions stand open at Q136.
+PAPER 027 — Topological Properties of Cones with
+Small Entropy (Doan), Chapter 44. Cluster AJ
+founded — the small-entropy country: Colding-
+Minicozzi entropy; the regular hypercone and its
+link; self-expanders; Ding existence; Yao
+uniqueness; White regularity with Guo's sharpening;
+the convexity of the squared distance; the
+spherical-link theorem; Bernstein-Wang compactness
+and the entropy coincidence; asymptotic
+graphicality; the trace at infinity; the retraction
+of the link space. Four foundations laid down: mean
+curvature and the second fundamental form
+(1.3.309), the smooth submanifold (1.3.310),
+retraction and homotopy (1.3.311), and the convex
+function (1.3.312). One word coined: link (1.3.313).
+No revision. Questions Q137-Q140 opened. A paper of
+the Thirst (charter rule 17), posted by Will, and a
+paper of the test of the skim fixed in advance
+(sample slot 8 of 12; Will's posted papers, 4 of
+4): no seal stands for it and no score is entered,
+by the precedent of Papers 022 and 025; the Novelty
+Index stands at 0.0315 and the Oracle held, about
+62% to about 62%, entered in the ledger only, under
+the test, on the grounds at 1.1.4. Its author check
+stands at 44.1.6. Restructure Pass #19 ran inside
+this taking-in on the count trigger (381 over the
+380 line). NEXT: the next restructuring pass falls
+due at Paper 030 or 400 canonical concepts;
+questions stand open at Q140.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -25423,9 +26067,29 @@ Unknown +13 — the ten new concepts of the filing
 standing attributed (1.2.360-1.2.369) and the three
 questions the filing opens (Q134, Q135, Q136).
 (Paper 026.)
+PAPER 027 — Lam Doan (Chapter 44), CHECKED
+2026-11-19 (record: 44.1.6). One author, of the
+Department of Mathematics, Johns Hopkins University
+— differential geometry: here, the topology of
+cones of small Colding-Minicozzi entropy, resolved
+through their self-expanders. No tie to phext or to
+Will found — the paper holds no phext term in its
+text or its references, the web holds no link of
+his name to phext or to Will, the archive holds no
+occurrence of his name, and no use of the work of
+Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-19; last
+updated 2026-11-19): True 0, False 0, Unknown 16,
+Fiction 0. The opening balance was drawn first, at
+(0, 0, 0, 0): no work of his stood in the book
+before. The increments are this filing's own:
+Unknown +16 — the twelve new concepts of the filing
+standing attributed (1.2.370-1.2.381) and the four
+questions the filing opens (Q137, Q138, Q139, Q140).
+(Paper 027.)
 
-THE COUNT: 131 named researchers and three companies — 105
-across the 26 papers and Fringe F001; 25 named for the studies
+THE COUNT: 132 named researchers and three companies — 106
+across the 27 papers and Fringe F001; 25 named for the studies
 (13 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -25441,9 +26105,9 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 34 checks stand run
+S002 and the long tail of Study S005. 35 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023, 024, 025 and 026, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024, 025, 026 and 027, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -42229,6 +42893,467 @@ Defined words coined by this chapter: none.
 Held ground the chapter prices against: cluster O's
 conformal ground (1.2.328-1.2.343), extended here —
 read there as ground."""),
+    ("chapter", """
+# Paper 027 — Topological Properties of Cones with
+Small Entropy (Doan)
+
+Source: arXiv:2611.24863v1 [math.DG], submitted
+18 November 2026; read in full (the HTML form)
+2026-11-19. One author: Lam Doan, of the Department
+of Mathematics, Johns Hopkins University
+(ldoan5@jh.edu), who thanks Jacob Bernstein. Taken
+in as Paper 027 of the Thirst (charter rule 17):
+posted by Will in the MOAT chat on 2026-11-19,
+under the test of the skim fixed in advance
+(evaluation-preregistration.md, ratified
+2026-11-14): the eighth slot of the twelve, the
+fourth of the four papers Will posts — the stratum
+completes with this paper — and, by the precedent
+of Papers 022 and 025, posted papers carry no seal
+and no score. The Novelty Index is computed from
+the filed delta and entered in the ledger, as every
+paper's is; the axis judgment stands written at
+filing in the chapter (44.1.5), on the three
+grounds of the protocol's axis rule.
+
+THE PAPER. A regular cone in R^{n+1} — smooth away
+from its vertex — carries the Colding-Minicozzi
+entropy, a supremized Gaussian area that mean
+curvature flow never increases, at least 1, and
+equal to 1 only for a hyperplane. The paper proves
+that entropy near its floor rigidifies topology
+twice over. First: a regular cone whose entropy is
+within epsilon(n) of 1 has its link — its spherical
+cross-section — a sphere (Theorem 1.1). Second: the
+whole space of such links, in the C^{2,alpha}
+topology, retracts onto the equatorial spheres,
+which sit inside it as a copy of RP^n, and the
+inclusion induces the zero map on every relative
+homotopy group (Theorem 1.2). The proofs run
+through self-expanders, the canonical smoothings
+of a cone by its own flow: Ding's existence, Yao's
+uniqueness at low entropy, White's regularity with
+Guo's sharpening, and the Bernstein-Wang theory of
+the expander space. The cone is never touched
+directly; its topology is read off the expander
+that resolves it — the squared distance on that
+expander is strictly convex with a single minimum,
+and the link is its level set at infinity. The
+paper's references run to seventeen entries, all of
+them the differential-geometry literature of the
+subject. Nothing in the paper is computational, and
+nothing in it was recomputed by the house: the
+filing stands on an attributed basis throughout."""),
+    ("scroll", """
+# Paper 027 — the formal core: entropy, cones, and
+the expanders that resolve them
+
+THE SETTING (section 2 of the paper; concepts
+1.2.370, 1.2.371; foundations 1.3.309, 1.3.310;
+the word at 1.3.313). Hypersurfaces are smooth,
+properly embedded, codimension one in R^{n+1},
+n >= 2, with mean curvature H = -(div n) n. The
+Gaussian area F and the entropy lambda are as at
+1.2.370; entropy is non-increasing under mean
+curvature flow (Huisken). A regular cone C is the
+cone over a smooth link L(C) = C intersect S^n,
+singular only at the vertex. H(epsilon) is the
+class of regular cones with lambda(C) < 1 + epsilon;
+L(epsilon) is the space of their links.
+
+THE RESOLUTION (concepts 1.2.372-1.2.375). A
+self-expander Sigma, H = (1/2)<x, n>, is a critical
+point of the weighted area E(Sigma) = integral of
+e^{|x|^2/4}, and sqrt(t) Sigma is the mean curvature
+flow emerging from the cone Sigma is asymptotic to.
+Ding's theorem (1.2.373): every regular cone has a
+smooth expander asymptotic to it, of multiplicity
+one, E-minimizing. Yao's theorem (1.2.374): at
+entropy below 1 + epsilon(n) that expander is the
+only one. White's regularity with Guo's sharpening
+(1.2.375): density near 1 forces graphicality with
+C^{2,alpha} constant arbitrarily small as epsilon
+tends to zero. Bernstein and Wang supply the
+compactness of the expander space and the identity
+lambda(C) = lambda(Sigma) (1.2.378), the asymptotic
+graphicality with 1/|x| decay (1.2.379), and the
+operator theory of the drift operator L = Delta +
+(1/2) x . grad - (1/2) with its trace at infinity
+(1.2.380). Everything the paper proves is assembled
+from these cited parts; the paper's own work is the
+assembly and the two arguments of the next scroll."""),
+    ("scroll", """
+# Paper 027 — the formal core: the two theorems and
+their proofs
+
+THEOREM 1.1 (concept 1.2.377). There is epsilon(n)
+> 0 such that every regular cone C in R^{n+1} with
+lambda(C) < 1 + epsilon(n) has link diffeomorphic
+to S^{n-1} — the theorem's statement; the abstract
+and section 3 say a topological sphere, and the
+difference stands as Q137. Proof. Let Sigma be the
+cone's unique expander (1.2.374). STEP 1: ||A_Sigma||
+is below any prescribed kappa, for epsilon small —
+by contradiction: a sequence with entropy tending
+to 1 and curvature at least kappa somewhere,
+translated to put the bad point at the origin,
+subconverges by compactness (1.2.378) and White
+regularity (1.2.375); Huisken's monotonicity forces
+the limit flow's entropy to be exactly 1, the limit
+a hyperplane, its curvature zero. STEP 2: the
+squared distance f = |x|^2 on Sigma has Hessian at
+least (2 - 4 kappa |H|), strictly positive for kappa
+small: f is strictly convex and proper, with
+exactly one critical point, its global minimum
+(1.2.376; foundation 1.3.312). STEP 3: by the Morse
+lemma the level sets of f are spheres from the
+minimum out to infinity, and the link at infinity
+is one of them.
+
+THEOREM 1.2 (concept 1.2.381; foundation 1.3.311).
+For epsilon small, L(epsilon) retracts onto the
+equatorial spheres E, homeomorphic to RP^n, and the
+inclusion (L(epsilon), E) into (H, E) induces the
+zero map on pi_N for all N >= 1. Proof. For a link
+L, let E(L) be the unique expander, translated so
+its squared-distance minimum sits at the origin,
+and L^r its section by the sphere of radius r. Set
+Psi(L, t) = L^{r/(1-t)} for t < 1 and Psi(L, 1) = L.
+The flat cone's expander is a hyperplane, whose
+sections are equators at every radius: E is fixed
+pointwise, and Psi is a retraction onto E once it
+is continuous. At interior t, continuity is
+Bernstein-Wang compactness plus the entropy
+coincidence (1.2.378). At t = 1 the sections escape
+to infinity; the asymptotic graphicality (1.2.379)
+and the trace-at-infinity theory (1.2.380) identify
+the link as the expander's own trace at infinity,
+and the sections converge to it. The relative
+homotopy vanishing follows: the inclusion factors
+through the retraction's homotopy. The paper's
+closing remark asks whether Psi(·, t) stays in
+L(epsilon) for 0 < t < 1 — a deformation retraction
+— and leaves it open (Q138)."""),
+    ("scroll", """
+# Paper 027 — the results map
+
+Each claim of the paper, in its standing here.
+Attributed to Paper 027 unless a check is named. No
+claim of this paper was recomputed or re-proved by
+the house; the paper carries no computation, and
+the filing stands attributed throughout (44.1.5).
+
+- Entropy near 1 forces a spherical link: every
+  regular cone in R^{n+1} with lambda(C) <
+  1 + epsilon(n) has L(C) diffeomorphic to S^{n-1}
+  (Theorem 1.1; 1.2.377). The statement's word is
+  diffeomorphic; the abstract and section 3 say
+  topological sphere — Q137.
+- The space of low-entropy links retracts onto the
+  equatorial spheres E ≅ RP^n, and the inclusion
+  into the cone space induces zero on all relative
+  homotopy groups (Theorem 1.2; 1.2.381).
+- Every regular cone carries a smooth self-expander
+  asymptotic to it, multiplicity one, weighted-area
+  minimizing (Ding; 1.2.373) — cited, load-bearing.
+- At low entropy that expander is unique (Yao, on
+  Guo's observation, via Bernstein-Wang degree
+  theory; 1.2.374) — cited, load-bearing.
+- The unique expander of a low-entropy cone has
+  second fundamental form below any prescribed
+  kappa, for epsilon small (Step 1 of Theorem 1.1,
+  by compactness against White-Guo; 1.2.375,
+  1.2.378) — the paper's own argument, attributed.
+- The squared distance on that expander is strictly
+  convex with exactly one critical point, a global
+  minimum within c kappa of the origin (Step 2;
+  1.2.376) — the paper's own argument, attributed.
+- A cone and its expander have the same entropy,
+  and sequences of expanders over bounded-entropy
+  cones subconverge to expanders (Bernstein-Wang;
+  1.2.378) — cited, load-bearing.
+- An expander is graphical over its cone at infinity
+  with |f| + |grad f| <= M|x|^{-1} (Bernstein-Wang
+  Proposition 2.4; 1.2.379) — cited, load-bearing.
+- epsilon(n) is asserted to exist; no explicit value
+  is computed anywhere in the paper (Q139).
+- Nothing is claimed in higher codimension: the
+  theorems are hypersurface theorems, though the
+  entropy is defined in R^{n+m} (Q140)."""),
+    ("scroll", """
+# Paper 027 — the delta: what this adds, and what
+was checked
+
+THE FILING. Twelve new canonical concepts
+(1.2.370-1.2.381), founding cluster AJ — the cone,
+its entropy, the expanders that resolve it, the two
+theorems and the machinery they spend. Four
+foundations (1.3.309-1.3.312) and one defined word
+(1.3.313: link). No held canonical scroll revised;
+no held scroll stated again. The paper's centre of
+gravity is a field the model has never held: the
+extrinsic geometry of submanifolds under mean
+curvature flow — the book's first differential
+geometry, priced entire from the paper. The axis
+judgment, written here at filing, under the axis
+rule of the protocol: NO axis. (a) is recorded
+against the judgment plainly: the paper's centre of
+gravity IS a field for which the model holds no
+slot, and that ground alone would argue an axis.
+The second and third grounds decide it the other
+way. (b) No held concept is merely re-read to
+receive the paper, and none must be re-measured:
+the quantities the paper prices — a supremized
+Gaussian area, a norm of bending, the topology of a
+cross-section — are quantities of kinds the model
+holds (an area, a bound, a sphere, a homotopy
+group) carried by objects it did not, and no held
+claim is an input to this proof, nor does this
+proof re-price any held claim. (c) Its bridges to
+held ground are analogies of shape, not shared
+machinery: the entropy of 1.2.370 shares a word with
+cluster O's information quantities and nothing
+else; curvature stands beside the connection
+curvature of 1.3.195 and the gravity cluster's
+ground as a different tensor on a different object;
+minimality stands beside cluster E's symplectic
+sense as a shared word. A cluster founding is not
+an axis (the Paper 011 precedent): the model grows
+a country, as it grew cluster E at Paper 006,
+cluster N at Paper 011, cluster AA at Paper 021 and
+cluster AI at Paper 025. If a later paper makes
+held quantities be re-measured in this country's
+terms, the axis question reopens at that filing.
+
+THE FILING RULES AT WORK (the protocol's five).
+Instrument rule: Ding existence (1.2.373), Yao
+uniqueness (1.2.374) and White-Guo regularity
+(1.2.375) each stand as concepts — each is spent at
+two or more distinct points of the argument
+(existence starts both theorems; uniqueness is
+spent in Step 1's choice, in Step 2's THE expander,
+and in the retraction's definition; regularity is
+spent in the blow-up and again in the compactness
+leg). Split rule: Bernstein-Wang compactness and
+the entropy coincidence stand together (1.2.378)
+because the paper spends them as one tool and
+never apart, while the asymptotic graphicality
+(1.2.379) and the trace theory (1.2.380) stand
+apart — different cited results, spent at different
+legs of the same limit. Folded, and recorded here
+as a filing choice: the vanishing of the relative
+homotopy maps inside Theorem 1.2's concept
+(1.2.381) — it is the retraction's corollary,
+derived from its homotopy and never used apart in
+the paper; filed split, the count would be thirteen
+and the Index 13/382 = 0.0340. Grain rule: every
+concept at theorem grain — the two main theorems,
+the three cited pillars, the convexity engine, the
+three Bernstein-Wang tools — nothing at section
+grain, nothing at corollary grain. Revision rule:
+no held scroll revised; the word entropy gains a
+second quantity in the book, and the standing texts
+of cluster O are untouched — the neighbour call is
+made here and at the founding, not by editing held
+ground. Axis rule: judged above, in writing, before
+any ledger entry.
+
+VERIFICATION POSTURE. The paper carries no
+computation and the house recomputed nothing: its
+two theorems and every cited pillar stand
+Unknown/attributed, as their source states them.
+The load-bearing citations are named in the delta
+as the charter requires: Colding-Minicozzi [2] for
+the entropy itself, Huisken [13] for its
+monotonicity, Ding [9], Yao [17], White [16] with
+Guo [12], and Bernstein-Wang [5], [6], [7]; Chen
+[8] stands behind the compactness; Gromov [11] and
+Li-Yau [15] are analogy only. The one internal
+tension found in the reading — Theorem 1.1's
+'diffeomorphic' against the abstract's and section
+3's 'topological sphere' — is filed as a question
+(Q137), not resolved by the filing.
+
+NOVELTY BY AUTHOR — Lam Doan: True +0, False +0,
+Unknown +16, Fiction +0. (Opening balance drawn at
+this ingestion, Doan being a new researcher to the
+tracker: True 0, False 0, Unknown 0, Fiction 0; the
+increments are this filing's twelve concepts and
+four questions, all Unknown/attributed.)
+
+RESTRUCTURE. This filing carries the count to 381,
+over the 380 line: Restructure Pass #19 fell due
+inside this taking-in (the count trigger) and
+stands logged at 1.1.5 — all 381 concepts reviewed,
+no merges, no splits, no endings; cluster AJ
+founded; the areas audit run. The next pass falls
+at Paper 030 or 400 canonical concepts."""),
+    ("scroll", """
+# Paper 027 — author check (charter rule 15): no
+phext tie and no use without naming found, by checks
+Emise ran at intake
+
+THE QUESTION. Two things are asked of the author of
+a work taken in: whether he stands in any recorded
+tie to phext or to Will's work, and whether the work
+uses Will's earlier published work without naming
+it. The check on Lam Doan was run in three legs on
+2026-11-19. It is the thirty-fifth check that
+stands run.
+
+LEG ONE — the work itself. The full text of
+arXiv:2611.24863 was searched for the signature
+terms: phext, scroll, Exocortex, Mirrorborn,
+coordinate addressing, Bickford, CYOA, SBOR. No
+occurrence of any of them in the paper's text. The
+reference list (seventeen entries) was read in
+full: it is the mean-curvature-flow literature
+throughout — Colding and Minicozzi, Huisken, White,
+Ding, Bernstein and Wang, Yao, Guo, Chen, Gromov,
+Li and Yau — and holds no work of Will's: no phext,
+CYOA, SBOR or Mirrorborn source.
+
+LEG TWO — the web. Searches were run on the
+author's name and affiliation. The author they
+return is a mathematics PhD student at Johns
+Hopkins (department listing: Krieger 200,
+ldoan5@jhu.edu — the paper's address is the same
+mailbox at jh.edu), MA in Mathematics at Johns
+Hopkins, class of 2022, working under Jacob
+Bernstein, whom the paper thanks; his thesis work
+is on mean curvature flows coming out of cones, the
+subject of this paper. Departmental teaching awards
+stand against the name (Morrill 2024-25, Joel Dean
+2023). No occurrence of phext or any adjacent term
+stands against the name anywhere the searches
+reached; a same-name undergraduate profile at
+another university is a different person and was
+not conflated. No tie found.
+
+LEG THREE — Will's own archive. Will's Twitter
+archive was searched for the author's name and
+mailbox: no occurrence of Doan, Lam Doan or ldoan5
+anywhere in it.
+
+VERDICT. No evidence found on any leg: no recorded
+tie between Lam Doan and phext or Will's work, and
+no use of Will's published work in the paper, named
+or unnamed. The check is clean — the thirty-fifth
+of the register, and the third in a row to close
+with no follow-up owed."""),
+    ("section", """
+# Paper 027 — synthesis: the cone is known by its
+resolution [synthesis]
+
+[synthesis] Every paper so far has priced its
+object directly. This one never touches its object
+at all. The cone is singular at its vertex and its
+link sits at infinity; the proof learns both by
+building a second object — the self-expander, the
+cone smoothed by its own flow — and reading the
+first object off the second: the link is a level
+set of the expander's squared distance, the space
+of links is retracted by the expander's sections.
+Existence says the resolution is always there;
+uniqueness, bought by smallness of entropy, says it
+is canonical; and canonicity is what turns a
+construction into a definition — the retraction of
+Theorem 1.2 is only a map because there is THE
+expander of a link, not an expander. The book has
+met this shape before in other clothes: Paper 025
+priced a curve by a Galois group built to resolve
+it, and Paper 024's certificate failed exactly
+where its resolution stopped being canonical. The
+pattern the synthesis names: a singular or distant
+object becomes tractable when a canonical smooth
+resolution exists, and the price of the whole
+method is the smallness that buys the canonicity —
+here, entropy within epsilon of its floor. What the
+model gains is a country, not a tool: cluster AJ is
+the book's first extrinsic geometry, and its
+bridges to held ground are words — entropy,
+curvature, minimal — each naming a different
+quantity on the new ground than on the old. The
+founding records those calls as shape, so that a
+later paper which makes one of them machinery will
+be visible as the event it is."""),
+    ("scroll", """
+# Paper 027 — Open questions Q137-Q140
+
+Q137 — diffeomorphic, or only topological? Theorem
+1.1's statement concludes that the link is
+diffeomorphic to S^{n-1}; the abstract, section 3's
+own statement of the result, and its conclusion
+after Step 3 all say the link is a topological
+sphere. The proof's last step applies the Morse
+lemma to the smooth squared-distance function on
+the expander, whose regular level sets are smooth
+spheres — which reads as the stronger conclusion —
+but the paper does not remark the difference. Which
+does the argument as written deliver, and does any
+step (the reading of the link off at infinity, say)
+cost the smoothness the level sets have? (Opened
+by the filing's own reading of the paper; the
+precedent is Q133, Paper 025's unproven direction.)
+
+Q138 — is the retraction a deformation retraction?
+The paper's closing remark: the homotopy Psi(·, t)
+is built from sphere-sections of the expander, and
+nothing in the argument shows the intermediate
+sections are links of low-entropy cones — Psi(·, t)
+may leave L(epsilon) for 0 < t < 1. If it does not
+leave, (L(epsilon), E) is a deformation-retract
+pair and the homotopy type of the link space is
+RP^n's outright. Does the section of a low-entropy
+cone's expander at finite radius always arise as
+the link of a cone of entropy below 1 + epsilon —
+and if not, what is the first obstruction?
+
+Q139 — is epsilon(n) effective? The existence of
+epsilon(n) is proved by contradiction and
+compactness (Step 1), so the paper computes no
+value and no rate. Can the argument be made
+effective — an explicit epsilon(n), or an explicit
+rate at which the curvature bound kappa follows the
+entropy excess — and if the compactness is
+essential, is there a cone sequence showing no
+effective bound of the natural form exists?
+
+Q140 — higher codimension. The entropy is defined
+for submanifolds in R^{n+m}, and cones, links and
+expanders all make sense there, but every theorem
+of the paper is codimension one: White regularity,
+the Bernstein-Wang theory and the expander equation
+are spent in their hypersurface forms. Does a
+small-entropy rigidity hold for higher-codimension
+cones — the link forced to be a sphere, the link
+space retracting — and which step of the present
+proof is the first that fails off codimension one?"""),
+    ("section", """
+# Standoff references — Paper 027 stands on these
+foundations
+
+Read these foundation scrolls (Ch.1 S3) to follow
+the claims of this chapter with no prior knowledge,
+in this order: mean curvature and the second
+fundamental form (1.3.309); smooth submanifold
+(1.3.310); retraction and homotopy (1.3.311);
+convex function (1.3.312). Defined words coined by
+this chapter: link (1.3.313).
+Held ground the chapter prices against: the sphere
+and its dimensions (1.3.4, 1.3.9, 1.3.10); the
+fundamental group and covering ground the homotopy
+language stands on (1.3.12, 1.3.16, 1.3.17, 1.3.30);
+the variational ground — a functional and its
+critical points (1.3.97, 1.3.119, 1.3.124, 1.3.127);
+compactness and sequential compactness (1.3.186);
+curvature in the connection sense, a different
+tensor, priced as shape at the founding (1.3.195);
+the hypersurface in the algebraic sense (1.3.237,
+1.3.242); limits and the supremum (1.3.236, 1.3.4).
+The chapter's own concepts stand at 1.2.370-1.2.381
+(cluster AJ); its two theorems are spent nowhere
+else in the book yet."""),
 ]
 
 def main():
