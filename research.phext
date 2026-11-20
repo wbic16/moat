@@ -23617,14 +23617,15 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-030, Fringe F001 and Studies S001-S016, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 418 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK and AL, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-031, Fringe F001 and Studies S001-S016, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 457 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM and AN, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
 - 1.1.1/1.1.1/1.2.330 — Concept: The global-null counterexample — the guarantee fails, certified and verified [verified]
 - 1.1.1/1.1.1/1.2.418 — Concept: exact rational verification — the [verified]
 - 1.1.1/1.1.1/1.2.428 — Concept: the unmeasured country: state [verified]
+- 1.1.1/1.1.1/1.2.456 — Concept: the tufazip result — Paper 031's [verified]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -23965,12 +23966,16 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.338 — Foundation: tracing a program — following [stipulation]
 - 1.1.1/1.1.1/1.3.339 — Defined word: wrongness — the state of [stipulation]
 - 1.1.1/1.1.1/1.3.340 — Defined word: untangling — the reliable [stipulation]
+- 1.1.1/1.1.1/1.3.341 — Foundation: lossless compression To compress [stipulation]
+- 1.1.1/1.1.1/1.3.342 — Foundation: arithmetic coding A way of [stipulation]
+- 1.1.1/1.1.1/1.3.343 — Foundation: cross-entropy (the price of a [stipulation]
+- 1.1.1/1.1.1/1.3.344 — Defined word: payload In the sense of [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 162 held in all (137 stated in the work, 25 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
+- 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
-- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 225 foundations, the Defined Words register (113 coined words), and the 47 standoff companions, as one area (counts repaired at Restructure Pass #21 on the built phext's own count) [stipulation]
+- 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 228 foundations, the Defined Words register (114 coined words), and the 48 standoff companions, as one area (counts repaired at Restructure Pass #21 on the built phext's own count) [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 150 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 151 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -24093,6 +24098,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/48.1.1 — Study S016 source record: the SQL diagnosis — Will's direction, Cristina A.C.'s seed and the origin fact (the skill began as Will accepting her challenge publicly, 2026-11-20), the sources read at human pace, and the study's four legs [verified]
 - 1.1.1/1.1.1/48.1.6 — Author check — Study S016 (charter rule 15) [verified]
 - 1.1.1/1.1.1/48.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/49.1.6 — Paper 031 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/49.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -24105,7 +24112,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v44: Emise's one-story synthesis of Papers 001-030, Fringe F001 and Studies S001-S016 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v45: Emise's one-story synthesis of Papers 001-031, Fringe F001 and Studies S001-S016 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -24544,6 +24551,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.444 — Concept: the life of a query is a state [synthesis]
 - 1.1.1/1.1.1/1.2.445 — Concept: the cost question stands open — [open]
 - 1.1.1/1.1.1/1.2.446 — Concept: fork and read the delta [synthesis]
+- 1.1.1/1.1.1/1.2.447 — Concept: prediction is compression — the [attributed]
+- 1.1.1/1.1.1/1.2.448 — Concept: the total-artifact rule — the [attributed]
+- 1.1.1/1.1.1/1.2.449 — Concept: learning without transferring the [attributed]
+- 1.1.1/1.1.1/1.2.450 — Concept: replay — re-training on text [attributed]
+- 1.1.1/1.1.1/1.2.451 — Concept: the smaller vocabulary wins — [attributed]
+- 1.1.1/1.1.1/1.2.452 — Concept: an optimal size for a fixed [attributed]
+- 1.1.1/1.1.1/1.2.453 — Concept: the prior must pay for itself — [attributed]
+- 1.1.1/1.1.1/1.2.454 — Concept: shared blocks, copied apart — the [attributed]
+- 1.1.1/1.1.1/1.2.455 — Concept: the better predictor can lose — [attributed]
+- 1.1.1/1.1.1/1.2.457 — Concept: compression as a measure of [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -24778,6 +24795,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/48.1.5 — Study S016 delta: twenty-eight concepts (1.2.419-1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle not moved [attributed]
 - 1.1.1/1.1.1/48.2.1 — House synthesis [synthesis]: Cristina A.C.'s seed claims weighed against the benchmark record (the convergence on her reason recorded, not merged), Will's four claims weighed, the three-stage tension stated, the cost question's verdict Unknown, and the full test design — raw vs phext reading, fork-and-read-the-delta — with what result moves which claim [synthesis]
 - 1.1.1/1.1.1/48.2.2 — Open questions — Study S016 (Q153-Q158 of [open]
+- 1.1.1/1.1.1/49.1.1 — Paper 031 delta: tufazip: Learning to Compress a Billion Bytes of Wikipedia -- eleven concepts (1.2.447-1.2.457), no revision, cluster AN founded (compression: prediction priced in bytes), taken in as a paper posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat [attributed]
+- 1.1.1/1.1.1/49.1.2 — Paper 031 — the formal core: the equivalence, the shared training, and the machines [attributed]
+- 1.1.1/1.1.1/49.1.3 — Paper 031 — the experiments: ablations, and the transfer audit [attributed]
+- 1.1.1/1.1.1/49.1.4 — Paper 031 — results map [attributed]
+- 1.1.1/1.1.1/49.1.5 — Paper 031 — the delta: cluster AN, and the axis judgment [attributed]
+- 1.1.1/1.1.1/49.2.1 — Paper 031 — synthesis: the artifact is the unit [synthesis] [synthesis]
+- 1.1.1/1.1.1/49.2.2 — Paper 031 — Open questions Q159-Q162 [open]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
