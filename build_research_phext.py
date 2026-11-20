@@ -23625,6 +23625,33 @@ sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
 
+The counts at the drawing of Paper 031
+(2026-11-20): the phext stands at 1,187
+scrolls and the living registry exact at
+1,187 — True 490 (406 by definition, 84 by
+receipt), Unknown 690 (601 by the say-so of
+a source, 53 reasoned links, 34 open
+questions, 2 weighed estimates), False 0,
+Fiction 7. The additions of the drawing:
+eleven concepts, three foundations, one
+defined word, and the nine scrolls of a
+chapter — twenty-four first entries. No held
+scroll was carried in a new form, and no
+standing moved: the concepts stand as their
+bases stand — ten Unknown by attribution and
+one True by receipt, the benchmark-table
+check of 1.2.456. The chapter's own scrolls
+stand as their kinds stand: the record, the
+formal core, the experiments, the results
+map and the delta attributed; the author
+check by receipt — the checks as run; the
+synthesis a reasoned link; the open questions
+open; the standoff references stipulation.
+No restructuring pass fell in this taking-in.
+Nothing the model carries has yet been found
+against, and it still holds no worked example
+of its own making.
+
 The counts at the drawing of Study S016
 (2026-11-20): the phext stands at 1,163
 scrolls and the living registry exact at
