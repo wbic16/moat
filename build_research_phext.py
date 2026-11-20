@@ -48710,13 +48710,14 @@ as a source study, and draws no novelty. On
 2026-11-20 Will directed the question from
 the main chat, where an SQL legacy skill and
 a new corpus, sql.phext, are being built
-(task 39.4.10/6.5.9/5.6.11 there): why do
+(the main chat's task 39.4.10 /
+6.5.9 / 5.6.11): why do
 large language models handle SQL poorly —
 and, by his addition minutes later, first:
 how do humans learn to read, analyze, and
 improve SQL scripts and stored procedures.
 The MOAT legs of that work are this study
-(task 23.5.6/7.6.10/7.6.9).
+(task 23.5.6 / 7.6.10 / 7.6.9).
 
 The seed is a public challenge. On
 2026-11-20, at 07:23 CST, Will answered
