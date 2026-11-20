@@ -50562,7 +50562,7 @@ is why the founding is small and the ground
 is real."""),
  ("scroll", """
 
-# Paper 031 — open questions
+# Paper 031 — Open questions Q159-Q162
 
 Q159. What sets the optimal size for a fixed
 document (1.2.452)? The piece's hypothesis
@@ -50611,7 +50611,7 @@ compute-optimal replay, the way there is a
 compute-optimal size (Q159)?"""),
  ("section", """
 
-# Paper 031 — standoff references
+# Standoff references — Paper 031 stands on these foundations
 
 The piece: Tommy He, 'tufazip: Learning to
 Compress a Billion Bytes of Wikipedia', Tufa
