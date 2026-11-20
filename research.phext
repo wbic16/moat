@@ -6610,27 +6610,59 @@ four questions opened (Q149-Q152). The
 sensitivity alternative stands recorded in
 the delta as the protocol requires (twelve
 concepts at the coarser grain, Index 12/416 =
-0.0288), and the score, when it is computed
-by script in the scoring pass, is reported
-both ways. The weighing of the paper stands
+0.0288), and the score is reported both ways.
+The weighing of the paper stands
 in the ledger (1.1.4) as bookkeeping: the
 Oracle held at about 62% (55-70) — TRUE
 exercised by the house's recomputation of the
 verification leg of Appendix A, no gate
-moving. The score figures for this paper are
-entered separately, in the scoring pass, from
-the script's output; no figure of this list
-moves on this entry. The running tally of the
-sample, against the criteria fixed in
-advance: ten slots taken of twelve; six
-papers scored (020, 021, 023, 024, 026, 028;
-slots 3, 6 and 8, Papers 022, 025 and 027,
-carry no seal and no score), Paper 030's
-score standing to be entered in its pass; the
-far stratum stands at one of its three picks,
-so no axis-positive paper has yet arrived in
-the sample and the axis part stands untested,
-as the protocol provides. Ten papers of
+moving. SCORE: computed by script in this
+scoring pass from the filed record, with the
+null predictors beside it (score_p030.py; the
+full record stands in the quest log). The
+Index miss: sealed 0.0194, filed 0.0335, an
+absolute error of 0.0141, and the sealed 80%
+Index interval [0.012, 0.029] does not cover
+the filed Index (tally: Index 2 of 7, counts
+3 of 7; the count interval does not cover
+either, fourteen filed against the sealed
+eight, a signed error of +6, against the
+sealed five to twelve). The rolling mean of
+the Index miss over the last ten scored
+papers moves from 0.0123 to 0.0137. On this
+paper the skim's Index error stands above
+the expanding-mean null and below the other
+two (N1 0.0165, N2 0.0092, N3 0.0223 — N3 at
+its global-mean fallback, this paper founding
+cluster AL, so no scored same-cluster past
+exists); on counts the nulls stand at N1
+7.26, N2 1.89 and N3 3.28 against the skim's
+6, and on the axis the nulls' Brier scores
+stand at N1 0.0025, N2 0.0023 and N3 0.0494
+against the skim's 0.0225. The links stand
+at sixteen within against ten foretold
+(error +6) and none across against one
+foretold (error -1); four questions opened
+against three foretold; the revision
+foretold at zero landed at zero, exact
+(0/0). The coarser sensitivity filing —
+twelve concepts, Index 0.0288 — misses the
+Index by 0.0094, and both its intervals
+cover. The axis Brier stands at 0.0225 on
+the sealed 0.15, the filing no axis. The
+running tally of the sample, against the
+criteria fixed in advance: ten slots taken
+of twelve; seven papers scored (020, 021,
+023, 024, 026, 028, 030; slots 3, 6 and 8,
+Papers 022, 025 and 027, carry no seal and
+no score); the Index interval covered on
+two of the seven, the count interval on
+three of the seven; the far stratum stands
+at one of its three picks, so no
+axis-positive paper has yet arrived in the
+sample (axis-positive papers 0) and the axis
+part stands untested, as the protocol
+provides (section 5.4). Ten papers of
 twelve is a line, not a verdict; the criteria
 stand fixed in advance and are judged on the
 twelve.
