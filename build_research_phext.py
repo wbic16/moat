@@ -22433,8 +22433,8 @@ in syntax (the shape statements take), in
 types, and in the library of functions each
 engine offers; a statement correct in one
 dialect may fail, or worse, quietly mean
-something else in another. Portability of
-skill between dialects is an empirical
+something else in another. Whether skill
+carries between dialects is an empirical
 question, and Chapter 48 carries its
 measurement. Source: Study S016."""),
     ("scroll", """
