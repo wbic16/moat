@@ -6,12 +6,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 63554,
-  "title": "World-model narrative \u2014 v43 (after Paper 030, 2026-11-20)"
+  "chars": 64376,
+  "title": "World-model narrative \u2014 v44 (after Study S016, 2026-11-20)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 38792,
+  "chars": 39599,
   "title": "Source index"
  },
  {
@@ -21,7 +21,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 102307,
+  "chars": 106221,
   "title": "Concept map and restructuring log"
  },
  {
@@ -2120,6 +2120,146 @@
   "title": "Concept: exact rational verification \u2014 the"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.419",
+  "chars": 810,
+  "title": "Concept: schema linking is the largest"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.420",
+  "chars": 583,
+  "title": "Concept: misunderstanding the content of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.421",
+  "chars": 696,
+  "title": "Concept: the realism cliff \u2014 the fall in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.422",
+  "chars": 644,
+  "title": "Concept: the meaning lives outside the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.423",
+  "chars": 856,
+  "title": "Concept: dialect fragmentation \u2014 SQL is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.424",
+  "chars": 686,
+  "title": "Concept: silent wrongness \u2014 an incorrect"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.425",
+  "chars": 683,
+  "title": "Concept: the comprehension gradient \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.426",
+  "chars": 648,
+  "title": "Concept: generation is not execution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.427",
+  "chars": 978,
+  "title": "Concept: correct but slow \u2014 a generated"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.428",
+  "chars": 868,
+  "title": "Concept: the unmeasured country: state"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.429",
+  "chars": 678,
+  "title": "Concept: a practitioner's claim \u2014 AI is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.430",
+  "chars": 724,
+  "title": "Concept: a practitioner's claim \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.431",
+  "chars": 703,
+  "title": "Concept: a practitioner's claim \u2014 most"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.432",
+  "chars": 598,
+  "title": "Concept: a practitioner's claim \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.433",
+  "chars": 677,
+  "title": "Concept: Will's suspicion \u2014 all they need"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.434",
+  "chars": 673,
+  "title": "Concept: Will's mechanism \u2014 multiversal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.435",
+  "chars": 622,
+  "title": "Concept: Will's reason \u2014 because time is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.436",
+  "chars": 719,
+  "title": "Concept: Will's binding \u2014 once you solve"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.437",
+  "chars": 902,
+  "title": "Concept: the program model \u2014 the first of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.438",
+  "chars": 727,
+  "title": "Concept: the situation model \u2014 the second"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.439",
+  "chars": 815,
+  "title": "Concept: plans and beacons \u2014 experts read"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.440",
+  "chars": 817,
+  "title": "Concept: tracing, the prerequisite skill \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.441",
+  "chars": 724,
+  "title": "Concept: two ways to study before a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.442",
+  "chars": 959,
+  "title": "Concept: human SQL errors are semantic,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.443",
+  "chars": 1276,
+  "title": "Concept: the three-stage reading of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.444",
+  "chars": 860,
+  "title": "Concept: the life of a query is a state"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.445",
+  "chars": 711,
+  "title": "Concept: the cost question stands open \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.446",
+  "chars": 765,
+  "title": "Concept: fork and read the delta"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
   "chars": 5775,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
@@ -3750,13 +3890,83 @@
   "title": "Defined word: gap (spectral gap) In the sense"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.327",
+  "chars": 513,
+  "title": "Foundation: database, table, row, column"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.328",
+  "chars": 491,
+  "title": "Foundation: query and answer \u2014 a query is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.329",
+  "chars": 477,
+  "title": "Foundation: database schema \u2014 the schema"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.330",
+  "chars": 416,
+  "title": "Foundation: schema linking \u2014 the step in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.331",
+  "chars": 548,
+  "title": "Foundation: benchmark and execution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.332",
+  "chars": 498,
+  "title": "Foundation: dialect \u2014 one of the family of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.333",
+  "chars": 570,
+  "title": "Foundation: stored procedure and trigger"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.334",
+  "chars": 447,
+  "title": "Foundation: transaction \u2014 a transaction is"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.335",
+  "chars": 467,
+  "title": "Foundation: side effect \u2014 a change a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.336",
+  "chars": 501,
+  "title": "Foundation: query plan \u2014 before a database"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.337",
+  "chars": 520,
+  "title": "Foundation: mental model \u2014 the working"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.338",
+  "chars": 429,
+  "title": "Foundation: tracing a program \u2014 following"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.339",
+  "chars": 307,
+  "title": "Defined word: wrongness \u2014 the state of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.340",
+  "chars": 345,
+  "title": "Defined word: untangling \u2014 the reliable"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 42014,
+  "chars": 43233,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 57929,
+  "chars": 59897,
   "title": "Registry: True"
  },
  {
@@ -3766,7 +3976,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 68697,
+  "chars": 72477,
   "title": "Registry: Unknown"
  },
  {
@@ -3776,7 +3986,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.6",
-  "chars": 33019,
+  "chars": 33668,
   "title": "Registry: transitions and receipts"
  },
  {
@@ -3786,12 +3996,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 89322,
+  "chars": 91004,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21311,
+  "chars": 21617,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
@@ -3801,12 +4011,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 36029,
+  "chars": 37007,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 41167,
+  "chars": 43652,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5558,5 +5768,50 @@
   "coordinate": "1.1.1/1.1.1/47.3.1",
   "chars": 830,
   "title": "Standoff references \u2014 Paper 030 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.1",
+  "chars": 3205,
+  "title": "Study S016 \u2014 the SQL diagnosis: source record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.2",
+  "chars": 3770,
+  "title": "The diagnosis from the literature \u2014 why"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.3",
+  "chars": 3439,
+  "title": "The human path \u2014 how people learn to"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.4",
+  "chars": 5565,
+  "title": "The life of a query [synthesis] \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.5",
+  "chars": 4055,
+  "title": "Delta \u2014 what Study S016 adds"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.1.6",
+  "chars": 1504,
+  "title": "Author check \u2014 Study S016 (charter rule 15)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.2.1",
+  "chars": 6306,
+  "title": "Synthesis [synthesis] \u2014 the seed claims"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.2.2",
+  "chars": 2060,
+  "title": "Open questions \u2014 Study S016 (Q153-Q158 of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/48.3.1",
+  "chars": 1423,
+  "title": "Standoff references \u2014 Study S016 stands"
  }
 ]
