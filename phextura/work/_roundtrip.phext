@@ -6634,27 +6634,59 @@ four questions opened (Q149-Q152). The
 sensitivity alternative stands recorded in
 the delta as the protocol requires (twelve
 concepts at the coarser grain, Index 12/416 =
-0.0288), and the score, when it is computed
-by script in the scoring pass, is reported
-both ways. The weighing of the paper stands
+0.0288), and the score is reported both ways.
+The weighing of the paper stands
 in the ledger (1.1.1/1.1.1/1.1.4) as bookkeeping: the
 Oracle held at about 62% (55-70) — TRUE
 exercised by the house's recomputation of the
 verification leg of Appendix A, no gate
-moving. The score figures for this paper are
-entered separately, in the scoring pass, from
-the script's output; no figure of this list
-moves on this entry. The running tally of the
-sample, against the criteria fixed in
-advance: ten slots taken of twelve; six
-papers scored (020, 021, 023, 024, 026, 028;
-slots 3, 6 and 8, Papers 022, 025 and 027,
-carry no seal and no score), Paper 030's
-score standing to be entered in its pass; the
-far stratum stands at one of its three picks,
-so no axis-positive paper has yet arrived in
-the sample and the axis part stands untested,
-as the protocol provides. Ten papers of
+moving. SCORE: computed by script in this
+scoring pass from the filed record, with the
+null predictors beside it (score_p030.py; the
+full record stands in the quest log). The
+Index miss: sealed 0.0194, filed 0.0335, an
+absolute error of 0.0141, and the sealed 80%
+Index interval [0.012, 0.029] does not cover
+the filed Index (tally: Index 2 of 7, counts
+3 of 7; the count interval does not cover
+either, fourteen filed against the sealed
+eight, a signed error of +6, against the
+sealed five to twelve). The rolling mean of
+the Index miss over the last ten scored
+papers moves from 0.0123 to 0.0137. On this
+paper the skim's Index error stands above
+the expanding-mean null and below the other
+two (N1 0.0165, N2 0.0092, N3 0.0223 — N3 at
+its global-mean fallback, this paper founding
+cluster AL, so no scored same-cluster past
+exists); on counts the nulls stand at N1
+7.26, N2 1.89 and N3 3.28 against the skim's
+6, and on the axis the nulls' Brier scores
+stand at N1 0.0025, N2 0.0023 and N3 0.0494
+against the skim's 0.0225. The links stand
+at sixteen within against ten foretold
+(error +6) and none across against one
+foretold (error -1); four questions opened
+against three foretold; the revision
+foretold at zero landed at zero, exact
+(0/0). The coarser sensitivity filing —
+twelve concepts, Index 0.0288 — misses the
+Index by 0.0094, and both its intervals
+cover. The axis Brier stands at 0.0225 on
+the sealed 0.15, the filing no axis. The
+running tally of the sample, against the
+criteria fixed in advance: ten slots taken
+of twelve; seven papers scored (020, 021,
+023, 024, 026, 028, 030; slots 3, 6 and 8,
+Papers 022, 025 and 027, carry no seal and
+no score); the Index interval covered on
+two of the seven, the count interval on
+three of the seven; the far stratum stands
+at one of its three picks, so no
+axis-positive paper has yet arrived in the
+sample (axis-positive papers 0) and the axis
+part stands untested, as the protocol
+provides (section 5.4). Ten papers of
 twelve is a line, not a verdict; the criteria
 stand fixed in advance and are judged on the
 twelve.
@@ -51713,7 +51745,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "13d997d461c5b4084060180c4e6d4ed21a9be66b4f7ecce9586b9eabfa235f95",
+ "phext_sha256": "9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -60615,13 +60647,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 13d997d461c5b4084060180c4e6d4ed21a9be66b4f7ecce9586b9eabfa235f95
+source: research.phext sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f
 source-scrolls: 1112
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 13d997d461c5b4084060180c4e6d4ed21a9be66b4f7ecce9586b9eabfa235f95
+source: research.phext sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -60641,7 +60673,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 950
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:1609af07cf3c52fca4e62bbb78c2be62
+corpus-checksum: xxh3-128:4f2e21103155bf367b3b69f2dd402413
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -61596,7 +61628,7 @@ word:variational -> 1.1.1/1.1.1/1.3.155
 word:vierbein -> 1.1.1/1.1.1/1.3.204
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 950 keys at conversion from source sha256 13d997d461c5b408 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 950 keys at conversion from source sha256 9aa1807f42b5ae12 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger

@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 61119,
-  "title": "World-model narrative \u2014 v41 (after Paper 028, 2026-11-19)"
+  "chars": 63554,
+  "title": "World-model narrative \u2014 v43 (after Paper 030, 2026-11-20)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 36199,
+  "chars": 38792,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 50838,
+  "chars": 54036,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 95926,
+  "chars": 102307,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 53669,
+  "chars": 58054,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2000,8 +2000,128 @@
   "title": "Concept: free-boundary convergence \u2014 quadratic"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.395",
+  "chars": 789,
+  "title": "Concept: Invisible XML (ixml) \u2014 a method for"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.396",
+  "chars": 784,
+  "title": "Concept: marking \u2014 the ^ of an ixml grammar,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.397",
+  "chars": 1013,
+  "title": "Concept: round-tripping and its limit \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.398",
+  "chars": 912,
+  "title": "Concept: serialisation by tree walking, and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.399",
+  "chars": 1043,
+  "title": "Concept: Earley parsing as a serialised"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.400",
+  "chars": 982,
+  "title": "Concept: representation neutrality \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.401",
+  "chars": 914,
+  "title": "Concept: grammar normalisation \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.402",
+  "chars": 931,
+  "title": "Concept: the normalised grammar as a data"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.403",
+  "chars": 917,
+  "title": "Concept: the subset corollary \u2014 the paper's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.404",
+  "chars": 968,
+  "title": "Concept: format conversion \u2014 the paper's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.405",
+  "chars": 746,
+  "title": "Concept: the periodic Anderson-Bernoulli"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.406",
+  "chars": 763,
+  "title": "Concept: the minimal background period \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.407",
+  "chars": 811,
+  "title": "Concept: the explicit period-three model \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.408",
+  "chars": 988,
+  "title": "Concept: stability under parameter"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.409",
+  "chars": 987,
+  "title": "Concept: the eight three-step blocks \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.410",
+  "chars": 959,
+  "title": "Concept: the transverse heteroclinic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.411",
+  "chars": 1047,
+  "title": "Concept: transversality by the Wronskian \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.412",
+  "chars": 1035,
+  "title": "Concept: the interval towers \u2014 three families"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.413",
+  "chars": 997,
+  "title": "Concept: the strict window and integer scale"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.414",
+  "chars": 924,
+  "title": "Concept: the multicone and eventual strict"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.415",
+  "chars": 974,
+  "title": "Concept: the common spectrum \u2014 the paper's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.416",
+  "chars": 968,
+  "title": "Concept: spectral exclusion by uniform"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.417",
+  "chars": 1104,
+  "title": "Concept: trace zeros of periodic words \u2014 how"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.418",
+  "chars": 1166,
+  "title": "Concept: exact rational verification \u2014 the"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 5445,
+  "chars": 5775,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3585,13 +3705,58 @@
   "title": "Defined word: conormal The unit vector at a"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.318",
+  "chars": 768,
+  "title": "Foundation: grammar A set of rules for"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.319",
+  "chars": 728,
+  "title": "Foundation: parse tree The tree of a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.320",
+  "chars": 630,
+  "title": "Foundation: schema A definition of the shapes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.321",
+  "chars": 719,
+  "title": "Defined word: refinement In the sense of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.322",
+  "chars": 862,
+  "title": "Foundation: spectrum of an operator An"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.323",
+  "chars": 813,
+  "title": "Foundation: transfer matrix Many rules that"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.324",
+  "chars": 724,
+  "title": "Foundation: hyperbolic matrix in SL(2,R)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.325",
+  "chars": 686,
+  "title": "Foundation: Bernoulli disorder A Bernoulli"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.326",
+  "chars": 840,
+  "title": "Defined word: gap (spectral gap) In the sense"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 39040,
+  "chars": 42014,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 56763,
+  "chars": 57929,
   "title": "Registry: True"
  },
  {
@@ -3601,7 +3766,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 64910,
+  "chars": 68697,
   "title": "Registry: Unknown"
  },
  {
@@ -3621,27 +3786,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 84974,
+  "chars": 89322,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 20758,
+  "chars": 21311,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 11771,
+  "chars": 12299,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 33508,
+  "chars": 36029,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 38395,
+  "chars": 41167,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5303,5 +5468,95 @@
   "coordinate": "1.1.1/1.1.1/45.3.1",
   "chars": 995,
   "title": "Standoff references \u2014 Paper 028 stands on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.1",
+  "chars": 2767,
+  "title": "Paper 029 \u2014 Data Just Wants to Be"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.2",
+  "chars": 2303,
+  "title": "Paper 029 \u2014 the formal core: the technique"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.3",
+  "chars": 3712,
+  "title": "Paper 029 \u2014 the formal core: the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.4",
+  "chars": 2655,
+  "title": "Paper 029 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.5",
+  "chars": 6125,
+  "title": "Paper 029 \u2014 the delta: what this adds, and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.1.6",
+  "chars": 2653,
+  "title": "Paper 029 \u2014 author check (charter rule 15):"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.2.1",
+  "chars": 2021,
+  "title": "Paper 029 \u2014 synthesis: the book's own"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.2.2",
+  "chars": 2373,
+  "title": "Paper 029 \u2014 Open questions Q145-Q148"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/46.3.1",
+  "chars": 965,
+  "title": "Standoff references \u2014 Paper 029 stands on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.1",
+  "chars": 2312,
+  "title": "Paper 030 \u2014 The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models (Chen"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.2",
+  "chars": 1755,
+  "title": "Paper 030 \u2014 the formal core: the operator, the blocks, and the connection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.3",
+  "chars": 2324,
+  "title": "Paper 030 \u2014 the formal core: towers, the window, the multicone, and the two certifications"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.4",
+  "chars": 2363,
+  "title": "Paper 030 \u2014 the results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.5",
+  "chars": 5854,
+  "title": "Paper 030 \u2014 the delta: what this adds, and what was checked"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.1.6",
+  "chars": 1927,
+  "title": "Paper 030 \u2014 author check (charter rule 15): no evidence found, by checks Emise ran at intake"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.2.1",
+  "chars": 1659,
+  "title": "Paper 030 \u2014 synthesis: a country of spectra [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.2.2",
+  "chars": 1950,
+  "title": "Paper 030 \u2014 Open questions Q149-Q152"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/47.3.1",
+  "chars": 830,
+  "title": "Standoff references \u2014 Paper 030 stands on these foundations"
  }
 ]

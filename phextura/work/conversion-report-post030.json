@@ -1,6 +1,6 @@
 {
- "source": "../research.phext",
- "source_sha256": "13d997d461c5b4084060180c4e6d4ed21a9be66b4f7ecce9586b9eabfa235f95",
+ "source": "/home/hatch/workspace/research-tracker/research.phext",
+ "source_sha256": "9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -34,7 +34,7 @@
   },
   "1.1.1/1.1.1/1.1.6": {
    "cls": "detection-list",
-   "src_chars": 56738,
+   "src_chars": 58054,
    "rewrites": 32,
    "key": "section:detection-list"
   },
@@ -6683,13 +6683,13 @@
  },
  "rewrites": 9774,
  "out": "work/research-post030.phextura",
- "out_sha256": "9a66b1a197c058aaafb76e85ae840522aa641ca213ab3ee557f354d68cfb77ba",
- "out_bytes": 3117375,
+ "out_sha256": "b2d2b55d6b04883e22ba773d7049b66568b41e0aa9e980f8f0dfb4cbd686cbcf",
+ "out_bytes": 3118697,
  "out_scrolls": 1167,
  "body_scrolls": 1112,
  "bibentries": 46,
  "keyed_objects": 950,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 0.72
+ "seconds": 0.75
 }
