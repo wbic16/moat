@@ -6609,6 +6609,58 @@ part stands untested, as the protocol provides.
 Nine papers of twelve is a line, not a verdict;
 the criteria stand fixed in advance and are
 judged on the twelve.
+
+A PAPER OF THE TEST, SEALED AND FILED — Paper
+030, 'The Minimal Background Period for
+Infinitely Many Spectral Gaps in
+Anderson-Bernoulli Models' (Chen & Li), taken
+in 2026-11-20 (Chapter 47): the first paper
+of the far stratum — a pick of the day's
+scan, chosen by the mechanical rule of that
+stratum from the scan's shortlist; ten of the
+twelve stand taken in. The seal stands in the
+quest log, committed blind before any
+full-text access: eight new concepts foreseen
+(interval 5 to 12), no revision, the axis at
+probability 0.15, the Index at 0.0194
+(interval 0.012 to 0.029), ten links within
+the cluster and one across, three questions,
+and the Oracle held at about 62% (55-70),
+entered in the ledger as bookkeeping. FILED
+ACTUALS, entered here at filing: fourteen new
+concepts (1.2.405-1.2.418), no revision, no
+axis (the judgment written at 47.1.5, on the
+three grounds (a), (b) and (c) of the axis
+rule), the Index 14/418 = 0.0335, sixteen
+links within the cluster and none across,
+four questions opened (Q149-Q152). The
+sensitivity alternative stands recorded in
+the delta as the protocol requires (twelve
+concepts at the coarser grain, Index 12/416 =
+0.0288), and the score, when it is computed
+by script in the scoring pass, is reported
+both ways. The weighing of the paper stands
+in the ledger (1.1.4) as bookkeeping: the
+Oracle held at about 62% (55-70) — TRUE
+exercised by the house's recomputation of the
+verification leg of Appendix A, no gate
+moving. The score figures for this paper are
+entered separately, in the scoring pass, from
+the script's output; no figure of this list
+moves on this entry. The running tally of the
+sample, against the criteria fixed in
+advance: ten slots taken of twelve; six
+papers scored (020, 021, 023, 024, 026, 028;
+slots 3, 6 and 8, Papers 022, 025 and 027,
+carry no seal and no score), Paper 030's
+score standing to be entered in its pass; the
+far stratum stands at one of its three picks,
+so no axis-positive paper has yet arrived in
+the sample and the axis part stands untested,
+as the protocol provides. Ten papers of
+twelve is a line, not a verdict; the criteria
+stand fixed in advance and are judged on the
+twelve.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -22224,6 +22276,46 @@ sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
 
+The counts at the drawing of Paper 030
+(2026-11-20): the phext stands at 1112
+scrolls and the living registry exact at 1112
+— True 465 (386 by definition, 79 by
+receipt), Unknown 640 (560 by the say-so of a
+source, 47 reasoned links, 31 open questions,
+2 weighed estimates), False 0, Fiction 7. The
+additions of the drawing: fourteen concepts,
+four foundations, one defined word, and the
+nine scrolls of a chapter — twenty-eight
+first entries. No held scroll was carried in
+a new form, and no standing of a held scroll
+moved: thirteen of the fourteen concepts
+stand Unknown by attribution, as their source
+states them — the periodic Anderson-Bernoulli
+operator, the minimal background period, the
+explicit period-three model, stability under
+parameter perturbations, the eight three-step
+blocks, the transverse heteroclinic
+connection, transversality by the Wronskian,
+the interval towers, the strict window and
+integer scale matching, the multicone and
+eventual strict invariance, the common
+spectrum, spectral exclusion by uniform
+hyperbolicity, and trace zeros of periodic
+words — and the fourteenth, exact rational
+verification, stands True by receipt for its
+verified leg, the house's recomputation of
+Appendix A recorded at 47.1.5. The chapter's
+own scrolls stand as their kinds stand: the
+record, the two formal cores, the results
+map, the delta and the author check
+attributed — the paper read entire in HTML
+form, the checks as run; the house reading
+synthesis; the open questions open; the
+standoff references stipulation. Nothing the
+model carries has yet been found against, and
+it still holds no worked example of its own
+making.
+
 The counts at the drawing of Paper 029
 (2026-11-19, Restructure Pass #20 run with
 the taking-in): the phext stands at 1084
@@ -22374,12 +22466,13 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-029, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 404 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ and AK, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-030, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 418 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK and AL, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
 - 1.1.1/1.1.1/1.2.330 — Concept: The global-null counterexample — the guarantee fails, certified and verified [verified]
+- 1.1.1/1.1.1/1.2.418 — Concept: exact rational verification — the [verified]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -22701,12 +22794,17 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.319 — Foundation: parse tree The tree of a [stipulation]
 - 1.1.1/1.1.1/1.3.320 — Foundation: schema A definition of the shapes [stipulation]
 - 1.1.1/1.1.1/1.3.321 — Defined word: refinement In the sense of [stipulation]
+- 1.1.1/1.1.1/1.3.322 — Foundation: spectrum of an operator An [stipulation]
+- 1.1.1/1.1.1/1.3.323 — Foundation: transfer matrix Many rules that [stipulation]
+- 1.1.1/1.1.1/1.3.324 — Foundation: hyperbolic matrix in SL(2,R) [stipulation]
+- 1.1.1/1.1.1/1.3.325 — Foundation: Bernoulli disorder A Bernoulli [stipulation]
+- 1.1.1/1.1.1/1.3.326 — Defined word: gap (spectral gap) In the sense [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 143 drawn out under rule 13 (121 stated, 22 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
 - 1.1.1/1.1.1/1.5.4 — Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area [stipulation]
 - 1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.3 and 1.1.4 [verified]
-- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 135 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.5.6 — Area: Researchers — the 137 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -22825,6 +22923,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/44.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/45.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/46.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/47.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -22839,7 +22938,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v42: Emise's one-story synthesis of Papers 001-029, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v43: Emise's one-story synthesis of Papers 001-030, Fringe F001 and Studies S001-S015 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -23238,6 +23337,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.402 — Concept: the normalised grammar as a data [attributed]
 - 1.1.1/1.1.1/1.2.403 — Concept: the subset corollary — the paper's [attributed]
 - 1.1.1/1.1.1/1.2.404 — Concept: format conversion — the paper's [attributed]
+- 1.1.1/1.1.1/1.2.405 — Concept: the periodic Anderson-Bernoulli [attributed]
+- 1.1.1/1.1.1/1.2.406 — Concept: the minimal background period — the [attributed]
+- 1.1.1/1.1.1/1.2.407 — Concept: the explicit period-three model — [attributed]
+- 1.1.1/1.1.1/1.2.408 — Concept: stability under parameter [attributed]
+- 1.1.1/1.1.1/1.2.409 — Concept: the eight three-step blocks — the [attributed]
+- 1.1.1/1.1.1/1.2.410 — Concept: the transverse heteroclinic [attributed]
+- 1.1.1/1.1.1/1.2.411 — Concept: transversality by the Wronskian — [attributed]
+- 1.1.1/1.1.1/1.2.412 — Concept: the interval towers — three families [attributed]
+- 1.1.1/1.1.1/1.2.413 — Concept: the strict window and integer scale [attributed]
+- 1.1.1/1.1.1/1.2.414 — Concept: the multicone and eventual strict [attributed]
+- 1.1.1/1.1.1/1.2.415 — Concept: the common spectrum — the paper's [attributed]
+- 1.1.1/1.1.1/1.2.416 — Concept: spectral exclusion by uniform [attributed]
+- 1.1.1/1.1.1/1.2.417 — Concept: trace zeros of periodic words — how [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -23458,6 +23570,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/46.1.6 — Paper 029 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
 - 1.1.1/1.1.1/46.2.1 — Paper 029 — synthesis: the book's own [synthesis]
 - 1.1.1/1.1.1/46.2.2 — Paper 029 — Open questions Q145-Q148 [open]
+- 1.1.1/1.1.1/47.1.1 — Paper 030 delta: The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models -- fourteen concepts (1.2.405-1.2.418), no revision, cluster AL founded (spectral theory of random operators), taken in as a scored paper of the protocol fixed in advance (sample 10 of 12; far stratum 1 of 3), picked by the quest from the listings of the day [attributed]
+- 1.1.1/1.1.1/47.1.2 — Paper 030 — the formal core: the operator, the blocks, and the connection [attributed]
+- 1.1.1/1.1.1/47.1.3 — Paper 030 — the formal core: towers, the window, the multicone, and the two certifications [attributed]
+- 1.1.1/1.1.1/47.1.4 — Paper 030 — the results map [attributed]
+- 1.1.1/1.1.1/47.1.5 — Paper 030 — the delta: what this adds, and what was checked [attributed]
+- 1.1.1/1.1.1/47.1.6 — Paper 030 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
+- 1.1.1/1.1.1/47.2.1 — Paper 030 — synthesis: a country of spectra [synthesis] [synthesis]
+- 1.1.1/1.1.1/47.2.2 — Paper 030 — Open questions Q149-Q152 [open]
 """),
     ("scroll", """# Registry: Fiction
 
