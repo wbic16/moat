@@ -2441,7 +2441,8 @@ by Cristina A.C.'s public challenge, which
 Will accepted the same morning: 28 new
 canonical concepts (1.2.419-1.2.446, cluster
 AM founded), 12 new foundations
-(1.3.327-1.3.338), 0 defined words coined, 0
+(1.3.327-1.3.338), 2 defined words coined
+(1.3.339-1.3.340), 0
 canonical scrolls revised, 0 stated again.
 Restructure Pass #21 fell in this taking-in
 (the count at 446) and stands logged at
@@ -3499,7 +3500,7 @@ Python; kin, not one claim); 1.2.437 with
 model — Pennington's own cut: built at
 different times, under different drives, and
 merging them would file away the study's
-sharpest finding); 1.2.444 into the state
+central finding); 1.2.444 into the state
 machine country of 1.3.85 (the life of a
 query is a concept with its chapter home at
 48.1.4, not a foundation — the foundation
@@ -3509,12 +3510,12 @@ says this one); cluster AM into cluster AK
 working language read against living data,
 not the shape of languages; the kinship is
 recorded in AM's own entry and the countries
-stand apart). Splits: NONE. Retirements:
+stand apart). Splits: NONE. Retired:
 NONE. Area claims repaired on this pass's
 own counts: 1.5.2's machine count, stale
 since Paper 026, and 1.5.4's foundation and
 coined-word counts, re-grounded at 162
-machines held, 225 foundations, 111 coined
+machines held, 225 foundations, 113 coined
 words, 47 standoff companions. Registry
 re-proved in Lean at this taking-in
 (registry accurate; total, unique and
@@ -5589,7 +5590,8 @@ understanding; correct but slow; the
 unmeasured country of state over time; a
 practitioner's four claims, filed as
 testimony (AI spectacularly bad at complex
-SQL; the reason is specificity; most humans
+SQL; the reason standing in the
+data model and the business logic; most humans
 barely understand it either; untangling
 legacy SQL is worth a fortune); Will's four,
 filed as attributed (the suspicion that all
@@ -5625,7 +5627,8 @@ comprehension literature of 1983-2019.
 Restructure Pass #21 stands in the log
 above. Standoff map for cluster AM
 (1.2.419-1.2.446): foundations
-1.3.327-1.3.338; no defined words coined.
+1.3.327-1.3.338; defined words
+1.3.339-1.3.340.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -17743,7 +17746,7 @@ arXiv:2411.07763). NEW in Study S016."""),
 Concept: misunderstanding the content of
 the database — the second failure of the
 BIRD error study, 40.8% of sampled errors:
-the model recalls the database's structure
+the model remembers the database's structure
 wrongly, invents schema items that are not
 there, or predicts values the database does
 not hold. The failure grows with the size of
@@ -17937,7 +17940,7 @@ via X, 2026-11-20. NEW in Study S016."""),
     ("scroll", """
 
 Concept: a practitioner's claim — the
-reason is specificity: SQL is specific to the
+reason: SQL is specific to the
 data model and the business logic, so a
 reader who does not hold this business and
 this model cannot read its SQL. Filed as
@@ -18007,7 +18010,7 @@ priced question kind by question kind. Until
 that test runs, nothing in this book carries
 the claim further than he put it. Source:
 Will Bickford, directed in the SQL legacy
-tasking, 2026-11-20. NEW in Study S016."""),
+task, 2026-11-20. NEW in Study S016."""),
     ("scroll", """
 
 Concept: Will's mechanism — multiversal
@@ -18024,7 +18027,7 @@ instrument that could move it is the
 fork-and-read-the-delta test designed at
 48.2.1, which prices effect prediction with
 and without the delta laid out. Source: Will
-Bickford, directed in the SQL legacy tasking,
+Bickford, directed in the SQL legacy task,
 2026-11-20. NEW in Study S016."""),
     ("scroll", """
 
@@ -18041,7 +18044,7 @@ say-so (2026-11-20). It is the leg of his
 argument the NetHack work also stands on
 (1.2.436), and the test at 48.2.1 prices its
 SQL face. Source: Will Bickford, directed in
-the SQL legacy tasking, 2026-11-20. NEW in
+the SQL legacy task, 2026-11-20. NEW in
 Study S016."""),
     ("scroll", """
 
@@ -18060,7 +18063,7 @@ the instrument that could move it is a
 transfer test — whether effect-modelling
 skill gained in one country shows up in the
 other — named at Q156. Source: Will Bickford,
-directed in the SQL legacy tasking,
+directed in the SQL legacy task,
 2026-11-20. NEW in Study S016."""),
     ("scroll", """
 
@@ -18110,8 +18113,8 @@ Study S016."""),
 
 Concept: plans and beacons — experts read
 code by matching it against plans: known
-patterns of action a programmer recognises
-the way a chess player recognises a position.
+patterns of action a programmer recognizes
+the way a chess player recognizes a position.
 Ruven Brooks named the beacons (1983): the
 surface marks — a telling variable name, a
 characteristic shape — by which a plan is
@@ -18122,8 +18125,7 @@ conventions, and experts lean on them so
 hard that swapping two variable names drops
 expert performance to the novice level.
 Their second warning is the one legacy SQL
-lives under: plans can be delocalized —
-spread across distant parts of the code, so
+lives under: plans can be spread across distant parts of the code, so
 no single reading place holds them. Source:
 Brooks (1983); Soloway and Ehrlich,
 'Expectations and dysfunctional code'
@@ -18185,9 +18187,9 @@ expected rows and duplicate answers — and
 errors against the task, where the query
 runs and answers a neighbouring question.
 Taipalus and Perälä found the pattern in
-students' final attempts: logical errors and
-complications — extra tables, extra
-conditions — are the most persistent, the
+students' final attempts: logical errors — and the
+extra tables and extra conditions that ride
+along with them — are the most persistent, the
 errors still standing when the syntax is
 long fixed. The human failure profile and
 the machine failure profile of 1.2.424 rhyme:
@@ -18204,7 +18206,7 @@ READ (recognise what a statement touches and
 does), ANALYZE (trace its effects over time),
 IMPROVE (change it safely). The literature
 skimmed does not draw the three stages as
-three coequal skills. What it draws: two
+three equal skills. What it draws: two
 models inside comprehension, the second
 driven by the task to modify (1.2.437,
 1.2.438); tracing as a distinct measurable
@@ -18217,7 +18219,7 @@ IMPROVE is modification. As an order of
 teaching, the split has support — the PRIMM
 sequence runs predict, run, investigate,
 modify, make. As a claim that the three are
-separate faculties with separate failure
+separate skills with separate failure
 modes, it stands in tension with the
 literature's own cuts, and the tension is
 filed, not smoothed: the failure modes the
@@ -18238,7 +18240,7 @@ schema, planned against statistics, executed
 inside a transaction, and its effects live
 on in the data after it, sometimes firing
 further queries from triggers, sometimes
-half-landed when it fails, and always ageing
+half-landed when it fails, and always growing old
 as the schema and the statistics drift away
 from the snapshots it was bound and planned
 against. The machine is implicit — no part
@@ -18256,7 +18258,7 @@ NEW in Study S016."""),
 Concept: the cost question stands open —
 which AI SQL failure costs most in practice:
 misreading existing SQL, plausible-but-wrong
-generation, or unseen performance cliffs.
+generation, or unseen performance cliff.
 The literature prices frequency and benchmark
 magnitude; it does not price cost in
 production, and no source skimmed ranks the
@@ -18268,7 +18270,7 @@ lands — incident records, cloud bills,
 audit findings — and run the two reading
 tests that decide whether the substrate
 changes the price. Source: Study S016; the
-open question of the tasking, filed under
+open question of the task, filed under
 charter rule 14. NEW in Study S016."""),
     ("scroll", """
 
@@ -22355,12 +22357,12 @@ of 1.2.406 and 1.2.407 count. Source: Paper
     ("scroll", """
 
 Foundation: database, table, row, column
-— a database is an organised store of facts,
+— a database is an organized store of facts,
 held in tables: a table is a named set of
 rows, each row one record, and the table's
 columns are the named fields every row
 carries, each column holding one kind of
-value. The database management system (DBMS)
+value. The database management system
 is the program that keeps the store and
 answers questions put to it. Everything in
 Chapter 48 stands on this floor: a query is
@@ -22519,6 +22521,27 @@ built and checked: the model says what the
 next state should be, the trace says what it
 is. A reader who cannot trace holds a model
 nothing has tested. Source: Study S016."""),
+    ("scroll", """
+
+Defined word: wrongness — the state of
+being wrong in a way that still runs: an
+answer that is false, returned by an
+execution that was clean. Coined by Study
+S016 for the failure shape of 1.2.424, where
+the common words — error, failure — both
+imply a signal the shape does not give.
+Source: Study S016."""),
+    ("scroll", """
+
+Defined word: untangling — the reliable
+taking-apart of legacy code whose workings
+no one still holds: reading it until its
+effects stand plain, so it can be changed
+or replaced without breaking what depends
+on it. The word is Cristina A.C.'s, from
+the challenge that seeds Study S016; the
+book coins it here in her sense. Source:
+Study S016."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -23189,16 +23212,16 @@ global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
 
 The counts at the drawing of Study S016
-(2026-11-20): the phext stands at 1,161
+(2026-11-20): the phext stands at 1,163
 scrolls and the living registry exact at
-1,161 — True 481 (399 by definition, 82 by
+1,163 — True 483 (401 by definition, 82 by
 receipt), Unknown 673 (587 by the say-so of
 a source, 51 reasoned links, 33 open
 questions, 2 weighed estimates), False 0,
 Fiction 7. The additions of the drawing:
 twenty-eight concepts, twelve foundations,
-and the nine scrolls of a chapter —
-forty-nine first entries. No held scroll was
+two defined words, and the nine scrolls of
+a chapter — fifty-one first entries. No held scroll was
 carried in a new form, and no standing
 moved: the concepts stand as their bases
 stand — twenty-three Unknown by attribution,
@@ -25203,8 +25226,9 @@ scroll was retired.
 
 STUDY S016 — the study adds twenty-eight
 concepts (1.2.419-1.2.446, founding cluster
-AM), twelve foundations (1.3.327-1.3.338),
-and the nine scrolls of Chapter 48. The
+AM), twelve foundations (1.3.327-1.3.338), two
+defined words (1.3.339-1.3.340), and the
+nine scrolls of Chapter 48. The
 registry was drawn from the built phext as
 it then stood; the counts of this appendix
 were re-checked against it after the
@@ -27729,7 +27753,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 111 words stand coined so far, among them gating,
+his. 113 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -28673,7 +28697,8 @@ sql.phext building in the main chat; this
 study is their provenance layer).
 Twenty-eight concepts (1.2.419-1.2.446)
 founding cluster AM; twelve foundations
-(1.3.327-1.3.338); the nine scrolls of
+(1.3.327-1.3.338) and two defined words
+(1.3.339-1.3.340); the nine scrolls of
 Chapter 48; six questions (Q153-Q158); three
 state machines (one inferred, two stated);
 one author check (48.1.6, verified).
@@ -29622,7 +29647,7 @@ drawn, as above. (Study S016.)
 
 ELLIOT SOLOWAY — plans and discourse rules
 (with Ehrlich, 1984): the expert's beacons,
-the name-swap fall, the delocalized plan. No
+the name-swap fall, the scattered plan. No
 novelty drawn, as above. (Study S016.)
 
 RAYMOND LISTER — lead of the multi-national
@@ -48818,7 +48843,7 @@ read, analyze, and improve SQL
 Will's addition set the order: the human
 learning path first, because the skill's
 method will stand on it and because the
-diagnosis reads sharpest against it. The
+diagnosis reads with most force against it. The
 literature of program comprehension is
 forty years deep; what it holds, in the
 order a learner meets it:
@@ -48892,7 +48917,7 @@ The combination the studies catch failing:
 READY TO CHANGE claimed from SURFACE — the
 as-needed reader's edit, made on the text's
 shape without the world's model, is where
-the recorded breakage lives.
+the failures the studies record live.
 
 Against this path, the machine profile of
 48.1.2 reads plainly: the models generate
@@ -48981,8 +49006,8 @@ transaction and time. Depth is bounded by
 engine limits, not by anything in the text.
 
 AGED — the standing state of every kept
-query over time: the schema has drifted
-since binding, the statistics have drifted
+query over time: the schema has moved
+since binding, the statistics have moved
 since planning, the data has outgrown the
 plan's price. An AGED query re-run tomorrow
 re-enters at PARSED with its old text and a
@@ -49056,7 +49081,7 @@ every benchmark in 48.1.2 — is blind to this
 combination by construction.
 
 6. Rollback that cannot reach what was
-already read. The transaction undoes its
+already read. The transaction takes back its
 writes perfectly, but a report already went
 out, a trigger already fired an external
 act, a human already decided. The store is
@@ -49079,7 +49104,8 @@ WHAT IT ADDS. Twenty-eight concepts
 reading, running, and repairing SQL: the
 query's life and the minds that learn it.
 Twelve foundations (1.3.327-1.3.338): the
-database floor the chapter stands on. Three
+database floor the chapter stands on. Two
+defined words coined (1.3.339-1.3.340). Three
 state machines drawn under rule 13 (below).
 Six questions (Q153-Q158, at 48.2.2). One
 checked absence filed as a finding
@@ -49169,8 +49195,8 @@ claim about the Research Oracle's ground; the
 ledger stands where Paper 030 left it.
 
 THE LEAN ACCOUNTING. The registry stands at
-1,161 entries over 1,161 scrolls: True 481
-(399 by stipulation, 82 by verified
+1,163 entries over 1,163 scrolls: True 483
+(401 by stipulation, 82 by verified
 receipt), Unknown 673 (587 attributed, 51
 synthesis, 33 open, 2 estimate), False 0,
 Fiction 7. The Lean model was re-proved on
@@ -49202,8 +49228,8 @@ and databases returns Will's own work alone
 (SQ; phext.io) — the word has no life in the
 SQL literature. Leg four: Will's Twitter
 archive searched for the study's distinctive
-surnames; two hits, both namesakes, checked
-and dismissed — a different Pennington
+family names; two hits, both people of the
+same name, checked and dismissed — a different Pennington
 (Darrell 'Havoc' Pennington, of id Software)
 and a different Cristina (@zlatov_cristina,
 2023), neither a person of this study.
@@ -49226,7 +49252,7 @@ weighed, the cost question, and the test
 that could decide
 
 Emise's reading, marked as such. Three
-weighings and one design.
+passes of weighing and one design.
 
 THE SEED CLAIMS AGAINST THE RECORD.
 Cristina A.C.'s reason (1.2.430) — SQL is
@@ -49249,7 +49275,7 @@ fourth claims (1.2.431, 1.2.432) have no
 measured neighbour in the record: the
 literature does not price how well teams
 understand their own legacy SQL, nor what
-rescuing it is worth. All four stand Unknown
+its rescue is worth. All four stand Unknown
 on her say-so, the first two with their
 neighbours named — that is what testimony
 earns beside a benchmark record, and it is
@@ -49284,14 +49310,14 @@ THE THREE STAGES, ONE MORE TIME. The skill
 being built in the main chat stands on
 Will's read / analyze / improve. The record
 supports the order and the weight of the
-stages; it does not support three coequal
-faculties (1.2.443). The tension is filed,
+stages; it does not support three equal
+skills (1.2.443). The tension is filed,
 not smoothed, and it cuts in a useful
 direction: the literature's own line —
 recognition versus meaning inside reading,
 reading versus changing across the task —
-suggests the skill's sharpest teaching
-should sit at the two crossings, not spread
+suggests the skill's strongest teaching
+should sit at the two crossing lines, not spread
 evenly across three stages. Will's own
 account of his reading, when he teaches it,
 governs the skill where it contradicts this
@@ -49344,7 +49370,7 @@ and measured run on the snapshot and on a
 hundred-fold grown copy.
 
 Arms. The same models, the same questions,
-four presentations, counterbalanced across
+four presentations, rotated across
 items: A, RAW — the SQL as text, the schema
 as text. B, PHEXT READING — the same SQL and
 schema laid out in phext: statements,
@@ -49394,7 +49420,7 @@ the register)
 Q153 — The cost question: which AI SQL
 failure costs most in production —
 misreading existing SQL, plausible-but-wrong
-generation, or unseen performance cliffs?
+generation, or unseen performance cliff?
 The literature prices frequency, not cost
 (1.2.445). The instrument is a pricing pass
 over production evidence, tagged by failure
@@ -49432,7 +49458,7 @@ procedures, triggers, transactions,
 multi-run effects — and prices a reader
 against computed deltas? The absence is
 filed at 1.2.428; the fork-and-read-the-delta
-machinery of 48.2.1 is a candidate chassis.
+machinery of 48.2.1 is a candidate frame.
 
 Q158 — Will's own account of how he reads
 SQL, when he teaches it, against the
@@ -49462,7 +49488,10 @@ execution accuracy (1.3.331); dialect
 (1.3.333); transaction (1.3.334); side effect
 (1.3.335); query plan (1.3.336); mental model
 (1.3.337); tracing a program (1.3.338).
-Held ground the chapter prices against:
+Defined words coined by this chapter:
+wrongness (1.3.339), in this study's sense;
+untangling (1.3.340), in Cristina A.C.'s
+sense. Held ground the chapter prices against:
 program, runtime and state (1.3.33) — the
 query's life at 48.1.4 is a state machine
 over a store's state; the state machine
