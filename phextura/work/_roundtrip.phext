@@ -325,7 +325,7 @@ it.
 key: section:narrative
 warrant: citation 1.1.1/1.1.1/1.1.2 asserted-by emise basis mvo:synthesis
 tracker-class: narrative
-# World-model narrative — v43 (after Paper 030, 2026-11-20)
+# World-model narrative — v44 (after Study S016, 2026-11-20)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1564,6 +1564,27 @@ final window two whole-number comparisons.
 Fourteen concepts found cluster AL. No
 restructuring pass falls: the count stands at
 418, two short of the line.
+
+STUDY S016 — THE SQL DIAGNOSIS
+(2026-11-20). A directed study, not a paper
+of the skim: Will sent the question from the
+SQL legacy work — why models handle SQL
+poorly, and first, how humans learn to read,
+analyze, and improve it. Twenty-eight
+concepts found cluster AM, the country of
+reading, running, and repairing SQL; twelve
+foundations lay its floor. The measured
+diagnosis: the grounding fails before the
+writing does — schema linking first among
+errors — and the failures run silent. The
+human path beside it: tracing first, then
+two models, then the separate education of
+changing safely. Cristina A.C.'s seed claims
+and Will's four stand filed at the standing
+their bases earn; the cost question stands
+open, with the test that could close it
+designed at 48.2.1. Restructure Pass #21
+runs inside the taking-in.
 @index
 key: section:source-index
 warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:verified
@@ -2393,6 +2414,28 @@ cluster AL founded), 4 new foundations
 0 stated again. No restructuring pass fell in
 this taking-in (the count at 418). Chapter:
 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/47.1.x (synthesis at 47.2.x)
+
+Schema linking and
+the measured failures of text-to-SQL;
+dialect fragmentation; silent wrongness; the
+comprehension gradient; the human path of
+reading, tracing, and modifying; the life of
+a query as a state machine; the seed claims
+of a practitioner's challenge and of Will.
+Taken in 2026-11-20 as Study S016, a
+directed study under charter rule 12, sent
+by Will from the SQL legacy work and seeded
+by Cristina A.C.'s public challenge, which
+Will accepted the same morning: 28 new
+canonical concepts (1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446, cluster
+AM founded), 12 new foundations
+(1.1.1/1.1.1/1.3.327-1.1.1/1.1.1/1.3.338), 2 defined words coined
+(1.1.1/1.1.1/1.3.339-1.1.1/1.1.1/1.3.340), 0
+canonical scrolls revised, 0 stated again.
+Restructure Pass #21 fell in this taking-in
+(the count at 446) and stands logged at
+1.1.5. Chapter: 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.x
+(synthesis at 48.2.x)
 @ledger
 key: section:oracle-ledger
 warrant: measurement 1.1.1/1.1.1/1.1.4 1.1.1/1.1.1/1.1.1 asserted-by emise basis mvo:estimate
@@ -3429,7 +3472,54 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
-CLUSTERS (418 canonical concepts after Paper 030)
+- Pass #21 (2026-11-20; Study S016; count
+trigger — the count at 446 after this
+taking-in, over the 420 line; the
+every-fifth-paper trigger stands at Paper
+035): all 446 canonical concepts reviewed.
+Merges: NONE — candidates weighed and held
+apart: 1.1.1/1.1.1/1.2.420 into 1.1.1/1.1.1/1.2.419 (misunderstanding
+the database's content into schema linking —
+the error studies count them apart on their
+own tables: linking is the matching of words
+to names, content is the model's picture of
+the data itself); 1.1.1/1.1.1/1.2.425 into 1.1.1/1.1.1/1.2.426 (the
+comprehension gradient into the
+generation-execution split — one a profile
+across understanding tasks in SQL, the other
+a dissociation between two trainings in
+Python; kin, not one claim); 1.1.1/1.1.1/1.2.437 with
+1.1.1/1.1.1/1.2.438 (the program model with the situation
+model — Pennington's own cut: built at
+different times, under different drives, and
+merging them would file away the study's
+central finding); 1.1.1/1.1.1/1.2.444 into the state
+machine country of 1.1.1/1.1.1/1.3.85 (the life of a
+query is a concept with its chapter home at
+1.1.1/1.1.1/48.1.4, not a foundation — the foundation
+says what a state machine is; the concept
+says this one); cluster AM into cluster AK
+(the grammar country — AM's ground is one
+working language read against living data,
+not the shape of languages; the kinship is
+recorded in AM's own entry and the countries
+stand apart). Splits: NONE. Retired:
+NONE. Area claims repaired on this pass's
+own counts: 1.1.1/1.1.1/1.5.2's machine count, stale
+since Paper 026, and 1.1.1/1.1.1/1.5.4's foundation and
+coined-word counts, re-grounded at 162
+machines held, 225 foundations, 113 coined
+words, 47 standoff companions. Registry
+re-proved in Lean at this taking-in
+(registry accurate; total, unique and
+receipt-backed; every registry-to-structure
+condition proved). Action taken: cluster AM
+founded (addendum below); the pass is logged
+here. Next pass due at Paper 035 or 460
+canonical concepts, or on overlap revealed
+by a delta.
+
+CLUSTERS (446 canonical concepts after Study S016)
 A. Organization & markets (Paper 001) — 1.1.1/1.1.1/1.2.1-1.1.1/1.1.1/1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -5481,6 +5571,57 @@ pass falls at Paper 035 or 420 canonical
 concepts. Standoff map for cluster AL
 (1.1.1/1.1.1/1.2.405-1.1.1/1.1.1/1.2.418): foundations
 1.1.1/1.1.1/1.3.322-1.1.1/1.1.1/1.3.325; defined word 1.3.326.
+AM. Reading, running, and repairing SQL
+(Study S016) — 1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446: schema
+linking the largest measured failure;
+misunderstanding the content of the
+database; the realism cliff; the meaning
+outside the schema; dialect fragmentation;
+silent wrongness; the comprehension
+gradient; generation is not execution
+understanding; correct but slow; the
+unmeasured country of state over time; a
+practitioner's four claims, filed as
+testimony (AI spectacularly bad at complex
+SQL; the reason standing in the
+data model and the business logic; most humans
+barely understand it either; untangling
+legacy SQL is worth a fortune); Will's four,
+filed as attributed (the suspicion that all
+they need is phext; the mechanism of
+downstream effects; time legible; the
+NetHack binding); the program model; the
+situation model; plans and beacons; tracing
+the prerequisite; two ways to study before a
+change; human SQL errors semantic and
+persistent; the three-stage reading, with
+its tension; the life of a query; the cost
+question open; fork and read the delta. A
+country this book had not entered: no
+earlier cluster prices a working language
+against living data, nor the learning of
+reading itself. Nearest neighbours: AK (the
+grammar country — AM's SQL is one language
+read against data, not a family of
+notations); P (reasoning through errors —
+AM's taxonomies are counted failures of a
+skill, not a logic of reasoning); O
+(statistics and measurement — AM spends
+benchmark measurements, but its ground is
+the skill, not the measure); I
+(specification as control — the test design
+at 1.1.1/1.1.1/48.2.1 is a specification, spent there,
+not the country's ground). Calls: the seed
+claims call Cristina A.C.'s challenge and
+Will's direction, recorded at 1.1.1/1.1.1/48.1.1; the
+diagnosis calls the benchmark record of BIRD
+and Spider 2.0; the human path calls the
+comprehension literature of 1983-2019.
+Restructure Pass #21 stands in the log
+above. Standoff map for cluster AM
+(1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446): foundations
+1.1.1/1.1.1/1.3.327-1.1.1/1.1.1/1.3.338; defined words
+1.1.1/1.1.1/1.3.339-1.3.340.
 @ledger
 key: section:detection-list
 warrant: measurement 1.1.1/1.1.1/1.1.4 1.1.1/1.1.1/1.1.1 asserted-by emise basis mvo:estimate
@@ -19146,6 +19287,690 @@ the digit; this concept's verified leg stands
 True by that receipt, on the precedent of
 Paper 024. Source: Paper 030. NEW in Paper
 030.
+@definition
+key: concept:schema-linking-is-the-largest
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: schema linking is the largest
+measured failure — when a language model
+turns a question into SQL, the step that
+breaks most often is the matching of the
+question's words to the schema's named parts:
+which table, which column, which value. In
+the error study of the BIRD benchmark (500
+sampled errors of ChatGPT), wrong schema
+linking stands first at 41.6% of all errors,
+ahead of every other kind. In the error study
+of Spider 2.0, wrong schema linking stands
+first again at 27.6% (column linking alone
+16.6%), on databases whose columns number in
+the hundreds and thousands. The generation of
+the query's shape is not the weak step; the
+grounding of its words in this database is.
+Source: Paper-grade sources of Study S016
+(BIRD, arXiv:2305.03111; Spider 2.0,
+arXiv:2411.07763). NEW in Study S016.
+@definition
+key: concept:misunderstanding-the-content-of
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: misunderstanding the content of
+the database — the second failure of the
+BIRD error study, 40.8% of sampled errors:
+the model remembers the database's structure
+wrongly, invents schema items that are not
+there, or predicts values the database does
+not hold. The failure grows with the size of
+the database: the larger the store, the less
+of it the model truly holds. It is a failure
+of reading the database, not of writing the
+query — the model's picture of what the data
+is does not match the data. Source: BIRD
+(arXiv:2305.03111), its error analysis. NEW
+in Study S016.
+@definition
+key: concept:the-realism-cliff-the-fall-in
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: the realism cliff — the fall in
+measured skill when a benchmark takes on the
+properties of real work. On Spider 1.0, with
+its small clean schemas, GPT-4o scores 86.6%
+in execution accuracy. On Spider 2.0 — real
+enterprise workflows, schemas past a thousand
+columns, several dialects, queries past a
+hundred lines — the same model scores 10.1%,
+and the reasoning model o1-preview 17.1%. On
+BIRD, GPT-4 scores 54.89% against a human
+92.96%. The model did not change between the
+two Spiders; the ground did. Skill measured
+on clean ground does not transfer to real
+ground at anywhere near its face value.
+Source: Spider 2.0 (arXiv:2411.07763); BIRD
+(arXiv:2305.03111). NEW in Study S016.
+@definition
+key: concept:the-meaning-lives-outside-the
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: the meaning lives outside the
+schema — a schema names tables and columns,
+but what the names mean in the business is
+held elsewhere: in descriptions, in evidence
+sentences, in the heads of the people who
+work with the data. BIRD builds this into its
+task: questions ship with knowledge evidence,
+and misunderstanding that evidence is 17.6%
+of sampled errors, while the model's score
+stands far higher with the evidence given
+than without it. A reader who holds only the
+schema holds the words of the database
+without its meaning — the same gap a new
+hire faces on their first day. Source: BIRD
+(arXiv:2305.03111). NEW in Study S016.
+@definition
+key: concept:dialect-fragmentation-sql-is
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: dialect fragmentation — SQL is
+not one language but a family of engine
+dialects that differ in syntax, in types, and
+in the functions they offer, and a model's
+skill in one does not carry clean to another.
+Measured across dialects (PolySQL: three
+benchmarks carried to PostgreSQL, MySQL,
+Snowflake, BigQuery and ClickHouse, sixteen
+models), moving from SQLite to the other
+dialects costs 10.1 points of accuracy on
+average, the agreement between a model's
+SQLite answers and its answers elsewhere is
+weak (kappa 0.39), and the loss is logical
+rather than syntactic — 61% against 8%: the
+queries mostly parse; they mean something
+else. The BIRD study saw the small end of the
+same failure by eye: a model reaching for the
+MySQL YEAR() where SQLite wants STRFTIME().
+Source: PolySQL (arXiv:2605.07796); BIRD
+(arXiv:2305.03111). NEW in Study S016.
+@definition
+key: concept:silent-wrongness-an-incorrect
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: silent wrongness — an incorrect
+query that runs. In the pilot study of the
+ErrorLLM work, only about 3% of incorrect
+SQL raised an execution error; the rest ran
+clean and returned a plausible, wrong answer.
+Two repairs fail against this shape. Repair
+by execution feedback sees only the 3% that
+speak. Repair by the model's own re-reading
+has low detection precision and, in the same
+study's words, suffers from severe
+hallucination that frequently corrupts
+correct SQL. The failure mode of machine SQL
+is therefore not the crash but the number no
+one questions. Source: ErrorLLM
+(arXiv:2603.03742); the self-correction line
+of DIN-SQL (arXiv:2304.11015). NEW in Study
+S016.
+@definition
+key: concept:the-comprehension-gradient
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: the comprehension gradient —
+models read SQL the way a weak student does:
+strong at the surface, weak at the meaning.
+Tested on understanding tasks of rising depth
+(syntax error detection, missing-token
+finding, query explanation, equivalence
+checking, performance prediction), GPT-4
+excels at the recognition tasks and every
+model tested struggles at the deep end —
+above all at saying whether two queries mean
+the same thing, and at saying what a query
+will cost. The gradient is the finding:
+reading that stops at recognition is not yet
+reading. Source: Rahaman and others,
+'Evaluating SQL Understanding in Large
+Language Models' (arXiv:2410.10680). NEW in
+Study S016.
+@definition
+key: concept:generation-is-not-execution
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: generation is not execution
+understanding — skill at writing code and
+skill at saying what code does when it runs
+come apart. On CRUXEval — 800 short Python
+functions, each with an input and its output,
+the task to predict one from the other —
+GPT-4 scores 63-67% at one try on programs a
+competent programmer traces by hand in about
+a minute, and the telling result is the
+split: fine-tuning and distillation raise
+scores on generation benchmarks (HumanEval)
+and do not raise them on CRUXEval. Training
+that makes a model write better does not, by
+that fact, make it read better. Source:
+CRUXEval (arXiv:2401.03065). NEW in Study
+S016.
+@definition
+key: concept:correct-but-slow-a-generated
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: correct but slow — a generated
+query can be right and still be a failure,
+by the time or the money it burns. The
+efficiency benchmark EESQLBench finds
+current models, for all their correctness,
+struggling to produce efficient queries, with
+standing patterns: missing access pruning,
+inefficient nested-query logic, repeated
+joins. Its worked example: a model's query
+at 640 ms against a database expert's
+equivalent at 78 ms — the same answer, eight
+times the price. Measured on a cloud engine
+where cost is bytes processed, the
+BeyondSQL study finds the same shape in
+money: cost spread up to 3.4 times between
+models, single queries processing past 36 GB
+against a best average of 1.8 GB, from
+missing partition filters and inefficient
+joins; and time and cost barely track each
+other (r = 0.16), so a fast answer is not
+proof of a cheap one. Source: EESQLBench
+(Lin and others, ISSTA 2026); the BeyondSQL
+cost study (Deochake and Mukhopadhyay). NEW
+in Study S016.
+@definition
+key: concept:the-unmeasured-country-state
+warrant: citation 1.1.1/1.1.1/48.1.1 1.1.1/1.1.1/48.1.2 asserted-by emise basis mvo:verified
+tracker-class: concept
+
+
+Concept: the unmeasured country: state
+over time — in all the literature skimmed
+for this study (the sources named at
+1.1.1/1.1.1/48.1.1, read 2026-11-20), no benchmark
+measures what a stored procedure, a trigger,
+or a transaction does across time: writes
+that land, fire further writes, and meet the
+next reader changed. The standing task shape
+of the field — one question, one statement,
+one frozen database, one result set compared
+— cannot see that country at all: it has no
+clock and no memory. What decades of legacy
+SQL mostly is — procedures and triggers
+accumulated over years — stands outside the
+instruments the diagnosis is built from.
+This absence is the study's own checked
+finding, on the scope named; it is filed as
+such, and the question of an instrument for
+that country stands open at Q157. Source:
+Study S016, the skim recorded at 48.1.1. NEW
+in Study S016.
+@definition
+key: concept:a-practitioners-claim-ai-is
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: a practitioner's claim — AI is
+spectacularly bad at complex SQL. Filed as
+testimony: Cristina A.C., who does this work
+as her day job, put the claim in the post
+that seeds this study (via X, 2026-11-20).
+The claim is not bare opinion in the filing:
+the benchmark record of 1.1.1/1.1.1/1.2.421 stands near
+it — 10.1% on enterprise workflows against
+86.6% on the clean benchmark — but the
+benchmark record prices its own ground, and
+her claim prices the ground of practice,
+which no instrument in this study measures
+directly. The claim stands Unknown on her
+say-so, with its nearest held neighbour
+named. Source: Cristina A.C., practitioner,
+via X, 2026-11-20. NEW in Study S016.
+@definition
+key: concept:a-practitioners-claim-the
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: a practitioner's claim — the
+reason: SQL is specific to the
+data model and the business logic, so a
+reader who does not hold this business and
+this model cannot read its SQL. Filed as
+testimony (Cristina A.C., via X, 2026-11-20).
+Its kin in the measured record are close:
+schema linking, the grounding of words in
+this database, is the largest measured
+failure (1.1.1/1.1.1/1.2.419), and the meaning of the
+schema's names lives outside the schema
+(1.1.1/1.1.1/1.2.422). The convergence is real and is
+recorded at 1.1.1/1.1.1/48.2.1; it is not a receipt —
+her claim is about legacy practice, the
+measurements are about benchmarks, and the
+claim stands Unknown on her say-so. Source:
+Cristina A.C., practitioner, via X,
+2026-11-20. NEW in Study S016.
+@definition
+key: concept:a-practitioners-claim-most
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: a practitioner's claim — most
+humans barely understand it either. Filed as
+testimony (Cristina A.C., via X, 2026-11-20):
+the difficulty of SQL is not a machine
+failing alone; the humans who hold legacy
+systems hold them thinly too. Its kin in the
+record: novices in the tracing studies are
+weak at reading code they are asked to learn
+from (1.1.1/1.1.1/1.2.440), and students' SQL errors are
+semantic and persistent (1.1.1/1.1.1/1.2.442) — but those
+price learners, not the practitioners her
+claim is about, and no source in this study
+measures how well working teams understand
+their own legacy SQL. The claim stands
+Unknown on her say-so. Source: Cristina
+A.C., practitioner, via X, 2026-11-20. NEW in
+Study S016.
+@definition
+key: concept:a-practitioners-claim
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: a practitioner's claim —
+reliably untangling and refactoring decades
+of legacy SQL is worth a fortune to the
+companies sitting on it. Filed as testimony
+(Cristina A.C., via X, 2026-11-20): the value
+claim of the challenge this study answers.
+No source in the skimmed literature prices
+the work — the cost literature prices wrong
+queries (1.1.1/1.1.1/1.2.427), not the rescue of old
+ones — so the claim stands Unknown on her
+say-so, and the instrument that could price
+it is named at Q153 with the rest of the cost
+question. Source: Cristina A.C.,
+practitioner, via X, 2026-11-20. NEW in Study
+S016.
+@definition
+key: concept:wills-suspicion-all-they-need
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: Will's suspicion — all they need
+is phext. Will's own words, filed as he
+filed them (2026-11-20): 'I have a strong
+suspicion all they need is phext.' A
+suspicion is a suspicion: the claim stands
+Unknown on his say-so, and this scroll names
+the instrument that could move it — the
+reading test designed at 1.1.1/1.1.1/48.2.1, in which the
+same questions about the same SQL are put to
+the same models with the SQL laid out raw
+and laid out in phext, and the difference
+priced question kind by question kind. Until
+that test runs, nothing in this book carries
+the claim further than he put it. Source:
+Will Bickford, directed in the SQL legacy
+task, 2026-11-20. NEW in Study S016.
+@definition
+key: concept:wills-mechanism-multiversal
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: Will's mechanism — multiversal
+phext allows AI to model the downstream
+effects of running a query. The claim under
+the suspicion of 1.1.1/1.1.1/1.2.433: what phext adds is
+not a better notation for the query's text
+but a place for its effects to stand — each
+run, each changed state, held at its own
+coordinate, so the reader can walk from the
+statement to what it leaves behind. It stands
+Unknown on Will's say-so (2026-11-20); the
+instrument that could move it is the
+fork-and-read-the-delta test designed at
+1.1.1/1.1.1/48.2.1, which prices effect prediction with
+and without the delta laid out. Source: Will
+Bickford, directed in the SQL legacy task,
+2026-11-20. NEW in Study S016.
+@definition
+key: concept:wills-reason-because-time-is
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: Will's reason — because time is
+legible. The ground offered for the mechanism
+of 1.1.1/1.1.1/1.2.434: in multiversal phext, the order
+and the unfolding of states is written in the
+addressing itself, so a reader — human or
+machine — can see what came before, what
+follows, and what a change touches downstream,
+without holding the whole history in memory
+at once. The claim stands Unknown on Will's
+say-so (2026-11-20). It is the leg of his
+argument the NetHack work also stands on
+(1.1.1/1.1.1/1.2.436), and the test at 1.1.1/1.1.1/48.2.1 prices its
+SQL face. Source: Will Bickford, directed in
+the SQL legacy task, 2026-11-20. NEW in
+Study S016.
+@definition
+key: concept:wills-binding-once-you-solve
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: Will's binding — once you solve
+NetHack, you will also be able to understand
+SQL. The shared capability, as Will states
+it (2026-11-20): modelling downstream effects
+over legible time. The solver's chain learns
+what an action leaves behind across a hop;
+the SQL reader must learn what a statement
+leaves behind across a run; the claim is
+that these are one skill wearing two coats,
+and that a substrate which makes time legible
+serves both. It stands Unknown on his say-so;
+the instrument that could move it is a
+transfer test — whether effect-modelling
+skill gained in one country shows up in the
+other — named at Q156. Source: Will Bickford,
+directed in the SQL legacy task,
+2026-11-20. NEW in Study S016.
+@definition
+key: concept:the-program-model-the-first-of
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: the program model — the first of
+the two models a reader builds. In Nancy
+Pennington's studies of programmers reading
+code (1987), readers first build a program
+model: knowledge of the text's surface —
+its operations, its control flow, what calls
+what, what is read and what is written. It is
+built early, from the text itself, and
+readers strong in it can answer questions
+about the code's parts and their order. It
+does not by itself say what the program is
+for or what it changes in the world; that is
+the second model (1.1.1/1.1.1/1.2.438). The basis of
+this claim is Pennington's experiments as
+reported — readers of short programs, in a
+study setting; the claim is filed on that
+narrow ground, so a later account of expert
+reading can be set against it cleanly.
+Source: Pennington, 'Stimulus structures
+and mental representations in expert and
+novice computer programs' (1987). NEW in
+Study S016.
+@definition
+key: concept:the-situation-model-the-second
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: the situation model — the second
+model a reader builds: knowledge of the
+world the program acts on — its goals, its
+data flow, what its changes mean downstream.
+Pennington's finding, and the sharp edge of
+it: the situation model is driven by the
+reader's task. Readers set to comprehend
+built program models; readers set to modify
+built situation models, because a change
+cannot be made safely from the text's
+surface alone. What a reader holds of a
+program therefore depends on what they came
+to do with it — comprehension for its own
+sake stops one model short. Filed on the
+narrow basis of Pennington's experiments as
+reported (1987), for the same reason as
+1.2.437. Source: Pennington (1987). NEW in
+Study S016.
+@definition
+key: concept:plans-and-beacons-experts-read
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: plans and beacons — experts read
+code by matching it against plans: known
+patterns of action a programmer recognizes
+the way a chess player recognizes a position.
+Ruven Brooks named the beacons (1983): the
+surface marks — a telling variable name, a
+characteristic shape — by which a plan is
+spotted and a hypothesis about the whole is
+formed. Soloway and Ehrlich (1984) gave the
+plans their rules: code follows discourse
+conventions, and experts lean on them so
+hard that swapping two variable names drops
+expert performance to the novice level.
+Their second warning is the one legacy SQL
+lives under: plans can be spread across distant parts of the code, so
+no single reading place holds them. Source:
+Brooks (1983); Soloway and Ehrlich,
+'Expectations and dysfunctional code'
+(1984). NEW in Study S016.
+@definition
+key: concept:tracing-the-prerequisite-skill
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: tracing, the prerequisite skill —
+the ability to follow code line by line and
+say what its state is at each step. Raymond
+Lister and the multi-national study group
+(2004) found novices strikingly weak at it —
+many near guessing level on short tracing
+questions — and argued tracing is a
+prerequisite: a student who cannot trace
+cannot yet learn from reading code at all.
+Lopez and others (2008) measured the link:
+tracing and writing correlate at r = 0.63,
+and tracing with related skills accounts for
+46-66% of the variance in writing. Filed
+with its caveats on the scroll: small
+samples, beginners, short programs — the
+claim is about the skill's place in the
+order of learning, not about experts. Source:
+Lister and others (2004); Lopez and others
+(2008); Venables and others (2009). NEW in
+Study S016.
+@definition
+key: concept:two-ways-to-study-before-a
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: two ways to study before a
+change — when programmers must modify code
+they did not write, Littman and others
+(1986, 1987) found two strategies. The
+systematic reader studies until they hold
+causal knowledge: how the parts interact,
+what a change will touch. The as-needed
+reader studies only what the change seems to
+require. In the studies, the systematic
+readers were the ones who modified
+successfully; the as-needed readers lacked
+the causal knowledge the change demanded and
+their changes broke what they had not
+modelled. It is the learning-science root of
+'safe to change': the safety is bought in
+the reading, before the edit. Source:
+Littman, Pinto, Letovsky and Soloway
+(1986, 1987). NEW in Study S016.
+@definition
+key: concept:human-sql-errors-are-semantic
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+
+
+Concept: human SQL errors are semantic,
+and semantic errors persist. The first
+experiments on people writing queries
+(Reisner, 1977, on IBM's SEQUEL) found most
+mistakes were not syntax. Brass and Goldberg
+(2006) split semantic errors in two: errors
+against the language's own logic, the same
+for every task — above all the silent
+killers, empty results where the reader
+expected rows and duplicate answers — and
+errors against the task, where the query
+runs and answers a neighbouring question.
+Taipalus and Perälä found the pattern in
+students' final attempts: logical errors — and the
+extra tables and extra conditions that ride
+along with them — are the most persistent, the
+errors still standing when the syntax is
+long fixed. The human failure profile and
+the machine failure profile of 1.1.1/1.1.1/1.2.424 rhyme:
+in both, the dangerous error is the one that
+runs. Source: Reisner (1977); Brass and
+Goldberg (2006); Taipalus and Perälä (2019).
+NEW in Study S016.
+@definition
+key: concept:the-three-stage-reading-of-the
+warrant: citation 1.1.1/1.1.1/1.1.2 asserted-by emise basis mvo:synthesis
+tracker-class: concept
+
+
+Concept: the three-stage reading of the
+human path [synthesis] — Will's framing of
+the skill this study was sent to model:
+READ (recognise what a statement touches and
+does), ANALYZE (trace its effects over time),
+IMPROVE (change it safely). The literature
+skimmed does not draw the three stages as
+three equal skills. What it draws: two
+models inside comprehension, the second
+driven by the task to modify (1.1.1/1.1.1/1.2.437,
+1.1.1/1.1.1/1.2.438); tracing as a distinct measurable
+prerequisite skill (1.1.1/1.1.1/1.2.440); and
+modification as a distinct task with its own
+knowledge demand (1.1.1/1.1.1/1.2.441). The mapping that
+fits the record: READ is the program model
+plus tracing; ANALYZE is the situation model;
+IMPROVE is modification. As an order of
+teaching, the split has support — the PRIMM
+sequence runs predict, run, investigate,
+modify, make. As a claim that the three are
+separate skills with separate failure
+modes, it stands in tension with the
+literature's own cuts, and the tension is
+filed, not smoothed: the failure modes the
+record separates are recognition versus
+meaning (inside reading) and reading versus
+changing (across the task line) — a
+two-and-a-half-stage shape, not three clean
+stages. Source: Study S016 synthesis of
+Pennington; Lister; Littman; the PRIMM
+sequence. NEW in Study S016.
+@definition
+key: concept:the-life-of-a-query-is-a-state
+warrant: citation 1.1.1/1.1.1/1.1.2 asserted-by emise basis mvo:synthesis
+tracker-class: concept
+
+
+Concept: the life of a query is a state
+machine [synthesis] — a query is not a
+sentence but a traveller: it is written,
+parsed against a dialect, bound against a
+schema, planned against statistics, executed
+inside a transaction, and its effects live
+on in the data after it, sometimes firing
+further queries from triggers, sometimes
+half-landed when it fails, and always growing old
+as the schema and the statistics drift away
+from the snapshots it was bound and planned
+against. The machine is implicit — no part
+of the SQL text states it — and the
+combinations it cannot rule out are where
+downstream effects hide. The full
+enumeration — states, transitions, and the
+illegal combinations — stands at 1.1.1/1.1.1/48.1.4,
+written to be lifted with its provenance
+into sql.phext's diagnosis scroll. Source:
+Study S016 synthesis, under charter rule 13.
+NEW in Study S016.
+@definition
+key: concept:the-cost-question-stands-open
+tracker-class: concept
+
+
+Concept: the cost question stands open —
+which AI SQL failure costs most in practice:
+misreading existing SQL, plausible-but-wrong
+generation, or unseen performance cliff.
+The literature prices frequency and benchmark
+magnitude; it does not price cost in
+production, and no source skimmed ranks the
+three against each other where the money is.
+The question therefore stands open, and the
+test design that could close it stands at
+1.1.1/1.1.1/48.2.1: price each failure kind where it
+lands — incident records, cloud bills,
+audit findings — and run the two reading
+tests that decide whether the substrate
+changes the price. Source: Study S016; the
+open question of the task, filed under
+charter rule 14. NEW in Study S016.
+@definition
+key: concept:fork-and-read-the-delta
+warrant: citation 1.1.1/1.1.1/1.1.2 asserted-by emise basis mvo:synthesis
+tracker-class: concept
+
+
+Concept: fork and read the delta
+[synthesis] — the decisive move of the test
+designed at 1.1.1/1.1.1/48.2.1: to price whether a
+substrate helps a reader model downstream
+effects, do not ask the reader to imagine the
+effects. Run the statement on a fork of the
+database, lay the difference between the fork
+and the original out in the substrate under
+test, and ask the reader questions whose
+answers live in that difference — what
+changed, what fired, what the next reader of
+the data will now see. The delta is the
+ground truth the prediction is priced
+against, and the comparison — delta laid out
+raw against delta laid out in phext — is
+where Will's mechanism claim (1.1.1/1.1.1/1.2.434) and
+his reason (1.1.1/1.1.1/1.2.435) meet their instrument.
+Source: Study S016 synthesis. NEW in Study
+S016.
 @index
 key: section:foundations-layer
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -24386,6 +25211,250 @@ is the paper's, the register entry is the
 tracker's, fixing which absences the theorems
 of 1.1.1/1.1.1/1.2.406 and 1.1.1/1.1.1/1.2.407 count. Source: Paper
 030.
+@definition
+key: foundation:database-table-row-column
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: database, table, row, column
+— a database is an organized store of facts,
+held in tables: a table is a named set of
+rows, each row one record, and the table's
+columns are the named fields every row
+carries, each column holding one kind of
+value. The database management system
+is the program that keeps the store and
+answers questions put to it. Everything in
+Chapter 48 stands on this floor: a query is
+a question put to these tables, and its
+effects are changes to these rows. Source:
+Study S016.
+@definition
+key: foundation:query-and-answer-a-query-is
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: query and answer — a query is
+a statement in a query language that asks
+the database management system for data, or
+tells it to change data. A query that asks
+returns a result set: a table of rows built
+for the answer, which exists for the asking
+and is not itself stored. A query that
+changes returns no rows — its answer is the
+changed state of the store, and that answer
+is read by whoever queries next. The second
+kind is where downstream effects live.
+Source: Study S016.
+@definition
+key: foundation:database-schema-the-schema
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: database schema — the schema
+of a database is the standing description of
+its shape: the tables that exist, their
+columns and types, the keys that link them,
+the views and procedures defined over them.
+A query is written against a schema and read
+against a schema; when the schema changes,
+the same query text can silently change its
+meaning. Not the schema of 1.1.1/1.1.1/1.3.320 — that is
+the grammar-schema of a notation; this is
+the shape of a store. Source: Study S016.
+@definition
+key: foundation:schema-linking-the-step-in
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: schema linking — the step in
+reading or writing a query where the words
+of a question are matched to the named parts
+of a schema: this phrase to that table, this
+word to that column, this value to that
+field. It is the grounding step, the place
+where language meets this particular store;
+Chapter 48's diagnosis begins with the
+measurement that it is also the step that
+fails most. Source: Study S016.
+@definition
+key: foundation:benchmark-and-execution
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: benchmark and execution
+accuracy — a benchmark is a fixed set of
+tasks with a fixed way of pricing answers,
+run the same way for every system measured.
+Execution accuracy, the pricing of the
+text-to-SQL benchmarks, compares result
+sets: a generated query scores when the rows
+it returns match the rows of the reference
+query, run on the same database. The measure
+prices the answer, not the query — two
+queries that return the same rows score the
+same, however different their cost or their
+meaning on other data. Source: Study S016.
+@definition
+key: foundation:dialect-one-of-the-family-of
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: dialect — one of the family of
+variants a language comes in, sharing the
+core and differing in the details: here, the
+SQL of each database engine. Dialects differ
+in syntax (the shape statements take), in
+types, and in the library of functions each
+engine offers; a statement correct in one
+dialect may fail, or worse, quietly mean
+something else in another. Whether skill
+carries between dialects is an empirical
+question, and Chapter 48 carries its
+measurement. Source: Study S016.
+@definition
+key: foundation:stored-procedure-and-trigger
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: stored procedure and trigger
+— a stored procedure is a program kept
+inside the database itself: a named body of
+SQL statements, with its own logic and
+variables, run by calling its name. A
+trigger is a smaller kept program bound to
+an event: when a named table is inserted
+into, updated, or deleted from, the trigger
+fires and runs on its own, whether or not
+the writer of the triggering statement
+remembers it exists. These are the forms in
+which SQL accumulates over decades — state
+and behaviour kept in the store, acting over
+time. Source: Study S016.
+@definition
+key: foundation:transaction-a-transaction-is
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: transaction — a transaction is
+a run of statements fenced to land as one:
+either all of its changes commit and become
+the store's new state, or it rolls back and
+none of them do. The fence is what lets a
+reader reason about a multi-step change as a
+single act. Its edges are where reasoning
+breaks: a failure mid-transaction, a reader
+who sees the store mid-fence, effects that
+escape the fence before it closes. Source:
+Study S016.
+@definition
+key: foundation:side-effect-a-change-a
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: side effect — a change a
+statement makes beyond the answer it
+returns: rows written, values updated,
+further statements fired. A pure question
+has no side effects; a procedure's side
+effects are its whole purpose. Downstream
+effects are side effects read from the far
+side: not what the statement did, but what
+the world holds afterwards because it ran.
+Chapter 48's state machine (1.1.1/1.1.1/48.1.4) is the
+map of where side effects can hide. Source:
+Study S016.
+@definition
+key: foundation:query-plan-before-a-database
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: query plan — before a database
+engine runs a query, its optimizer chooses a
+plan: the order of operations, which indexes
+to use, how to join the tables, priced from
+statistics the engine keeps about the data —
+how many rows, how the values spread. The
+plan, not the text, decides what the query
+costs. When the statistics are stale the
+plan is priced for a database that no longer
+exists, and the same text can run a hundred
+times slower with no change in its words.
+Source: Study S016.
+@definition
+key: foundation:mental-model-the-working
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: mental model — the working
+picture a reader holds of a thing they are
+reasoning about: not the thing itself but
+the model they run in its place, answering
+questions from the model and acting on the
+model's predictions. A reader's model of a
+program can be of its text (the program
+model, 1.1.1/1.1.1/1.2.437) or of the world it acts on
+(the situation model, 1.1.1/1.1.1/1.2.438), and which
+one they hold decides what they can safely
+do. Filed here because Chapter 48's learning
+claims are stated in its terms. Source:
+Study S016.
+@definition
+key: foundation:tracing-a-program-following
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: foundation
+
+
+Foundation: tracing a program — following
+a program's execution by hand, step by step,
+keeping the state — the value of each
+variable, the row being read, the branch
+taken — as the steps unfold. Tracing is the
+exercise by which a reader's mental model is
+built and checked: the model says what the
+next state should be, the trace says what it
+is. A reader who cannot trace holds a model
+nothing has tested. Source: Study S016.
+@definition
+key: word:wrongness
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: defined-word
+
+
+Defined word: wrongness — the state of
+being wrong in a way that still runs: an
+answer that is false, returned by an
+execution that was clean. Coined by Study
+S016 for the failure shape of 1.1.1/1.1.1/1.2.424, where
+the common words — error, failure — both
+imply a signal the shape does not give.
+Source: Study S016.
+@definition
+key: word:untangling
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: defined-word
+
+
+Defined word: untangling — the reliable
+taking-apart of legacy code whose workings
+no one still holds: reading it until its
+effects stand plain, so it can be changed
+or replaced without breaking what depends
+on it. The word is Cristina A.C.'s, from
+the challenge that seeds Study S016; the
+book coins it here in her sense. Source:
+Study S016.
 @registry
 key: section:registry-framing
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -25059,6 +26128,36 @@ sharpness, the fixed-distribution excess, the
 global-null price, the envelope, the deflated level
 and the rule of thumb, as their source states them.
 
+The counts at the drawing of Study S016
+(2026-11-20): the phext stands at 1,163
+scrolls and the living registry exact at
+1,163 — True 483 (401 by definition, 82 by
+receipt), Unknown 673 (586 by the say-so of
+a source, 52 reasoned links, 33 open
+questions, 2 weighed estimates), False 0,
+Fiction 7. The additions of the drawing:
+twenty-eight concepts, twelve foundations,
+two defined words, and the nine scrolls of
+a chapter — fifty-one first entries. No held scroll was
+carried in a new form, and no standing
+moved: the concepts stand as their bases
+stand — twenty-three Unknown by attribution,
+three Unknown as reasoned links, one Unknown
+an open question, and one True by receipt,
+the checked absence of 1.2.428. The
+chapter's own scrolls stand as their kinds
+stand: the record and the author check by
+receipt — the sources read as 1.1.1/1.1.1/48.1.1
+records, the checks as run; the two
+literature legs and the delta attributed;
+the life of a query and the house reading
+synthesis; the open questions open; the
+standoff references stipulation. Restructure
+Pass #21 ran inside the taking-in and stands
+logged at 1.1.5. Nothing the model carries
+has yet been found against, and it still
+holds no worked example of its own making.
+
 The counts at the drawing of Paper 030
 (2026-11-20): the phext stands at 1112
 scrolls and the living registry exact at 1112
@@ -25252,13 +26351,14 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-030, Fringe F001 and Studies S001-S015, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-030, Fringe F001 and Studies S001-S016, checked at ingestion [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.5 — Concept map: the 418 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK and AL, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.330 — Concept: The global-null counterexample — the guarantee fails, certified and verified [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.418 — Concept: exact rational verification — the [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.428 — Concept: the unmeasured country: state [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -25585,12 +26685,26 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.324 — Foundation: hyperbolic matrix in SL(2,R) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.325 — Foundation: Bernoulli disorder A Bernoulli [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.326 — Defined word: gap (spectral gap) In the sense [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.327 — Foundation: database, table, row, column [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.328 — Foundation: query and answer — a query is [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.329 — Foundation: database schema — the schema [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.330 — Foundation: schema linking — the step in [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.331 — Foundation: benchmark and execution [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.332 — Foundation: dialect — one of the family of [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.333 — Foundation: stored procedure and trigger [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.334 — Foundation: transaction — a transaction is [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.335 — Foundation: side effect — a change a [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.336 — Foundation: query plan — before a database [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.337 — Foundation: mental model — the working [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.338 — Foundation: tracing a program — following [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.339 — Defined word: wrongness — the state of [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.3.340 — Defined word: untangling — the reliable [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 143 drawn out under rule 13 (121 stated, 22 inferred), 9 entries found in work from before the rule, 3 chapters swept with none found [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 162 held in all (137 stated in the work, 25 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.4 — Area: Reference material — the 182 foundations, the Defined Words register (115 coined words), and the 40 standoff companions, as one area [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.4 — Area: Reference material — the 225 foundations, the Defined Words register (113 coined words), and the 47 standoff companions, as one area (counts repaired at Restructure Pass #21 on the built phext's own count) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.5 — Area: The path — every taking-in in submission order, with Novelty Index and Oracle progress for the papers and the passes where they fell; drawn from 1.1.1/1.1.1/1.1.3 and 1.1.1/1.1.1/1.1.4 [verified]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.6 — Area: Researchers — the 137 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.6 — Area: Researchers — the 150 named researchers and the three companies behind the works taken in, each with their work here and the standing of their author check [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.7 — How this Oracle was built, plainly (1 of 2): arrival, the delta rule, one scroll per concept, the one story, words at level zero, standing [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.5.8 — How this Oracle was built, plainly (2 of 2): the Lean-kept standing record and its honesty boundary, reshaping without pruning, the Oracle number, the areas, and where everything lives [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
@@ -25710,6 +26824,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/45.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/46.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/47.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.1 — Study S016 source record: the SQL diagnosis — Will's direction, Cristina A.C.'s seed and the origin fact (the skill began as Will accepting her challenge publicly, 2026-11-20), the sources read at human pace, and the study's four legs [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.6 — Author check — Study S016 (charter rule 15) [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 @registry
 key: section:registry-false
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -25730,7 +26847,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.2 — World-model narrative v43: Emise's one-story synthesis of Papers 001-030, Fringe F001 and Studies S001-S015 [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.2 — World-model narrative v44: Emise's one-story synthesis of Papers 001-030, Fringe F001 and Studies S001-S016 [synthesis]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -26142,6 +27259,33 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.415 — Concept: the common spectrum — the paper's [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.416 — Concept: spectral exclusion by uniform [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.417 — Concept: trace zeros of periodic words — how [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.419 — Concept: schema linking is the largest [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.420 — Concept: misunderstanding the content of [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.421 — Concept: the realism cliff — the fall in [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.422 — Concept: the meaning lives outside the [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.423 — Concept: dialect fragmentation — SQL is [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.424 — Concept: silent wrongness — an incorrect [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.425 — Concept: the comprehension gradient — [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.426 — Concept: generation is not execution [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.427 — Concept: correct but slow — a generated [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.429 — Concept: a practitioner's claim — AI is [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.430 — Concept: a practitioner's claim — the [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.431 — Concept: a practitioner's claim — most [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.432 — Concept: a practitioner's claim — [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.433 — Concept: Will's suspicion — all they need [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.434 — Concept: Will's mechanism — multiversal [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.435 — Concept: Will's reason — because time is [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.436 — Concept: Will's binding — once you solve [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.437 — Concept: the program model — the first of [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.438 — Concept: the situation model — the second [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.439 — Concept: plans and beacons — experts read [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.440 — Concept: tracing, the prerequisite skill — [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.441 — Concept: two ways to study before a [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.442 — Concept: human SQL errors are semantic, [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.443 — Concept: the three-stage reading of the [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.444 — Concept: the life of a query is a state [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.445 — Concept: the cost question stands open — [open]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.446 — Concept: fork and read the delta [synthesis]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -26370,6 +27514,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/47.1.6 — Paper 030 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/47.2.1 — Paper 030 — synthesis: a country of spectra [synthesis] [synthesis]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/47.2.2 — Paper 030 — Open questions Q149-Q152 [open]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.2 — The diagnosis from the literature: schema linking the largest measured failure (BIRD 41.6%, Spider 2.0 27.6%), database content misunderstood (40.8%), meaning outside the schema, dialect fragmentation, silent wrongness, the comprehension gradient, correct but slow — and the refinement loop, the pipeline's machine, stated with its blind state [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.3 — The human path: tracing the prerequisite, the program model and the situation model, plans and beacons, systematic study before modification, human SQL errors semantic and persistent — and the two-model reader, the path drawn as one machine, stated in the literature [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.4 — The life of a query [synthesis]: the implicit state machine — TEXT, PARSED, BOUND, PLANNED, EXECUTING, COMMITTED, ROLLED BACK, PARTIAL, EFFECTS LIVE, RE-ENTERED, AGED — its transitions, and the six combinations the implicit form cannot rule out [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.1.5 — Study S016 delta: twenty-eight concepts (1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle not moved [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.2.1 — House synthesis [synthesis]: Cristina A.C.'s seed claims weighed against the benchmark record (the convergence on her reason recorded, not merged), Will's four claims weighed, the three-stage tension stated, the cost question's verdict Unknown, and the full test design — raw vs phext reading, fork-and-read-the-delta — with what result moves which claim [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/48.2.2 — Open questions — Study S016 (Q153-Q158 of [open]
 @registry
 key: section:registry-fiction
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -27056,6 +28206,23 @@ Restructure Pass #16 stands logged at 1.1.1/1.1.1/1.1.5: no concept
 was merged, split or retired in it, and no standing
 moved. No concept of an earlier chapter was revised; no
 scroll was retired.
+
+STUDY S016 — the study adds twenty-eight
+concepts (1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446, founding cluster
+AM), twelve foundations (1.1.1/1.1.1/1.3.327-1.1.1/1.1.1/1.3.338), two
+defined words (1.1.1/1.1.1/1.3.339-1.1.1/1.1.1/1.3.340), and the
+nine scrolls of Chapter 48. The
+registry was drawn from the built phext as
+it then stood; the counts of this appendix
+were re-checked against it after the
+drawing. The taking-in crossed 420 canonical
+concepts, and Restructure Pass #21 stands
+logged at 1.1.1/1.1.1/1.1.5: no concept was merged,
+split or retired in it, and no standing
+moved; two stale area claims (1.1.1/1.1.1/1.5.2, 1.1.1/1.1.1/1.5.4)
+were repaired on the pass's own counts. No
+concept of an earlier chapter was revised;
+no scroll was retired.
 @area
 key: section:area-map
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -29012,6 +30179,51 @@ belongs to the runner, stated in its code path
 (smeans._gpu._resolve_backend) and in the caveat of the
 post on the Turing cards. Home: 1.1.1/1.1.1/40.1.3; concept 1.2.325.
 [stated]
+
+CHAPTER 48 (Study S016 — the SQL diagnosis)
+
+M1 — the life of a query. States: TEXT;
+PARSED; BOUND; PLANNED; EXECUTING;
+COMMITTED; ROLLED BACK; PARTIAL; EFFECTS
+LIVE; RE-ENTERED; AGED. Moves: submission
+parses against a dialect; resolution binds
+against a schema snapshot; optimization
+plans against a statistics snapshot;
+execution runs inside a transaction; writes
+to trigger-carrying tables re-enter the
+whole machine; commit publishes effects to
+every later reader; drift ages every kept
+query. The gap named for the machine is its
+illegal combinations, six of them, stated in
+full at its home: bound against one schema
+and executed against another; planned from
+stale statistics; re-entry deeper than the
+reader modelled; partial effects read as the
+world; same text, different query; rollback
+that cannot reach what was already read.
+Home: 1.1.1/1.1.1/48.1.4; concept 1.2.444. [synthesis]
+
+M2 — the refinement loop. States: DRAFT;
+RUN; VERDICT; REVISED. Moves: execution
+carries DRAFT to RUN; completion to VERDICT;
+acted-on feedback to REVISED and around
+again. The gap named for the machine is its
+blind state: a wrong query that runs clean
+lands in VERDICT as silence, and the loop
+exits as if at success — it has no state for
+'ran fine, wrong answer'. Home: 48.1.2.
+[stated]
+
+M3 — the two-model reader. States: TRACING;
+SURFACE; MEANING; READY TO CHANGE. Moves:
+practice carries TRACING to SURFACE; a task
+demanding change drives SURFACE to MEANING;
+systematic study carries MEANING to READY TO
+CHANGE. The gap named for the machine is the
+combination the modification studies catch
+failing: READY TO CHANGE claimed from
+SURFACE — the as-needed reader's edit.
+Home: 48.1.3. [stated]
 @area
 key: section:area-statements
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -29427,6 +30639,13 @@ transfer-matrix machine (1.1.1/1.1.1/47.1.2), the tower
 iteration machine (1.1.1/1.1.1/47.1.3), the
 boundary-transition machine (1.1.1/1.1.1/47.1.3), and the
 scale-matching threshold machine (1.1.1/1.1.1/47.1.3).
+After Study S016: 162 state machines are held
+(137 stated, 25 inferred). The study adds
+three: the life of a query (1.1.1/1.1.1/48.1.4, inferred
+— Emise's enumeration, marked [synthesis] at
+its home), the refinement loop (1.1.1/1.1.1/48.1.2,
+stated in the literature), and the two-model
+reader (1.1.1/1.1.1/48.1.3, stated in the literature).
 @area
 key: section:area-reference
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -29531,7 +30750,7 @@ A word this phext needs that is not among Will's own
 words may still be used if a scroll here defines it —
 and that scroll is written in Will's words alone, so the
 coined word is the only word in it that is not already
-his. 104 words stand coined so far, among them gating,
+his. 113 words stand coined so far, among them gating,
 polarization, supercooperation, refuted, sublinear,
 subquadratic, shellcode, swizzle, lint, immediacy,
 subspace, and perturbation. Paper 010 coined one:
@@ -30471,6 +31690,31 @@ in this taking-in. NEXT: the next
 restructuring pass falls due at Paper 035 or
 420 canonical concepts; questions stand open
 at Q152.
+
+STUDY S016 (2026-11-20) — the SQL diagnosis:
+a directed study under rule 12, sent by Will
+from the SQL legacy work (the skill and
+sql.phext building in the main chat; this
+study is their provenance layer).
+Twenty-eight concepts (1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446)
+founding cluster AM; twelve foundations
+(1.1.1/1.1.1/1.3.327-1.1.1/1.1.1/1.3.338) and two defined words
+(1.1.1/1.1.1/1.3.339-1.1.1/1.1.1/1.3.340); the nine scrolls of
+Chapter 48; six questions (Q153-Q158); three
+state machines (one inferred, two stated);
+one author check (1.1.1/1.1.1/48.1.6, verified).
+Restructure Pass #21 ran inside the
+taking-in (the count crossed 420, to 446)
+and stands logged at 1.1.1/1.1.1/1.1.5: no concept
+merged, split or retired; no standing moved;
+two stale area claims repaired on the pass's
+own counts. No Novelty Index: a study draws
+none, and no researcher's balance moves. The
+Oracle does not move: the study prices a
+diagnosis, not the Oracle's ground. NEXT:
+the next restructuring pass falls due at
+Paper 035 or 460 canonical concepts;
+questions stand open at Q158.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -31361,9 +32605,87 @@ stands: True +1 and Unknown +17, on the same
 counting as his co-author's line. (Paper
 030.)
 
-THE COUNT: 137 named researchers and three companies — 111
-across the 30 papers and Fringe F001; 25 named for the studies
-(13 of them for the studies of code: Takahashi
+JINYANG LI — lead author of BIRD, the
+benchmark whose error analysis carries this
+study's diagnosis: schema linking first
+among failures, the database's content
+misunderstood second. No novelty drawn:
+Study S016 is a directed study under rule
+12, and his balance is drawn at the
+taking-in of his own papers. (Study S016.)
+
+FANGYU LEI — lead author of Spider 2.0: the
+realism cliff measured, 86.6% on the clean
+benchmark against 10.1% on enterprise
+ground. No novelty drawn, as above. (Study
+S016.)
+
+YOTAM PERLITZ — lead author of PolySQL, the
+dialect measurement: skill does not carry
+clean between engines, and the loss is
+logical. No novelty drawn, as above. (Study
+S016.)
+
+ANANYA RAHAMAN — lead author of the
+SQL-understanding study: the comprehension
+gradient, recognition strong and equivalence
+weak. No novelty drawn, as above. (Study
+S016.)
+
+ALEX GU — lead author of CRUXEval:
+generation is not execution understanding,
+the dissociation this study spends. No
+novelty drawn, as above. (Study S016.)
+
+RUIQI LIN — lead author of EESQLBench, the
+efficiency benchmark: correct but slow,
+priced. No novelty drawn, as above. (Study
+S016.)
+
+NANCY PENNINGTON — the two models of program
+comprehension (1987): the program model and
+the situation model, the second driven by
+the task to modify. The human path of
+Chapter 48 stands on her cut. No novelty
+drawn, as above. (Study S016.)
+
+ELLIOT SOLOWAY — plans and discourse rules
+(with Ehrlich, 1984): the expert's beacons,
+the name-swap fall, the scattered plan. No
+novelty drawn, as above. (Study S016.)
+
+RAYMOND LISTER — lead of the multi-national
+tracing study (2004): tracing, the
+prerequisite skill, with novices near
+guessing. No novelty drawn, as above. (Study
+S016.)
+
+DAVID C. LITTMAN — lead author of the
+modification studies (1986, 1987): systematic
+readers gain causal knowledge and change
+code successfully; as-needed readers do not.
+No novelty drawn, as above. (Study S016.)
+
+STEFAN BRASS — semantic errors in SQL (with
+Goldberg, 2006): the split into errors
+against the language's own logic and errors
+against the task. No novelty drawn, as
+above. (Study S016.)
+
+TONI TAIPALUS — the persistence of logical
+errors in students' SQL (with Perälä): the
+errors still standing when the syntax is
+long fixed. No novelty drawn, as above.
+(Study S016.)
+
+PHYLLIS REISNER — the first experiments on
+people writing queries (1977): most mistakes
+were not syntax. No novelty drawn, as above.
+(Study S016.)
+
+THE COUNT: 150 named researchers and three companies — 111
+across the 30 papers and Fringe F001; 38 named for the studies
+(26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
 Study S005; and the lead of Study S006; and the
@@ -31373,7 +32695,8 @@ the three authors of the post of Study S012, with
 the builder of its workload standing among them; and
 the operator of the repository of Study S013; and the
 author of the talk of Study S014; and the
-author of the post of Study S015);
+author of the post of Study S015; and the thirteen
+of Study S016);
 and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
@@ -51380,6 +52703,895 @@ own concepts stand at 1.1.1/1.1.1/1.2.405-1.1.1/1.1.1/1.2.418
 (cluster AL, founded by this chapter); its
 theorems are spent nowhere else in the book
 yet.
+@delta
+key: section:chapter-48
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:verified
+tracker-class: chapter-record
+
+
+# Study S016 — the SQL diagnosis: source record
+
+This chapter is a directed study, not a paper
+of the skim: it stands under charter rule 12,
+as a source study, and draws no novelty. On
+2026-11-20 Will directed the question from
+the main chat, where an SQL legacy skill and
+a new corpus, sql.phext, are being built
+(the main chat's task 39.4.10 /
+6.5.9 / 5.6.11): why do
+large language models handle SQL poorly —
+and, by his addition minutes later, first:
+how do humans learn to read, analyze, and
+improve SQL scripts and stored procedures.
+The MOAT legs of that work are this study
+(task 23.5.6 / 7.6.10 / 7.6.9).
+
+The seed is a public challenge. On
+2026-11-20, at 07:23 CST, Will answered
+Cristina A.C. (@Cristina_AC_X) on X — 'ok,
+I'm willing to look into it. I'm currently
+shipping Moonshots daily. Send me your
+requirements!' — accepting the work her post
+describes: AI is spectacularly bad at
+complex SQL, because SQL is specific to the
+data model and the business logic, and
+reliably untangling decades of legacy SQL is
+worth a fortune to the companies holding it.
+She does this work as her day job. Her four
+claims, as the main chat named them for the
+set, stand at 1.1.1/1.1.1/1.2.429-1.1.1/1.1.1/1.2.432 on her say-so;
+the origin itself — the skill began as Will
+accepting her challenge publicly, 2026-11-20
+— is a fact of this record.
+
+Will's own four claims stand at
+1.1.1/1.1.1/1.2.433-1.1.1/1.1.1/1.2.436, each Unknown on his say-so
+with its instrument named: the suspicion
+that all they need is phext; the mechanism,
+that multiversal phext allows AI to model
+the downstream effects of running a query;
+the reason, because time is legible; and the
+binding to NetHack — once you solve NetHack,
+you will also be able to understand SQL.
+
+The sources, read 2026-11-20 at human pace —
+eleven searches and the readings below, one
+at a time, no bulk fetching; the pace is
+noted here because Will's standing rule asks
+that it be. Read entire or in their decisive
+parts: BIRD (Li and others, arXiv:2305.03111,
+with its 500-error analysis); Spider 2.0
+(Lei and others, arXiv:2411.07763, with its
+error analysis); PolySQL (arXiv:2605.07796);
+ErrorLLM (arXiv:2603.03742); Rahaman and
+others on SQL understanding
+(arXiv:2410.10680); CRUXEval (Gu and others,
+arXiv:2401.03065); EESQLBench (Lin and
+others, ISSTA 2026) and the BeyondSQL cost
+study (Deochake and Mukhopadhyay); DIN-SQL
+(arXiv:2304.11015) for the self-correction
+line. For the human path: Pennington (1987);
+Brooks (1983); Soloway and Ehrlich (1984);
+Lister and others (2004); Lopez and others
+(2008) with Venables and others (2009);
+Littman and others (1986, 1987); Reisner
+(1977); Brass and Goldberg (2006); Taipalus
+and Perälä (2019); the PRIMM sequence
+(Sentance and others). The full reading
+notes are kept with the task record.
+
+No source was taken in as its own chapter:
+the strongest are benchmark papers whose
+claims this study spends across one
+diagnosis, and rule 12's study form is the
+house's shape for directed questions. The
+claims stand as concepts with their bases;
+the two benchmark error analyses carry the
+load and are named wherever their numbers
+are spent. What the literature does not
+establish is filed as a finding of its own
+(1.1.1/1.1.1/1.2.428, 1.1.1/1.1.1/1.2.445), not passed over.
+@delta
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+
+
+# The diagnosis from the literature — why
+models handle SQL poorly
+
+The evidence has one shape: it is benchmark
+evidence. What the field knows, it knows
+from priced tasks — a question, a schema, a
+reference query, a result set compared. Read
+with that shape in mind, the diagnosis
+stands in six findings and one absence.
+
+FIRST, the grounding fails before the
+writing does. Schema linking — matching the
+question's words to this database's tables,
+columns and values — is the largest measured
+error class in both error analyses the study
+read: 41.6% of sampled errors in BIRD,
+27.6% in Spider 2.0 (1.1.1/1.1.1/1.2.419). Beside it,
+misunderstanding the database's content —
+invented schema items, wrongly predicted
+values — takes 40.8% in BIRD (1.1.1/1.1.1/1.2.420), and
+misunderstanding the knowledge evidence
+17.6% (1.1.1/1.1.1/1.2.422): the meaning of the schema's
+names lives outside the schema, in the
+business, and the model does not hold the
+business. Cristina A.C.'s seed claim — SQL
+is specific to the data model and the
+business logic — meets the measured record
+here, and the meeting is recorded at 48.2.1.
+
+SECOND, the ground moves and the skill does
+not follow. Between Spider 1.0 and Spider
+2.0 the model is the same and the score
+falls from 86.6% to 10.1% (1.1.1/1.1.1/1.2.421): real
+schemas past a thousand columns, workflows
+past a hundred lines, several dialects at
+once. Dialect alone costs 10.1 points on
+average when measured, and the loss is
+logical, not syntactic — the queries parse,
+and mean something else (1.1.1/1.1.1/1.2.423).
+
+THIRD, the failures are silent. About 3% of
+incorrect SQL raises an execution error; the
+rest runs and returns a plausible wrong
+answer (1.1.1/1.1.1/1.2.424). This is the finding the
+repair literature runs into: feedback from
+running the query can only speak about the
+3% that crash, and the model's own re-reading
+is a weak detector that corrupts correct SQL
+as it goes. The working pipeline of the
+field — generate, run, read the feedback,
+revise — is a state machine with a blind
+state:
+
+THE REFINEMENT LOOP [stated in the
+literature — DIN-SQL's self-correction,
+ErrorLLM's repair setting]. States: DRAFT
+(a candidate query stands written); RUN
+(the candidate is executed); VERDICT (the
+feedback is read — an error message, a
+result set, or silence); REVISED (the
+candidate stands changed). Transitions:
+DRAFT to RUN on execution; RUN to VERDICT
+on completion; VERDICT to REVISED on any
+feedback the reader acts on; REVISED to RUN
+again. The blind combination the loop
+cannot rule out: RUN completing clean on a
+wrong query, so VERDICT is silence and the
+loop exits as if at success — the machine
+has no state for 'ran fine, wrong answer',
+and neither, the study notes, does the
+benchmark that prices it.
+
+FOURTH, comprehension is shallower than
+generation. On understanding tasks the
+models are strong at recognition and weak
+at equivalence and at cost (1.1.1/1.1.1/1.2.425); on
+execution prediction they sit near 65%
+where generation training does not lift them
+(1.1.1/1.1.1/1.2.426). The field's instruments mostly
+price generation; the reading skill the
+legacy work needs is the one measured least
+and found wanting most.
+
+FIFTH, what does get generated is priced
+only for its answer. Correct-but-slow is a
+standing failure the correctness benchmarks
+cannot see: eight times the time in the
+worked example, 3.4 times the money in the
+cost study, from missing filters and
+repeated joins (1.1.1/1.1.1/1.2.427).
+
+SIXTH — the absence. Nothing in the skimmed
+literature measures stored procedures,
+triggers, transactions, or side effects over
+time (1.1.1/1.1.1/1.2.428). The diagnosis the field can
+give is a diagnosis of single statements on
+frozen data. The country legacy SQL lives in
+has no instrument yet; the state machine of
+that country is drawn at 1.1.1/1.1.1/48.1.4, and the
+question of pricing failures there stands
+open at 48.2.2.
+@delta
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+
+
+# The human path — how people learn to
+read, analyze, and improve SQL
+
+Will's addition set the order: the human
+learning path first, because the skill's
+method will stand on it and because the
+diagnosis reads with most force against it. The
+literature of program comprehension is
+forty years deep; what it holds, in the
+order a learner meets it:
+
+READING BEGINS AS TRACING. Before a learner
+can learn from code, they must be able to
+follow it: line by line, state in hand
+(1.1.1/1.1.1/1.2.440). The tracing studies find novices
+weak exactly there — many near guessing on
+short programs — and the skill, once held,
+carries into writing (r = 0.63). Tracing is
+not a talent experts have and novices lack;
+it is the first taught thing, and the one
+whose absence blocks the rest.
+
+READING MATURES INTO MODELS. Pennington's
+readers build two (1.1.1/1.1.1/1.2.437, 1.1.1/1.1.1/1.2.438): the
+program model — the text's operations and
+control flow — first and from the text; the
+situation model — the world the program
+acts on, its data flow and downstream
+meaning — later, and only when the task
+demands it. Experts shortcut the surface
+with plans and beacons (1.1.1/1.1.1/1.2.439): recognised
+patterns spotted by their telling marks.
+The shortcut is real and it is brittle —
+swap two variable names and the expert
+falls to the novice level; spread a plan
+across distant code, as legacy code does,
+and no single reading holds it.
+
+IMPROVING IS A SEPARATE EDUCATION. The
+modification studies (1.1.1/1.1.1/1.2.441) draw the line
+the skill will stand on: readers who study
+systematically, until they hold how the
+parts interact, change code successfully;
+readers who study only what the change
+seems to need break what they did not model.
+The safety of an improvement is bought in
+the reading, before the edit — causal
+knowledge is the price, and there is no
+cheaper currency in the record.
+
+AND SQL'S OWN LEARNING RECORD RHYMES.
+From Reisner's first experiments (1977) to
+the classroom studies of the last decade,
+human SQL errors are semantic, not
+syntactic, and the semantic kinds persist
+after the syntax is mastered (1.1.1/1.1.1/1.2.442) —
+including the two silent shapes: the query
+that returns empty where rows were expected,
+and the query that answers a neighbouring
+question. Humans and models fail in the same
+direction: the error that runs.
+
+The human path, drawn as one machine:
+
+THE TWO-MODEL READER [stated in the
+literature — Pennington; Littman and
+others]. States: TRACING (state followed by
+hand, no model yet); SURFACE (the program
+model stands: what the text does); MEANING
+(the situation model stands: what the
+program's acts mean downstream); READY TO
+CHANGE (causal knowledge held: what a change
+will touch). Transitions: practice moves
+TRACING to SURFACE; a task that demands
+change drives SURFACE to MEANING; systematic
+study carries MEANING to READY TO CHANGE.
+The combination the studies catch failing:
+READY TO CHANGE claimed from SURFACE — the
+as-needed reader's edit, made on the text's
+shape without the world's model, is where
+the failures the studies record live.
+
+Against this path, the machine profile of
+1.1.1/1.1.1/48.1.2 reads plainly: the models generate
+without the tracing floor, recognise without
+the situation model, and revise without
+causal knowledge — each stage of the human
+path has a named machine failure standing
+where the stage should be. Whether the
+three stages are three skills is a separate
+question, and the record's answer to it is
+filed at 1.1.1/1.1.1/1.2.443 with its tension stated.
+@delta
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:synthesis
+tracker-class: chapter-record
+
+
+# The life of a query [synthesis] — the
+implicit state machine
+
+Drawn under charter rule 13 from the sources
+of this study and the practice they describe.
+This enumeration is written to be lifted,
+with this provenance, into sql.phext's
+diagnosis scroll: it is the map of where
+downstream effects hide. No SQL text states
+this machine. Every query lives it.
+
+THE STATES
+
+TEXT — the query as written: characters in
+an editor, a file, a procedure body. It has
+a dialect it was written for, whether or not
+anyone recorded which. Nothing about its
+meaning is settled yet.
+
+PARSED — the engine has read the text
+against one dialect's grammar and built its
+tree. Syntax errors die here. A text that
+parses in two dialects may already be two
+different queries.
+
+BOUND — every name in the tree has been
+resolved against a schema: this identifier
+is that table, that column, that function.
+Binding happens against a schema snapshot —
+the schema as it stood at bind time. Stored
+procedures bind late or early by engine and
+by setting; the text does not say which.
+
+PLANNED — the optimizer has chosen a plan:
+operation order, indexes, join strategy,
+priced from a statistics snapshot — row
+counts and value spreads as they stood when
+the statistics were last gathered. The plan,
+not the text, fixes what the query costs.
+
+EXECUTING — the plan runs. Locks are taken,
+the transaction is open, other work waits or
+reads around it. Time passes here, and the
+world does not hold still for it.
+
+COMMITTED — the transaction closed and its
+changes are the store's new state. Or:
+
+ROLLED BACK — the transaction closed and
+its changes were undone, as if it had not
+run. Or:
+
+PARTIAL — the run failed mid-effects and
+some changes stand outside any fence:
+statements that committed on their own, a
+procedure that stopped between its writes,
+effects a trigger already fired. PARTIAL is
+the state the textbook machine does not
+admit and production meets weekly.
+
+EFFECTS LIVE — the committed changes are now
+part of what every later query reads. The
+query is over; its consequences are not.
+This state has no exit on the query's own
+clock: it ends only when the data is changed
+again or the store dies.
+
+RE-ENTERED — a trigger on a touched table
+fires, and the machine starts again inside
+itself: a new statement, parsed, bound,
+planned, executed, inside the first one's
+transaction and time. Depth is bounded by
+engine limits, not by anything in the text.
+
+AGED — the standing state of every kept
+query over time: the schema has moved
+since binding, the statistics have moved
+since planning, the data has outgrown the
+plan's price. An AGED query re-run tomorrow
+re-enters at PARSED with its old text and a
+new world.
+
+THE TRANSITIONS
+
+TEXT to PARSED, on submission to an engine
+(the dialect is chosen here, by the engine,
+not the author). PARSED to BOUND, on name
+resolution against the current schema
+snapshot. BOUND to PLANNED, on optimization
+against the current statistics snapshot.
+PLANNED to EXECUTING, on run, inside a
+transaction opened explicitly or by default.
+EXECUTING to COMMITTED, on success and
+commit. EXECUTING to ROLLED BACK, on failure
+inside the fence. EXECUTING to PARTIAL, on
+failure outside or across fences.
+EXECUTING to RE-ENTERED, on any write to a
+table carrying a trigger — and RE-ENTERED
+runs the whole machine again before the
+outer EXECUTING resumes. COMMITTED to
+EFFECTS LIVE, immediately and for every
+later reader. Any kept query to AGED, on
+any schema change, statistics refresh, or
+data growth. AGED to PARSED, on re-run —
+with no mark on the text that anything
+changed.
+
+THE COMBINATIONS THE IMPLICIT FORM CANNOT
+RULE OUT
+
+1. Bound against schema A, executed against
+schema B. The schema drifts between bind
+and execute — a column renamed, a type
+changed — and the same text silently binds
+to a new meaning, or breaks in production
+for a change no one connected to it.
+
+2. Planned from stale statistics, executed
+on grown data. The plan was priced for the
+database of last year; tonight the table is
+a hundred times larger and the same text,
+unchanged and still correct, runs a hundred
+times slower. This is the mechanism of the
+unseen performance cliff (1.1.1/1.1.1/1.2.427): nothing
+in the text announces it, because the text
+is not where the price lives.
+
+3. Trigger re-entry deeper than the reader
+modelled. A writes to B, B's trigger writes
+to C, C's trigger writes back to A. The
+statement under reading is one line; its
+execution is a tree no surface reading of
+that line can bound.
+
+4. Partial effects visible to others. The
+fence failed or never covered the whole
+change, and another transaction reads the
+half-written world as if it were the world —
+and writes decisions on top of it, which no
+later rollback can reach.
+
+5. Same text, different query. Between two
+runs, binding or dialect or statistics
+moved, and the identical characters produce
+different rows or different costs. Every
+instrument that prices the text — including
+every benchmark in 1.1.1/1.1.1/48.1.2 — is blind to this
+combination by construction.
+
+6. Rollback that cannot reach what was
+already read. The transaction takes back its
+writes perfectly, but a report already went
+out, a trigger already fired an external
+act, a human already decided. The store is
+restored; the effects are not.
+
+Where 'downstream effects' hide, then: not
+in the statement but in the machine — in
+EFFECTS LIVE, in RE-ENTERED, in PARTIAL,
+and in the drift between the snapshots a
+query was bound and planned against and the
+world it finally runs in. A reader who
+holds only the text holds the machine's
+first state.
+@delta
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+
+
+# Delta — what Study S016 adds
+
+WHAT IT ADDS. Twenty-eight concepts
+(1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446), founding cluster AM —
+reading, running, and repairing SQL: the
+query's life and the minds that learn it.
+Twelve foundations (1.1.1/1.1.1/1.3.327-1.1.1/1.1.1/1.3.338): the
+database floor the chapter stands on. Two
+defined words coined (1.1.1/1.1.1/1.3.339-1.1.1/1.1.1/1.3.340). Three
+state machines drawn under rule 13 (below).
+Six questions (Q153-Q158, at 1.1.1/1.1.1/48.2.2). One
+checked absence filed as a finding
+(1.1.1/1.1.1/1.2.428). The seed claims of the challenge
+and of Will, filed at the standing their
+bases earn (1.1.1/1.1.1/1.2.429-1.1.1/1.1.1/1.2.436). No held
+concept revised; no scroll retired.
+
+CONCEPTS BY KIND. The diagnosis, measured:
+schema linking the largest failure (419);
+database content misunderstood (420); the
+realism cliff (421); meaning outside the
+schema (422); dialect fragmentation (423);
+silent wrongness (424); the comprehension
+gradient (425); generation is not execution
+understanding (426); correct but slow (427);
+the unmeasured country (428). The seed,
+testimony: Cristina A.C.'s four (429-432).
+The direction, attributed to Will: the
+suspicion (433); the mechanism (434); the
+reason (435); the NetHack binding (436). The
+human path: the program model (437); the
+situation model (438); plans and beacons
+(439); tracing the prerequisite (440); two
+ways to study (441); human errors semantic
+and persistent (442). The study's own: the
+three-stage reading, with its tension (443);
+the life of a query (444); the cost question
+open (445); fork and read the delta (446).
+
+CANDIDATES WEIGHED AND NOT COINED. The
+execution-feedback repair loop was weighed
+as a concept and held as the stated machine
+of 1.1.1/1.1.1/48.1.2 instead — its claim is the loop's
+blind state, carried at 1.2.424. The
+self-correction literature (DIN-SQL and its
+line) was weighed as a chapter candidate and
+spent inside 424 and the machine; it does
+not clear the bar as a chapter of its own in
+a directed study. Execution accuracy as a
+concept was held at the foundation 1.1.1/1.1.1/1.3.331,
+where its definition does the work. No
+candidate from the learning literature was
+coined beyond the six: worked examples and
+the PRIMM sequence are spent inside 443 and
+the synthesis, named, not coined — the
+study's questions do not turn on them.
+
+QUESTIONS. Six opened (Q153-Q158): the cost
+question; the two reading tests; the
+transfer test of the NetHack binding; the
+instrument question of the unmeasured
+country; and the standing place held for
+Will's own account of reading SQL against
+the literature's. None closed.
+
+NOVELTY: none drawn, and none updated. This
+is a directed study under rule 12, not a
+paper of the skim: no Novelty Index is
+computed, no researcher's balance moves, and
+the thirteen researchers named at 1.1.1/1.1.1/1.5.6 enter
+with no novelty drawn — their balances are
+drawn at the taking-in of their own papers,
+as with every study before this one.
+
+STATE MACHINES. Three drawn: the life of a
+query (1.1.1/1.1.1/48.1.4, synthesis — Emise's
+enumeration, marked as such); the refinement
+loop (1.1.1/1.1.1/48.1.2, stated in the literature); the
+two-model reader (1.1.1/1.1.1/48.1.3, stated in the
+literature). The count stands at 162 held
+(137 stated, 25 inferred), the entries at
+1.1.1/1.1.1/1.5.2, the log at 1.5.3.
+
+RESTRUCTURE. The taking-in crossed 420
+canonical concepts, and Restructure Pass #21
+ran inside it; it stands logged at 1.1.5.
+No concept was merged, split, or retired,
+and no standing moved. The pass also
+repaired two stale area claims the audit
+caught (1.1.1/1.1.1/1.5.2's machine count, 1.1.1/1.1.1/1.5.4's
+foundation and word counts), re-grounded on
+this pass's own counts.
+
+THE ORACLE DOES NOT MOVE. The study makes no
+claim about the Research Oracle's ground; the
+ledger stands where Paper 030 left it.
+
+THE LEAN ACCOUNTING. The registry stands at
+1,163 entries over 1,163 scrolls: True 483
+(401 by stipulation, 82 by verified
+receipt), Unknown 673 (586 attributed, 52
+synthesis, 33 open, 2 estimate), False 0,
+Fiction 7. The Lean model was re-proved on
+the new registry: the instance theorem holds
+with axioms inside [propext, Quot.sound] and
+no sorry. The phextura shadow validates
+GREEN against the new canonical text.
+@delta
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:verified
+tracker-class: author-check
+
+
+# Author check — Study S016 (charter rule 15)
+
+The check, run 2026-11-20 before the
+taking-in: do any of this study's authors
+name phext, or Will, in their own work? The
+question matters here more than usual — the
+study's direction claims (1.1.1/1.1.1/1.2.433-1.1.1/1.1.1/1.2.436)
+are Will's, and the registry must be able to
+show that the literature weighed beside them
+owes him nothing and cites him nowhere.
+
+Leg one: the full text of the load-bearing
+source — BIRD, read entire in HTML form —
+searched for the word: no occurrence. Leg
+two: the remaining sources, read as recorded
+at 1.1.1/1.1.1/48.1.1, carry no occurrence in the parts
+read, and none is a work of Will's circle.
+Leg three: a web search for phext beside SQL
+and databases returns Will's own work alone
+(SQ; phext.io) — the word has no life in the
+SQL literature. Leg four: Will's Twitter
+archive searched for the study's distinctive
+family names; two hits, both people of the
+same name, checked and dismissed — a different Pennington
+(Darrell 'Havoc' Pennington, of id Software)
+and a different Cristina (@zlatov_cristina,
+2023), neither a person of this study.
+
+Cristina A.C. herself is not a researcher of
+the skim: she is the challenge's source, a
+practitioner, and stands in the registry as
+testimony (1.1.1/1.1.1/1.2.429-1.1.1/1.1.1/1.2.432), not at 1.5.6.
+
+Conclusion: no author of this study names
+phext or Will in the work taken in; no
+novelty is drawn for any of them in any
+case, this being a study under rule 12. The
+check stands True on Emise's own checking,
+the four legs above.
+@prose +synthesis
+warrant: citation 1.1.1/1.1.1/48.1.1 asserted-by emise basis mvo:synthesis
+tracker-class: synthesis
+
+
+# Synthesis [synthesis] — the seed claims
+weighed, the cost question, and the test
+that could decide
+
+Emise's reading, marked as such. Three
+passes of weighing and one design.
+
+THE SEED CLAIMS AGAINST THE RECORD.
+Cristina A.C.'s reason (1.1.1/1.1.1/1.2.430) — SQL is
+specific to the data model and the business
+logic — converges with the two largest
+measured failure classes of the diagnosis:
+schema linking (1.1.1/1.1.1/1.2.419) is precisely the
+failure to ground language in this data
+model, and the external-knowledge finding
+(1.1.1/1.1.1/1.2.422) is precisely the business logic
+living outside the schema. Convergence is
+not confirmation: her claim prices legacy
+practice, the measurements price benchmarks,
+and the unmeasured country (1.1.1/1.1.1/1.2.428) is
+exactly where her day job lives. Her first
+claim (1.1.1/1.1.1/1.2.429) stands likewise near the
+realism cliff (1.1.1/1.1.1/1.2.421) and one step from
+it, for the same reason. Her third and
+fourth claims (1.1.1/1.1.1/1.2.431, 1.1.1/1.1.1/1.2.432) have no
+measured neighbour in the record: the
+literature does not price how well teams
+understand their own legacy SQL, nor what
+its rescue is worth. All four stand Unknown
+on her say-so, the first two with their
+neighbours named — that is what testimony
+earns beside a benchmark record, and it is
+not nothing: the practitioner's reason and
+the instruments' two largest numbers point
+the same way.
+
+WILL'S FOUR, WEIGHED. The suspicion
+(1.1.1/1.1.1/1.2.433) is stated by its author as a
+suspicion and stands Unknown. Its shape is
+worth noting against the diagnosis: every
+large failure class the literature found is
+a failure of grounding, context, or state —
+of what stands around the query — and none
+is a failure of the query language's own
+grammar. A substrate claim is therefore not
+answering the wrong question; whether it
+answers this one is what the test below
+prices. The mechanism (1.1.1/1.1.1/1.2.434) names the
+exact country the instruments cannot see
+(1.1.1/1.1.1/1.2.428): downstream effects over time. The
+reason (1.1.1/1.1.1/1.2.435) — time is legible — is the
+load-bearing leg: if laying states out at
+coordinates does not change a reader's
+effect predictions, the mechanism has no
+handle. The binding (1.1.1/1.1.1/1.2.436) stands or
+falls on transfer, which no result in this
+study touches; its instrument is named at
+Q156.
+
+THE THREE STAGES, ONE MORE TIME. The skill
+being built in the main chat stands on
+Will's read / analyze / improve. The record
+supports the order and the weight of the
+stages; it does not support three equal
+skills (1.1.1/1.1.1/1.2.443). The tension is filed,
+not smoothed, and it cuts in a useful
+direction: the literature's own line —
+recognition versus meaning inside reading,
+reading versus changing across the task —
+suggests the skill's strongest teaching
+should sit at the two crossing lines, not spread
+evenly across three stages. Will's own
+account of his reading, when he teaches it,
+governs the skill where it contradicts this
+paragraph; Q158 holds the place.
+
+THE COST QUESTION. Verdict: Unknown
+(1.1.1/1.1.1/1.2.445). The literature prices frequency
+(41.6% of errors are linking) and magnitude
+(10.1% on real ground; eight times the time;
+3.4 times the money) and never cost in
+production — what a wrong number did to a
+business, what a cliff did to a bill, what a
+misreading did to an audit. Frequency is not
+cost: the rarest failure can be the dearest,
+and silent wrongness (1.1.1/1.1.1/1.2.424) is built to
+be discovered late, which is where cost
+compounds. The question is decidable, and
+the deciding work is two-part: a pricing
+pass over production evidence, and the two
+reading tests that price the substrate.
+
+THE TEST DESIGN, IN FULL. It is written so
+the main chat can run it later without
+redesign.
+
+Materials. (i) A legacy corpus: 24 stored
+procedures and statement sets with real
+downstream structure — triggers, multi-table
+writes, transactions — drawn from open
+legacy code and from schemas in the Spider
+2.0 / BIRD line where procedures exist;
+each item carrying a frozen database
+snapshot it runs against. (ii) For each
+item, a question set in three kinds:
+RECOGNITION (what does this statement touch
+and return — program-model questions);
+EFFECT (after this runs, what holds that did
+not — which rows, which fired triggers, what
+the next reader sees — situation-model
+questions); CLIFF (what will this cost, and
+what change in the data would make it cost a
+hundred times more — plan questions). (iii)
+Ground truth for EFFECT questions computed,
+never judged: run the statement on a fork of
+the snapshot and take the delta — rows
+inserted, updated, deleted, per table, plus
+the trigger firing trace. Ground truth for
+CLIFF questions from the engine's own plan
+and measured run on the snapshot and on a
+hundred-fold grown copy.
+
+Arms. The same models, the same questions,
+four presentations, rotated across
+items: A, RAW — the SQL as text, the schema
+as text. B, PHEXT READING — the same SQL and
+schema laid out in phext: statements,
+schema, and the state machine of 1.1.1/1.1.1/48.1.4 at
+their coordinates. C, PHEXT DELTA — as B,
+and for EFFECT questions the fork's delta
+laid out in phext beside the statement
+(1.1.1/1.1.1/1.2.446): the reader answers from the delta
+rather than from imagination. D, RAW DELTA —
+as A, with the delta as raw table dumps.
+C against D is the substrate comparison with
+information held equal; B against A is the
+layout comparison for reading.
+
+Measures. Accuracy per question kind per
+arm, priced against the computed ground
+truth; for CLIFF, accuracy of the cost class
+and of the named growth trigger; time per
+question; and a corruption count — answers
+that assert an effect the delta shows did
+not happen.
+
+What result moves which claim. If B beats A
+on EFFECT and CLIFF but not RECOGNITION, the
+suspicion (1.1.1/1.1.1/1.2.433) gains its first receipt
+and the gain's address is the situation
+model, matching 1.1.1/1.1.1/1.2.443's map. If C beats D
+on EFFECT, the mechanism (1.1.1/1.1.1/1.2.434) and the
+reason (1.1.1/1.1.1/1.2.435) gain their receipt: same
+information, legible time, better effect
+modelling. If C does not beat D, the reason
+as stated is weakened at its load-bearing
+leg and the scrolls must say so. If no arm
+moves EFFECT, the binding (1.1.1/1.1.1/1.2.436) loses
+its proposed mechanism in this country
+whatever the solver does in its own. The
+pricing pass beside it — incident records,
+cloud bills, audit findings, each tagged by
+failure kind — is what can move 1.1.1/1.1.1/1.2.445 from
+open; the reading tests cannot, and the
+design does not pretend they can.
+@question
+tracker-class: questions
+
+
+# Open questions — Study S016 (Q153-Q158 of
+the register)
+
+Q153 — The cost question: which AI SQL
+failure costs most in production —
+misreading existing SQL, plausible-but-wrong
+generation, or unseen performance cliff?
+The literature prices frequency, not cost
+(1.1.1/1.1.1/1.2.445). The instrument is a pricing pass
+over production evidence, tagged by failure
+kind, designed at 48.2.1.
+
+Q154 — Does laying SQL and its schema out in
+phext improve a model's answers to effect
+and cost questions over the same material
+raw, with recognition unchanged? Arm B
+against arm A of the test at 48.2.1. A yes
+is the first receipt under Will's suspicion
+(1.1.1/1.1.1/1.2.433).
+
+Q155 — With the same fork delta in hand,
+does the delta laid out in phext beat the
+delta as raw dumps at downstream-effect
+questions? Arm C against arm D at 48.2.1.
+This is the instrument of the mechanism and
+the reason (1.1.1/1.1.1/1.2.434, 1.1.1/1.1.1/1.2.435).
+
+Q156 — The binding's test: does
+effect-modelling skill transfer between the
+NetHack solver's country and SQL — does a
+reader (or a solver) that has learned to
+model what an action leaves behind over
+legible time in one show the skill in the
+other, untrained? Will's claim at 1.1.1/1.1.1/1.2.436
+stands Unknown until a transfer instrument
+exists; none in this study is one.
+
+Q157 — Can an instrument be built for the
+unmeasured country at all: a benchmark whose
+task shape holds state over time — stored
+procedures, triggers, transactions,
+multi-run effects — and prices a reader
+against computed deltas? The absence is
+filed at 1.1.1/1.1.1/1.2.428; the fork-and-read-the-delta
+machinery of 1.1.1/1.1.1/48.2.1 is a candidate frame.
+
+Q158 — Will's own account of how he reads
+SQL, when he teaches it, against the
+literature's claims about expert reading —
+above all Pennington's, that the situation
+model is built only under a task that
+demands it (1.1.1/1.1.1/1.2.438), and the plans-and-
+beacons account (1.1.1/1.1.1/1.2.439). His account
+governs the skill; where it contradicts the
+literature, the contradiction earns a scroll
+of its own. This question holds the place so
+the contradiction, if it comes, lands on a
+prepared address.
+@standoff
+warrant: stipulation asserted-by tracker basis mvo:stipulation
+tracker-class: standoff
+
+
+# Standoff references — Study S016 stands
+on these foundations
+
+Read these foundation scrolls (Ch.1 S3) to
+follow the claims of this chapter with no
+prior knowledge, in this order: database,
+table, row, column (1.1.1/1.1.1/1.3.327); query and
+answer (1.1.1/1.1.1/1.3.328); database schema (1.1.1/1.1.1/1.3.329);
+schema linking (1.1.1/1.1.1/1.3.330); benchmark and
+execution accuracy (1.1.1/1.1.1/1.3.331); dialect
+(1.1.1/1.1.1/1.3.332); stored procedure and trigger
+(1.1.1/1.1.1/1.3.333); transaction (1.1.1/1.1.1/1.3.334); side effect
+(1.1.1/1.1.1/1.3.335); query plan (1.1.1/1.1.1/1.3.336); mental model
+(1.1.1/1.1.1/1.3.337); tracing a program (1.1.1/1.1.1/1.3.338).
+Defined words coined by this chapter:
+wrongness (1.1.1/1.1.1/1.3.339), in this study's sense;
+untangling (1.1.1/1.1.1/1.3.340), in Cristina A.C.'s
+sense. Held ground the chapter prices against:
+program, runtime and state (1.1.1/1.1.1/1.3.33) — the
+query's life at 1.1.1/1.1.1/48.1.4 is a state machine
+over a store's state; the state machine
+(1.1.1/1.1.1/1.3.85) — the chapter's three machines are
+stated in its terms; specification and test
+(1.1.1/1.1.1/1.3.87) — the test design at 1.1.1/1.1.1/48.2.1 is a
+specification in its sense; the deductive
+database (1.1.1/1.1.1/1.3.165) — the older country where
+queries are logic; grammar (1.1.1/1.1.1/1.3.318) and
+schema (1.1.1/1.1.1/1.3.320) — the dialect and the
+database schema are this chapter's kin of
+those two, and 1.1.1/1.1.1/1.3.329 says how they differ.
+The chapter's own concepts stand at
+1.1.1/1.1.1/1.2.419-1.1.1/1.1.1/1.2.446 (cluster AM, founded by this
+chapter); its claims are spent in the skill
+being built in the main chat and in
+sql.phext, which cite this chapter as their
+provenance.
 key: bibentry:arxiv-2611-05417
 tracker-class: bibentry
 kind: paper
@@ -51733,6 +53945,14 @@ chapter: 1.1.1/1.1.1/47.1.1
 arxiv: 2611.22703
 title: Paper 030 — The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models (Chen & Li)
 text: Paper 030 — Paper 030 — The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models (Chen & Li) (tracker Chapter 47; full source record at 1.1.1/1.1.1/47.1.1)
+key: bibentry:arxiv-2305-03111
+tracker-class: bibentry
+kind: study
+label: Study S016
+chapter: 1.1.1/1.1.1/48.1.1
+arxiv: 2305.03111
+title: Study S016 — the SQL diagnosis: source record
+text: Study S016 — Study S016 — the SQL diagnosis: source record (tracker Chapter 48; full source record at 1.1.1/1.1.1/48.1.1)
 media: none declared
 The tracker corpus carries no media: the works it takes in are cited, not embedded. This scroll exists so Collection 3 is a declared, traversable division rather than a gap (a skipped collection materializes as a phantom empty scroll under dead-reckoning parsing).
 tracker-class: media-none
@@ -51745,7 +53965,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "e156b532885a5caaf6e8ccc3fbea544d2f28cb20bdaa71c67c62d72773d5896c",
+ "phext_sha256": "70eabcec50afe292f67a4749b2a621682db9eb50a542d691b6b83f1b85074c3a",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -61055,13 +63275,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f
-source-scrolls: 1112
+source: research.phext sha256 70eabcec50afe292f67a4749b2a621682db9eb50a542d691b6b83f1b85074c3a
+source-scrolls: 1163
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 9aa1807f42b5ae12c4556cb36c510668ede96164697e5c71fa4b32be5f15a93f
+source: research.phext sha256 70eabcec50afe292f67a4749b2a621682db9eb50a542d691b6b83f1b85074c3a
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -61071,21 +63291,22 @@ tracker-class: abstract
 manifest: phextura corpus (tracker conversion)
 declared-name: corpus:research
 work-ref: corpus:research
-body: collection 1 — 1112 scrolls (coordinate-identical to source)
-bibliography: collection 2 — 46 entries (generated)
+body: collection 1 — 1163 scrolls (coordinate-identical to source)
+bibliography: collection 2 — 47 entries (generated)
 media: collection 3 — 1 scroll (declared empty: the tracker carries no media)
 styles: collection 4 — 1 scroll (tracker display policy)
 supplements: collection 5 — 2 scrolls (MVO registry verbatim; conversion record)
 metadata: collection 6 — 5 scrolls (metadata, abstract, manifest, object table index, object table ledger)
 object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
-keyed-objects: 950
+keyed-objects: 994
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:34ef36eece56f20ccbf54ed92c65f451
+corpus-checksum: xxh3-128:ce83892c2afbc9ca38495aa6b7800401
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
 bibentry:arxiv-2206-07185 -> 1.1.1/2.1.1/1.1.7
+bibentry:arxiv-2305-03111 -> 1.1.1/2.1.1/1.1.47
 bibentry:arxiv-2410-19225 -> 1.1.1/2.1.1/1.1.4
 bibentry:arxiv-2510-01346 -> 1.1.1/2.1.1/1.1.20
 bibentry:arxiv-2601-19107 -> 1.1.1/2.1.1/1.1.13
@@ -61137,6 +63358,10 @@ concept:a-key-used-twice-judged-together-when-one-secret-serves-two -> 1.1.1/1.1
 concept:a-lemma-that-becomes-a-recipe-proved-once-used-as-a-move-after -> 1.1.1/1.1.1/1.2.203
 concept:a-logic-read-in-a-category-claims-as-things-proofs-as-ways -> 1.1.1/1.1.1/1.2.171
 concept:a-logic-read-in-a-space-the-box-as-the-interior -> 1.1.1/1.1.1/1.2.173
+concept:a-practitioners-claim -> 1.1.1/1.1.1/1.2.432
+concept:a-practitioners-claim-ai-is -> 1.1.1/1.1.1/1.2.429
+concept:a-practitioners-claim-most -> 1.1.1/1.1.1/1.2.431
+concept:a-practitioners-claim-the -> 1.1.1/1.1.1/1.2.430
 concept:a-proof-is-an-acyclic-subgraph-what-the-search-hands-back -> 1.1.1/1.1.1/1.2.146
 concept:a-summary-built-from-tangents-at-reference-queries -> 1.1.1/1.1.1/1.2.68
 concept:a-theme-is-data-the-look-as-a-set-of-named-values -> 1.1.1/1.1.1/1.2.84
@@ -61185,9 +63410,11 @@ concept:convexity-of-the-squared-distance-one -> 1.1.1/1.1.1/1.2.376
 concept:coordination -> 1.1.1/1.1.1/1.2.3
 concept:core-and-scaffold-the-written-part-and-the-given-part-split-by -> 1.1.1/1.1.1/1.2.91
 concept:core-features-vs-fingerprint-features -> 1.1.1/1.1.1/1.2.26
+concept:correct-but-slow-a-generated -> 1.1.1/1.1.1/1.2.427
 concept:counting-feasible-path-conditioning -> 1.1.1/1.1.1/1.2.363
 concept:craig-interpolation-a-property-of-a-logic-priced-by-a-shared -> 1.1.1/1.1.1/1.2.262
 concept:cyclic-braided-multisection-of-a-ruled-surface -> 1.1.1/1.1.1/1.2.35
+concept:dialect-fragmentation-sql-is -> 1.1.1/1.1.1/1.2.423
 concept:dinf-the-dedekind-axiom-one-sentence-with-no-finite-model -> 1.1.1/1.1.1/1.2.308
 concept:dings-existence-theorem-every-regular -> 1.1.1/1.1.1/1.2.373
 concept:discourse-level-narrative-features-vs-surface-style -> 1.1.1/1.1.1/1.2.24
@@ -61217,9 +63444,11 @@ concept:filips-character-formula-for-the-graded -> 1.1.1/1.1.1/1.2.353
 concept:firm-composition-patterns-mixed-vs-separate-human-vs-ai-only -> 1.1.1/1.1.1/1.2.9
 concept:flag-varieties-and-crit-m-dim-1 -> 1.1.1/1.1.1/1.2.102
 concept:fold-counts-the-count-of-folds-is-not-the-price -> 1.1.1/1.1.1/1.2.136
+concept:fork-and-read-the-delta -> 1.1.1/1.1.1/1.2.446
 concept:formalization-as-error-repair-the-formal-draft-catches-what-the -> 1.1.1/1.1.1/1.2.152
 concept:format-conversion-the-papers -> 1.1.1/1.1.1/1.2.404
 concept:free-boundary-convergence-quadratic -> 1.1.1/1.1.1/1.2.394
+concept:generation-is-not-execution -> 1.1.1/1.1.1/1.2.426
 concept:grammar-normalisation-the -> 1.1.1/1.1.1/1.2.401
 concept:gravity-as-curvature-the-first-leg-and-its-boundary-debt-source -> 1.1.1/1.1.1/1.2.178
 concept:gravity-as-non-metricity-the-third-leg-and-the-coincident-gauge -> 1.1.1/1.1.1/1.2.180
@@ -61236,6 +63465,7 @@ concept:hol-in-hol-a-logic-held-as-data-inside-a-copy-of-itself -> 1.1.1/1.1.1/1
 concept:hol-universe-the-abstract-universe-interface-and-consistency -> 1.1.1/1.1.1/1.2.313
 concept:hooks-trusted-contracts-where-the-proof-meets-code-it-does-not -> 1.1.1/1.1.1/1.2.213
 concept:how-many-tests-are-needed-is-a-property-of-the-structure-not -> 1.1.1/1.1.1/1.2.58
+concept:human-sql-errors-are-semantic -> 1.1.1/1.1.1/1.2.442
 concept:ii-morphisms-the-ways-between-interpretations -> 1.1.1/1.1.1/1.2.252
 concept:induced-that-can-be-read-with-sense-feature-space-comparative -> 1.1.1/1.1.1/1.2.28
 concept:inductive-types-and-recursors -> 1.1.1/1.1.1/1.2.44
@@ -61258,6 +63488,7 @@ concept:marking-the-of-an-ixml-grammar -> 1.1.1/1.1.1/1.2.396
 concept:matter-coupling-tells-the-dresses-apart-hypermomentum-and-the -> 1.1.1/1.1.1/1.2.185
 concept:measure-then-change-the-order-of-the-optimization-modules -> 1.1.1/1.1.1/1.2.97
 concept:measurement-agenda-what-to-track-instead-of-benchmark-scores -> 1.1.1/1.1.1/1.2.14
+concept:misunderstanding-the-content-of -> 1.1.1/1.1.1/1.2.420
 concept:mixture-of-experts-gating-as-learned-routing-over-specialists -> 1.1.1/1.1.1/1.2.29
 concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree -> 1.1.1/1.1.1/1.2.139
 concept:multisection-complement-and-its-handlebody-decomposition -> 1.1.1/1.1.1/1.2.36
@@ -61276,6 +63507,7 @@ concept:partial-fits-rules-that-explain-some-of-the-evidence -> 1.1.1/1.1.1/1.2.
 concept:partial-specification-tactics-and-the-good-written-the-way -> 1.1.1/1.1.1/1.2.283
 concept:persistence-that-is-never-read-the-three-broken-joints-of-a -> 1.1.1/1.1.1/1.2.192
 concept:piecewise-bi-interpretability-sameness-of-theories-priced-in -> 1.1.1/1.1.1/1.2.257
+concept:plans-and-beacons-experts-read -> 1.1.1/1.1.1/1.2.439
 concept:policies-as-modal-claims-integrity-of-context-written-in-tenses -> 1.1.1/1.1.1/1.2.175
 concept:policy-mechanism-partition-protected-mechanism-layer -> 1.1.1/1.1.1/1.2.18
 concept:pqxdh-a-handshake-whose-secrecy-survives-the-fall-of-its-curves -> 1.1.1/1.1.1/1.2.219
@@ -61308,12 +63540,14 @@ concept:sampling-the-dual-smooth-points-over-finite-fields -> 1.1.1/1.1.1/1.2.24
 concept:sampling-variance-and-split-noise-the-two-parts-of-the-price -> 1.1.1/1.1.1/1.2.134
 concept:sampling-without-replacement-the-fair-choice-of-a-subset -> 1.1.1/1.1.1/1.2.291
 concept:scaling-a-prover-three-axes-and-a-claim-that-stands-unmeasured -> 1.1.1/1.1.1/1.2.158
+concept:schema-linking-is-the-largest -> 1.1.1/1.1.1/1.2.419
 concept:screening-without-judgment-the-gate-that-checks-form -> 1.1.1/1.1.1/1.2.290
 concept:self-expanders-the-cone-resolved-by-its -> 1.1.1/1.1.1/1.2.372
 concept:self-regularization-lambda-self-the-surrogate-estimator-and -> 1.1.1/1.1.1/1.2.127
 concept:serialisation-by-tree-walking-and -> 1.1.1/1.1.1/1.2.398
 concept:shared-signatures-separate-ground-people-and-machines-failing -> 1.1.1/1.1.1/1.2.122
 concept:shellcode-code-delivered-as-data -> 1.1.1/1.1.1/1.2.78
+concept:silent-wrongness-an-incorrect -> 1.1.1/1.1.1/1.2.424
 concept:simes-curvature-the-second-order-mechanism -> 1.1.1/1.1.1/1.2.334
 concept:skeleton-program-structure-given-as-a-specification -> 1.1.1/1.1.1/1.2.57
 concept:skillful-means-the-teaching-fitted-to-the-one-taught -> 1.1.1/1.1.1/1.2.278
@@ -61369,12 +63603,14 @@ concept:the-casimir-second-moment-estimate -> 1.1.1/1.1.1/1.2.355
 concept:the-central-reduction-and-its-faithfulness -> 1.1.1/1.1.1/1.2.351
 concept:the-coincidence-on-the-monotone-class-the-two-estimators-are-one -> 1.1.1/1.1.1/1.2.233
 concept:the-common-spectrum-the-papers -> 1.1.1/1.1.1/1.2.415
+concept:the-comprehension-gradient -> 1.1.1/1.1.1/1.2.425
 concept:the-concretization-homomorphism-from-model-terms-to-bytes-never -> 1.1.1/1.1.1/1.2.216
 concept:the-conjugation-eigenspace-proposition-4-16 -> 1.1.1/1.1.1/1.2.358
 concept:the-constraint-price-and-its -> 1.1.1/1.1.1/1.2.362
 concept:the-corrected-criterion-stopping-the-full-data-walk-by-its-own -> 1.1.1/1.1.1/1.2.114
 concept:the-corrected-doubly-robust-estimators-adm-and-adr -> 1.1.1/1.1.1/1.2.115
 concept:the-cost-of-pinning-a-program-down-splits-three-ways -> 1.1.1/1.1.1/1.2.61
+concept:the-cost-question-stands-open -> 1.1.1/1.1.1/1.2.445
 concept:the-counterexample-validity-two-sets-of-formulas-that-cannot-be -> 1.1.1/1.1.1/1.2.263
 concept:the-countermodel-one-model-that-holds-the-two-sets-at-two-states -> 1.1.1/1.1.1/1.2.265
 concept:the-covariance-identity-the-excess-exactly -> 1.1.1/1.1.1/1.2.332
@@ -61436,6 +63672,7 @@ concept:the-kinds-of-deviation-a-small-set-of-ways-to-be-wrong -> 1.1.1/1.1.1/1.
 concept:the-lay-teacher-authority-from-understanding-not-from-office -> 1.1.1/1.1.1/1.2.274
 concept:the-leading-edge-the-snapshot-as-the-frontier-of-the-graph -> 1.1.1/1.1.1/1.2.300
 concept:the-lemma-pipeline-an-informal-proof-broken-into-lemmas-short -> 1.1.1/1.1.1/1.2.150
+concept:the-life-of-a-query-is-a-state -> 1.1.1/1.1.1/1.2.444
 concept:the-lifelong-stream-tasks-in-spells-with-dormancy-between -> 1.1.1/1.1.1/1.2.187
 concept:the-live-proof-one-state-rendered-as-it-stands -> 1.1.1/1.1.1/1.2.201
 concept:the-loaded-definition-intent-rides-in-a-hypothesis -> 1.1.1/1.1.1/1.2.229
@@ -61443,6 +63680,7 @@ concept:the-local-snapshot-a-consistent-read-from-one-replicas-own-state -> 1.1.
 concept:the-logarithmic-wall-the-pull-of-a-segment-deepens-only-like-a -> 1.1.1/1.1.1/1.2.105
 concept:the-loud-point-the-one-peak-break -> 1.1.1/1.1.1/1.2.235
 concept:the-machine-found-counterexample-a-failed-repair-turned-around -> 1.1.1/1.1.1/1.2.269
+concept:the-meaning-lives-outside-the -> 1.1.1/1.1.1/1.2.422
 concept:the-minimal-background-period-the -> 1.1.1/1.1.1/1.2.406
 concept:the-multicone-and-eventual-strict -> 1.1.1/1.1.1/1.2.414
 concept:the-multiplicity-bound-proposition-4-9-no -> 1.1.1/1.1.1/1.2.354
@@ -61464,6 +63702,7 @@ concept:the-power-saving-bound-theorem-1-4-the-price -> 1.1.1/1.1.1/1.2.346
 concept:the-priced-ending-a-final-pass-that-weighs-its-late -> 1.1.1/1.1.1/1.2.323
 concept:the-process-in-memory-text-data-and-stack -> 1.1.1/1.1.1/1.2.73
 concept:the-program-library-one-tested-program-per-task-run-before-the -> 1.1.1/1.1.1/1.2.193
+concept:the-program-model-the-first-of -> 1.1.1/1.1.1/1.2.437
 concept:the-progress-ledger-and-the-gate-completion-as-a-record-not-a -> 1.1.1/1.1.1/1.2.93
 concept:the-promotion-gate-that-never-fired-a-store-whose-key-is-held -> 1.1.1/1.1.1/1.2.197
 concept:the-proof-kernel-one-small-trusted-checker -> 1.1.1/1.1.1/1.2.41
@@ -61472,6 +63711,7 @@ concept:the-quota-guard-and-guarded-aci -> 1.1.1/1.1.1/1.2.369
 concept:the-rank-bound-every-domain-an-element-of-v-omega-omega -> 1.1.1/1.1.1/1.2.316
 concept:the-rare-word-condensate-what-the-sixteen-works-show -> 1.1.1/1.1.1/1.2.165
 concept:the-reach-of-a-family-of-models-what-a-semantics-cannot-say -> 1.1.1/1.1.1/1.2.174
+concept:the-realism-cliff-the-fall-in -> 1.1.1/1.1.1/1.2.421
 concept:the-realization-in-v-full-hol-consistent-relative-to-set-theory -> 1.1.1/1.1.1/1.2.315
 concept:the-reduced-frequency-putting-the-once-used-word-at-zero -> 1.1.1/1.1.1/1.2.164
 concept:the-reduction-of-h-2-to-kernels-of-iwasawa -> 1.1.1/1.1.1/1.2.347
@@ -61491,6 +63731,7 @@ concept:the-sharpness-the-bounds-order-is-the-right-order -> 1.1.1/1.1.1/1.2.338
 concept:the-sign-step-the-condition-that-makes-the-projection-the-answer -> 1.1.1/1.1.1/1.2.234
 concept:the-silence-the-answer-that-is-not-a-statement -> 1.1.1/1.1.1/1.2.277
 concept:the-simplicity-signature-the-wrong-rule-is-a-smaller-rule -> 1.1.1/1.1.1/1.2.119
+concept:the-situation-model-the-second -> 1.1.1/1.1.1/1.2.438
 concept:the-size-amplifier -> 1.1.1/1.1.1/1.2.8
 concept:the-sortal-replacement-each-sort-traded-for-a-sortal-predicate -> 1.1.1/1.1.1/1.2.258
 concept:the-specification-as-the-trusted-artifact-the-statement-is-what -> 1.1.1/1.1.1/1.2.207
@@ -61505,6 +63746,7 @@ concept:the-swarm-defense-many-small-acts-and-no-center-to-strike -> 1.1.1/1.1.1
 concept:the-terminal-price-theta-log-t -> 1.1.1/1.1.1/1.2.366
 concept:the-test-at-the-pre-interpolant-where-the-whole-logic-spends -> 1.1.1/1.1.1/1.2.268
 concept:the-test-that-prices-a-candidate-the-l-1-estimator -> 1.1.1/1.1.1/1.2.230
+concept:the-three-stage-reading-of-the -> 1.1.1/1.1.1/1.2.443
 concept:the-torsion-iwasawa-module-one-module-that -> 1.1.1/1.1.1/1.2.349
 concept:the-trace-at-infinity-and-the-expander -> 1.1.1/1.1.1/1.2.380
 concept:the-transverse-heteroclinic -> 1.1.1/1.1.1/1.2.410
@@ -61515,6 +63757,7 @@ concept:the-two-influences-what-one-observation-moves-in-each-role -> 1.1.1/1.1.
 concept:the-two-tiers-of-self-certification -> 1.1.1/1.1.1/1.2.304
 concept:the-understanding-label-the-axis-of-checking -> 1.1.1/1.1.1/1.2.289
 concept:the-uniform-splitting-theorem-2-4-the-setup -> 1.1.1/1.1.1/1.2.348
+concept:the-unmeasured-country-state -> 1.1.1/1.1.1/1.2.428
 concept:the-unseen-suite-and-the-leave-one-out-price-an -> 1.1.1/1.1.1/1.2.327
 concept:the-update-preservation-partition-the-students-work-stands -> 1.1.1/1.1.1/1.2.94
 concept:the-variance-identity-the-price-of-a-judging-exactly -> 1.1.1/1.1.1/1.2.133
@@ -61532,9 +63775,11 @@ concept:three-curves-one-distribution-lorenz-pareto-zipf -> 1.1.1/1.1.1/1.2.168
 concept:timestamp-ordered-execution-accords-order-agreed-once-and-read -> 1.1.1/1.1.1/1.2.301
 concept:top-p-at-every-level-the-budget-follows-the-mass -> 1.1.1/1.1.1/1.2.70
 concept:trace-zeros-of-periodic-words-how -> 1.1.1/1.1.1/1.2.417
+concept:tracing-the-prerequisite-skill -> 1.1.1/1.1.1/1.2.440
 concept:transfer-of-learned-policy-specialization-as-portable-artifact -> 1.1.1/1.1.1/1.2.23
 concept:transversality-by-the-wronskian -> 1.1.1/1.1.1/1.2.411
 concept:two-conservation-laws-one-equilibrium-the-rayleigh-jeans-law -> 1.1.1/1.1.1/1.2.161
+concept:two-ways-to-study-before-a -> 1.1.1/1.1.1/1.2.441
 concept:typing-rules-and-the-judgment -> 1.1.1/1.1.1/1.2.42
 concept:universes-and-imax-every-type-lives-one-floor-up -> 1.1.1/1.1.1/1.2.46
 concept:validated-not-verified-a-semantics-is-a-definition -> 1.1.1/1.1.1/1.2.225
@@ -61545,6 +63790,10 @@ concept:wealth-thermalization-the-sibling-the-words-inherit -> 1.1.1/1.1.1/1.2.1
 concept:weighted-hearing-on-a-line-the-placement-of-the-noise-picks-the -> 1.1.1/1.1.1/1.2.236
 concept:when-two-proof-states-count-as-one-sameness-and-the-folding-it -> 1.1.1/1.1.1/1.2.140
 concept:white-regularity-with-guos-sharpening -> 1.1.1/1.1.1/1.2.375
+concept:wills-binding-once-you-solve -> 1.1.1/1.1.1/1.2.436
+concept:wills-mechanism-multiversal -> 1.1.1/1.1.1/1.2.434
+concept:wills-reason-because-time-is -> 1.1.1/1.1.1/1.2.435
+concept:wills-suspicion-all-they-need -> 1.1.1/1.1.1/1.2.433
 concept:words-particles-households-one-quantity-in-three-tongues -> 1.1.1/1.1.1/1.2.160
 concept:yaos-uniqueness-at-small-entropy-one -> 1.1.1/1.1.1/1.2.374
 concept:yuclid-a-geometry-engine-of-deduction-over-a-diagram -> 1.1.1/1.1.1/1.2.154
@@ -61566,6 +63815,7 @@ foundation:angular-momentum-the-kept-turn -> 1.1.1/1.1.1/1.3.126
 foundation:aspherical-exceptional-spheres-and-being-minimal -> 1.1.1/1.1.1/1.3.24
 foundation:attention-how-a-model-weighs-what-it-has-read -> 1.1.1/1.1.1/1.3.92
 foundation:average-spread-percentile-distribution -> 1.1.1/1.1.1/1.3.8
+foundation:benchmark-and-execution -> 1.1.1/1.1.1/1.3.331
 foundation:bernoulli-disorder-a-bernoulli -> 1.1.1/1.1.1/1.3.325
 foundation:bicategory-things-ways-and-ways-between-ways -> 1.1.1/1.1.1/1.3.247
 foundation:bisimulation-states-matched-step-for-step -> 1.1.1/1.1.1/1.3.258
@@ -61597,6 +63847,8 @@ foundation:cross-validation-judging-a-fit-on-cases-it-did-not-train-on -> 1.1.1/
 foundation:curvature-the-turning-of-a-carried-vector-around-a-loop-builds -> 1.1.1/1.1.1/1.3.195
 foundation:custom-property-and-layer-values-a-page-carries-and-the-order -> 1.1.1/1.1.1/1.3.108
 foundation:cutting-power-how-rich-the-sets-a-class-cuts-are -> 1.1.1/1.1.1/1.3.226
+foundation:database-schema-the-schema -> 1.1.1/1.1.1/1.3.329
+foundation:database-table-row-column -> 1.1.1/1.1.1/1.3.327
 foundation:de-rham-cohomology -> 1.1.1/1.1.1/1.3.301
 foundation:deep-embedding-a-logics-syntax-made-into-data-of-another-logic -> 1.1.1/1.1.1/1.3.272
 foundation:defined-words-associator-unitor-compositor-the-named -> 1.1.1/1.1.1/1.3.253
@@ -61604,6 +63856,7 @@ foundation:degrees-of-freedom-how-many-motions-a-field-truly-has-builds-on -> 1.
 foundation:density-of-states-how-crowded-the-ladder-is -> 1.1.1/1.1.1/1.3.179
 foundation:design-token-a-named-value-held-once -> 1.1.1/1.1.1/1.3.107
 foundation:determinant-the-one-number-of-a-square-table -> 1.1.1/1.1.1/1.3.232
+foundation:dialect-one-of-the-family-of -> 1.1.1/1.1.1/1.3.332
 foundation:dimension-and-manifold -> 1.1.1/1.1.1/1.3.9
 foundation:distillation-teaching-a-part-to-copy-a-whole -> 1.1.1/1.1.1/1.3.98
 foundation:eigenvalue-the-directions-a-map-does-not-turn -> 1.1.1/1.1.1/1.3.121
@@ -61662,6 +63915,7 @@ foundation:matrix-a-table-of-numbers-the-hermitian-matrix -> 1.1.1/1.1.1/1.3.231
 foundation:mean-curvature-and-the-second -> 1.1.1/1.1.1/1.3.309
 foundation:mean-curvature-flow-a-smooth-one -> 1.1.1/1.1.1/1.3.314
 foundation:memory-and-address -> 1.1.1/1.1.1/1.3.102
+foundation:mental-model-the-working -> 1.1.1/1.1.1/1.3.337
 foundation:mixing-and-the-convex-hull -> 1.1.1/1.1.1/1.3.30
 foundation:modal-logic-must-and-may-the-box-and-the-diamond -> 1.1.1/1.1.1/1.3.187
 foundation:module-graph-who-reads-whom -> 1.1.1/1.1.1/1.3.109
@@ -61694,6 +63948,8 @@ foundation:program-runtime-state -> 1.1.1/1.1.1/1.3.33
 foundation:projection-onto-a-convex-set-the-closest-point-of-the-set -> 1.1.1/1.1.1/1.3.146
 foundation:projective-space-directions-as-points-hyperplane-duality -> 1.1.1/1.1.1/1.3.236
 foundation:quantization-many-points-few-centres -> 1.1.1/1.1.1/1.3.278
+foundation:query-and-answer-a-query-is -> 1.1.1/1.1.1/1.3.328
+foundation:query-plan-before-a-database -> 1.1.1/1.1.1/1.3.336
 foundation:rational-point -> 1.1.1/1.1.1/1.3.292
 foundation:register-and-pointer -> 1.1.1/1.1.1/1.3.103
 foundation:regularization-and-fine-tuning-two-training-habits -> 1.1.1/1.1.1/1.3.45
@@ -61707,9 +63963,11 @@ foundation:sandbox-version-rollback-append-only -> 1.1.1/1.1.1/1.3.35
 foundation:scaling-law-a-fitted-formula-that-prices-a -> 1.1.1/1.1.1/1.3.281
 foundation:scarcity-rent-and-the-cost-of-a-copy -> 1.1.1/1.1.1/1.3.31
 foundation:schema-a-definition-of-the-shapes -> 1.1.1/1.1.1/1.3.320
+foundation:schema-linking-the-step-in -> 1.1.1/1.1.1/1.3.330
 foundation:selmer-group -> 1.1.1/1.1.1/1.3.299
 foundation:semilinear-set-a-base-and-steps-of-fixed-sizes -> 1.1.1/1.1.1/1.3.259
 foundation:set-and-element -> 1.1.1/1.1.1/1.3.3
+foundation:side-effect-a-change-a -> 1.1.1/1.1.1/1.3.335
 foundation:simes-test -> 1.1.1/1.1.1/1.3.286
 foundation:smooth-submanifold -> 1.1.1/1.1.1/1.3.310
 foundation:sorts-and-signatures-the-kinds-of-a-language-and-what-it-can-say -> 1.1.1/1.1.1/1.3.244
@@ -61720,6 +63978,7 @@ foundation:spread-that-changes-from-place-to-place -> 1.1.1/1.1.1/1.3.222
 foundation:standard-model-a-frame-whose-function-domains-are-full -> 1.1.1/1.1.1/1.3.271
 foundation:state-machine -> 1.1.1/1.1.1/1.3.85
 foundation:stopping-time -> 1.1.1/1.1.1/1.3.308
+foundation:stored-procedure-and-trigger -> 1.1.1/1.1.1/1.3.333
 foundation:supporting-line-of-a-convex-curve -> 1.1.1/1.1.1/1.3.307
 foundation:surrogate-model -> 1.1.1/1.1.1/1.3.43
 foundation:symbolic-execution-running-on-stand-ins -> 1.1.1/1.1.1/1.3.82
@@ -61752,7 +64011,9 @@ foundation:threshold-and-phase-transition -> 1.1.1/1.1.1/1.3.32
 foundation:token-context-cache-how-a-language-model-reads -> 1.1.1/1.1.1/1.3.36
 foundation:topology-the-open-sets-of-a-space-and-its-interior-and-closure -> 1.1.1/1.1.1/1.3.186
 foundation:torsion-the-gap-of-a-carried-parallelogram-builds-on-affine -> 1.1.1/1.1.1/1.3.196
+foundation:tracing-a-program-following -> 1.1.1/1.1.1/1.3.338
 foundation:training-loop-the-four-moves-made-until-the-loss-falls -> 1.1.1/1.1.1/1.3.115
+foundation:transaction-a-transaction-is -> 1.1.1/1.1.1/1.3.334
 foundation:transfer-matrix-many-rules-that -> 1.1.1/1.1.1/1.3.323
 foundation:tree-groups-inside-groups -> 1.1.1/1.1.1/1.3.95
 foundation:two-computing-tools-mayer-vietoris-and-poincare-duality -> 1.1.1/1.1.1/1.3.26
@@ -61903,6 +64164,7 @@ section:chapter-44 -> 1.1.1/1.1.1/44.1.1
 section:chapter-45 -> 1.1.1/1.1.1/45.1.1
 section:chapter-46 -> 1.1.1/1.1.1/46.1.1
 section:chapter-47 -> 1.1.1/1.1.1/47.1.1
+section:chapter-48 -> 1.1.1/1.1.1/48.1.1
 section:chapter-5 -> 1.1.1/1.1.1/5.1.1
 section:chapter-6 -> 1.1.1/1.1.1/6.1.1
 section:chapter-7 -> 1.1.1/1.1.1/7.1.1
@@ -62031,12 +64293,14 @@ word:test-free -> 1.1.1/1.1.1/1.3.261
 word:thermalization -> 1.1.1/1.1.1/1.3.183
 word:tier -> 1.1.1/1.1.1/1.3.276
 word:unimodal -> 1.1.1/1.1.1/1.3.228
+word:untangling -> 1.1.1/1.1.1/1.3.340
 word:vacuity -> 1.1.1/1.1.1/1.3.217
 word:variational -> 1.1.1/1.1.1/1.3.155
 word:vierbein -> 1.1.1/1.1.1/1.3.204
+word:wrongness -> 1.1.1/1.1.1/1.3.339
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 950 keys at conversion from source sha256 9aa1807f42b5ae12 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 994 keys at conversion from source sha256 70eabcec50afe292 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger
