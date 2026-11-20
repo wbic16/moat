@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "34fa84ee21f17ea55d3511b9c0be84e09f7d4ea9044abb8947d526ba9e16b7fa",
+ "phext_sha256": "688fae1bc2b485383e83c907e11914ff5bcb98d5da3f40bf084ca409201a5fdd",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -9270,7 +9270,7 @@
   {
    "id": 1159,
    "coordinate": "1.1.1/1.1.1/48.1.5",
-   "claim": "Study S016 delta: twenty-eight concepts (1.2.419-1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle unmoved",
+   "claim": "Study S016 delta: twenty-eight concepts (1.2.419-1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle not moved",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "Study S016 (the SQL diagnosis — a directed study, 2026-11-20; its sources as recorded at 48.1.1)"

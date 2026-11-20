@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "34fa84ee21f17ea55d3511b9c0be84e09f7d4ea9044abb8947d526ba9e16b7fa"
+EXPECTED_SHA = "688fae1bc2b485383e83c907e11914ff5bcb98d5da3f40bf084ca409201a5fdd"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1252,7 +1252,7 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/48.1.2": "The diagnosis from the literature: schema linking the largest measured failure (BIRD 41.6%, Spider 2.0 27.6%), database content misunderstood (40.8%), meaning outside the schema, dialect fragmentation, silent wrongness, the comprehension gradient, correct but slow — and the refinement loop, the pipeline's machine, stated with its blind state",
     "1.1.1/1.1.1/48.1.3": "The human path: tracing the prerequisite, the program model and the situation model, plans and beacons, systematic study before modification, human SQL errors semantic and persistent — and the two-model reader, the path drawn as one machine, stated in the literature",
     "1.1.1/1.1.1/48.1.4": "The life of a query [synthesis]: the implicit state machine — TEXT, PARSED, BOUND, PLANNED, EXECUTING, COMMITTED, ROLLED BACK, PARTIAL, EFFECTS LIVE, RE-ENTERED, AGED — its transitions, and the six combinations the implicit form cannot rule out",
-    "1.1.1/1.1.1/48.1.5": "Study S016 delta: twenty-eight concepts (1.2.419-1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle unmoved",
+    "1.1.1/1.1.1/48.1.5": "Study S016 delta: twenty-eight concepts (1.2.419-1.2.446) founding cluster AM, twelve foundations, two defined words, three state machines, six questions (Q153-Q158), Restructure Pass #21 inside the taking-in, no novelty drawn (rule 12), the Oracle not moved",
     "1.1.1/1.1.1/48.2.1": "House synthesis [synthesis]: Cristina A.C.'s seed claims weighed against the benchmark record (the convergence on her reason recorded, not merged), Will's four claims weighed, the three-stage tension stated, the cost question's verdict Unknown, and the full test design — raw vs phext reading, fork-and-read-the-delta — with what result moves which claim",
     "1.1.1/1.1.1/47.1.1": "Paper 030 delta: The Minimal Background Period for Infinitely Many Spectral Gaps in Anderson-Bernoulli Models -- fourteen concepts (1.2.405-1.2.418), no revision, cluster AL founded (spectral theory of random operators), taken in as a scored paper of the protocol fixed in advance (sample 10 of 12; far stratum 1 of 3), picked by the quest from the listings of the day",
     "1.1.1/1.1.1/47.1.6": "Paper 030 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
