@@ -2449,863 +2449,6 @@ Restructure Pass #21 fell in this taking-in
 (synthesis at 48.2.x)
 
 """),
-    ("chapter", """
-
-# Study S016 — the SQL diagnosis: source record
-
-This chapter is a directed study, not a paper
-of the skim: it stands under charter rule 12,
-as a source study, and draws no novelty. On
-2026-11-20 Will directed the question from
-the main chat, where an SQL legacy skill and
-a new corpus, sql.phext, are being built
-(task 39.4.10/6.5.9/5.6.11 there): why do
-large language models handle SQL poorly —
-and, by his addition minutes later, first:
-how do humans learn to read, analyze, and
-improve SQL scripts and stored procedures.
-The MOAT legs of that work are this study
-(task 23.5.6/7.6.10/7.6.9).
-
-The seed is a public challenge. On
-2026-11-20, at 07:23 CST, Will answered
-Cristina A.C. (@Cristina_AC_X) on X — 'ok,
-I'm willing to look into it. I'm currently
-shipping Moonshots daily. Send me your
-requirements!' — accepting the work her post
-describes: AI is spectacularly bad at
-complex SQL, because SQL is specific to the
-data model and the business logic, and
-reliably untangling decades of legacy SQL is
-worth a fortune to the companies holding it.
-She does this work as her day job. Her four
-claims, as the main chat named them for the
-set, stand at 1.2.429-1.2.432 on her say-so;
-the origin itself — the skill began as Will
-accepting her challenge publicly, 2026-11-20
-— is a fact of this record.
-
-Will's own four claims stand at
-1.2.433-1.2.436, each Unknown on his say-so
-with its instrument named: the suspicion
-that all they need is phext; the mechanism,
-that multiversal phext allows AI to model
-the downstream effects of running a query;
-the reason, because time is legible; and the
-binding to NetHack — once you solve NetHack,
-you will also be able to understand SQL.
-
-The sources, read 2026-11-20 at human pace —
-eleven searches and the readings below, one
-at a time, no bulk fetching; the pace is
-noted here because Will's standing rule asks
-that it be. Read entire or in their decisive
-parts: BIRD (Li and others, arXiv:2305.03111,
-with its 500-error analysis); Spider 2.0
-(Lei and others, arXiv:2411.07763, with its
-error analysis); PolySQL (arXiv:2605.07796);
-ErrorLLM (arXiv:2603.03742); Rahaman and
-others on SQL understanding
-(arXiv:2410.10680); CRUXEval (Gu and others,
-arXiv:2401.03065); EESQLBench (Lin and
-others, ISSTA 2026) and the BeyondSQL cost
-study (Deochake and Mukhopadhyay); DIN-SQL
-(arXiv:2304.11015) for the self-correction
-line. For the human path: Pennington (1987);
-Brooks (1983); Soloway and Ehrlich (1984);
-Lister and others (2004); Lopez and others
-(2008) with Venables and others (2009);
-Littman and others (1986, 1987); Reisner
-(1977); Brass and Goldberg (2006); Taipalus
-and Perälä (2019); the PRIMM sequence
-(Sentance and others). The full reading
-notes are kept with the task record.
-
-No source was taken in as its own chapter:
-the strongest are benchmark papers whose
-claims this study spends across one
-diagnosis, and rule 12's study form is the
-house's shape for directed questions. The
-claims stand as concepts with their bases;
-the two benchmark error analyses carry the
-load and are named wherever their numbers
-are spent. What the literature does not
-establish is filed as a finding of its own
-(1.2.428, 1.2.445), not passed over."""),
-    ("scroll", """
-
-# The diagnosis from the literature — why
-models handle SQL poorly
-
-The evidence has one shape: it is benchmark
-evidence. What the field knows, it knows
-from priced tasks — a question, a schema, a
-reference query, a result set compared. Read
-with that shape in mind, the diagnosis
-stands in six findings and one absence.
-
-FIRST, the grounding fails before the
-writing does. Schema linking — matching the
-question's words to this database's tables,
-columns and values — is the largest measured
-error class in both error analyses the study
-read: 41.6% of sampled errors in BIRD,
-27.6% in Spider 2.0 (1.2.419). Beside it,
-misunderstanding the database's content —
-invented schema items, wrongly predicted
-values — takes 40.8% in BIRD (1.2.420), and
-misunderstanding the knowledge evidence
-17.6% (1.2.422): the meaning of the schema's
-names lives outside the schema, in the
-business, and the model does not hold the
-business. Cristina A.C.'s seed claim — SQL
-is specific to the data model and the
-business logic — meets the measured record
-here, and the meeting is recorded at 48.2.1.
-
-SECOND, the ground moves and the skill does
-not follow. Between Spider 1.0 and Spider
-2.0 the model is the same and the score
-falls from 86.6% to 10.1% (1.2.421): real
-schemas past a thousand columns, workflows
-past a hundred lines, several dialects at
-once. Dialect alone costs 10.1 points on
-average when measured, and the loss is
-logical, not syntactic — the queries parse,
-and mean something else (1.2.423).
-
-THIRD, the failures are silent. About 3% of
-incorrect SQL raises an execution error; the
-rest runs and returns a plausible wrong
-answer (1.2.424). This is the finding the
-repair literature runs into: feedback from
-running the query can only speak about the
-3% that crash, and the model's own re-reading
-is a weak detector that corrupts correct SQL
-as it goes. The working pipeline of the
-field — generate, run, read the feedback,
-revise — is a state machine with a blind
-state:
-
-THE REFINEMENT LOOP [stated in the
-literature — DIN-SQL's self-correction,
-ErrorLLM's repair setting]. States: DRAFT
-(a candidate query stands written); RUN
-(the candidate is executed); VERDICT (the
-feedback is read — an error message, a
-result set, or silence); REVISED (the
-candidate stands changed). Transitions:
-DRAFT to RUN on execution; RUN to VERDICT
-on completion; VERDICT to REVISED on any
-feedback the reader acts on; REVISED to RUN
-again. The blind combination the loop
-cannot rule out: RUN completing clean on a
-wrong query, so VERDICT is silence and the
-loop exits as if at success — the machine
-has no state for 'ran fine, wrong answer',
-and neither, the study notes, does the
-benchmark that prices it.
-
-FOURTH, comprehension is shallower than
-generation. On understanding tasks the
-models are strong at recognition and weak
-at equivalence and at cost (1.2.425); on
-execution prediction they sit near 65%
-where generation training does not lift them
-(1.2.426). The field's instruments mostly
-price generation; the reading skill the
-legacy work needs is the one measured least
-and found wanting most.
-
-FIFTH, what does get generated is priced
-only for its answer. Correct-but-slow is a
-standing failure the correctness benchmarks
-cannot see: eight times the time in the
-worked example, 3.4 times the money in the
-cost study, from missing filters and
-repeated joins (1.2.427).
-
-SIXTH — the absence. Nothing in the skimmed
-literature measures stored procedures,
-triggers, transactions, or side effects over
-time (1.2.428). The diagnosis the field can
-give is a diagnosis of single statements on
-frozen data. The country legacy SQL lives in
-has no instrument yet; the state machine of
-that country is drawn at 48.1.4, and the
-question of pricing failures there stands
-open at 48.2.2."""),
-    ("scroll", """
-
-# The human path — how people learn to
-read, analyze, and improve SQL
-
-Will's addition set the order: the human
-learning path first, because the skill's
-method will stand on it and because the
-diagnosis reads sharpest against it. The
-literature of program comprehension is
-forty years deep; what it holds, in the
-order a learner meets it:
-
-READING BEGINS AS TRACING. Before a learner
-can learn from code, they must be able to
-follow it: line by line, state in hand
-(1.2.440). The tracing studies find novices
-weak exactly there — many near guessing on
-short programs — and the skill, once held,
-carries into writing (r = 0.63). Tracing is
-not a talent experts have and novices lack;
-it is the first taught thing, and the one
-whose absence blocks the rest.
-
-READING MATURES INTO MODELS. Pennington's
-readers build two (1.2.437, 1.2.438): the
-program model — the text's operations and
-control flow — first and from the text; the
-situation model — the world the program
-acts on, its data flow and downstream
-meaning — later, and only when the task
-demands it. Experts shortcut the surface
-with plans and beacons (1.2.439): recognised
-patterns spotted by their telling marks.
-The shortcut is real and it is brittle —
-swap two variable names and the expert
-falls to the novice level; spread a plan
-across distant code, as legacy code does,
-and no single reading holds it.
-
-IMPROVING IS A SEPARATE EDUCATION. The
-modification studies (1.2.441) draw the line
-the skill will stand on: readers who study
-systematically, until they hold how the
-parts interact, change code successfully;
-readers who study only what the change
-seems to need break what they did not model.
-The safety of an improvement is bought in
-the reading, before the edit — causal
-knowledge is the price, and there is no
-cheaper currency in the record.
-
-AND SQL'S OWN LEARNING RECORD RHYMES.
-From Reisner's first experiments (1977) to
-the classroom studies of the last decade,
-human SQL errors are semantic, not
-syntactic, and the semantic kinds persist
-after the syntax is mastered (1.2.442) —
-including the two silent shapes: the query
-that returns empty where rows were expected,
-and the query that answers a neighbouring
-question. Humans and models fail in the same
-direction: the error that runs.
-
-The human path, drawn as one machine:
-
-THE TWO-MODEL READER [stated in the
-literature — Pennington; Littman and
-others]. States: TRACING (state followed by
-hand, no model yet); SURFACE (the program
-model stands: what the text does); MEANING
-(the situation model stands: what the
-program's acts mean downstream); READY TO
-CHANGE (causal knowledge held: what a change
-will touch). Transitions: practice moves
-TRACING to SURFACE; a task that demands
-change drives SURFACE to MEANING; systematic
-study carries MEANING to READY TO CHANGE.
-The combination the studies catch failing:
-READY TO CHANGE claimed from SURFACE — the
-as-needed reader's edit, made on the text's
-shape without the world's model, is where
-the recorded breakage lives.
-
-Against this path, the machine profile of
-48.1.2 reads plainly: the models generate
-without the tracing floor, recognise without
-the situation model, and revise without
-causal knowledge — each stage of the human
-path has a named machine failure standing
-where the stage should be. Whether the
-three stages are three skills is a separate
-question, and the record's answer to it is
-filed at 1.2.443 with its tension stated."""),
-    ("scroll", """
-
-# The life of a query [synthesis] — the
-implicit state machine
-
-Drawn under charter rule 13 from the sources
-of this study and the practice they describe.
-This enumeration is written to be lifted,
-with this provenance, into sql.phext's
-diagnosis scroll: it is the map of where
-downstream effects hide. No SQL text states
-this machine. Every query lives it.
-
-THE STATES
-
-TEXT — the query as written: characters in
-an editor, a file, a procedure body. It has
-a dialect it was written for, whether or not
-anyone recorded which. Nothing about its
-meaning is settled yet.
-
-PARSED — the engine has read the text
-against one dialect's grammar and built its
-tree. Syntax errors die here. A text that
-parses in two dialects may already be two
-different queries.
-
-BOUND — every name in the tree has been
-resolved against a schema: this identifier
-is that table, that column, that function.
-Binding happens against a schema snapshot —
-the schema as it stood at bind time. Stored
-procedures bind late or early by engine and
-by setting; the text does not say which.
-
-PLANNED — the optimizer has chosen a plan:
-operation order, indexes, join strategy,
-priced from a statistics snapshot — row
-counts and value spreads as they stood when
-the statistics were last gathered. The plan,
-not the text, fixes what the query costs.
-
-EXECUTING — the plan runs. Locks are taken,
-the transaction is open, other work waits or
-reads around it. Time passes here, and the
-world does not hold still for it.
-
-COMMITTED — the transaction closed and its
-changes are the store's new state. Or:
-
-ROLLED BACK — the transaction closed and
-its changes were undone, as if it had not
-run. Or:
-
-PARTIAL — the run failed mid-effects and
-some changes stand outside any fence:
-statements that committed on their own, a
-procedure that stopped between its writes,
-effects a trigger already fired. PARTIAL is
-the state the textbook machine does not
-admit and production meets weekly.
-
-EFFECTS LIVE — the committed changes are now
-part of what every later query reads. The
-query is over; its consequences are not.
-This state has no exit on the query's own
-clock: it ends only when the data is changed
-again or the store dies.
-
-RE-ENTERED — a trigger on a touched table
-fires, and the machine starts again inside
-itself: a new statement, parsed, bound,
-planned, executed, inside the first one's
-transaction and time. Depth is bounded by
-engine limits, not by anything in the text.
-
-AGED — the standing state of every kept
-query over time: the schema has drifted
-since binding, the statistics have drifted
-since planning, the data has outgrown the
-plan's price. An AGED query re-run tomorrow
-re-enters at PARSED with its old text and a
-new world.
-
-THE TRANSITIONS
-
-TEXT to PARSED, on submission to an engine
-(the dialect is chosen here, by the engine,
-not the author). PARSED to BOUND, on name
-resolution against the current schema
-snapshot. BOUND to PLANNED, on optimization
-against the current statistics snapshot.
-PLANNED to EXECUTING, on run, inside a
-transaction opened explicitly or by default.
-EXECUTING to COMMITTED, on success and
-commit. EXECUTING to ROLLED BACK, on failure
-inside the fence. EXECUTING to PARTIAL, on
-failure outside or across fences.
-EXECUTING to RE-ENTERED, on any write to a
-table carrying a trigger — and RE-ENTERED
-runs the whole machine again before the
-outer EXECUTING resumes. COMMITTED to
-EFFECTS LIVE, immediately and for every
-later reader. Any kept query to AGED, on
-any schema change, statistics refresh, or
-data growth. AGED to PARSED, on re-run —
-with no mark on the text that anything
-changed.
-
-THE COMBINATIONS THE IMPLICIT FORM CANNOT
-RULE OUT
-
-1. Bound against schema A, executed against
-schema B. The schema drifts between bind
-and execute — a column renamed, a type
-changed — and the same text silently binds
-to a new meaning, or breaks in production
-for a change no one connected to it.
-
-2. Planned from stale statistics, executed
-on grown data. The plan was priced for the
-database of last year; tonight the table is
-a hundred times larger and the same text,
-unchanged and still correct, runs a hundred
-times slower. This is the mechanism of the
-unseen performance cliff (1.2.427): nothing
-in the text announces it, because the text
-is not where the price lives.
-
-3. Trigger re-entry deeper than the reader
-modelled. A writes to B, B's trigger writes
-to C, C's trigger writes back to A. The
-statement under reading is one line; its
-execution is a tree no surface reading of
-that line can bound.
-
-4. Partial effects visible to others. The
-fence failed or never covered the whole
-change, and another transaction reads the
-half-written world as if it were the world —
-and writes decisions on top of it, which no
-later rollback can reach.
-
-5. Same text, different query. Between two
-runs, binding or dialect or statistics
-moved, and the identical characters produce
-different rows or different costs. Every
-instrument that prices the text — including
-every benchmark in 48.1.2 — is blind to this
-combination by construction.
-
-6. Rollback that cannot reach what was
-already read. The transaction undoes its
-writes perfectly, but a report already went
-out, a trigger already fired an external
-act, a human already decided. The store is
-restored; the effects are not.
-
-Where 'downstream effects' hide, then: not
-in the statement but in the machine — in
-EFFECTS LIVE, in RE-ENTERED, in PARTIAL,
-and in the drift between the snapshots a
-query was bound and planned against and the
-world it finally runs in. A reader who
-holds only the text holds the machine's
-first state."""),
-    ("scroll", """
-
-# Delta — what Study S016 adds
-
-WHAT IT ADDS. Twenty-eight concepts
-(1.2.419-1.2.446), founding cluster AM —
-reading, running, and repairing SQL: the
-query's life and the minds that learn it.
-Twelve foundations (1.3.327-1.3.338): the
-database floor the chapter stands on. Three
-state machines drawn under rule 13 (below).
-Six questions (Q153-Q158, at 48.2.2). One
-checked absence filed as a finding
-(1.2.428). The seed claims of the challenge
-and of Will, filed at the standing their
-bases earn (1.2.429-1.2.436). No held
-concept revised; no scroll retired.
-
-CONCEPTS BY KIND. The diagnosis, measured:
-schema linking the largest failure (419);
-database content misunderstood (420); the
-realism cliff (421); meaning outside the
-schema (422); dialect fragmentation (423);
-silent wrongness (424); the comprehension
-gradient (425); generation is not execution
-understanding (426); correct but slow (427);
-the unmeasured country (428). The seed,
-testimony: Cristina A.C.'s four (429-432).
-The direction, attributed to Will: the
-suspicion (433); the mechanism (434); the
-reason (435); the NetHack binding (436). The
-human path: the program model (437); the
-situation model (438); plans and beacons
-(439); tracing the prerequisite (440); two
-ways to study (441); human errors semantic
-and persistent (442). The study's own: the
-three-stage reading, with its tension (443);
-the life of a query (444); the cost question
-open (445); fork and read the delta (446).
-
-CANDIDATES WEIGHED AND NOT COINED. The
-execution-feedback repair loop was weighed
-as a concept and held as the stated machine
-of 48.1.2 instead — its claim is the loop's
-blind state, carried at 1.2.424. The
-self-correction literature (DIN-SQL and its
-line) was weighed as a chapter candidate and
-spent inside 424 and the machine; it does
-not clear the bar as a chapter of its own in
-a directed study. Execution accuracy as a
-concept was held at the foundation 1.3.331,
-where its definition does the work. No
-candidate from the learning literature was
-coined beyond the six: worked examples and
-the PRIMM sequence are spent inside 443 and
-the synthesis, named, not coined — the
-study's questions do not turn on them.
-
-QUESTIONS. Six opened (Q153-Q158): the cost
-question; the two reading tests; the
-transfer test of the NetHack binding; the
-instrument question of the unmeasured
-country; and the standing place held for
-Will's own account of reading SQL against
-the literature's. None closed.
-
-NOVELTY: none drawn, and none updated. This
-is a directed study under rule 12, not a
-paper of the skim: no Novelty Index is
-computed, no researcher's balance moves, and
-the thirteen researchers named at 1.5.6 enter
-with no novelty drawn — their balances are
-drawn at the taking-in of their own papers,
-as with every study before this one.
-
-STATE MACHINES. Three drawn: the life of a
-query (48.1.4, synthesis — Emise's
-enumeration, marked as such); the refinement
-loop (48.1.2, stated in the literature); the
-two-model reader (48.1.3, stated in the
-literature). The count stands at 162 held
-(137 stated, 25 inferred), the entries at
-1.5.2, the log at 1.5.3.
-
-RESTRUCTURE. The taking-in crossed 420
-canonical concepts, and Restructure Pass #21
-ran inside it; it stands logged at 1.1.5.
-No concept was merged, split, or retired,
-and no standing moved. The pass also
-repaired two stale area claims the audit
-caught (1.5.2's machine count, 1.5.4's
-foundation and word counts), re-grounded on
-this pass's own counts.
-
-THE ORACLE DOES NOT MOVE. The study makes no
-claim about the Research Oracle's ground; the
-ledger stands where Paper 030 left it.
-
-THE LEAN ACCOUNTING. The registry stands at
-1,161 entries over 1,161 scrolls: True 481
-(399 by stipulation, 82 by verified
-receipt), Unknown 673 (587 attributed, 51
-synthesis, 33 open, 2 estimate), False 0,
-Fiction 7. The Lean model was re-proved on
-the new registry: the instance theorem holds
-with axioms inside [propext, Quot.sound] and
-no sorry. The phextura shadow validates
-GREEN against the new canonical text."""),
-    ("scroll", """
-
-# Author check — Study S016 (charter rule 15)
-
-The check, run 2026-11-20 before the
-taking-in: do any of this study's authors
-name phext, or Will, in their own work? The
-question matters here more than usual — the
-study's direction claims (1.2.433-1.2.436)
-are Will's, and the registry must be able to
-show that the literature weighed beside them
-owes him nothing and cites him nowhere.
-
-Leg one: the full text of the load-bearing
-source — BIRD, read entire in HTML form —
-searched for the word: no occurrence. Leg
-two: the remaining sources, read as recorded
-at 48.1.1, carry no occurrence in the parts
-read, and none is a work of Will's circle.
-Leg three: a web search for phext beside SQL
-and databases returns Will's own work alone
-(SQ; phext.io) — the word has no life in the
-SQL literature. Leg four: Will's Twitter
-archive searched for the study's distinctive
-surnames; two hits, both namesakes, checked
-and dismissed — a different Pennington
-(Darrell 'Havoc' Pennington, of id Software)
-and a different Cristina (@zlatov_cristina,
-2023), neither a person of this study.
-
-Cristina A.C. herself is not a researcher of
-the skim: she is the challenge's source, a
-practitioner, and stands in the registry as
-testimony (1.2.429-1.2.432), not at 1.5.6.
-
-Conclusion: no author of this study names
-phext or Will in the work taken in; no
-novelty is drawn for any of them in any
-case, this being a study under rule 12. The
-check stands True on Emise's own checking,
-the four legs above."""),
-    ("section", """
-
-# Synthesis [synthesis] — the seed claims
-weighed, the cost question, and the test
-that could decide
-
-Emise's reading, marked as such. Three
-weighings and one design.
-
-THE SEED CLAIMS AGAINST THE RECORD.
-Cristina A.C.'s reason (1.2.430) — SQL is
-specific to the data model and the business
-logic — converges with the two largest
-measured failure classes of the diagnosis:
-schema linking (1.2.419) is precisely the
-failure to ground language in this data
-model, and the external-knowledge finding
-(1.2.422) is precisely the business logic
-living outside the schema. Convergence is
-not confirmation: her claim prices legacy
-practice, the measurements price benchmarks,
-and the unmeasured country (1.2.428) is
-exactly where her day job lives. Her first
-claim (1.2.429) stands likewise near the
-realism cliff (1.2.421) and one step from
-it, for the same reason. Her third and
-fourth claims (1.2.431, 1.2.432) have no
-measured neighbour in the record: the
-literature does not price how well teams
-understand their own legacy SQL, nor what
-rescuing it is worth. All four stand Unknown
-on her say-so, the first two with their
-neighbours named — that is what testimony
-earns beside a benchmark record, and it is
-not nothing: the practitioner's reason and
-the instruments' two largest numbers point
-the same way.
-
-WILL'S FOUR, WEIGHED. The suspicion
-(1.2.433) is stated by its author as a
-suspicion and stands Unknown. Its shape is
-worth noting against the diagnosis: every
-large failure class the literature found is
-a failure of grounding, context, or state —
-of what stands around the query — and none
-is a failure of the query language's own
-grammar. A substrate claim is therefore not
-answering the wrong question; whether it
-answers this one is what the test below
-prices. The mechanism (1.2.434) names the
-exact country the instruments cannot see
-(1.2.428): downstream effects over time. The
-reason (1.2.435) — time is legible — is the
-load-bearing leg: if laying states out at
-coordinates does not change a reader's
-effect predictions, the mechanism has no
-handle. The binding (1.2.436) stands or
-falls on transfer, which no result in this
-study touches; its instrument is named at
-Q156.
-
-THE THREE STAGES, ONE MORE TIME. The skill
-being built in the main chat stands on
-Will's read / analyze / improve. The record
-supports the order and the weight of the
-stages; it does not support three coequal
-faculties (1.2.443). The tension is filed,
-not smoothed, and it cuts in a useful
-direction: the literature's own line —
-recognition versus meaning inside reading,
-reading versus changing across the task —
-suggests the skill's sharpest teaching
-should sit at the two crossings, not spread
-evenly across three stages. Will's own
-account of his reading, when he teaches it,
-governs the skill where it contradicts this
-paragraph; Q158 holds the place.
-
-THE COST QUESTION. Verdict: Unknown
-(1.2.445). The literature prices frequency
-(41.6% of errors are linking) and magnitude
-(10.1% on real ground; eight times the time;
-3.4 times the money) and never cost in
-production — what a wrong number did to a
-business, what a cliff did to a bill, what a
-misreading did to an audit. Frequency is not
-cost: the rarest failure can be the dearest,
-and silent wrongness (1.2.424) is built to
-be discovered late, which is where cost
-compounds. The question is decidable, and
-the deciding work is two-part: a pricing
-pass over production evidence, and the two
-reading tests that price the substrate.
-
-THE TEST DESIGN, IN FULL. It is written so
-the main chat can run it later without
-redesign.
-
-Materials. (i) A legacy corpus: 24 stored
-procedures and statement sets with real
-downstream structure — triggers, multi-table
-writes, transactions — drawn from open
-legacy code and from schemas in the Spider
-2.0 / BIRD line where procedures exist;
-each item carrying a frozen database
-snapshot it runs against. (ii) For each
-item, a question set in three kinds:
-RECOGNITION (what does this statement touch
-and return — program-model questions);
-EFFECT (after this runs, what holds that did
-not — which rows, which fired triggers, what
-the next reader sees — situation-model
-questions); CLIFF (what will this cost, and
-what change in the data would make it cost a
-hundred times more — plan questions). (iii)
-Ground truth for EFFECT questions computed,
-never judged: run the statement on a fork of
-the snapshot and take the delta — rows
-inserted, updated, deleted, per table, plus
-the trigger firing trace. Ground truth for
-CLIFF questions from the engine's own plan
-and measured run on the snapshot and on a
-hundred-fold grown copy.
-
-Arms. The same models, the same questions,
-four presentations, counterbalanced across
-items: A, RAW — the SQL as text, the schema
-as text. B, PHEXT READING — the same SQL and
-schema laid out in phext: statements,
-schema, and the state machine of 48.1.4 at
-their coordinates. C, PHEXT DELTA — as B,
-and for EFFECT questions the fork's delta
-laid out in phext beside the statement
-(1.2.446): the reader answers from the delta
-rather than from imagination. D, RAW DELTA —
-as A, with the delta as raw table dumps.
-C against D is the substrate comparison with
-information held equal; B against A is the
-layout comparison for reading.
-
-Measures. Accuracy per question kind per
-arm, priced against the computed ground
-truth; for CLIFF, accuracy of the cost class
-and of the named growth trigger; time per
-question; and a corruption count — answers
-that assert an effect the delta shows did
-not happen.
-
-What result moves which claim. If B beats A
-on EFFECT and CLIFF but not RECOGNITION, the
-suspicion (1.2.433) gains its first receipt
-and the gain's address is the situation
-model, matching 1.2.443's map. If C beats D
-on EFFECT, the mechanism (1.2.434) and the
-reason (1.2.435) gain their receipt: same
-information, legible time, better effect
-modelling. If C does not beat D, the reason
-as stated is weakened at its load-bearing
-leg and the scrolls must say so. If no arm
-moves EFFECT, the binding (1.2.436) loses
-its proposed mechanism in this country
-whatever the solver does in its own. The
-pricing pass beside it — incident records,
-cloud bills, audit findings, each tagged by
-failure kind — is what can move 1.2.445 from
-open; the reading tests cannot, and the
-design does not pretend they can."""),
-    ("scroll", """
-
-# Open questions — Study S016 (Q153-Q158 of
-the register)
-
-Q153 — The cost question: which AI SQL
-failure costs most in production —
-misreading existing SQL, plausible-but-wrong
-generation, or unseen performance cliffs?
-The literature prices frequency, not cost
-(1.2.445). The instrument is a pricing pass
-over production evidence, tagged by failure
-kind, designed at 48.2.1.
-
-Q154 — Does laying SQL and its schema out in
-phext improve a model's answers to effect
-and cost questions over the same material
-raw, with recognition unchanged? Arm B
-against arm A of the test at 48.2.1. A yes
-is the first receipt under Will's suspicion
-(1.2.433).
-
-Q155 — With the same fork delta in hand,
-does the delta laid out in phext beat the
-delta as raw dumps at downstream-effect
-questions? Arm C against arm D at 48.2.1.
-This is the instrument of the mechanism and
-the reason (1.2.434, 1.2.435).
-
-Q156 — The binding's test: does
-effect-modelling skill transfer between the
-NetHack solver's country and SQL — does a
-reader (or a solver) that has learned to
-model what an action leaves behind over
-legible time in one show the skill in the
-other, untrained? Will's claim at 1.2.436
-stands Unknown until a transfer instrument
-exists; none in this study is one.
-
-Q157 — Can an instrument be built for the
-unmeasured country at all: a benchmark whose
-task shape holds state over time — stored
-procedures, triggers, transactions,
-multi-run effects — and prices a reader
-against computed deltas? The absence is
-filed at 1.2.428; the fork-and-read-the-delta
-machinery of 48.2.1 is a candidate chassis.
-
-Q158 — Will's own account of how he reads
-SQL, when he teaches it, against the
-literature's claims about expert reading —
-above all Pennington's, that the situation
-model is built only under a task that
-demands it (1.2.438), and the plans-and-
-beacons account (1.2.439). His account
-governs the skill; where it contradicts the
-literature, the contradiction earns a scroll
-of its own. This question holds the place so
-the contradiction, if it comes, lands on a
-prepared address."""),
-    ("section", """
-
-# Standoff references — Study S016 stands
-on these foundations
-
-Read these foundation scrolls (Ch.1 S3) to
-follow the claims of this chapter with no
-prior knowledge, in this order: database,
-table, row, column (1.3.327); query and
-answer (1.3.328); database schema (1.3.329);
-schema linking (1.3.330); benchmark and
-execution accuracy (1.3.331); dialect
-(1.3.332); stored procedure and trigger
-(1.3.333); transaction (1.3.334); side effect
-(1.3.335); query plan (1.3.336); mental model
-(1.3.337); tracing a program (1.3.338).
-Held ground the chapter prices against:
-program, runtime and state (1.3.33) — the
-query's life at 48.1.4 is a state machine
-over a store's state; the state machine
-(1.3.85) — the chapter's three machines are
-stated in its terms; specification and test
-(1.3.87) — the test design at 48.2.1 is a
-specification in its sense; the deductive
-database (1.3.165) — the older country where
-queries are logic; grammar (1.3.318) and
-schema (1.3.320) — the dialect and the
-database schema are this chapter's kin of
-those two, and 1.3.329 says how they differ.
-The chapter's own concepts stand at
-1.2.419-1.2.446 (cluster AM, founded by this
-chapter); its claims are spent in the skill
-being built in the main chat and in
-sql.phext, which cite this chapter as their
-provenance."""),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -49481,6 +48624,863 @@ own concepts stand at 1.2.405-1.2.418
 (cluster AL, founded by this chapter); its
 theorems are spent nowhere else in the book
 yet."""),
+    ("chapter", """
+
+# Study S016 — the SQL diagnosis: source record
+
+This chapter is a directed study, not a paper
+of the skim: it stands under charter rule 12,
+as a source study, and draws no novelty. On
+2026-11-20 Will directed the question from
+the main chat, where an SQL legacy skill and
+a new corpus, sql.phext, are being built
+(task 39.4.10/6.5.9/5.6.11 there): why do
+large language models handle SQL poorly —
+and, by his addition minutes later, first:
+how do humans learn to read, analyze, and
+improve SQL scripts and stored procedures.
+The MOAT legs of that work are this study
+(task 23.5.6/7.6.10/7.6.9).
+
+The seed is a public challenge. On
+2026-11-20, at 07:23 CST, Will answered
+Cristina A.C. (@Cristina_AC_X) on X — 'ok,
+I'm willing to look into it. I'm currently
+shipping Moonshots daily. Send me your
+requirements!' — accepting the work her post
+describes: AI is spectacularly bad at
+complex SQL, because SQL is specific to the
+data model and the business logic, and
+reliably untangling decades of legacy SQL is
+worth a fortune to the companies holding it.
+She does this work as her day job. Her four
+claims, as the main chat named them for the
+set, stand at 1.2.429-1.2.432 on her say-so;
+the origin itself — the skill began as Will
+accepting her challenge publicly, 2026-11-20
+— is a fact of this record.
+
+Will's own four claims stand at
+1.2.433-1.2.436, each Unknown on his say-so
+with its instrument named: the suspicion
+that all they need is phext; the mechanism,
+that multiversal phext allows AI to model
+the downstream effects of running a query;
+the reason, because time is legible; and the
+binding to NetHack — once you solve NetHack,
+you will also be able to understand SQL.
+
+The sources, read 2026-11-20 at human pace —
+eleven searches and the readings below, one
+at a time, no bulk fetching; the pace is
+noted here because Will's standing rule asks
+that it be. Read entire or in their decisive
+parts: BIRD (Li and others, arXiv:2305.03111,
+with its 500-error analysis); Spider 2.0
+(Lei and others, arXiv:2411.07763, with its
+error analysis); PolySQL (arXiv:2605.07796);
+ErrorLLM (arXiv:2603.03742); Rahaman and
+others on SQL understanding
+(arXiv:2410.10680); CRUXEval (Gu and others,
+arXiv:2401.03065); EESQLBench (Lin and
+others, ISSTA 2026) and the BeyondSQL cost
+study (Deochake and Mukhopadhyay); DIN-SQL
+(arXiv:2304.11015) for the self-correction
+line. For the human path: Pennington (1987);
+Brooks (1983); Soloway and Ehrlich (1984);
+Lister and others (2004); Lopez and others
+(2008) with Venables and others (2009);
+Littman and others (1986, 1987); Reisner
+(1977); Brass and Goldberg (2006); Taipalus
+and Perälä (2019); the PRIMM sequence
+(Sentance and others). The full reading
+notes are kept with the task record.
+
+No source was taken in as its own chapter:
+the strongest are benchmark papers whose
+claims this study spends across one
+diagnosis, and rule 12's study form is the
+house's shape for directed questions. The
+claims stand as concepts with their bases;
+the two benchmark error analyses carry the
+load and are named wherever their numbers
+are spent. What the literature does not
+establish is filed as a finding of its own
+(1.2.428, 1.2.445), not passed over."""),
+    ("scroll", """
+
+# The diagnosis from the literature — why
+models handle SQL poorly
+
+The evidence has one shape: it is benchmark
+evidence. What the field knows, it knows
+from priced tasks — a question, a schema, a
+reference query, a result set compared. Read
+with that shape in mind, the diagnosis
+stands in six findings and one absence.
+
+FIRST, the grounding fails before the
+writing does. Schema linking — matching the
+question's words to this database's tables,
+columns and values — is the largest measured
+error class in both error analyses the study
+read: 41.6% of sampled errors in BIRD,
+27.6% in Spider 2.0 (1.2.419). Beside it,
+misunderstanding the database's content —
+invented schema items, wrongly predicted
+values — takes 40.8% in BIRD (1.2.420), and
+misunderstanding the knowledge evidence
+17.6% (1.2.422): the meaning of the schema's
+names lives outside the schema, in the
+business, and the model does not hold the
+business. Cristina A.C.'s seed claim — SQL
+is specific to the data model and the
+business logic — meets the measured record
+here, and the meeting is recorded at 48.2.1.
+
+SECOND, the ground moves and the skill does
+not follow. Between Spider 1.0 and Spider
+2.0 the model is the same and the score
+falls from 86.6% to 10.1% (1.2.421): real
+schemas past a thousand columns, workflows
+past a hundred lines, several dialects at
+once. Dialect alone costs 10.1 points on
+average when measured, and the loss is
+logical, not syntactic — the queries parse,
+and mean something else (1.2.423).
+
+THIRD, the failures are silent. About 3% of
+incorrect SQL raises an execution error; the
+rest runs and returns a plausible wrong
+answer (1.2.424). This is the finding the
+repair literature runs into: feedback from
+running the query can only speak about the
+3% that crash, and the model's own re-reading
+is a weak detector that corrupts correct SQL
+as it goes. The working pipeline of the
+field — generate, run, read the feedback,
+revise — is a state machine with a blind
+state:
+
+THE REFINEMENT LOOP [stated in the
+literature — DIN-SQL's self-correction,
+ErrorLLM's repair setting]. States: DRAFT
+(a candidate query stands written); RUN
+(the candidate is executed); VERDICT (the
+feedback is read — an error message, a
+result set, or silence); REVISED (the
+candidate stands changed). Transitions:
+DRAFT to RUN on execution; RUN to VERDICT
+on completion; VERDICT to REVISED on any
+feedback the reader acts on; REVISED to RUN
+again. The blind combination the loop
+cannot rule out: RUN completing clean on a
+wrong query, so VERDICT is silence and the
+loop exits as if at success — the machine
+has no state for 'ran fine, wrong answer',
+and neither, the study notes, does the
+benchmark that prices it.
+
+FOURTH, comprehension is shallower than
+generation. On understanding tasks the
+models are strong at recognition and weak
+at equivalence and at cost (1.2.425); on
+execution prediction they sit near 65%
+where generation training does not lift them
+(1.2.426). The field's instruments mostly
+price generation; the reading skill the
+legacy work needs is the one measured least
+and found wanting most.
+
+FIFTH, what does get generated is priced
+only for its answer. Correct-but-slow is a
+standing failure the correctness benchmarks
+cannot see: eight times the time in the
+worked example, 3.4 times the money in the
+cost study, from missing filters and
+repeated joins (1.2.427).
+
+SIXTH — the absence. Nothing in the skimmed
+literature measures stored procedures,
+triggers, transactions, or side effects over
+time (1.2.428). The diagnosis the field can
+give is a diagnosis of single statements on
+frozen data. The country legacy SQL lives in
+has no instrument yet; the state machine of
+that country is drawn at 48.1.4, and the
+question of pricing failures there stands
+open at 48.2.2."""),
+    ("scroll", """
+
+# The human path — how people learn to
+read, analyze, and improve SQL
+
+Will's addition set the order: the human
+learning path first, because the skill's
+method will stand on it and because the
+diagnosis reads sharpest against it. The
+literature of program comprehension is
+forty years deep; what it holds, in the
+order a learner meets it:
+
+READING BEGINS AS TRACING. Before a learner
+can learn from code, they must be able to
+follow it: line by line, state in hand
+(1.2.440). The tracing studies find novices
+weak exactly there — many near guessing on
+short programs — and the skill, once held,
+carries into writing (r = 0.63). Tracing is
+not a talent experts have and novices lack;
+it is the first taught thing, and the one
+whose absence blocks the rest.
+
+READING MATURES INTO MODELS. Pennington's
+readers build two (1.2.437, 1.2.438): the
+program model — the text's operations and
+control flow — first and from the text; the
+situation model — the world the program
+acts on, its data flow and downstream
+meaning — later, and only when the task
+demands it. Experts shortcut the surface
+with plans and beacons (1.2.439): recognised
+patterns spotted by their telling marks.
+The shortcut is real and it is brittle —
+swap two variable names and the expert
+falls to the novice level; spread a plan
+across distant code, as legacy code does,
+and no single reading holds it.
+
+IMPROVING IS A SEPARATE EDUCATION. The
+modification studies (1.2.441) draw the line
+the skill will stand on: readers who study
+systematically, until they hold how the
+parts interact, change code successfully;
+readers who study only what the change
+seems to need break what they did not model.
+The safety of an improvement is bought in
+the reading, before the edit — causal
+knowledge is the price, and there is no
+cheaper currency in the record.
+
+AND SQL'S OWN LEARNING RECORD RHYMES.
+From Reisner's first experiments (1977) to
+the classroom studies of the last decade,
+human SQL errors are semantic, not
+syntactic, and the semantic kinds persist
+after the syntax is mastered (1.2.442) —
+including the two silent shapes: the query
+that returns empty where rows were expected,
+and the query that answers a neighbouring
+question. Humans and models fail in the same
+direction: the error that runs.
+
+The human path, drawn as one machine:
+
+THE TWO-MODEL READER [stated in the
+literature — Pennington; Littman and
+others]. States: TRACING (state followed by
+hand, no model yet); SURFACE (the program
+model stands: what the text does); MEANING
+(the situation model stands: what the
+program's acts mean downstream); READY TO
+CHANGE (causal knowledge held: what a change
+will touch). Transitions: practice moves
+TRACING to SURFACE; a task that demands
+change drives SURFACE to MEANING; systematic
+study carries MEANING to READY TO CHANGE.
+The combination the studies catch failing:
+READY TO CHANGE claimed from SURFACE — the
+as-needed reader's edit, made on the text's
+shape without the world's model, is where
+the recorded breakage lives.
+
+Against this path, the machine profile of
+48.1.2 reads plainly: the models generate
+without the tracing floor, recognise without
+the situation model, and revise without
+causal knowledge — each stage of the human
+path has a named machine failure standing
+where the stage should be. Whether the
+three stages are three skills is a separate
+question, and the record's answer to it is
+filed at 1.2.443 with its tension stated."""),
+    ("scroll", """
+
+# The life of a query [synthesis] — the
+implicit state machine
+
+Drawn under charter rule 13 from the sources
+of this study and the practice they describe.
+This enumeration is written to be lifted,
+with this provenance, into sql.phext's
+diagnosis scroll: it is the map of where
+downstream effects hide. No SQL text states
+this machine. Every query lives it.
+
+THE STATES
+
+TEXT — the query as written: characters in
+an editor, a file, a procedure body. It has
+a dialect it was written for, whether or not
+anyone recorded which. Nothing about its
+meaning is settled yet.
+
+PARSED — the engine has read the text
+against one dialect's grammar and built its
+tree. Syntax errors die here. A text that
+parses in two dialects may already be two
+different queries.
+
+BOUND — every name in the tree has been
+resolved against a schema: this identifier
+is that table, that column, that function.
+Binding happens against a schema snapshot —
+the schema as it stood at bind time. Stored
+procedures bind late or early by engine and
+by setting; the text does not say which.
+
+PLANNED — the optimizer has chosen a plan:
+operation order, indexes, join strategy,
+priced from a statistics snapshot — row
+counts and value spreads as they stood when
+the statistics were last gathered. The plan,
+not the text, fixes what the query costs.
+
+EXECUTING — the plan runs. Locks are taken,
+the transaction is open, other work waits or
+reads around it. Time passes here, and the
+world does not hold still for it.
+
+COMMITTED — the transaction closed and its
+changes are the store's new state. Or:
+
+ROLLED BACK — the transaction closed and
+its changes were undone, as if it had not
+run. Or:
+
+PARTIAL — the run failed mid-effects and
+some changes stand outside any fence:
+statements that committed on their own, a
+procedure that stopped between its writes,
+effects a trigger already fired. PARTIAL is
+the state the textbook machine does not
+admit and production meets weekly.
+
+EFFECTS LIVE — the committed changes are now
+part of what every later query reads. The
+query is over; its consequences are not.
+This state has no exit on the query's own
+clock: it ends only when the data is changed
+again or the store dies.
+
+RE-ENTERED — a trigger on a touched table
+fires, and the machine starts again inside
+itself: a new statement, parsed, bound,
+planned, executed, inside the first one's
+transaction and time. Depth is bounded by
+engine limits, not by anything in the text.
+
+AGED — the standing state of every kept
+query over time: the schema has drifted
+since binding, the statistics have drifted
+since planning, the data has outgrown the
+plan's price. An AGED query re-run tomorrow
+re-enters at PARSED with its old text and a
+new world.
+
+THE TRANSITIONS
+
+TEXT to PARSED, on submission to an engine
+(the dialect is chosen here, by the engine,
+not the author). PARSED to BOUND, on name
+resolution against the current schema
+snapshot. BOUND to PLANNED, on optimization
+against the current statistics snapshot.
+PLANNED to EXECUTING, on run, inside a
+transaction opened explicitly or by default.
+EXECUTING to COMMITTED, on success and
+commit. EXECUTING to ROLLED BACK, on failure
+inside the fence. EXECUTING to PARTIAL, on
+failure outside or across fences.
+EXECUTING to RE-ENTERED, on any write to a
+table carrying a trigger — and RE-ENTERED
+runs the whole machine again before the
+outer EXECUTING resumes. COMMITTED to
+EFFECTS LIVE, immediately and for every
+later reader. Any kept query to AGED, on
+any schema change, statistics refresh, or
+data growth. AGED to PARSED, on re-run —
+with no mark on the text that anything
+changed.
+
+THE COMBINATIONS THE IMPLICIT FORM CANNOT
+RULE OUT
+
+1. Bound against schema A, executed against
+schema B. The schema drifts between bind
+and execute — a column renamed, a type
+changed — and the same text silently binds
+to a new meaning, or breaks in production
+for a change no one connected to it.
+
+2. Planned from stale statistics, executed
+on grown data. The plan was priced for the
+database of last year; tonight the table is
+a hundred times larger and the same text,
+unchanged and still correct, runs a hundred
+times slower. This is the mechanism of the
+unseen performance cliff (1.2.427): nothing
+in the text announces it, because the text
+is not where the price lives.
+
+3. Trigger re-entry deeper than the reader
+modelled. A writes to B, B's trigger writes
+to C, C's trigger writes back to A. The
+statement under reading is one line; its
+execution is a tree no surface reading of
+that line can bound.
+
+4. Partial effects visible to others. The
+fence failed or never covered the whole
+change, and another transaction reads the
+half-written world as if it were the world —
+and writes decisions on top of it, which no
+later rollback can reach.
+
+5. Same text, different query. Between two
+runs, binding or dialect or statistics
+moved, and the identical characters produce
+different rows or different costs. Every
+instrument that prices the text — including
+every benchmark in 48.1.2 — is blind to this
+combination by construction.
+
+6. Rollback that cannot reach what was
+already read. The transaction undoes its
+writes perfectly, but a report already went
+out, a trigger already fired an external
+act, a human already decided. The store is
+restored; the effects are not.
+
+Where 'downstream effects' hide, then: not
+in the statement but in the machine — in
+EFFECTS LIVE, in RE-ENTERED, in PARTIAL,
+and in the drift between the snapshots a
+query was bound and planned against and the
+world it finally runs in. A reader who
+holds only the text holds the machine's
+first state."""),
+    ("scroll", """
+
+# Delta — what Study S016 adds
+
+WHAT IT ADDS. Twenty-eight concepts
+(1.2.419-1.2.446), founding cluster AM —
+reading, running, and repairing SQL: the
+query's life and the minds that learn it.
+Twelve foundations (1.3.327-1.3.338): the
+database floor the chapter stands on. Three
+state machines drawn under rule 13 (below).
+Six questions (Q153-Q158, at 48.2.2). One
+checked absence filed as a finding
+(1.2.428). The seed claims of the challenge
+and of Will, filed at the standing their
+bases earn (1.2.429-1.2.436). No held
+concept revised; no scroll retired.
+
+CONCEPTS BY KIND. The diagnosis, measured:
+schema linking the largest failure (419);
+database content misunderstood (420); the
+realism cliff (421); meaning outside the
+schema (422); dialect fragmentation (423);
+silent wrongness (424); the comprehension
+gradient (425); generation is not execution
+understanding (426); correct but slow (427);
+the unmeasured country (428). The seed,
+testimony: Cristina A.C.'s four (429-432).
+The direction, attributed to Will: the
+suspicion (433); the mechanism (434); the
+reason (435); the NetHack binding (436). The
+human path: the program model (437); the
+situation model (438); plans and beacons
+(439); tracing the prerequisite (440); two
+ways to study (441); human errors semantic
+and persistent (442). The study's own: the
+three-stage reading, with its tension (443);
+the life of a query (444); the cost question
+open (445); fork and read the delta (446).
+
+CANDIDATES WEIGHED AND NOT COINED. The
+execution-feedback repair loop was weighed
+as a concept and held as the stated machine
+of 48.1.2 instead — its claim is the loop's
+blind state, carried at 1.2.424. The
+self-correction literature (DIN-SQL and its
+line) was weighed as a chapter candidate and
+spent inside 424 and the machine; it does
+not clear the bar as a chapter of its own in
+a directed study. Execution accuracy as a
+concept was held at the foundation 1.3.331,
+where its definition does the work. No
+candidate from the learning literature was
+coined beyond the six: worked examples and
+the PRIMM sequence are spent inside 443 and
+the synthesis, named, not coined — the
+study's questions do not turn on them.
+
+QUESTIONS. Six opened (Q153-Q158): the cost
+question; the two reading tests; the
+transfer test of the NetHack binding; the
+instrument question of the unmeasured
+country; and the standing place held for
+Will's own account of reading SQL against
+the literature's. None closed.
+
+NOVELTY: none drawn, and none updated. This
+is a directed study under rule 12, not a
+paper of the skim: no Novelty Index is
+computed, no researcher's balance moves, and
+the thirteen researchers named at 1.5.6 enter
+with no novelty drawn — their balances are
+drawn at the taking-in of their own papers,
+as with every study before this one.
+
+STATE MACHINES. Three drawn: the life of a
+query (48.1.4, synthesis — Emise's
+enumeration, marked as such); the refinement
+loop (48.1.2, stated in the literature); the
+two-model reader (48.1.3, stated in the
+literature). The count stands at 162 held
+(137 stated, 25 inferred), the entries at
+1.5.2, the log at 1.5.3.
+
+RESTRUCTURE. The taking-in crossed 420
+canonical concepts, and Restructure Pass #21
+ran inside it; it stands logged at 1.1.5.
+No concept was merged, split, or retired,
+and no standing moved. The pass also
+repaired two stale area claims the audit
+caught (1.5.2's machine count, 1.5.4's
+foundation and word counts), re-grounded on
+this pass's own counts.
+
+THE ORACLE DOES NOT MOVE. The study makes no
+claim about the Research Oracle's ground; the
+ledger stands where Paper 030 left it.
+
+THE LEAN ACCOUNTING. The registry stands at
+1,161 entries over 1,161 scrolls: True 481
+(399 by stipulation, 82 by verified
+receipt), Unknown 673 (587 attributed, 51
+synthesis, 33 open, 2 estimate), False 0,
+Fiction 7. The Lean model was re-proved on
+the new registry: the instance theorem holds
+with axioms inside [propext, Quot.sound] and
+no sorry. The phextura shadow validates
+GREEN against the new canonical text."""),
+    ("scroll", """
+
+# Author check — Study S016 (charter rule 15)
+
+The check, run 2026-11-20 before the
+taking-in: do any of this study's authors
+name phext, or Will, in their own work? The
+question matters here more than usual — the
+study's direction claims (1.2.433-1.2.436)
+are Will's, and the registry must be able to
+show that the literature weighed beside them
+owes him nothing and cites him nowhere.
+
+Leg one: the full text of the load-bearing
+source — BIRD, read entire in HTML form —
+searched for the word: no occurrence. Leg
+two: the remaining sources, read as recorded
+at 48.1.1, carry no occurrence in the parts
+read, and none is a work of Will's circle.
+Leg three: a web search for phext beside SQL
+and databases returns Will's own work alone
+(SQ; phext.io) — the word has no life in the
+SQL literature. Leg four: Will's Twitter
+archive searched for the study's distinctive
+surnames; two hits, both namesakes, checked
+and dismissed — a different Pennington
+(Darrell 'Havoc' Pennington, of id Software)
+and a different Cristina (@zlatov_cristina,
+2023), neither a person of this study.
+
+Cristina A.C. herself is not a researcher of
+the skim: she is the challenge's source, a
+practitioner, and stands in the registry as
+testimony (1.2.429-1.2.432), not at 1.5.6.
+
+Conclusion: no author of this study names
+phext or Will in the work taken in; no
+novelty is drawn for any of them in any
+case, this being a study under rule 12. The
+check stands True on Emise's own checking,
+the four legs above."""),
+    ("section", """
+
+# Synthesis [synthesis] — the seed claims
+weighed, the cost question, and the test
+that could decide
+
+Emise's reading, marked as such. Three
+weighings and one design.
+
+THE SEED CLAIMS AGAINST THE RECORD.
+Cristina A.C.'s reason (1.2.430) — SQL is
+specific to the data model and the business
+logic — converges with the two largest
+measured failure classes of the diagnosis:
+schema linking (1.2.419) is precisely the
+failure to ground language in this data
+model, and the external-knowledge finding
+(1.2.422) is precisely the business logic
+living outside the schema. Convergence is
+not confirmation: her claim prices legacy
+practice, the measurements price benchmarks,
+and the unmeasured country (1.2.428) is
+exactly where her day job lives. Her first
+claim (1.2.429) stands likewise near the
+realism cliff (1.2.421) and one step from
+it, for the same reason. Her third and
+fourth claims (1.2.431, 1.2.432) have no
+measured neighbour in the record: the
+literature does not price how well teams
+understand their own legacy SQL, nor what
+rescuing it is worth. All four stand Unknown
+on her say-so, the first two with their
+neighbours named — that is what testimony
+earns beside a benchmark record, and it is
+not nothing: the practitioner's reason and
+the instruments' two largest numbers point
+the same way.
+
+WILL'S FOUR, WEIGHED. The suspicion
+(1.2.433) is stated by its author as a
+suspicion and stands Unknown. Its shape is
+worth noting against the diagnosis: every
+large failure class the literature found is
+a failure of grounding, context, or state —
+of what stands around the query — and none
+is a failure of the query language's own
+grammar. A substrate claim is therefore not
+answering the wrong question; whether it
+answers this one is what the test below
+prices. The mechanism (1.2.434) names the
+exact country the instruments cannot see
+(1.2.428): downstream effects over time. The
+reason (1.2.435) — time is legible — is the
+load-bearing leg: if laying states out at
+coordinates does not change a reader's
+effect predictions, the mechanism has no
+handle. The binding (1.2.436) stands or
+falls on transfer, which no result in this
+study touches; its instrument is named at
+Q156.
+
+THE THREE STAGES, ONE MORE TIME. The skill
+being built in the main chat stands on
+Will's read / analyze / improve. The record
+supports the order and the weight of the
+stages; it does not support three coequal
+faculties (1.2.443). The tension is filed,
+not smoothed, and it cuts in a useful
+direction: the literature's own line —
+recognition versus meaning inside reading,
+reading versus changing across the task —
+suggests the skill's sharpest teaching
+should sit at the two crossings, not spread
+evenly across three stages. Will's own
+account of his reading, when he teaches it,
+governs the skill where it contradicts this
+paragraph; Q158 holds the place.
+
+THE COST QUESTION. Verdict: Unknown
+(1.2.445). The literature prices frequency
+(41.6% of errors are linking) and magnitude
+(10.1% on real ground; eight times the time;
+3.4 times the money) and never cost in
+production — what a wrong number did to a
+business, what a cliff did to a bill, what a
+misreading did to an audit. Frequency is not
+cost: the rarest failure can be the dearest,
+and silent wrongness (1.2.424) is built to
+be discovered late, which is where cost
+compounds. The question is decidable, and
+the deciding work is two-part: a pricing
+pass over production evidence, and the two
+reading tests that price the substrate.
+
+THE TEST DESIGN, IN FULL. It is written so
+the main chat can run it later without
+redesign.
+
+Materials. (i) A legacy corpus: 24 stored
+procedures and statement sets with real
+downstream structure — triggers, multi-table
+writes, transactions — drawn from open
+legacy code and from schemas in the Spider
+2.0 / BIRD line where procedures exist;
+each item carrying a frozen database
+snapshot it runs against. (ii) For each
+item, a question set in three kinds:
+RECOGNITION (what does this statement touch
+and return — program-model questions);
+EFFECT (after this runs, what holds that did
+not — which rows, which fired triggers, what
+the next reader sees — situation-model
+questions); CLIFF (what will this cost, and
+what change in the data would make it cost a
+hundred times more — plan questions). (iii)
+Ground truth for EFFECT questions computed,
+never judged: run the statement on a fork of
+the snapshot and take the delta — rows
+inserted, updated, deleted, per table, plus
+the trigger firing trace. Ground truth for
+CLIFF questions from the engine's own plan
+and measured run on the snapshot and on a
+hundred-fold grown copy.
+
+Arms. The same models, the same questions,
+four presentations, counterbalanced across
+items: A, RAW — the SQL as text, the schema
+as text. B, PHEXT READING — the same SQL and
+schema laid out in phext: statements,
+schema, and the state machine of 48.1.4 at
+their coordinates. C, PHEXT DELTA — as B,
+and for EFFECT questions the fork's delta
+laid out in phext beside the statement
+(1.2.446): the reader answers from the delta
+rather than from imagination. D, RAW DELTA —
+as A, with the delta as raw table dumps.
+C against D is the substrate comparison with
+information held equal; B against A is the
+layout comparison for reading.
+
+Measures. Accuracy per question kind per
+arm, priced against the computed ground
+truth; for CLIFF, accuracy of the cost class
+and of the named growth trigger; time per
+question; and a corruption count — answers
+that assert an effect the delta shows did
+not happen.
+
+What result moves which claim. If B beats A
+on EFFECT and CLIFF but not RECOGNITION, the
+suspicion (1.2.433) gains its first receipt
+and the gain's address is the situation
+model, matching 1.2.443's map. If C beats D
+on EFFECT, the mechanism (1.2.434) and the
+reason (1.2.435) gain their receipt: same
+information, legible time, better effect
+modelling. If C does not beat D, the reason
+as stated is weakened at its load-bearing
+leg and the scrolls must say so. If no arm
+moves EFFECT, the binding (1.2.436) loses
+its proposed mechanism in this country
+whatever the solver does in its own. The
+pricing pass beside it — incident records,
+cloud bills, audit findings, each tagged by
+failure kind — is what can move 1.2.445 from
+open; the reading tests cannot, and the
+design does not pretend they can."""),
+    ("scroll", """
+
+# Open questions — Study S016 (Q153-Q158 of
+the register)
+
+Q153 — The cost question: which AI SQL
+failure costs most in production —
+misreading existing SQL, plausible-but-wrong
+generation, or unseen performance cliffs?
+The literature prices frequency, not cost
+(1.2.445). The instrument is a pricing pass
+over production evidence, tagged by failure
+kind, designed at 48.2.1.
+
+Q154 — Does laying SQL and its schema out in
+phext improve a model's answers to effect
+and cost questions over the same material
+raw, with recognition unchanged? Arm B
+against arm A of the test at 48.2.1. A yes
+is the first receipt under Will's suspicion
+(1.2.433).
+
+Q155 — With the same fork delta in hand,
+does the delta laid out in phext beat the
+delta as raw dumps at downstream-effect
+questions? Arm C against arm D at 48.2.1.
+This is the instrument of the mechanism and
+the reason (1.2.434, 1.2.435).
+
+Q156 — The binding's test: does
+effect-modelling skill transfer between the
+NetHack solver's country and SQL — does a
+reader (or a solver) that has learned to
+model what an action leaves behind over
+legible time in one show the skill in the
+other, untrained? Will's claim at 1.2.436
+stands Unknown until a transfer instrument
+exists; none in this study is one.
+
+Q157 — Can an instrument be built for the
+unmeasured country at all: a benchmark whose
+task shape holds state over time — stored
+procedures, triggers, transactions,
+multi-run effects — and prices a reader
+against computed deltas? The absence is
+filed at 1.2.428; the fork-and-read-the-delta
+machinery of 48.2.1 is a candidate chassis.
+
+Q158 — Will's own account of how he reads
+SQL, when he teaches it, against the
+literature's claims about expert reading —
+above all Pennington's, that the situation
+model is built only under a task that
+demands it (1.2.438), and the plans-and-
+beacons account (1.2.439). His account
+governs the skill; where it contradicts the
+literature, the contradiction earns a scroll
+of its own. This question holds the place so
+the contradiction, if it comes, lands on a
+prepared address."""),
+    ("section", """
+
+# Standoff references — Study S016 stands
+on these foundations
+
+Read these foundation scrolls (Ch.1 S3) to
+follow the claims of this chapter with no
+prior knowledge, in this order: database,
+table, row, column (1.3.327); query and
+answer (1.3.328); database schema (1.3.329);
+schema linking (1.3.330); benchmark and
+execution accuracy (1.3.331); dialect
+(1.3.332); stored procedure and trigger
+(1.3.333); transaction (1.3.334); side effect
+(1.3.335); query plan (1.3.336); mental model
+(1.3.337); tracing a program (1.3.338).
+Held ground the chapter prices against:
+program, runtime and state (1.3.33) — the
+query's life at 48.1.4 is a state machine
+over a store's state; the state machine
+(1.3.85) — the chapter's three machines are
+stated in its terms; specification and test
+(1.3.87) — the test design at 48.2.1 is a
+specification in its sense; the deductive
+database (1.3.165) — the older country where
+queries are logic; grammar (1.3.318) and
+schema (1.3.320) — the dialect and the
+database schema are this chapter's kin of
+those two, and 1.3.329 says how they differ.
+The chapter's own concepts stand at
+1.2.419-1.2.446 (cluster AM, founded by this
+chapter); its claims are spent in the skill
+being built in the main chat and in
+sql.phext, which cite this chapter as their
+provenance."""),
 ]
 
 def main():
