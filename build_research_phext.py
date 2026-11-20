@@ -50096,7 +50096,7 @@ chapter); its claims are spent in the skill
 being built in the main chat and in
 sql.phext, which cite this chapter as their
 provenance."""),
- ("scroll", """
+ ("chapter", """
 
 # Paper 031 — tufazip: Learning to Compress a Billion Bytes of Wikipedia (He)
 
@@ -50503,7 +50503,7 @@ there. It is not the author's engagement with
 phext, and the check does not count it as
 such. The standing of this scroll: the checks
 were run, and their results are as recorded."""),
- ("scroll", """
+ ("section", """
 
 # Paper 031 — synthesis: the artifact is the unit [synthesis]
 
@@ -50609,7 +50609,7 @@ structure — does the exchange rate fall off a
 cliff, taper smoothly, or hold? Is there a
 compute-optimal replay, the way there is a
 compute-optimal size (Q159)?"""),
- ("scroll", """
+ ("section", """
 
 # Paper 031 — standoff references
 
