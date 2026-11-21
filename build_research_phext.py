@@ -53999,7 +53999,7 @@ own making (1.2.479); the likeness search
 runs on a small embedding model's vectors
 over a flat index, on the CPU. The results
 stand at 52.1.4, as the paper's claims; the
-chapter's own verified ground is narrower
+chapter's own verified ground is smaller
 and stands at 52.1.3."""),
     ("scroll", """# Paper 034 — the formal core: what the piece states, and the machines it runs
 
@@ -54275,7 +54275,8 @@ output; the accuracy figures, the fidelity
 figures, and the rates under change stand
 attributed, at the chapter's concepts, as
 the paper's claims. What checking them would
-take is statable from the piece itself: the
+take can be stated from the piece itself:
+the
 construction run per problem at the paper's
 own printed building costs, the sets served
 and judged again — and one part cannot be
@@ -54713,7 +54714,7 @@ judging needs replacing.
 Q173. The slip effect (52.1.4). The cache
 beats its own source on the competition
 sets, and the piece's reading is that fixed
-code does not make the late arithmetic slips
+code does not make the late arithmetic slip
 a generating model makes. Is the effect a
 property of the method, or of sets whose
 reasoning is computation all the way down?
