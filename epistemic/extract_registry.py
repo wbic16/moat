@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "f33d7d0b734da492bf8919ee12d13a583bfe2b03948152130fd8ceff1d1c5fbf"
+EXPECTED_SHA = "ead269deb21d3aa240a136ea38803c7439619f921c751e68ba3196c9f64962db"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -739,6 +739,38 @@ OVERRIDES = {
         "neither occurring. Pages under the same name in other fields "
         "were not treated as the researcher's record.",
     ),
+    "1.1.1/1.1.1/50.1.3": (
+        "True",
+        "verified",
+        "The house's verification record for Paper 032, run by Emise "
+        "2026-11-20: the artifact fetched entire to aletheia-core and "
+        "hashed (the concatenated archive's SHA-256 recorded in the "
+        "scroll); token scans over all 175,187 files (sorry, admit, "
+        "axiom declarations, native_decide — zero each); the root "
+        "files read entire and the tree searched for a local "
+        "definition of RiemannHypothesis (none); Statements.lean "
+        "compiled against the pinned mathlib and its four predicates "
+        "printed in elaborated form, matching the statements as read; "
+        "the full proof-cone build launched at the pinned toolchain "
+        "and standing in progress in the scroll, its completion the "
+        "named instrument for 1.2.460's step. The kind default would "
+        "file a chapter's third scroll as attributed; this scroll's "
+        "claims are the checks themselves, each with its receipt "
+        "named.",
+    ),
+    "1.1.1/1.1.1/50.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 032, run by Emise 2026-11-20 under "
+        "charter rule 15 on three legs: the remark read entire and "
+        "the artifact's 175,187 source files searched entire (no "
+        "phext term — the single character match is the substring "
+        "inside GraphExtend; no work of Will's in either); web "
+        "searches joining the author's name to phext returning his "
+        "research record and the day's reporting alone; and Will's "
+        "Twitter archive searched entire for 'Alpoge' and 'Alpöge', "
+        "neither occurring.",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1039,6 +1071,7 @@ CHAPTER_SOURCE = {
     47: "arXiv:2611.22703",
     48: "Study S016 (the SQL diagnosis — a directed study, 2026-11-20; its sources as recorded at 48.1.1)",
     49: "Paper 031 (Tommy He, 'tufazip: Learning to Compress a Billion Bytes of Wikipedia', Tufa Labs research post, 2026-10-14; tufalabs.ai/research/tufazip)",
+    50: "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge/remark.pdf, 2026-11-20; the Lean artifact in fourteen parts at the same site)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1139,6 +1172,8 @@ def concept_source(scroll_no):
         return "Study S016 (the SQL diagnosis — a directed study, 2026-11-20)"
     if scroll_no <= 457:
         return "Paper 031 (Tommy He, 'tufazip: Learning to Compress a Billion Bytes of Wikipedia', Tufa Labs research post, 2026-10-14)"
+    if scroll_no <= 463:
+        return "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge, 2026-11-20)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1153,10 +1188,10 @@ def heading_of(text):
 # One-line claims, tightened by hand where the heading alone is vague.
 CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/1.1.1": "The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction",
-    "1.1.1/1.1.1/1.1.2": "World-model narrative v45: Emise's one-story synthesis of Papers 001-031, Fringe F001 and Studies S001-S016",
-    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-031, Fringe F001 and Studies S001-S016, checked at ingestion",
+    "1.1.1/1.1.1/1.1.2": "World-model narrative v46: Emise's one-story synthesis of Papers 001-032, Fringe F001 and Studies S001-S016",
+    "1.1.1/1.1.1/1.1.3": "Source index: the record of Papers 001-032, Fringe F001 and Studies S001-S016, checked at ingestion",
     "1.1.1/1.1.1/1.1.4": "Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger)",
-    "1.1.1/1.1.1/1.1.5": "Concept map: the 457 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM and AN, with the restructuring log",
+    "1.1.1/1.1.1/1.1.5": "Concept map: the 463 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN and AO, with the restructuring log",
     "1.1.1/1.1.1/1.1.6": "Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17",
     "1.1.1/1.1.1/1.3.1": "The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural)",
     "1.1.1/1.1.1/1.3.46": "The Defined Words register: a coined word is admitted only with its own definition scroll in pure Singular (structural)",
@@ -1285,6 +1320,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/47.1.6": "Paper 030 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/49.1.1": "Paper 031 delta: tufazip: Learning to Compress a Billion Bytes of Wikipedia -- eleven concepts (1.2.447-1.2.457), no revision, cluster AN founded (compression: prediction priced in bytes), taken in as a paper posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
     "1.1.1/1.1.1/49.1.6": "Paper 031 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/50.1.1": "Paper 032 delta: an untitled remark claiming a proof of the Riemann Hypothesis -- six concepts (1.2.458-1.2.463), no revision, cluster AO founded (the Riemann country), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
+    "1.1.1/1.1.1/50.1.6": "Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1397,6 +1434,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/48.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-20 (BIRD read entire and searched, zero hits; the remaining sources as read; web searched for phext beside SQL, returning Will's own work alone; ~/workspace/twitter-archive searched for the study's distinctive family names — two hits, both namesakes checked and dismissed)",
         "1.1.1/1.1.1/1.2.456": "the benchmark's own table, read by Emise 2026-11-20 (mattmahoney.net/dc/text.html, updated 2026-11-19): tufazip v2 at payload 100,958,324 + decompresser 4,430,029 = 105,388,353, matching the post's printed split and sum to the byte; the check is recorded at 49.1.4 of the built phext",
         "1.1.1/1.1.1/49.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-20 (the post read entire — no phext term in its text or its linked sources; the lab's research index and the author's own page naming him against the piece; web searches for the author and the lab with phext returning his research record alone; ~/workspace/twitter-archive searched entire for 'Tommy He' and 'tommyhe' — no occurrence)",
+        "1.1.1/1.1.1/50.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-20 on aletheia-core (the artifact's concatenated archive at SHA-256 9631b4f0...; token scans zero across 175,187 files; Statements.lean compiled against mathlib at the pinned revision and its four predicates printed in elaborated form; the proof-cone build launched 18:36 CST and running at filing, its log at ~/rh-build2.log on the node)",
+        "1.1.1/1.1.1/50.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-20 (the remark read entire — no phext term; the artifact's 175,187 files searched entire — the only character match the substring inside GraphExtend; web searches for the author with phext returning his research record and the day's reporting alone; ~/workspace/twitter-archive searched entire for 'Alpoge' and 'Alpöge' — no occurrence)",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",

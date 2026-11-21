@@ -23942,6 +23942,35 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 032
+(2026-11-20): the phext stands at 1,204
+scrolls and the living registry exact at
+1,204 — True 495 (409 by definition, 86 by
+receipt), Unknown 702 (611 by the say-so of a
+source, 54 reasoned links, 35 open questions,
+2 weighed estimates), False 0, Fiction 7. The
+additions of the drawing: six concepts, two
+foundations, and the nine scrolls of a
+chapter — seventeen first entries. No held
+scroll was carried in a new form, and no
+standing moved: the concepts stand as their
+bases stand — all six Unknown by attribution,
+the proof claim among them (1.2.460) standing
+one running build from the verified bin, its
+instrument named in its own text. The
+chapter's own scrolls stand as their kinds
+stand: the record, the formal core, the
+timeline and the delta attributed; the
+verification record and the author check by
+receipt — the checks as run; the synthesis a
+reasoned link; the open questions open; the
+standoff references stipulation.
+Restructuring Pass #22 fell in this taking-in
+and is logged at 1.1.5. Nothing the model
+carries has yet been found against, and it
+still holds no worked example of its own
+making.
+
 The counts at the drawing of Study S016
 (2026-11-20): the phext stands at 1,163
 scrolls and the living registry exact at
@@ -24162,8 +24191,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 (verified). The receipt for a verified entry is named in registry.json.
 
 - 1.1.1/1.1.1/1.1.1 — The tracker charter: the rules under which research.phext is built and kept, in force by Will's direction [stipulation]
-- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-031, Fringe F001 and Studies S001-S016, checked at ingestion [verified]
-- 1.1.1/1.1.1/1.1.5 — Concept map: the 457 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM and AN, with the restructuring log [stipulation]
+- 1.1.1/1.1.1/1.1.3 — Source index: the record of Papers 001-032, Fringe F001 and Studies S001-S016, checked at ingestion [verified]
+- 1.1.1/1.1.1/1.1.5 — Concept map: the 463 canonical concepts grouped in clusters A-Z, AA, AB, AC, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN and AO, with the restructuring log [stipulation]
 - 1.1.1/1.1.1/1.2.292 — The Pólya urn's uniform multiset — repeats favoured by exactly the right amount [verified]
 - 1.1.1/1.1.1/1.2.293 — Cardchoose — a fair subset drawn as a uniform multiset [verified]
 - 1.1.1/1.1.1/1.2.294 — Stars and bars — the transfer between subsets and multisets [verified]
@@ -24515,6 +24544,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.342 — Foundation: arithmetic coding A way of [stipulation]
 - 1.1.1/1.1.1/1.3.343 — Foundation: cross-entropy (the price of a [stipulation]
 - 1.1.1/1.1.1/1.3.344 — Defined word: payload In the sense of [stipulation]
+- 1.1.1/1.1.1/1.3.345 — Foundation: the Riemann zeta function. For a [stipulation]
+- 1.1.1/1.1.1/1.3.346 — Foundation: a Dirichlet character, and its [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -24645,6 +24676,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/48.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/49.1.6 — Paper 031 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/49.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/50.1.3 — Paper 032 — the house's verification record [verified]
+- 1.1.1/1.1.1/50.1.6 — Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/50.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -24659,7 +24693,7 @@ Written down, not settled. Basis: the say-so of a source (attributed),
 the reasoned link of Emise (synthesis), an open question (open), a
 weighed estimate (estimate).
 
-- 1.1.1/1.1.1/1.1.2 — World-model narrative v45: Emise's one-story synthesis of Papers 001-031, Fringe F001 and Studies S001-S016 [synthesis]
+- 1.1.1/1.1.1/1.1.2 — World-model narrative v46: Emise's one-story synthesis of Papers 001-032, Fringe F001 and Studies S001-S016 [synthesis]
 - 1.1.1/1.1.1/1.1.4 — Research Oracle: Novelty Index definition and the progress-estimate ledger (about 100% after Paper 022, at the ceiling of the scale, its discount stated in the ledger) [estimate]
 - 1.1.1/1.1.1/1.1.6 — Research Oracle detection list: the signs watched for the fixed point — the run of the Novelty Index, the axis events, and the skim calibration of charter rule 17 [estimate]
 - 1.1.1/1.1.1/1.2.1 — Concept: Intelligence (economic definition) [attributed]
@@ -25108,6 +25142,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.454 — Concept: shared blocks, copied apart — the [attributed]
 - 1.1.1/1.1.1/1.2.455 — Concept: the better predictor can lose — [attributed]
 - 1.1.1/1.1.1/1.2.457 — Concept: compression as a measure of [attributed]
+- 1.1.1/1.1.1/1.2.458 — Concept: the Riemann Hypothesis — the [attributed]
+- 1.1.1/1.1.1/1.2.459 — Concept: the Generalized Riemann Hypothesis, [attributed]
+- 1.1.1/1.1.1/1.2.460 — Concept: the Riemann Hypothesis, proved in [attributed]
+- 1.1.1/1.1.1/1.2.461 — Concept: multiplicity over the integers — the [attributed]
+- 1.1.1/1.1.1/1.2.462 — Concept: chained theta lifts — the device of [attributed]
+- 1.1.1/1.1.1/1.2.463 — Concept: announcement before mastery — the [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -25349,6 +25389,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/49.1.5 — Paper 031 — the delta: cluster AN, and the axis judgment [attributed]
 - 1.1.1/1.1.1/49.2.1 — Paper 031 — synthesis: the artifact is the unit [synthesis] [synthesis]
 - 1.1.1/1.1.1/49.2.2 — Paper 031 — Open questions Q159-Q162 [open]
+- 1.1.1/1.1.1/50.1.1 — Paper 032 delta: an untitled remark claiming a proof of the Riemann Hypothesis -- six concepts (1.2.458-1.2.463), no revision, cluster AO founded (the Riemann country), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat [attributed]
+- 1.1.1/1.1.1/50.1.2 — Paper 032 — the formal core: the artifact's statements, and the machines the piece names [attributed]
+- 1.1.1/1.1.1/50.1.4 — Paper 032 — the timeline the piece gives, and the day it landed on [attributed]
+- 1.1.1/1.1.1/50.1.5 — Paper 032 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/50.2.1 — Paper 032 — synthesis: the claim that prices itself [synthesis] [synthesis]
+- 1.1.1/1.1.1/50.2.2 — Paper 032 — Open questions Q163-Q166 [open]
 """),
     ("scroll", """# Registry: Fiction
 
