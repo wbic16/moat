@@ -24904,6 +24904,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.344 — Defined word: payload In the sense of [stipulation]
 - 1.1.1/1.1.1/1.3.345 — Foundation: the Riemann zeta function. For a [stipulation]
 - 1.1.1/1.1.1/1.3.346 — Foundation: a Dirichlet character, and its [stipulation]
+- 1.1.1/1.1.1/1.3.347 — Foundation: the idele class group. Start with [stipulation]
+- 1.1.1/1.1.1/1.3.348 — Foundation: a Hecke character, and its [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -25037,6 +25039,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/50.1.3 — Paper 032 — the house's verification record [verified]
 - 1.1.1/1.1.1/50.1.6 — Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/50.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/51.1.3 — Paper 033 — the house's check record [verified]
+- 1.1.1/1.1.1/51.1.6 — Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/51.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -25044,6 +25049,9 @@ Found against, and kept. No entry stands here at the first writing
 (2026-11-07): nothing this phext carries has yet been met by a refutation
 receipt. This scroll stands empty on purpose — the place is built before
 it is needed, so that the first refuted claim has somewhere honest to go.
+
+- 1.1.1/1.1.1/1.2.465 — Concept: the proof as a human draft — the [refuted]
+- 1.1.1/1.1.1/1.2.468 — Concept: the uniform boundedness assertion of [refuted]
 """),
     ("scroll", """# Registry: Unknown
 
@@ -25506,6 +25514,10 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.461 — Concept: multiplicity over the integers — the [attributed]
 - 1.1.1/1.1.1/1.2.462 — Concept: chained theta lifts — the device of [attributed]
 - 1.1.1/1.1.1/1.2.463 — Concept: announcement before mastery — the [attributed]
+- 1.1.1/1.1.1/1.2.464 — Concept: the Generalized Riemann Hypothesis, [attributed]
+- 1.1.1/1.1.1/1.2.466 — Concept: the trace formula over the idele [attributed]
+- 1.1.1/1.1.1/1.2.467 — Concept: topology-priced spectral selectivity [attributed]
+- 1.1.1/1.1.1/1.2.469 — Concept: the multiplicity cap — the secondary [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -25753,6 +25765,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/50.1.5 — Paper 032 — the delta: what the model takes in [attributed]
 - 1.1.1/1.1.1/50.2.1 — Paper 032 — synthesis: the claim that prices itself [synthesis] [synthesis]
 - 1.1.1/1.1.1/50.2.2 — Paper 032 — Open questions Q163-Q166 [open]
+- 1.1.1/1.1.1/51.1.1 — Paper 033 delta: The Music of the Primes (Alessandro Maria Masullo) -- six concepts (1.2.464-1.2.469), no revision of held concepts, cluster AO extended (the Riemann country), the registry's first False filings (1.2.465, 1.2.468, both refuted, kind naive), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat [attributed]
+- 1.1.1/1.1.1/51.1.2 — Paper 033 — the formal core: what the draft states, and the machines it runs [attributed]
+- 1.1.1/1.1.1/51.1.4 — Paper 033 — the release, and the day it landed on [attributed]
+- 1.1.1/1.1.1/51.1.5 — Paper 033 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/51.2.1 — Paper 033 — synthesis: two claims, one country — the witnesses do not meet [synthesis] [synthesis]
+- 1.1.1/1.1.1/51.2.2 — Paper 033 — Open questions Q167-Q170, and the closing of Q166 [open]
 """),
     ("scroll", """# Registry: Fiction
 
