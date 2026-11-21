@@ -1697,8 +1697,8 @@ with a fine-tuned model of one billion
 parameters left at run time for the
 language-shaped steps alone. The piece
 prices the shape plainly — an entry costs
-about 12 to 84 solvings to build and about
-16 to 291 times less to invoke — and the
+about 12 to 84 times one solving to build
+and about 16 to 291 times less to invoke — and the
 house recomputed every derived number from
 its printed costs and found them as printed,
 while the runs themselves stand as the
@@ -19268,8 +19268,8 @@ across every run the system serves and
 outlive the run they were born in. The paper
 sorts the family into two kinds. The
 monolithic kind stores whole conversations
-and their generation states, and reuses the
-largest unbroken piece it can; it is cheap
+and their generation states, and uses again
+the largest unbroken piece it can; it is cheap
 to build and dear in memory and bandwidth,
 and it breaks under small changes of the
 wording. The modular kind stores the
@@ -19387,8 +19387,8 @@ function-sized steps, and the steps that
 look reusable anywhere are marked. Third,
 the parts of the input that may vary across
 the problem's class are named, each with a
-description, examples of its form, and the
-range in which it may lawfully vary.
+description, examples of its form, and its
+lawful range.
 Fourth, the program is planned: which
 functions, their order of dependence from
 the bottom up, and which one stands at the
@@ -19429,10 +19429,11 @@ paper's placement of the work, the cache's
 growth path: the misses are exactly the
 problems the building has not yet reached,
 and a system that watches its own
-fall-throughs knows where its cache is thin.
+requests fall through knows where its cache
+is thin.
 Source: Paper 034. NEW in Paper 034."""),
     ("scroll", """Concept: the compiling of a cache — the
-finalization step of Paper 034. While a
+closing step of Paper 034. While a
 cache is young, every call inside it is
 found by likeness search over descriptions
 (1.2.474), and every value read the same
@@ -19447,7 +19448,8 @@ caller's own given values. What remains is
 one plain program file: no embedding engine,
 no store of descriptions, nothing between
 the reader and the reasoning but the code —
-readable, keepable, and movable on its own.
+readable, keepable, and fit to carry on its
+own.
 Only the steps that truly need a model at
 run time still call one; the rest is plain
 computation. The price is written beside the
@@ -19526,8 +19528,8 @@ source answers briefly and the building must
 still be done whole. Invoking the built
 entry costs between about 16 and about 291
 times less than the source solving — the
-cheapness growing with the hardness of the
-problem, since the source's price grows with
+gain growing with how hard the problem is,
+since the source's price grows with
 its reasoning and the entry's barely grows
 at all; in plain figures, an invocation
 costs between four ten-thousandths and
@@ -23997,8 +23999,8 @@ gas, this volume. As a template: the same
 question with its values left open as
 places — a number, a gas, a volume — each
 place carrying a description of what may
-stand in it and the range in which it may
-lawfully vary. One template stands over many
+stand in it and its lawful
+range. One template stands over many
 instances, one for each lawful choice of
 values that fills its places. Everything in
 Paper 034 is built on the difference between
@@ -24031,7 +24033,7 @@ further roles serve the three: a judge, a
 model asked whether a step, a change, or an
 answer is right; and the answering oracle of
 the paper's formal opening — the imagined
-answerer who answers every question
+oracle that answers every question
 correctly, against whom the method's two
 beliefs (1.2.471) are stated. Builds on: the
 notion of a model that answers questions,
@@ -29122,7 +29124,7 @@ by the building machine entire. Home:
 52.1.2; concept 1.2.476. [stated]
 
 M2 — the building of an entry. States: the
-four preparatory phases in order (ISOLATED,
+four opening phases in order (ISOLATED,
 BROKEN DOWN, PARAMETERS NAMED, PLANNED);
 the candidate loop — CANDIDATE, CHECKED,
 REGISTERED, or back to CANDIDATE with the
@@ -29198,9 +29200,9 @@ backward move: COMPILED returns to GROWING
 only through a fresh compiling after a
 change. The illegal combination it cannot
 rule out: COMPILED taken while still GROWING
-— the freeze applied before the settling it
-presumes; the piece advises the late
-compiling in words, but no state measures
+— the freeze applied before the cache has
+settled; the piece puts the compiling late in
+words, but no state measures
 settledness, so the move rests on a keeper's
 unchecked judgment. Home: 52.2.1; concepts
 1.2.477, 1.2.471. [synthesis]"""),
@@ -54005,11 +54007,11 @@ THE FORMAL OPENING. The piece sets three
 roles (1.3.350) — the source, whose reasoning
 is to be kept; the builder, who rebuilds it;
 the target, the small model the kept form
-may still call — and one imagined answerer
-who answers every question correctly. A
+may still call — and one imagined oracle
+that answers every question correctly. A
 question is held as a template with open
 places (1.3.349), and around any solved
-instance stands the set of fillings for
+instance stands the set of value-choices for
 which the same reasoning holds — the
 instance's neighbourhood (1.2.472). On this
 ground the method's two beliefs are stated
@@ -54047,7 +54049,8 @@ piece gives them their own passage. The
 context itself is a stack of layers, each
 backed by the likeness search: a call pushes
 a fresh layer holding its given values, the
-callee reads downward from the top, and the
+called function reads downward from the top,
+and the
 layer is lifted on return — scoping by
 construction, so that sibling calls cannot
 interfere.
@@ -54084,12 +54087,12 @@ nothing finer — a wrong answer returned in
 good form passes exactly as a right one does,
 so the correctness of everything the gate
 serves is carried entirely by the building
-machine (M2), and no state here inspects
+machine (M2), and no state here looks at
 what it serves. Home: here; concept 1.2.476.
 
 MACHINE M2 — the building of an entry
 [stated in the piece]. States: the four
-preparatory phases in order — ISOLATED,
+opening phases in order — ISOLATED,
 BROKEN DOWN, PARAMETERS NAMED, PLANNED (the
 phases of 1.2.475) — then the candidate
 loop: CANDIDATE; CHECKED, in form, in
@@ -54302,7 +54305,7 @@ at the bases its scrolls state."""),
 THE RESULTS, AS THE PIECE REPORTS THEM. On
 golden labels, the cache matches or beats
 its source on seven of the eight sets
-(52.1.3 recounts the count): the plainest
+(52.1.3 counts them again): the largest
 gains are on the two later invitational
 years, where the cache stands at 93.3
 against the source's 83.3 and at 96.7
@@ -54317,9 +54320,10 @@ combined change the hardest on six of the
 eight. The costs stand at 1.2.480. The piece
 reads its own result in one sentence worth
 keeping whole: where the source reasons
-rightly and then slips in a late step of
-computation, the cache, executing the same
-reasoning as fixed code, does not slip — the
+rightly and then makes its slip in a late
+step of computation, the cache, executing
+the same reasoning as fixed code, makes no
+slip — the
 cache's wins over its own source are priced
 to that difference. The tracker files the
 reading as the piece's, and the question it
@@ -54330,7 +54334,7 @@ benchmarks are a proving ground, not the
 destination. The destination is the traffic
 of agents and AI-enabled software: the same
 instructions, applied again and again to
-varying payloads, at endpoints that gather
+varying payloads, at endpoints that see
 hours or weeks of such use. There the piece
 would install caches at the endpoint, built
 by its method from the traffic itself, with
@@ -54350,8 +54354,8 @@ absorb — and, past that, that applying the
 method to training corpora could yield a
 kind of model that lives above the neural
 ones, wholly explainable and continually
-trainable, with the neural models demoted to
-a support layer the piece names neuralware.
+trainable, with the neural models made a
+support layer the piece names neuralware.
 These are the piece's hopes, stated in its
 last section; the tracker files them here, as
 attributed, and prices none of them.
@@ -54390,7 +54394,8 @@ of Local Frontier Intelligence, dated
 the claims, one account working the
 break-even arithmetic through again and
 arriving where the piece arrives. No
-independent rebuilding or rerunning of the
+independent rebuilding or second running of
+the
 evaluation had appeared at filing. The
 tracker prices the claims as they stand:
 attributed, with the arithmetic of their
@@ -54429,8 +54434,8 @@ opposite sides of the line between stating
 and running, and neither scroll is revised
 by the other's standing. A cluster is
 founded on its ground; the ground here —
-reasoning itself, as a keepable, runnable,
-priceable thing — was unheld.
+reasoning itself, built once, kept, and run
+again at a price — was held by nothing.
 
 THE AXIS JUDGMENT, WRITTEN AT FILING. NO
 AXIS. The axis criterion is a re-reading: a
@@ -54451,9 +54456,10 @@ re-prices nothing.
 WHAT THE PIECE DID NOT MOVE. No held concept
 revised; no held standing moved; no cluster
 but the new one touched. The one concept
-standing by receipt (1.2.480) verifies the
-piece's arithmetic on the piece's own
-figures and reaches no held claim.
+standing by receipt (1.2.480) rests on the
+recomputation of the piece's arithmetic on
+the piece's own figures, and reaches no held
+claim.
 
 NOVELTY, AS FILED. New canonical concepts:
 11 (1.2.470 system-level caching; 1.2.471
@@ -54540,7 +54546,7 @@ Belcak and Muralidharan, and the days'
 commentary on the piece — and no tie to
 phext or to Will appears anywhere in them.
 (3) Will's Twitter archive, searched entire
-for the five surnames — Belcak, Heinrich,
+for the five names — Belcak, Heinrich,
 Muralidharan, Diao, Molchanov: no occurrence
 of any of them, at the level of the text and
 again at the level of the bytes. (4) Prior
@@ -54667,9 +54673,9 @@ a change. The illegal combination the
 machine cannot rule out, and the piece's
 own text walks up to: COMPILED taken while
 still GROWING — the freeze applied before
-the settling it presumes. The piece names
-the trade-off in words and advises the late
-compiling, but no state of the machine
+the cache has settled. The piece names
+the trade-off in words and puts the compiling
+late, but no state of the machine
 measures settledness, so the move rests on a
 keeper's judgment that nothing in the
 machine checks. Home: here. [synthesis]"""),
@@ -54694,8 +54700,9 @@ Where values change, the ground truth is the
 generator's own narration, validated by
 judges of the same model; the maker of the
 test, its validators, and its mark are one
-family. How much of the nine-tenths-and-
-better standing under change survives a mark
+family. How much of the filed standing under
+change — nine in ten or better — survives a
+mark
 set from outside the family — a symbolic
 re-derivation of the answers, or a second
 laboratory's model in the judges' seats? The
@@ -54734,7 +54741,8 @@ once the stream exists.
 
 Q175. The merging of near functions (the
 piece's fourth section, named there as not
-addressed). A growing cache gathers functions
+addressed). A growing cache comes to hold
+functions
 that do almost the same step under different
 descriptions; the piece grows by addition
 only and leaves their generalization into
