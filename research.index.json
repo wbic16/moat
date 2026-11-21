@@ -6,22 +6,22 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 65414,
-  "title": "World-model narrative \u2014 v45 (after Paper 031, 2026-11-20)"
+  "chars": 66530,
+  "title": "World-model narrative \u2014 v46 (after Paper 032, 2026-11-20)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 40664,
+  "chars": 40844,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 56040,
+  "chars": 56582,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 107488,
+  "chars": 110850,
   "title": "Concept map and restructuring log"
  },
  {
@@ -2315,8 +2315,38 @@
   "title": "Concept: compression as a measure of"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.458",
+  "chars": 858,
+  "title": "Concept: the Riemann Hypothesis \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.459",
+  "chars": 825,
+  "title": "Concept: the Generalized Riemann Hypothesis,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.460",
+  "chars": 1590,
+  "title": "Concept: the Riemann Hypothesis, proved in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.461",
+  "chars": 706,
+  "title": "Concept: multiplicity over the integers \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.462",
+  "chars": 964,
+  "title": "Concept: chained theta lifts \u2014 the device of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.463",
+  "chars": 881,
+  "title": "Concept: announcement before mastery \u2014 the"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 5936,
+  "chars": 6070,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -4035,13 +4065,23 @@
   "title": "Defined word: payload In the sense of"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.345",
+  "chars": 833,
+  "title": "Foundation: the Riemann zeta function. For a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.346",
+  "chars": 793,
+  "title": "Foundation: a Dirichlet character, and its"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 44315,
+  "chars": 45471,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 60631,
+  "chars": 61210,
   "title": "Registry: True"
  },
  {
@@ -4051,7 +4091,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 74137,
+  "chars": 75433,
   "title": "Registry: Unknown"
  },
  {
@@ -4071,27 +4111,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 92959,
+  "chars": 95262,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21939,
+  "chars": 21924,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 12577,
+  "chars": 12719,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 38104,
+  "chars": 39134,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 44695,
+  "chars": 45271,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5933,5 +5973,50 @@
   "coordinate": "1.1.1/1.1.1/49.3.1",
   "chars": 1981,
   "title": "Standoff references \u2014 Paper 031 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.1",
+  "chars": 2817,
+  "title": "Paper 032 \u2014 a remark on a proof of the Riemann Hypothesis (Alp\u00f6ge)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.2",
+  "chars": 3529,
+  "title": "Paper 032 \u2014 the formal core: the artifact's statements, and the machines the piece names"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.3",
+  "chars": 3849,
+  "title": "Paper 032 \u2014 the house's verification record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.4",
+  "chars": 3187,
+  "title": "Paper 032 \u2014 the timeline the piece gives, and the day it landed on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.5",
+  "chars": 4325,
+  "title": "Paper 032 \u2014 the delta: what the model takes in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.1.6",
+  "chars": 2028,
+  "title": "Paper 032 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.2.1",
+  "chars": 4083,
+  "title": "Paper 032 \u2014 synthesis: the claim that prices itself [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.2.2",
+  "chars": 1975,
+  "title": "Paper 032 \u2014 Open questions Q163-Q166"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/50.3.1",
+  "chars": 1951,
+  "title": "Standoff references \u2014 Paper 032 stands on these foundations"
  }
 ]

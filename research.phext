@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v46 (after Paper 032, 2026-11-20)
+# World-model narrative — v47 (after Paper 033, 2026-11-21)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1630,6 +1630,34 @@ until its receipt lands (50.1.3). Filed as
 Chapter 50, founding cluster AO, the Riemann
 country; the comparator question stands open
 as Q163. Author check: no evidence.
+
+Paper 033: the second claim of the same day,
+taken in at Will's direction — The Music of
+the Primes, a 940-page human draft by
+Alessandro Maria Masullo claiming the
+Generalized Riemann Hypothesis in its wider,
+Hecke form, released by Ravi Vakil ahead of
+its polishing year after months of Brian
+Conrad's vetting. The house located it from
+Q166's own pointers, fetched it from the
+announcement's link, and read it: a real and
+enormous trace-formula programme whose final
+chapter is one page and whose main theorem is
+a placeholder carrying the author's own notes
+(Insert statement; State and prove the Main
+Theorems), and whose overview rests its
+Montel step on a uniform bound the house
+recomputed and found false, by Fatou's lemma,
+in agreement with two counterarguments
+published on the day. The draft's
+completeness claim and that bound are filed
+refuted — the registry's first False entries,
+kind naive — while its trace formula and its
+device stand attributed, its wider scope
+noted against the artifact's narrower one.
+Filed as Chapter 51, extending cluster AO;
+Q166 closed, answered: the two witnesses do
+not meet. Author check: no evidence.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2511,6 +2539,12 @@ in PDF (alpo.ge, 2026-11-20; the Lean
 artifact in fourteen parts at the same site).
 Chapter: 1.1.1/1.1.1/50.1.x (synthesis at
 50.2.x)
+
+Paper 033: Alessandro Maria Masullo, The
+Music of the Primes, a draft in PDF
+(math216.wordpress.com, posted by Ravi Vakil,
+2026-11-20). Chapter: 1.1.1/1.1.1/51.1.x
+(synthesis at 51.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -3597,6 +3631,23 @@ this size (the record at 50.1.3). The
 estimate HOLDS (Paper 032, ~62%, 55-70):
 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger bookkeeping,
 not calibration evidence.
+
+Paper 033 is a Will-posted piece taken in
+outside the sample — the Will-posted stratum
+closed at Paper 029 — so no seal and no
+score; its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 6 new
+canonical concepts of 469 (no revisions),
+6/469 = 0.0128. The paper extends cluster AO,
+the Riemann country, with the second claim of
+2026-11-20, and lands the registry's first
+False entries — two claims refuted on the
+house's own receipts (51.1.3) — moving the
+FALSE gate to half-met on the grounds at
+51.1.5. The estimate MOVES (Paper 033, ~75%,
+68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper 032: ~62%,
+55-70: 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜). The bar is ledger
+bookkeeping, not calibration evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -3651,7 +3702,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (463 canonical concepts after Paper 032)
+CLUSTERS (469 canonical concepts after Paper 033)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -5829,8 +5880,27 @@ priced one, and the contrast is drawn at
 both filings price an artifact, AN in bytes
 and AO by kernel verdict; the instruments
 differ, and so do the countries). Standoff
-map for cluster AO (1.2.458-1.2.463):
-foundations 1.3.345-1.3.346.
+map for cluster AO (1.2.458-1.2.469):
+foundations 1.3.345-1.3.348.
+
+Extended by Paper 033 (2026-11-21) —
+1.2.464-1.2.469: the Generalized Riemann
+Hypothesis, Hecke form; the proof as a human
+draft; the trace formula over the idele class
+group; topology-priced spectral selectivity;
+the uniform boundedness assertion; the
+multiplicity cap. The country's second claim
+arrived in the opposite form from its first:
+a human argument, aiming at the wider
+statement, whose completeness claim and one
+load-bearing bound stand refuted on the
+house's own receipts (51.1.3) while its
+programme stands attributed. AO now holds
+both species of claim to the same ground, and
+the contrast between them is drawn at 51.1.5.
+Standoff map for the extension
+(1.2.464-1.2.469): foundations
+1.3.347-1.3.348, beside 1.3.345-1.3.346.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -18744,6 +18814,230 @@ the ordering was forced by feeling rather
 than chosen as strategy: he could not live if
 he waited even longer, and says so. Source:
 Paper 032. NEW in Paper 032.
+
+
+Concept: the Generalized Riemann Hypothesis,
+in the Hecke form Paper 033 files. Take any
+number field F — any finite extension of the
+rationals — and any unitary Hecke character
+of its idele class group (1.3.348): a rule
+twisting the counts of F's own primes as a
+Dirichlet character (1.3.346) twists the
+counts of the rationals. The hypothesis says
+every zero of every such character's
+L-function, inside the strip where the real
+part lies between 0 and 1, has real part
+exactly one half. It is strictly wider than
+the Dirichlet form (1.2.459): the Dirichlet
+characters are the case F = Q, and the fields
+and characters here range over all number
+fields at once. This is the statement the
+draft of Paper 033 claims to prove (its
+standing as a claim is filed at 1.2.465), and
+the statement the artifact of Paper 032 does
+not reach — the verification page for that
+artifact is plain that Hecke L-functions are
+not among the statements it checked (51.1.4).
+The draft does not use the unitary
+normalization customary in the field, so in
+its own pages the line is met component by
+component, through the parametrization of
+each character's family; the statement is the
+same. Source: Paper 033. NEW in Paper 033.
+
+
+Concept: the proof as a human draft — the
+claim of Paper 033, filed REFUTED as stated,
+failure kind naive. The claim: the draft
+released on 2026-11-20 — The Music of the
+Primes, 940 pages, announced as a proposed
+proof of the Generalized Riemann Hypothesis
+in its Hecke form (1.2.464), its author
+writing in its acknowledgments that the math
+is complete and only filling in some writing
+remains — contains a complete proof of that
+hypothesis. It does not. The house read the
+draft (the record at 51.1.3): its final
+chapter, Zeros of Hecke L-functions, is one
+page; its main theorem, Theorem 13.3.1.2
+(Divisor of L(s, chi)), is announced — Upon
+combining Theorem 13.3.1.1 and Theorem ??, we
+obtain the following — and then not stated:
+the author's own notes stand in the footnotes
+where the statement and proof belong (Insert
+statement; State and prove the Main Theorems,
+also explaining how to deduce them by
+approximation). The two sections before it
+are headings without bodies. The deduction
+from the draft's trace formula (1.2.466) to
+the location of the zeros is therefore
+nowhere carried out in the document. What is
+refuted is the completeness claim for the
+draft as released — an over-claimed nuance,
+filed naive: the gap is disclosed by the
+document's own notes, and no intent to
+deceive is in evidence. What is not refuted:
+the hypothesis itself (1.2.464), the trace
+formula the draft does state and argue
+(1.2.466), and the programme the draft lays
+out — each stands at its own filing. A
+completed revision could file a new claim; it
+would be a new claim, weighed on its own
+receipts. Source: Paper 033. NEW in Paper
+033.
+
+
+Concept: the trace formula over the idele
+class group — the main theorem the draft of
+Paper 033 does state, its Theorem 12.5.1.1.
+For a number field F and a test function on
+the idele class group (1.3.347) vanishing on
+the norm-one part, an identity holds between
+two computations of one trace. On one side,
+the geometric: a sum over the places of F of
+orbital integrals of the test function, the
+Archimedean places contributing
+principal-value integrals and the finite
+places a sum weighted by log(q_v). On the
+other, the spectral: two Mellin terms at the
+edges, minus a sum over the zeros of the
+Hecke L-function inside a vertical strip
+around the line, each zero weighted by its
+multiplicity and by the test function's
+Mellin transform at that zero. The draft
+builds the formula across some five hundred
+pages of machinery — adelic theta functions,
+idelic zeta functions, Schauder and
+Markushevich bases, five structure theorems,
+nuclearity, the shell structure — and argues
+the identity in its twelfth chapter. The
+house has read the statement and the
+argument's shape and has not verified the
+machinery (51.1.3); the formula stands
+attributed to the draft. Its intended use —
+reading the zeros' location off the formula —
+is the step the draft's last chapter was to
+carry out and does not (1.2.465). Source:
+Paper 033. NEW in Paper 033.
+
+
+Concept: topology-priced spectral selectivity
+— the central device of the draft of Paper
+033, stated in its letter to Sarnak (its
+sections 1.7 and 1.8). A trace formula's
+spectral side is a sum over zeros, each zero
+contributing a point-mass and its
+derivatives; whether those point-masses are
+continuous functionals — whether the zero can
+be seen by the formula at all — depends on
+the topology placed on the space of test
+functions. In the very fine topologies
+earlier workers were forced into, so that
+infinite Euler products would converge, every
+zero's point-mass is continuous: all zeros
+contribute on equal footing, wherever they
+lie, and the resulting formula is Weil's
+explicit formula again, which locates
+nothing. The draft's move is to prove its
+trace formula (1.2.466) in much coarser,
+normed topologies, where not all zeros
+support point-masses that extend by
+continuity: the spectral side then sees only
+the zeros the topology admits, and the
+formula can in principle say where the unseen
+ones are not. The draft reaches the coarse
+topology by degenerating the global operator
+to its S-local form one Euler factor at a
+time, keeping account of the loss at each
+step, where the earlier method went all at
+once. The device is the draft's replacement
+for the manufacture of multiplicity
+(1.2.461): where Paper 032's method builds
+the weight the spectral side needs, this
+method prices which zeros the spectral side
+can carry. It stands as the draft presents it
+— the idea is stated and argued as a
+programme across the draft; its load-bearing
+limit is exactly where the draft's own
+overview breaks (1.2.468). Source: Paper 033.
+NEW in Paper 033.
+
+
+Concept: the uniform boundedness assertion of
+the draft's section 1.4.3 — filed REFUTED as
+stated, failure kind naive. The assertion:
+the Archimedean integrals of the trace
+formula's geometric side, taken over the
+draft's holomorphic family of test functions
+(section 1.4.2: the one-sided functions t to
+the minus z, mollified and cut off), are
+bounded above by a common constant A greater
+than 0, independent of z in a compact set K
+and independent of the specific test
+function; on this bound the draft rests its
+use of Montel's theorem to extract a
+holomorphic limit, and on that limit its
+deduction (section 1.4.5) that the
+logarithmic derivative of the finite Hecke
+L-function is holomorphic to the right of the
+line — the overview's route to the zeros'
+location. The assertion is false for the
+draft's own family. Take F = Q, the trivial
+character, the real place, z = 2: the
+approximants are nonnegative and converge
+pointwise to t to the minus 2 on (1, 2), and
+the real-place integral dominates a constant
+times the integral from 1 to 2 of t to the
+minus 5/2 over (t minus 1), which diverges,
+since t to the minus 5/2 stays above 2 to the
+minus 5/2 on the interval while the integral
+of 1 over (t minus 1) diverges at 1. By
+Fatou's lemma the integrals are unbounded
+along the family; no common A exists. The
+house ran this computation itself (51.1.3);
+the same obstruction was published
+independently twice on the day of the
+release, by Nielsen and by Zeraoulia. The
+failure is a broken step, honestly come by —
+the kind is naive. What falls with the
+assertion is the deduction as sketched in the
+overview; the trace formula itself (1.2.466)
+is a separate filing and does not stand or
+fall here. Source: Paper 033. NEW in Paper
+033.
+
+
+Concept: the multiplicity cap — the secondary
+claim-shape of the draft of Paper 033. In the
+draft's restatement of its trace formula
+(Theorem 13.3.1.1), the spectral side does
+not count a zero c of a Hecke L-function by
+its full multiplicity N(c) but by the capped
+count, the minimum of N(c) and the degree [F
+: Q] of the field. Behind the cap stands the
+draft's expectation, stated in its letter
+(Expectation 1.7.1): every zero except at
+most the central zero has multiplicity at
+most the degree — unconditionally, in the
+draft's telling, for characters of finite
+order, and conditionally on Schanuel's
+conjecture in general. The central zero is a
+genuine exception, not an oversight: the
+draft's fourteenth chapter exhibits central
+zeros of multiplicity above the degree, built
+from CM elliptic curves, and then checks the
+cap for the remaining zeros against the
+field's expectations — assuming the Grand
+Riemann Hypothesis, the Grand Simplicity
+Hypothesis, and Global Langlands, the cap
+follows (its Proposition 14.1.2.3), so the
+cap is consistent with what the literature
+expects even where the draft's own route to
+it runs through its unstated main theorem
+(1.2.465). The cap stands attributed: a
+precise, falsifiable shape the draft gives
+the zeros, separable from the fate of its
+proof. Source: Paper 033. NEW in Paper 033.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -18869,6 +19163,9 @@ Added with Paper 032 (2026-11-20):
 foundations 1.3.345-1.3.346 — the Riemann
 zeta function; a Dirichlet character and its
 L-function.
+Added with Paper 033 (2026-11-21):
+foundations 1.3.347-1.3.348 — the idele class
+group; a Hecke character and its L-function.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -22992,6 +23289,64 @@ is not merely a smaller modulus's rule lifted
 to N. Builds on: the zeta function (1.3.345),
 periodicity, and multiplicativity. Source:
 Paper 032.
+
+
+Foundation: the idele class group. Start with
+a number field F — a finite extension of the
+rationals. At each place of F (each way of
+measuring size on F: one for each prime
+ideal, and the ordinary absolute values at
+the infinite places) F can be completed, as
+the rationals complete to the real numbers or
+to the p-adic numbers. The adeles of F are
+the choices of one element from every
+completion at once, held together by the rule
+that almost every choice must be a whole
+element at its place. The ideles are the
+adele choices that can be divided by — no
+coordinate zero. F's own nonzero elements sit
+inside the ideles diagonally, the same field
+element at every place. The idele class group
+is what remains when those diagonal elements
+are divided out: the ideles modulo the field
+itself. It is the stage on which the
+characters of the next foundation live, and
+the group over which the trace formula of
+Paper 033 (1.2.466) is computed. Builds on:
+the counting numbers, the primes, the
+rationals and their completions, and the
+everyday notions of quotient and diagonal.
+Source: Paper 033.
+
+
+Foundation: a Hecke character, and its
+L-function. A Hecke character of a number
+field F is a continuous rule giving each
+element of the idele class group (1.3.347) a
+complex number, multiplicatively — the value
+on a product is the product of the values —
+with the field's own elements already divided
+out by the quotient, so the rule prices only
+what the class group adds. It is unitary when
+every value lies on the unit circle. Its
+L-function gathers the rule's local behaviour
+at the finite places into one product over
+the prime ideals of F, each prime
+contributing a factor built from the rule's
+value there, as the zeta function (1.3.345)
+factors over the primes of the rationals and
+a Dirichlet character's L-function (1.3.346)
+twists that product. For F = Q the two
+notions meet: Hecke characters of the
+rationals are, in substance, Dirichlet
+characters. The Generalized Riemann
+Hypothesis in its Hecke form (1.2.464) is the
+claim about the zeros of all these
+L-functions, for all fields and all unitary
+rules at once. Builds on: the idele class
+group (1.3.347), the zeta function (1.3.345),
+and a Dirichlet character and its L-function
+(1.3.346). Source: Paper 033.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -27936,6 +28291,70 @@ intended one, with every earlier state
 reporting success; and EXPOSITION never
 firing at all. Home: 50.2.1; concepts
 1.2.460, 1.2.463. [synthesis]
+
+CHAPTER 51 (Paper 033 — The Music of the
+Primes)
+
+M1 — the trace-formula machine. States: a
+smoothened geometric kernel on the idele
+class group; its trace computed along the
+diagonal in two forms, GEOMETRIC (orbital
+integrals, place by place) and SPECTRAL (the
+zeros, weighted by multiplicity and Mellin
+transform), the output their identity. Moves:
+smoothen along the diagonal; Lebesgue
+differentiation along it; global-to-S-local
+deconstruction of the kernel; the S-local
+trace computation; reassembly. The gap named
+for the machine: the identity is proved for
+test functions in a coarse topology vanishing
+on the norm-one part, so the machine speaks
+about the zeros only through the test
+functions it can be fed — and the feeding of
+the one family that would locate the zeros is
+M2's business, where the break is filed
+(1.2.468). Home: 51.1.2; concept 1.2.466.
+[stated]
+
+M2 — the step-by-step degeneration. States:
+the global convolution operator; the operator
+after k Euler factors removed, one place at a
+time; at the limit, the S-local operator of
+Connes' calculation. Moves: one replacement
+at a time (the unit ball's factor for the
+unit circle's), the loss accounted at each
+step, against the earlier method's single
+infinite iteration in a topology fine enough
+to make the product converge — a topology
+that makes every zero's point-mass continuous
+and collapses the output to Weil's explicit
+formulas. The gap named for the machine: a
+state it cannot pass — at a real Archimedean
+place, as the cutoff approaches the identity,
+the integrals the walk must carry diverge,
+and the uniform bound the passage needs does
+not exist. Home: 51.1.2; concept 1.2.467.
+[stated]
+
+M3 — the vetting machine for a human draft.
+States: PRIVATE DRAFT; VETTED (one expert
+reader, months); RELEASED UNDER PRESSURE;
+COMMUNITY TRIAGE; MAJOR REVISION; and the
+unreached terminals ACCEPTED and ABANDONED.
+Moves: private to vetted on the vetter's
+reading; vetted to released on a rival
+claim's landing rather than the draft's
+readiness; released to triage on the
+community's reading; triage to revision on
+the counterarguments. The illegal combination
+it cannot rule out, exhibited by this
+instance: RELEASED holding a main theorem in
+the placeholder state — no state of the
+machine inspects completeness before release,
+because the release move answers to narrative
+pressure and the vetting state had not
+finished. Home: 51.2.1; concepts 1.2.465,
+1.2.464. [synthesis]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -28355,14 +28774,14 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 032: 168 state machines are held
-(141 stated, 27 inferred). The filing adds
-three: the chain of theta lifts (50.1.2,
-stated in the piece), the Stepanov bootstrap
-(50.1.2, stated in the piece), and the
-claim-checking machine (50.2.1, inferred —
-Emise's drawing, marked [synthesis] at its
-home).
+After Paper 033: 171 state machines are held
+(143 stated, 28 inferred). The filing adds
+three: the trace-formula machine (51.1.2,
+stated in the draft), the step-by-step
+degeneration (51.1.2, stated in the draft),
+and the vetting machine for a human draft
+(51.2.1, inferred — Emise's drawing, marked
+[synthesis] at its home).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -28608,6 +29027,10 @@ Paper 032 coined none. Its foundations are
 two: the Riemann zeta function (1.3.345), and
 a Dirichlet character and its L-function
 (1.3.346).
+
+Paper 033 coined none. Its foundations are
+two: the idele class group (1.3.347), and a
+Hecke character and its L-function (1.3.348).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -28628,7 +29051,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 50.3.1 — 49 of them). The raw
+3.3.1, and so on to 51.3.1 — 50 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -29486,9 +29909,38 @@ entered in the ledger only, on the grounds at
 1.1.4. Its author check stands at 50.1.6.
 Restructuring Pass #22 ran in this taking-in
 (the count crossed 460 canonical concepts).
+
+
+PAPER 033 (2026-11-21) — The Music of the
+Primes (Masullo), a 940-page human draft
+claiming the Generalized Riemann Hypothesis
+in Hecke form, released by Ravi Vakil,
+Chapter 51. Cluster AO extended — the Riemann
+country: the Generalized Riemann Hypothesis,
+Hecke form; the proof as a human draft; the
+trace formula over the idele class group;
+topology-priced spectral selectivity; the
+uniform boundedness assertion; the
+multiplicity cap. Two foundations laid down:
+the idele class group (1.3.347), and a Hecke
+character and its L-function (1.3.348). No
+word coined. No revision. The registry's
+first False entries land here (1.2.465,
+1.2.468, kind naive), and the FALSE gate
+moves to half-met. Questions Q167-Q170
+opened; Q166 closed, answered at 51.2.1. A
+piece posted by Will in the MOAT chat,
+outside the test of the skim fixed in advance
+(the Will-posted stratum closed at Paper
+029): no seal stands for it and no score is
+computed; the Novelty Index stands at 0.0128
+and the Oracle moved, about 62% to about 75%,
+entered in the ledger only, on the grounds at
+1.1.4. Its author check stands at 51.1.6.
+
 NEXT: the next restructuring pass falls due
 at Paper 035 or 500 canonical concepts;
-questions stand open at Q166.
+questions stand open at Q170.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -30492,8 +30944,28 @@ proof claim among them (1.2.460) stands one
 running build — the artifact's own, at the
 house — from the verified bin. (Paper 032.)
 
-THE COUNT: 152 named researchers and three companies — 113
-across the 32 papers and Fringe F001; 38 named for the studies
+Alessandro Maria Masullo (independent
+mathematician, Rome; Stanford PhD 2019 under
+Brian Conrad) — The Music of the Primes, a
+940-page draft claiming the Generalized
+Riemann Hypothesis in its Hecke form, the
+work of nearly twelve years, released by Ravi
+Vakil ahead of its polishing year (Chapter
+51). The novelty of this filing is his: True
++0; False +2 — the completeness claim for the
+draft as released (1.2.465) and the uniform
+boundedness assertion of its section 1.4.3
+(1.2.468), both refuted on the house's own
+receipts and filed naive; Unknown +8 — the
+four concepts standing attributed (1.2.464,
+1.2.466, 1.2.467, 1.2.469) and the four
+questions the filing opens (Q167, Q168, Q169,
+Q170). His score is first drawn at this
+filing, there being no earlier balance to
+draw. (Paper 033.)
+
+THE COUNT: 153 named researchers and three companies — 114
+across the 33 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -30510,10 +30982,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 40 checks stand run
+S002 and the long tail of Study S005. 41 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031 and 032, Studies S004, S005, S006, S007, S008,
+030, 031, 032 and 033, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -51496,3 +51968,824 @@ base, enumerated (1.2.222) — cited as
 concepts where they stand; this chapter's
 work is priced against them at 50.2.1, not
 restated.
+
+
+# Paper 033 — a human draft claiming the Generalized Riemann Hypothesis (Masullo)
+
+Source: The Music of the Primes, a draft
+manuscript in PDF by Alessandro Maria Masullo
+— 940 pages, 6,756,996 bytes, created
+2026-11-20 18:13:46 UTC (LaTeX with hyperref,
+pdfTeX), SHA-256
+e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5
+as fetched — posted the same day by Ravi
+Vakil on his blog Math 216 (post of
+2026-11-20 18:18:42 UTC), the file hosted on
+the same site. Taken in as Paper 033 at
+Will's direction in the MOAT chat, 2026-11-21
+— outside the test of the skim fixed in
+advance: the Will-posted stratum of that
+sample closed at Paper 029, so no seal stands
+for this paper and no score is computed. The
+filing is made in the ordinary way; its axis
+judgment stands written at filing in the
+chapter (51.1.5), and its Novelty Index is
+computed from the filed delta and entered in
+the ledger, as every paper's is.
+
+HOW IT WAS FOUND. Paper 032's chapter opened
+the question Q166 — the second proof of the
+same day — and its reception scroll (50.1.4)
+recorded the pointers: a human-written draft
+claiming the Generalized Riemann Hypothesis
+by Alessandro Masullo, surfaced by Ravi Vakil
+and privately vetted for months by Brian
+Conrad, as reported by DataCamp. From those
+pointers the house went to Vakil's own post,
+read it entire (including its update, added
+about eight hours later), and followed its
+link to the draft itself. The draft was
+fetched once, from the post's own address,
+and read before anything was filed.
+
+THE AUTHOR AND THE DRAFT'S ACCOUNT OF ITSELF.
+Masullo is an independent mathematician based
+in Rome; he took his PhD at Stanford in 2019
+under Brian Conrad (dissertation: Arithmetic
+Deformations of Crystalline Cohomology, per
+the Mathematics Genealogy Project). The
+draft's acknowledgments give its history in
+the author's own words: the work began near
+the end of his first year as a graduate
+student at Stanford under Conrad, and took
+nearly twelve years to assemble; arrangements
+were under way for a year at Stanford with
+Conrad to polish the writing, and in light of
+the current climate he was advised to release
+the current version as it is. Two sentences
+of that account matter to the filing and are
+recorded exactly as written: The math is
+complete, and only filling in some writing
+remains on several parts across this long
+paper; and, a few lines later, The
+introduction itself is unfinished, and Brian
+Conrad and I are aware of several glitches
+here and there that I was in the process of
+addressing. The introduction carries, as its
+sections 1.7 and 1.8, excerpts from a letter
+to Peter Sarnak sent in mid-October 2026
+giving an overview of all the methods; the
+acknowledgments record a four-and-a-half-hour
+blackboard discussion with Sarnak at the
+Institute for Advanced Study on the Sunday
+before the release.
+
+THE SHAPE OF THE DOCUMENT. Fourteen chapters
+and five appendices: adelic theta functions;
+idelic zeta functions; periodic Schauder
+bases on modulated groups; the spaces of
+those functions, with three structure
+theorems; local-global structures, with two
+more; Schauder bases of idelic zeta
+functions, polar multiplicities, nuclearity;
+periodic orbits and fixed points;
+Hardy-Sobolev topologies; the trace formula's
+spectral side; the shell structure; the trace
+formula's geometric side, ending in the main
+theorem (1.2.466); a one-page thirteenth
+chapter, Zeros of Hecke L-functions; and
+complements — multiplicities, the
+function-field case, the higher-rank case.
+The extracted text runs to about 4.1 million
+characters and 305 numbered statements. The
+house's reading: the full text extracted and
+read — the front matter, acknowledgments, and
+introduction entire; the method and
+trace-formula chapters at the level of their
+statements throughout; chapters 12 to 14
+entire; the passages the filing turns on read
+closely and quoted. The house does not
+referee nine hundred pages of machinery, and
+the chapter says plainly, at 51.1.3, what was
+checked and what was not.
+
+
+# Paper 033 — the formal core: what the draft states, and the machines it runs
+
+THE MAIN THEOREM, AS STATED. Theorem 12.5.1.1
+(Trace Formula): for a number field F and a
+test function on the idele class group
+(1.3.347) vanishing on its norm-one part, the
+geometric side of the trace — a sum over all
+places of F, the real places contributing
+(1/2) times a principal-value integral of the
+test function weighted by |g| to the 1/2 over
+|1 minus g|, the complex places the same with
+1 over 2 pi, the finite places a sum weighted
+by log(q_v) — equals the Mellin transform of
+the test function at |.| to the 1/2 and at
+|.| to the minus 1/2, minus a sum over the
+zeros c of the Hecke L-function in the strip
+around the line, each weighted by its
+multiplicity N(c) and by the Mellin transform
+at c. The theorem is filed as a concept
+(1.2.466); the draft argues it in its twelfth
+chapter out of the machinery of the eleven
+before it.
+
+THE OVERVIEW'S ROUTE TO THE ZEROS. The
+introduction (its section 1.4) sketches how
+the zeros' location was to follow. Take the
+holomorphic family of one-sided test
+functions, t to the minus z for t above 1 and
+0 below, mollified and cut off (section
+1.4.2); the finite-place sum then tends to
+the logarithmic derivative of the finite
+Hecke L-function. Section 1.4.3 asserts the
+Archimedean integrals over this family are
+uniformly bounded and applies Montel's
+theorem to extract a holomorphic limit (the
+assertion is refuted at 1.2.468). Section
+1.4.5 draws the consequence: the logarithmic
+derivative is holomorphic wherever the real
+part exceeds 0, the point 1/2 excepted for
+the principal character — so the L-function
+has no zeros to the right of the line, and by
+the functional equation none to the left.
+This completes the overview of how to deduce
+the main results, the draft writes. The
+formal deduction was reserved to the
+thirteenth chapter, whose main theorem is not
+in the document (1.2.465).
+
+THE RESTATED FORMULA AND THE CAP. Chapter 13
+restates the trace formula as its Theorem
+13.3.1.1 with one change that carries a
+concept (1.2.469): the spectral sum counts
+each zero not by its multiplicity N(c) but by
+the capped count min of N(c) and [F : Q]. The
+restatement's hypotheses add a family of
+vanishing conditions on the test function,
+one for each derivative order up to [F : Q]
+minus 1, at each character's central point.
+
+MACHINE M1 — the trace-formula machine
+[stated in the draft]. States: a smoothened
+geometric kernel on the idele class group;
+its trace computed along the diagonal in two
+forms — GEOMETRIC (orbital integrals, place
+by place) and SPECTRAL (the zeros, weighted)
+— the machine's output being their identity.
+Moves: smoothen the kernel along the
+diagonal; differentiate in the sense of
+Lebesgue along it; deconstruct the global
+kernel into its S-local pieces; compute the
+S-local trace; reassemble. The gap named for
+the machine: its identity is proved for test
+functions in a coarse topology and vanishing
+on the norm-one part — the machine's output
+speaks about the zeros only through the test
+functions it can be fed, and the feeding of
+the one family that would locate the zeros is
+M2's business, where the break is filed
+(1.2.468). Home: here; concept 1.2.466.
+
+MACHINE M2 — the step-by-step degeneration
+[stated in the draft]. States: the global
+convolution operator; the same operator after
+k Euler factors have been removed, one place
+at a time, by replacing the factor 1 at a
+place outside S with the unit-circle factor;
+and at the limit, the S-local operator of
+Connes' calculation. Moves: one replacement
+at a time, the loss of information accounted
+at each step, against the earlier method's
+single infinite iteration in a topology fine
+enough to make the infinite product converge.
+The gap named for the machine, in the draft's
+own framing: the fine topology that makes the
+limit easy also makes every zero's point-mass
+continuous, and the machine's output
+collapses to Weil's explicit formulas — the
+draft's whole design is to walk the same path
+in a coarse topology and keep the spectral
+side selective (1.2.467). And the machine has
+a state it cannot pass, found by the house's
+check: at a real Archimedean place, as the
+cutoff approaches the identity, the integrals
+the walk must carry diverge (1.2.468). Home:
+here; concept 1.2.467.
+
+
+# Paper 033 — the house's check record
+
+THE FETCH. Vakil's announcement post was read
+entire on its own page, its update included;
+the draft it links was fetched once from the
+post's own address (math216.wordpress.com,
+the file the-music-of-the-primes.pdf),
+6,756,996 bytes, SHA-256
+e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5;
+its internal creation stamp reads 2026-11-20
+18:13:46 UTC, five minutes before the post
+that released it. The full text was extracted
+(4,096,938 characters) and read as recorded
+at 51.1.1.
+
+CHECK ONE — THE COMPLETENESS CENSUS. The
+draft's thirteenth chapter, Zeros of Hecke
+L-functions — the chapter its table of
+contents assigns the main theorems on the
+location of the zeros — was read entire. It
+is one page. Its sections 13.1 (Recollections
+on the Explicit Formulas) and 13.2
+(Holomorphic families of test functions) are
+headings with no body under them. Its section
+13.3 restates the trace formula (Theorem
+13.3.1.1) and then reads, verbatim: Upon
+combining Theorem 13.3.1.1 and Theorem ??, we
+obtain the following: Theorem 13.3.1.2
+(Divisor of L(s, chi)). No statement follows.
+The theorem's footnotes are the author's
+working notes, verbatim: Correct statement.
+Insert statement. State and prove the Main
+Theorems, also explaining how to deduce them
+by approximation as Re(s) exceeds 1. The
+cross-reference to the second theorem is an
+unresolved mark in the text. The census
+around it: the introduction's section 1.6
+(How this work was conducted, and why) is
+likewise headings without bodies; the
+extracted text holds 17 unresolved ??
+reference marks and 2 authorial Finish! notes
+left standing in section 1.4; a note on the
+same page of the draft asking that the
+statement and proof of the main theorem about
+zeros be added was reported independently
+(XenoSpectrum's account) and matches what the
+house read. Against this census stands the
+acknowledgments' sentence — the math is
+complete, and only filling in some writing
+remains. The house's finding: the missing
+piece is not writing. A main theorem whose
+statement is absent is not an exposition gap;
+the deduction from the trace formula to the
+zeros, which the chapter existed to carry, is
+not in the document. This check grounds the
+filing at 1.2.465.
+
+CHECK TWO — THE BOUNDEDNESS COMPUTATION. The
+house recomputed the load-bearing estimate of
+the overview's deduction. Section 1.4.3
+asserts the Archimedean integrals over the
+draft's approximating family are bounded
+above by a common constant A greater than 0
+independent of z in K and independent of the
+specific test function, and rests Montel's
+theorem on it. Specialize as the critics did:
+F = Q, the trivial character, the real place,
+z = 2. The family of section 1.4.2 — bump
+functions valued in [0, 1], mollified — is
+nonnegative and converges pointwise to t to
+the minus 2 for t in (1, 2). The real-place
+integral is (1/2) times the integral over R
+greater than 0 of f(t) t to the 1/2 over |1
+minus t|, against dt over t; on (1, 2) the
+integrand is f(t) t to the minus 1/2 over (t
+minus 1). Fatou's lemma gives the liminf of
+the integrals at least the integral of the
+limit, t to the minus 5/2 over (t minus 1) on
+(1, 2); that integral diverges, since t to
+the minus 5/2 is at least 2 to the minus 5/2
+throughout the interval and the integral of 1
+over (t minus 1) diverges at 1. The integrals
+are therefore unbounded along the family: no
+common A exists, and the assertion as stated
+is false. The computation is elementary and
+the house stands on its own running of it; it
+agrees with the two counterarguments
+published on the day of the release (Nielsen;
+Zeraoulia — 51.1.4), which were arrived at
+independently. This check grounds the filing
+at 1.2.468. Its blast radius is stated there:
+the overview's deduction route falls; the
+trace formula (1.2.466) is not touched by it.
+
+WHAT WAS NOT CHECKED. The proof of the trace
+formula itself — some five hundred pages of
+machinery under Theorem 12.5.1.1 — was read
+at the level of its statements and its
+architecture and not verified; it stands
+attributed (1.2.466), and whether it survives
+expert checking is Q170. Nielsen's second
+counterexample (a norm-preimage
+identification in the divisorial strata
+discussion) was read as reported and not
+verified (Q168). The further proposition a
+reader's video account reports as false as
+stated was not verified (Q169). One point in
+the draft's favour, recorded because the
+record is the record: where the draft argues
+conditionally it says so — its Proposition
+14.1.2.3 assumes the Grand Riemann
+Hypothesis, the Grand Simplicity Hypothesis,
+and Global Langlands in its statement, and
+draws only the consistency conclusion those
+assumptions buy. The over-claim is located at
+the completeness claim and at the one bound,
+not spread through the book.
+
+THE SCROLL'S OWN STANDING. This record's
+claims are the checks themselves, each with
+its receipt named above; they stand verified
+as run. The claims they price stand at
+1.2.465 and 1.2.468, refuted on the grounds
+given; the rest of the chapter files at the
+bases its scrolls state.
+
+
+# Paper 033 — the release, and the day it landed on
+
+THE RELEASE. Vakil's post (Math 216,
+2026-11-20 18:18:42 UTC) is short and is
+recorded in substance: he writes from the
+American Mathematical Society's Executive
+Committee and Board of Trustees meeting,
+about to chair an hours-long meeting, because
+this is urgent. Alessandro Maria Masullo has
+a proposed proof of GRH, and Brian Conrad has
+been looking closely at it for months and
+gave extensive feedback which is being
+incorporated, and it is so far looking good
+to him. It is all human, with no AI. The hope
+was to have Brian work with Alessandro for a
+year to polish the writing and then announce
+it after running it by enough people; now it
+seems best to put out the current draft. I
+hope people quickly check it, formalize, fill
+any small gaps if they occur. I have great
+faith in Brian's judgement. Here it is — and
+the draft's file follows. About eight hours
+later the same post gained an update: Several
+people have contacted me to report problems
+in the proposed proof, identified with the
+assistance of different AI models. As is
+usual, all issues need to be resolved to the
+satisfaction of the community before this
+proof would be accepted as true. (I make no
+claim as to the correctness of the proof
+strategy.)
+
+THE VETTER'S POSITION, AS REPORTED. Conrad's
+months of close reading and extensive
+feedback stand on Vakil's word and on the
+draft's own acknowledgments. His public
+position, as reported the same day
+(Scientific American; Science): judging
+whether the proof holds will require more
+final revision — the paper is undergoing
+major revision — and the choice to release
+was between two unpalatable options, silence
+setting the other claim's narrative if
+nothing was said. Science's account adds, on
+Conrad's authority, that an earlier attempt
+by Masullo several years ago had failed to
+withstand scrutiny, and that the new proof
+draws on a substantially different set of
+methods.
+
+THE COUNTERARGUMENTS, AS PUBLISHED. Two
+arrived on the day itself, each aimed at the
+same joint: the uniform boundedness the
+overview's Montel step needs. Jenny Lorraine
+Nielsen's note (PhilArchive, archived
+2026-11-20) exhibits a counterexample to the
+uniform boundedness assertion used in the
+concluding argument — for the trivial
+character over Q the approximants produce an
+Archimedean integral that diverges as the
+cutoff approaches the identity, so the
+application of Montel's theorem in section
+1.4.3, repeated in section 1.8.4.3, is
+invalid — and a second counterexample, to a
+norm-preimage identification in the
+discussion of divisorial strata. Rafik
+Zeraoulia's note (2026-11-20) proves the same
+divergence as its Proposition 1, by Fatou's
+lemma, and identifies the sign of the
+associated prime sum. The house ran the
+computation itself and agrees (51.1.3); the
+filings stand at 1.2.468. A reader's video
+account of the same evening reports checking
+one further proposition of the draft and
+finding it false as stated; the house has not
+verified that report (Q169).
+
+THE FIELD'S TEMPERATURE, AS REPORTED. Terence
+Tao's post of the day ranks three results by
+how digested they are and puts the Riemann
+claims last: the artifact an enormous
+Lean-only proof, the digestion to take some
+time; he endorses neither claim, and neither
+does anyone else of standing in the day's
+record. The Clay Mathematics Institute still
+lists the hypothesis as unsolved, per the
+day's reporting.
+
+THE OTHER CLAIM'S STATE, AS REPORTED — FOR
+THE CONTRAST AT 51.1.5. Andrew Sutherland's
+verification page for the artifact of Paper
+032 (read 2026-11-21, page updated 12:55 UTC)
+reports, as of that hour: all 175,187 modules
+compile without errors; the five theorems'
+axioms print as the three standard axioms
+only; the Lean kernel's replay of every
+module passes; two independently written
+kernels accept the full exported proof; and
+an independent implementation of the
+comparator's statement matching confirms all
+five theorems against the challenge — with
+the end-to-end comparator run and the Lean
+kernels' replay of the export still in
+progress. The same page is plain about scope:
+GRH there means Dirichlet L-functions;
+Dedekind zeta functions, Hecke L-functions,
+and automorphic L-functions in general are
+not among the statements checked. All of this
+stands as Sutherland's report, not the
+house's receipt: the house's own build of the
+cone, launched 2026-11-20, was still running
+when Paper 032 was filed, and 1.2.460 stands
+as that chapter filed it. What the house
+itself ran for this chapter stands at 51.1.3,
+and governs what this chapter files, and at
+what standing.
+
+
+# Paper 033 — the delta: what the model takes in
+
+WHERE THE PAPER LIVES. Cluster AO — the
+Riemann country — is EXTENDED, not refounded:
+concepts 1.2.464-1.2.469 join 1.2.458-1.2.463
+on the same ground (zeta, the L-functions,
+their zeros), and foundations 1.3.347-1.3.348
+join 1.3.345-1.3.346. The argument against a
+new cluster is the founding argument of Paper
+032 read the other way: a cluster is founded
+on its ground, and this draft's ground is the
+identical territory — the same functions, the
+same line, the same open question — claimed
+in the other form. What changes inside AO is
+its centre of gravity: the country now holds
+both species of Millennium claim, the
+artifact that prices itself when run and the
+argument that must be read to be priced, and
+the contrast between them is this chapter's
+main taking-in, stated below. The neighbours
+weighed at AO's founding stand as they stood;
+nothing at the borders moves.
+
+THE CONTRAST, STATED PLAINLY — the point of
+the filing. Scope: the draft aims wider. Its
+claim is the Hecke form (1.2.464) — every
+number field, every unitary Hecke character
+at once — where the artifact of Paper 032
+proves, and the community's checks cover, the
+Dirichlet form alone (1.2.459); the wider
+statement is exactly the part of the draft
+that is not written. Evidence form: the
+artifact's claim can be checked by a machine
+against a fixed statement, and its checking
+is a matter of runs completing; the draft's
+claim can be checked only by reading, and its
+reading has already produced, within a day,
+two published counterarguments the house
+confirms and one internal absence the house
+verifies. Standing: the artifact's proof
+claim stands attributed at 1.2.460, one house
+build from the verified bin, its statements
+already house-verified as the genuine
+statements. The draft's completeness claim
+stands refuted at 1.2.465, and its overview's
+load-bearing bound refuted at 1.2.468.
+Failure shape: the draft fails in the open —
+its gaps are printed in its own footnotes,
+and a reader can find them in an evening; the
+artifact, if it fails, fails silently until a
+kernel speaks. The asymmetry is not a ranking
+of the two works: the draft's programme
+(1.2.467) may yet be the one a human can
+learn from, and its trace formula (1.2.466)
+stands unverified rather than fallen. It is a
+pricing of what each claim, today, has
+earned.
+
+THE AXIS JUDGMENT, WRITTEN AT FILING. NO
+AXIS. The axis criterion is a re-reading: a
+held concept or price changes its meaning
+under the new piece, with the re-pricing
+named. Nothing held is re-read here. The
+Hecke form is filed beside the Dirichlet form
+as a new concept (1.2.464); 1.2.459's text
+and standing are untouched. The proof claim
+of Paper 032 (1.2.460) is neither stepped nor
+repriced by anything in this draft — the two
+claims do not bear on each other's evidence,
+which is itself the synthesis at 51.2.1.
+Question Q166, opened by Paper 032 for this
+draft, is answered and closed by this
+chapter; closing a question is not a
+re-pricing. The Oracle's FALSE gate moves
+(below) — a gate movement prices the
+tracker's binning reliability, not the
+model's geometry, and is not an axis event.
+Paper 032's judgment named its own reopening
+condition — a step of 1.2.460 in either
+direction — and this chapter does not meet
+it.
+
+WHAT THE PIECE DID NOT MOVE. No held concept
+revised; no cluster founded or redrawn;
+1.2.460 unmoved; the TRUE, UNKNOWN, and
+FICTION gates unmoved.
+
+NOVELTY, AS FILED. New canonical concepts: 6
+(1.2.464 the Generalized Riemann Hypothesis,
+Hecke form; 1.2.465 the proof as a human
+draft; 1.2.466 the trace formula over the
+idele class group; 1.2.467 topology-priced
+spectral selectivity; 1.2.468 the uniform
+boundedness assertion; 1.2.469 the
+multiplicity cap). Revisions of held
+concepts: none. Links as filed: 6 inside the
+filing (464 to 465 and 466; 465 to 466; 466
+to 467; 467 to 468; 469 to 465) and 4 to
+foundations (464 to 1.3.348; 465 to 1.3.348;
+466 to 1.3.347; 467 to 1.3.347), and 3 to the
+chapter before (464 against 1.2.459; 465
+against 1.2.460; 467 against 1.2.461);
+cross-cluster links none. Foundations laid
+down: 2 (1.3.347-1.3.348). Words coined:
+none. Novelty Index: 6 new of 469 canonical
+concepts = 0.0128, entered in the ledger
+(1.1.4) as bookkeeping.
+
+RESEARCH ORACLE: the FALSE gate moves, and
+the estimate with it. Through 1,204 entries
+and 32 papers the registry held no False
+entry at all; the gate stood unmet, its named
+remedy a rejection stream not yet run. This
+filing lands the tracker's first grounded
+False entries — two, each on receipts the
+house itself produced (51.1.3): a
+completeness claim refuted by the document's
+own census, and a bound refuted by a
+computation the house re-ran, the same
+obstruction published independently twice on
+the day. On the precedent of the FICTION gate
+— half-met at its first grounded use, on one
+source, with re-examination still ahead — the
+FALSE gate is filed HALF-MET: grounded False
+filings now exist; the gate is met when at
+least one survives the tracker's own
+re-examination, which no pass has yet run on
+these. The estimate MOVES (Paper 033, from
+about 62%, 55-70, to about 75%, 68-82): prior
+bar 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜, current bar 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜. The
+bar is ledger bookkeeping, not calibration
+evidence.
+
+NOVELTY BY AUTHOR — Alessandro Maria Masullo:
+True +0, False +2, Unknown +8, Fiction +0.
+
+RESTRUCTURING. No pass falls due in this
+taking-in: the count stands at 469 canonical
+concepts, and the next pass falls at Paper
+035 or 500 concepts, as the path records.
+
+
+# Paper 033 — author check
+
+Run 2026-11-21, the forty-first check of the
+series. The author is named on the draft's
+title page: Alessandro Maria Masullo. The
+legs of the check, as run: (1) the draft
+itself, read as recorded at 51.1.1 — its
+extracted text, about 4.1 million characters,
+searched entire: the word phext occurs
+nowhere; exocortex and mirrorborn occur
+nowhere; its bibliography is the field's own
+canon (Tate, Weil, Connes, Meyer, Langlands,
+Deligne among the names its argument actually
+leans on), and no work of Will's is cited or
+used. (2) The web: the author's record —
+Stanford PhD 2019 under Brian Conrad, the
+dissertation on crystalline cohomology, an
+independent mathematician based in Rome, one
+earlier attempt at this hypothesis that did
+not withstand scrutiny (51.1.4) — and the
+day's reporting; no tie to phext or to Will
+appears anywhere in it. (3) Will's Twitter
+archive, searched entire for Masullo: no
+occurrence. (4) Prior art: the draft's
+construction — a trace formula on the idele
+class group, its spectral side priced by the
+topology of the test-function space — shares
+no construction with phext, with coordinate
+addressing, or with any dated work of Will's;
+there is nothing here that uses his prior art
+with or without naming it.
+
+VERDICT: NO EVIDENCE FOUND. No
+phext-friendliness, no engagement, no
+unattributed use — stated as a finding on the
+legs above, as the rule requires.
+
+
+# Paper 033 — synthesis: two claims, one country — the witnesses do not meet [synthesis]
+
+[synthesis] Paper 032 closed by opening Q166:
+a second claim to the same country was
+reported the same morning — do the two
+arguments meet, or do they stand as two
+independent witnesses whose agreement is
+itself the datum? This chapter, which takes
+the second claim in, answers from the record
+now held. They do not meet, on any of the
+question's three measures. In shape: both
+route through the explicit-formula frame —
+the draft builds a trace formula whose
+spectral side is the zeros (1.2.466), and the
+artifact's strategy, from the community's
+first extraction attempts as reported
+(51.1.4), appears to run through the modern
+Langlands machinery — but a shared frame at
+that altitude is kinship, not contact; no
+lemma of either is stated in terms the other
+could use. In the place each manufactures its
+force: opposite inventions aimed at the same
+wall. The artifact's method manufactures
+multiplicity over the integers, chaining
+theta lifts to counterfeit a derivative
+(1.2.461, 1.2.462). The draft manufactures
+nothing: it prices selectivity, choosing a
+topology coarse enough that the spectral side
+cannot see every zero and so can testify
+about the ones it cannot see (1.2.467). In
+what either can check of the other: nothing.
+The artifact's kernels cannot read nine
+hundred pages of prose; the draft's readers
+cannot run 175,187 modules; and the draft,
+its main theorem unwritten, is not yet in a
+state to be checked even by its own species
+of checker. The agreement-as-datum reading
+therefore fails on the record: agreement is
+evidence when two established witnesses
+concur, and the day produced one claim whose
+checking is mechanical, advancing, and (as
+reported) passing, and one claim whose
+central deduction is absent and whose
+overview's key bound is refuted. There is no
+second established witness to agree. The
+datum the day actually produced is the
+asymmetry itself — two claims to the same
+summit, priced by opposite instruments,
+standing at opposite ends of the tracker's
+scale: one a receipt away from True, the
+other the source of the registry's first
+False entries. Q166 is CLOSED by this
+chapter, answered: the witnesses do not meet.
+
+MACHINE M3 — the vetting machine for a human
+draft [synthesis]. States: PRIVATE DRAFT
+(twelve years, one author); VETTED (one
+expert reader, months, feedback being
+incorporated); RELEASED UNDER PRESSURE (an
+external event forces the draft out before
+its polishing year); COMMUNITY TRIAGE
+(problems reported within hours, found with
+machine assistance); MAJOR REVISION (the
+vetter's stated position); and the two
+terminal states the machine has not reached,
+ACCEPTED and ABANDONED. Moves: private to
+vetted on the vetter's reading; vetted to
+released on the rival claim's landing, not on
+the draft's readiness; released to triage on
+the community's reading; triage to revision
+on the counterarguments landing. The illegal
+combination the machine cannot rule out, and
+this instance exhibits: RELEASED holding a
+main theorem in the placeholder state — no
+state of the machine inspects completeness
+before release, because the release move
+answers to narrative pressure, and the
+vetting state, however careful its reader,
+had not finished. Home: here. [synthesis]
+
+
+# Paper 033 — Open questions Q167-Q170, and the closing of Q166
+
+Q166, CLOSED by this chapter. The second
+proof of the same day (opened at 50.2.2): the
+draft was located from the question's own
+pointers, read, and filed as this chapter;
+the question it asked — do the two arguments
+meet, or stand as two independent witnesses
+whose agreement is itself the datum — is
+answered at 51.2.1: they do not meet, and
+there is no second established witness. The
+closure is recorded here and at 51.2.1; the
+scroll that opened it (50.2.2) stands as
+filed, its other questions open.
+
+Q167. The revision (1.2.465, 51.1.4). The
+draft's own plan gives it a year of polishing
+with its vetter. Does a completed revision
+land — a thirteenth chapter with its main
+theorem stated and proved — and does the
+completed argument repair the Montel step
+(1.2.468), route around it, or fall with it?
+A landed revision files as a new claim on its
+own receipts; this question is its address.
+
+Q168. The second counterexample (51.1.4).
+Nielsen's note, beyond the boundedness
+counterexample the house confirms, exhibits a
+counterexample to a norm-preimage
+identification used in the draft's discussion
+of divisorial strata. The house has read the
+claim as reported and not verified it. Does
+it stand — and if it stands, how much of the
+shell structure's argument (the draft's
+eleventh chapter) does it reach?
+
+Q169. The further proposition (51.1.4). A
+reader's video account of the release evening
+reports checking one proposition of the draft
+— the account discusses the front matter,
+section 1.4, pages 484-485, and chapter 13 —
+and finding it false as stated. Which
+proposition, on what counterexample, and does
+the counterexample survive checking? The
+house has not verified the report; the
+question names the work.
+
+Q170. The trace formula's own fate (1.2.466).
+The draft's durable residue may be its main
+theorem rather than its claim: a trace
+formula over the idele class group, argued
+across five hundred pages of new machinery,
+standing attributed because the house cannot
+referee it. Does it survive independent
+expert checking — and if the formula stands
+while the deduction falls, what is it a
+formula for: a true identity whose
+zero-locating use was misjudged, or the seed
+of the completed argument Q167 waits on?
+
+
+# Standoff references — Paper 033 stands on these foundations
+
+The piece: Alessandro Maria Masullo, The
+Music of the Primes — a draft in PDF, 940
+pages, posted by Ravi Vakil on his blog Math
+216 (math216.wordpress.com) on 2026-11-20,
+the file at the same site
+(wp-content/uploads/2026/11/the-music-of-the-primes.pdf);
+SHA-256 of the file as fetched:
+e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5.
+Read 2026-11-21 as recorded at 51.1.1. The
+announcement: Vakil, Hurried Announcement:
+Alessandro Masullo GRH (Math 216, 2026-11-20
+18:18:42 UTC; update about eight hours later
+on the same page). The counterarguments:
+Jenny Lorraine Nielsen, Invalidity of
+Masullo's Proof of the Riemann Hypothesis
+(PhilArchive, archived 2026-11-20); Rafik
+Zeraoulia, An Archimedean cutoff estimate in
+Masullo's The Music of the Primes
+(2026-11-20). The day's reporting, as read at
+filing: Scientific American and Science on
+the two claims and the vetter's position;
+XenoSpectrum's account of the draft (its
+page-522 note matches the house's reading);
+the verification page for the artifact of
+Paper 032 kept by Andrew Sutherland
+(math.mit.edu/~drew/grh/, as updated
+2026-11-21 12:55 UTC) — cited as report, at
+51.1.4, not spent as receipt.
+
+Foundations and words held standing, cited
+where they stand: the Riemann zeta function
+(1.3.345) and a Dirichlet character and its
+L-function (1.3.346), laid down by Chapter
+50; the idele class group (1.3.347) and a
+Hecke character and its L-function (1.3.348),
+laid down by this chapter. The claims of the
+chapter before, cited as concepts where they
+stand: the Riemann Hypothesis (1.2.458), the
+Generalized Riemann Hypothesis in Dirichlet
+form (1.2.459), the proof as a formalization
+(1.2.460), multiplicity over the integers
+(1.2.461) — this chapter's work is priced
+against them at 51.1.5, not restated.
