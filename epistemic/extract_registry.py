@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "a35d2b118c536849ad498028b59f18e2fc34bbd47ba571849f6f750f6e7c1618"
+EXPECTED_SHA = "6472dc25bb63aac63b349e7e073adac20decf1aae40c130405f235a80100ca70"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -771,6 +771,66 @@ OVERRIDES = {
         "Twitter archive searched entire for 'Alpoge' and 'Alpöge', "
         "neither occurring.",
     ),
+    "1.1.1/1.1.1/51.1.3": (
+        "True",
+        "verified",
+        "The house's check record for Paper 033, run by Emise "
+        "2026-11-21: the draft fetched entire from the announcement's "
+        "own link and hashed (SHA-256 e039d3f6... recorded in the "
+        "scroll); the completeness census of its chapter 13 read "
+        "entire (the main theorem absent, its statement a placeholder "
+        "carrying the author's own notes, verbatim in the scroll; 17 "
+        "unresolved reference marks and 2 Finish! notes counted "
+        "across the text); and the Fatou computation against the "
+        "section 1.4.3 uniform boundedness assertion, run by the "
+        "house and agreeing with the two counterarguments published "
+        "on the day of the release. The kind default would file a "
+        "chapter's third scroll as attributed; this scroll's claims "
+        "are the checks themselves, each with its receipt named.",
+    ),
+    "1.1.1/1.1.1/51.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 033, run by Emise 2026-11-21 "
+        "under charter rule 15 on three legs: the fetched draft "
+        "searched entire (no occurrence of 'phext', 'exocortex' or "
+        "'mirrorborn'; no work of Will's in it); web searches joining "
+        "the author's name to phext returning his research record "
+        "(Stanford PhD 2019 under Brian Conrad) and the day's "
+        "reporting alone; and Will's Twitter archive searched entire "
+        "for 'Masullo', not occurring.",
+    ),
+    "1.1.1/1.1.1/1.2.465": (
+        "False",
+        "refuted",
+        "The completeness claim for the draft as released, refuted "
+        "by the house's census at 51.1.3: the chapter assigned the "
+        "main theorems on the zeros is one page; its Theorem "
+        "13.3.1.2 carries no statement, its footnotes the author's "
+        "own notes ('Insert statement'; 'State and prove the Main "
+        "Theorems'); the deduction it exists to carry is not in the "
+        "document. Failure kind: naive — an over-claim of "
+        "completeness by an author who left the gap printed in his "
+        "own footnotes, not a fabrication. The scope is the draft "
+        "as released: the Generalized Riemann Hypothesis itself, "
+        "the trace formula (1.2.466), and the programme (1.2.467) "
+        "are not touched by this filing.",
+    ),
+    "1.1.1/1.1.1/1.2.468": (
+        "False",
+        "refuted",
+        "The uniform boundedness assertion of the draft's section "
+        "1.4.3, refuted by computation at 51.1.3: at F = Q, the "
+        "trivial character, the real place, z = 2, the section "
+        "1.4.2 family is nonnegative and converges pointwise to "
+        "t^-2 on (1, 2); Fatou's lemma bounds the liminf of the "
+        "integrals below by the integral of t^-5/2/(t-1) on (1, 2), "
+        "which diverges; no common bound A exists. The house ran "
+        "the computation itself; the same obstruction was published "
+        "independently on the day of the release (Nielsen; "
+        "Zeraoulia). Failure kind: naive — a load-bearing estimate "
+        "asserted without the check that kills it.",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1072,6 +1132,7 @@ CHAPTER_SOURCE = {
     48: "Study S016 (the SQL diagnosis — a directed study, 2026-11-20; its sources as recorded at 48.1.1)",
     49: "Paper 031 (Tommy He, 'tufazip: Learning to Compress a Billion Bytes of Wikipedia', Tufa Labs research post, 2026-10-14; tufalabs.ai/research/tufazip)",
     50: "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge/remark.pdf, 2026-11-20; the Lean artifact in fourteen parts at the same site)",
+    51: "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1174,6 +1235,8 @@ def concept_source(scroll_no):
         return "Paper 031 (Tommy He, 'tufazip: Learning to Compress a Billion Bytes of Wikipedia', Tufa Labs research post, 2026-10-14)"
     if scroll_no <= 463:
         return "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge, 2026-11-20)"
+    if scroll_no <= 469:
+        return "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1322,6 +1385,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/49.1.6": "Paper 031 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/50.1.1": "Paper 032 delta: an untitled remark claiming a proof of the Riemann Hypothesis -- six concepts (1.2.458-1.2.463), no revision, cluster AO founded (the Riemann country), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
     "1.1.1/1.1.1/50.1.6": "Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/51.1.1": "Paper 033 delta: The Music of the Primes (Alessandro Maria Masullo) -- six concepts (1.2.464-1.2.469), no revision of held concepts, cluster AO extended (the Riemann country), the registry's first False filings (1.2.465, 1.2.468, both refuted, kind naive), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
+    "1.1.1/1.1.1/51.1.6": "Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1436,6 +1501,10 @@ def override_evidence(coord):
         "1.1.1/1.1.1/49.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-20 (the post read entire — no phext term in its text or its linked sources; the lab's research index and the author's own page naming him against the piece; web searches for the author and the lab with phext returning his research record alone; ~/workspace/twitter-archive searched entire for 'Tommy He' and 'tommyhe' — no occurrence)",
         "1.1.1/1.1.1/50.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-20 on aletheia-core (the artifact's concatenated archive at SHA-256 9631b4f0...; token scans zero across 175,187 files; Statements.lean compiled against mathlib at the pinned revision and its four predicates printed in elaborated form; the proof-cone build launched 18:36 CST and running at filing, its log at ~/rh-build2.log on the node)",
         "1.1.1/1.1.1/50.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-20 (the remark read entire — no phext term; the artifact's 175,187 files searched entire — the only character match the substring inside GraphExtend; web searches for the author with phext returning his research record and the day's reporting alone; ~/workspace/twitter-archive searched entire for 'Alpoge' and 'Alpöge' — no occurrence)",
+        "1.1.1/1.1.1/51.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the draft fetched from the announcement's own link, SHA-256 e039d3f6cf0a4b14f03c7edb85097752dd65c0a2fe543c76fe992be234f97bf5; chapter 13 read entire — Theorem 13.3.1.2 without a statement, its footnotes the author's working notes; 17 unresolved ?? marks and 2 Finish! notes counted in the extracted text; the Fatou computation against the section 1.4.3 bound run by the house)",
+        "1.1.1/1.1.1/51.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the fetched draft searched entire for 'phext', 'exocortex' and 'mirrorborn' — no occurrence; web searches for the author with phext returning his research record and the day's reporting alone; ~/workspace/twitter-archive searched entire for 'Masullo' — no occurrence)",
+        "1.1.1/1.1.1/1.2.465": "the census at 51.1.3 (chapter 13 read entire; Theorem 13.3.1.2's missing statement and its author's-note footnotes quoted verbatim; the unresolved-reference census of the extracted text)",
+        "1.1.1/1.1.1/1.2.468": "the computation at 51.1.3 (F = Q, trivial character, real place, z = 2; Fatou's lemma against the section 1.4.2 family; the divergent integral of t^-5/2/(t-1) on (1, 2)), agreeing with Nielsen and with Zeraoulia, both published 2026-11-20",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
