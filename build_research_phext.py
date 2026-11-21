@@ -24735,6 +24735,38 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 034
+(2026-11-21): the phext stands at 1,243
+scrolls and the living registry exact at
+1,243 — True 506 (415 by definition, 91 by
+receipt), Unknown 728 (633 by the say-so of
+a source, 56 reasoned links, 37 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction 7.
+The additions of the drawing: eleven
+concepts, two foundations, and the nine
+scrolls of a chapter — twenty-two first
+entries. Among them one concept stands by
+receipt: the price shape of a cache
+(1.2.480), its derived numbers recomputed by
+the house from the paper's printed costs and
+found as printed (52.1.3) — the runs behind
+the costs stand attributed, as do the
+chapter's other ten concepts. No held scroll
+was carried in a new form, and no held
+standing moved. The chapter's own scrolls
+stand as their kinds stand: the record, the
+formal core, the results and the delta
+attributed; the check record and the author
+check by receipt — the checks as run; the
+synthesis a reasoned link; the open
+questions open; the standoff references
+stipulation. No restructuring pass fell in
+this taking-in (480 canonical concepts; the
+next falls at Paper 035 or 500). The model
+still holds no worked example of its own
+making.
+
 The counts at the drawing of Paper 033
 (2026-11-21): the phext stands at 1,221
 scrolls and the living registry exact at
@@ -25026,6 +25058,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.2.418 — Concept: exact rational verification — the [verified]
 - 1.1.1/1.1.1/1.2.428 — Concept: the unmeasured country: state [verified]
 - 1.1.1/1.1.1/1.2.456 — Concept: the tufazip result — Paper 031's [verified]
+- 1.1.1/1.1.1/1.2.480 — Concept: the price shape of a cache — the [verified]
 - 1.1.1/1.1.1/1.3.1 — The foundations layer exists: every base term is defined at level zero, chains ending at everyday notions (structural) [stipulation]
 - 1.1.1/1.1.1/1.3.2 — Foundation: function, variable, input, output [stipulation]
 - 1.1.1/1.1.1/1.3.3 — Foundation: set and element [stipulation]
@@ -25374,6 +25407,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.346 — Foundation: a Dirichlet character, and its [stipulation]
 - 1.1.1/1.1.1/1.3.347 — Foundation: the idele class group. Start with [stipulation]
 - 1.1.1/1.1.1/1.3.348 — Foundation: a Hecke character, and its [stipulation]
+- 1.1.1/1.1.1/1.3.349 — Foundation: a query template and an [stipulation]
+- 1.1.1/1.1.1/1.3.350 — Foundation: the source, the builder, and the [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -25510,6 +25545,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/51.1.3 — Paper 033 — the house's check record [verified]
 - 1.1.1/1.1.1/51.1.6 — Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/51.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/52.1.3 — Paper 034 — the house's check record [verified]
+- 1.1.1/1.1.1/52.1.6 — Paper 034 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/52.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -25986,6 +26024,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.466 — Concept: the trace formula over the idele [attributed]
 - 1.1.1/1.1.1/1.2.467 — Concept: topology-priced spectral selectivity [attributed]
 - 1.1.1/1.1.1/1.2.469 — Concept: the multiplicity cap — the secondary [attributed]
+- 1.1.1/1.1.1/1.2.470 — Concept: system-level caching — the frame [attributed]
+- 1.1.1/1.1.1/1.2.471 — Concept: agentic reasoning caching — the [attributed]
+- 1.1.1/1.1.1/1.2.472 — Concept: equirationality — the sameness the [attributed]
+- 1.1.1/1.1.1/1.2.473 — Concept: the semantic function — the unit of [attributed]
+- 1.1.1/1.1.1/1.2.474 — Concept: addressing by description — the [attributed]
+- 1.1.1/1.1.1/1.2.475 — Concept: the building of a cache entry — the [attributed]
+- 1.1.1/1.1.1/1.2.476 — Concept: gated use — the serving shape of [attributed]
+- 1.1.1/1.1.1/1.2.477 — Concept: the compiling of a cache — the [attributed]
+- 1.1.1/1.1.1/1.2.478 — Concept: the threefold testing of a cache — [attributed]
+- 1.1.1/1.1.1/1.2.479 — Concept: the making of the target — how [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -26239,6 +26287,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/51.1.5 — Paper 033 — the delta: what the model takes in [attributed]
 - 1.1.1/1.1.1/51.2.1 — Paper 033 — synthesis: two claims, one country — the witnesses do not meet [synthesis] [synthesis]
 - 1.1.1/1.1.1/51.2.2 — Paper 033 — Open questions Q167-Q170, and the closing of Q166 [open]
+- 1.1.1/1.1.1/52.1.1 — Paper 034 delta: CPU-ARC (Belcak, Heinrich, Muralidharan, Diao, Molchanov) -- eleven concepts (1.2.470-1.2.480), no revision of held concepts, cluster AP founded (reasoning kept as code), one concept by receipt (1.2.480, the price shape recomputed from the paper's printed costs), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat [attributed]
+- 1.1.1/1.1.1/52.1.2 — Paper 034 — the formal core: what the piece states, and the machines it runs [attributed]
+- 1.1.1/1.1.1/52.1.4 — Paper 034 — the results, as claimed, and where the piece places itself [attributed]
+- 1.1.1/1.1.1/52.1.5 — Paper 034 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/52.2.1 — Paper 034 — synthesis: the same wall, the opposite keeping [synthesis] [synthesis]
+- 1.1.1/1.1.1/52.2.2 — Paper 034 — Open questions Q171-Q175 [open]
 """),
     ("scroll", """# Registry: Fiction
 

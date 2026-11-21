@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "d1da2c45f2b01c27e3ea031c6aaad4e62877ca3af2b050781c25607a67fbbace"
+EXPECTED_SHA = "39a705d863e756bb9381da6631ac698ad3ac9fab4e7a130477e7cbf7b5eff48a"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -831,6 +831,58 @@ OVERRIDES = {
         "Zeraoulia). Failure kind: naive — a load-bearing estimate "
         "asserted without the check that kills it.",
     ),
+    "1.1.1/1.1.1/52.1.3": (
+        "True",
+        "verified",
+        "The house's check record for Paper 034, run by Emise "
+        "2026-11-21: the piece read entire in HTML form at its arXiv "
+        "address; the worked examples recomputed (the divisor counts "
+        "of 196 and 144 counted directly — 9 and 15, as printed; the "
+        "ideal-gas pressure 5132.10 and its three conversions); every "
+        "derived number of the results table recomputed from the "
+        "printed per-role costs (the building multipliers of all "
+        "eight sets as printed; the savings multipliers' implied "
+        "cache costs rounding to the printed cache costs on all "
+        "eight; the appendix role tables summing to their printed "
+        "totals within rounding); the abstract's ranges and the "
+        "discussion's five summary counts recounted against the "
+        "table; and the two break-even counts (about 13, about 90) "
+        "recomputed from the printed costs. The kind default would "
+        "file a chapter's third scroll as attributed; this scroll's "
+        "claims are the checks themselves, each with its receipt "
+        "named.",
+    ),
+    "1.1.1/1.1.1/52.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 034, run by Emise 2026-11-21 "
+        "under charter rule 15 on four legs: the piece read entire "
+        "and searched (no occurrence of 'phext', 'exocortex', "
+        "'mirrorborn', 'Bickford', 'coordinate' or 'scroll'; its "
+        "eighteen references read entire, no work of Will's cited "
+        "or used); web searches joining the authors to phext "
+        "returning the piece's own records and the days' commentary "
+        "alone; Will's Twitter archive searched entire for the five "
+        "surnames at the level of the text and again at the level "
+        "of the bytes, no occurrence of any; and the construction "
+        "compared against the dated record of Will's work "
+        "(addressing by likeness over descriptions, the opposite "
+        "pole from phext's fixed coordinates; no term, frame, or "
+        "construction of Will's used, with or without naming).",
+    ),
+    "1.1.1/1.1.1/1.2.480": (
+        "True",
+        "verified",
+        "The price shape of a cache: the paper's derived numbers "
+        "recomputed by the house at 52.1.3 from its printed "
+        "per-role costs and found as printed — the building and "
+        "savings multipliers of all eight benchmark sets, the "
+        "ranges the abstract states, and the break-even counts of "
+        "about 13 and about 90. The scope of the filing is the "
+        "arithmetic on the paper's printed figures; the figures "
+        "themselves — the runs behind them and the prices charged — "
+        "stand attributed at the chapter's other concepts.",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1133,6 +1185,7 @@ CHAPTER_SOURCE = {
     49: "Paper 031 (Tommy He, 'tufazip: Learning to Compress a Billion Bytes of Wikipedia', Tufa Labs research post, 2026-10-14; tufalabs.ai/research/tufazip)",
     50: "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge/remark.pdf, 2026-11-20; the Lean artifact in fourteen parts at the same site)",
     51: "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)",
+    52: "arXiv:2611.09891",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1237,6 +1290,8 @@ def concept_source(scroll_no):
         return "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge, 2026-11-20)"
     if scroll_no <= 469:
         return "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)"
+    if scroll_no <= 480:
+        return "arXiv:2611.09891"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1387,6 +1442,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/50.1.6": "Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/51.1.1": "Paper 033 delta: The Music of the Primes (Alessandro Maria Masullo) -- six concepts (1.2.464-1.2.469), no revision of held concepts, cluster AO extended (the Riemann country), the registry's first False filings (1.2.465, 1.2.468, both refuted, kind naive), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
     "1.1.1/1.1.1/51.1.6": "Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/52.1.1": "Paper 034 delta: CPU-ARC (Belcak, Heinrich, Muralidharan, Diao, Molchanov) -- eleven concepts (1.2.470-1.2.480), no revision of held concepts, cluster AP founded (reasoning kept as code), one concept by receipt (1.2.480, the price shape recomputed from the paper's printed costs), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
+    "1.1.1/1.1.1/52.1.6": "Paper 034 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1505,6 +1562,9 @@ def override_evidence(coord):
         "1.1.1/1.1.1/51.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the fetched draft searched entire for 'phext', 'exocortex' and 'mirrorborn' — no occurrence; web searches for the author with phext returning his research record and the day's reporting alone; ~/workspace/twitter-archive searched entire for 'Masullo' — no occurrence)",
         "1.1.1/1.1.1/1.2.465": "the census at 51.1.3 (chapter 13 read entire; Theorem 13.3.1.2's missing statement and its author's-note footnotes quoted verbatim; the unresolved-reference census of the extracted text)",
         "1.1.1/1.1.1/1.2.468": "the computation at 51.1.3 (F = Q, trivial character, real place, z = 2; Fatou's lemma against the section 1.4.2 family; the divergent integral of t^-5/2/(t-1) on (1, 2)), agreeing with Nielsen and with Zeraoulia, both published 2026-11-20",
+        "1.1.1/1.1.1/52.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the piece read entire in HTML form at arXiv:2611.09891v1; the divisors of 196 and 144 counted directly; the ideal-gas computation and its conversions recomputed; the results table's multipliers recomputed from the printed costs on all eight sets; the appendix role tables summed against their printed totals; the discussion's five summary counts recounted; the break-even counts recomputed)",
+        "1.1.1/1.1.1/52.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the fetched text searched for 'phext', 'exocortex', 'mirrorborn', 'Bickford', 'coordinate', 'scroll' — no occurrence; the eighteen references read entire; web searches joining the authors to phext returning the piece's own records and the days' commentary alone; ~/workspace/twitter-archive searched entire for the five surnames, at the level of the text and at the level of the bytes — no occurrence)",
+        "1.1.1/1.1.1/1.2.480": "the recomputation at 52.1.3 (the building multipliers recomputed from the printed builder and source costs on all eight sets; the savings multipliers' implied cache costs rounding to the printed cache costs; the appendix role tables' totals; the break-even rule recomputed to 13 on the competition sets and 90 on the school set)",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
