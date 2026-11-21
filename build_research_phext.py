@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v45 (after Paper 031, 2026-11-20)
+    ("scroll", """# World-model narrative — v46 (after Paper 032, 2026-11-20)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1626,6 +1626,33 @@ not provenance. Cluster AN is founded on
 this ground; its kinships to AK, B, J, and U
 are analogies of shape, and the axis
 judgment, written at filing, is no axis.
+
+Paper 032: an untitled remark, four pages,
+claiming a proof of the Riemann Hypothesis
+and its generalization — the book's first
+Millennium claim, and the first claim it has
+taken in whose evidence is an artifact rather
+than an argument. The remark contains no
+proof: one mathematical sentence carries the
+whole idea (multiplicity manufactured over
+the integers by a chain of theta lifts,
+1.2.462), and the proof is a pointer to a
+175,187-file Lean project on the author's
+site. The house fetched the artifact entire,
+read its statements entire — mathlib's own
+predicates, nowhere redefined — searched the
+tree and found no sorry, no admit, no axiom
+of its own, compiled the statement file
+against the pinned mathlib and printed the
+statements in elaborated form, exactly as
+read; the build of the full proof cone —
+175,136 modules — was launched at the pinned
+toolchain on aletheia-core and runs on past
+the filing, the claim standing attributed
+until its receipt lands (50.1.3). Filed as
+Chapter 50, founding cluster AO, the Riemann
+country; the comparator question stands open
+as Q163. Author check: no evidence.
 """),
     ("scroll", """# Source index
 
@@ -2502,6 +2529,12 @@ revised, 0 stated again. No restructuring
 pass fell in this taking-in (the count at
 457). Chapter: 1.1.1/1.1.1/49.1.x
 (synthesis at 49.2.x)
+
+Paper 032: Levent Alpöge, an untitled remark
+in PDF (alpo.ge, 2026-11-20; the Lean
+artifact in fourteen parts at the same site).
+Chapter: 1.1.1/1.1.1/50.1.x (synthesis at
+50.2.x)
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -3576,11 +3609,27 @@ holds. Bar (before, after Paper 030, ~62%,
 Paper 031, ~62%, 55-70):
 🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger
 bookkeeping, not calibration evidence.
+
+Paper 032 is a Will-posted piece taken in
+outside the sample — the Will-posted stratum
+closed at Paper 029 — so no seal and no
+score; its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 6 new
+canonical concepts of 463 (no revisions),
+6/463 = 0.0130. The paper founded cluster AO,
+the Riemann country, and carries the house's
+first verification build on a formal claim of
+this size (the record at 50.1.3). The
+estimate HOLDS (Paper 032, ~62%, 55-70):
+🟩🟩🟩🟩🟩🟩🟨⬜⬜⬜. The bar is ledger bookkeeping,
+not calibration evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
+
+- Pass #22 (2026-11-20; Paper 032 filing): the count crossed the trigger set at Pass #21 — 463 canonical concepts — so the pass ran inside this taking-in. Candidates weighed: 1.2.460 (the proof as a formalization) into 1.2.207 (the specification as the trusted artifact) — HELD APART: 207 prices a specification trusted so that code need not be; 460 prices a proof artifact checked so that a claim need not be trusted — the trust runs in opposite directions, and the comparator question (Q163) lives exactly in the gap between them. 1.2.463 (announcement before mastery) into 1.2.211 (the gatekeeper) — HELD APART: the gatekeeper sequences a field's adoption behind a human chokepoint; 463 records a field routing around every chokepoint at once, kernel first and mastery last — the inversion, not an instance. 1.2.461 (multiplicity over the integers) into 1.2.462 (chained theta lifts) — HELD APART: obstacle and device; the device is meaningless without the obstacle it manufactures against, and merging them would file away the piece's one load-bearing distinction. Splits: NONE. Retired: NONE. Area claims checked on this pass's own counts: the standoff companions at 1.5.4 stand at 49; the machines tally at 1.5.3 stands at 168 held (141 stated, 27 inferred). Registry re-proved in Lean at this taking-in (registry accurate; total, unique and receipt-backed; every registry-to-structure condition proved). Action taken: cluster AO founded (addendum below); the pass is logged here. Next pass due at Paper 035 or 500 canonical concepts, or on overlap revealed by a delta.
 
 - Pass #21 (2026-11-20; Study S016; count
 trigger — the count at 446 after this
@@ -3629,7 +3678,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (457 canonical concepts after Paper 031)
+CLUSTERS (463 canonical concepts after Paper 032)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -5765,6 +5814,50 @@ learning-without-transfer its limiting case).
 Standoff map for cluster AN
 (1.2.447-1.2.457): foundations
 1.3.341-1.3.343; defined word 1.3.344.
+
+AO. THE RIEMANN COUNTRY — ZETA, ITS ZEROS,
+AND THE PROOF THAT ARRIVED AS AN ARTIFACT
+(Paper 032) — 1.2.458-1.2.463: the Riemann
+Hypothesis; the Generalized Riemann
+Hypothesis, Dirichlet form; the proof as a
+formalization; multiplicity over the
+integers; chained theta lifts; announcement
+before mastery. Founded on a claim that
+arrived as a pointer: the book's first
+Millennium ground, and its first cluster
+whose centre is not an argument but an
+artifact that prices itself when run (50.1.2,
+50.1.3). Held apart from AI (the Chabauty–Kim
+country — Diophantine ground, and the book's
+other place where deep conjectures are the
+working material: the kinship is real and
+recorded; AI's conjectures are instruments
+for counting points, where AO's are the
+territory itself, and no scroll of either
+prices the other); from AL (the spectral
+theory of random operators — the
+Hilbert–Pólya rhyme says the zeros behave
+like a spectrum, a shape-analogy about the
+zeros, not ground shared with a proof about
+them; the rhyme is recorded in AO's founding
+text and the countries stand apart); from the
+proving continent F, G, H, W (they own the
+claim's form — kernel, trusted base,
+specification — and AO cites them where they
+stand at 50.3.1; a cluster is founded on its
+ground, not its form, and the ground here is
+zeta and its zeros); from AD (the
+labelled-claims commons — the book's first
+Riemann-shaped object lived there, a
+reformulation that stated its own limit; a
+proved claim is a different species from a
+priced one, and the contrast is drawn at
+50.2.1); from AN (the compression country —
+both filings price an artifact, AN in bytes
+and AO by kernel verdict; the instruments
+differ, and so do the countries). Standoff
+map for cluster AO (1.2.458-1.2.463):
+foundations 1.3.345-1.3.346.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -18629,6 +18722,157 @@ by a designer's hand, or found by a search
 loop. The measure is concrete; what it
 measures is not exhausted by the number.
 Source: Paper 031. NEW in Paper 031."""),
+ ("scroll", """
+
+Concept: the Riemann Hypothesis — the
+statement at the centre of Paper 032, posed
+by Riemann in 1859. The zeta function
+(1.3.345) has zeros, and the primes'
+irregularity is written in where they lie:
+the trivial zeros at the negative even whole
+numbers, and the rest inside the strip where
+the real part lies between 0 and 1. The
+hypothesis says every zero of the second kind
+has real part exactly one half — all of them
+on one line. The piece that brings it here
+opens by saying what rides on it: optimal
+control on the count of prime numbers of a
+given size. The artifact of Paper 032 states
+the claim in its own predicate and proves
+mathlib's RiemannHypothesis beside it
+(50.1.2); the standing of the proof is filed
+at 1.2.460, and the identification of the
+formal statement with the community's
+hypothesis is Q163. Source: Paper 032. NEW in
+Paper 032."""),
+ ("scroll", """
+
+Concept: the Generalized Riemann Hypothesis,
+in the Dirichlet form Paper 032 files. For
+every Dirichlet character (1.3.346), its
+L-function twists the zeta function's sum by
+a periodic pattern; the generalized
+hypothesis says every zero of every such
+L-function inside the critical strip lies on
+the same line, real part one half. The
+artifact proves it in two strengths — for
+primitive characters, and for all characters
+— and carries the nonvanishing to the right
+of the line as a separate theorem: no
+Dirichlet L-function vanishes where the real
+part exceeds one half, the pole of the
+principal character at s = 1 excepted by the
+statement's own guard (50.1.2). The author
+expects the method to reach the Extended
+Riemann Hypothesis in time; that expectation
+stands as his, at Q165. Source: Paper 032.
+NEW in Paper 032."""),
+ ("scroll", """
+
+Concept: the Riemann Hypothesis, proved in
+Lean — the claim of Paper 032, filed at the
+standing its receipts have earned. The claim:
+the artifact at 50.1.2 — a Lean project of
+175,187 source files, published entire by its
+author — contains complete proofs of
+mathlib's own RiemannHypothesis and of the
+four Dirichlet-form predicates the project
+states beside it (1.2.458, 1.2.459). The
+house checked everything about the claim that
+can be checked short of the proof cone itself
+(the record at 50.1.3): the artifact fetched
+entire and hashed; its root files read
+entire; the whole tree searched — no sorry,
+no admit, no axiom of its own, no
+native_decide, and no local definition of the
+hypothesis it proves; and the statement file
+compiled against the pinned mathlib, its four
+predicates printing in elaborated form as
+exactly the genuine statements. The remaining
+leg is the build of the proof cone — measured
+at 175,136 of the artifact's 175,187 modules
+— which the house launched at the pinned
+toolchain on aletheia-core and which was
+still running when this filing was made;
+independent compilation by others is reported
+the same day (50.1.4). Until the house's own
+build receipt lands, the claim stands
+attributed — to the piece, to the artifact,
+and to the reporters — with the instrument
+that would verify it named and running: on
+the build's clean completion, with the five
+theorems' axioms printing as the three
+standard axioms, this concept steps up to
+verified along the registry's legal edge; on
+a comparator failure (Q163) it steps down.
+Source: Paper 032. NEW in Paper 032."""),
+ ("scroll", """
+
+Concept: multiplicity over the integers — the
+obstacle at the centre of Paper 032, in the
+piece's own framing. Over function fields,
+Stepanov's argument for the Riemann
+Hypothesis builds a divisor involving
+multiplicity: an auxiliary object vanishing
+to high order, the order counted by
+differentiation. Over the integers there is
+no differentiating whole numbers, so the
+multiplicity the argument wants has no native
+source — in the piece's words, multiplicity
+is hard to find over the integers,
+corresponding to something like
+differentiating whole numbers. The whole
+method the piece reports is a manufacture of
+this missing multiplicity by other means
+(1.2.462). Source: Paper 032. NEW in Paper
+032."""),
+ ("scroll", """
+
+Concept: chained theta lifts — the device of
+Paper 032, as the piece reports it. A theta
+lift carries automorphic forms from one group
+to another; chained, each lift mimics the
+multiplicity a derivative would have given
+(1.2.461), and the chain's length sets how
+much multiplicity is won. The piece gives one
+line as its crux: for the von Mangoldt sum of
+length X, the suggested length of the chain
+of theta lifts was the square root of X — and
+yet, the author asks, what else could it be?
+The timeline prices the device without
+romance: the cost of each lift is computed
+precisely, the naive count stops at
+two-thirds of what is needed, and the rest is
+fought for with divisibility of the iterated
+lift and an extra averaging across Hecke
+characters (50.1.4). The mechanism stands as
+the author reports it — the narrative is his,
+the mathematics is in the artifact, and the
+book files the device as claimed, not as
+checked. Source: Paper 032. NEW in Paper 032."""),
+ ("scroll", """
+
+Concept: announcement before mastery — the
+ordering Paper 032 confesses in its own
+words. Its author presents the world, he
+writes, with a complete argument before
+having mastered a massive neighbourhood
+around its mathematics; he declines to
+publish the generated write-up — some massive
+unreadable travesty of slop, in his phrase —
+and presents the Lean formalization alone,
+meaning to understand the argument, simplify
+it, and write it properly afterwards. The
+customary order of a proof's life — master
+the ground, write the argument, announce, be
+checked — is reversed at both ends: the
+checking is handed to a kernel and a
+community first, and the author's own mastery
+is scheduled last. The piece is plain that
+the ordering was forced by feeling rather
+than chosen as strategy: he could not live if
+he waited even longer, and says so. Source:
+Paper 032. NEW in Paper 032."""),
  ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -18750,6 +18994,10 @@ Added with Paper 031 (2026-11-20): foundations
 1.3.341-1.3.343 — lossless compression;
 arithmetic coding; cross-entropy — and the
 defined word 1.3.344: payload.
+Added with Paper 032 (2026-11-20):
+foundations 1.3.345-1.3.346 — the Riemann
+zeta function; a Dirichlet character and its
+L-function.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -22956,6 +23204,48 @@ of the book: the word is the piece's, the
 register entry is the tracker's, fixing
 which of the two sizes the results of
 1.2.450-1.2.456 report. Source: Paper 031."""),
+ ("scroll", """
+
+Foundation: the Riemann zeta function. For a
+complex number s whose real part exceeds 1,
+the zeta function is the sum of 1/n^s over
+all counting numbers n — one term per whole
+number, so the primes are inside it from the
+start: the sum factors, once and only once,
+as a product over the primes, and the count
+of primes of a given size is written in the
+function's behaviour. The function is
+continued past that first region to the whole
+plane but one point — s = 1, where it blows
+up — and the continued function has zeros: at
+every negative even whole number, the trivial
+zeros, and inside the strip where the real
+part lies between 0 and 1, the zeros the
+Riemann Hypothesis (1.2.458) is about. Builds
+on: the counting numbers, the primes among
+them, and the everyday notions of sum,
+product, and continuation. Source: Paper 032."""),
+ ("scroll", """
+
+Foundation: a Dirichlet character, and its
+L-function. Fix a counting number N, the
+modulus. A Dirichlet character of modulus N
+is a rule giving each whole number a value:
+the rule repeats with period N; it gives zero
+exactly on the numbers sharing a factor with
+N; it multiplies — the value on a product is
+the product of the values; and its nonzero
+values are roots of unity, points on the unit
+circle. Its L-function twists the zeta
+function's sum by the rule: the sum of the
+character's value at n, divided by n^s,
+factoring over the primes as the zeta
+function does, each prime's factor carrying
+the twist. A character is primitive when it
+is not merely a smaller modulus's rule lifted
+to N. Builds on: the zeta function (1.3.345),
+periodicity, and multiplicativity. Source:
+Paper 032."""),
  ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -27800,7 +28090,66 @@ not provenance — knowledge enters at the size
 of its code or its weights, and the machine
 cannot rule out an artifact whose small sum
 hides knowledge smuggled in as engineering.
-Home: 49.2.1; concept 1.2.448. [synthesis]"""),
+Home: 49.2.1; concept 1.2.448. [synthesis]
+
+CHAPTER 50 (Paper 032 — the Riemann remark)
+
+M1 — the chain of theta lifts. States: the
+lift levels between totally definite unitary
+groups, the representation at each level
+carrying a summand with the character power
+µ_j[t]; the multiplicity won, m. Moves: each
+lift is one application of the seesaw — the
+period of the iterated lift a Bessel period
+independent of the Hecke characters — and the
+chain's length is set by the sum it must
+master, the square root of X for a von
+Mangoldt sum of length X. The gap named for
+the machine, stated by the piece: the cost
+computation stops the chain at two-thirds a
+priori; the missing third is supplied outside
+the chain (divisibility of the m-fold lift; a
+gcd glued across Hecke characters), so the
+chain alone does not close. Home: 50.1.2;
+concept 1.2.462. [stated]
+
+M2 — the Stepanov bootstrap. States: a
+positivity W(1_S) at least 0, won by a
+determinant, read as Stepanov with
+multiplicity one; then the same positivity
+re-won at higher multiplicity by feeding the
+machine its own output through M1's lifts.
+Moves: determinant to positivity; positivity,
+interpreted, to the next round's
+multiplicity. The gap named for the machine:
+the interpretation step itself — that a
+determinant's sign is Stepanov's multiplicity
+in disguise is over function fields a
+theorem's shape, and over the integers the
+bet the whole argument rides on. Home:
+50.1.2; concept 1.2.461. [stated]
+
+M3 — the claim-checking machine. States:
+ANNOUNCED (a claim and a pointer); ARTIFACT
+(the checkable object published entire);
+KERNEL CHECK (the object compiled by parties
+other than its author, its axioms printed);
+COMPARATOR (the statement audited symbol by
+symbol, the code compiled under independent
+kernels); EXPOSITION (a human text that
+masters the argument). Moves, as the piece
+ran them: ANNOUNCED and ARTIFACT together;
+KERNEL CHECK within the day by strangers, the
+house's own run of the full cone still
+building at filing; COMPARATOR named and
+awaited; EXPOSITION deferred by the author's
+own plan. The illegal combinations it cannot
+rule out: KERNEL CHECK green while COMPARATOR
+fails — a proved statement that is not the
+intended one, with every earlier state
+reporting success; and EXPOSITION never
+firing at all. Home: 50.2.1; concepts
+1.2.460, 1.2.463. [synthesis]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -28220,14 +28569,14 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 031: 165 state machines are held
-(139 stated, 26 inferred). The filing adds
-three: the shared predict-code-learn loop
-(49.1.2, stated in the piece), the expansion
-of a shared prior (49.1.2, stated in the
-piece), and the two-bin accounting (49.2.1,
-inferred — Emise's drawing, marked [synthesis]
-at its home).
+After Paper 032: 168 state machines are held
+(141 stated, 27 inferred). The filing adds
+three: the chain of theta lifts (50.1.2,
+stated in the piece), the Stepanov bootstrap
+(50.1.2, stated in the piece), and the
+claim-checking machine (50.2.1, inferred —
+Emise's drawing, marked [synthesis] at its
+home).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -28469,6 +28818,11 @@ and weights that travel with it. Its
 foundations are three: lossless compression
 (1.3.341), arithmetic coding (1.3.342), and
 cross-entropy (1.3.343).
+
+Paper 032 coined none. Its foundations are
+two: the Riemann zeta function (1.3.345), and
+a Dirichlet character and its L-function
+(1.3.346).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -28489,7 +28843,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 49.3.1 — 48 of them). The raw
+3.3.1, and so on to 50.3.1 — 49 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -29321,10 +29675,35 @@ stands at 0.0241 and the Oracle held, about
 62% to about 62%, entered in the ledger only,
 on the grounds at 1.1.4. Its author check
 stands at 49.1.6. No restructuring pass fell
-in this taking-in. NEXT: the next
-restructuring pass falls due at Paper 035 or
-460 canonical concepts; questions stand open
-at Q162.
+in this taking-in. 
+
+PAPER 032 (2026-11-20) — an untitled remark
+claiming a proof of the Riemann Hypothesis
+(Alpöge, with Claude), Chapter 50. Cluster AO
+founded — the Riemann country: zeta, its
+zeros, and the proof that arrived as an
+artifact: the Riemann Hypothesis; the
+Generalized Riemann Hypothesis, Dirichlet
+form; the proof as a formalization;
+multiplicity over the integers; chained theta
+lifts; announcement before mastery. Two
+foundations laid down: the Riemann zeta
+function (1.3.345), and a Dirichlet character
+and its L-function (1.3.346). No word coined.
+No revision. Questions Q163-Q166 opened. A
+piece posted by Will in the MOAT chat,
+outside the test of the skim fixed in advance
+(the Will-posted stratum closed at Paper
+029): no seal stands for it and no score is
+computed; the Novelty Index stands at 0.0130
+and the Oracle held, about 62% to about 62%,
+entered in the ledger only, on the grounds at
+1.1.4. Its author check stands at 50.1.6.
+Restructuring Pass #22 ran in this taking-in
+(the count crossed 460 canonical concepts).
+NEXT: the next restructuring pass falls due
+at Paper 035 or 500 canonical concepts;
+questions stand open at Q166.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -30315,8 +30694,22 @@ filing standing attributed (1.2.447-1.2.455,
 1.2.457) and the four questions the filing
 opens (Q159, Q160, Q161, Q162). (Paper 031.)
 
-THE COUNT: 151 named researchers and three companies — 112
-across the 31 papers and Fringe F001; 38 named for the studies
+Levent Alpöge (Anthropic; Harvard Society of
+Fellows) — the Riemann remark and its Lean
+artifact: the claim of a proof of the Riemann
+Hypothesis and its generalization, made with
+Claude and published as a formalization
+rather than a text (Chapter 50). The novelty
+of this filing is his: True +0; Unknown +10 —
+the six new concepts standing attributed
+(1.2.458-1.2.463) and the four questions the
+filing opens (Q163, Q164, Q165, Q166); the
+proof claim among them (1.2.460) stands one
+running build — the artifact's own, at the
+house — from the verified bin. (Paper 032.)
+
+THE COUNT: 152 named researchers and three companies — 113
+across the 32 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -30333,9 +30726,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 39 checks stand run
+S002 and the long tail of Study S005. 40 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
-017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030 and 031, Studies S004, S005, S006, S007, S008,
+017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
+030, 031 and 032, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -50713,6 +51107,722 @@ the same word, two senses, each fixed at its
 own coordinate. The Transformer machinery is
 cluster J's, used as found; the piece's own
 description of its model stands at 49.1.1."""),
+ ("chapter", """
+
+# Paper 032 — a remark on a proof of the Riemann Hypothesis (Alpöge)
+
+Source: a four-page remark in PDF, posted on
+the author's own site (alpo.ge/remark.pdf;
+the PDF's creation stamp reads 2026-11-20
+12:52:48 UTC, pdfTeX), read in full by Emise
+2026-11-20. The author is Levent Alpöge — of
+Anthropic, and a junior fellow of the Harvard
+Society of Fellows, by his site's own heading
+— a number theorist whose earlier work is in
+arithmetic statistics. The remark carries no
+title of its own and no byline inside the
+document; the site it hangs on is his. Taken
+in as Paper 032, posted by Will in the MOAT
+chat 2026-11-20 — outside the test of the
+skim fixed in advance: the Will-posted
+stratum of that sample closed at Paper 029,
+so no seal stands for this paper and no score
+is computed. The filing is made in the
+ordinary way; its axis judgment stands
+written at filing in the chapter (50.1.5),
+and its Novelty Index is computed from the
+filed delta and entered in the ledger, as
+every paper's is.
+
+THE PIECE. It is not a paper. It states no
+theorem, gives no definitions, and contains
+no proof. In three movements it does
+something else. First, the claim: the author
+believes he has, working with Claude,
+discovered a proof of the Riemann Hypothesis
+(1.2.458); the method easily extends much
+further, resolving the Generalized Riemann
+Hypothesis (1.2.459); with more time he
+expects the Extended Riemann Hypothesis too.
+The arguments, he writes, are formalized in
+Lean without assumptions, and a footnote
+gives the only evidence address: the
+formalization itself, in fourteen archive
+parts on the same site. Second, a remark on
+the remark: the timing is confessed horrible
+and cynical readings of it answered in
+advance; the author consulted his leadership
+and a few trusted mathematicians, and decided
+to present only Lean rather than post the
+generated write-up. Third, a timeline of the
+discovery, twenty dated steps from 2026-10-06
+to 2026-11-16, provided — the piece says — by
+Claude after a thorough search, with the
+author's own caveat that the parts where
+Claude is the expert are paraphrase and may
+make zero sense, the Lean being offered as
+the clarification of everything.
+
+THE ONE LINE. The piece gives exactly one
+mathematical sentence the weight of the whole
+claim, and it is filed as a concept
+(1.2.462): in Stepanov's argument over
+function fields one uses a divisor involving
+multiplicity, and multiplicity is what the
+integers refuse to supply (1.2.461); the toy
+setting's Fourier-analytic ideas led to
+chaining theta lifts so the trick would recur
+in a natively automorphic manner; and for the
+von Mangoldt sum of length X, the suggested
+length of the chain was the square root of X.
+The rest of the mathematics lives where the
+piece says it lives — in the artifact
+(50.1.2), not in the remark."""),
+ ("scroll", """
+
+# Paper 032 — the formal core: the artifact's statements, and the machines the piece names
+
+THE ARTIFACT. lean.tar.gz in fourteen parts
+at the author's site: thirteen parts of
+18,000,000 bytes and a last of 5,275,554 —
+239,275,554 bytes in all; the house fetched
+them to aletheia-core on 2026-11-20 and holds
+the concatenated archive at SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc.
+Inside: one Lean project (its lakefile names
+it 'tree'), 175,187 source files, about 1.03
+gigabytes uncompressed, no compiled objects —
+a source artifact, to be built by whoever
+would check it. The toolchain is pinned in
+the project: Lean v4.33.1, and mathlib at
+revision
+0df444a360eaa60ab8c11dca51a86af692955474. The
+house's full check of the artifact stands at
+50.1.3.
+
+THE STATEMENTS. The project's root,
+src/Main.lean, is twelve lines and proves
+five theorems. The first is riemannHypothesis
+: RiemannHypothesis — mathlib's own
+predicate, which the project nowhere
+redefines: a search of the whole tree finds
+no local definition of that name, and its
+companion file src/Statements.lean imports
+Mathlib entire and defines the other four
+predicates over mathlib's own objects. They
+are, in plain words: RiemannZetaZerosOnLine —
+every zero of the zeta function that is not a
+trivial zero and is not the point 1 has real
+part one half;
+DirichletLNonvanishingRightOfHalf — no
+Dirichlet L-function vanishes where the real
+part exceeds one half, the principal
+character's pole at 1 guarded by the
+statement itself; DirichletLZerosOnLine —
+every zero of every Dirichlet L-function
+inside the critical strip has real part one
+half; PrimitiveDirichletLZerosOnLine — the
+same for primitive characters. These are the
+genuine statements, over the genuine
+functions; what their proofs rest on is
+50.1.3's business, and the comparator
+question they leave open is Q163.
+
+MACHINE M1 — the chain of theta lifts [stated
+in the piece]. States: the lift levels,
+U(X_0), U(X_1), on to U(X_m), between totally
+definite unitary groups; at each level the
+representation gains a summand carrying the
+character power µ_j[t], and the multiplicity
+won is m. Moves: each lift is one application
+of the seesaw — the period of the iterated
+lift is a Bessel period independent of the
+Hecke characters — and the chain's length is
+set by the sum it must master: the square
+root of X for a von Mangoldt sum of length X.
+The gap named for the machine is its cost
+state: the precise computation of what each
+lift costs shows one would stop at two-thirds
+a priori, and the machine as narrated has no
+move past two-thirds — the missing third is
+supplied by other parts of the argument
+(divisibility of the m-fold lift; a gcd glued
+across Hecke characters), which is to say the
+chain alone does not close, and the piece
+does not pretend it does. Home: here; concept
+1.2.462.
+
+MACHINE M2 — the Stepanov bootstrap [stated
+in the piece]. States: a positivity W(1_S) at
+least 0, won by a determinant, read as
+Stepanov with multiplicity one; then
+BOOTSTRAP — the same positivity re-won at
+higher multiplicity by feeding the machine
+its own output through the lifts of M1.
+Moves: determinant to positivity; positivity,
+interpreted, to the next round's
+multiplicity. The gap named for the machine
+is the interpretation step itself: that a
+determinant's sign is Stepanov's multiplicity
+in disguise is the piece's founding analogy —
+over function fields it is a theorem's shape,
+over the integers it is the bet the whole
+argument rides on (1.2.461). Home: here."""),
+ ("scroll", """
+
+# Paper 032 — the house's verification record
+
+THE FETCH. The remark was read in full (its
+identity and hash stand at 50.3.1). The
+artifact its footnote points to: fourteen
+parts, fetched once each to aletheia-core on
+2026-11-20 at human pace — thirteen parts of
+18,000,000 bytes and a last of 5,275,554,
+239,275,554 bytes in all; the concatenated
+archive stands at SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc,
+with the per-part hashes held beside it on
+the node (~/rh-artifact/parts.sha256).
+
+THE CENSUS. 175,187 Lean source files,
+1,030,536,719 bytes uncompressed, and no
+compiled objects shipped — a source artifact,
+to be built by whoever would check it. Its
+pins: Lean v4.33.1 (lean-toolchain), mathlib
+at revision
+0df444a360eaa60ab8c11dca51a86af692955474
+(lakefile.toml). The tree's shape stands at
+50.1.2.
+
+THE TOKEN SCANS. Run by the house over all
+175,187 files: the token sorry occurs in no
+file; admit in none; no file declares an
+axiom of its own; native_decide occurs in
+none. What these price: at the text level the
+artifact admits no gaps and smuggles no
+assumptions — nothing in it is an admitted
+hole or a planted axiom. What they do not
+price: whether the proofs compile, and
+whether what they prove is the root
+statements. Those are the next two legs.
+
+THE STATEMENTS. Main.lean and Statements.lean
+read entire — twelve and sixteen lines. The
+name RiemannHypothesis is defined nowhere in
+the tree (searched entire); Main's first
+theorem proves mathlib's predicate under that
+name. The one definitional bridge the search
+found — a local Zeta in the development tree
+standing Iff.rfl to RiemannHypothesis — is an
+equality proved to the same predicate, not a
+redefinition of the target. The house then
+compiled Statements.lean against the pinned
+mathlib, its compiled form taken from the
+project's own cache, and printed the four
+predicates in elaborated form: they are,
+symbol for symbol, the statements written at
+50.1.2, over mathlib's riemannZeta and
+DirichletCharacter.LFunction. The
+statement-fidelity leg that a comparator run
+exists to price (Q163) is therefore priced by
+the house as far as the statements themselves
+go; what remains of Q163 is the
+independent-kernel leg, and the proof leg
+below.
+
+THE BUILD. The dependency cone of Main was
+measured before the run: 175,136 of the
+artifact's 175,187 modules — the root
+theorems rest, transitively, on effectively
+the whole tree, and no smaller target carries
+them (their provider module's cone measures
+the same). The house installed the pinned
+toolchain on aletheia-core — elan's own
+download stalled on the node, and the release
+archive was fetched directly and laid down by
+hand; the detour is recorded here because the
+record is the process — and launched lake
+build Main at 18:36 CST on 2026-11-20,
+mathlib's compiled form from the project's
+cache at the pinned revision. At the making
+of this filing the build stands at 490
+compiled modules of 175,136, its compiler
+processes running clean; at the observed rate
+the run measures in days. The filing is
+therefore made with the build as a named,
+running instrument: on its clean completion
+the house will print the five theorems'
+axioms from Main's compiled form, and 1.2.460
+steps as its own text provides. The build's
+home on the node is ~/rh-artifact; its log is
+~/rh-build2.log.
+
+CORROBORATION, ATTRIBUTED. Independent
+researchers compiled the artifact the same
+day without issues, one of them stating that
+the Lean kernel rechecked it with only the
+three standard axioms (50.1.4). That stands
+as their report, not the house's receipt, and
+this filing does not spend it.
+
+THE SCROLL'S OWN STANDING. This record's
+claims are the checks themselves, each with
+its receipt named above; they stand verified
+as run. The claim they serve — 1.2.460 —
+stands attributed until the build lands."""),
+ ("scroll", """
+
+# Paper 032 — the timeline the piece gives, and the day it landed on
+
+THE TIMELINE, AS GIVEN. The piece's second
+section is a rough timeline, twenty steps,
+which it says Claude provided after a
+thorough search, and which the author warns
+he may have to edit on reflection. Its shape,
+filed as the author's account and no more: a
+dense opening cluster, 2026-10-06 to
+2026-10-20 — the Stepanov determinant (10/6);
+a divisibility on a CM curve for inert primes
+(10/9); the qN = Mk + R identity and the wish
+for automorphy of N, with µ automorphic from
+θ on a sixfold cover of GL_5 (10/19 onward);
+the positivity W(1_S) at least 0 and the
+first bootstrap (10/6 onward); the switch to
+Λ, the von Mangoldt sum, with the
+Guinand–Weil sign (10/20); a window
+inequality giving more than 1 − η (10/8);
+determinants carrying GGP periods, their
+values interlacing weights (10/14); the
+Iwasawa tower by analogy to pigeonhole over
+finite fields (10/6); the Bost slope
+inequality (10/6); the relative trace formula
+in a different half-plane (10/14). Then a
+single crowded day, 2026-11-15, carrying nine
+steps: the iterated theta lifts between
+definite unitary groups, with the instruction
+to take the chain's length like the square
+root of X; the norms, level, and cancellation
+priced through Chowla–Selberg, Weyl, and the
+Siegel mass formula; the sufficient
+divisibility of the m-fold lift; the seesaw;
+the cost computation that stops at two-thirds
+and the fight past it; the gcd across Hecke
+characters; the weakening of Vandiver fought
+for the cohomology classes twisting could not
+kill; the covolumes and congruences. And the
+last line, dated 2026-11-16: GRH. The
+distribution is itself a datum: six weeks of
+groundwork in the open, and the keystone
+day's work dated to one Sunday — the late
+Sunday night the piece's first section
+mentions.
+
+THE RECEPTION, AS REPORTED. The claim landed
+on a day with two of them: reporting the same
+morning (Scientific American, read in full at
+filing) records that independent researchers,
+Andrew Sutherland of MIT among them,
+separately compiled the Lean result without
+issues, and quotes Sutherland that the proof
+has been compiled and independently rechecked
+by the Lean kernel with only the three
+standard axioms — the chance of anything
+fishy, he says, approximately zero. The same
+reporting carries Kevin Buzzard's two
+questions, which the book adopts as its own
+discipline at Q163: what is the statement of
+the theorem in the Lean code, and does it
+correspond to the actual statement; and the
+comparator run still awaited — checking that
+the code redefines nothing in the statement's
+meaning, and that it compiles under several
+independent kernels, not only the official
+one. A second, unrelated claim was reported
+the same day (DataCamp's account, as found in
+search): a human-written draft claiming the
+Generalized Riemann Hypothesis by Alessandro
+Masullo, surfaced by Ravi Vakil and privately
+vetted for months by Brian Conrad. The book
+takes in neither the report nor the draft;
+both stand here as the day's record,
+attributed to their reporters. What the house
+itself ran stands at 50.1.3, and governs what
+this chapter files, and at what standing."""),
+ ("scroll", """
+
+# Paper 032 — the delta: what the model takes in
+
+WHERE THE PAPER LIVES. A new cluster is
+founded: AO — THE RIEMANN COUNTRY: ZETA, ITS
+ZEROS, AND THE PROOF THAT ARRIVED AS AN
+ARTIFACT — concepts 1.2.458-1.2.463,
+foundations 1.3.345-1.3.346. The ground is
+genuinely new: in 457 concepts the book has
+held no zeta function, no L-function, no
+hypothesis of this family — its nearest
+objects are a reformulation shortlisted in
+the fringe commons (AD) and the spectral
+country (AL), and neither prices a proof. The
+neighbours were weighed and held apart, and
+the holding is part of the founding: AI (the
+Chabauty–Kim country) shares the
+deep-conjecture air and nothing else — its
+conjectures are instruments for counting
+points, where AO's are the territory itself;
+AL rhymes by the Hilbert–Pólya shape-analogy,
+which is a claim about the zeros' behaviour,
+not ground shared with a proof about them;
+the proving continent (F, G, H, W) owns the
+claim's form — kernel, trusted base,
+specification — and is cited where it stands
+(50.3.1), because a cluster is founded on its
+ground, not its form; AD held the book's
+first Riemann-shaped object, a labelled
+reformulation that stated its own limit — a
+different species from a claim carrying its
+own checker, and the contrast is drawn at
+50.2.1; AN, the chapter before this one, also
+prices an artifact — in bytes, where AO's is
+priced by kernel verdict — and the
+instruments differ enough to keep the
+countries apart.
+
+THE AXIS JUDGMENT, WRITTEN AT FILING. NO
+AXIS. The axis criterion is a re-reading: a
+held concept or price changes its meaning
+under the new piece, with the re-pricing
+named. Nothing held is re-read here. The book
+held no position on the Riemann Hypothesis to
+revise — no concept, no price, no open bet on
+zeta or its zeros; the fringe shortlist's
+Santos equivalence was never taken in, so
+nothing in the book is repriced by a proof
+arriving. The claim's form was likewise
+already priced — by the proving continent, at
+1.2.207 and 1.2.222 — and this filing spends
+those prices without moving them. What the
+piece does is found: new ground, a new
+cluster, six new concepts — and founding is
+not an axis event, on the precedent of Paper
+011. The judgment reopens the day a later
+piece re-prices something this book holds —
+most sharply, if the comparator question
+(Q163) or the house's own build ever steps
+1.2.460 in either direction, that step will
+be recorded against this chapter, and a piece
+that moves a Millennium claim between bins
+will have earned a second look at the axis
+question.
+
+WHAT THE PIECE DID NOT MOVE. No held concept
+revised; no cluster's border redrawn; the
+Oracle's gates unmoved (below).
+
+NOVELTY, AS FILED. New canonical concepts: 6
+(1.2.458 the Riemann Hypothesis; 1.2.459 the
+Generalized Riemann Hypothesis, Dirichlet
+form; 1.2.460 the proof as a formalization;
+1.2.461 multiplicity over the integers;
+1.2.462 chained theta lifts; 1.2.463
+announcement before mastery). Revisions of
+held concepts: none. Links as filed: 5 inside
+the filing (458 to 460; 460 to 458, 459; 461
+to 462; 462 to 461) and 2 to the chapter's
+new foundations (458 to 1.3.345; 459 to
+1.3.346); cross-cluster links none — the
+kinships to AI, AL, the proving continent,
+AD, and AN are priced as shape in the
+founding text above, not filed as links.
+Foundations laid down: 2 (1.3.345-1.3.346).
+Words coined: none. Novelty Index: 6 new of
+463 canonical concepts = 0.0130, entered in
+the ledger (1.1.4) as bookkeeping. RESEARCH
+ORACLE: HOLDS at about 62% (range 55-70). The
+piece is a Will-posted taking-in outside the
+sample; the TRUE gate stands already met and
+no gate moves on a founding, however large
+the claim — the Oracle prices the skim's hold
+on the stream, and one far country, however
+famous, is one landing. Novelty by author is
+opened at the researchers scroll (1.5.6):
+Levent Alpöge, first drawn at this filing —
+True +0, Unknown +10 (the six attributed
+concepts and the four questions), the proof
+claim among them standing one running build
+from the verified bin.
+
+RESTRUCTURING. The canonical count crossed
+460 in this taking-in, so Restructuring Pass
+#22 fell due and ran inside it; its log
+stands at 1.1.5. Its weighed candidates —
+1.2.460 into 1.2.207, 1.2.463 into 1.2.211,
+1.2.461 into 1.2.462 — were all held apart,
+for the reasons the log gives."""),
+ ("scroll", """
+
+# Paper 032 — author check
+
+Run 2026-11-20, the fortieth check of the
+series. The piece names its author by its
+address rather than a byline: the remark
+hangs on the personal site of Levent Alpöge,
+whose heading gives him as of Anthropic (PBC)
+and a junior fellow of the Harvard Society of
+Fellows. He is a working number theorist —
+arithmetic statistics is his published
+ground, his papers listed on the same site —
+and the piece's thanks run to the field's
+centre: Bhargava, Radziwill, Sarnak among
+them. Claude, the piece's collaborator
+throughout, is an AI system and not a
+researcher entry; the novelty of this filing
+is carried by Alpöge as the work's human
+author of record, the piece's own framing of
+the division of labour recorded at 50.1.1.
+
+THE THREE LEGS. (1) The piece and its
+artifact: the remark's text read in full — it
+cites no bibliography, naming its ancestry
+inside the prose (Stepanov, Weil, Deligne,
+Katz, Chowla–Selberg, Siegel); the word phext
+occurs nowhere in it. The artifact's 175,187
+source files were searched entire: the single
+character-match for 'phext' is the substring
+inside the file name GraphExtend, which is
+not the word; no scroll, no Exocortex, no
+coordinate addressing, no CYOA, no SBOR, no
+work of Will's appears in either text. The
+construction the piece claims descends from
+Stepanov's, in its own words. (2) The web:
+searches joining the author's name to phext
+returned his research record and the day's
+reporting alone; nothing in his public
+material connects him to phext or to Will.
+(3) Will's Twitter archive, searched entire:
+'Alpoge' and 'Alpöge' — neither occurs. No
+follow, no reply, no mention, in either
+direction.
+
+VERDICT: NO EVIDENCE FOUND that the author
+has engaged with phext or with Will's work,
+and no use of Will's prior art without naming
+— the artifact's ancestry is the classical
+literature it names, and its machinery is
+mathlib's, cited by revision in its own
+lakefile. The standing of this scroll: the
+checks were run, and their results are as
+recorded."""),
+ ("section", """
+
+# Paper 032 — synthesis: the claim that prices itself [synthesis]
+
+WHAT THE BOOK LEARNS FROM THE SHAPE.
+[synthesis] The proving continent of this
+book — clusters F, G, H, W — was built on
+artifacts whose statements a reader could
+audit by eye: a borrow checker's ledger, a
+handshake's secrecy, a specification short
+enough to be the trusted thing (1.2.207).
+Paper 032 inverts the scale. The statement
+here is one of the most audited sentences in
+mathematics, and the proof is 175,187 files
+that no reader will ever audit by eye. Trust
+does not vanish; it moves — off the text,
+onto two named instruments: the kernel that
+checks the artifact, and the comparator
+discipline that checks the statement against
+the claim (Q163). The book has held both
+instruments as concepts for some time. This
+filing is the first time the territory they
+guard is a Millennium problem, and the first
+time the house has set the kernel instrument
+running itself on a claim of this size rather
+than only reading about someone else's run
+(50.1.3).
+
+THE FRINGE CONTRAST. [synthesis] The fringe
+stream (Study S013) was designed for claims
+that arrive as texts: a deposit states its
+result, wears a label for how much of it is
+human, and is priced line by line — the
+stream's first Riemann-shaped object,
+Santos's equivalence, stated its own limit in
+its abstract and was shortlisted, never taken
+in. Paper 032 is the opposite species on
+every axis the stream measures: a
+credentialed author, an announcement that
+contains no argument at all, and an artifact
+that prices itself when run. The labels the
+stream keeps (Q114) say how a text was made;
+they say nothing about whether a claim
+carries its own checker. After this filing
+the book holds both species, and the
+difference between them — priced text versus
+self-checking artifact — is the difference
+the next fringe pass will have to price
+explicitly.
+
+MACHINE M3 — the claim-checking machine
+[synthesis]. States: ANNOUNCED (a claim, and
+a pointer to its evidence); ARTIFACT (the
+checkable object published entire); KERNEL
+CHECK (the object compiled by parties other
+than its author; its axioms printed);
+COMPARATOR (the statement audited symbol by
+symbol against the claim as the field holds
+it, and the code compiled under independent
+kernels); EXPOSITION (a human text that
+masters the argument and imparts it). Moves,
+as this piece ran them: ANNOUNCED and
+ARTIFACT landed together, in one note; KERNEL
+CHECK ran within the day for the strangers
+who compiled it (50.1.4), and the house's own
+run of the full cone was launched the same
+day and still building at filing (50.1.3);
+COMPARATOR was named, scheduled, and still
+awaited at filing; EXPOSITION is deferred by
+the author's own plan to the end of the line.
+The illegal combinations the machine cannot
+rule out from inside itself: KERNEL CHECK
+green while COMPARATOR fails — every state
+before the audit reports success on a proved
+statement that is not the intended one; and
+EXPOSITION never firing at all — no state in
+the machine forces the last move, and a proof
+can stand checked and compared with no human
+mastery anywhere in it, which the piece's
+author names of his own case before anyone
+else can (1.2.463). Home: here.
+
+WHAT WOULD STEP THIS FILING DOWN. [synthesis]
+The registry's transitions are
+receipt-driven, and this chapter is written
+to be stepped on if the receipts turn: a
+comparator audit that finds the statement
+redefined, or an independent kernel that
+refuses the code, lands as a refutation
+receipt against 1.2.460, and the claim steps
+down along the legal edge with its history
+kept. Until such a receipt exists, the filing
+stands as 50.1.3 scopes it — the statements
+verified as the genuine statements, the
+proofs' kernel verdict still running, and the
+identification of those statements with the
+hypothesis of 1859 carried as the open
+question it still is. The step runs both
+ways: the build's clean completion, with the
+five theorems printing only the three
+standard axioms, is a verification receipt,
+and on it 1.2.460 steps up to verified along
+the same legal edge."""),
+ ("scroll", """
+
+# Paper 032 — Open questions Q163-Q166
+
+Q163. The comparator question (1.2.458,
+1.2.460, 50.1.2). The house has read the
+artifact's statements, compiled them against
+the pinned mathlib, and printed their
+elaborated forms — they are the genuine
+statements, over mathlib's own zeta and
+L-functions (50.1.3). Two legs remain open.
+The house's own build of the proof cone —
+175,136 modules — was still running at
+filing; and the community's comparator run,
+the statement audited symbol by symbol
+against the hypothesis as the field holds it
+and the code compiled under several
+independent kernels in paranoid mode, was
+still awaited when the day's reporting was
+written. Does the build complete clean with
+only the three standard axioms, and does the
+comparator land clean beside it? Until both
+receipts land, 1.2.460 stands attributed, and
+the filing is written to step on either
+receipt, in either direction.
+
+Q164. The simplification the author predicts
+(50.1.1). The piece insists the argument will
+be massively simplified, likely immediately,
+and its author means to write it properly
+himself. Does a short, humanly checkable
+argument in fact follow — and if it does,
+does it route through the same chained-lift
+manufacture of multiplicity (1.2.462), or
+does the simplification find the multiplicity
+somewhere cheaper, retiring the device that
+won?
+
+Q165. The Extended Riemann Hypothesis
+(1.2.459). The author expects the method to
+reach it with more time. Does it — and is the
+obstruction, when it comes, the same
+two-thirds cost wall the timeline prices for
+the Dirichlet case, or a new one?
+
+Q166. The second proof of the same day
+(50.1.4). A human draft claiming the
+Generalized Riemann Hypothesis was surfaced
+the same morning, privately vetted for
+months. Do the two arguments meet — in shape,
+in the place each manufactures its
+multiplicity, in what either can check of the
+other — or do they stand as two independent
+witnesses whose agreement is itself the
+datum?"""),
+ ("section", """
+
+# Standoff references — Paper 032 stands on these foundations
+
+The piece: Levent Alpöge, an untitled remark
+in PDF, four pages, posted at
+alpo.ge/remark.pdf (creation stamp 2026-11-20
+12:52:48 UTC, pdfTeX-1.40.29); SHA-256 of the
+file as fetched:
+3fc97784b71ddd44ff8aa0a177e99622a1c61b13cfa843a0989ee4a7a0cfeb8d.
+Read in full 2026-11-20. The artifact:
+lean.tar.gz in fourteen parts at the same
+site (parts 01-13 of 18,000,000 bytes, part
+14 of 5,275,554); concatenated archive
+SHA-256
+9631b4f020199e580ba86178cb56c6e9b09f690c2369a80dc4334aa93f49c7fc,
+fetched to aletheia-core 2026-11-20; the
+project's pins: Lean v4.33.1
+(lean-toolchain), mathlib revision
+0df444a360eaa60ab8c11dca51a86af692955474
+(lakefile.toml). The house's check record
+stands at 50.1.3, its build on aletheia-core
+under ~/rh-artifact.
+
+The day's reporting, as read at filing:
+Scientific American, 'Anthropic mathematician
+claims to prove Riemann hypothesis, most
+famous problem in all of math' and 'The AI
+Riemann hypothesis proof is almost certainly
+true, independent mathematicians attest'
+(2026-11-20; the second read in full —
+Sutherland's compilation and the
+three-standard-axioms statement, Buzzard's
+two questions and the awaited comparator
+run); DataCamp, 'Riemann Hypothesis: Two
+Proofs in One Day, One Using AI' (the Masullo
+draft, via Vakil and Conrad — found in
+search, filed as reported). The author's own
+page (alpo.ge) for his name, posts, and
+papers — the author check at 50.1.6.
+
+Foundations and words held standing, cited
+where they stand: the zeta function (1.3.345)
+and the Dirichlet character (1.3.346), laid
+down by this chapter; the state machine
+(1.3.85), under which M1-M3 are drawn. The
+claim's form is the proving continent's: the
+proof kernel (1.2.41), the specification as
+the trusted artifact (1.2.207), the trusted
+base, enumerated (1.2.222) — cited as
+concepts where they stand; this chapter's
+work is priced against them at 50.2.1, not
+restated."""),
 ]
 
 def main():

@@ -6,22 +6,22 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 64376,
-  "title": "World-model narrative \u2014 v44 (after Study S016, 2026-11-20)"
+  "chars": 65414,
+  "title": "World-model narrative \u2014 v45 (after Paper 031, 2026-11-20)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 39599,
+  "chars": 40664,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 54036,
+  "chars": 56040,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 106221,
+  "chars": 107488,
   "title": "Concept map and restructuring log"
  },
  {
@@ -2260,8 +2260,63 @@
   "title": "Concept: fork and read the delta"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.447",
+  "chars": 611,
+  "title": "Concept: prediction is compression \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.448",
+  "chars": 527,
+  "title": "Concept: the total-artifact rule \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.449",
+  "chars": 718,
+  "title": "Concept: learning without transferring the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.450",
+  "chars": 588,
+  "title": "Concept: replay \u2014 re-training on text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.451",
+  "chars": 541,
+  "title": "Concept: the smaller vocabulary wins \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.452",
+  "chars": 696,
+  "title": "Concept: an optimal size for a fixed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.453",
+  "chars": 650,
+  "title": "Concept: the prior must pay for itself \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.454",
+  "chars": 664,
+  "title": "Concept: shared blocks, copied apart \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.455",
+  "chars": 545,
+  "title": "Concept: the better predictor can lose \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.456",
+  "chars": 1028,
+  "title": "Concept: the tufazip result \u2014 Paper 031's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.457",
+  "chars": 709,
+  "title": "Concept: compression as a measure of"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 5775,
+  "chars": 5936,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -3960,13 +4015,33 @@
   "title": "Defined word: untangling \u2014 the reliable"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.341",
+  "chars": 611,
+  "title": "Foundation: lossless compression To compress"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.342",
+  "chars": 743,
+  "title": "Foundation: arithmetic coding A way of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.343",
+  "chars": 699,
+  "title": "Foundation: cross-entropy (the price of a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.344",
+  "chars": 676,
+  "title": "Defined word: payload In the sense of"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 43233,
+  "chars": 44315,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 59897,
+  "chars": 60631,
   "title": "Registry: True"
  },
  {
@@ -3976,7 +4051,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 72477,
+  "chars": 74137,
   "title": "Registry: Unknown"
  },
  {
@@ -3996,27 +4071,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 91004,
+  "chars": 92959,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21617,
+  "chars": 21939,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 12299,
+  "chars": 12577,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 37007,
+  "chars": 38104,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 43652,
+  "chars": 44695,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -5813,5 +5888,50 @@
   "coordinate": "1.1.1/1.1.1/48.3.1",
   "chars": 1423,
   "title": "Standoff references \u2014 Study S016 stands"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.1",
+  "chars": 2232,
+  "title": "Paper 031 \u2014 tufazip: Learning to Compress a Billion Bytes of Wikipedia (He)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.2",
+  "chars": 2669,
+  "title": "Paper 031 \u2014 the formal core: the equivalence, the shared training, and the machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.3",
+  "chars": 2266,
+  "title": "Paper 031 \u2014 the experiments: ablations, and the transfer audit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.4",
+  "chars": 1916,
+  "title": "Paper 031 \u2014 results map"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.5",
+  "chars": 4045,
+  "title": "Paper 031 \u2014 the delta: cluster AN, and the axis judgment"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.1.6",
+  "chars": 2039,
+  "title": "Paper 031 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.2.1",
+  "chars": 2106,
+  "title": "Paper 031 \u2014 synthesis: the artifact is the unit [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.2.2",
+  "chars": 1790,
+  "title": "Paper 031 \u2014 Open questions Q159-Q162"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/49.3.1",
+  "chars": 1981,
+  "title": "Standoff references \u2014 Paper 031 stands on these foundations"
  }
 ]
