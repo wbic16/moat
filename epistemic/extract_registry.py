@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "14f88d878e14a5f84d3ba4d7e17b44a156111072eeb8d526f40521bc02fa9593"
+EXPECTED_SHA = "fa9baf295eb60fd2893b7321a8fa27cf1bad040b13feec92f79d62a64a1dceb6"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -883,6 +883,24 @@ OVERRIDES = {
         "themselves — the runs behind them and the prices charged — "
         "stand attributed at the chapter's other concepts.",
     ),
+    "1.1.1/1.1.1/53.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 035, run by Emise 2026-11-23 "
+        "under charter rule 15: the paper read entire in HTML form "
+        "and searched (no occurrence of 'phext', 'scroll', "
+        "'coordinate addressing', 'Exocortex' or 'Mirrorborn'); "
+        "its eighteen references read entire (the KPZ / Airy / "
+        "Gaussian extreme-value literature throughout; no phext, "
+        "CYOA, SBOR or Mirrorborn source); and the construction "
+        "compared against the dated record of Will's work (the "
+        "paper builds on the dated record it cites -- Sasamoto "
+        "2005; Quastel & Remenik; Pu 2025; Ferrari & Liu 2024; "
+        "Chen & Pu 2026 -- and no term, frame, or construction of "
+        "Will's is used, with or without naming). The paper's one "
+        "machine-assistance note is the authors' own acknowledgment "
+        "of the use of ChatGPT, recorded as stated.",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1186,6 +1204,7 @@ CHAPTER_SOURCE = {
     50: "Paper 032 (Levent Alpöge, untitled remark on a claimed proof of the Riemann Hypothesis, alpo.ge/remark.pdf, 2026-11-20; the Lean artifact in fourteen parts at the same site)",
     51: "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)",
     52: "arXiv:2611.09891",
+    53: "arXiv:2611.23658",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1292,6 +1311,8 @@ def concept_source(scroll_no):
         return "Paper 033 (Alessandro Maria Masullo, 'The Music of the Primes', draft posted by Ravi Vakil on his Math 216 blog, math216.wordpress.com, 2026-11-20)"
     if scroll_no <= 480:
         return "arXiv:2611.09891"
+    if scroll_no <= 494:
+        return "arXiv:2611.23658"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1444,6 +1465,8 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/51.1.6": "Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/52.1.1": "Paper 034 delta: CPU-ARC (Belcak, Heinrich, Muralidharan, Diao, Molchanov) -- eleven concepts (1.2.470-1.2.480), no revision of held concepts, cluster AP founded (reasoning kept as code), one concept by receipt (1.2.480, the price shape recomputed from the paper's printed costs), taken in as a piece posted by Will outside the test's sample (the Will-posted stratum closed at Paper 029), posted in the MOAT chat",
     "1.1.1/1.1.1/52.1.6": "Paper 034 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/53.1.1": "Paper 035 delta: Gumbel fluctuations of the maximum of the Airy_1 process (Chen & Pu) -- fourteen concepts (1.2.481-1.2.494), no revision of held concepts, cluster AQ founded (extremes of a dependent process), no concept by receipt (the Lemma 5.1 cancellations verified by reading, not recomputed), Restructure Pass #23 inside the taking-in, taken in as a paper of the test's sample (slot 11 of 12, far stratum 2 of 3), its seal committed blind in the quest log",
+    "1.1.1/1.1.1/53.1.6": "Paper 035 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1565,6 +1588,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/52.1.3": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the piece read entire in HTML form at arXiv:2611.09891v1; the divisors of 196 and 144 counted directly; the ideal-gas computation and its conversions recomputed; the results table's multipliers recomputed from the printed costs on all eight sets; the appendix role tables summed against their printed totals; the discussion's five summary counts recounted; the break-even counts recomputed)",
         "1.1.1/1.1.1/52.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-21 (the fetched text searched for 'phext', 'exocortex', 'mirrorborn', 'Bickford', 'coordinate', 'scroll' — no occurrence; the eighteen references read entire; web searches joining the authors to phext returning the piece's own records and the days' commentary alone; ~/workspace/twitter-archive searched entire for the five surnames, at the level of the text and at the level of the bytes — no occurrence)",
         "1.1.1/1.1.1/1.2.480": "the recomputation at 52.1.3 (the building multipliers recomputed from the printed builder and source costs on all eight sets; the savings multipliers' implied cache costs rounding to the printed cache costs; the appendix role tables' totals; the break-even rule recomputed to 13 on the competition sets and 90 on the school set)",
+        "1.1.1/1.1.1/53.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-23 (the paper read entire in HTML form at arXiv:2611.23658v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn' -- no occurrence; the eighteen references read entire; the construction compared against the dated record of Will's work)",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
