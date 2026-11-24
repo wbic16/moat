@@ -66139,10 +66139,9 @@ Paper 042 by the exile of Lean is
 occupied from this taking-in by the
 TLUF solver, the from-first-principles
 decider built under Will's ruling of
-2026-11-24 (task 24.8.8/10.7.13/8.7.8):
-check and preserve both run on this
-filing's registry, and their verdicts
-stand with the pass's record.
+2026-11-24: check and preserve both run
+on this filing's registry, and their
+verdicts stand with the pass's record.
 
 Two claims stand by receipt at this
 chapter: the house's recomputation of
