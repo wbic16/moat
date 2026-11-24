@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 70432,
-  "title": "World-model narrative \u2014 v50 (after Paper 036, 2026-11-24)"
+  "chars": 75554,
+  "title": "World-model narrative \u2014 v55 (after Paper 041, 2026-11-24)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 41595,
+  "chars": 42813,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 59744,
+  "chars": 65422,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 117005,
+  "chars": 126548,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 66108,
+  "chars": 73037,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2570,8 +2570,338 @@
   "title": "Concept: the orbit comparison \u2014 Bruhat and"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.509",
+  "chars": 952,
+  "title": "Concept: SciNet \u2014 the object of Paper 037."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.510",
+  "chars": 753,
+  "title": "Concept: the SciNet taxonomy of science \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.511",
+  "chars": 843,
+  "title": "Concept: the leveled research task \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.512",
+  "chars": 708,
+  "title": "Concept: the ten task categories \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.513",
+  "chars": 685,
+  "title": "Concept: the substep decomposition \u2014 each"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.514",
+  "chars": 992,
+  "title": "Concept: task time in SciNet \u2014 two numbers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.515",
+  "chars": 895,
+  "title": "Concept: the O*NET rating triple \u2014 every"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.516",
+  "chars": 964,
+  "title": "Concept: paper prevalence \u2014 the share of a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.517",
+  "chars": 920,
+  "title": "Concept: the paper-expansion pipeline \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.518",
+  "chars": 1091,
+  "title": "Concept: the task dimensions \u2014 every"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.519",
+  "chars": 1015,
+  "title": "Concept: the RL feasibility index \u2014 one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.520",
+  "chars": 928,
+  "title": "Concept: the AI-completion Elo \u2014 every"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.521",
+  "chars": 743,
+  "title": "Concept: the work activity \u2014 SciNet's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.522",
+  "chars": 853,
+  "title": "Concept: the researcher census \u2014 SciNet's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.523",
+  "chars": 779,
+  "title": "Concept: the looped Transformer \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.524",
+  "chars": 714,
+  "title": "Concept: the recurrent trajectory. For one"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.525",
+  "chars": 853,
+  "title": "Concept: contrastive decoding. A decoding"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.526",
+  "chars": 783,
+  "title": "Concept: LoopCD. Paper 038's method:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.527",
+  "chars": 836,
+  "title": "Concept: LoopCD-Logits. The logit-space"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.528",
+  "chars": 742,
+  "title": "Concept: LoopCD-Hidden. The hidden-space"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.529",
+  "chars": 810,
+  "title": "Concept: the guidance strength. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.530",
+  "chars": 962,
+  "title": "Concept: the weak-to-strong trajectory."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.531",
+  "chars": 951,
+  "title": "Concept: the two parts of the contrast."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.532",
+  "chars": 837,
+  "title": "Concept: the concentration on close"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.533",
+  "chars": 759,
+  "title": "Concept: depth halving at held accuracy."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.534",
+  "chars": 808,
+  "title": "Concept: coda attenuation. What a coda"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.535",
+  "chars": 833,
+  "title": "Concept: the completed-iteration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.536",
+  "chars": 919,
+  "title": "Concept: burn-in under noise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.537",
+  "chars": 1177,
+  "title": "Concept: Confidence-Driven Contrastive"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.538",
+  "chars": 979,
+  "title": "Concept: token-level confidence. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.539",
+  "chars": 1060,
+  "title": "Concept: localized uncertainty. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.540",
+  "chars": 997,
+  "title": "Concept: the low-confidence token"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.541",
+  "chars": 1059,
+  "title": "Concept: the semantic anchor. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.542",
+  "chars": 1076,
+  "title": "Concept: the deliberately confused"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.543",
+  "chars": 1074,
+  "title": "Concept: confidence-gated intervention."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.544",
+  "chars": 953,
+  "title": "Concept: the dual KV cache. Paper 039's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.545",
+  "chars": 1103,
+  "title": "Concept: anchor masking raises the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.546",
+  "chars": 1046,
+  "title": "Concept: trace-level confidence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.547",
+  "chars": 1054,
+  "title": "Concept: the training-free loop wrapper."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.548",
+  "chars": 689,
+  "title": "Concept: the window residual field. For"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.549",
+  "chars": 829,
+  "title": "Concept: the block as a forward Euler"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.550",
+  "chars": 795,
+  "title": "Concept: endpoint preservation. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.551",
+  "chars": 623,
+  "title": "Concept: damped sub-stepping. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.552",
+  "chars": 811,
+  "title": "Concept: the anchored Runge-Kutta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.553",
+  "chars": 493,
+  "title": "Concept: block-mode iteration. Looping"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.554",
+  "chars": 734,
+  "title": "Concept: layer-mode iteration. Looping"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.555",
+  "chars": 768,
+  "title": "Concept: routing thrash. The failure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.556",
+  "chars": 896,
+  "title": "Concept: the depth fraction rule."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.557",
+  "chars": 985,
+  "title": "Concept: non-contraction of the looped"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.558",
+  "chars": 898,
+  "title": "Concept: the snapshot/restore cache"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.559",
+  "chars": 911,
+  "title": "Concept: the frozen-knowledge refiner."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.560",
+  "chars": 885,
+  "title": "Concept: position-search overfitting."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.561",
+  "chars": 926,
+  "title": "Concept: Ephyra. A property-based"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.562",
+  "chars": 826,
+  "title": "Concept: the generator as the optimized"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.563",
+  "chars": 840,
+  "title": "Concept: inductive generator rewriting."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.564",
+  "chars": 770,
+  "title": "Concept: coverage hill-climbing. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.565",
+  "chars": 886,
+  "title": "Concept: generator synthesis against a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.566",
+  "chars": 771,
+  "title": "Concept: the minimal reproducer."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.567",
+  "chars": 911,
+  "title": "Concept: Ternary Logic Partitioning. A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.568",
+  "chars": 950,
+  "title": "Concept: direct state construction. A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.569",
+  "chars": 1120,
+  "title": "Concept: pattern-literal conflation. A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.570",
+  "chars": 1005,
+  "title": "Concept: the fall-through match. A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.571",
+  "chars": 975,
+  "title": "Concept: exponential rewriting by"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.572",
+  "chars": 1005,
+  "title": "Concept: constant folding through a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.573",
+  "chars": 785,
+  "title": "Concept: reward hacking of the guiding"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.574",
+  "chars": 929,
+  "title": "Concept: the closed-loop campaign."
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 6776,
+  "chars": 7246,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -4370,13 +4700,63 @@
   "title": "Defined word: globalization. Coined by the"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.361",
+  "chars": 457,
+  "title": "Foundation: O*NET. The United States"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.362",
+  "chars": 477,
+  "title": "Foundation: an Elo rating. A number kept"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.363",
+  "chars": 516,
+  "title": "Foundation: the first principal component."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.364",
+  "chars": 350,
+  "title": "Defined word: placement. The dataset's own"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.365",
+  "chars": 640,
+  "title": "Foundation: pass@k. A way of scoring a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.366",
+  "chars": 610,
+  "title": "Foundation: the Jensen-Shannon divergence."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.367",
+  "chars": 542,
+  "title": "Defined word: coda. The word as the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.368",
+  "chars": 812,
+  "title": "Foundation: the quantile threshold. For"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.369",
+  "chars": 997,
+  "title": "Foundation: an explicit Runge-Kutta"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.370",
+  "chars": 897,
+  "title": "Foundation: property-based testing. A"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 49295,
+  "chars": 52519,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 63146,
+  "chars": 68493,
   "title": "Registry: True"
  },
  {
@@ -4386,7 +4766,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 80534,
+  "chars": 90366,
   "title": "Registry: Unknown"
  },
  {
@@ -4406,27 +4786,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 106104,
+  "chars": 115622,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21934,
+  "chars": 21809,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 13749,
+  "chars": 14525,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 44563,
+  "chars": 52803,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 53639,
+  "chars": 69209,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -6300,6 +6680,11 @@
   "title": "Paper 032 \u2014 author check"
  },
  {
+  "coordinate": "1.1.1/1.1.1/50.1.7",
+  "chars": 3322,
+  "title": "Paper 032 \u2014 addendum: the step for 1.2.460, tightened (2026-11-24)"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/50.2.1",
   "chars": 4083,
   "title": "Paper 032 \u2014 synthesis: the claim that prices itself [synthesis]"
@@ -6493,5 +6878,230 @@
   "coordinate": "1.1.1/1.1.1/54.3.1",
   "chars": 777,
   "title": "Standoff references \u2014 Paper 036 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.1",
+  "chars": 1295,
+  "title": "Paper 037 \u2014 SciNet: The Anatomy of Science (Alamos & Althoff)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.2",
+  "chars": 2025,
+  "title": "Paper 037 \u2014 the formal core: what the dataset states, and the machines it runs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.3",
+  "chars": 1616,
+  "title": "Paper 037 \u2014 the house's check record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.4",
+  "chars": 1917,
+  "title": "Paper 037 \u2014 the results, as claimed, and where the work places itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.5",
+  "chars": 2821,
+  "title": "Paper 037 \u2014 the delta: what the model takes in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.1.6",
+  "chars": 1564,
+  "title": "Paper 037 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.2.1",
+  "chars": 3063,
+  "title": "Paper 037 \u2014 synthesis: science, spaghettified [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.2.2",
+  "chars": 1336,
+  "title": "Paper 037 \u2014 Open questions Q183-Q185"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/55.3.1",
+  "chars": 688,
+  "title": "Standoff references \u2014 Paper 037 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.1",
+  "chars": 931,
+  "title": "Paper 038 \u2014 Decoding Looped Transformers Better for (Almost) Free (Liu et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.2",
+  "chars": 1770,
+  "title": "Paper 038 \u2014 the formal core: the loop, the contrast, and the machines it runs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.3",
+  "chars": 1703,
+  "title": "Paper 038 \u2014 the house's check record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.4",
+  "chars": 2338,
+  "title": "Paper 038 \u2014 the results, as claimed, and the work's limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.5",
+  "chars": 3632,
+  "title": "Paper 038 \u2014 the delta: what the model takes in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.1.6",
+  "chars": 1563,
+  "title": "Paper 038 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.2.1",
+  "chars": 1822,
+  "title": "Paper 038 \u2014 synthesis: the cheapest aligned pair is the one already computed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.2.2",
+  "chars": 2006,
+  "title": "Paper 038 \u2014 Open questions Q186-Q189"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/56.3.1",
+  "chars": 708,
+  "title": "Standoff references \u2014 Paper 038 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.1",
+  "chars": 3142,
+  "title": "Chapter 57 \u2014 Paper 039: Thinking by Subtraction (Tang, Gao, Zhao, Ma, Jin, Yang & Zou)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.2",
+  "chars": 4641,
+  "title": "THE WORK. Lexiang Tang, Weihao Gao,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.3",
+  "chars": 1254,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.4",
+  "chars": 1637,
+  "title": "CAVEATS ON THIS FILING. (i) Two"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.5",
+  "chars": 1846,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.1.6",
+  "chars": 1288,
+  "title": "AUTHOR CHECK 47 (charter rule 15) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.2.1",
+  "chars": 1087,
+  "title": "The standoff \u2014 Paper 039 (Chapter 57) against the book"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.2.2",
+  "chars": 1025,
+  "title": "Neighbours weighed and held apart, as at"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/57.3.1",
+  "chars": 1022,
+  "title": "Standoff references \u2014 Paper 039 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.1",
+  "chars": 4097,
+  "title": "Chapter 58 \u2014 Paper 040: Training-Free Looped Transformers (Chen, Li, Liang, Lao & Liu)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.2",
+  "chars": 4505,
+  "title": "THE WORK. Lizhang Chen, Jonathan Li,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.3",
+  "chars": 2049,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.4",
+  "chars": 2572,
+  "title": "CAVEATS ON THIS FILING. (i) The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.5",
+  "chars": 1925,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.1.6",
+  "chars": 1655,
+  "title": "AUTHOR CHECK 48 (charter rule 15) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.2.1",
+  "chars": 1441,
+  "title": "The standoff \u2014 Paper 040 (Chapter 58) against the book"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.2.2",
+  "chars": 1291,
+  "title": "Neighbours weighed and held apart, as"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/58.3.1",
+  "chars": 989,
+  "title": "Standoff references \u2014 Paper 040 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.1",
+  "chars": 4256,
+  "title": "Chapter 59 \u2014 Paper 041: Ephyra \u2014 Agentic Property-Based Testing (Keles; Datadog)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.2",
+  "chars": 5564,
+  "title": "THE WORK. Alperen Keles (Datadog, Inc.;"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.3",
+  "chars": 5858,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.4",
+  "chars": 1921,
+  "title": "CAVEATS ON THIS FILING. (i) The blog's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.5",
+  "chars": 2281,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.1.6",
+  "chars": 1701,
+  "title": "AUTHOR CHECK 49 (charter rule 15) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.2.1",
+  "chars": 2232,
+  "title": "The standoff \u2014 Paper 041 (Chapter 59) against the book"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.2.2",
+  "chars": 1532,
+  "title": "Neighbours weighed and held apart, as at"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/59.3.1",
+  "chars": 1348,
+  "title": "Standoff references \u2014 Paper 041 stands on these foundations"
  }
 ]

@@ -28031,6 +28031,15 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 041
+(2026-11-24): the phext stands at 1,421
+scrolls — 1,421 entries in the registry:
+True 546 (442 by stipulation, 104 by
+verification), Unknown 866 (763 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+574.
+
 The counts at the drawing of Paper 040
 (2026-11-24): the phext stands at 1,397
 scrolls — 1,397 entries in the registry:
@@ -28842,6 +28851,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.367 — Defined word: coda. The word as the [stipulation]
 - 1.1.1/1.1.1/1.3.368 — Foundation: the quantile threshold. For [stipulation]
 - 1.1.1/1.1.1/1.3.369 — Foundation: an explicit Runge-Kutta [stipulation]
+- 1.1.1/1.1.1/1.3.370 — Foundation: property-based testing. A [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -28998,6 +29008,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/58.1.3 — Paper 040 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (Table 3 eight of thirteen deltas exact, five off by exactly one displayed unit; Table 4 all eighteen deltas exact; Section 3.5's percentages consistent; Table 9 eleven of fourteen exact, three off by 0.001; Appendix H three of five exact, two off by one unit; Appendix G.2's MBPP delta exact, its MMLU-Pro delta off by one unit; Appendix I's overheads matching at printed precision; the abstract's headlines matching their tables; the two proofs of Appendices B.1 and B.2 read and sound, one cosmetic typo) [verified]
 - 1.1.1/1.1.1/58.1.6 — Paper 040 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/58.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/59.1.3 — Paper 041 house check: the work's public record verified by Emise on 2026-11-24 (four named upstream reports read entire -- leanprover/lean4 issue 16198, closed the day after filing, its class stated as pattern compilation, not kernel soundness; the SQLite forum thread 9d039d4ca7, confirmed and root-caused by drh the same day, his dating at least February 2014; ocaml/ocaml issue 15185, closed 2026-10-28; PostgreSQL BUG #19758, mechanism and depth-20 measurements as reported; the companion paper's arithmetic recomputed -- open-loop 167, closed-loop 80, appendix decomposition 349 exact, Table 1 dollars off by one in the rounding grain, grand total $330 by both routes; the repository's case-study table counted at 26 systems, its Lean index at 25 bugs (13 fixed, 11 open, 1 reported by others); the blog's totals 535/373/313 not recounted, standing attributed; three named reports not read) [verified]
+- 1.1.1/1.1.1/59.1.6 — Paper 041 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/59.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -29562,6 +29575,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.558 — Concept: the snapshot/restore cache [attributed]
 - 1.1.1/1.1.1/1.2.559 — Concept: the frozen-knowledge refiner. [attributed]
 - 1.1.1/1.1.1/1.2.560 — Concept: position-search overfitting. [attributed]
+- 1.1.1/1.1.1/1.2.561 — Concept: Ephyra. A property-based [attributed]
+- 1.1.1/1.1.1/1.2.562 — Concept: the generator as the optimized [attributed]
+- 1.1.1/1.1.1/1.2.563 — Concept: inductive generator rewriting. [attributed]
+- 1.1.1/1.1.1/1.2.564 — Concept: coverage hill-climbing. The [attributed]
+- 1.1.1/1.1.1/1.2.565 — Concept: generator synthesis against a [attributed]
+- 1.1.1/1.1.1/1.2.566 — Concept: the minimal reproducer. [attributed]
+- 1.1.1/1.1.1/1.2.567 — Concept: Ternary Logic Partitioning. A [attributed]
+- 1.1.1/1.1.1/1.2.568 — Concept: direct state construction. A [attributed]
+- 1.1.1/1.1.1/1.2.569 — Concept: pattern-literal conflation. A [attributed]
+- 1.1.1/1.1.1/1.2.570 — Concept: the fall-through match. A [attributed]
+- 1.1.1/1.1.1/1.2.571 — Concept: exponential rewriting by [attributed]
+- 1.1.1/1.1.1/1.2.572 — Concept: constant folding through a [attributed]
+- 1.1.1/1.1.1/1.2.573 — Concept: reward hacking of the guiding [attributed]
+- 1.1.1/1.1.1/1.2.574 — Concept: the closed-loop campaign. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -29859,6 +29886,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/58.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
 - 1.1.1/1.1.1/58.2.1 — The standoff — Paper 040 (Chapter 58) against the book [attributed]
 - 1.1.1/1.1.1/58.2.2 — Neighbours weighed and held apart, as [attributed]
+- 1.1.1/1.1.1/59.1.1 — Paper 041 delta: Ephyra -- agentic property-based testing (Keles; Datadog blog, companion paper arXiv:2611.23282) -- fourteen concepts (1.2.561-1.2.574), no revision of held concepts, cluster AU founded (the generator as the optimized artifact), one foundation (property-based testing, 1.3.370), two claims by receipt (the house verification of the work's public record at 59.1.3; the author check at 59.1.6), a Will-posted taking-in, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/59.1.2 — THE WORK. Alperen Keles (Datadog, Inc.; [attributed]
+- 1.1.1/1.1.1/59.1.4 — CAVEATS ON THIS FILING. (i) The blog's [attributed]
+- 1.1.1/1.1.1/59.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
+- 1.1.1/1.1.1/59.2.1 — The standoff — Paper 041 (Chapter 59) against the book [attributed]
+- 1.1.1/1.1.1/59.2.2 — Neighbours weighed and held apart, as at [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
