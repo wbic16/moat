@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v52 (after Paper 038, 2026-11-24)
+    ("scroll", """# World-model narrative — v53 (after Paper 039, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1794,6 +1794,37 @@ Chapter 56, founding cluster AT, the
 trajectory as its own reference — the
 book's first country of decoding. Author
 check: no evidence.
+
+Paper 039: Thinking by Subtraction —
+Lexiang Tang and six co-authors at
+Peking University and Edinburgh, the
+first paper the book has taken in by
+reference traversal: it stood in the
+bibliography of Paper 038, and the
+network queue Will directed built
+brought it to the head of the fetchable
+frontier. Its method, CCD, watches the
+model's own confidence as a reasoning
+trace unfolds and intervenes only at
+the few low-confidence tokens where
+errors concentrate — subtracting, at
+those positions, a reference built by
+replacing the context's high-confidence
+anchor tokens with placeholders, a
+deliberately confused version of the
+same model. The gains over standard
+decoding hold in all twelve cells of
+its main table, and its responses on
+the AIME sets grow shorter as they grow
+righter. The house checked the paper's
+arithmetic against its own tables and
+found it exact, bar two sentences that
+say slightly more than their tables do.
+Filed as Chapter 57, extending cluster
+AT: the reference not found in the
+trajectory but made, and the contrast
+not constant but gated. Author check:
+no evidence.
 """),
     ("scroll", """# Source index
 
@@ -2716,6 +2747,15 @@ Better for (Almost) Free
 (arXiv:2610.02185v1 [cs.LG], 2026).
 Chapter: 1.1.1/1.1.1/56.1.x (synthesis at
 56.2.x)
+
+Paper 039: Lexiang Tang, Weihao Gao,
+Bingchen Zhao, Lu Ma, Qiao Jin, Bang
+Yang, Yuexian Zou, Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding for LLM Reasoning
+(arXiv:2602.18232v1 [cs.CL], 2026).
+Chapter: 1.1.1/1.1.1/57.1.x (synthesis at
+57.2.x)
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -3941,6 +3981,41 @@ moves. The estimate HOLDS (Paper 038,
 037: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+Paper 039 is a network taking-in — the
+first ingested by reference traversal,
+from the bibliography of Paper 038's
+paper — outside the sample; no seal
+stands for it and no score is computed.
+Its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 10
+new canonical concepts of 546 (no
+revisions), 10/546 = 0.0183. The paper
+extends cluster AT, the trajectory as
+its own reference. The gates, argued on
+the evidence of this filing: TRUE is
+exercised by the house's own check of
+the paper's internal arithmetic (57.1.3)
+and was already met — a met gate does
+not move for being exercised again.
+UNKNOWN is exercised on the cluster's
+own ground, extending it, and was
+already met. FALSE is not exercised:
+the two tensions the check found —
+a summary range that runs looser than
+its table's edges, and an 'all
+configurations outperform' that one
+exact tie qualifies (57.1.4) — file as
+caveats against the prose's phrasing,
+not as refuted claims the model carried;
+no False filing arises and the gate
+stays where it stood. FICTION is
+untouched. No gate moves. The estimate
+HOLDS (Paper 039, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+038: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -4000,7 +4075,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (536 canonical concepts after Paper 038)
+CLUSTERS (546 canonical concepts after Paper 039)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6356,6 +6431,30 @@ the model is untouched and only the
 readout moves). Standoff map for cluster
 AT (1.2.523-1.2.536): foundations
 1.3.365-1.3.366, defined word 1.3.367.
+
+Paper 039 extends the cluster (Chapter
+57): 1.2.537 Confidence-Driven
+Contrastive Decoding (CCD); 1.2.538
+token-level confidence; 1.2.539 localized
+uncertainty; 1.2.540 the low-confidence
+token; 1.2.541 the semantic anchor;
+1.2.542 the deliberately confused
+reference; 1.2.543 confidence-gated
+intervention; 1.2.544 the dual KV cache;
+1.2.545 anchor masking raises the
+reference's entropy; 1.2.546 trace-level
+confidence separation. The cluster's
+second paper, and its first from outside
+the founding paper's own family: where
+the founding paper finds its reference
+in the trajectory — an earlier state of
+the same run — this one makes its
+reference by damaging the context, and
+where the founding contrast runs at
+every step, this one is gated by
+confidence. Standoff map for the
+extension (1.2.537-1.2.546): foundation
+1.3.368.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -7816,6 +7915,44 @@ attributed; but a paper whose arithmetic
 disagrees with itself would have been
 caught here, and that is a gate the
 tracker did not hold before this filing.
+
+Paper 039 (2026-11-24), a network
+taking-in — the first paper to reach
+the book by reference traversal rather
+than by Will's posting — carries no seal
+and no score: the skim was never asked
+to foresee it, and the signs above are
+not moved by it. Its Index is entered on
+the trend as an unscored point: 10 new
+concepts of 546, 0.0183, an extension
+smaller than the founding it extends,
+as extensions usually are. The sample
+stands closed at twelve of twelve with
+its verdict computed and standing
+(FALSE, at the Paper 036 entry above);
+the rolling mean of the Index miss over
+the last ten scored papers stands
+unchanged at 0.0121, there being no new
+scored paper to move it. What the
+detector notes in this taking-in is of
+another kind: the recomputation check
+first exercised at Paper 038 was run
+again here and earned its keep
+differently — the tables are exact, and
+the check's findings are two sentences
+of prose that say slightly more than
+their tables (57.1.4), a summary range
+looser than its edges and an 'all
+outperform' with one exact tie inside
+it. A tracker that only counted files
+would have missed both; a tracker that
+only read prose would have missed that
+the tables underneath are sound. The
+filing also marks a change in where
+papers come from: the frontier queue is
+now a source of takings-in, and its
+points will accumulate beside the
+posted ones, unscored like them.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -21320,6 +21457,285 @@ model's initialization — deterministic
 starts (Parcae, Looped-Qwen3) use the
 first state in both spaces. Source:
 Paper 038."""),
+       ("scroll", """Concept: Confidence-Driven Contrastive
+Decoding (CCD). Paper 039's method: a
+training-free decoding rule that watches
+the model's own token-level confidence
+(1.2.538) as it generates a reasoning
+trace, and intervenes only where that
+confidence falls into the low tail of its
+recent window — the low-confidence tokens
+(1.2.540). At those positions, and only
+there, the next-token logits are formed
+by contrast (1.2.525): the main
+distribution minus a deliberately
+confused reference (1.2.542), built by
+replacing the context's high-confidence
+tokens — its semantic anchors (1.2.541) —
+with a semantically minimal placeholder,
+held in a second, parallel key-value
+cache (1.2.544). Everywhere else the
+model decodes untouched. The paper's
+name for the idea is thinking by
+subtraction: nothing is added to the
+model; accuracy is gained by subtracting,
+at the uncertain steps, what a damaged
+context would have said. Reported on
+four competition mathematics benchmarks
+across the Qwen3 family and a distilled
+DeepSeek model: gains over standard
+decoding in all twelve dense-model cells
+of its main table, at shorter output
+length on the AIME sets. Source: Paper
+039 (Sections 1-3)."""),
+    ("scroll", """Concept: token-level confidence. Paper
+039's control signal: at each decoding
+step, the confidence of the position is
+the mean log-probability of the model's
+top-k candidate tokens, negated — C_i =
+-(1/k) times the sum of log P_i(j) over
+the k most likely next tokens (the
+paper's Eq. 1, following DeepConf, Fu et
+al. 2025). A high value means the
+distribution is peaked and the model is,
+by its own lights, sure; a low value
+means the choice is spread and locally
+unstable. The measure is read online,
+kept in a sliding window of the last W
+steps, and both of the method's
+thresholds are quantiles of that window
+(1.3.368) — so 'low' and 'high' confidence
+are judged against the trace's own recent
+spread, never against a fixed global
+cut. The signal does double duty in the
+method: its low tail marks where to
+intervene (1.2.540), its high tail marks
+which context tokens are anchors to be
+masked in the reference (1.2.541).
+Source: Paper 039 (Sections 2.1-2.2,
+Appendix A.2)."""),
+    ("scroll", """Concept: localized uncertainty. The
+observation Paper 039 is built on: in a
+long reasoning trace, uncertainty is not
+spread evenly over the tokens. A small
+subset of low-confidence positions
+carries a disproportionate share of the
+errors and of the unnecessary output
+expansion — the trace goes wrong, and
+goes long, at a few identifiable steps,
+while the great majority of steps are
+generated with high confidence and are
+rarely where the damage is done. The
+paper takes the observation from the
+prior literature it cites (entropy- and
+confidence-based studies of reasoning
+traces, its Appendix A.2) and from its
+own trajectory-level analysis: across
+2,880 Qwen3-8B trajectories on AIME 2024,
+the confidence profile separates correct
+from incorrect traces. The methodological
+consequence the paper draws is the one
+its method embodies: an intervention
+budget spent uniformly over the trace is
+mostly spent where nothing is wrong;
+spend it at the low-confidence positions
+(1.2.540) or do not spend it at all.
+Source: Paper 039 (Sections 1, 3.4,
+Appendix A.2)."""),
+    ("scroll", """Concept: the low-confidence token
+(LC-token). In Paper 039's method, a
+generated token whose confidence (1.2.538)
+falls below the intervention threshold —
+the q_cd-th quantile of the sliding
+confidence window — while the decoder is
+inside the reasoning region (the
+model-generated chain of thought,
+question tokens excluded). The LC-token
+is the method's unit of action: it is
+the only position at which the contrast
+is applied (1.2.543), the position whose
+prediction the deliberately confused
+reference (1.2.542) is subtracted from.
+Its complement, the high-confidence token
+(HC-token) — confidence above the window's
+q_r-th quantile — is never intervened on;
+its role is the opposite one, to be
+masked in the reference branch as a
+semantic anchor (1.2.541). Both classes
+are defined relative to the trace's own
+recent window, so the same absolute
+confidence can make a token an LC-token
+in a confident stretch and an ordinary
+token in a troubled one. Source: Paper
+039 (Section 2.2, Eqs. 5-6)."""),
+    ("scroll", """Concept: the semantic anchor. Paper
+039's account of what a high-confidence
+token does inside a reasoning trace: a
+token the model produced with a sharply
+peaked distribution typically draws large
+attention weights at later steps and
+routes a large share of the context's
+information through itself — in the
+paper's terms it anchors the mapping
+from context to logits, strongly
+constraining what can be predicted next
+(its Section 2.4, Eqs. 10-11). Anchors
+are why a damaged reference must be
+damaged at exactly these positions:
+replacing an ordinary token barely moves
+the hidden state, while replacing an
+anchor moves it substantially, because
+the Jacobian of the prediction with
+respect to the anchor's embedding is
+large. The anchor is thus the load-bearing
+token of the trace — the one whose
+removal changes the future — and Paper
+039's reference construction (1.2.542)
+is precisely anchor removal, performed
+only inside the contrastive branch, so
+the main trajectory keeps its anchors
+and only the reference loses them.
+Source: Paper 039 (Section 2.4)."""),
+    ("scroll", """Concept: the deliberately confused
+reference. Paper 039's way of obtaining
+the weak pole that contrastive decoding
+(1.2.525) requires: not a second model,
+not an earlier layer, not a perturbed
+prompt, but the same model reading a
+context in which the high-confidence
+tokens — the semantic anchors (1.2.541)
+— have been replaced by a semantically
+minimal placeholder symbol (the paper
+uses special tokens such as <endoftext>),
+which preserves the sequence's positions
+and structure while removing the dominant
+semantic content. The reference is
+deliberately confused: it is the main
+model with its load-bearing context
+knocked out, so its distribution is
+flatter and less sure (1.2.545), and
+subtracting it at a low-confidence
+position sharpens the main prediction
+exactly where sharpening is needed. The
+reference is manufactured per trace,
+inside a parallel cache (1.2.544), and
+it diverges further from the real
+context with every anchor substituted —
+a confusion that compounds along the
+trace, which the paper does not measure.
+Source: Paper 039 (Sections 2.3, 2.5,
+3.3)."""),
+    ("scroll", """Concept: confidence-gated intervention.
+Paper 039's discipline of when a
+contrastive decoding rule (1.2.525) is
+allowed to fire: only at positions whose
+token-level confidence (1.2.538) falls
+below the intervention quantile of its
+own recent window, and only inside the
+reasoning region. At every other position
+the final logits are the main logits,
+untouched — the method's default state
+is abstention. The gate is what separates
+the method from applying a contrast
+uniformly: a uniform contrast spends its
+distortion on the many confident steps
+that were already right, while the gated
+form concentrates it on the few steps
+where the prediction is locally unstable
+(1.2.539, 1.2.540). Kin in the same
+cluster: the adaptive guidance of Paper
+038, which sets its strength from the
+unguided prediction's top-two margin
+(1.2.529) — a gate on a different signal,
+a margin between two candidates where
+Paper 039 gates on the mean confidence
+of the top-k over a window. Whether the
+two signals mark the same positions is
+open (Q190). Source: Paper 039
+(Sections 2.2-2.3, Eq. 8)."""),
+    ("scroll", """Concept: the dual KV cache. Paper 039's
+mechanism for keeping two contexts alive
+in one decoding run: alongside the main
+key-value cache (1.3.36), which follows
+ordinary autoregressive decoding, the
+method maintains a contrastive cache of
+the same size, encoding the weakened
+context from which the reference
+distribution is read. The contrastive
+cache is updated by its own rule (the
+paper's Eq. 15): at each step inside the
+reasoning region, if the token just
+generated was a high-confidence token,
+the placeholder is written into the
+contrastive cache in its place; otherwise
+the real token is written. The main
+trajectory is therefore never disturbed
+by the substitutions, and the contrastive
+logits are produced from the cache at
+the logit level, with — the paper states
+— no extra attention passes or model
+evaluations beyond the second cache's
+storage. The cost of the reference is
+one cache, not one model. Source: Paper
+039 (Sections 2.5-2.6)."""),
+    ("scroll", """Concept: anchor masking raises the
+reference's entropy. Paper 039's
+theoretical claim for why its reference
+works (its Section 2.4): masking a
+semantic anchor (1.2.541) in the context
+can only remove information about the
+next token, never add it — by the
+data-processing inequality, the mutual
+information between the masked context
+and the next token is no greater than
+between the original context and the
+next token, so the conditional entropy
+under the masked context is no smaller.
+The top-logit margin shrinks in
+expectation, and the reference
+distribution comes out flatter — more
+uncertain — than the main one. That
+flatness is the property the subtraction
+needs: contrastive decoding sharpens the
+main distribution only when the reference
+being subtracted is the less confident
+of the two, so a reference engineered to
+be confused (1.2.542) at exactly the
+anchor positions is, on this account,
+the principled choice rather than a
+heuristic one. The argument is the
+paper's derivation, filed as the paper
+states it; the house has not re-derived
+it. Source: Paper 039 (Section 2.4,
+Eqs. 12-14)."""),
+    ("scroll", """Concept: trace-level confidence
+separation. A result of Paper 039 beyond
+its accuracy tables: after the method's
+interventions, the confidence signal
+itself becomes a better witness. Before
+intervention, the mean token-level
+confidence (1.2.538) of correct and
+incorrect reasoning traces overlaps
+substantially; after intervention, the
+correct traces' mean confidence rises
+slightly (18.89 to 18.98, as printed)
+while the incorrect traces' falls
+(15.25 to 14.70) — the gap between a
+trace that is right and a trace that is
+wrong widens, in both directions at
+once. The paper reads this as the local
+corrections propagating to the whole
+trajectory: stabilizing the uncertain
+steps raises the confidence of traces
+that were heading somewhere true and
+lowers it for traces that were not, so
+confidence after intervention separates
+what confidence before intervention
+could not. The filing notes the use the
+paper points at and does not itself run:
+a verification or reranking signal for
+downstream selection (Q193). Source:
+Paper 039 (Section 3.4)."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -21469,6 +21885,9 @@ Elo rating; the first principal component.
 Added with Paper 038 (2026-11-24):
 foundations 1.3.365-1.3.366 — pass@k; the
 Jensen-Shannon divergence.
+Added with Paper 039 (2026-11-24):
+foundation 1.3.368 — the quantile
+threshold.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -26065,6 +26484,27 @@ and whether an early state can be read out
 at all for the logit form of LoopCD
 (1.2.527) is set by what its coda costs.
 Source: Paper 038."""),
+       ("scroll", """Foundation: the quantile threshold. For
+a set of numbers, the q-th quantile is
+the value below which a fraction q of
+them fall; a threshold set at a quantile
+of a reference set therefore admits a
+fixed proportion of that set, whatever
+the numbers' absolute scale. A quantile
+threshold is relative where an absolute
+threshold is fixed: it moves with the
+reference set it is computed from. Paper
+039's two gates are quantile thresholds
+over a sliding window of recent token
+confidences — the intervention threshold
+at the window's low q_cd-th quantile,
+the masking threshold at its high q_r-th
+quantile — so the share of positions
+intervened on is set by the choice of q,
+while which positions those are follows
+the trace's own local spread. Source:
+the definition as Paper 039 uses it
+(its Sections 2.2 and 2.6)."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -31741,7 +32181,64 @@ savings are bounded by the loop's share of
 the pass — a model whose work sits outside
 the loop has little to halve, and the
 logit form pays its readout back. Home:
-56.1.2; concept 1.2.533. [stated]"""),
+56.1.2; concept 1.2.533. [stated]
+
+CHAPTER 57 (Paper 039 — Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding)
+
+M1 — the CCD decoding loop (the paper's
+Sections 2.2-2.3 and Algorithm 1).
+States: WARM-UP (the confidence window
+not yet full; the thresholds set inert —
+the replacement threshold at +infinity,
+the intervention threshold at -infinity —
+so the loop decodes plainly); ESTIMATE
+(the step's confidence read from the
+main logits as the top-k mean, the
+window updated); GATE (the window's
+quantiles taken; the position classed
+LC, HC or ordinary, inside the reasoning
+region only); CONTRASTED (LC positions
+only: the reference logits read from the
+contrastive cache and fused, (1+alpha)
+main minus alpha reference); EMITTED
+(the token drawn from the final
+distribution; both caches updated; the
+loop returns to ESTIMATE). The gap named
+for the machine: its gate is relative —
+the quantiles are the trace's own, so in
+a uniformly confident trace the loop
+still finds a lowest tail to intervene
+on, whether or not anything there is
+wrong in absolute terms; the machine
+cannot tell a hard trace from an easy
+one, only a position from its
+neighbours. Home: 57.1.2; concepts
+1.2.537, 1.2.538, 1.2.543. [stated]
+
+M2 — the dual-cache maintenance (the
+paper's Section 2.5, Eq. 15). States:
+MAIN (the main cache appends each
+emitted token, ordinary autoregressive
+practice); SUBSTITUTED (inside the
+reasoning region, a high-confidence
+token is written into the contrastive
+cache as the placeholder instead of
+itself); FAITHFUL (every other token is
+written into the contrastive cache as
+itself); READ (at LC positions only, the
+contrastive cache is read for the
+reference logits). The gap named for the
+machine: a substitution is permanent —
+the contrastive cache never recovers
+the anchor it replaced, so the
+reference's confusion compounds along
+the trace with every substitution, and
+late references are read from contexts
+damaged at many points; the paper does
+not measure the compounding. Home:
+57.1.2; concept 1.2.544. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -32161,11 +32658,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 038: 194 state machines are held
-(165 stated, 29 inferred). The filing adds
-two, both stated in the work: the LoopCD
-decoding loop (56.1.2), and the
-depth-halving substitution (56.1.2).
+After Paper 039: 196 state machines are held
+(167 stated, 29 inferred). The filing adds
+two, both stated in the work: the CCD
+decoding loop (57.1.2), and the
+dual-cache maintenance (57.1.2).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -32456,6 +32953,10 @@ literature's own working word, filed as a
 defined word. Its foundations are two:
 pass@k (1.3.365); and the Jensen-Shannon
 divergence (1.3.366).
+
+Paper 039 coined no word for the
+register. Its foundation is one: the
+quantile threshold (1.3.368).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -32476,7 +32977,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 56.3.1 — 55 of them). The raw
+3.3.1, and so on to 57.3.1 — 56 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -33563,9 +34064,55 @@ the count, 536, stands short of the 560
 line and Paper 038 of the Paper 042 line
 set at Pass #24.
 
+
+
+PAPER 039 (2026-11-24) — Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding for LLM Reasoning
+(Tang, Gao, Zhao, Ma, Jin, Yang, Zou), a
+training-free contrastive decoding
+method for ordinary autoregressive
+models: token-level confidence estimated
+online over a sliding window, contrast
+applied only at the low-confidence
+positions, against a reference made by
+replacing the context's high-confidence
+anchors with placeholders in a parallel
+cache. Chapter 57. Cluster AT extended —
+the trajectory as its own reference:
+Confidence-Driven Contrastive Decoding
+(CCD); token-level confidence; localized
+uncertainty; the low-confidence token;
+the semantic anchor; the deliberately
+confused reference; confidence-gated
+intervention; the dual KV cache; anchor
+masking raises the reference's entropy;
+trace-level confidence separation. One
+foundation laid down: the quantile
+threshold (1.3.368). No word filed by
+the tracker. No revision of held
+concepts — contrastive decoding
+(1.2.525) confirmed in its assertions,
+not changed. One claim stands by
+receipt: the house's check of the
+paper's internal arithmetic (57.1.3).
+Questions Q190-Q193 opened; none
+closed. A network taking-in — the first
+by reference traversal: no seal, no
+score, the pre-registered sample
+untouched (it closed at Paper 036). The
+Novelty Index stands at 0.0183 and the
+Oracle holds, about 75%, entered in the
+ledger only, on the grounds at 1.1.4.
+Its author check stands at 57.1.6. No
+restructuring pass fell due: the count,
+546, stands short of the 560 line and
+Paper 039 of the Paper 042 line set at
+Pass #24.
+
 NEXT: the next restructuring pass falls due
 at Paper 042 or 560 canonical concepts;
-questions stand open at Q189.
+questions stand open at Q193.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -34971,8 +35518,133 @@ concepts standing attributed
 (1.2.523-1.2.536) and the four questions
 (Q186-Q189). (Paper 038.)
 
-THE COUNT: 172 named researchers and three companies — 133
-across the 38 papers and Fringe F001; 38 named for the studies
+PAPER 039 — Lexiang Tang (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6).
+Co-first author and the paper's
+submitting author, at Peking University;
+prior work includes the VisFlow
+hallucination-mitigation paper (Tang et
+al. 2025) with Yang, Ma and Zou. No tie
+to phext or to Will found — the work
+holds no phext term, and no use of the
+work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 14, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(57.1.3); Unknown +14 — the ten new
+concepts standing attributed
+(1.2.537-1.2.546) and the four questions
+(Q190-Q193). (Paper 039.)
+
+PAPER 039 — Weihao Gao (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6).
+Co-first author, at Peking University.
+No tie to phext or to Will found, on the
+same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+14, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0). The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (57.1.3); Unknown
++14 — the ten new concepts standing
+attributed (1.2.537-1.2.546) and the
+four questions (Q190-Q193). (Paper 039.)
+
+PAPER 039 — Bingchen Zhao (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6). At
+the University of Edinburgh — the
+paper's only author outside Peking
+University. No tie to phext or to Will
+found, on the same checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+14, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0). The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (57.1.3); Unknown
++14 — the ten new concepts standing
+attributed (1.2.537-1.2.546) and the
+four questions (Q190-Q193). (Paper 039.)
+
+PAPER 039 — Lu Ma (Chapter 57), CHECKED
+2026-11-24 (record: 57.1.6). At Peking
+University; also a co-author of the
+VisFlow paper. No tie to phext or to
+Will found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 14, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0). The increments are this filing's
+own, carried whole: True +1 — the
+verified internal arithmetic (57.1.3);
+Unknown +14 — the ten new concepts
+standing attributed (1.2.537-1.2.546)
+and the four questions (Q190-Q193).
+(Paper 039.)
+
+PAPER 039 — Qiao Jin (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6). At
+Peking University. No tie to phext or to
+Will found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 14, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0). The increments are this filing's
+own, carried whole: True +1 — the
+verified internal arithmetic (57.1.3);
+Unknown +14 — the ten new concepts
+standing attributed (1.2.537-1.2.546)
+and the four questions (Q190-Q193).
+(Paper 039.)
+
+PAPER 039 — Bang Yang (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6).
+Correspondence author, at Peking
+University; also a co-author of the
+VisFlow paper. No tie to phext or to
+Will found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 14, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0). The increments are this filing's
+own, carried whole: True +1 — the
+verified internal arithmetic (57.1.3);
+Unknown +14 — the ten new concepts
+standing attributed (1.2.537-1.2.546)
+and the four questions (Q190-Q193).
+(Paper 039.)
+
+PAPER 039 — Yuexian Zou (Chapter 57),
+CHECKED 2026-11-24 (record: 57.1.6).
+Correspondence author, at Peking
+University; the author list's last name,
+as on the VisFlow paper. No tie to phext
+or to Will found, on the same checks.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 14, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0). The increments are this filing's
+own, carried whole: True +1 — the
+verified internal arithmetic (57.1.3);
+Unknown +14 — the ten new concepts
+standing attributed (1.2.537-1.2.546)
+and the four questions (Q190-Q193).
+(Paper 039.)
+
+THE COUNT: 179 named researchers and three companies — 140
+across the 39 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -34989,10 +35661,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 46 checks stand run
+S002 and the long tail of Study S005. 47 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037 and 038, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038 and 039, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -59768,6 +60440,474 @@ the defined word coda (1.3.367), filed by
 the tracker at this chapter. The claims of
 earlier chapters, cited as concepts where
 the chapter uses them, stand at their own
+coordinates and are not restated here."""),
+    ("chapter", """# Chapter 57 — Paper 039: Thinking by Subtraction (Tang, Gao, Zhao, Ma, Jin, Yang & Zou)
+
+THE DELTA. Concepts 1.2.537-1.2.546 are
+new at this chapter (ten): Confidence-
+Driven Contrastive Decoding (CCD);
+token-level confidence; localized
+uncertainty; the low-confidence token;
+the semantic anchor; the deliberately
+confused reference; confidence-gated
+intervention; the dual KV cache; anchor
+masking raises the reference's entropy;
+trace-level confidence separation. No
+held concept is revised. One foundation
+is laid down: the quantile threshold
+(1.3.368). No word is filed by the
+tracker at this chapter.
+
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference: contrastive decoding along
+the recurrence — founded at Paper 038,
+rather than founding a new cluster. The
+grounds: the work is a decoding rule of
+the same family the cluster was founded
+to hold — one model, two distributions
+at one step, the choice moved away from
+the weaker pole (1.2.525) — the model
+untouched, nothing built or kept between
+runs. Its two differences from the
+founding paper are differences inside
+the family, and each is filed as its
+own concept rather than as a new
+country: the reference is not found in
+the trajectory (an earlier state of the
+same run) but made, by damaging the
+context (1.2.542); and the contrast is
+not applied at every step but gated, by
+token-level confidence (1.2.543). Held
+concept 1.2.525 (contrastive decoding)
+is NOT revised: it asserts a form — a
+strong distribution moved away from a
+weaker, aligned reference — and lists
+the known ways of getting a reference as
+costing something; this paper is a new
+instance of the form and a new way of
+getting the reference, and the concept's
+assertions stand as written. The new
+way is filed at 1.2.542.
+
+THE STRATUM. Paper 039 is the tracker's
+first NETWORK taking-in: it was not
+posted and not sampled. Will directed
+the corpus's reference network ingested
+(2026-11-24), and this work stood in the
+bibliography of Chapter 56's paper,
+entering the frontier queue at rank 5 —
+the four items above it deferred for
+want of a politely fetchable source, as
+the network record states. It is outside
+the pre-registered sample (closed at
+Paper 036); no seal stands for it and no
+score is computed. It was fetched once,
+politely, from arXiv in HTML form.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: ten new
+canonical concepts of 546 standing after
+it, no revisions — 10/546 = 0.0183.
+
+THE AXIS: no. The filing extends a held
+cluster on its own ground; no held
+concept is re-read, no prior paper's
+substance is reinterpreted, and the one
+held concept the work touches (1.2.525)
+is confirmed in its assertions rather
+than changed. The axis stands untested,
+as it has stood through the takings-in
+since the sample closed.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+CCD decoding loop; the dual-cache
+maintenance), bringing the held count to
+196 (167 stated, 29 inferred).
+
+One claim stands by receipt at this
+chapter: the house's check of the
+paper's internal arithmetic (57.1.3).
+Its author check stands at 57.1.6."""),
+    ("scroll", """THE WORK. Lexiang Tang, Weihao Gao,
+Bingchen Zhao, Lu Ma, Qiao Jin, Bang
+Yang and Yuexian Zou (Peking University;
+Zhao at the University of Edinburgh),
+'Thinking by Subtraction:
+Confidence-Driven Contrastive Decoding
+for LLM Reasoning', arXiv:2602.18232v1
+[cs.CL], 20 February 2026 — read entire
+in HTML form (appendices included) on
+2026-11-24. Tang and Gao are co-first
+authors; correspondence to Yang and Zou.
+Code is promised at
+github.com/bolo-web/CCD; the house has
+not examined it.
+
+THE METHOD (the paper's Sections 2-3).
+Reasoning uncertainty is localized
+(1.2.539): a small subset of
+low-confidence tokens drives errors and
+output expansion. The method, CCD
+(1.2.537), estimates token-level
+confidence online (1.2.538), keeps the
+last W confidences in a sliding window,
+and takes both of its thresholds as
+quantiles of that window (1.3.368). A
+position inside the reasoning region
+whose confidence falls below the
+window's q_cd-th quantile is an
+LC-token (1.2.540); only there does the
+method intervene. The intervention is a
+contrast (1.2.525): a reference
+distribution is read from a contrastive
+context in which the high-confidence
+tokens — the semantic anchors (1.2.541)
+— have been replaced by a semantically
+minimal placeholder, and the final
+logits are (1+alpha) times the main
+logits minus alpha times the reference
+logits. The reference lives in a dual
+KV cache (1.2.544), updated by its own
+rule, so the main trajectory is never
+disturbed. Before the window fills, the
+thresholds are set so nothing intervenes
+and nothing is masked: the method warms
+up as plain decoding. The paper's
+Algorithm 1 states the loop entire.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The CCD
+decoding loop: WARM-UP (window not yet
+full; thresholds inert) gives way to the
+per-token cycle ESTIMATE (confidence
+read from the main logits, window
+updated), GATE (window quantiles
+computed; the position classed LC,
+HC or ordinary), CONTRAST (at LC
+positions only, the reference logits
+read from the contrastive cache and
+fused), EMIT (the token drawn from the
+final distribution; both caches
+updated). (ii) The dual-cache
+maintenance: the main cache appends the
+emitted token as usual; the contrastive
+cache appends the placeholder in place
+of any high-confidence token inside the
+reasoning region, and the real token
+otherwise.
+
+THE THEORY (Section 2.4). High-confidence
+tokens act as semantic anchors: large
+attention weights, large Jacobians.
+Masking an anchor perturbs the hidden
+state substantially, and by the
+data-processing inequality can only
+reduce the context's information about
+the next token — so the reference's
+conditional entropy is no smaller and
+its top-logit margin smaller in
+expectation (1.2.545). A flatter
+reference is what a subtraction needs:
+contrast sharpens the main distribution
+only against a less confident pole.
+
+THE EXPERIMENTS (Section 3). Four
+competition mathematics benchmarks —
+AIME 2024, AIME 2025, BRUMO 2025, HMMT
+2025 — under Mean@8 accuracy, a single
+trajectory per input, no ensembling.
+Models: Qwen3-4B, 8B, 14B, 32B (the main
+table reports 4B-14B), the MoE
+Qwen3-30B-A3B, and DeepSeek-R1-Distill-
+Qwen-1.5B, all without fine-tuning.
+Baselines: standard sampling and MTI.
+CCD improves on the base decoder in all
+twelve dense-model cells of the main
+table (gains 1.66 to 5.00 points) and
+stands comparable to MTI (eight cells
+won, one tied, three lost, on the
+house's count at 57.1.3). On AIME 2025
+the MoE model gains 2.92 points and the
+distilled 1.5B gains 2.49. Ablations:
+the gains hold across four threshold
+settings and transfer across benchmarks
+without retuning; masking high-confidence
+tokens induces a higher-entropy
+reference than masking mid- or
+low-confidence ones; semantically
+minimal placeholders give the most
+stable signal. Analyses: the mean
+confidence of intervened positions rises
+from 6.355 to 6.673; correct and
+incorrect traces separate further after
+intervention (1.2.546); responses on the
+AIME sets grow substantially shorter and
+thinking-token frequency falls, while
+HMMT and BRUMO lengths are preserved.
+A case study (Appendix B.1) shows the
+base decoder settling on a wrong answer
+(271) where CCD's trace reaches the
+right one (821) on an AIME 2025
+combinatorics problem.
+
+THE LIMITATIONS, as the paper states
+them (Section 4): the evaluation is
+mathematical reasoning only, and
+general-domain effectiveness remains
+unexplored; the models are text-only,
+and the multimodal extension is future
+work. An impact statement notes the
+method inherits its base models' biases
+and could make wrong content more
+convincing if deployed irresponsibly."""),
+    ("scroll", """THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables; the check script and its run
+record are kept with the taking-in).
+Table 1 (Mean@8, Qwen3-4B/8B/14B across
+AIME24, AIME25, BRUMO25, HMMT25): all
+twelve CCD-over-Base gains are positive
+as the paper claims, running from +1.66
+(Qwen3-14B, HMMT25) to +5.00 (Qwen3-8B
+AIME24 and Qwen3-14B AIME25). Against
+MTI in the same table, CCD wins eight
+cells, ties one (Qwen3-14B AIME24, 81.67
+each) and loses three — the paper's
+'comparable to MTI' stands as printed.
+Table 2's two printed deltas are exact:
+85.00 - 82.08 = +2.92 (MoE, AIME25) and
+24.57 - 22.08 = +2.49 (distilled 1.5B).
+Table 3 (threshold ablation, AIME25):
+eleven of the twelve configuration
+cells stand strictly above their Base
+row and none below; the exception is an
+exact tie, recorded at 57.1.4. Section
+3.4's printed means are internally
+consistent as differences: the
+low-confidence positions' mean confidence
+rises by 0.318 (6.355 to 6.673); correct
+traces rise by 0.09 and incorrect traces
+fall by 0.55, so the separation the
+paper reports widens by 0.64 in total.
+The paper's claims agree with its tables
+at every point checked, bar the two
+prose loosenesses recorded at 57.1.4."""),
+    ("scroll", """CAVEATS ON THIS FILING. (i) Two
+prose-versus-table loosenesses, found by
+the house check at 57.1.3 and filed
+here, neither rising to a False filing.
+Section 3.2.1 states that on Qwen dense
+models from 4B to 14B 'CCD improves
+Mean8 accuracy by approximately 3-5%
+over the Base method': eight of the
+twelve cells do fall in 3-5, but the
+14B row runs +2.09, +2.16 and +1.66 on
+three of its four benchmarks and the 8B
+BRUMO cell +2.92 — the family's true
+range is 1.66 to 5.00, and 'approximately'
+carries the claim only loosely.
+Section 3.3 states that under all four
+threshold settings the configurations
+'consistently outperform the Base
+decoding' on AIME25: eleven of the
+twelve cells do, but the (2,5) setting
+at Qwen3-8B ties Base exactly at 67.91 —
+a tie at printed precision, not an
+outperformance. (ii) The evaluation is
+four mathematics benchmarks and nothing
+else; every accuracy claim in this
+chapter is a claim about competition
+mathematics, and the paper itself names
+the general-domain question as open
+(Q192). (iii) The method's thresholds
+were fixed at their best AIME25 values
+and then frozen for the other
+benchmarks — a stated design the paper
+reports openly, which makes the
+cross-benchmark numbers a transfer
+result rather than a tuned one, and is
+recorded here so the filing does not
+read them as either more or less than
+that. (iv) The results are the paper's
+own runs, attributed; the house checked
+the paper's arithmetic against its
+tables, not the benchmarks themselves,
+and has not examined the promised code.
+(v) The theory at 1.2.545 is the paper's
+derivation, filed as stated; the house
+has not re-derived it."""),
+    ("scroll", """QUESTIONS OPENED AT THIS CHAPTER.
+Q190: the two gates of cluster AT — do
+they mark the same positions? Paper
+038's adaptive form sets its strength
+from the unguided prediction's top-two
+margin (1.2.529); Paper 039 gates on the
+mean confidence of the top-k over a
+sliding window (1.2.543). Where the two
+signals disagree about a position, which
+gate is right — and does a gated
+trajectory contrast (LoopCD fired only
+at low-confidence positions) keep its
+gains at still lower cost? Q191: the
+anchor account (1.2.545) is tested in
+one direction only — masking anchors in
+the reference helps. The same account
+predicts that masking them in the MAIN
+branch should hurt, by the same
+mechanism. The paper does not run that
+control; until someone does, the anchor
+theory rests on the direction that
+flatters it. Q192: does the method's
+gain survive off mathematics — code,
+factual question-answering, open-ended
+reasoning? The paper names the question
+itself as its first limitation; its
+thresholds and its placeholder are
+tuned on competition mathematics, and
+nothing in the filing answers for other
+ground. Q193: the widened trace-level
+confidence separation (1.2.546) is
+offered by the paper as a signal for
+downstream verification and reranking,
+and not used for either in the paper.
+Does selecting on post-intervention
+confidence beat DeepConf-style filtering
+on the confidence of the unintervened
+trace — the comparison that would make
+the separation a tool rather than an
+observation?
+
+NOVELTY BY AUTHOR. Each of the seven
+authors carries this filing's increments
+in full: True +1 (the house's verified
+check of the paper's internal
+arithmetic, 57.1.3 — one claim carried
+whole), False +0, Unknown +14 (the ten
+new concepts standing attributed,
+1.2.537-1.2.546, and the four questions,
+Q190-Q193), Fiction +0. The running
+vectors stand at 1.5.6."""),
+    ("scroll", """AUTHOR CHECK 47 (charter rule 15) —
+Tang, Gao, Zhao, Ma, Jin, Yang, Zou.
+Run by Emise at intake, 2026-11-24.
+Four legs. (1) The paper was read
+entire in HTML form at arXiv:2602.18232v1
+and searched for 'phext', 'scroll',
+'coordinate addressing', 'Exocortex',
+'Mirrorborn', 'CYOA' and 'SBOR': no
+occurrence of any of them in the work
+(the only 'scroll' matches in the raw
+page are the arXiv site's own stylesheet
+text, not the paper's). Its references
+were read with it: the work descends
+from contrastive decoding (Li et al.
+2023), DoLa (Chuang et al. 2023),
+DeepConf (Fu et al. 2025) and the MTI
+baseline it compares against — a field
+lineage, fully cited. (2) The web was
+searched for the authors and for their
+names with phext: no tie; their public
+record is machine-learning research at
+Peking University and the University of
+Edinburgh (Tang's prior work includes
+the VisFlow hallucination-mitigation
+paper with Yang, Ma and Zou). (3) Will's
+Twitter archive (download of 2026-11-21,
+33,063 tweets) was searched for all
+seven names and for the paper's title:
+no author found, no title found. (4)
+Citation descent: no work of Will's
+stands in the paper's references, and no
+term, frame or construction of Will's is
+used in the work, with or without
+naming. Verdict: no evidence found."""),
+    ("section", """# The standoff — Paper 039 (Chapter 57) against the book
+
+Paper 039 extends cluster AT, founded at
+the chapter before it, and the standoff
+is first a standoff inside the cluster.
+Against LoopCD (1.2.526), its sibling:
+the two rules share the family's form —
+one model, a strong distribution and a
+weaker aligned reference, the choice
+moved away from the weak pole (1.2.525) —
+and differ in where the weak pole comes
+from and when the rule fires. LoopCD
+finds its reference inside the run: the
+first recurrent state, the same token
+predicted earlier by the same network.
+CCD makes its reference: the same model
+reading a context whose anchors have
+been replaced by placeholders (1.2.542).
+LoopCD contrasts at every token and
+modulates by a margin (1.2.529); CCD
+contrasts only where its confidence
+gate opens (1.2.543). Neither reduces to
+the other: a looped model could run both
+contrasts at once, and a dense model —
+CCD's whole test set — has no recurrence
+for LoopCD to read. Twenty-six links run
+among this chapter's concepts and the
+cluster's held ones, and none out of
+cluster AT."""),
+    ("scroll", """Neighbours weighed and held apart, as at
+the cluster's founding. J (the look back
+inside a run) is held apart on the
+founding's grounds, unchanged: J keeps
+states for the forward pass itself,
+where this work keeps a second context
+only to read a reference from it, and
+the model it runs on has no recurrence
+to look back through. AP (reasoning kept
+as code) is held apart: nothing here is
+built, kept, or executed between runs —
+the only artifact of a run is its trace,
+and the second cache is discarded with
+it. B (a harness reshaped while running)
+is held apart: the model is untouched,
+no component is rewritten, and the only
+thing that moves is the readout at the
+gated positions. The nearest held
+machinery outside the cluster is
+DeepConf's, which the paper cites and
+the book does not hold: DeepConf filters
+whole traces on confidence after or
+during generation, where CCD corrects
+single tokens inside the trace — the
+difference between judging a trajectory
+and repairing it, and the comparison
+Q193 asks to have run."""),
+    ("section", """# Standoff references — Paper 039 stands on these foundations
+
+The work: Lexiang Tang, Weihao Gao,
+Bingchen Zhao, Lu Ma, Qiao Jin, Bang
+Yang and Yuexian Zou, 'Thinking by
+Subtraction: Confidence-Driven
+Contrastive Decoding for LLM Reasoning',
+arXiv:2602.18232v1 [cs.CL], 20 February
+2026 — read entire in HTML form
+(appendices included) on 2026-11-24, as
+recorded at 57.1.1 and 57.1.3. It entered
+the book by reference traversal: cited
+in the bibliography of Chapter 56's
+paper, queued at rank 5 of the frontier
+the corpus's references make, the first
+taking-in of the network Will directed
+ingested.
+
+Foundations and words laid down by this
+chapter: the quantile threshold
+(1.3.368), filed by the tracker at this
+chapter. No defined word is filed. The
+claims of earlier chapters, cited as
+concepts where the chapter uses them —
+contrastive decoding (1.2.525) and the
+guidance strength (1.2.529) of cluster
+AT, the key-value cache (1.3.36) among
+the foundations — stand at their own
 coordinates and are not restated here."""),
 ]
 
