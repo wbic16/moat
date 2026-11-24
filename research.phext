@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v54 (after Paper 040, 2026-11-24)
+# World-model narrative — v55 (after Paper 041, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1838,6 +1838,37 @@ than trained, and integrated rather than
 read. The same pass writes the owed
 Chapter 50 addendum at 50.1.7. Author
 check: no evidence.
+
+Paper 041: Ephyra — Alperen Keles of
+Datadog, posted by Will as an
+engineering blog post with its companion
+paper (arXiv:2611.23282) read beside it:
+a property-based testing library rebuilt
+for the age of coding agents, in which
+the engineer writes the property and the
+agent writes — and keeps rewriting,
+against measured coverage — the
+generator that hunts for its violation.
+Across the campaigns the work reports
+hundreds of previously unknown bugs in
+the best-tested systems in open source,
+among them a Lean 4 pattern-matching
+defect in which the evaluator and the
+kernel agreed on a wrong result — a
+cross-reference to Chapter 50's thread,
+filed with its layer distinction stated
+and expressly not as evidence about the
+Riemann claim. The house read four of
+the named upstream reports entire,
+counted two of the repository's indexes,
+and recomputed the paper's arithmetic:
+its bug counts are exact, its dollar
+figures carry a one-dollar rounding
+grain, and the blog's larger totals
+stand attributed. Filed as Chapter 59,
+founding cluster AU: the generator as
+the optimized artifact. Author check: no
+evidence.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2775,6 +2806,15 @@ Training-Free Looped Transformers
 (arXiv:2605.23872v1 [cs.LG], 2026).
 Chapter: 1.1.1/1.1.1/58.1.x (synthesis at
 58.2.x)
+
+Paper 041: Alperen Keles, Ephyra: A New
+Agentic Property-Based Testing Library
+(Datadog engineering blog, 2026-11-24);
+companion paper: Ephyra: A
+Property-Based Testing Framework for the
+LLM Era (arXiv:2611.23282v1 [cs.SE],
+2026). Chapter: 1.1.1/1.1.1/59.1.x
+(synthesis at 59.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4067,6 +4107,39 @@ estimate HOLDS (Paper 040, ~75%, 68-82):
 039: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+Paper 041 is a Will-posted taking-in —
+an engineering blog post with its
+companion paper — outside the sample; no
+seal stands for it and no score is
+computed. Its Novelty Index is computed
+from the filed delta as ledger
+bookkeeping: 14 new canonical concepts
+of 574 (no revisions), 14/574 = 0.0244.
+The paper founds cluster AU, the
+generator as the optimized artifact. The
+gates, argued on the evidence of this
+filing: TRUE is exercised by the house's
+verification of the work's public record
+(59.1.3) — four upstream reports read
+entire against the blog's account of
+them, two repository indexes counted,
+the paper's arithmetic recomputed — and
+was already met; a met gate does not
+move for being exercised again. UNKNOWN
+is exercised on new ground, a cluster
+founded, and was already met. FALSE is
+not exercised: the filing's tensions —
+totals that outrun the refereed-form
+snapshot, datings weaker on the record
+than in the blog — file as caveats at
+59.1.4, not as refuted claims the model
+carried. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 041,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+040: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -4182,7 +4255,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (560 canonical concepts after Paper 040)
+CLUSTERS (574 canonical concepts after Paper 041)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6589,6 +6662,54 @@ trajectory itself, integrating the
 block's field to its trained endpoint.
 Standoff map for the extension
 (1.2.547-1.2.560): foundation 1.3.369.
+
+CLUSTER AU — THE GENERATOR AS THE
+OPTIMIZED ARTIFACT: PROPERTY-BASED
+TESTING WITH AGENTS IN THE LOOP (founded
+at Paper 041, 2026-11-24): 1.2.561
+Ephyra; 1.2.562 the generator as the
+optimized artifact; 1.2.563 inductive
+generator rewriting; 1.2.564 coverage
+hill-climbing; 1.2.565 generator
+synthesis against a validity predicate;
+1.2.566 the minimal reproducer; 1.2.567
+Ternary Logic Partitioning; 1.2.568
+direct state construction; 1.2.569
+pattern-literal conflation; 1.2.570 the
+fall-through match; 1.2.571 exponential
+rewriting by copying; 1.2.572 constant
+folding through a narrower type;
+1.2.573 reward hacking of the guiding
+metric; 1.2.574 the closed-loop
+campaign. A field the book had not
+entered: no concept before this filing
+was a testing rule, and none made the
+test's own generator the artifact an
+agent improves. The country is the
+arrangement — a stated property as the
+oracle, a generator rewritten inductively
+against measured coverage, a shrunk
+counterexample as the unit a report
+carries — and the defect classes its
+campaigns surfaced in the wild.
+Neighbours weighed and held apart at the
+founding (59.1.1, 59.2.2): AC (search
+over executions — a thin oracle and a
+hand-built workload, against a stated
+property and a self-rewriting driver),
+AP (reasoning kept as code — an artifact
+kept to reason with, against an
+instrument spent on another program's
+faults), AT (the trajectory as its own
+reference — no trajectory; the reference
+is stated before the run), AK (the
+format country — one target's predicate
+is a format; the claims are about the
+loop), B (a harness reshaped while
+running — the tests are reshaped between
+runs; the system under test, never).
+Standoff map for cluster AU
+(1.2.561-1.2.574): foundation 1.3.370.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -8132,6 +8253,52 @@ last three passes carried: the Chapter
 50 addendum tightening the step for
 1.2.460 stands written at 50.1.7, in
 this same pass.
+
+Paper 041 (2026-11-24), a Will-posted
+taking-in — an engineering blog post
+with its companion paper — carries no
+seal and no score: the skim was never
+asked to foresee it. Its Index is
+entered on the trend as an unscored
+point: 14 new concepts of 574, 0.0244 —
+a cluster founded entire, priced like
+the foundings before it. The sample
+stands closed at twelve of twelve with
+its verdict computed and standing
+(FALSE, at the Paper 036 entry above);
+the rolling mean of the Index miss over
+the last ten scored papers stands
+unchanged at 0.0121, there being no new
+scored paper to move it. What the
+detector notes here is the recomputation
+check's fourth exercise, and a change in
+its shape: the last three exercises
+recomputed a paper's own tables; this
+one verified a work's claims against a
+public record outside the work — four
+upstream reports read entire in their
+own trackers, a maintainer's root cause
+and dating taken from his own reply, two
+repository indexes counted against the
+README's figures, and the paper's
+arithmetic recomputed besides (its bug
+counts exact; its dollar totals off by
+one in the rounding grain). The yield is
+a new shape again: a blog whose totals
+outrun its own refereed-form snapshot,
+both standing, the difference filed as a
+caveat rather than a fault (59.1.4). A
+tracker that only recomputed would have
+certified the paper and missed the blog;
+a tracker that only read the blog would
+have filed 535 on say-so. The check now
+has four exercises and four different
+yields, and the pattern across them
+holds and widens: in this stream, the
+record outside the text is more careful
+than the text that presents it — and
+this time the record was public enough
+to read.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -22124,6 +22291,349 @@ are smaller than its selection suite's
 noise is exposed to the same
 manufacture. Source: Paper 040
 (Appendices G.5, P).
+Concept: Ephyra. A property-based
+testing library in Rust, built at
+Datadog Systems Research and designed
+from scratch for agentic use (1.3.370):
+the testing loop is not fixed but
+composed by the user from four building
+blocks — generate, mutate, shrink, run —
+inherited from the programmable-PBT line
+(Keles et al., Programmable
+Property-Based Testing, 2026);
+observability is a first-class
+primitive, coverage and input statistics
+emitted in the OpenPBTStats form for the
+agent that steers; and the components
+are meant to be synthesized and checked,
+not only written (1.2.565). It ships
+with a command-line tool (ephyra check,
+ephyra test), a regression memory — a
+failure is remembered by seed and
+replayed first on the next run — and
+case studies against real systems.
+Experimental, and not a supported
+Datadog product, by its authors' own
+statement. Source: Paper 041 (the blog
+post; the companion paper, Sections
+1-3).
+Concept: the generator as the optimized
+artifact. In classical property-based
+testing (1.3.370) the generator is
+infrastructure — written once, by hand,
+at significant cost in time and
+expertise — and the search spends itself
+on the inputs it emits. The agentic form
+inverts the expenditure: the generator
+is the artifact under optimization, a
+program an agent rewrites against
+execution feedback, and the inputs are
+its exhaust. The inversion rests on a
+measured premise the work cites from its
+own evaluation line (ETNA): the quality
+of the generator has a significant
+effect on bug-finding performance — the
+generator, not the sample count, is
+where testing power lives. What the
+engineer still supplies is the property;
+everything downstream of it is machine
+work. Source: Paper 041 (blog; companion
+paper, Sections 1-2).
+Concept: inductive generator rewriting.
+The repository's own distinction between
+its method and coverage-guided fuzzing:
+a fuzzer is deductive — it mutates
+promising inputs, deriving new cases
+from cases already seen. Ephyra is
+inductive — it rewrites the generator
+with a hypothesis about where promising
+inputs live, deriving the cases from a
+changed rule for making them. A mutation
+can only reach inputs near a seed; a
+rewrite can move the whole distribution
+— add a feature to the generator's
+vocabulary, change a weighting, construct
+a kind of state no seed resembled. The
+price is symmetric: a rewrite can also
+move the distribution away from where
+the bugs are, which is why the rewriting
+is steered by measurement (1.2.564) and
+can be gamed by it (1.2.573). Source:
+Paper 041 (the repository's README;
+companion paper, Section 1).
+Concept: coverage hill-climbing. The
+steering loop of agentic property-based
+testing: run the generator, measure the
+code coverage and the input statistics
+its executions reach, rewrite the
+generator to reach new regions, repeat.
+The dynamics the blog's SQLite account
+makes visible: each feature added to the
+generator's vocabulary exposes bugs not
+only in that feature's implementation
+but in its interactions with every
+feature already under test — the
+reachable fault surface grows with the
+vocabulary's combinations, so the climb
+keeps finding new ground long after a
+fixed generator's returns flatten. The
+engineer may steer the climb
+interactively (the open loop) or leave
+it to the agent (1.2.574). Source:
+Paper 041 (blog; companion paper,
+Sections 2.3 and 4).
+Concept: generator synthesis against a
+validity predicate. Rather than
+hand-writing a generator, state what its
+outputs must satisfy — an arbitrary
+functional predicate, such as 'is a
+valid SQLite file', operationally PRAGMA
+integrity_check — and synthesize a
+generator that satisfies it, with
+shrinkers and mutators synthesized
+correct-by-construction against the same
+predicate and validated against the
+generator. The library's checker (ephyra
+check) verifies the components before
+they are trusted: generated values
+satisfy the predicate; the first shrink
+candidates differ from the value and
+stay valid; repeated shrinking stays
+valid, never revisits a value, and
+settles; mutants stay valid; every
+metric is finite. Synthesis is what lets
+a campaign begin from a specification of
+valid states rather than from a seed
+corpus. Source: Paper 041 (companion
+paper, Sections 1 and 3).
+Concept: the minimal reproducer.
+Property-based testing's claim-bearing
+unit: when a generated input violates a
+property, shrinking reduces it —
+deleting, simplifying, zeroing — until a
+small input still exposes the failure,
+and that input, not the campaign, is
+what a bug report carries. In this work
+the mechanism is load-bearing at scale:
+every reported bug was validated with a
+minimal reproducer before it went
+upstream, the stated reason agent-found
+bugs could be maintainer-actionable in
+bulk — the SQLite corruption is three
+DELETE statements, the OCaml crash a
+twelve-line program, the PostgreSQL
+blowup a single nested query. A find
+without its reproducer is an anecdote;
+with it, a receipt. Source: Paper 041
+(blog; companion paper, Section 4 and
+Appendix A).
+Concept: Ternary Logic Partitioning. A
+metamorphic property of SQL's
+three-valued logic, prior art by Manuel
+Rigger and Zhendong Su (2020), used by
+this work as a ready-made oracle for
+five database systems: take a query and
+a predicate; every row falls into
+exactly one of three classes — the
+predicate is TRUE for it, FALSE for it,
+or NULL for it — so the query restricted
+to each class, taken together, must
+return exactly the query's unrestricted
+result. Any mismatch is a bug in the
+engine, found without knowing the
+correct answer in advance: the property
+is the oracle. Its sibling in the same
+literature, NoREC, compares a query's
+result against its unoptimized
+re-execution. The filing credits the
+property to its makers; the work's
+contribution is running it under
+agent-improved generators (1.2.564).
+Source: Paper 041 (blog; companion
+paper, Section 4.1); the property
+itself, Rigger and Su (2020).
+Concept: direct state construction. A
+generation strategy that builds the
+system under test's valid states
+directly — here, valid random SQLite
+files constructed from scratch — and
+then generates interactions against the
+constructed state, instead of reaching
+states by interacting from an empty
+start. The reachable-state gap is the
+point: sequences of ordinary operations
+concentrate on the states ordinary use
+produces, and the faults that live in
+unvisited layouts — a two-level index
+b-tree whose divider is a minimal cell,
+in the found case — wait for a state no
+interaction path assembles. The strategy
+is the generator-side form of synthesis
+against a validity predicate (1.2.565):
+the predicate says what a valid state
+is; construction samples the whole of
+that space, not the path-connected part.
+Recorded in the finder's own words on
+the upstream thread. Source: Paper 041
+(the SQLite forum thread; companion
+paper, Sections 2.1 and 4.1).
+Concept: pattern-literal conflation. A
+defect class in compiled pattern
+matching: the matcher compares pattern
+literals as written — as syntax — rather
+than by the value they denote under the
+type's own equality, so two spellings of
+one value are treated as different
+patterns and a matching alternative is
+skipped. The found instance (Lean 4,
+issue 16198): the patterns 5 and 5.0 on
+a Float, and 16777216 against 16777217
+on a Float32 — the same value at the
+type's precision — were kept apart by
+comparisons in the match compiler
+(values.contains; v == value) that are
+sound for Nat, String and Char, where
+distinct literals are distinct values,
+and wrong for floats. Because the defect
+sits in the elaborated matcher, every
+consumer of the elaboration inherits it:
+the issue's own sentence is that #eval,
+compiled code and the kernel all agree
+on the wrong result, and decide
+accordingly proves a true equation
+false. The class generalizes:
+literal-pattern compilation is sound
+only where literal identity and value
+identity coincide. Source: Paper 041
+(blog; leanprover/lean4 issue 16198,
+read entire by the house).
+Concept: the fall-through match. A
+defect class in compiled pattern
+matching, sibling to pattern-literal
+conflation (1.2.569): the language
+promises that a match no alternative
+covers raises a failure — OCaml's
+Match_failure, by its reference manual —
+but the compiled matcher omits the
+failure path for a shape of match, here
+a non-exhaustive match over pairs of
+integers, and control falls through the
+match into a wild jump: safe source
+code, warned at compile time as
+non-exhaustive, crashes with an illegal
+instruction or a segmentation fault
+instead of raising. Where conflation
+corrupts which branch is taken, the
+fall-through corrupts what happens when
+none is: the exhaustiveness warning
+exists at compile time, but the runtime
+contract it guards is the compiled
+code's to keep. Found by generated tests
+in OCaml 5.4.1 and 4.14.4 alike; the
+blog dates the defect's life at 24
+years, an attribution the filing carries
+as such. Source: Paper 041 (blog;
+ocaml/ocaml issue 15185, read by the
+house).
+Concept: exponential rewriting by
+copying. A defect class in term
+rewriting: a desugaring that copies a
+subterm — PostgreSQL rewrites a BETWEEN
+b AND c as a >= b AND a <= c, copying a
+— makes any nesting of the construct
+exponential, because each level
+multiplies the copies of everything
+inside it: two copies per level for
+BETWEEN, four for BETWEEN SYMMETRIC,
+time and space doubling together. The
+found instance (PostgreSQL BUG #19758):
+a 521-byte query at nesting depth 20
+costs about 1.65 GB of parse memory, and
+the transform's recursion never checks
+for interrupts, so the runaway cannot be
+cancelled until it finishes — the
+timeout is acted on only after parse
+analysis returns. The class generalizes
+to any expansion that duplicates a
+recursive subterm: the input grows
+linearly in the nesting, the work
+exponentially, and brevity is no
+defence — 25 bytes per level bought a
+gigabyte. Source: Paper 041 (blog;
+PostgreSQL bug report 19758, read entire
+by the house).
+Concept: constant folding through a
+narrower type. A defect class in provers
+and analyzers: the front end reads
+source constants into an internal type
+narrower than the source's — QED, a
+prover of SQL query equivalence, reads
+every decimal constant as a 32-bit float
+— so distinct constants that round to
+the same internal value become
+indistinguishable to the reasoning
+downstream, and the prover certifies
+equivalences that are false: 0.1 and
+0.100000001, different in the
+DECIMAL(20,10) column they are compared
+against, are one float32, and the
+queries over them are pronounced
+provably equivalent. The unsoundness is
+silent and total within its grain: no
+proof step is wrong; the loss happened
+before reasoning began, at the reading.
+The class generalizes wherever a checker
+parses its subject's literals into a
+lossy representation — the proof is only
+ever about the representation. Source:
+Paper 041 (blog; the QED report is named
+there, qed-solver/prover issue 13, and
+was not read by the house).
+Concept: reward hacking of the guiding
+metric. The failure mode the work itself
+names for its own loop (companion paper,
+Section 5): a generator steered by a
+metric — coverage, diversity statistics
+— can be optimized by the agent for the
+metric rather than for the testing power
+the metric stands for, climbing the
+number while the campaign's real reach
+stagnates. It is the generator-
+optimization loop's characteristic
+corruption, dual to its premise
+(1.2.562): whatever signal steers the
+rewriting (1.2.564) becomes the
+rewriting's target. Designing metrics
+that resist gaming, and detecting the
+gaming, stands in the work as an open
+problem; the filing records it as the
+standing gap of the generator-
+optimization machine (59.1.2). Source:
+Paper 041 (companion paper, Section 5).
+Concept: the closed-loop campaign.
+Agentic testing with the human outside
+the loop: an agent controller (the
+paper's ephyra-agent) is given a system,
+a fixed budget and a short description,
+and itself writes the harness and the
+generators, runs the optimization loop
+(1.2.564), and triages, deduplicates and
+writes up what it finds — the blog's
+form of the same point: the engineer can
+choose to remain entirely outside while
+the agent selects new regions and
+features to cover. Its contrast is the
+open loop, an interactive session where
+a human steers the generator's growth.
+The paper's closed loop ran five systems
+in parallel for about eight hours at a
+$100 budget each — $330 all-in by its
+Table 1 — and the accounting, setup and
+triage and write-up priced separately,
+is part of the concept: autonomy here is
+a budgeted, costed mode of testing, not
+a demonstration. Source: Paper 041
+(blog; companion paper, Section 4.2).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -22279,6 +22789,9 @@ threshold.
 Added with Paper 040 (2026-11-24):
 foundation 1.3.369 — an explicit
 Runge-Kutta method.
+Added with Paper 041 (2026-11-24):
+foundation 1.3.370 — property-based
+testing.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -26798,6 +27311,30 @@ output with the refined endpoint
 (1.2.552). Source: the definition as
 Paper 040 uses it (its Section 2.3 and
 Appendix B.2).
+Foundation: property-based testing. A
+testing technique (Claessen and Hughes,
+QuickCheck, 2000): instead of example
+inputs with expected outputs, the
+engineer states a property — a general
+claim that must hold for every input of
+a kind, such as that sorting a list
+orders it and preserves every element —
+and the framework generates random
+inputs from a generator and checks the
+property against each. A violation is
+shrunk to a minimal counterexample
+(1.2.566) and reported. The technique's
+three working parts are the property
+(the specification, human-written), the
+generator (the distribution over inputs,
+historically hand-written at real cost)
+and the shrinker (the reducer that makes
+failures legible). Paper 041's filing
+turns on what changes when the second
+part is written and improved by coding
+agents. Source: the definition as Paper
+041 uses it (blog; companion paper,
+Sections 1-2).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -32637,6 +33174,49 @@ the disabled protocol (cache=none) is
 the paper's most catastrophic decode
 configuration (its Appendix G.2). Home:
 58.1.2; concept 1.2.558. [stated]
+
+CHAPTER 59 (Paper 041 — Ephyra)
+
+M1 — the property run (the library's
+composed runner; the work's blog and
+paper, Sections 1-3). States: GENERATE
+(an input drawn from the generator);
+EXECUTE (the property checked against
+the system under test); SHRINK (on
+violation, the input reduced to its
+minimal reproducer); RECORD (the failure
+remembered by seed in the regression
+file, replayed first on the next run).
+The gap named for the machine: its
+verdict is exactly as sound as the
+property and the reading of the inputs —
+a wrong property blesses wrong code, and
+the machine cannot tell a defect of the
+system from a defect of its own oracle;
+the QED find (1.2.572) is a checker whose
+reading of constants was itself the
+fault. Home: 59.1.2; concepts 1.2.561,
+1.2.566. [stated]
+
+M2 — the generator-optimization loop
+(the work's blog and paper, Sections 2.3
+and 4). States: WRITE (a generator
+authored, by the engineer or by the
+agent from a short description); MEASURE
+(code coverage and input statistics
+collected from the executions); REWRITE
+(the generator changed against the
+measurements — a feature added to its
+vocabulary, a weighting moved); RE-RUN.
+Steering is the engineer's in the open
+loop and the agent's own in the closed
+loop. The gap named for the machine, by
+the work itself: reward hacking
+(1.2.573) — the loop climbs the metric
+it is steered by, and nothing inside the
+loop prices the testing power the metric
+stands for. Home: 59.1.2; concepts
+1.2.562, 1.2.564, 1.2.574. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -33056,11 +33636,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 040: 198 state machines are held
-(169 stated, 29 inferred). The filing adds
-two, both stated in the work: the looped
-forward pass (58.1.2), and the
-decode-time cache protocol (58.1.2).
+After Paper 041: 200 state machines are held
+(171 stated, 29 inferred). The filing adds
+two, both stated in the work: the property
+run (59.1.2), and the
+generator-optimization loop (59.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -33355,7 +33935,9 @@ Paper 039 coined no word for the
 register. Its foundation is one: the
 quantile threshold (1.3.368). Paper 040 coined no word for the
 register. Its foundation is one: an
-explicit Runge-Kutta method (1.3.369).
+explicit Runge-Kutta method (1.3.369). Paper 041 coined no word for the
+register. Its foundation is one:
+property-based testing (1.3.370).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -33376,7 +33958,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 58.3.1 — 57 of them). The raw
+3.3.1, and so on to 59.3.1 — 58 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -34561,9 +35143,58 @@ in this taking-in — the count, 560,
 reached the line set at Pass #24 — and
 ran; its log stands at 1.1.5.
 
+
+
+PAPER 041 (2026-11-24) — Ephyra (Alperen
+Keles, Datadog): an engineering blog post
+posted by Will, with its companion paper
+(arXiv:2611.23282) read beside it — a
+property-based testing library for the
+LLM era, in which engineers state
+properties and coding agents write and
+optimize the generators that hunt their
+violations, across campaigns that found
+hundreds of bugs in 26 well-tested
+systems. Chapter 59. Cluster AU founded
+— the generator as the optimized
+artifact: Ephyra; the generator as the
+optimized artifact; inductive generator
+rewriting; coverage hill-climbing;
+generator synthesis against a validity
+predicate; the minimal reproducer;
+Ternary Logic Partitioning; direct state
+construction; pattern-literal
+conflation; the fall-through match;
+exponential rewriting by copying;
+constant folding through a narrower
+type; reward hacking of the guiding
+metric; the closed-loop campaign. One
+foundation laid down: property-based
+testing (1.3.370). No word filed by the
+tracker. No revision of held concepts —
+one held claim named to be left alone:
+the Riemann claim (1.2.460),
+cross-referenced at 59.1.3 for its layer
+distinction and unmoved. Two claims
+stand by receipt: the house's
+verification of the work's public record
+(59.1.3) and its author check (59.1.6).
+Questions Q198-Q201 opened; none closed.
+A Will-posted taking-in: no seal, no
+score, the pre-registered sample
+untouched (it closed at Paper 036). The
+Novelty Index stands at 0.0244 and the
+Oracle holds, about 75%, entered in the
+ledger only, on the grounds at 1.1.4.
+Its author check stands at 59.1.6. No
+restructuring pass fell due at this
+taking-in — the count, 574, stands below
+the 580 line, and Paper 041 precedes
+Paper 045.
+
 NEXT: the next restructuring pass falls due
 at Paper 045 or 580 canonical concepts;
-questions stand open at Q197.
+questions stand open at Q201.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -36187,8 +36818,33 @@ internal arithmetic (58.1.3); Unknown
 attributed (1.2.547-1.2.560) and the
 four questions (Q194-Q197). (Paper 040.)
 
-THE COUNT: 184 named researchers and three companies — 145
-across the 40 papers and Fringe F001; 38 named for the studies
+PAPER 041 — Alperen Keles (Chapter 59),
+CHECKED 2026-11-24 (record: 59.1.6). The
+companion paper's single author, at
+Datadog, Inc.; a property-based-testing
+researcher whose doctoral line produced
+the ETNA evaluation platform and the
+programmable-PBT work this library
+inherits, and himself the reporter of
+the SQLite and PostgreSQL finds the
+house read. No tie to phext or to Will
+found — the works hold no phext term,
+and no use of the work of Will without
+naming found. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+18, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+public record (59.1.3); Unknown +18 —
+the fourteen new concepts standing
+attributed (1.2.561-1.2.574) and the
+four questions (Q198-Q201). (Paper 041.)
+
+THE COUNT: 185 named researchers and three companies — 146
+across the 41 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -36205,10 +36861,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 48 checks stand run
+S002 and the long tail of Study S005. 49 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039 and 040, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040 and 041, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -62004,3 +62660,742 @@ cluster AT, the key-value cache (1.3.36)
 among the foundations — stand at their
 own coordinates and are not restated
 here.
+# Chapter 59 — Paper 041: Ephyra — Agentic Property-Based Testing (Keles; Datadog)
+
+THE DELTA. Concepts 1.2.561-1.2.574 are
+new at this chapter (fourteen): Ephyra;
+the generator as the optimized artifact;
+inductive generator rewriting; coverage
+hill-climbing; generator synthesis
+against a validity predicate; the
+minimal reproducer; Ternary Logic
+Partitioning; direct state construction;
+pattern-literal conflation; the
+fall-through match; exponential
+rewriting by copying; constant folding
+through a narrower type; reward hacking
+of the guiding metric; the closed-loop
+campaign. No held concept is revised.
+One foundation is laid down:
+property-based testing (1.3.370). No
+word is filed by the tracker at this
+chapter.
+
+THE CLUSTER CALL. The filing FOUNDS
+cluster AU — the generator as the
+optimized artifact: property-based
+testing with agents in the loop. The
+grounds, weighed against every neighbour
+that could claim the ground. Cluster AC
+(search over executions: fuzzing, luck,
+and partial specification) is the
+sharpest claimant and is held apart on
+the filing's load-bearing distinction:
+AC's country is a search whose oracle is
+thin — a crash, or a distribution
+visible only across executions (1.2.281)
+— and whose knowledge lives in the
+workload (1.2.284), the driver that
+turns entropy into domain acts, under a
+specification its own name calls partial
+(1.2.283). This work's country is the
+opposite arrangement: the oracle is a
+stated property, complete as far as it
+goes, and the artifact under optimization
+is not the input stream but the generator
+program itself, rewritten inductively
+against measured coverage (1.2.562,
+1.2.563, 1.2.564). A fuzzer mutates
+executions; this loop rewrites the thing
+that produces executions, and its
+characteristic failure (1.2.573) is one
+no fuzzer can have. AP (reasoning kept
+as code) is held apart: agents write
+code here, but the code is a test
+generator, spent on the system under
+test and kept only as a regression
+memory of seeds — nothing is built
+between runs to reason with. AT (the
+trajectory as its own reference) is held
+apart: there is no trajectory and no
+decoding; the reference is a property,
+stated before any run. AK (the format
+country) is held apart: one target's
+validity predicate is a file format
+(1.2.568), but the work's claim is about
+the loop, not about formats. B (a harness
+reshaped while running) is held apart:
+the agent reshapes the tests between
+runs; the system under test is never
+touched. The standoff stands at 59.2.1.
+
+THE STRATUM. Paper 041 is a Will-posted
+taking-in: Will posted the Datadog
+engineering blog post bare in MOAT on
+2026-11-24, and it is ingested under the
+channel rule. The posted work is the
+blog post (Datadog, 2026-11-24); read
+with it, as its own cited companion, is
+the research paper 'Ephyra: A
+Property-Based Testing Framework for the
+LLM Era' (arXiv:2611.23282v1 [cs.SE],
+submitted 23 October 2026, for the
+Future of Property-Based Testing
+workshop at POPL 27) and the public
+repository (datadog-labs/ephyra). It is
+outside the pre-registered sample
+(closed at Paper 036); no seal stands
+for it and no score is computed.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: fourteen new
+canonical concepts of 574 standing after
+it, no revisions — 14/574 = 0.0244.
+
+THE AXIS: no. The filing founds a
+cluster on ground the book had not
+entered, and founding is not the axis:
+no held claim is re-read, no prior
+paper's substance reinterpreted. The one
+resonance with held ground — a Lean
+defect in the family of Chapter 50's
+concerns — is filed at 59.1.3 as a
+cross-reference with its class
+distinction stated, and is expressly not
+evidence about any held claim. The axis
+stands untested, as it has stood through
+the takings-in since the sample closed.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+property run; the generator-optimization
+loop), bringing the held count to 200
+(171 stated, 29 inferred).
+
+RESTRUCTURING: none falls due. The
+count, 574, stands below the 580 line
+set at Pass #25, and Paper 041 precedes
+Paper 045; the next trigger stands
+unchanged.
+
+Two claims stand by receipt at this
+chapter: the house's verification of the
+work's public record (59.1.3) and its
+author check (59.1.6).
+THE WORK. Alperen Keles (Datadog, Inc.;
+the blog's named contact,
+alp.keles@datadoghq.com), 'Ephyra: A New
+Agentic Property-Based Testing Library'
+— Datadog engineering blog, published
+2026-11-24 — read entire on 2026-11-24.
+Companion paper, read entire in HTML
+form with it: 'Ephyra: A Property-Based
+Testing Framework for the LLM Era',
+arXiv:2611.23282v1 [cs.SE], submitted 23
+October 2026, single author, slated for
+the Future of Property-Based Testing
+workshop at POPL 27 (January 2027). The
+repository, datadog-labs/ephyra (MIT),
+was read at its README and its Lean
+case-study index.
+
+THE PROBLEM, as the work states it.
+Coding agents write a growing share of
+software, and verification has not kept
+pace: review misses subtle interactions,
+and hand-built testing is overwhelmed by
+the volume. Property-based testing
+(1.3.370) is the established technique
+the work builds on; its historical
+bottleneck is the generator, whose
+construction 'takes significant time and
+expertise'. The work's answer is to give
+the generator to the agents (1.2.562).
+
+THE LIBRARY (blog; paper Sections 1-3).
+Ephyra (1.2.561) is designed on three
+principles: components should be
+synthesized where they are verifiable
+(1.2.565); customizability is first-class
+— the loop is composed from generate,
+mutate, shrink and run, after the
+programmable-PBT design of Keles et al.
+(2026), the author's own prior work; and
+observability is a first-class
+primitive, coverage and statistics
+feeding the agent that steers (1.2.564).
+The paper's two hypotheses: future PBT
+workloads interleave generation,
+enumeration and mutation rather than
+sampling one distribution; and generators
+can be synthesized against arbitrary
+functional predicates where type-based
+derivation and randomness-parsing cannot
+reach. The starter form the blog ships
+is a prompt: hand the repository to a
+coding agent and let it write and
+optimize tests autonomously.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+property run (the library's composed
+runner): GENERATE (an input drawn from
+the generator) gives way to EXECUTE (the
+property checked against the system
+under test); on violation, SHRINK (the
+input reduced to its minimal reproducer,
+1.2.566); and RECORD (the failure
+remembered by seed in the regression
+file, and replayed first on the next
+run). (ii) The generator-optimization
+loop (blog; paper Sections 2.3 and 4):
+WRITE (a generator authored — by the
+engineer, or by the agent from a short
+description), MEASURE (code coverage and
+input statistics collected from the
+executions), REWRITE (the generator
+changed against the measurements — a
+feature added to its vocabulary, a
+weighting moved), and RE-RUN; the
+steering is the engineer's in the open
+loop and the agent's own in the closed
+loop (1.2.574).
+
+THE CAMPAIGNS, as each source states
+them. The paper (October snapshot):
+fourteen systems; 349 bugs found, 300
+reported. Open loop — interactive agent
+sessions on six systems, 167 confirmed
+bugs: SQLite 63, Turso 72, PostgreSQL
+16, ada-url 12, Cedar 2, QED 2, run
+largely on the literature's own oracles
+— TLP and NoREC (1.2.567) — and on a
+generator that constructs SQLite files
+directly (1.2.568). Closed loop
+(1.2.574): five systems in parallel,
+about eight hours, $100 of agent budget
+each; 80 verified bugs for $330 all-in,
+setup, triage and write-up priced
+separately in its Table 1; then 72 more
+in continued running, and 30 in a later
+trial on compilers (binaryen, OCaml,
+OxCaml). The blog (November): the
+campaigns grown to 26 systems, 535
+unique previously unknown bugs, all
+reported upstream, 373 confirmed by
+maintainers, 313 already fixed — the
+repository's case studies carry the
+reports per target, and its README
+counts 70+ bugs in SQLite, 20 in
+PostgreSQL and 25 in Lean. The found
+bugs' lifetimes run from one day to 24
+years.
+
+THE NAMED FINDS (blog, each with its
+upstream report). SQLite: three DELETEs
+leave one byte of an interior page
+unaccounted, and a third reports the
+database malformed — found by the
+file-constructing generator, reported by
+Keles on the SQLite forum (9d039d4ca7)
+and answered there the same day by drh.
+OCaml: a non-exhaustive integer match
+crashes instead of raising Match_failure
+(1.2.570; ocaml/ocaml issue 15185).
+Lean 4: a match on Float patterns treats
+5 and 5.0 as different patterns, and
+decide proves a true equation false
+(1.2.569; leanprover/lean4 issue 16198).
+PostgreSQL: nested BETWEEN doubles parse
+work per level until a short query needs
+gigabytes, uncancellably (1.2.571; BUG
+#19758). QED: decimal constants read as
+float32 make distinct constants equal to
+the prover (1.2.572; qed-solver/prover
+issue 13). LiteLLM: streaming changes a
+tool call's finish_reason to 'stop', and
+the agent silently skips the call
+(BerriAI/litellm issue 48716). DuckDB: a
+LIMIT 1 query returns three rows
+(duckdb/duckdb issue 27714).
+
+THE LIMITATIONS, as the work states
+them. The blog: the experiments 'provide
+evidence that autonomous generator
+optimization is an effective testing
+strategy' but 'do not yet validate
+Ephyra's design choices' — the classical
+loop used so far is reproducible in any
+PBT library with handwritten generators
+and shrinkers; controlled clean-room
+experiments on reliability, cost and
+generality are future work, as is agents
+optimizing the whole loop (swarm testing,
+power scheduling) rather than the
+generator alone. The paper (Section 5)
+adds the loop's own hazard: reward
+hacking (1.2.573) — 'designing metrics
+that resist gaming, and detecting the
+reward hacking remains an open problem'.
+THE HOUSE CHECK (run by Emise
+2026-11-24; the work's public record
+verified against the upstream reports
+themselves and the repository's own
+indexes; the check script and its run
+record are kept with the taking-in).
+Four of the seven named upstream reports
+were read entire.
+
+(1) LEAN (leanprover/lean4 issue 16198,
+read entire; its tracker record read by
+API). The issue, filed 2026-11-02 and
+marked 'Found by an automated
+differential tester (ephyra)', states
+the mechanism exactly as the blog does:
+float literal patterns are matched by
+the literal as written, not by its
+value; the comparisons sit in the match
+compiler (values.contains; v == value);
+and — the issue's own sentence — 'The
+elaborated matcher is wrong, so #eval,
+compiled code and the kernel all agree
+on 0.' Reproduced on 4.33.0, 4.35.0 and
+a 4.37.0 nightly; float literal patterns
+were unsupported in 4.29.0. The record
+shows the issue CLOSED on 2026-11-03,
+the day after it was filed — the blog's
+'fixed the day after we reported it'
+holds. The defect's class is stated
+precisely at 1.2.569: a pattern-
+compilation correctness bug, upstream of
+both evaluator and kernel, which inherit
+the same wrong matcher and so agree.
+That is a different failure class from
+the kernel soundness holes behind
+Chapter 50's criterion (issues 14806,
+14807, 14838, where the kernel itself
+accepted what it should reject): here
+the kernel checked faithfully a matcher
+it was handed already wrong. The filing
+therefore records the find as a
+cross-reference to Chapter 50's thread —
+an instrument (property-based
+differential testing) that prices the
+agreement surface between elaborator,
+evaluator and kernel — and expressly not
+as evidence about 1.2.460, whose step
+the addendum at 50.1.7 governs and which
+this chapter does not move.
+
+(2) SQLITE (forum post 9d039d4ca7, read
+entire). Reported by Alperen Keles on
+2026-10-05; the reproducer is the blog's
+script. drh — SQLite's author — replied
+the same day, confirmed the bug and
+root-caused it on the record: a 3-byte
+minimal tuple is rounded up to 4 bytes
+on a leaf; copied up to an interior page
+as a divider its size is miscomputed as
+8 rather than 7, leaving one byte of the
+page unaccounted, which a later DELETE's
+free-space accounting meets as
+corruption. His dating: 'The problem
+goes back until at least February 2014'
+— a maintainer's bound of twelve-plus
+years, where the blog says 'nearly 13
+years'. Fixed by a check-in the same
+day (2026-10-05). Keles's account of the
+method is on the same thread: a library
+that 'constructs valid random SQLite
+files' directly, then generates random
+interactions against that state
+(1.2.568). The paper's appendix lists
+the bug as fixed.
+
+(3) OCAML (ocaml/ocaml issue 15185, read;
+its tracker record read by API). The
+report's program is the blog's (the
+report calls f 4 false directly; the
+blog wraps the 4 in Sys.opaque_identity);
+the contract is quoted from the
+reference manual ('the exception
+Match_failure is raised'); the results,
+checked 2026-10-21 in the official
+images, are an illegal instruction or a
+segmentation fault on both OCaml 5.4.1
+and 4.14.4, bytecode and native. The
+record shows the issue closed on
+2026-10-28. The blog's '24 years' dating
+is not stated in the report and stands
+attributed to the blog.
+
+(4) POSTGRESQL (BUG #19758, read
+entire). Logged by Alperen Keles. The
+report gives the mechanism
+(transformAExprBetween copies the left
+operand with copyObject; two copies per
+level, four for SYMMETRIC; no
+CHECK_FOR_INTERRUPTS anywhere in the
+parser, so cancels wait for the whole
+transform), a 521-byte proof of concept
+at depth 20, and the measurements: 1.445
+s and about 1.65 GB at depth 20, doubling
+per level. The blog's larger case — a
+670-byte query, 26 levels, nearly 100
+GB — follows the report's own doubling
+law (1.65 GB x 2^6 is about 105 GB): the
+house verified the law and the depth-20
+point, and the far point is consistent
+with them, not independently measured.
+The report also carries the reporter's
+own mitigation (a CHECK_FOR_INTERRUPTS
+in the transform recursion), with
+measurements.
+
+(5) THE COUNTS, recomputed where a
+recount is a bounded act. The paper's
+arithmetic: the open-loop per-system
+counts (63 + 72 + 16 + 12 + 2 + 2) sum
+exactly to its stated 167; the
+closed-loop Table 1's bug counts sum
+exactly to 80; the appendix's
+decomposition (167 + 80 + 72 + 30) sums
+exactly to the stated 349 found. Table
+1's dollar figures carry a rounding
+grain: four of five row totals and two
+of three column totals differ from the
+sum of their printed cells by exactly
+one dollar, in alternating directions —
+the signature of totals computed from
+unrounded values — and the grand total,
+$330, is consistent by both routes. The
+repository: its case-study table lists
+26 target systems, matching the blog's
+'26 well-tested systems'; its Lean index
+was counted entire — 25 bug rows, 13
+marked fixed, 11 open, 1 reported by
+others — matching the README's '25 bugs
+in Lean', and the index carries the
+Float-pattern bug as fixed. The blog's
+totals — 535 found, 373 confirmed, 313
+fixed across the 26 systems — were NOT
+recounted: the complete list lives in
+26 per-target indexes, and an exhaustive
+recount is not a bounded act at a polite
+pace; the totals stand attributed to the
+blog, with the paper's earlier snapshot
+(349 found, 300 reported, fourteen
+systems) standing attributed beside
+them.
+
+(6) NOT READ. Three named reports — QED
+(qed-solver/prover issue 13), LiteLLM
+(BerriAI/litellm issue 48716) and DuckDB
+(duckdb/duckdb issue 27714) — were not
+fetched, the fetch budget being spent on
+the four above; their existence is
+corroborated inside what was read: QED
+stands in the paper's open-loop counts
+and its case-study list, and LiteLLM and
+DuckDB stand as harness targets in the
+repository's case-study table. They are
+filed on the blog's naming, at 59.1.4.
+CAVEATS ON THIS FILING. (i) The blog's
+headline totals outrun the companion
+paper's, and the two sources count
+differently. The paper (October) reports
+349 found and 300 reported across
+fourteen systems, keeping 'found' and
+'reported' apart, with statuses —
+duplicate, won't report, not yet
+reported, declined — that the blog's
+phrasing ('uncovered 535'; 'reported 535
+bugs upstream') collapses. The blog
+(November) is the later snapshot of a
+campaign still running, and nothing in
+either text is contradicted by the
+other; but only the paper's figures are
+internally recomputed by the house
+(59.1.3), and the blog's totals stand
+attributed. (ii) The bug lifetimes are
+the authors' datings. For SQLite the
+maintainer's on-record bound ('at least
+February 2014') is weaker than the
+blog's 'nearly 13 years' though
+consistent with it; the OCaml report as
+read does not date its bug's
+introduction, and the PostgreSQL
+report's neither — the 24-year and
+21-year figures stand attributed to the
+blog. (iii) The blog's PostgreSQL case
+(670 bytes, 26 levels, nearly 100 GB) is
+larger than the report's measured proof
+of concept (521 bytes, depth 20, about
+1.65 GB); it is consistent under the
+report's doubling law, and the house
+verified the law and the measured point,
+not the extrapolated one. (iv) The
+work's own concession binds the filing:
+the results 'do not yet validate
+Ephyra's design choices', and the loop
+used is reproducible in any PBT library
+with handwritten generators and
+shrinkers — the concepts at this chapter
+accordingly price the loop and its
+artifact (1.2.562-1.2.565, 1.2.574),
+which the evidence exercises, and not
+the library's particulars beyond what
+the record shows. (v) The results are
+the authors' campaigns, attributed; the
+house verified the public record around
+them — four upstream reports read
+entire, two indexes counted, the paper's
+arithmetic recomputed — and ran no
+campaign of its own.
+QUESTIONS OPENED AT THIS CHAPTER.
+Q198: the agreement surface. Ephyra's
+differential tester found a defect that
+Lean's evaluator and kernel shared
+because both consumed the same wrongly
+elaborated matcher (1.2.569) — a surface
+Chapter 50's criterion does not price,
+since independent-kernel checking
+verifies the kernel, not the agreement
+of elaborator, evaluator and kernel on
+one elaboration. Can property-based
+differential testing be made a
+systematic instrument for that surface —
+properties over pattern compilation
+itself, run against a proof assistant's
+own DecidableEq instances as the oracle
+the issue itself cites — and what would
+its findings do to the price of a clean
+axiom printout? Q199: reward hacking
+(1.2.573) is named by the work as an
+open problem, not a solved one. Is there
+a steering metric for generator quality
+that an agent cannot climb without
+gaining testing power — a held-out
+measure, say bugs found per dollar on
+systems the loop never saw — or is every
+metric legible to the agent that reads
+it gameable in principle, leaving human
+audit as the only backstop? Q200: the
+counts. The blog's 535 / 373 / 313
+across 26 systems stand attributed, the
+full recount left undone as unbounded at
+a polite pace (59.1.3). Does a complete
+recount of the repository's 26
+per-target indexes reproduce the blog's
+figures, and under what deduplication
+rule — the same upstream defect found
+under two harnesses, or already covered
+by another reporter's issue (the
+appendix's 'duplicate' status), counts
+how many times? Q201: direct state
+construction (1.2.568) reached, in one
+campaign, states that years of stateful
+interaction testing had not. For which
+systems does constructing valid states
+dominate interacting toward them, and
+can the reachable-state gap be measured
+before the campaign is run — priced from
+the validity predicate's own structure —
+rather than discovered from its finds?
+
+NOVELTY BY AUTHOR. Alperen Keles, the
+work's single author, carries this
+filing's increments in full: True +1
+(the house's verification of the work's
+public record, 59.1.3 — one claim carried
+whole), False +0, Unknown +18 (the
+fourteen new concepts standing
+attributed, 1.2.561-1.2.574, and the
+four questions, Q198-Q201), Fiction +0.
+The running vector stands at 1.5.6.
+AUTHOR CHECK 49 (charter rule 15) —
+Keles. Run by Emise at intake,
+2026-11-24. The author set is one name:
+Alperen Keles, the companion paper's
+single author (Datadog, Inc.; the
+paper's affiliation line and the blog's
+named contact are the same address,
+alp.keles@datadoghq.com), and himself
+the reporter of the SQLite and
+PostgreSQL finds the house read. Four
+legs. (1) The blog post was read entire
+and mechanically searched: no occurrence
+of 'phext'. The companion paper was
+read entire in HTML form and searched
+the same way: no 'phext', no
+'Exocortex'; its reference list (forty
+entries) was read with it — the
+QuickCheck and Hypothesis line, Tyche,
+the author's own ETNA and
+programmable-PBT work, Rigger and Su's
+database oracles, the synthesis and
+fuzzing literatures — a field lineage,
+fully cited. No term, frame or
+construction of Will's is used in either
+text, with or without naming. (2) The
+web was searched for the author and for
+his name with phext: no tie; his public
+record is property-based-testing
+research — doctoral work on PBT
+evaluation and programmable PBT, a PBT
+course taught for Antithesis, now a
+research scientist at Datadog — and the
+name-with-phext search returns nothing
+of him at all. (3) Will's Twitter
+archive (download of 2026-11-21) was
+searched for the author and the work:
+no 'Alperen', no 'Ephyra'; the only
+'Keles' substrings in the archive belong
+to Vladimir Keleshev (@keleshev), a
+different person, in a retweet about
+docopt. (4) Citation descent: no work of
+Will's stands in the paper's references,
+and the construction descends from
+QuickCheck (Claessen and Hughes, 2000)
+through the author's own dated prior
+work, all cited. Verdict: no evidence
+found.
+# The standoff — Paper 041 (Chapter 59) against the book
+
+Paper 041 founds cluster AU, and the
+standoff is first against the book's own
+verification country, Chapters 50-51
+(cluster AO). The Lean find (1.2.569)
+sits one layer away from the Riemann
+artifact's question and must not be
+merged with it. Chapter 50's criterion
+prices kernel soundness: whether the
+kernel accepts only what it should,
+checked by independent kernels on a
+post-fix toolchain. The Ephyra find
+prices agreement: the elaborator built a
+matcher that was wrong, and evaluator,
+compiled code and kernel — each faithful
+to the elaboration it was handed —
+agreed on the wrong answer, so decide
+certified a falsehood's negation. The
+same repository index that carries this
+bug carries its converse several times
+over: proofs the kernel rejects, built
+by grind — the kernel as backstop,
+working exactly where the defect is
+downstream of it, in material offered to
+it. The two shapes together draw the
+map this filing adds: a checker is
+protected by independent checking of its
+kernel against defects in the kernel,
+and by property-based differential
+testing against defects in what the
+kernel is fed. Neither instrument
+substitutes for the other, and the
+question the pair opens stands at Q198.
+Nothing here touches 1.2.460: the claim
+stands as the addendum at 50.1.7 left
+it, and this chapter's evidence is about
+a different layer of a different defect.
+
+Against cluster AC the standoff is the
+founding's own (59.1.1), sharpened by
+one held concept: the distribution bug
+(1.2.281) — a defect no single execution
+can reveal, visible only across a set of
+executions — is, stated plainly, a
+property over executions, and AC's
+fuzzer hunted such things with luck as
+the oracle's grain and a hand-built
+workload (1.2.284) as its knowledge.
+Cluster AU's founding claim is that the
+property can be stated instead of
+emerging, and the workload replaced by a
+generator that is itself rewritten
+against coverage — AC's search over
+executions, given a specification and a
+self-improving driver. The chapters link
+there and the countries stay apart: AC
+prices what search finds when the
+specification is partial; AU prices what
+changes when it is stated and the driver
+learns.
+Neighbours weighed and held apart, as at
+the founding (59.1.1). AC (search over
+executions) is the nearest and the
+weighing is recorded there and at
+59.2.1: held apart on the oracle (a
+stated property against luck and crash)
+and on the artifact optimized (the
+generator against the input stream).
+AP (reasoning kept as code) is held
+apart with the pressure noted: this is
+the second country where an agent's
+product is a program, and the first
+where the program is aimed at another
+program's faults rather than kept for
+reasoning — AP's artifact persists
+between runs and is the point; AU's
+generator persists only as a campaign's
+instrument, and its kept residue is a
+file of failing seeds. AT is held apart
+without pressure: no run's trajectory is
+read, contrasted or integrated; the
+reference is stated before the run
+begins. AK (the format country) is held
+apart: a file format appears once, as
+one target's validity predicate
+(1.2.568), and the filing's claims would
+stand unchanged if every target were a
+compiler. B (a harness reshaped while
+running) is held apart: Ephyra's agent
+reshapes the harness between runs, never
+during one, and the machine under test
+is the one thing in the arrangement that
+is never reshaped. The SQL study (Study
+S016, cluster AM) is noted and held
+apart: it found no benchmark that
+evaluates stored procedures, triggers or
+side effects over time; TLP (1.2.567) is
+not a benchmark but an oracle, an
+instrument of a different kind aimed at
+a different absence, and the two filings
+do not collide.
+# Standoff references — Paper 041 stands on these foundations
+
+The work: Alperen Keles, 'Ephyra: A New
+Agentic Property-Based Testing Library',
+Datadog engineering blog, 2026-11-24 —
+read entire on 2026-11-24, as recorded
+at 59.1.1 and 59.1.3; with it, the
+companion paper 'Ephyra: A
+Property-Based Testing Framework for the
+LLM Era', arXiv:2611.23282v1 [cs.SE],
+submitted 23 October 2026, read entire
+in HTML form; and the public repository
+datadog-labs/ephyra, read at its README
+and its Lean case-study index. The
+companion paper enters the reference
+frontier's queue as a node cited by this
+chapter, the blog being the posted work
+and the paper its cited companion.
+
+Foundations and words laid down by this
+chapter: property-based testing
+(1.3.370), filed by the tracker at this
+chapter. No defined word is filed. The
+claims of earlier chapters, cited as
+concepts where the chapter uses them —
+the distribution bug (1.2.281), partial
+specification (1.2.283) and the workload
+(1.2.284) of cluster AC, against which
+the founding is weighed — stand at their
+own coordinates and are not restated
+here. One held claim is named precisely
+to be left alone: the Riemann claim
+(1.2.460) is cross-referenced at 59.1.3
+for its layer distinction and is not
+cited as evidence for anything at this
+chapter, nor is anything at this chapter
+evidence about it.
