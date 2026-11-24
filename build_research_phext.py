@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v50 (after Paper 036, 2026-11-24)
+    ("scroll", """# World-model narrative — v51 (after Paper 037, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1752,6 +1752,26 @@ theory of real reductive groups; no
 restructure pass fires (the count stands at
 508, the trigger at Paper 040 or 520).
 Author check: no evidence.
+
+Paper 037: SciNet, the anatomy of science
+— Cristian Alamos and Lukas Althoff's
+task-level database of scientific research,
+posted by Will with its repository. An
+O*NET for science: a taxonomy of 6 domains,
+34 fields and 318 subfields carrying 7,262
+tasks, each decomposed into steps (90,583),
+timed, rated, measured against the papers,
+and priced for machine completion by an
+Elo. The house checked the release's
+headline arithmetic against its own data
+files and it stands exact. Filed as
+Chapter 55, founding cluster AS, the
+anatomy of research work — the tracker's
+first science-of-science ground; the count
+crosses 520, so Restructure Pass #24 runs
+inside the taking-in and finds nothing to
+merge, split or retire. Author check: no
+evidence.
 """),
     ("scroll", """# Source index
 
@@ -2658,6 +2678,13 @@ Paper 036: Junyan Xiao, Jun Yu, A proof of
 Casselman's comparison conjecture
 (arXiv:2611.25367, 2026-11-19). Chapter:
 1.1.1/1.1.1/54.1.x (synthesis at 54.2.x)
+
+Paper 037: Cristian Alamos, Lukas Althoff,
+SciNet: The Anatomy of Science [dataset]
+(github.com/lukasalthoff/scinet, release
+v1.10.0; site anatomyofscience.com, 2026).
+Chapter: 1.1.1/1.1.1/55.1.x (synthesis at
+55.2.x)
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -3828,11 +3855,38 @@ of record stands in the Paper 035 AFTER
 record's baseline_discrepancy_note in the
 quest log — this entry does not repeat the
 stale figure.
+
+Paper 037 is a Will-posted taking-in,
+outside the sample; no seal stands for it
+and no score is computed. Its Novelty
+Index is computed from the filed delta as
+ledger bookkeeping: 14 new canonical
+concepts of 522 (no revisions), 14/522 =
+0.0268. The paper founds cluster AS, the
+anatomy of research work. The gates,
+argued on the evidence of this filing:
+TRUE is exercised by the house's own
+verification of the release's arithmetic
+(55.1.3) and was already met — a met gate
+does not move for being exercised again.
+UNKNOWN is exercised on wholly new ground
+and was already met. FALSE is not
+exercised: SciNet files no refuted claim
+and the house found none in it — the gate
+stays where the diet of this tracker has
+kept it. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 037,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+036: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
+
+- Pass #24 (2026-11-24; Paper 037 filing; standing trigger — the 520-concept line set at Pass #23): all 522 canonical concepts reviewed. Merges: NONE — candidates weighed and held apart: 1.2.512 (the ten task categories) into 1.2.511 (the leveled research task) — HELD APART: category and level are orthogonal axes of the dataset (a task's kind of work against how widely it is shared); the site's filters and the work activities run on the categories alone. 1.2.519 (the RL feasibility index) and 1.2.520 (the AI-completion Elo) into 1.2.518 (the task dimensions) — HELD APART under the instrument rule: each is a separate instrument with its own construction (a principal component with released constants; a Bradley-Terry model over 95,040 judged comparisons), used apart from the dimension layer it draws on, and the work's own documentation treats both separately. 1.2.522 (the researcher census) into 1.2.509 (SciNet) — HELD APART: a distinct data product with its own method (an OpenAlex sample read by a model), released as its own file with its own error bars. Splits: NONE. Retired: NONE. Area claims checked on this pass's own counts: the standoff companions at 1.5.4 stand at 54; the machines tally stands at 192 held (163 stated, 29 inferred); foundations stand at 245, defined words at 117. Registry re-proved in Lean at this taking-in (registry accurate; total, unique and receipt-backed; every registry-to-structure condition proved). Action taken: cluster AS founded (addendum below); the pass is logged here. Next pass due at Paper 042 or 560 canonical concepts, or on overlap revealed by a delta.
 
 - Pass #23 (2026-11-23; Paper 035 filing; standing trigger — the every-fifth-paper line set at Pass #22): all 494 canonical concepts reviewed. Merges: NONE — candidates weighed and held apart: 1.2.485 (the scale b_N) into 1.2.484 (the centering a_N) — HELD APART under the split rule: the paper uses the scale apart, as 1/H'(a_N), a separate load-bearing quantity (the fold is recorded as the filing's sensitivity alternative at 53.1.5, not taken). 1.2.488 (the trace identity) into 1.2.487 (the two-term tail expansion) — HELD APART under the instrument rule: the identity is used at two distinct points, producing both terms of the expansion and, at T = 1, 2, the touching-block corollary (the fold is likewise the sensitivity alternative, not taken). 1.2.486 (the fixed-interval tail) into cluster AL's spectral ground — HELD APART: the kinship is an analogy of shape the paper does not draw; it never mentions an operator, and no cross link is filed. Splits: NONE. Retired: NONE. Area claims checked on this pass's own counts: the standoff companions at 1.5.4 stand at 52; the machines tally stands at 182 held (153 stated, 29 inferred); foundations stand at 238, defined words at 115. Registry re-proved in Lean at this taking-in (registry accurate; total, unique and receipt-backed; every registry-to-structure condition proved). Action taken: cluster AQ founded (addendum below); the pass is logged here. Next pass due at Paper 040 or 520 canonical concepts, or on overlap revealed by a delta.
 
@@ -3885,7 +3939,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (508 canonical concepts after Paper 036)
+CLUSTERS (522 canonical concepts after Paper 037)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6182,6 +6236,33 @@ is a cousin word, not the same claim; no
 cross link filed). Standoff map for cluster
 AR (1.2.495-1.2.508): foundations
 1.3.356-1.3.359, defined word 1.3.360.
+
+CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
+WHAT SCIENTISTS DO, AS DATA (founded at
+Paper 037, 2026-11-24): 1.2.509 SciNet;
+1.2.510 the SciNet taxonomy of science;
+1.2.511 the leveled research task; 1.2.512
+the ten task categories; 1.2.513 the
+substep decomposition; 1.2.514 task time;
+1.2.515 the O*NET rating triple; 1.2.516
+paper prevalence; 1.2.517 the paper-
+expansion pipeline; 1.2.518 the task
+dimensions; 1.2.519 the RL feasibility
+index; 1.2.520 the AI-completion Elo;
+1.2.521 the work activity; 1.2.522 the
+researcher census. The tracker's first
+science-of-science country: no concept
+before this filing took research work
+itself as its object. Neighbours weighed
+and held apart at the founding (55.1.5):
+AK (the format country — the shape of
+data, not of work), AP (reasoning kept as
+code — one kind of assistance, not the
+labour assisted); no cross-cluster link
+filed, the kinships being of shape, not of
+claim. Standoff map for cluster AS
+(1.2.509-1.2.522): foundations
+1.3.361-1.3.363, defined word 1.3.364.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -7586,6 +7667,30 @@ instrument's standing failure is the count,
 not the Index: it under-prices the
 machinery a full text holds, at every
 distance, in one direction.
+
+Paper 037 (2026-11-24), a Will-posted
+taking-in, carries no seal and no score:
+the skim was never asked to foresee it,
+and the signs above are not moved by it.
+Its Index is entered on the trend as an
+unscored point: 14 new concepts of 522,
+0.0268, a founding of the same size as the
+far foundings of the sample's late papers.
+The sample stands closed at twelve of
+twelve with its verdict computed and
+standing (FALSE, at the Paper 036 entry
+above); the rolling mean of the Index miss
+over the last ten scored papers stands
+unchanged at 0.0121, there being no new
+scored paper to move it. What the detector
+notes in this taking-in is of another
+kind: the filing's one receipt — the
+house's verification of a dataset's
+headline arithmetic against its own files
+(55.1.3) — is the first verification of
+this size the tracker has run on a work
+that is not a proof, and it landed exact
+on every count.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -20478,6 +20583,320 @@ reduction are one machine with one output —
 the generalized-invariant comparison (1.4)
 the main proof consumes.
 Source: Paper 036. NEW in Paper 036."""),
+       ("scroll", """Concept: SciNet — the object of Paper 037.
+A task-level database of scientific
+research (Alamos & Althoff 2026): a curated
+taxonomy of science (1.2.510) carrying
+7,262 leveled research tasks (1.2.511),
+each decomposed into ordered substeps
+(1.2.513), timed (1.2.514), rated on the
+O*NET scales (1.2.515), measured against
+the published literature (1.2.516), scored
+on descriptive dimensions (1.2.518) with
+an RL feasibility index (1.2.519) and an
+AI-completion Elo (1.2.520), grouped into
+140 work activities (1.2.521), and set
+beside a census of the researchers
+themselves (1.2.522). Built mainly by
+language models under expert correction,
+and checked against O*NET's own ratings,
+against protocols.io protocols, and
+against the papers. Its stated purpose:
+to measure how AI is transforming science
+task by task, within specific domains —
+not science as a monolith. Released as
+flat data files under CC BY 4.0, with a
+public site. Source: Paper 037."""),
+    ("scroll", """Concept: the SciNet taxonomy of science —
+the map the database hangs on. Three
+levels: 6 domains (Formal Sciences,
+Physical Sciences, Life Sciences, Health
+Sciences, Social Sciences, Arts &
+Humanities), 34 fields, 318 subfields.
+Drafted by prompting a language model to
+divide each field as its own researchers
+would recognize — divisions of comparable
+scope, covering the field without overlap
+— then corrected by hand, many corrections
+coming from researchers who reviewed their
+own areas. The topics of OpenAlex are
+mapped onto it (4,481 topics), and that
+mapping decides which papers are sampled
+for a subfield. Every task, rating, time
+and count in the release is addressed by
+a cell of this taxonomy. Source: Paper
+037 (METHODOLOGY.md Section 1)."""),
+    ("scroll", """Concept: the leveled research task — the
+unit of SciNet. A task statement in the
+O*NET canonical form, [Action Verb] +
+[Object] + [Modifiers] + [Purpose], one
+core action, roughly 8 to 18 words, plain
+language, describing the work of a
+research team. Each task is filed at the
+level it genuinely belongs to: 30
+universal (all research), 134 domain, 321
+field, 6,777 subfield — 7,262 in all.
+Generation works down the taxonomy
+(1.2.510): every new task names the parent
+task it refines and must add something the
+levels above do not carry. A subfield task
+is admitted only if some 70% or more of
+that subfield's researchers do it
+regularly. Every task inherits one of the
+ten categories (1.2.512). The same
+statement can appear in several subfields
+(235 do), with its own times and scores in
+each. Source: Paper 037 (METHODOLOGY.md
+Section 2)."""),
+    ("scroll", """Concept: the ten task categories — the
+frame every SciNet task inherits, fixed
+by the 30 universal tasks and carried by
+all 7,262: Reading & Knowledge
+Acquisition; Ideation & Hypothesis
+Generation; Data Gathering; Data Analysis;
+Theoretical Analysis; Design &
+Development; Writing & Communication; Peer
+Review & Service; Mentorship & Teaching;
+Administration. The categories are
+orthogonal to a task's level (1.2.511):
+they say what kind of work a task is,
+where the level says how widely it is
+shared. Theoretical Analysis is a category
+of its own by design, so that formal
+theory is not filed as data work. The
+site's browsing and filters run on this
+frame. Source: Paper 037 (METHODOLOGY.md
+Section 2.2)."""),
+    ("scroll", """Concept: the substep decomposition — each
+SciNet task broken into the steps a
+researcher goes through to perform it, in
+the order they are done: 90,583 substeps
+in the release. Produced by a model call
+separate from the timing call, shown the
+neighbouring tasks so it does not repeat
+them. A task is broken down wherever it is
+performed: a subfield task in its
+subfield, a field or domain task in every
+subfield it reaches, a universal task once
+per field (1,020 task-field pairs). The
+decomposition is the task's process model,
+held as data: states are the steps, the
+order is the path, and the time estimates
+(1.2.514) are sums over it. Source: Paper
+037 (METHODOLOGY.md Section 5)."""),
+    ("scroll", """Concept: task time in SciNet — two numbers
+per task per placement: researcher_hours,
+the hands-on work of the research team for
+one typical instance, and elapsed_hours,
+the calendar time including waiting
+(incubations, computing runs, ethics
+review), never less than the first. Times
+are sums over the task's substeps
+(1.2.513), estimated for a researcher of
+average skill with no generative-AI help,
+and estimated separately in each subfield
+where the task is performed, because the
+same task is different work in different
+places: for a typical task timed in five
+or more subfields the longest estimate
+runs about 2.5 times the shortest in
+hands-on hours, 4.0 times in elapsed.
+Where a second model (Opus 5.5) timed
+1,489 placements the first (Opus 4.8) had
+declined or missed, its minutes are scaled
+by 1/1.66, the factor measured on 60
+placements both models timed (rank
+correlation 0.95). Hours per year per task
+are derived in TIME_USE.md. Source: Paper
+037 (METHODOLOGY.md Section 5)."""),
+    ("scroll", """Concept: the O*NET rating triple — every
+SciNet task rated, in each subfield where
+it appears, on O*NET's three scales:
+importance (1 to 5), relevance (0 to 100:
+of 100 researchers, how many perform it at
+least occasionally), frequency (1 to 7,
+yearly-or-less to hourly-or-more). 26,803
+ratings in the release. O*NET collects
+these by surveying workers; SciNet prompts
+a language model (Claude Opus 5) to answer
+as a researcher of ten or more years in
+the subfield, tasks rated in groups so a
+group shares a scale, with the prompt
+carrying anchors for how O*NET answers
+distribute. A task is Core when relevance
+is at least 67 and importance at least 3,
+Supplemental otherwise — O*NET's own rule.
+The methodology states plainly that the
+anchors were tuned on the same O*NET tasks
+used to evaluate the ratings, so that
+evaluation is not independent. Source:
+Paper 037 (METHODOLOGY.md Section 4)."""),
+    ("scroll", """Concept: paper prevalence — the share of a
+subfield's published papers that show a
+task being performed, the release's
+counterpart to the relevance rating
+(1.2.515): one records what a model
+believes about a subfield, the other what
+its papers contain. Measured on a sample
+of about 100 papers per subfield (English
+journal articles, 2000-2020, with DOI,
+open-access full text, at least one
+citation, citation-weighted): a model
+judges each task in each paper stated
+explicitly (with a verbatim quote),
+clearly implied, or not involved. Every
+released subfield task has a measurement.
+Findings the release reports: drafting the
+manuscript appears in essentially every
+paper, responding to reviewers in 86%,
+keeping up with the literature in 3%;
+grant writing is understated, marked for
+37% of the papers whose text acknowledges
+funding. The judging quotes were audited:
+179 quotes from 52 papers, none invented.
+Source: Paper 037 (METHODOLOGY.md
+Sections 3, 6.3)."""),
+    ("scroll", """Concept: the paper-expansion pipeline —
+the machine that grew SciNet's task list
+from the literature, in seven moves: DRAW
+(the subfield's paper sample, 1.2.516);
+JUDGE (existing tasks against each paper);
+ELICIT (for 50 papers per subfield, list
+the work the paper performed that no task
+covers, quoting the paper); REFEREE (each
+proposal against the tasks of the
+subfield, its siblings, and the levels
+above); CONSOLIDATE (a candidate kept only
+if at least two papers, and at least 3% of
+those read, proposed it independently);
+SCORE (kept only if at least 5% of the
+subfield's papers perform it); RAISE (a
+task recurring across a field or domain is
+filed once at that level). The pipeline
+added 2,223 tasks: 1,837 subfield, 321
+field, 65 domain. Its scoring step was
+checked once against a fresh sample:
+shares 4.2 percentage points apart on
+average, correlated at 0.97. Source: Paper
+037 (METHODOLOGY.md Section 3)."""),
+    ("scroll", """Concept: the task dimensions — every
+SciNet task scored on what kind of work it
+is, whatever its subject. Three 100-point
+splits: relation to knowledge (aggregate,
+evaluate, produce, communicate, support);
+medium (information, materials, people);
+mode of inquiry (theoretical,
+quantitative, qualitative, design, none).
+Three 0-to-4 scales from the CDR taxonomy
+(Parshall and Lopez-Luzuriaga 2026):
+cognitive complexity, physical deployment,
+regulatory restriction — scored per
+substep and averaged to the task weighted
+by time. Pasteur's quadrant (Stokes 1997):
+how far the served research seeks
+understanding and use. Years of education:
+the least schooling a group would require
+to hire for the task. Scored by Claude
+Sonnet 5; the same prompts run on O*NET's
+own statements check against O*NET's
+measures at 0.73 (physical deployment),
+0.75 (cognitive complexity), 0.81 (years
+of education), 0.60 (regulatory
+restriction). The RL feasibility index
+(1.2.519) and the AI-completion Elo
+(1.2.520) are built on this layer but are
+separate instruments. Source: Paper 037
+(TASK_DIMENSIONS.md)."""),
+    ("scroll", """Concept: the RL feasibility index — one
+number per SciNet task for how practical
+it would be to train an AI system on that
+task by reinforcement learning. It takes
+three of the eight dimensions of the index
+of Moreira Tomei and Klein Teeselink
+(2026, arXiv:2605.02598), each scored 1 to
+10: verification (can success be checked
+automatically), simulability (is practice
+natively digital and cheap to replicate),
+feedback density (are signals continuous
+and per-step) — plus their physical gate,
+kept as a separate measure here, where the
+original sets a failing task to zero. The
+index is the first principal component of
+the three standardized scores (weights
+0.557, 0.532, 0.638; 79.2% of the
+variance), rescaled to mean 0, standard
+deviation 1 over the 7,262 tasks; its
+constants are released so it can be
+recomputed. Per subfield it is averaged
+over tasks weighted by hours per year. The
+documentation states what it is not: not a
+measure of AI use, nor of productivity.
+Source: Paper 037 (TASK_DIMENSIONS.md)."""),
+    ("scroll", """Concept: the AI-completion Elo — every
+SciNet task carries elo_opus5: how likely
+Claude Opus 5 is to complete the task, as
+an Elo rating (1.3.362) against the other
+tasks. Built from 95,040 pairwise
+comparisons judged by a second model
+(Claude Haiku 5.5) shown two task cards —
+statement, scope, hands-on hours, steps —
+and a Bradley-Terry rating model with a
+first-card advantage term; 8,252 rated
+units (universal tasks rated once per
+field and averaged), centred at 1500,
+standard deviation 459 points. Consistency
+as reported: split-half ratings correlate
+0.87 (reliability 0.93 for the whole); a
+stronger judge (Opus 5.5) re-judging 2,000
+pairs agreed 70%. The limits are stated by
+the work itself: the ratings rank tasks
+and are not success rates; no one ran Opus
+5 on the tasks; one task (preparing
+microbial preparations, Plant Pathology)
+has no rating, its comparisons declined.
+Source: Paper 037 (TASK_DIMENSIONS.md)."""),
+    ("scroll", """Concept: the work activity — SciNet's
+second level of aggregation: 140
+activities grouping the 7,262 tasks into
+kinds of work that recur across the
+taxonomy (WORK_ACTIVITIES.md). Each task
+is assigned to one activity
+(task_activity_assignments.csv); a task
+statement appearing in several subfields
+is averaged over those first, so each
+assigned task counts once. Every
+descriptive score of the dimension layer
+(1.2.518), the RL index (1.2.519) and the
+AI-completion Elo (1.2.520) is averaged
+per activity the same way. Where the
+taxonomy (1.2.510) organizes by who does
+the work — domain, field, subfield — the
+activities organize by what the work is,
+across all of science at once. Source:
+Paper 037 (WORK_ACTIVITIES.md;
+TASK_DIMENSIONS.md)."""),
+    ("scroll", """Concept: the researcher census — SciNet's
+count of the researchers themselves:
+researchers active in 2020 with at least
+five papers, worldwide and in each of 223
+countries, for all of research and for
+every cell of the taxonomy (1.2.510).
+Built from OpenAlex (January 2026
+snapshot): 10.84 million researchers meet
+the activity rule; a language model
+(Claude Haiku 5.5) read up to 40 papers
+nearest 2020 for a sample of 746,517 of
+them, drawn separately in each country,
+and named the one subfield each works in;
+the counts are estimated from that sample
+and carry standard errors. The released
+file holds 43,458 rows. It is the
+denominator of the whole release: the
+ratings' relevance scale (1.2.515) prices
+tasks per hundred of these researchers,
+and the site's geography counts AI papers
+against them. Source: Paper 037 (README.md,
+researchers.csv)."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -20621,6 +21040,9 @@ foundations 1.3.356-1.3.359 — a Harish-
 Chandra module; the universal enveloping
 algebra and its augmentation ideal; Tor and
 Ext; a Frechet space and strict exactness.
+Added with Paper 037 (2026-11-24):
+foundations 1.3.361-1.3.363 — O*NET; an
+Elo rating; the first principal component.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -25125,6 +25547,52 @@ K-finite vectors, is the passage the
 comparison theorem of Paper 036 shows
 homology cannot tell apart. Source: Paper
 036."""),
+       ("scroll", """Foundation: O*NET. The United States
+Department of Labor's database of
+occupations: every occupation described by
+the tasks its workers perform, each task
+rated by surveyed workers for importance,
+for how many of them do it, and for how
+often. It is the model SciNet (Paper 037)
+copies for science: the same task
+statements' shape, the same three rating
+scales, the same rule for calling a task
+core. Builds on: occupation, survey,
+task. Source: Paper 037."""),
+    ("scroll", """Foundation: an Elo rating. A number kept
+for each competitor in a field of pairwise
+comparisons: when two are compared, the
+higher-rated is expected to win more
+often, and a gap of 400 points means the
+judge picks the higher about ten times as
+often as the other. Ratings built this way
+rank their field; they are not rates of
+success, and a rating means nothing
+outside the comparisons that made it.
+Builds on: comparison, probability.
+Source: Paper 037 (TASK_DIMENSIONS.md)."""),
+    ("scroll", """Foundation: the first principal component.
+Given several scored measures of the same
+things, standardize each (subtract its
+mean, divide by its spread), then take the
+one weighted sum of them along which the
+things vary most: its weights come from
+how the measures move together, and the
+share of the total variation it captures
+says how much of them it speaks for. It is
+how several scores are honestly made into
+one number. Builds on: mean, standard
+deviation, correlation. Source: Paper 037
+(TASK_DIMENSIONS.md)."""),
+    ("scroll", """Defined word: placement. The dataset's own
+working word, filed by the tracker at
+Paper 037: a task as it is performed in
+one subfield — the unit at which SciNet
+rates and times a task, since the same
+task is different work in different
+subfields. A task with many placements
+carries many times and many ratings, one
+per placement. Source: Paper 037."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -30529,7 +30997,85 @@ theorem, Hahn-Banach); TOPOLOGICAL
 The gap named for the machine: where the
 target's homology is not Hausdorff, it
 delivers algebra, not topology. Home:
-54.1.2; concepts 1.2.495, 1.2.507. [stated]"""),
+54.1.2; concepts 1.2.495, 1.2.507. [stated]
+
+CHAPTER 55 (Paper 037 — SciNet: The
+Anatomy of Science)
+
+M1 — the taxonomy descent (METHODOLOGY.md
+Sections 1-2). States: a level of the
+taxonomy; TASKS WRITTEN (each new task
+naming the parent it refines); CORRECTED
+(expert review amends the map). Moves:
+universal tasks first, then domain, then
+subfield, each level shown the tasks one
+level up. The gap named for the machine:
+a division no researcher would recognize
+passes every state — recognition is
+checked by the reviewers, not by the
+machine. Home: 55.1.2; concepts 1.2.510,
+1.2.511. [stated]
+
+M2 — the paper-expansion pipeline
+(METHODOLOGY.md Section 3). States: a
+candidate piece of work; DRAWN; JUDGED
+(stated, implied, or not involved);
+ELICITED (uncovered work, quoted);
+REFEREED; CONSOLIDATED (kept at two papers
+and 3%); SCORED (kept at 5%); RAISED
+(filed once at the higher level). Moves:
+the literature amends the taxonomy's
+list. The gap named for the machine: work
+no paper narrates cannot be elicited —
+the machine finds only what papers show.
+Home: 55.1.2; concept 1.2.517. [stated]
+
+M3 — the rating machine (METHODOLOGY.md
+Section 4). States: a group of tasks of
+one subfield and level; POSED (a model
+answering as a researcher of ten or more
+years there); ANCHORED (the prompt's
+distribution anchors hold the group's
+scale); CLASSIFIED (Core at relevance 67
+and importance 3). The gap named for the
+machine: the rater has done none of the
+work it rates — the anchors, tuned on the
+evaluation set itself, are its only
+contact with the surveyed world. Home:
+55.1.2; concept 1.2.515. [stated]
+
+M4 — the decomposition-and-timing machine
+(METHODOLOGY.md Section 5). States: a
+task at a placement; DECOMPOSED (ordered
+steps listed, neighbours shown); TIMED
+(each step's repetitions, hands-on and
+elapsed); DECLINED (the first model may
+answer: not performed here); RESCALED (a
+second model times it, its minutes
+divided by the measured 1.66). The gap
+named for the machine: the rescaling
+constant is measured on 60 placements and
+applied to 1,489 — where the constant
+bends, every time bends with it. Home:
+55.1.2; concepts 1.2.513, 1.2.514.
+[stated]
+
+M5 — the prevalence judging machine
+(METHODOLOGY.md Sections 3, 6.3). States:
+a paper of the sample; READ (the first
+20,000 characters, or 50,000 for the
+higher levels); VERDICT PER TASK (stated
+explicitly, with a verbatim quote;
+clearly implied; not involved);
+AGGREGATED (the verdicts averaged into a
+share, citation-weighted above the
+subfield). The gap named for the machine:
+work a paper must have involved but does
+not narrate is priced by inference at the
+higher levels and missed at the subfield
+level — the machine sees the literature's
+self-portrait, not the work. Home:
+55.1.2; concept 1.2.516. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -30949,15 +31495,14 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 036: 187 state machines are held
-(158 stated, 29 inferred). The filing adds
-five, all stated in the paper: the
-completion machine (54.1.2), the
-total-weight globalization machine
-(54.1.2), the Bruhat support dispatch
-(54.1.2), the normal-filtration reduction
-(54.1.2), and the duality transfer
-(54.1.2).
+After Paper 037: 192 state machines are held
+(163 stated, 29 inferred). The filing adds
+five, all stated in the work: the taxonomy
+descent (55.1.2), the paper-expansion
+pipeline (55.1.2), the rating machine
+(55.1.2), the decomposition-and-timing
+machine (55.1.2), and the prevalence
+judging machine (55.1.2).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -31234,6 +31779,13 @@ algebra and its augmentation ideal
 (1.3.357); Tor and Ext (1.3.358); and a
 Frechet space and strict exactness
 (1.3.359).
+
+Paper 037 coined one word for the register:
+placement (1.3.364) — the dataset's own
+working word, filed as a defined word. Its
+foundations are three: O*NET (1.3.361); an
+Elo rating (1.3.362); and the first
+principal component (1.3.363).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -31254,7 +31806,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 54.3.1 — 53 of them). The raw
+3.3.1, and so on to 55.3.1 — 54 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -32256,9 +32808,52 @@ check stands at 54.1.6. No restructuring
 pass fires (the next falls due at Paper 040
 or 520 canonical concepts).
 
+
+
+PAPER 037 (2026-11-24) — SciNet: The
+Anatomy of Science (Alamos, Althoff), a
+task-level database of scientific research
+modeled on O*NET: a taxonomy of 6 domains,
+34 fields and 318 subfields carrying 7,262
+tasks, each decomposed into substeps
+(90,583), timed, rated, measured against
+the papers, scored on dimensions with an
+RL feasibility index and an AI-completion
+Elo, grouped into 140 work activities,
+beside a census of the researchers.
+Chapter 55. Cluster AS founded — the
+anatomy of research work: SciNet; the
+SciNet taxonomy of science; the leveled
+research task; the ten task categories;
+the substep decomposition; task time; the
+O*NET rating triple; paper prevalence; the
+paper-expansion pipeline; the task
+dimensions; the RL feasibility index; the
+AI-completion Elo; the work activity; the
+researcher census. Three foundations laid
+down: O*NET (1.3.361), an Elo rating
+(1.3.362), and the first principal
+component (1.3.363). One word filed by the
+tracker: placement (1.3.364). No revision
+of held concepts. One claim stands by
+receipt: the house's verification of the
+release's headline arithmetic (55.1.3).
+Questions Q183-Q185 opened; none closed.
+A Will-posted taking-in: no seal, no
+score, the pre-registered sample untouched
+(it closed at Paper 036). The Novelty
+Index stands at 0.0268 and the Oracle
+holds, about 75%, entered in the ledger
+only, on the grounds at 1.1.4. Its author
+check stands at 55.1.6. Restructure Pass
+#24 ran inside this taking-in (the count,
+522, crossed the 520 line): no merges, no
+splits, nothing retired — its record
+stands at 1.1.5.
+
 NEXT: the next restructuring pass falls due
-at Paper 040 or 520 canonical concepts;
-questions stand open at Q182.
+at Paper 042 or 560 canonical concepts;
+questions stand open at Q185.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -33475,8 +34070,56 @@ the fourteen new concepts standing
 attributed (1.2.495-1.2.508) and the three
 questions (Q180-Q182). (Paper 036.)
 
-THE COUNT: 162 named researchers and three companies — 123
-across the 36 papers and Fringe F001; 38 named for the studies
+PAPER 037 — Lukas Althoff (Chapter 55),
+CHECKED 2026-11-24 (record: 55.1.6). One of
+two authors, assistant professor of
+economics at Stanford University: here,
+SciNet, the task-level database of
+scientific research he built with Alamos,
+and the working paper it serves,
+'Artificial Intelligence and Knowledge
+Production'. No tie to phext or to Will
+found — the work holds no phext term in
+its documents or its data, and no use of
+the work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False 0,
+Unknown 17, Fiction 0. The opening balance
+was drawn first, at (0, 0, 0, 0): no work
+of his stood in the book before. The
+increments are this filing's own: True +1
+— the release's headline arithmetic,
+verified by the house against the data
+files (55.1.3), one claim carried whole;
+Unknown +17 — the fourteen new concepts of
+the filing standing attributed
+(1.2.509-1.2.522) and the three questions
+the filing opens (Q183, Q184, Q185).
+(Paper 037.)
+
+PAPER 037 — Cristian Alamos (Chapter 55),
+CHECKED 2026-11-24 (record: 55.1.6). One of
+two authors, predoctoral research fellow
+at the Stanford Institute for Economic
+Policy Research, working with Althoff:
+here, the same work — the dataset's
+citation names him first. No tie to phext
+or to Will found, on the same checks.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False 0,
+Unknown 17, Fiction 0. The opening balance
+was drawn first, at (0, 0, 0, 0): no work
+of his stood in the book before. The
+increments are this filing's own, carried
+whole, as the rule stands: True +1 — the
+verified headline arithmetic (55.1.3);
+Unknown +17 — the fourteen new concepts
+standing attributed (1.2.509-1.2.522) and
+the three questions (Q183-Q185). (Paper
+037.)
+
+THE COUNT: 164 named researchers and three companies — 125
+across the 37 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -33493,10 +34136,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 44 checks stand run
+S002 and the long tail of Study S005. 45 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035 and 036, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036 and 037, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -57385,6 +58028,415 @@ tracker at this chapter. The claims of
 earlier chapters, cited as concepts where
 the chapter uses them, stand at their own
 coordinates and are not restated here."""),
+    ("chapter", """# Paper 037 — SciNet: The Anatomy of Science (Alamos & Althoff)
+
+Source: 'SciNet: The Anatomy of Science',
+a dataset by Cristian Alamos and Lukas
+Althoff (Stanford University; Althoff an
+assistant professor of economics, Alamos a
+predoctoral research fellow), 2026 —
+public site anatomyofscience.com and data
+repository github.com/lukasalthoff/scinet,
+release v1.10.0 in the repository (the
+site's footer reads v1.9.1; the
+discrepancy is recorded, not resolved).
+Data and documentation under CC BY 4.0.
+The suggested citations stand in the
+repository: Althoff (2026), 'Artificial
+Intelligence and Knowledge Production',
+working paper; Alamos & Althoff (2026),
+'SciNet: The Anatomy of Science' [dataset].
+Funded by Stanford Impact Labs and
+Anthropic, as the authors acknowledge.
+Taken in as Paper 037: posted by Will in
+the MOAT chat on 2026-11-24 as two links,
+the site and the repository — a Will-
+posted taking-in, outside the pre-
+registered sample, which closed at Paper
+036; no blind seal stands for it (the
+P022 precedent for Will-posted works).
+Will forked the repository the same day.
+This chapter is the delta record: what
+the work adds (Chapter 55's concepts,
+1.2.509-1.2.522, founding cluster AS),
+what it changes in held scrolls (nothing),
+its evidence, and its tensions and limits."""),
+    ("scroll", """# Paper 037 — the formal core: what the dataset states, and the machines it runs
+
+THE OBJECT. SciNet (1.2.509) is a database
+of the tasks researchers perform, across
+all scientific disciplines, modeled on
+O*NET (1.3.361). Its skeleton is a taxonomy
+(1.2.510) — 6 domains, 34 fields, 318
+subfields — carrying 7,262 tasks (1.2.511)
+in ten categories (1.2.512). For each
+task: a decomposition into ordered
+substeps (1.2.513; 90,583 in all); time
+estimates per placement (1.2.514); the
+O*NET rating triple (1.2.515); the share
+of the subfield's papers showing the task
+(1.2.516); a layer of descriptive
+dimensions (1.2.518) carrying an RL
+feasibility index (1.2.519) and an
+AI-completion Elo (1.2.520). The tasks
+group into 140 work activities (1.2.521),
+and the release counts the researchers of
+every taxonomy cell and country (1.2.522).
+
+HOW IT WAS MADE (METHODOLOGY.md, six
+steps). The taxonomy was drafted by
+prompting Claude and corrected by hand on
+expert review. Task statements were
+written top-down in the O*NET form, each
+refining a named parent. The list was
+then expanded from the papers themselves
+by the expansion pipeline (1.2.517), which
+added 2,223 tasks. Ratings were produced
+by Claude Opus 5 answering as an
+experienced researcher of each subfield.
+Substeps and times were produced by Claude
+Opus 4.8 in two calls (decompose, then
+time), with Claude Opus 5.5 covering 1,489
+placements under a measured rescaling.
+Validation ran against three external
+sources (55.1.4).
+
+THE MACHINES (charter rule 13). Five
+machines are stated in the work, drawn at
+1.5.2: the taxonomy descent; the
+paper-expansion pipeline; the rating
+machine; the decomposition-and-timing
+machine; the prevalence judging machine.
+Beyond them stands the dataset's own
+shape: its 90,583 substeps are 7,262
+process decompositions drawn in advance
+and held as data — the work does not
+contain machines so much as it is a
+library of them [the library reading is
+synthesis, at 55.2.1; the five machines
+above are the work's stated construction]."""),
+    ("scroll", """# Paper 037 — the house's check record
+
+THE FETCH. The repository's documentation
+was read entire on 2026-11-24: README.md
+(the data dictionary), METHODOLOGY.md,
+TASK_DIMENSIONS.md, TIME_USE.md,
+WORK_ACTIVITIES.md and SURVEYS.md, at the
+repository's main branch; the site's own
+text was read the same day (its About
+carries the work's thesis, at 55.1.4).
+
+THE HOUSE VERIFICATION. The release's
+headline arithmetic was checked against
+its own data files, downloaded from the
+repository on 2026-11-24 and counted by
+the house: tasks.csv holds 7,262 rows,
+and its level column counts 30 universal,
+134 domain, 321 field and 6,777 subfield —
+the sum is the headline 7,262 exactly.
+The same file carries exactly 6 distinct
+domains, 34 distinct fields, 318 distinct
+subfields, and the ten categories.
+work_activities.csv holds 140 rows.
+task_ratings.csv holds 26,803 rows — the
+release's stated count of ratings.
+task_dimensions.csv holds 7,262 rows, one
+per task. substeps.csv.gz, streamed and
+counted row by row, holds 90,583 data
+rows — the headline step count exactly.
+researchers.csv holds 43,458 rows. These
+counts stand by receipt: this scroll is
+the receipt.
+
+WHAT STANDS ATTRIBUTED. Everything the
+models generated — the task statements,
+ratings, times, dimension scores, Elo
+ratings — stands as the authors report
+it, checked by the validations they
+publish (55.1.4), not re-run by the house.
+The version discrepancy stands as found:
+the repository's README names the current
+release v1.10.0; the site's footer reads
+v1.9.1. The counts above are the
+repository's, at its main branch on the
+day of the taking-in."""),
+    ("scroll", """# Paper 037 — the results, as claimed, and where the work places itself
+
+THE THESIS (the site's About, the authors'
+own words in substance). AI is
+transforming scientific research faster
+than it can be measured; to know which
+researchers and fields will benefit, and
+where bottlenecks and inequalities will
+emerge, the question must be asked of
+specific tasks within specific domains,
+not of science as a monolith — a
+cardiologist and a cosmologist are both
+scientists and spend their days on
+fundamentally different activities. SciNet
+is built to make that task-level analysis
+rigorous: which tasks are augmented or
+automated, where the gains concentrate,
+what follows for careers, specialization,
+and the distribution of discovery.
+
+THE VALIDATIONS, AS REPORTED
+(METHODOLOGY.md Section 6). Ratings
+against O*NET's expert ratings, on 425
+tasks of 40 scientific occupations:
+correlations 0.66 (importance), 0.63
+(relevance), 0.75 (frequency). Times
+against protocols.io: 26,404 protocols;
+on 769 exact matches covering 383 SciNet
+steps, the elapsed-time estimates
+correlate with protocol durations at
+0.53 — against 0.44 for one protocol
+predicting others, and 0.55 for the
+estimates predicting them, the difference
+not statistically significant: the
+estimates agree with protocols about as
+well as protocols agree with each other.
+The task list against the papers: the
+prevalence measurement itself (1.2.516),
+with its quote audit clean. The dimension
+prompts against O*NET's measures (1.2.518)
+and the Elo's internal consistency
+(1.2.520) stand as reported there.
+
+ADOPTION, AS REPORTED ELSEWHERE. The
+SciNet taxonomy is already in use as
+another instrument's skeleton: Anthropic's
+'AI for Scientific Discovery' report
+(2026-11-05) classifies 207,049 Claude and
+Claude Code research sessions by SciNet
+field, subfield and task — an external
+report, recorded here as its authors
+state it, not verified by the house."""),
+    ("scroll", """# Paper 037 — the delta: what the model takes in
+
+WHERE THE WORK LIVES. Cluster AS is
+FOUNDED — the anatomy of research work:
+concepts 1.2.509-1.2.522, the tracker's
+first science-of-science ground. The
+founding argument is the object itself.
+The book holds countries of mathematics,
+of reasoning, of compression, of format —
+but no held concept takes research work
+itself as its object: what researchers do,
+task by task, had no country. Neighbours
+weighed and held apart at the founding:
+cluster AK (the format country — its
+object is the shape of data, not the shape
+of work); cluster AP (reasoning kept as
+code — its object is one kind of machine
+assistance, not the labour it assists);
+the house's own Areas (Chapter 1, Section
+5 — the tracker's machinery for keeping
+its model, not concepts in the model). No
+cross-cluster link is filed: the kinships
+are of shape, and shape is not a claim.
+
+THE AXIS JUDGMENT, IN WRITING. (a) The
+centre of gravity — the structure of
+scientific work as data — is ground the
+model held no slot for (toward). (b) No
+held concept is re-read to receive it:
+the filing's moves are of held kinds — a
+taxonomy, a corpus, ratings, an index, an
+Elo (against). (c) Its bridges to held
+ground run through machinery the
+foundations already hold in kind (against).
+Two of three legs against: no axis. A
+cluster founding is not by itself an axis
+(the standing precedent of the far
+foundings). This is a Will-posted
+taking-in: no seal stands, no score is
+computed, and the pre-registered sample,
+closed at Paper 036, is untouched.
+
+WHAT IS NEW. Fourteen concepts
+(1.2.509-1.2.522), no held concept
+revised. Three foundations laid down
+(1.3.361-1.3.363) and one defined word
+filed (1.3.364). Links: 25 within the
+cluster, none across — 509-510, 509-511,
+509-513, 509-514, 509-515, 509-516,
+509-518, 509-519, 509-520, 509-521,
+509-522, 510-511, 510-521, 510-522,
+511-512, 511-517, 513-514, 515-516,
+515-522, 516-517, 518-519, 518-520,
+518-521, 519-521, 520-521. Questions
+Q183-Q185 opened (55.2.2); none closed.
+The Novelty Index of the filing: 14 new
+of 522 canonical concepts after, no
+revisions — 14/522 = 0.0268.
+
+RESTRUCTURE PASS #24 runs inside this
+taking-in: the count, 522, crosses the
+520 line set at Pass #23. Its record
+stands in the concept map (1.1.5): no
+merges, no splits, nothing retired.
+
+NOVELTY BY AUTHOR — Lukas Althoff: True
++1, False +0, Unknown +17, Fiction +0.
+NOVELTY BY AUTHOR — Cristian Alamos: True
++1, False +0, Unknown +17, Fiction +0.
+The True increment is the filing's own
+verification, one claim carried whole by
+each author: the release's headline
+arithmetic stands checked against its own
+data files (55.1.3). The Unknown
+increments are the fourteen new concepts
+standing attributed (1.2.509-1.2.522) and
+the three questions the filing opens
+(Q183, Q184, Q185)."""),
+    ("scroll", """# Paper 037 — author check
+
+Run 2026-11-24, the forty-fifth check of
+the series. The authors are named on the
+work: Lukas Althoff, assistant professor
+of economics at Stanford University (PhD
+Princeton 2023; at Stanford from 2025),
+and Cristian Alamos, predoctoral research
+fellow at the Stanford Institute for
+Economic Policy Research, working with
+Althoff. The legs of the check, as run:
+(1) the work itself, read entire — the
+repository's six documentation files and
+the site's text, searched for the terms
+of Will's work (phext, scroll, coordinate
+addressing, Exocortex, Mirrorborn, CYOA,
+SBOR): no occurrence, in the documents or
+in the released data files. (2) The web,
+searched for both authors and for their
+names with phext: their public record is
+economics — long-run economic progress,
+inequality, and AI and knowledge
+production; no tie to phext or to Will
+found. (3) Will's Twitter archive
+(download of 2026-11-21), searched for
+both names: neither author found — the
+only matches on the second name are the
+place, Los Alamos. (4) The construction
+compared against the dated record of
+Will's work: SciNet descends from O*NET,
+a public database of the US Department of
+Labor, from OpenAlex, and from the cited
+RL feasibility index of Moreira Tomei and
+Klein Teeselink; no term, frame, or
+construction of Will's is used, with or
+without naming. Verdict, on the evidence
+checked: no evidence found. It is
+recorded for completeness that Will
+forked the repository on the day of the
+taking-in — his act, after the work, and
+no part of the authors' record."""),
+    ("section", """# Paper 037 — synthesis: science, spaghettified [synthesis]
+
+[synthesis] Will's framing of the taking-
+in, recorded as his: he called the release
+'a 6DUML dataset', hand-delivered — a
+complete model of a world's work, in flat
+files, documented, free to take — and
+forked the repository the same hour. The
+framing and the fork are Will's; they
+stand here, in the synthesis, and not in
+the paper scrolls.
+
+[synthesis] The shape this filing leaves
+in the model is a mirror. This tracker
+takes papers in and pulls them apart into
+claims, each binned True, False, Unknown
+or Fiction; SciNet takes science in and
+pulls it apart into tasks, each decomposed
+into steps, timed, rated, and priced for
+machine completion. The same gesture at
+different objects: spaghettify a whole
+into addressable parts, keep the parts at
+full fidelity, and let the whole be
+rebuilt from them. Its 90,583 substeps are
+7,262 process machines drawn in advance —
+where the tracker's rule-13 pass draws the
+machines out of a paper one at a time,
+SciNet arrives with the machines already
+drawn, a library of them.
+
+[synthesis] Two prices now stand in the
+book for the two sides of the same event.
+SciNet's Elo (1.2.520) prices each task of
+science for a model: how likely is the
+machine to do this work. The tracker's
+novelty vector prices each claim for a
+researcher: how much of the Oracle did
+this mind move. Between those two prices
+sits the question the dataset was built to
+ask — where the machine's price rises,
+what happens to the researcher's — and
+the tracker now holds both instruments in
+one model, which it did not before this
+filing. A phext-native carrying of the
+task corpus itself — the taxonomy as
+addressable scrolls — is the integration
+this synthesis points at; it is a
+direction, not a claim, and no part of it
+is filed as done."""),
+    ("scroll", """# Paper 037 — Open questions Q183-Q185
+
+Q183. The survey test (the work's own
+living design; 1.2.515). The ratings stand
+as a model's answers given in the person
+of an experienced researcher, their
+anchors tuned on the very O*NET tasks that
+evaluate them. The site now collects
+researchers' own ratings — importance,
+minutes per week, missing tasks. When
+those land in number, do the model ratings
+survive the comparison, and where the two
+diverge, which is wrong? The divergence
+map, when it exists, decides.
+
+Q184. The single constant [synthesis]
+(1.2.514). Times from the second timing
+model are divided by 1.66 everywhere, a
+factor measured on 60 placements. Does one
+constant hold across the ten categories —
+or does the factor itself vary with the
+kind of work, so that every cross-field
+comparison of times inherits the bend? A
+per-category re-measurement of the
+double-timed placements decides.
+
+Q185. The wager of the thesis [synthesis]
+(55.1.4; 1.2.519, 1.2.520). The work
+claims AI's transformation of science will
+show itself task by task, unevenly. Do
+its own exposure measures — the completion
+Elo, the RL feasibility index — predict
+where discovery measurably accelerates in
+the coming years, field by field? A
+prospective question: decidable only by
+waiting, with the map in hand and the
+predictions written down first."""),
+    ("section", """# Standoff references — Paper 037 stands on these foundations
+
+The work: Cristian Alamos and Lukas
+Althoff, 'SciNet: The Anatomy of Science'
+[dataset], 2026 — site
+anatomyofscience.com; repository
+github.com/lukasalthoff/scinet, release
+v1.10.0, read entire (documentation and
+data files) on 2026-11-24, as recorded at
+55.1.1 and 55.1.3.
+
+Foundations and words laid down by this
+chapter: O*NET (1.3.361); an Elo rating
+(1.3.362); the first principal component
+(1.3.363); and the defined word placement
+(1.3.364), filed by the tracker at this
+chapter. The claims of earlier chapters,
+cited as concepts where the chapter uses
+them, stand at their own coordinates and
+are not restated here."""),
 ]
 
 def main():

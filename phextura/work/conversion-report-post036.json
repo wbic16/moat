@@ -1,6 +1,6 @@
 {
  "source": "../research.phext",
- "source_sha256": "2b6eb4a45816176c8ac6f93984cc45c77783626b0ed22873ae0a4593b90bafcb",
+ "source_sha256": "9debd6a63e0d21bc2eb1abdb82f72da6a2c7489a16685151e4113553a277e284",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -34,7 +34,7 @@
   },
   "1.1.1/1.1.1/1.1.6": {
    "cls": "detection-list",
-   "src_chars": 63429,
+   "src_chars": 66108,
    "rewrites": 40,
    "key": "section:detection-list"
   },
@@ -7805,13 +7805,13 @@
  },
  "rewrites": 11330,
  "out": "work/research-post036.phextura",
- "out_sha256": "a39702a328bde0ad1ac274178fd37e7f705bae5c451fedf6189b840cc43e8967",
- "out_bytes": 3624041,
+ "out_sha256": "5dbdac90e44d79c9c3fa2124d8de0cd0be017730fb50e7ee56245ad306759f96",
+ "out_bytes": 3626734,
  "out_scrolls": 1361,
  "body_scrolls": 1299,
  "bibentries": 53,
  "keyed_objects": 1088,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 0.82
+ "seconds": 0.83
 }
