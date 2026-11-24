@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "41995b56c96542b751a12c7576b70a16fa1f1c73d20cc30aa1fd1cf346ab03b0"
+EXPECTED_SHA = "8ed1dbc3c2edf206434315c4116f4cb435a4a9d857abcc780d2ec77dd06d7675"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1125,6 +1125,52 @@ OVERRIDES = {
         "term, frame, or construction of Will's is used, with "
         "or without naming).",
     ),
+    "1.1.1/1.1.1/60.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 042, run by Emise 2026-11-24: "
+        "the paper's printed arithmetic recomputed from its "
+        "printed tables by script (Table 2's eighteen row "
+        "averages recomputed under the caption's own rule -- "
+        "seventeen exact at printed precision, the R = 4 row's "
+        "cells averaging 35.7 against the printed 34.3, a "
+        "difference of 1.4 points with its direction "
+        "undetermined and nothing resting on it; the headline "
+        "deltas exact -- SWE-bench Verified +21.4, Multi-SWE "
+        "+17.0, the three-loop SWE-bench figure 15.4 below "
+        "baseline; Table 4's five deltas all exact and its "
+        "instruct row agreeing with Table 2's R = 2 row on the "
+        "shared benchmarks; Section 4.3's single-digit "
+        "loop-alone gains verified on the shared benchmarks; "
+        "Table 3's output-shift and effective-rank maxima at "
+        "loop 2 as marked, its step-size maximum at loop 4; "
+        "Table 6's shares summing to 99.9, the rounding grain; "
+        "Appendix B's configuration recomputing to about 7.2B "
+        "parameters against the printed approximately 7B) -- "
+        "as recorded at 60.1.3.",
+    ),
+    "1.1.1/1.1.1/60.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 042, run by Emise 2026-11-24 "
+        "under charter rule 15: the paper read entire in HTML "
+        "form and mechanically searched (no 'phext', 'scroll', "
+        "'coordinate addressing', 'Exocortex', 'Mirrorborn', "
+        "'CYOA', 'SBOR'); its twenty references read with it "
+        "(the looped-Transformer lineage entire, the parallel "
+        "loop Transformer itself cited as reference [16]); the "
+        "web searched for the work and for the authors' names "
+        "with phext (no tie; their public record is the "
+        "LoopCoder line, the first LoopCoder at Findings of ACL "
+        "2026); Will's Twitter archive (download of 2026-11-21) "
+        "searched for all nineteen names and for 'LoopCoder' "
+        "(no author found); and the construction compared "
+        "against the dated record of Will's work (a parallel "
+        "looped architecture on a cited 2025 architecture, and "
+        "a per-loop diagnostic method -- no term, frame, or "
+        "construction of Will's is used, with or without "
+        "naming).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1435,6 +1481,7 @@ CHAPTER_SOURCE = {
     57: "arXiv:2602.18232",
     58: "arXiv:2605.23872",
     59: "Paper 041 (Alperen Keles, 'Ephyra: A New Agentic Property-Based Testing Library', Datadog engineering blog, datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra, 2026-11-24; companion paper arXiv:2611.23282)",
+    60: "arXiv:2606.18023",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1555,6 +1602,8 @@ def concept_source(scroll_no):
         return "arXiv:2605.23872"
     if scroll_no <= 574:
         return "Paper 041 (Keles, Datadog blog 2026-11-24; arXiv:2611.23282)"
+    if scroll_no <= 587:
+        return "arXiv:2606.18023"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1726,6 +1775,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/59.1.1": "Paper 041 delta: Ephyra -- agentic property-based testing (Keles; Datadog blog, companion paper arXiv:2611.23282) -- fourteen concepts (1.2.561-1.2.574), no revision of held concepts, cluster AU founded (the generator as the optimized artifact), one foundation (property-based testing, 1.3.370), two claims by receipt (the house verification of the work's public record at 59.1.3; the author check at 59.1.6), a Will-posted taking-in, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/59.1.3": "Paper 041 house check: the work's public record verified by Emise on 2026-11-24 (four named upstream reports read entire -- leanprover/lean4 issue 16198, closed the day after filing, its class stated as pattern compilation, not kernel soundness; the SQLite forum thread 9d039d4ca7, confirmed and root-caused by drh the same day, his dating at least February 2014; ocaml/ocaml issue 15185, closed 2026-10-28; PostgreSQL BUG #19758, mechanism and depth-20 measurements as reported; the companion paper's arithmetic recomputed -- open-loop 167, closed-loop 80, appendix decomposition 349 exact, Table 1 dollars off by one in the rounding grain, grand total $330 by both routes; the repository's case-study table counted at 26 systems, its Lean index at 25 bugs (13 fixed, 11 open, 1 reported by others); the blog's totals 535/373/313 not recounted, standing attributed; three named reports not read)",
     "1.1.1/1.1.1/59.1.6": "Paper 041 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/60.1.1": "Paper 042 delta: LoopCoder-v2 -- the parallel loop Transformer's loop count priced loop by loop (Yang et al., arXiv:2606.18023) -- thirteen concepts (1.2.575-1.2.587), no revision of held concepts, cluster AT extended a third time (the trajectory priced: neighbour-shifted states, a frozen first-loop cache, a fixed per-loop offset tax against a collapsing gain), no foundation and no defined word, two claims by receipt (the house recomputation of the paper's printed arithmetic at 60.1.3; the author check at 60.1.6), a network taking-in (rank 7 of the reference frontier), outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/60.1.3": "Paper 042 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 2's eighteen row averages under the caption's own rule -- seventeen exact, the R = 4 row's cells averaging 35.7 against the printed 34.3, direction undetermined, nothing resting on it; headline deltas exact; Table 4's five deltas exact and its instruct row agreeing with Table 2 on the shared benchmarks; Section 4.3's single-digit loop-alone gains verified there; Table 3's output-shift and effective-rank maxima at loop 2, its step-size maximum at loop 4 unmarked; Table 6's shares summing to 99.9, the rounding grain; Appendix B's configuration recomputing to about 7.2B parameters against the printed approximately 7B)",
+    "1.1.1/1.1.1/60.1.6": "Paper 042 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -1860,6 +1912,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/58.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2605.23872v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its 102 references read with it; the web searched for the authors and their names with phext; Will's Twitter archive of 2026-11-21 searched for all five names and the title -- no author found)",
         "1.1.1/1.1.1/59.1.3": "Emise's own verification of 2026-11-24 over the work's public record (the four upstream reports read entire at their trackers -- leanprover/lean4 issue 16198 with its API record, the SQLite forum thread 9d039d4ca7, ocaml/ocaml issue 15185 with its API record, PostgreSQL BUG #19758; the repository datadog-labs/ephyra read at its README and case-study table, its Lean bugs index counted entire; the companion paper's printed sums recomputed by script, the check script and its run record kept with the taking-in), recorded at 59.1.3 of the built phext",
         "1.1.1/1.1.1/59.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the blog read entire and mechanically searched for 'phext' -- no occurrence; the companion paper read entire in HTML form at arXiv:2611.23282v1 and searched for 'phext' and 'Exocortex' -- no occurrence; its forty references read with it; the web searched for the author and for his name with phext; Will's Twitter archive of 2026-11-21 searched for the author and the work -- no author found, the only 'Keles' substrings belonging to Vladimir Keleshev)",
+        "1.1.1/1.1.1/60.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (Table 2's eighteen row averages recomputed by script under the caption's stated rule; Table 4's deltas and its agreement with Table 2; Table 3's column maxima against its underline marks; Table 6's share sum; Appendix B's parameter count from its printed configuration), the check script and its run record kept with the taking-in, recorded at 60.1.3 of the built phext",
+        "1.1.1/1.1.1/60.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2606.18023v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its twenty references read with it; the web searched for the work and for the authors' names with phext; Will's Twitter archive of 2026-11-21 searched for all nineteen names and for 'LoopCoder' -- no author found)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

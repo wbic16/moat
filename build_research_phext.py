@@ -28825,6 +28825,15 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 042
+(2026-11-24): the phext stands at 1,443
+scrolls — 1,443 entries in the registry:
+True 549 (443 by stipulation, 106 by
+verification), Unknown 885 (782 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+587.
+
 The counts at the drawing of Paper 041
 (2026-11-24): the phext stands at 1,421
 scrolls — 1,421 entries in the registry:
@@ -29806,6 +29815,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/59.1.3 — Paper 041 house check: the work's public record verified by Emise on 2026-11-24 (four named upstream reports read entire -- leanprover/lean4 issue 16198, closed the day after filing, its class stated as pattern compilation, not kernel soundness; the SQLite forum thread 9d039d4ca7, confirmed and root-caused by drh the same day, his dating at least February 2014; ocaml/ocaml issue 15185, closed 2026-10-28; PostgreSQL BUG #19758, mechanism and depth-20 measurements as reported; the companion paper's arithmetic recomputed -- open-loop 167, closed-loop 80, appendix decomposition 349 exact, Table 1 dollars off by one in the rounding grain, grand total $330 by both routes; the repository's case-study table counted at 26 systems, its Lean index at 25 bugs (13 fixed, 11 open, 1 reported by others); the blog's totals 535/373/313 not recounted, standing attributed; three named reports not read) [verified]
 - 1.1.1/1.1.1/59.1.6 — Paper 041 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/59.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/60.1.3 — Paper 042 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 2's eighteen row averages under the caption's own rule -- seventeen exact, the R = 4 row's cells averaging 35.7 against the printed 34.3, direction undetermined, nothing resting on it; headline deltas exact; Table 4's five deltas exact and its instruct row agreeing with Table 2 on the shared benchmarks; Section 4.3's single-digit loop-alone gains verified there; Table 3's output-shift and effective-rank maxima at loop 2, its step-size maximum at loop 4 unmarked; Table 6's shares summing to 99.9, the rounding grain; Appendix B's configuration recomputing to about 7.2B parameters against the printed approximately 7B) [verified]
+- 1.1.1/1.1.1/60.1.6 — Paper 042 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/60.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -30386,6 +30398,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.572 — Concept: constant folding through a [attributed]
 - 1.1.1/1.1.1/1.2.573 — Concept: reward hacking of the guiding [attributed]
 - 1.1.1/1.1.1/1.2.574 — Concept: the closed-loop campaign. [attributed]
+- 1.1.1/1.1.1/1.2.575 — Concept: LoopCoder-v2. A family of 7B [attributed]
+- 1.1.1/1.1.1/1.2.576 — Concept: the parallel loop Transformer [attributed]
+- 1.1.1/1.1.1/1.2.577 — Concept: cross-loop parallelism (CLP). [attributed]
+- 1.1.1/1.1.1/1.2.578 — Concept: shared-KV gated sliding-window [attributed]
+- 1.1.1/1.1.1/1.2.579 — Concept: the gain-cost view of loop [attributed]
+- 1.1.1/1.1.1/1.2.580 — Concept: the non-monotonic loop-count [attributed]
+- 1.1.1/1.1.1/1.2.581 — Concept: loop 2 as the principal [attributed]
+- 1.1.1/1.1.1/1.2.582 — Concept: the intrinsic offset cost. [attributed]
+- 1.1.1/1.1.1/1.2.583 — Concept: effective-rank narrowing [attributed]
+- 1.1.1/1.1.1/1.2.584 — Concept: oscillatory refinement. The [attributed]
+- 1.1.1/1.1.1/1.2.585 — Concept: per-loop diagnostic lenses. [attributed]
+- 1.1.1/1.1.1/1.2.586 — Concept: the matched loop-count [attributed]
+- 1.1.1/1.1.1/1.2.587 — Concept: latent-explicit [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -30689,6 +30714,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/59.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
 - 1.1.1/1.1.1/59.2.1 — The standoff — Paper 041 (Chapter 59) against the book [attributed]
 - 1.1.1/1.1.1/59.2.2 — Neighbours weighed and held apart, as at [attributed]
+- 1.1.1/1.1.1/60.1.1 — Paper 042 delta: LoopCoder-v2 -- the parallel loop Transformer's loop count priced loop by loop (Yang et al., arXiv:2606.18023) -- thirteen concepts (1.2.575-1.2.587), no revision of held concepts, cluster AT extended a third time (the trajectory priced: neighbour-shifted states, a frozen first-loop cache, a fixed per-loop offset tax against a collapsing gain), no foundation and no defined word, two claims by receipt (the house recomputation of the paper's printed arithmetic at 60.1.3; the author check at 60.1.6), a network taking-in (rank 7 of the reference frontier), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/60.1.2 — THE WORK. Jian Yang, Shawn Guo, Wei [attributed]
+- 1.1.1/1.1.1/60.1.4 — CAVEATS ON THIS FILING. (i) The R = 4 [attributed]
+- 1.1.1/1.1.1/60.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
+- 1.1.1/1.1.1/60.2.1 — The standoff — Paper 042 (Chapter 60) against the book [attributed]
+- 1.1.1/1.1.1/60.2.2 — Neighbours weighed and held apart, as [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
