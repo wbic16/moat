@@ -58379,7 +58379,27 @@ task corpus itself — the taxonomy as
 addressable scrolls — is the integration
 this synthesis points at; it is a
 direction, not a claim, and no part of it
-is filed as done."""),
+is filed as done.
+
+[synthesis] Will's rulings on the
+integration, given 2026-11-24 (EE 527) and
+recorded here as his: (1) 'ensure stable
+ids' — house-minted stable task IDs for
+SciNet are a requirement of the deep
+integration, ratifying the mapping
+exploration's recommendation; the
+dataset's tasks are addressed by their
+statements and places in the taxonomy, and
+the integration is to mint IDs that hold
+still under its revisions. (2) 'integrate
+Exocortical Epochs' — EE stamps are part
+of the integration's records: what is
+taken in, mapped, or changed is stamped
+with the epoch it happened in, by the
+house's standing clock. Both rulings bind
+the integration work, not the dataset;
+they stand here, attributed, and no part
+of them is filed in the paper scrolls."""),
     ("scroll", """# Paper 037 — Open questions Q183-Q185
 
 Q183. The survey test (the work's own
