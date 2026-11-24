@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "592fdb54af2ce02e4cd9a60d7cedd06fd5e5cb0b6b7b88e009cf226483ca3b12",
+ "phext_sha256": "d61befae4cb40f6f915df8d8d7d420bd7769a6f21a6d2429b14a215798da2de6",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -11822,7 +11822,7 @@
   {
    "id": 1478,
    "coordinate": "1.1.1/1.1.1/62.1.2",
-   "claim": "PAPER 044 — THE WORK",
+   "claim": "THE WORK. Hanwen Du, Yuxin Dong and Xia",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
@@ -11838,7 +11838,7 @@
   {
    "id": 1480,
    "coordinate": "1.1.1/1.1.1/62.1.4",
-   "claim": "PAPER 044 — CAVEATS AND TENSIONS",
+   "claim": "CAVEATS ON THIS FILING. (i) Appendix",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
@@ -11846,7 +11846,7 @@
   {
    "id": 1481,
    "coordinate": "1.1.1/1.1.1/62.1.5",
-   "claim": "PAPER 044 — QUESTIONS OPENED",
+   "claim": "QUESTIONS OPENED AT THIS CHAPTER. Q210:",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
@@ -11862,7 +11862,7 @@
   {
    "id": 1483,
    "coordinate": "1.1.1/1.1.1/62.2.1",
-   "claim": "PAPER 044 — SYNTHESIS: THE TRAJECTORY",
+   "claim": "62.2.1 — The standoff",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
@@ -11870,7 +11870,7 @@
   {
    "id": 1484,
    "coordinate": "1.1.1/1.1.1/62.2.2",
-   "claim": "PAPER 044 — NEIGHBOURING CLAIMS, HELD",
+   "claim": "62.2.2 — Neighbouring claims, held apart",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
@@ -11878,7 +11878,7 @@
   {
    "id": 1485,
    "coordinate": "1.1.1/1.1.1/62.3.1",
-   "claim": "PAPER 044 — REFERENCES AND IMPORTS",
+   "claim": "62.3.1 — References and imports",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "arXiv:2509.26314"
