@@ -27748,6 +27748,15 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 040
+(2026-11-24): the phext stands at 1,397
+scrolls — 1,397 entries in the registry:
+True 542 (440 by stipulation, 102 by
+verification), Unknown 846 (743 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+560.
+
 The counts at the drawing of Paper 039
 (2026-11-24): the phext stands at 1,372
 scrolls — 1,372 entries in the registry:
@@ -28549,6 +28558,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.365 — Foundation: pass@k. A way of scoring a [stipulation]
 - 1.1.1/1.1.1/1.3.366 — Foundation: the Jensen-Shannon divergence. [stipulation]
 - 1.1.1/1.1.1/1.3.367 — Defined word: coda. The word as the [stipulation]
+- 1.1.1/1.1.1/1.3.368 — Foundation: the quantile threshold. For [stipulation]
+- 1.1.1/1.1.1/1.3.369 — Foundation: an explicit Runge-Kutta [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -28681,6 +28692,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/49.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/50.1.3 — Paper 032 — the house's verification record [verified]
 - 1.1.1/1.1.1/50.1.6 — Paper 032 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/50.1.7 — Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed [verified]
 - 1.1.1/1.1.1/50.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/51.1.3 — Paper 033 — the house's check record [verified]
 - 1.1.1/1.1.1/51.1.6 — Paper 033 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
@@ -28698,6 +28710,12 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/56.1.3 — Paper 038 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (every delta and mean delta of Tables 1(a), 1(b), 3(b) and A6 exact at printed precision; Table A7's seven FLOP multipliers exact from their head and coda shares; Table A9's six half-depth fractions and removed shares consistent at printed precision, removed shares 22.5% to 48.2%; Appendix C.1's improvement counts 6 of 10 and 9 of 10 as stated; one tension: Table A5's caption overstates its Looped-Qwen3 MMLU-Pro cell by one displayed unit) [verified]
 - 1.1.1/1.1.1/56.1.6 — Paper 038 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/56.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/57.1.3 — Paper 039 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (Table 1's twelve CCD-over-Base gains all positive, +1.66 to +5.00; CCD against MTI eight wins, one tie, three losses; Table 2's two printed deltas exact, +2.92 and +2.49; Table 3 eleven of twelve cells strictly above Base and none below; Section 3.4's printed means consistent as differences, the correct/incorrect separation widening by 0.64; two tensions: Section 3.2.1's 'approximately 3-5%' runs looser than the 14B row's gains, and Section 3.3's 'all configurations outperform' carries one exact tie) [verified]
+- 1.1.1/1.1.1/57.1.6 — Paper 039 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/57.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/58.1.3 — Paper 040 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (Table 3 eight of thirteen deltas exact, five off by exactly one displayed unit; Table 4 all eighteen deltas exact; Section 3.5's percentages consistent; Table 9 eleven of fourteen exact, three off by 0.001; Appendix H three of five exact, two off by one unit; Appendix G.2's MBPP delta exact, its MMLU-Pro delta off by one unit; Appendix I's overheads matching at printed precision; the abstract's headlines matching their tables; the two proofs of Appendices B.1 and B.2 read and sound, one cosmetic typo) [verified]
+- 1.1.1/1.1.1/58.1.6 — Paper 040 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/58.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -29240,6 +29258,30 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.534 — Concept: coda attenuation. What a coda [attributed]
 - 1.1.1/1.1.1/1.2.535 — Concept: the completed-iteration [attributed]
 - 1.1.1/1.1.1/1.2.536 — Concept: burn-in under noise [attributed]
+- 1.1.1/1.1.1/1.2.537 — Concept: Confidence-Driven Contrastive [attributed]
+- 1.1.1/1.1.1/1.2.538 — Concept: token-level confidence. Paper [attributed]
+- 1.1.1/1.1.1/1.2.539 — Concept: localized uncertainty. The [attributed]
+- 1.1.1/1.1.1/1.2.540 — Concept: the low-confidence token [attributed]
+- 1.1.1/1.1.1/1.2.541 — Concept: the semantic anchor. Paper [attributed]
+- 1.1.1/1.1.1/1.2.542 — Concept: the deliberately confused [attributed]
+- 1.1.1/1.1.1/1.2.543 — Concept: confidence-gated intervention. [attributed]
+- 1.1.1/1.1.1/1.2.544 — Concept: the dual KV cache. Paper 039's [attributed]
+- 1.1.1/1.1.1/1.2.545 — Concept: anchor masking raises the [attributed]
+- 1.1.1/1.1.1/1.2.546 — Concept: trace-level confidence [attributed]
+- 1.1.1/1.1.1/1.2.547 — Concept: the training-free loop wrapper. [attributed]
+- 1.1.1/1.1.1/1.2.548 — Concept: the window residual field. For [attributed]
+- 1.1.1/1.1.1/1.2.549 — Concept: the block as a forward Euler [attributed]
+- 1.1.1/1.1.1/1.2.550 — Concept: endpoint preservation. The [attributed]
+- 1.1.1/1.1.1/1.2.551 — Concept: damped sub-stepping. The [attributed]
+- 1.1.1/1.1.1/1.2.552 — Concept: the anchored Runge-Kutta [attributed]
+- 1.1.1/1.1.1/1.2.553 — Concept: block-mode iteration. Looping [attributed]
+- 1.1.1/1.1.1/1.2.554 — Concept: layer-mode iteration. Looping [attributed]
+- 1.1.1/1.1.1/1.2.555 — Concept: routing thrash. The failure [attributed]
+- 1.1.1/1.1.1/1.2.556 — Concept: the depth fraction rule. [attributed]
+- 1.1.1/1.1.1/1.2.557 — Concept: non-contraction of the looped [attributed]
+- 1.1.1/1.1.1/1.2.558 — Concept: the snapshot/restore cache [attributed]
+- 1.1.1/1.1.1/1.2.559 — Concept: the frozen-knowledge refiner. [attributed]
+- 1.1.1/1.1.1/1.2.560 — Concept: position-search overfitting. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -29525,6 +29567,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/56.1.5 — Paper 038 — the delta: what the model takes in [attributed]
 - 1.1.1/1.1.1/56.2.1 — Paper 038 — synthesis: the cheapest aligned pair is the one already computed [synthesis] [synthesis]
 - 1.1.1/1.1.1/56.2.2 — Paper 038 — Open questions Q186-Q189 [open]
+- 1.1.1/1.1.1/57.1.1 — Paper 039 delta: Thinking by Subtraction: Confidence-Driven Contrastive Decoding for LLM Reasoning (Tang, Gao, Zhao, Ma, Jin, Yang & Zou) -- ten concepts (1.2.537-1.2.546), no revision of held concepts, cluster AT extended (the reference made, by damaging the context; the contrast gated, by confidence), one foundation (the quantile threshold, 1.3.368), one claim by receipt (the house check of the paper's internal arithmetic at 57.1.3), the first network taking-in (reference traversal from Chapter 56's bibliography, queue rank 5), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/57.1.2 — THE WORK. Lexiang Tang, Weihao Gao, [attributed]
+- 1.1.1/1.1.1/57.1.4 — CAVEATS ON THIS FILING. (i) Two [attributed]
+- 1.1.1/1.1.1/57.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
+- 1.1.1/1.1.1/57.2.1 — The standoff — Paper 039 (Chapter 57) against the book [attributed]
+- 1.1.1/1.1.1/57.2.2 — Neighbours weighed and held apart, as at [attributed]
+- 1.1.1/1.1.1/58.1.1 — Paper 040 delta: Training-Free Looped Transformers (Chen, Li, Liang, Lao & Liu) -- fourteen concepts (1.2.547-1.2.560), no revision of held concepts, cluster AT extended (the trajectory manufactured by retrofit and integrated to its trained endpoint), one foundation (an explicit Runge-Kutta method, 1.3.369), one claim by receipt (the house check of the paper's internal arithmetic at 58.1.3), the second network taking-in (reference traversal from Chapter 56's bibliography, queue rank 6), outside the pre-registered sample, no seal; the same pass writes the Chapter 50 addendum at 50.1.7 [attributed]
+- 1.1.1/1.1.1/58.1.2 — THE WORK. Lizhang Chen, Jonathan Li, [attributed]
+- 1.1.1/1.1.1/58.1.4 — CAVEATS ON THIS FILING. (i) The [attributed]
+- 1.1.1/1.1.1/58.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
+- 1.1.1/1.1.1/58.2.1 — The standoff — Paper 040 (Chapter 58) against the book [attributed]
+- 1.1.1/1.1.1/58.2.2 — Neighbours weighed and held apart, as [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
