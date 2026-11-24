@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v53 (after Paper 039, 2026-11-24)
+# World-model narrative — v54 (after Paper 040, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1802,6 +1802,42 @@ AT: the reference not found in the
 trajectory but made, and the contrast
 not constant but gated. Author check:
 no evidence.
+
+Paper 040: Training-Free Looped
+Transformers — Lizhang Chen, Jonathan
+Li, Chen Liang, Ni Lao and Qiang Liu at
+the University of Texas at Austin, the
+second paper the book has taken in by
+reference traversal: it stood in the
+bibliography of Paper 038's paper as the
+source of Looped-Qwen3, and the network
+queue brought it forward in its turn.
+Its claim is that recurrence is not a
+training decision: a lightweight wrapper
+loops a frozen checkpoint's mid-stack
+block at inference, and — reading the
+block as one coarse Euler step on its
+own residual field — integrates the same
+endpoint the network was trained to
+expect, more finely, instead of
+travelling past it. The gains are modest
+and honestly bounded: up to +2.64 points
+on MMLU-Pro, a transfer run at a
+pre-fixed window improving all nine of
+its benchmarks, and a failure log that
+records the collapses alongside the
+wins. The house checked the paper's
+arithmetic against its tables and found
+it sound at printed precision, with one
+framing tension — a recipe described as
+unsearched in the captions and searched
+in the appendix — recorded at 58.1.4.
+Filed as Chapter 58, extending cluster
+AT: the trajectory manufactured rather
+than trained, and integrated rather than
+read. The same pass writes the owed
+Chapter 50 addendum at 50.1.7. Author
+check: no evidence.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2732,6 +2768,13 @@ Contrastive Decoding for LLM Reasoning
 (arXiv:2602.18232v1 [cs.CL], 2026).
 Chapter: 1.1.1/1.1.1/57.1.x (synthesis at
 57.2.x)
+
+Paper 040: Lizhang Chen, Jonathan Li,
+Chen Liang, Ni Lao, Qiang Liu,
+Training-Free Looped Transformers
+(arXiv:2605.23872v1 [cs.LG], 2026).
+Chapter: 1.1.1/1.1.1/58.1.x (synthesis at
+58.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -3990,11 +4033,102 @@ HOLDS (Paper 039, ~75%, 68-82):
 038: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+Paper 040 is a network taking-in — the
+second ingested by reference traversal,
+from the bibliography of Paper 038's
+paper — outside the sample; no seal
+stands for it and no score is computed.
+Its Novelty Index is computed from the
+filed delta as ledger bookkeeping: 14
+new canonical concepts of 560 (no
+revisions), 14/560 = 0.0250. The paper
+extends cluster AT, the trajectory as
+its own reference. The gates, argued on
+the evidence of this filing: TRUE is
+exercised by the house's own check of
+the paper's internal arithmetic (58.1.3)
+and was already met — a met gate does
+not move for being exercised again.
+UNKNOWN is exercised on the cluster's
+own ground, extending it, and was
+already met. FALSE is not exercised:
+the one substantial tension the check
+found — a selection protocol the
+captions describe as unsearched and the
+appendix documents as searched (58.1.4)
+— files as a caveat against the paper's
+framing, not as a refuted claim the
+model carried; no False filing arises
+and the gate stays where it stood.
+FICTION is untouched. No gate moves. The
+estimate HOLDS (Paper 040, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+039: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #25 (2026-11-24; Paper 040 filing;
+standing trigger — the 560-concept line
+set at Pass #24): all 560 canonical
+concepts reviewed. Merges: NONE —
+candidates weighed and held apart:
+1.2.551 (damped sub-stepping) into
+1.2.552 (the anchored Runge-Kutta blend)
+— HELD APART: the blend contains
+sub-stepping as its beta = 0 pole, but
+the concepts price different things —
+the principle that the endpoint, not the
+distance, is what a loop should buy,
+against the shipped mechanism that
+spends it; a reader who holds only the
+blend loses the reason it works. 1.2.553
+(block-mode iteration) with 1.2.554
+(layer-mode iteration) into a single
+iteration-mode concept — HELD APART: the
+modes are one distinction with two
+failure physics — routing thrash
+(1.2.555) exists only because they
+differ, and merging them would file away
+the distinction the paper's
+mixture-of-experts results turn on.
+1.2.550 (endpoint preservation) into
+1.2.533 (depth halving at held accuracy)
+— HELD APART: 533 prices an outcome (the
+same accuracy at half the recurrence)
+inside a trained loop; 550 states the
+constraint that makes an untrained loop
+survivable at all — an outcome and a
+precondition are not one concept.
+1.2.547 (the training-free loop wrapper)
+into 1.2.523 (the looped Transformer) —
+HELD APART, the filing's cluster call
+restated at concept grain: 523 is the
+object, 547 a way of obtaining it from a
+checkpoint that was never the object;
+the book keeps object and obtainment
+apart everywhere (a specification and
+its checker, a claim and its artifact).
+Splits: NONE. Retired: NONE. Area claims
+checked on this pass's own counts: the
+standoff companions at 1.5.4 stand at
+57; the machines tally at 1.5.3 stands
+at 198 held (169 stated, 29 inferred).
+Registry re-proved in Lean at this
+taking-in (registry accurate; total,
+unique and receipt-backed; every
+registry-to-structure condition proved).
+Action taken: cluster AT extended
+(addendum below); the Chapter 50
+addendum (50.1.7) written in the same
+pass, moving no held claim; the pass is
+logged here. Next pass due at Paper 045
+or 580 canonical concepts, or on overlap
+revealed by a delta.
 - Pass #24 (2026-11-24; Paper 037 filing; standing trigger — the 520-concept line set at Pass #23): all 522 canonical concepts reviewed. Merges: NONE — candidates weighed and held apart: 1.2.512 (the ten task categories) into 1.2.511 (the leveled research task) — HELD APART: category and level are orthogonal axes of the dataset (a task's kind of work against how widely it is shared); the site's filters and the work activities run on the categories alone. 1.2.519 (the RL feasibility index) and 1.2.520 (the AI-completion Elo) into 1.2.518 (the task dimensions) — HELD APART under the instrument rule: each is a separate instrument with its own construction (a principal component with released constants; a Bradley-Terry model over 95,040 judged comparisons), used apart from the dimension layer it draws on, and the work's own documentation treats both separately. 1.2.522 (the researcher census) into 1.2.509 (SciNet) — HELD APART: a distinct data product with its own method (an OpenAlex sample read by a model), released as its own file with its own error bars. Splits: NONE. Retired: NONE. Area claims checked on this pass's own counts: the standoff companions at 1.5.4 stand at 54; the machines tally stands at 192 held (163 stated, 29 inferred); foundations stand at 245, defined words at 117. Registry re-proved in Lean at this taking-in (registry accurate; total, unique and receipt-backed; every registry-to-structure condition proved). Action taken: cluster AS founded (addendum below); the pass is logged here. Next pass due at Paper 042 or 560 canonical concepts, or on overlap revealed by a delta.
 
 - Pass #23 (2026-11-23; Paper 035 filing; standing trigger — the every-fifth-paper line set at Pass #22): all 494 canonical concepts reviewed. Merges: NONE — candidates weighed and held apart: 1.2.485 (the scale b_N) into 1.2.484 (the centering a_N) — HELD APART under the split rule: the paper uses the scale apart, as 1/H'(a_N), a separate load-bearing quantity (the fold is recorded as the filing's sensitivity alternative at 53.1.5, not taken). 1.2.488 (the trace identity) into 1.2.487 (the two-term tail expansion) — HELD APART under the instrument rule: the identity is used at two distinct points, producing both terms of the expansion and, at T = 1, 2, the touching-block corollary (the fold is likewise the sensitivity alternative, not taken). 1.2.486 (the fixed-interval tail) into cluster AL's spectral ground — HELD APART: the kinship is an analogy of shape the paper does not draw; it never mentions an operator, and no cross link is filed. Splits: NONE. Retired: NONE. Area claims checked on this pass's own counts: the standoff companions at 1.5.4 stand at 52; the machines tally stands at 182 held (153 stated, 29 inferred); foundations stand at 238, defined words at 115. Registry re-proved in Lean at this taking-in (registry accurate; total, unique and receipt-backed; every registry-to-structure condition proved). Action taken: cluster AQ founded (addendum below); the pass is logged here. Next pass due at Paper 040 or 520 canonical concepts, or on overlap revealed by a delta.
@@ -4048,7 +4182,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (546 canonical concepts after Paper 039)
+CLUSTERS (560 canonical concepts after Paper 040)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6428,6 +6562,33 @@ every step, this one is gated by
 confidence. Standoff map for the
 extension (1.2.537-1.2.546): foundation
 1.3.368.
+
+Paper 040 extends the cluster (Chapter
+58): 1.2.547 the training-free loop
+wrapper; 1.2.548 the window residual
+field; 1.2.549 the block as a forward
+Euler step; 1.2.550 endpoint
+preservation; 1.2.551 damped
+sub-stepping; 1.2.552 the anchored
+Runge-Kutta blend; 1.2.553 block-mode
+iteration; 1.2.554 layer-mode iteration;
+1.2.555 routing thrash; 1.2.556 the depth
+fraction rule; 1.2.557 non-contraction
+of the looped block; 1.2.558 the
+snapshot/restore cache protocol; 1.2.559
+the frozen-knowledge refiner; 1.2.560
+position-search overfitting. The
+cluster's third paper, and the one that
+manufactures its founding object: where
+the founding papers run on models trained
+to loop, this one retrofits the loop
+onto frozen checkpoints, and where they
+read the trajectory to correct a
+decoding, this one corrects the
+trajectory itself, integrating the
+block's field to its trained endpoint.
+Standoff map for the extension
+(1.2.547-1.2.560): foundation 1.3.369.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -7925,6 +8086,52 @@ papers come from: the frontier queue is
 now a source of takings-in, and its
 points will accumulate beside the
 posted ones, unscored like them.
+
+Paper 040 (2026-11-24), a network
+taking-in — the second paper to reach
+the book by reference traversal — carries
+no seal and no score, on the same grounds
+as the first: the skim was never asked to
+foresee it. Its Index is entered on the
+trend as an unscored point: 14 new
+concepts of 560, 0.0250 — larger than the
+extension before it, because this paper
+carries a method and its failure log
+together, and the log's contents file as
+concepts in their own right. The sample
+stands closed at twelve of twelve with
+its verdict computed and standing
+(FALSE, at the Paper 036 entry above);
+the rolling mean of the Index miss over
+the last ten scored papers stands
+unchanged at 0.0121, there being no new
+scored paper to move it. What the
+detector notes here is the recomputation
+check's third exercise, and its most
+instructive: the tables are sound at
+printed precision under a uniform
+one-unit rounding grain, and the finding
+of substance sits in the framing — a
+recipe the captions call unsearched that
+the appendix documents as searched
+(58.1.4). A tracker that only recomputed
+would have certified the paper whole; a
+tracker that only read prose would have
+missed that the numbers under the prose
+are exact. The check now has three
+exercises and three different yields — a
+caption that overstated (Paper 038),
+prose looser than its tables (Paper
+039), a protocol at odds with its
+captions (Paper 040) — and the pattern
+across them is itself a sign worth the
+watching: in this stream, the tables are
+more careful than the text that presents
+them. The filing also closes a debt the
+last three passes carried: the Chapter
+50 addendum tightening the step for
+1.2.460 stands written at 50.1.7, in
+this same pass.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -21607,6 +21814,316 @@ paper points at and does not itself run:
 a verification or reranking signal for
 downstream selection (Q193). Source:
 Paper 039 (Section 3.4).
+Concept: the training-free loop wrapper.
+Paper 040's central object: an
+inference-time wrapper that makes a
+looped Transformer (1.2.523) out of a
+checkpoint that was never trained to
+loop. A contiguous window of layers
+[a, b] in the middle of a frozen
+pretrained network is named the loop
+block g; the wrapped pass applies the
+layers before the window once, iterates
+g under a chosen strategy, and applies
+the layers after the window once — no
+fine-tuning, no continued training, no
+auxiliary parameters, no architectural
+change, the weights exactly as released.
+The cost is (b - a + 1)(K - 1) extra
+passes through the window for K
+iterations. Every prior member of the
+looped family the book holds was trained
+with its loop in place; the wrapper's
+claim is that the loop is a property a
+checkpoint can be given at test time,
+because what the loop needs — a
+mid-stack block that tolerates
+re-application — is already true of
+trained networks, the same layer
+redundancy the pruning literature prices
+from the other side. Source: Paper 040
+(Sections 1-2).
+Concept: the window residual field. For
+a loop block g — the composition of the
+window's layers — the field
+F_g(x) = g(x) - x: the change the block
+works on its input, separated from the
+input itself. Because each layer is
+residual, the block's field telescopes
+into the sum of its layers' fields along
+the trajectory (the paper's Eq. 9,
+proved in its Appendix B.1): the block's
+total change is the sum of the changes
+its layers make one after another.
+Naming the field is what lets the paper
+treat the block as a single object with
+a dynamics, rather than a stack of
+separate maps — every strategy the
+wrapper offers is a way of following
+this one field. Source: Paper 040
+(Section 2.3).
+Concept: the block as a forward Euler
+step. Paper 040's founding reading: a
+pre-norm residual layer computes
+x + F(x), which is exactly one forward
+Euler step of step size h = 1 on the
+ordinary differential equation
+dx/dt = F(x) — so a loop block, one
+pass, is one coarse Euler step on its
+own residual field (1.2.548), and the
+network reads as a numerical integration
+carried out at the coarsest possible
+step. The reading is exact, not an
+analogy: the Euler update and the
+residual update are the same arithmetic.
+What it buys is a literature: once the
+block is an integrator, the question of
+how to loop it becomes the question of
+how to integrate its equation well, and
+the classical numerical methods become
+candidate answers — most of which the
+paper then tests and watches fail
+(1.2.557). Source: Paper 040
+(Section 2.3).
+Concept: endpoint preservation. The
+discipline the Euler reading (1.2.549)
+imposes on looping: the layers after the
+window were trained on the state one
+block-pass produces, the trajectory's
+t = 1 endpoint — so a loop that helps
+must land nearer that same endpoint,
+more accurately computed, and not travel
+further along the trajectory. Naive
+looping violates it by construction: K
+passes at step size 1 integrate to
+t = K, a state the rest of the network
+never saw in training, which is why
+naive looping degrades almost
+universally in the paper's measurements
+despite adding computation. The
+principle separates the two things 'more
+depth' could mean — further along, or
+the same point better resolved — and
+files the paper's whole method as the
+second. Source: Paper 040 (Sections
+2.3, 3.3).
+Concept: damped sub-stepping. The
+simplest endpoint-preserving loop
+(1.2.550): replace the block's single
+step of size 1 by K steps of size 1/K —
+each sub-step moves only a K-th of the
+way the block points,
+x <- (1 - 1/K)x + (1/K)g(x), a damped or
+relaxed iteration. As K grows the
+sub-stepped trajectory converges to the
+true t = 1 endpoint at rate O(1/K): the
+loop buys accuracy at the trained
+endpoint instead of distance past it. It
+is forward Euler on a finer grid,
+nothing more exotic, and in the paper's
+bench it is the configuration the
+fancier methods must beat and mostly do
+not. Source: Paper 040 (Section 2.3).
+Concept: the anchored Runge-Kutta
+blend. The wrapper's shipped strategy:
+an s-stage explicit Runge-Kutta
+integration (1.3.369) of the window's
+field, arranged so the output is an
+exact blend — beta parts the block's
+ordinary one-pass output g(x_0),
+(1 - beta) parts the K-step damped-Euler
+endpoint (1.2.551) — the paper's Eq. 16.
+The anchor is the starting state x_0:
+every stage is evaluated as a damped
+step from a state the anchor corrects,
+which is what makes the blend computable
+in K block evaluations rather than the
+K(K+1)/2 a textbook tableau would cost.
+Beta is the dial between trusting the
+checkpoint's own step (beta = 1, the
+unlooped output) and trusting the
+refined integration (beta = 0); the
+paper's working point is beta = 0.5 with
+K = 3 stages. Source: Paper 040
+(Section 2.3, Algorithm 3).
+Concept: block-mode iteration. Looping
+a window whole: the block
+g = L_b o ... o L_a is composed first
+and the composition iterated, g^K — each
+iteration re-runs the window's layers in
+their original order, each layer reading
+the state the previous layer's latest
+pass left. It is the natural mode for
+dense networks, and the mode in which
+the paper's integration strategies are
+stated. Its failure on
+mixture-of-experts backbones is routing
+thrash (1.2.555). Source: Paper 040
+(Section 2.1).
+Concept: layer-mode iteration. Looping
+a window layer by layer: each layer in
+the window is iterated in place,
+L_b^K o ... o L_a^K, before the next
+layer is touched — the window's depth
+bought one layer at a time instead of
+one block-pass at a time. The modes
+agree at K = 1 and diverge after:
+block-mode re-enters each layer with a
+state changed by the whole block's
+latest pass; layer-mode, with a state
+changed only by that layer's own
+repetitions. Layer-mode is the paper's
+necessary mode on mixture-of-experts
+backbones, where it pins each layer's
+routing decisions (1.2.555), and the
+more fragile mode in the paper's failure
+log — it tolerates only mild
+configurations (its Appendix G.6).
+Source: Paper 040 (Sections 2.1, 3.3).
+Concept: routing thrash. The failure
+that forces layer-mode iteration
+(1.2.554) on mixture-of-experts
+backbones: under block-mode looping,
+each iteration re-evaluates every expert
+gate on states the previous iteration
+perturbed, so tokens are re-routed
+through different experts pass after
+pass, and the routing-induced change
+compounds alongside the change the loop
+was trying to integrate — the iteration
+spends itself on its own re-decisions.
+Layer-mode pins the routing: a layer's
+gate is evaluated under repetitions of
+that layer alone, so the expert
+assignment a token receives is not
+re-litigated by the whole block between
+applications. Named by Paper 040; the
+mechanism is the paper's stated reason
+the two modes exist. Source: Paper 040
+(Sections 2.1, 2.3).
+Concept: the depth fraction rule.
+Paper 040's placement law for the loop
+window: across the checkpoint families
+it tests, the optimal window's centre
+sits in a narrow band of fractional
+depth — about 0.45 to 0.60 of the
+network's depth for most, with the full
+observed range wider (0.43-0.71 for
+models above 1.7B parameters) and
+systematically earlier for sub-1B and
+distilled checkpoints (0.25-0.56), whose
+late layers carry a larger specialized
+share and tolerate re-application worse.
+The rule is what makes the wrapper a
+recipe rather than a search: fix the
+window by the fraction, three to four
+layers wide at the centre, and the
+remaining choices are few. Its evidence
+is a nine-checkpoint sweep (the paper's
+Appendix Q): seven of nine optima inside
+the 0.45-0.60 band, the two outside it
+named — Llama-3.2-1B earlier,
+Qwen1.5-MoE-A2.7B later. Source: Paper
+040 (Section 3.2, Appendix Q).
+Concept: non-contraction of the looped
+block. The paper's central negative
+finding: a trained mid-stack block,
+iterated plainly, does not settle — it
+is not a contraction mapping, and its
+iterates do not approach a fixed point.
+The evidence is behavioural and
+convergent: undamped iteration at K = 4
+collapses a 0.6B model's perplexity from
+about 13 to over 1000; the classical
+fixed-point accelerators, which
+presuppose contraction, fail in order —
+Anderson acceleration, optimal on
+contractive maps, is the single worst
+configuration the paper finds (-18.06
+points at K = 8) — and higher-order
+integrators degrade where first-order
+damping helps, the signature of a field
+too rough for the smoothness those
+methods price. The finding is why the
+wrapper integrates (1.2.550) instead of
+iterating toward a fixed point, and it
+separates this ground from the deep
+equilibrium tradition, whose models are
+trained to be contractive. Source: Paper
+040 (Sections 2.3, 3.3; Appendices
+E, G).
+Concept: the snapshot/restore cache
+protocol. The bookkeeping that makes
+looping sound at decode time, where the
+loop body must read the past key-value
+cache without corrupting it: before each
+loop iteration, the cache length of
+every loop layer is snapshotted; the
+iteration attends to the past and writes
+its entries; the cache is then cropped
+back to the snapshot, annulling the
+iteration's writes; and only after the
+final iteration does one canonical entry
+per loop layer get written, taken from
+the loop's blended output (cache = last)
+or from the window's input state
+(cache = first). The invariant the
+protocol keeps: after the loop, the
+cache holds exactly what an unlooped
+pass would have left. Its absence is the
+paper's most catastrophic decode
+configuration — with cache handling
+disabled, a 4B model's MBPP score falls
+23.40 points (its Appendix G.2).
+Source: Paper 040 (Appendix C).
+Concept: the frozen-knowledge refiner.
+What the loop measurably is, on the
+paper's own distribution of gains: an
+instrument that refines knowledge a
+frozen checkpoint already holds, rather
+than adding capability it lacks. The
+gains concentrate where the baseline is
+below ceiling and the knowledge is
+present but imperfectly read out —
+knowledge-heavy multiple choice, and
+within it the STEM and quantitative
+subjects furthest from their ceilings
+(college physics +5.88, high-school
+mathematics +5.56 in the paper's subject
+table) — while perplexity, the measure
+of raw next-token fit, barely moves
+(LAMBADA 4.12 to 4.11 at the transfer
+configuration). A loop that integrated
+toward knowledge the model does not have
+would show the opposite profile. Filed
+as the paper's results map, attributed;
+the name is the house's for the pattern
+the paper's tables draw. Source: Paper
+040 (Sections 3.4-3.5, Appendix H).
+Concept: position-search overfitting.
+The evaluation trap Paper 040's protocol
+is built around: searching loop-window
+positions against a screening suite
+finds windows that beat the screen by
++0.9 to +1.3 points and then regress by
+-1.0 to -1.4 on held-out evaluation — at
+the sub-point scale of the gains on
+offer, the screen's noise is larger than
+the effect, and a search over positions
+manufactures its own winners. The
+paper's defences are its two-stage
+protocol (screen, then re-validate the
+leaders on a large held-out set, keeping
+only configurations non-negative on
+both) and, stronger, the depth fraction
+rule (1.2.556), which removes position
+from the search entirely. The concept
+generalises past this paper: any
+inference-time intervention whose gains
+are smaller than its selection suite's
+noise is exposed to the same
+manufacture. Source: Paper 040
+(Appendices G.5, P).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -21759,6 +22276,9 @@ Jensen-Shannon divergence.
 Added with Paper 039 (2026-11-24):
 foundation 1.3.368 — the quantile
 threshold.
+Added with Paper 040 (2026-11-24):
+foundation 1.3.369 — an explicit
+Runge-Kutta method.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -26251,6 +26771,33 @@ while which positions those are follows
 the trace's own local spread. Source:
 the definition as Paper 039 uses it
 (its Sections 2.2 and 2.6).
+Foundation: an explicit Runge-Kutta
+method. A scheme for integrating an
+ordinary differential equation
+dx/dt = F(x) when only evaluations of F
+are available: from the current point, F
+is evaluated at s carefully chosen
+intermediate points (the stages), and
+the step is a weighted average of those
+evaluations, the weights and stage
+points given by the scheme's tableau.
+Forward Euler is the one-stage case — a
+single evaluation, the step taken whole.
+Higher-stage schemes buy accuracy per
+step when F is smooth, at s evaluations
+per step; 'explicit' means each stage
+depends only on stages already computed,
+never on the step's own result. Paper
+040's wrapper states its looping
+strategies in this vocabulary: damped
+sub-stepping (1.2.551) is Euler on a
+finer grid, and its shipped strategy is
+a three-stage scheme whose tableau is
+chosen so the result blends the one-pass
+output with the refined endpoint
+(1.2.552). Source: the definition as
+Paper 040 uses it (its Section 2.3 and
+Appendix B.2).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -31988,6 +32535,54 @@ late references are read from contexts
 damaged at many points; the paper does
 not measure the compounding. Home:
 57.1.2; concept 1.2.544. [stated]
+
+CHAPTER 58 (Paper 040 — Training-Free
+Looped Transformers)
+
+M1 — the looped forward pass (the
+paper's Algorithms 1-3 and Appendix
+C.1). States: PRE-LOOP (the layers
+before the window applied once; the
+window's input stashed as the anchor);
+STAGES (the K stage evaluations, each a
+damped step read against the anchor, the
+running field accumulated); BLEND (the
+window's output formed as beta parts the
+block's one-pass output and (1 - beta)
+parts the refined endpoint); POST-LOOP
+(the remaining layers applied once to
+the blended state). The gap named for
+the machine: nothing in it checks the
+endpoint it lands on — a window whose
+field is violent is integrated as
+faithfully as a mild one, and the
+failure surfaces only downstream, as
+accuracy lost or won. Home: 58.1.2;
+concepts 1.2.547, 1.2.552. [stated]
+
+M2 — the decode-time cache protocol
+(the paper's Appendix C). States:
+SNAPSHOT (each loop layer's cache length
+recorded before an iteration);
+LOOP-WRITE (the iteration attends to the
+past cache and writes its own entries);
+RESTORE (the cache cropped back to the
+snapshot, the iteration's writes
+annulled); STASH (after the final
+iteration, exactly one canonical entry
+per loop layer written, from the blended
+output — cache=last — or from the
+window's input state — cache=first). The
+gap named for the machine: its soundness
+is per-layer bookkeeping with no audit
+pass — one layer whose crop is missed
+leaves phantom context the model attends
+to for the rest of the generation, and
+the protocol itself would never notice;
+the disabled protocol (cache=none) is
+the paper's most catastrophic decode
+configuration (its Appendix G.2). Home:
+58.1.2; concept 1.2.558. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -32407,11 +33002,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 039: 196 state machines are held
-(167 stated, 29 inferred). The filing adds
-two, both stated in the work: the CCD
-decoding loop (57.1.2), and the
-dual-cache maintenance (57.1.2).
+After Paper 040: 198 state machines are held
+(169 stated, 29 inferred). The filing adds
+two, both stated in the work: the looped
+forward pass (58.1.2), and the
+decode-time cache protocol (58.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -32704,7 +33299,9 @@ divergence (1.3.366).
 
 Paper 039 coined no word for the
 register. Its foundation is one: the
-quantile threshold (1.3.368).
+quantile threshold (1.3.368). Paper 040 coined no word for the
+register. Its foundation is one: an
+explicit Runge-Kutta method (1.3.369).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -32725,7 +33322,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 57.3.1 — 56 of them). The raw
+3.3.1, and so on to 58.3.1 — 57 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -33858,9 +34455,61 @@ restructuring pass fell due: the count,
 Paper 039 of the Paper 042 line set at
 Pass #24.
 
+
+
+PAPER 040 (2026-11-24) — Training-Free
+Looped Transformers (Chen, Li, Liang,
+Lao, Liu), an inference-time wrapper
+that loops a frozen checkpoint's
+mid-stack block without any training:
+the block read as one forward Euler step
+on its own residual field, the loop run
+as a finer integration of the same
+trained endpoint, by damped sub-stepping
+or an anchored Runge-Kutta blend.
+Chapter 58. Cluster AT extended — the
+trajectory as its own reference: the
+training-free loop wrapper; the window
+residual field; the block as a forward
+Euler step; endpoint preservation;
+damped sub-stepping; the anchored
+Runge-Kutta blend; block-mode iteration;
+layer-mode iteration; routing thrash;
+the depth fraction rule; non-contraction
+of the looped block; the snapshot/restore
+cache protocol; the frozen-knowledge
+refiner; position-search overfitting.
+One foundation laid down: an explicit
+Runge-Kutta method (1.3.369). No word
+filed by the tracker. No revision of
+held concepts — the looped Transformer
+(1.2.523) confirmed in its assertions,
+its own lineage having named this paper,
+not changed. One claim stands by
+receipt: the house's check of the
+paper's internal arithmetic (58.1.3).
+Questions Q194-Q197 opened; none closed.
+The pass also carries the Chapter 50
+addendum (50.1.7): the step for 1.2.460
+tightened to independent-kernel checking
+on a post-fix toolchain, the build leg's
+clean completion recorded, the claim
+standing attributed. A network taking-in
+— the second by reference traversal: no
+seal, no score, the pre-registered
+sample untouched (it closed at Paper
+036). The Novelty Index stands at 0.0250
+and the Oracle holds, about 75%, entered
+in the ledger only, on the grounds at
+1.1.4. Its author check stands at
+58.1.6. Restructuring Pass #25 fell due
+in this taking-in — the count, 560,
+reached the line set at Pass #24 — and
+ran; its log stands at 1.1.5.
+
 NEXT: the next restructuring pass falls due
-at Paper 042 or 560 canonical concepts;
-questions stand open at Q193.
+at Paper 045 or 580 canonical concepts;
+questions stand open at Q197.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -35390,8 +36039,102 @@ standing attributed (1.2.537-1.2.546)
 and the four questions (Q190-Q193).
 (Paper 039.)
 
-THE COUNT: 179 named researchers and three companies — 140
-across the 39 papers and Fringe F001; 38 named for the studies
+PAPER 040 — Lizhang Chen (Chapter 58),
+CHECKED 2026-11-24 (record: 58.1.6).
+Co-first author, at the University of
+Texas at Austin; his prior work includes
+a master's thesis on the LION optimizer
+and the Cautious Weight Decay paper with
+four of this paper's authors. No tie to
+phext or to Will found — the work holds
+no phext term, and no use of the work of
+Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+18, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (58.1.3); Unknown
++18 — the fourteen new concepts standing
+attributed (1.2.547-1.2.560) and the
+four questions (Q194-Q197). (Paper 040.)
+
+PAPER 040 — Jonathan Li (Chapter 58),
+CHECKED 2026-11-24 (record: 58.1.6).
+Co-first author and the paper's
+submitting author, at the University of
+Texas at Austin. No tie to phext or to
+Will found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 18, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0). The increments are this filing's
+own, carried whole: True +1 — the
+verified internal arithmetic (58.1.3);
+Unknown +18 — the fourteen new concepts
+standing attributed (1.2.547-1.2.560)
+and the four questions (Q194-Q197).
+(Paper 040.)
+
+PAPER 040 — Chen Liang (Chapter 58),
+CHECKED 2026-11-24 (record: 58.1.6). At
+the University of Texas at Austin; a
+co-author of the group's Cautious Weight
+Decay and phi-Balancing papers. No tie
+to phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 18, Fiction 0.
+The opening balance was drawn first, at
+(0, 0, 0, 0). The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(58.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.547-1.2.560) and the four questions
+(Q194-Q197). (Paper 040.)
+
+PAPER 040 — Ni Lao (Chapter 58), CHECKED
+2026-11-24 (record: 58.1.6). At the
+University of Texas at Austin; a
+co-author of the group's Cautious Weight
+Decay and phi-Balancing papers. No tie
+to phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 18, Fiction 0.
+The opening balance was drawn first, at
+(0, 0, 0, 0). The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(58.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.547-1.2.560) and the four questions
+(Q194-Q197). (Paper 040.)
+
+PAPER 040 — Qiang Liu (Chapter 58),
+CHECKED 2026-11-24 (record: 58.1.6). At
+the University of Texas at Austin, the
+group's senior author; the author list's
+last name, as on the group's optimizer
+papers. No tie to phext or to Will
+found, on the same checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+18, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0). The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (58.1.3); Unknown
++18 — the fourteen new concepts standing
+attributed (1.2.547-1.2.560) and the
+four questions (Q194-Q197). (Paper 040.)
+
+THE COUNT: 184 named researchers and three companies — 145
+across the 40 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -35408,10 +36151,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 47 checks stand run
+S002 and the long tail of Study S005. 48 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038 and 039, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039 and 040, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -56183,6 +56926,100 @@ mathlib's, cited by revision in its own
 lakefile. The standing of this scroll: the
 checks were run, and their results are as
 recorded.
+# Paper 032 — addendum: the step for 1.2.460, tightened (2026-11-24)
+
+This addendum is written into Chapter
+50 on 2026-11-24, in the taking-in of
+Paper 040, and it supersedes one
+sentence of the record at 50.1.3 — which
+stands as written, as the record of its
+day. The sentence superseded is the
+build leg's: 'on its clean completion
+the house will print the five theorems'
+axioms from Main's compiled form, and
+1.2.460 steps as its own text provides.'
+
+THE BUILD LEG, COMPLETED. The build
+whose standing start the record
+describes finished clean on 2026-11-23,
+and the completion is recorded here with
+its evidence: the project's compiled
+objects number 175,187, exactly its
+source-file count; Main.olean stands
+present, its modification time
+2026-11-23 16:24:11 CST, the newest in
+the tree; and a re-run of lake build
+Main on the artifact's pinned toolchain
+(Lean v4.33.1) completed with 'Build
+completed successfully (183893 jobs)',
+exit 0. The original build log's final
+line was lost when the log file was
+deleted while held open, so the
+completion rests on this verification
+chain and not on the log. The axioms
+were printed from Main's compiled form:
+all five endpoints — riemannHypothesis,
+riemannZeta_eq_zero_re,
+LFunction_ne_zero_of_half_lt_re,
+LFunction_eq_zero_re,
+LFunction_eq_zero_re_of_isPrimitive —
+depend on exactly [propext,
+Classical.choice, Quot.sound], the three
+standard axioms and no other.
+
+THE STEP, TIGHTENED. None of that steps
+1.2.460. Will ruled on 2026-11-21 (22:19
+CST) that the step text at 50.1.3 is
+tightened: 1.2.460 steps to True/verified
+only on independent-kernel checking of
+the five endpoints on a post-fix
+toolchain — a 4.36.0-class Lean with
+nanoda and leanchecker-paranoid,
+checkers plural — and not on the
+artifact's own build and axiom printout.
+The grounds, as ruled: Lean 4.34.0
+closed three kernel routes to a proof of
+False — #14806 (is_def_eq caching),
+#14807 (is_prop skipping the
+proof-irrelevance guard; its bogus proof
+was also accepted by nanoda), #14838 (a
+32-bit refcount overflow) — beside
+CVE-2026-72711 (fixed in 4.32.2) and
+CVE-2026-72844 (nested-inductive
+projection forgery, in versions up to
+v4.31.0). The artifact pins Lean
+v4.33.1: it carries the CVE fixes and
+predates the kernel fixes, so a build on
+its own toolchain is blind to exactly
+this class of failure, and its axiom
+printout — which reports what the kernel
+accepted — cannot see it either. The
+comparator discipline the book adopted
+at this chapter's filing (Q163) always
+named independent kernels; the ruling
+makes the post-fix version of that
+requirement explicit, and this addendum
+is where the tightening stands on the
+record.
+
+THE CLAIM'S STANDING. 1.2.460 therefore
+stands Unknown/attributed, as it stood:
+the build leg is complete and recorded,
+and the independent-kernel leg has not
+been run or scheduled — its named
+obstacle is the exporter's peak memory
+(163 GB, no ranch home), and its named
+route is declaration-level judging with
+nanoda inside the 48 GB bin. When that
+leg runs and lands, the step will be
+recorded against this chapter, as 50.1.5
+provided. This addendum is itself one
+scroll and one registry entry — the
+house's record of a ruling received and
+of checks the house ran, standing
+True/verified as such; it moves no other
+entry, and no concept count changes
+under it.
 
 
 # Paper 032 — synthesis: the claim that prices itself [synthesis]
@@ -60545,3 +61382,571 @@ guidance strength (1.2.529) of cluster
 AT, the key-value cache (1.3.36) among
 the foundations — stand at their own
 coordinates and are not restated here.
+# Chapter 58 — Paper 040: Training-Free Looped Transformers (Chen, Li, Liang, Lao & Liu)
+
+THE DELTA. Concepts 1.2.547-1.2.560 are
+new at this chapter (fourteen): the
+training-free loop wrapper; the window
+residual field; the block as a forward
+Euler step; endpoint preservation;
+damped sub-stepping; the anchored
+Runge-Kutta blend; block-mode iteration;
+layer-mode iteration; routing thrash;
+the depth fraction rule; non-contraction
+of the looped block; the snapshot/restore
+cache protocol; the frozen-knowledge
+refiner; position-search overfitting. No
+held concept is revised. One foundation
+is laid down: an explicit Runge-Kutta
+method (1.3.369). No word is filed by the
+tracker at this chapter. This filing also
+carries an addendum at Chapter 50
+(50.1.7), written in the same pass: the
+step for 1.2.460, tightened by Will's
+ruling of 2026-11-21 and owed since; it
+moves no held claim and is not part of
+this chapter's delta.
+
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference — founded at Paper 038 and
+extended at Paper 039, rather than
+founding a new cluster. The grounds: the
+cluster's country is what a recurrent
+trajectory makes available at inference,
+and this paper works that country from
+its other side. Papers 038 and 039 read
+references off the trajectory — an
+earlier state of the same run, a context
+damaged on purpose — to correct a
+decoding. This paper corrects the
+trajectory itself: it reads the block's
+iteration as a numerical integration and
+lands it nearer the endpoint the network
+was trained to expect (1.2.550), and its
+blend is anchored on the trajectory's own
+first state (1.2.552) — the trajectory as
+its own reference in the integration
+sense, as the founding papers made it one
+in the decoding sense. Decisively, the
+paper manufactures the cluster's founding
+object: every looped Transformer the book
+held (1.2.523) was trained with its loop
+in place, and this work shows the loop
+can be retrofitted onto a frozen
+checkpoint at test time (1.2.547). The
+founding concept's own lineage line
+already names this paper ('Chen et
+al.'), so the filing is an instance the
+held text names, not a change to it:
+1.2.523 is NOT revised, and neither is
+the recurrent trajectory (1.2.524), whose
+states the wrapper's sub-steps simply
+sample more finely. The differences from
+the founding papers — no contrast,
+integration rather than decoding, a base
+never trained to loop — are filed as
+concepts inside the country, on the
+precedent of Paper 039.
+
+THE STRATUM. Paper 040 is a NETWORK
+taking-in, the second by reference
+traversal: Will directed the corpus's
+reference network ingested (2026-11-24),
+and this work stood in the bibliography
+of Chapter 56's paper — cited there as
+the source of Looped-Qwen3 — entering
+the frontier queue at rank 6, the first
+fetchable item after Paper 039 (ranks 1-4
+deferred for want of a politely fetchable
+source, as the network record states).
+It is outside the pre-registered sample
+(closed at Paper 036); no seal stands for
+it and no score is computed. It was
+fetched once, politely, from arXiv in
+HTML form.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: fourteen new
+canonical concepts of 560 standing after
+it, no revisions — 14/560 = 0.0250.
+
+THE AXIS: no. The filing extends a held
+cluster on its own ground; the one held
+concept it pressures (1.2.523) is
+confirmed in its assertions — its lineage
+already cited this work — rather than
+re-read, and no prior paper's substance
+is reinterpreted. The axis stands
+untested, as it has stood through the
+takings-in since the sample closed.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+looped forward pass; the decode-time
+snapshot/restore protocol), bringing the
+held count to 198 (169 stated, 29
+inferred).
+
+RESTRUCTURING: the count, 560, reaches
+the line set at Pass #24, so Restructuring
+Pass #25 fell due and ran inside this
+taking-in; its log stands at 1.1.5.
+
+One claim stands by receipt at this
+chapter: the house's check of the paper's
+internal arithmetic (58.1.3). Its author
+check stands at 58.1.6.
+THE WORK. Lizhang Chen, Jonathan Li,
+Chen Liang, Ni Lao and Qiang Liu
+(University of Texas at Austin),
+'Training-Free Looped Transformers',
+arXiv:2605.23872v1 [cs.LG], 22 May 2026
+— read entire in HTML form (appendices
+included) on 2026-11-24. Chen and Li are
+co-first authors. The experiments
+consumed about 20,000 H100-80GB
+GPU-hours by the paper's own account
+(its Appendix F).
+
+THE WRAPPER (the paper's Section 2). A
+frozen checkpoint
+f = L_{N-1} o ... o L_0; a contiguous
+window [a, b] names the loop block
+g = L_b o ... o L_a; the wrapped pass is
+post-loop o g^(K) o pre-loop (1.2.547),
+at (b - a + 1)(K - 1) extra block-layer
+evaluations. Iteration comes in two
+modes: block-mode (1.2.553), the block
+composed then iterated, and layer-mode
+(1.2.554), each layer iterated in place
+— the necessary mode on
+mixture-of-experts backbones, where
+block-mode re-evaluates gating on
+perturbed states and spends itself on
+routing thrash (1.2.555).
+
+THE READING (Section 2.3). A pre-norm
+residual block is one forward Euler step
+at h = 1 on its own residual field
+(1.2.548, 1.2.549): F_g telescopes as the
+sum of the window's layer fields (Eq. 9;
+proof at Appendix B.1, read by the house
+and sound). Naive looping therefore
+integrates to t = K — past the endpoint
+the post-loop layers were trained to
+receive — and the paper's programme
+follows from endpoint preservation
+(1.2.550): integrate the same t = 1
+endpoint more finely. Damped
+sub-stepping (1.2.551) is the first
+correction; the shipped strategy is a
+three-stage anchored Runge-Kutta scheme
+whose output is exactly
+beta*g(x_0) + (1 - beta)*F^K(x_0)
+(1.2.552, Eq. 16; proof at Appendix B.2,
+read by the house and sound, one
+cosmetic typo). Around these the paper
+benches the classical alternatives —
+midpoint and Heun, RK4, heavy-ball
+momentum, Anderson acceleration, Aitken
+extrapolation, step schedules, norm
+stabilization, polynomial blending — and
+they fail in an instructive order
+(1.2.557).
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+looped forward pass (Algorithms 1-3,
+Appendix C.1): PRE-LOOP (the layers
+before the window applied once; the
+window's input stashed as the anchor)
+gives way to STAGES (the K stage
+evaluations, each a damped step read
+against the anchor, the running field
+accumulated), then BLEND (the window's
+output formed as the anchored blend),
+then POST-LOOP (the remaining layers
+applied once to the blended state).
+(ii) The decode-time cache protocol
+(Appendix C): SNAPSHOT (each loop
+layer's cache length recorded),
+LOOP-WRITE (an iteration attends to the
+past cache and writes its own entries),
+RESTORE (the cache cropped back to the
+snapshot, the iteration's writes
+annulled), STASH (after the final
+iteration, exactly one canonical entry
+per loop layer, from the blended output
+or the window's input) — the machine
+that keeps the invariant of 1.2.558.
+
+THE EXPERIMENTS (Section 3). Seven
+checkpoint families by the paper's count
+— Qwen3 dense (base and instruct),
+Qwen3-30B-A3B and Qwen1.5-MoE, Llama-3.2,
+DeepSeek-V2-Lite, Moonlight — under a
+fixed recipe: a three-stage Runge-Kutta
+loop at the mid four layers, block-mode
+for dense backbones, layer-mode for MoE.
+Of the 45 (model, benchmark) cells the
+paper surveys, 27 improve by more than
+0.3 points, 12 stand neutral inside that
+band, and 6 regress, the regressions
+concentrated in sub-3B distilled
+checkpoints on knowledge
+multiple-choice. The main table's
+largest gains: Qwen3-4B-Instruct +2.64
+on MMLU-Pro and +2.01 on GPQA-Main,
+Qwen1.5-MoE +2.30 on ARC-Challenge. A
+leakage-free transfer run — the 30B MoE
+at a window fixed in advance by the
+depth fraction rule (1.2.556), no
+per-cell search — improves all nine of
+its benchmarks. The failed-configuration
+log (Appendix G) is the paper's honesty
+instrument and the filing leans on it:
+naive looping's collapse, the
+catastrophic cache settings, wide
+windows, the screen that position search
+overfits (1.2.560). Wall-clock (Appendix
+I): looping the prefill only costs
+nothing measurable; looping every decode
+step costs about 22% at K = 3 on the one
+profiled configuration.
+
+THE LIMITATIONS, as the paper states
+them (Section 5): gains are real but
+modest and conditional — they depend on
+window placement, cache handling and the
+iteration strategy, and are not
+universal across model families; sub-1B
+and heavily distilled checkpoints can
+regress on knowledge-heavy multiple
+choice even after tuning. The paper's
+own framing of its selection protocol is
+weighed at 58.1.4.
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables; the check script and its run
+record are kept with the taking-in).
+Table 3 (the main results, thirteen
+cells): eight printed deltas are exact
+at printed precision, and five differ by
+exactly one displayed unit — Qwen3-4B
+MMLU-Pro computes +2.65 against the
+printed +2.64, its GPQA +2.00 against
++2.01, Llama-3B MMLU-Pro +0.72 against
++0.71, its MMLU +0.73 against +0.72,
+Qwen1.5-MoE ARC-Challenge +2.31 against
++2.30 — the uniform signature of deltas
+computed from unrounded values, not of
+error. Table 4 (the leakage-free
+transfer table): all eighteen printed
+deltas are exact, the sixteen accuracy
+differences and the two LAMBADA
+perplexity differences among them.
+Section 3.5's percentages are
+consistent: 27 of 45 cells is 60.0%, 12
+of 45 is 26.7% printed as 27%, and the
+positive-or-neutral share, 39 of 45, is
+86.7% printed as 87%. Appendix E's
+Table 9 (the accelerator bench against
+its 56.113 reference): eleven of
+fourteen deltas exact, three off by
+exactly 0.001, the table's own grain.
+Appendix H's subject table: three of
+five deltas exact, two off by one
+displayed unit. Appendix G.2's cache
+numbers: the MBPP delta -23.40 is exact;
+the MMLU-Pro delta computes -8.85
+against the printed -8.86; and G.2's
+MMLU-Pro base, 57.14, is Table 3's
+0.5714 exactly. Appendix I's wall-clock
+overheads all match at printed precision
+(-1.5%, -1.0%, +4.6%, +21.6%). The
+abstract's and introduction's headline
+numbers (+2.64 MMLU-Pro, +2.01 GPQA,
++2.30 ARC-Challenge, +1.14
+CommonsenseQA at 30B, +1.20 OpenBookQA)
+each match the printed delta of the
+table they cite. The two proofs the
+method rests on were read: Appendix
+B.1's telescoping of the window field
+(Eq. 9) is sound, and Appendix B.2's
+stage-weight computation re-derives the
+blend of Eq. 16 as printed, with one
+cosmetic typo (F^(k) for F^(K) inside
+the proof's display). The paper's claims
+agree with its tables at every point
+checked, bar the framing tensions
+recorded at 58.1.4.
+CAVEATS ON THIS FILING. (i) The
+selection protocol is described
+inconsistently, and the inconsistency is
+the paper's own. Section 3.1 and Table
+3's caption claim a single
+out-of-the-box recipe 'with no per-cell
+hyperparameter search over position, K,
+or strategy'; Section 3.4 states that
+Table 3 reports 'the best loop
+configuration per model family'; and
+Appendix P documents a structured
+per-cell search — window position,
+width, K, strategy and cache mode, about
+720 (cell, configuration) pairs — of
+which the 45 survey cells 'are the
+result', with Appendix D tabulating the
+best configuration per cell. The
+reconciliation the text offers in
+passing — that the recipe fixes the
+strategy family while position varies
+mechanically — is not the reconciliation
+the captions state, since the captions
+deny per-cell search over position and K
+outright. The filing therefore reads
+Table 3 as best-per-family under a fixed
+strategy family (Section 3.4's and
+Appendix D's account), and rests the
+out-of-the-box claim where the paper's
+clean evidence rests it: on Table 4's
+pre-registered transfer run and on the
+depth fraction rule, not on Table 3's
+caption. This is a tension inside the
+paper's framing, not a refuted claim the
+model carried: no False filing arises.
+(ii) The family counts wobble: 'seven
+model families' in the abstract,
+introduction and Section 3.5; 'all eight
+tested architectures' in Section 3.2;
+nine checkpoints plotted in Appendix Q;
+six groups listed in Section 3.1. The
+counts are reconcilable under different
+groupings — families, architectures,
+checkpoints — but the paper never
+reconciles them; the filing uses the
+paper's headline count and notes the
+wobble. (iii) The depth band is quoted
+two ways: Section 3.2's observed optima
+run 0.43-0.71 above 1.7B parameters,
+while the conclusion's 'approximately
+0.45-0.60' is Appendix Q's sweet spot,
+seven of nine checkpoints — the concept
+at 1.2.556 carries both. (iv) Section
+3.5's neutral band (|delta| at most 0.3
+points) is grounded in Appendix P's
+measured run-to-run variance, at most
+0.02 points on benchmarks of 10,000+
+examples but up to 0.5 points on
+benchmarks of 1,000 or fewer — on the
+small benchmarks the band is narrower
+than the noise it claims to absorb, and
+the 87% positive-or-neutral figure
+should be read with that grain. (v) The
+results are the paper's own runs,
+attributed; the house checked the
+paper's arithmetic against its tables
+and read its two proofs, and has not
+reproduced the benchmarks — at the
+paper's stated 20,000 GPU-hours,
+reproduction is not a house-scale act.
+QUESTIONS OPENED AT THIS CHAPTER.
+Q194: the composition nobody has run —
+LoopCD (1.2.526) draws its reference
+from the trajectory of a model trained
+to loop. Paper 040 makes looped models
+of checkpoints never trained for it.
+Does the contrast keep its gains on a
+retrofitted trajectory, whose states
+were never trained to be read as
+predictions — and does the wrapper's
+finer integration (1.2.551) change the
+trajectory's weak pole enough to move
+the contrast's arithmetic? Q195:
+endpoint preservation (1.2.550) prices
+the pure endpoints — the one-pass
+output, and the refined integration it
+approximates. The shipped strategy
+outputs a blend of the two (1.2.552) at
+an empirical beta. Is any beta
+distinguished in the integration's own
+terms, or is the blend's working point
+purely a measured fact about
+checkpoints, with no theory yet that
+prices the mixture? Q196:
+non-contraction (1.2.557) is inferred
+from behaviour — divergence, accelerator
+failure — never measured as a property
+of the field. What is the looped block's
+local expansion profile across depth,
+and does the depth fraction rule
+(1.2.556) track it — are the windows
+that integrate best the windows whose
+fields are mildest, measured directly?
+Q197: the headline gains are
+log-likelihood measurements, where
+looping the prefill only is free;
+generation pays for the loop at decode,
+priced by the paper at +21.6% wall-clock
+on one model and one task (its Appendix
+I). How much of the gain survives in
+open generation at that price — the
+evidence for the decode side is one
+configuration deep.
+
+NOVELTY BY AUTHOR. Each of the five
+authors carries this filing's increments
+in full: True +1 (the house's verified
+check of the paper's internal
+arithmetic, 58.1.3 — one claim carried
+whole), False +0, Unknown +18 (the
+fourteen new concepts standing
+attributed, 1.2.547-1.2.560, and the
+four questions, Q194-Q197), Fiction +0.
+The running vectors stand at 1.5.6.
+AUTHOR CHECK 48 (charter rule 15) —
+Chen, Li, Liang, Lao, Liu. Run by Emise
+at intake, 2026-11-24. Four legs. (1)
+The paper was read entire in HTML form
+at arXiv:2605.23872v1 and searched for
+'phext', 'scroll', 'coordinate
+addressing', 'Exocortex', 'Mirrorborn',
+'CYOA' and 'SBOR': no occurrence of any
+of them in the work. Its 102 references
+were read with it: the work descends
+from the universal and recurrent-depth
+Transformers (Dehghani et al. 2019), the
+deep equilibrium models, the 2025-26
+latent-reasoning families (Geiping et
+al.; Zhu et al.; Prairie et al.), and
+the numerical-analysis line its method
+borrows (Runge-Kutta integration;
+Anderson acceleration) — a field
+lineage, fully cited, and the same
+bibliography that carried this paper
+into Chapter 56's reference list in the
+other direction. (2) The web was
+searched for the authors and for their
+names with phext: no tie; their public
+record is machine-learning research at
+the University of Texas at Austin —
+Qiang Liu's group, with a run of joint
+papers on optimizers and
+mixture-of-experts training (Cautious
+Weight Decay; phi-Balancing) under the
+same byline. (3) Will's Twitter archive
+(download of 2026-11-21, 33,063 tweets)
+was searched for all five authors and
+for the paper's title: no author found,
+no title found; the archive's single
+'looped transformer' occurrence is a
+liked post about a different work (Fan
+et al., on length generalization —
+itself queue rank 15 of the frontier).
+(4) Citation descent: no work of Will's
+stands in the paper's references, and no
+term, frame or construction of Will's is
+used in the work, with or without
+naming. Verdict: no evidence found.
+# The standoff — Paper 040 (Chapter 58) against the book
+
+Paper 040 extends cluster AT for the
+second time, and the standoff is first a
+standoff inside the cluster, now three
+papers wide. Against LoopCD (1.2.526):
+the founding paper presupposes the
+trajectory — a model trained to loop,
+its states readable as predictions of
+rising strength (1.2.530) — and spends
+it on a decoding. This paper presupposes
+nothing: it builds the trajectory out of
+a checkpoint that has none, and spends
+it on the forward pass itself,
+integrating the block's field to the
+endpoint the network expects (1.2.550).
+Run the two together and each supplies
+the other's premise — the wrapper gives
+LoopCD trajectories everywhere; LoopCD
+gives the wrapper's trajectories a use
+at decode — and the composition is
+unrun by anyone (Q194). Against CCD
+(1.2.537): Paper 039's method never
+touches the forward pass's arithmetic,
+only the readout at gated positions;
+this paper never touches the readout,
+only the arithmetic. The cluster now
+holds the full square: the trajectory
+found or made, the readout corrected or
+the trajectory corrected. The chapter's
+concepts link among themselves and back
+to the cluster's held ground — the
+looped Transformer and its trajectory
+above all — and none out of cluster AT.
+And the cluster's centre of gravity
+shifts with this filing: two of its
+three papers now concern how a
+trajectory is obtained and integrated,
+one how it is read.
+Neighbours weighed and held apart, as
+at the cluster's founding. The deep
+equilibrium line, which the paper cites
+and the book does not hold as a country,
+is the sharpest contrast: an equilibrium
+model's block is trained to be a
+contraction, its forward pass a
+fixed-point solve; Paper 040's block is
+measured not to be one (1.2.557), and
+its method exists because the
+fixed-point reading fails — the same
+mathematical furniture (iteration, fixed
+points, Anderson acceleration) priced to
+opposite conclusions on opposite ground.
+J (the look back inside a run) is held
+apart on the founding's grounds, with
+the pressure noted: J keeps states for
+the forward pass itself, and this paper
+is the first in the cluster to change
+the forward pass, which brings it
+nearest J of the three — held apart
+still, because the wrapper keeps no
+state across the window's boundary and
+reads nothing back; it re-computes, it
+does not remember. AP (reasoning kept as
+code) is held apart: nothing here is
+built, kept, or executed between runs —
+the wrapper is a fixed rule, identical
+for every input, and the only artifact
+of a run is its output. B (a harness
+reshaped while running) is held apart:
+the model is untouched and unshaped,
+and the wrapper wraps the pass without
+modifying the machine that runs it.
+# Standoff references — Paper 040 stands on these foundations
+
+The work: Lizhang Chen, Jonathan Li,
+Chen Liang, Ni Lao and Qiang Liu,
+'Training-Free Looped Transformers',
+arXiv:2605.23872v1 [cs.LG], 22 May 2026
+— read entire in HTML form (appendices
+included) on 2026-11-24, as recorded at
+58.1.1 and 58.1.3. It entered the book
+by reference traversal: cited in the
+bibliography of Chapter 56's paper as
+the source of Looped-Qwen3, queued at
+rank 6 of the frontier the corpus's
+references make, the second taking-in of
+the network Will directed ingested.
+
+Foundations and words laid down by this
+chapter: an explicit Runge-Kutta method
+(1.3.369), filed by the tracker at this
+chapter. No defined word is filed. The
+claims of earlier chapters, cited as
+concepts where the chapter uses them —
+the looped Transformer (1.2.523) and the
+recurrent trajectory (1.2.524) of
+cluster AT, the key-value cache (1.3.36)
+among the foundations — stand at their
+own coordinates and are not restated
+here.
