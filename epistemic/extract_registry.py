@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "24ad1a3edc8a9a8fc796a5fe3c7ee1e98b2efe807d142786f9ae8954bedeab70"
+EXPECTED_SHA = "b102b3821deb3a610c411d138fce547f24254a90fb010e0d99d6f5f6000833db"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1224,62 +1224,6 @@ OVERRIDES = {
         "own -- no term, frame, or construction of Will's is "
         "used, with or without naming).",
     ),
-    "1.1.1/1.1.1/62.1.3": (
-        "True",
-        "verified",
-        "The house check for Paper 044, run by Emise 2026-11-24: "
-        "the paper's printed arithmetic recomputed from its "
-        "printed tables by script (Table 1 entire -- LTO's row "
-        "the maximum in all five dataset columns and "
-        "latent-reward weighted voting the strongest baseline "
-        "in all five, as the text claims; Table 2 entire -- LTO "
-        "the maximum in all twenty model-dataset cells; the "
-        "headline relative gain exact, OLMo-7B on GSM8K 0.124 "
-        "to 0.252 = +103.2 percent against the printed up to "
-        "103%; Appendix G.4's correct-pool splits summing to "
-        "1000 at 16, 24 and 32 steps and its printed bounds "
-        "recomputing exactly at 16 steps (0.573) and 32 steps "
-        "(0.546) and at 24 steps from the section's own stated "
-        "split (0.554); Appendix A5's reward-computation "
-        "speedups recomputing between 80x and 566x across the "
-        "five datasets; Appendix A3's step sweep internally "
-        "ordered as printed; the three theorems read, the "
-        "closed form the standard KL-regularized optimum, the "
-        "sampler's exactness following by the cancellation its "
-        "proof exhibits, the bound composing Jensen and Pinsker "
-        "in the stated order; the script's two failures both "
-        "one-unit internal inconsistencies -- Appendix G.4's "
-        "worked 24-step formula printing an addend of 85 where "
-        "its own split and bound require 86, and the MBPP "
-        "training count at 374 in Appendix F.1 against 373 in "
-        "Appendix F.2 -- recorded as caveats at 62.1.4) -- as "
-        "recorded at 62.1.3.",
-    ),
-    "1.1.1/1.1.1/62.1.6": (
-        "True",
-        "verified",
-        "The author check for Paper 044, run by Emise 2026-11-24 "
-        "under charter rule 15: the paper read entire in HTML "
-        "form and scanned (no 'phext', 'scroll', 'Exocortex', "
-        "'Mirrorborn', 'CYOA', 'SBOR', 'Bickford'; the word "
-        "'coordinates' only in Appendix C's intrinsic-dimension "
-        "definition, ordinary usage); its references read with "
-        "it (the latent-reasoning descent entire, including "
-        "Geiping et al. 2025, the base model's paper); the web "
-        "searched for the authors and for the work with phext "
-        "(no tie; the authors' public record is the "
-        "latent-thinking line at Ohio State, the work already "
-        "cited by the latent chain-of-thought survey "
-        "literature); Will's Twitter archive (download of "
-        "2026-11-21) searched for all three names and for "
-        "their Ohio State addresses (no hit in tweets, likes, "
-        "followers or following); and the construction "
-        "compared against the dated record of Will's work (a "
-        "classifier over latent trajectories spent as a reward "
-        "model, descending from cited prior art -- no term, "
-        "frame, or construction of Will's is used, with or "
-        "without naming).",
-    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1592,7 +1536,6 @@ CHAPTER_SOURCE = {
     59: "Paper 041 (Alperen Keles, 'Ephyra: A New Agentic Property-Based Testing Library', Datadog engineering blog, datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra, 2026-11-24; companion paper arXiv:2611.23282)",
     60: "arXiv:2606.18023",
     61: "arXiv:2606.31779",
-    62: "arXiv:2509.26314",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1717,8 +1660,6 @@ def concept_source(scroll_no):
         return "arXiv:2606.18023"
     if scroll_no <= 599:
         return "arXiv:2606.31779"
-    if scroll_no <= 610:
-        return "arXiv:2509.26314"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1896,9 +1837,6 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/61.1.1": "Paper 043 delta: LOTUS -- the latent trajectory trained into alignment with the gold CoT chain (Fan, Svete & Lee, arXiv:2606.31779) -- twelve concepts (1.2.588-1.2.599), no revision of held concepts, cluster AT extended a fourth time (the trajectory trained: blocks pinned to gold steps and supervised through the model's own head, the chain read back from the post-loop states), no foundation and no defined word, two claims by receipt (the house recomputation of the paper's printed arithmetic at 61.1.3; the author check at 61.1.6), a network taking-in (rank 8 of the reference frontier), outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/61.1.3": "Paper 043 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's twenty-four out-of-domain averages exact under the caption's own rule; Section 4.2's deltas exact, including the 9.2-point gap at 3B and LOTUS's 1.4/1.1/1.5 distances; Table 2's phase sums exact and its speedups following; Table 4 agreeing with Table 1 on shared cells; Tables 7-8's Kc products exact, Table 8's deltas at the rounding grain; Table 10's ordering holding in all four rows; Table 13's shared rows identical to Table 1's; Table 14's SVAMP lead and GSM-Hard gap as stated; Appendix D's prefix 78 exact; the one failure Table 3's printed 6.9x against the ratio of its printed latencies, 6.84, a caveat at 61.1.4)",
     "1.1.1/1.1.1/61.1.6": "Paper 043 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Will's archive holds two of his tweets addressed to the senior author, phext named to him in 2025 -- exposure documented, uptake none",
-    "1.1.1/1.1.1/62.1.1": "Paper 044 delta: Latent Thinking Optimization -- the latent trajectory mined for a verdict on itself and selection by the verdict (Du, Dong & Ning, arXiv:2509.26314) -- eleven concepts (1.2.600-1.2.610), no revision of held concepts, cluster AT extended a fifth time (the trajectory as its own judge: a probe trained on the model's own trajectories prices a thought's correctness, and the sampling distribution is tilted by the price, the tilt closed-form, its sampler exact, its error bounded), one foundation (the Kullback-Leibler divergence, 1.3.371), two claims by receipt (the house recomputation of the paper's printed arithmetic at 62.1.3; the author check at 62.1.6), Restructuring Pass #27 fired (the 600-concept line crossed), a network taking-in (rank 9 of the reference frontier), outside the pre-registered sample, no seal",
-    "1.1.1/1.1.1/62.1.3": "Paper 044 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's best cells and strongest baselines in all five columns; Table 2's best in all twenty cells; the 103 percent headline exact at +103.2; Appendix G.4's splits summing and its bounds recomputing, at 24 steps from the section's own split; Appendix A5's speedups 80x to 566x; Appendix A3's ordering as printed; the three theorems read and consistent; the two failures one-unit internal inconsistencies -- G.4's worked formula addend 85 against its split's 86, and MBPP at 374 training problems in F.1 against 373 in F.2 -- caveats at 62.1.4)",
-    "1.1.1/1.1.1/62.1.6": "Paper 044 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2037,8 +1975,6 @@ def override_evidence(coord):
         "1.1.1/1.1.1/60.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2606.18023v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its twenty references read with it; the web searched for the work and for the authors' names with phext; Will's Twitter archive of 2026-11-21 searched for all nineteen names and for 'LoopCoder' -- no author found)",
         "1.1.1/1.1.1/61.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (Table 1's twenty-four out-of-domain averages recomputed by script under the caption's stated rule; Section 4.2's and Table 13's deltas; Table 2's phase sums and speedups; Table 4's agreement with Table 1; Tables 7-8's products and deltas; Table 10's ordering; Table 14's two figures; Appendix D's prefix product), the check script and its run record kept with the taking-in, recorded at 61.1.3 of the built phext",
         "1.1.1/1.1.1/61.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2606.31779v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its eighty-eight references read with it; the web searched for the work and for the authors' names with phext; Will's Twitter archive of 2026-11-21 searched for all three names and for the work -- Fan and Svete absent, the work absent, and two of Will's own tweets addressing @Kangwook_Lee, phext named to him on 2025-04-25)",
-        "1.1.1/1.1.1/62.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (Table 1's and Table 2's best-cell and baseline checks; the OLMo-7B GSM8K relative gain; Appendix G.4's split sums and bound recomputations; Appendix A5's timing ratios; Appendix A3's ordering), the check script and its run record kept with the taking-in, recorded at 62.1.3 of the built phext",
-        "1.1.1/1.1.1/62.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2509.26314v1 and scanned for 'phext', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' -- no occurrence in the work; its references read with it; the web searched for the authors and for the work with phext; Will's Twitter archive of 2026-11-21 searched for all three names and their Ohio State addresses -- no author found)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

@@ -29773,21 +29773,6 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
-The counts at the drawing of Paper 044
-(2026-11-24): the phext stands at 1,485
-entries — True 554 (444 by stipulation,
-110 by verification), Unknown 922 (819
-attributed, 60 synthesis, 41 open, 2 by
-estimate), False 2, Fiction 7 — 610
-canonical concepts, 371 foundations, 114
-defined words, 206 state machines held
-(177 stated, 29 inferred), 210 named
-researchers and three companies, 52
-author checks, Q210-Q213 opened at this
-taking-in (questions stand open at
-Q213), and cluster AT extended a fifth
-time (1.2.600-1.2.610).
-
 The counts at the drawing of Paper 043
 (2026-11-24): the phext stands at 1,464
 scrolls — 1,464 entries in the registry:
@@ -30628,7 +30613,6 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.368 — Foundation: the quantile threshold. For [stipulation]
 - 1.1.1/1.1.1/1.3.369 — Foundation: an explicit Runge-Kutta [stipulation]
 - 1.1.1/1.1.1/1.3.370 — Foundation: property-based testing. A [stipulation]
-- 1.1.1/1.1.1/1.3.371 — Foundation: the Kullback-Leibler [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -30793,8 +30777,6 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/60.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/61.1.3 — Paper 043 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's twenty-four out-of-domain averages exact under the caption's own rule; Section 4.2's deltas exact, including the 9.2-point gap at 3B and LOTUS's 1.4/1.1/1.5 distances; Table 2's phase sums exact and its speedups following; Table 4 agreeing with Table 1 on shared cells; Tables 7-8's Kc products exact, Table 8's deltas at the rounding grain; Table 10's ordering holding in all four rows; Table 13's shared rows identical to Table 1's; Table 14's SVAMP lead and GSM-Hard gap as stated; Appendix D's prefix 78 exact; the one failure Table 3's printed 6.9x against the ratio of its printed latencies, 6.84, a caveat at 61.1.4) [verified]
 - 1.1.1/1.1.1/61.1.6 — Paper 043 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Will's archive holds two of his tweets addressed to the senior author, phext named to him in 2025 -- exposure documented, uptake none [verified]
-- 1.1.1/1.1.1/62.1.3 — Paper 044 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's best cells and strongest baselines in all five columns; Table 2's best in all twenty cells; the 103 percent headline exact at +103.2; Appendix G.4's splits summing and its bounds recomputing, at 24 steps from the section's own split; Appendix A5's speedups 80x to 566x; Appendix A3's ordering as printed; the three theorems read and consistent; the two failures one-unit internal inconsistencies -- G.4's worked formula addend 85 against its split's 86, and MBPP at 374 training problems in F.1 against 373 in F.2 -- caveats at 62.1.4) [verified]
-- 1.1.1/1.1.1/62.1.6 — Paper 044 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -31400,17 +31382,6 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.597 — Concept: the gold-chain readout. Paper [attributed]
 - 1.1.1/1.1.1/1.2.598 — Concept: mass on unseen valid chains. [attributed]
 - 1.1.1/1.1.1/1.2.599 — Concept: inference-time budget [attributed]
-- 1.1.1/1.1.1/1.2.600 — Concept: Latent Thinking Optimization [attributed]
-- 1.1.1/1.1.1/1.2.601 — Concept: the latent reward model (LRM). [attributed]
-- 1.1.1/1.1.1/1.2.602 — Concept: correctness separability of [attributed]
-- 1.1.1/1.1.1/1.2.603 — Concept: the reward-tilted latent [attributed]
-- 1.1.1/1.1.1/1.2.604 — Concept: acceptance by reward gap. The [attributed]
-- 1.1.1/1.1.1/1.2.605 — Concept: the reward-error bound on [attributed]
-- 1.1.1/1.1.1/1.2.606 — Concept: prefix probing of latent [attributed]
-- 1.1.1/1.1.1/1.2.607 — Concept: layer states read as a latent [attributed]
-- 1.1.1/1.1.1/1.2.608 — Concept: the generalist latent reward [attributed]
-- 1.1.1/1.1.1/1.2.609 — Concept: the selection ceiling. The [attributed]
-- 1.1.1/1.1.1/1.2.610 — Concept: latent-reward weighted voting. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -31727,13 +31698,6 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/61.2.1 — 61.2.1 — The standoff [attributed]
 - 1.1.1/1.1.1/61.2.2 — 61.2.2 — Neighbouring claims, held apart [attributed]
 - 1.1.1/1.1.1/61.3.1 — 61.3.1 — References and imports [attributed]
-- 1.1.1/1.1.1/62.1.1 — Paper 044 delta: Latent Thinking Optimization -- the latent trajectory mined for a verdict on itself and selection by the verdict (Du, Dong & Ning, arXiv:2509.26314) -- eleven concepts (1.2.600-1.2.610), no revision of held concepts, cluster AT extended a fifth time (the trajectory as its own judge: a probe trained on the model's own trajectories prices a thought's correctness, and the sampling distribution is tilted by the price, the tilt closed-form, its sampler exact, its error bounded), one foundation (the Kullback-Leibler divergence, 1.3.371), two claims by receipt (the house recomputation of the paper's printed arithmetic at 62.1.3; the author check at 62.1.6), Restructuring Pass #27 fired (the 600-concept line crossed), a network taking-in (rank 9 of the reference frontier), outside the pre-registered sample, no seal [attributed]
-- 1.1.1/1.1.1/62.1.2 — PAPER 044 — THE WORK [attributed]
-- 1.1.1/1.1.1/62.1.4 — PAPER 044 — CAVEATS AND TENSIONS [attributed]
-- 1.1.1/1.1.1/62.1.5 — PAPER 044 — QUESTIONS OPENED [attributed]
-- 1.1.1/1.1.1/62.2.1 — PAPER 044 — SYNTHESIS: THE TRAJECTORY [attributed]
-- 1.1.1/1.1.1/62.2.2 — PAPER 044 — NEIGHBOURING CLAIMS, HELD [attributed]
-- 1.1.1/1.1.1/62.3.1 — PAPER 044 — REFERENCES AND IMPORTS [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -67319,305 +67283,397 @@ latent-explicit complementarity
 combined, where this paper's latent
 channel replaces the explicit one at
 parity."""),
-    ("chapter", """PAPER 044 — DELTA
+    ("chapter", """# Chapter 62 — Paper 044: Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts (Du, Dong & Ning)
 
-Fifth taking-in of the network stratum
-(Will's directive of 2026-11-24: ingest
-the reference network from the current
-corpus), taken from the frontier queue
-the corpus's own bibliographies make:
-Du, Dong & Ning, 'Latent Thinking
-Optimization' (arXiv:2509.26314), stood
-at rank 9, cited by Chapter 56's paper
-in its opening survey of the
-latent-reasoning methods, the queue
-record confirmed from the queue itself
-before anything was fetched — its record
-carried no identifier, and the paper was
-identified by title and authors before
-the single fetch. NON-SAMPLE: outside
-the pre-registered sample, which closed
-at Paper 036; no blind seal stands and
-no score is computed. This filing's
-Novelty Index is recorded for the ledger
-only.
-
-ELEVEN NEW CONCEPTS (1.2.600-1.2.610),
-no held concept revised: Latent Thinking
-Optimization (LTO); the latent reward
-model (LRM); correctness separability of
-latent trajectories; the reward-tilted
-latent policy; acceptance by reward gap;
-the reward-error bound on selection;
-prefix probing of latent trajectories;
-layer states read as a latent chain; the
-generalist latent reward model; the
-selection ceiling; latent-reward
-weighted voting. The recurrent-depth
-reasoner the work studies (Huginn-3.5B,
-Geiping et al. 2025) is used as it
-stands in the book's held ground and is
-not filed: it is another paper's object
-— itself standing in the frontier queue
-— and the delta rule files what this
-paper adds.
-
-ONE FOUNDATION LAID: the
-Kullback-Leibler divergence (1.3.371),
-the regularizer the tilt is defined by
-and the quantity the reward-error bound
-runs through; until now it stood in this
-book only as a component named inside
-the Jensen-Shannon foundation (1.3.366).
-No word is coined by the tracker; LTO
-and LRM are the paper's own
+THE DELTA. Concepts 1.2.600-1.2.610 are
+new at this chapter (eleven): Latent
+Thinking Optimization (LTO); the latent
+reward model (LRM); correctness
+separability of latent trajectories; the
+reward-tilted latent policy; acceptance
+by reward gap; the reward-error bound on
+selection; prefix probing of latent
+trajectories; layer states read as a
+latent chain; the generalist latent
+reward model; the selection ceiling;
+latent-reward weighted voting. No held
+concept is revised: the looped
+Transformer (1.2.523) is used exactly as
+held — the recurrent-depth reasoner the
+paper studies (Huginn-3.5B, Geiping et
+al. 2025) is of its family — and the
+reasoner itself is not filed: it is
+another paper's object, itself standing
+in the frontier queue, and the delta
+files what this paper adds. One
+foundation is laid down at this chapter:
+the Kullback-Leibler divergence
+(1.3.371), the regularizer the tilt is
+defined by and the quantity the
+reward-error bound runs through, which
+stood in this book until now only as a
+component named inside the
+Jensen-Shannon foundation (1.3.366). No
+word is filed by the tracker at this
+chapter; LTO and LRM are the paper's own
 abbreviations, carried as usage.
 
-CLUSTER: AT EXTENDED, a fifth time (the
-weighing at 62.2.1). The cluster's
-papers have read the trajectory, gated
-decoding by it, manufactured it, audited
-and priced it, and trained it into
-alignment; this one mines it for a
-verdict on itself and selects by the
-verdict — the trajectory as its own
-reference, now as its own judge. The
-nearest pressures — a judge consulted
-(cluster J), a search over executions
-(cluster AC), a generator rewritten
-against a property (cluster AU) — are
-weighed and held apart at 62.2.2.
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference — for the fifth time. The
+weighing. The cluster's country, at its
+founding and four extensions, is the
+recurrent trajectory of a looped or
+recurrent reasoner: what it makes
+available, and what may be done with it.
+The founding paper read it at inference
+to correct a decoding (1.2.526); Paper
+039 gated that correction by confidence
+(1.2.537); Paper 040 manufactured the
+trajectory on a frozen checkpoint and
+integrated it (1.2.547); Paper 042
+audited it loop by loop and priced it
+(1.2.582); Paper 043 trained it into
+alignment with a gold chain (1.2.591).
+Every prior member spends the trajectory
+on the answer it is producing. This
+paper spends it on a verdict about
+itself: a probe trained on the model's
+own finished trajectories reads a
+correctness price off a thought in
+progress (1.2.601, 1.2.606), and the
+sampling distribution is rebuilt around
+the price. What it adds that the
+cluster's prior members do not have: (i)
+the trajectory as evidence of its own
+outcome — the separability finding
+(1.2.602) is a claim that the thought
+announces its result before the result
+exists, where the prior members read the
+trajectory for content, correction or
+cost, never for a verdict; (ii) the
+cluster's first distribution-level
+member — the object optimized is a
+distribution over trajectories, defined
+in closed form as a tilt of the
+reference policy (1.2.603) and realized
+exactly by a sampler (1.2.604), where
+the prior members act on the single
+trajectory of the run; (iii) the
+cluster's first guarantee — the
+reward-error bound (1.2.605) prices in
+advance how much a wrong price costs,
+where the prior members' instruments
+carry no bound of the kind. AU (the
+generator as the optimized artifact) is
+held apart: no generator is rewritten
+between runs against a stated property;
+the reward model is fitted once by
+ordinary supervised training, and the
+optimized object is a sampling
+distribution, realized per question and
+discarded. AP (reasoning kept as code)
+is held apart: nothing is built or kept
+between runs — the accepted set is spent
+on one answer. The nearer pressures — a
+judge consulted (cluster J) and a search
+over executions (cluster AC) — are
+weighed at 62.2.2 and held apart there.
+The standoff stands at 62.2.1.
 
-STATE MACHINES: +2 stated, 206 held (177
-stated, 29 inferred).
+THE STRATUM. Paper 044 is a NETWORK
+taking-in: the paper stood at rank 9 of
+the reference frontier the corpus's own
+bibliographies make (the queue record in
+thirst-quest/network/queue.jsonl), cited
+by Chapter 56's paper in its opening
+survey of the latent-reasoning methods.
+The queue record carried no identifier;
+the paper was identified by title and
+authors before the single fetch. It is
+outside the pre-registered sample
+(closed at Paper 036); no seal stands
+for it and no score is computed.
 
-QUESTIONS OPENED: Q210-Q213 (62.1.5).
+THE NOVELTY INDEX for this filing is
+computed from this delta: eleven new
+canonical concepts of 610 standing after
+it, no revisions — 11/610 = 0.0180.
 
-NI: 11/610 = 0.0180. AXIS: NO, in
-writing: nothing in the paper, its
-references or its authors' public record
-engages phext, the exocortex, or any
-house construction; the author check
-stands at 62.1.6.
+THE AXIS: no. The filing extends a held
+cluster on its own ground; no held claim
+is re-read and no earlier paper's
+substance is reinterpreted. The one
+pressure on a neighbouring cluster — the
+reward model is a judge the run
+consults, cluster J's operational shape
+— is recorded at 62.2.2 and held apart
+there; a pressure noted is not an axis
+turned.
 
-RESTRUCTURING: Pass #27 FIRES at this
-filing — the 600-concept line set at
-Pass #26 is crossed (599 + 11 = 610).
-Five candidate merges weighed and held
-apart; no splits; nothing retired. The
-log stands at 1.1.5.
+STATE MACHINES: two are added at this
+filing, both stated in the work (the LTO
+sampler of its Algorithm 1; the latent
+correctness probe of its Sections 3.3
+and 5), bringing the held count to 206
+(177 stated, 29 inferred).
 
-REGISTRY PROOF: the TLUF solver's check
-and preserve verdicts run on this
-filing's registry (the house's
-instrument since Paper 043; Lean stands
-exiled and no Lean step is taken or
-claimed)."""),
-    ("scroll", """PAPER 044 — THE WORK
+RESTRUCTURING: Pass #27 falls due at
+this filing — the concept count, 610,
+crosses the 600 line set at Pass #26
+(Paper 048 or 600 canonical concepts).
+Five candidate merges were weighed and
+held apart; no splits; nothing retired.
+The log stands at 1.1.5. Next trigger:
+Paper 051 or 620 canonical concepts.
 
+REGISTRY PROOF: the TLUF solver, the
+from-first-principles decider built
+under Will's ruling of 2026-11-24, is
+the standing instrument: check and
+preserve both run on this filing's
+registry, and their verdicts stand with
+the pass's record. Lean stands exiled;
+no Lean step is taken or claimed.
+
+Two claims stand by receipt at this
+chapter: the house's recomputation of
+the paper's printed arithmetic (62.1.3)
+and its author check (62.1.6)."""),
+    ("scroll", """THE WORK. Hanwen Du, Yuxin Dong and Xia
+Ning (Ohio State University), 'Latent
+Thinking Optimization: Your Latent
+Reasoning Language Model Secretly
+Encodes Reward Signals in Its Latent
+Thoughts', arXiv:2509.26314v1 [cs.CL],
+30 September 2025 — read entire in HTML
+form (appendices A-K included) on
+2026-11-24. A version 3 stands (24
+February 2026) and the work appears at
+ICLR 2026; the filing reads v1 (62.1.4).
 The paper studies Huginn-3.5B, the
 recurrent-depth latent reasoner of
 Geiping et al. (2025), and asks what its
-latent thoughts know. Its answer comes
-in three movements: a diagnosis, an
-instrument, and a method.
+latent thoughts know.
 
-The diagnosis (Sections 3.1-3.2,
-Appendix C). Latent trajectories that
-end in correct answers are geometrically
-unlike those that end in incorrect ones.
-Correct trajectories are compact and
-convergent as the thinking steps
-proceed; incorrect ones remain
-dispersed. Across four measured
-properties — entropy, effective rank,
-anisotropy, intrinsic dimension —
-correct thoughts stand higher in entropy
-and intrinsic dimension, lower in
-effective rank, higher in anisotropy:
-richer and less noisy, in the paper's
-reading. The differences are present
-early and grow over the trajectory
-(1.2.602).
+THE DIAGNOSIS (the paper's Sections
+3.1-3.2, Appendix C). Latent
+trajectories that end in correct answers
+are geometrically unlike those that end
+in incorrect ones: correct trajectories
+are compact and convergent as the
+thinking steps proceed, where incorrect
+ones remain dispersed; and across
+entropy, effective rank, anisotropy and
+intrinsic dimension, correct thoughts
+stand higher in entropy and intrinsic
+dimension, lower in effective rank,
+higher in anisotropy — richer and less
+noisy, in the paper's reading. The
+differences are present from the early
+steps and grow over the trajectory:
+correctness separability of latent
+trajectories (1.2.602).
 
-The instrument (Sections 3.3 and 5,
+THE INSTRUMENT (Sections 3.3 and 5,
 Appendix D). A lightweight sequence
-classifier — the latent classifier — is
-trained on trajectories the base model
-sampled on training problems, each
-labelled by its answer's correctness.
-Read at a prefix of t steps it predicts
-the finished answer's correctness:
+classifier is trained on trajectories
+the base model sampled on training
+problems, each labelled by its answer's
+correctness. Read at a prefix of t steps
+it predicts the finished answer's
+correctness — prefix probing (1.2.606):
 ROC-AUC near 1.0 on SVAMP and near 0.8
-on MBPP for Huginn, and between 0.63 and
-0.93 for general LLMs read through their
-layer states (1.2.606). Spent as a
-reward, the classifier is the latent
-reward model (1.2.601): a scalar price
-on a thought, available before the
-thought is finished and where no answer
-can be checked.
+on MBPP for the recurrent-depth
+reasoner. Spent as a reward, the
+classifier is the latent reward model
+(1.2.601): a scalar price on a thought,
+available before the thought is finished
+and where no answer can be checked.
 
-The method (Section 5, Appendix E).
-Latent Thinking Optimization maximizes
-expected LRM reward under a KL penalty
-against the reference policy. The
-optimum is closed-form — the
-reward-tilted latent policy (1.2.603,
-Theorem 1) — and Algorithm 1 realizes it
-exactly by acceptance by reward gap
-(1.2.604, Theorem 2), never estimating
-the reference density. Theorem 3 bounds
-the price of an imperfect reward model
-(1.2.605). The operating point is small:
-N = 20 sampled trajectories, M = 1
-accepted, T = 32 thinking steps, beta =
-1e-3 by default.
+THE METHOD (Section 5, Appendix E).
+Latent Thinking Optimization (1.2.600)
+maximizes expected LRM reward under a KL
+penalty against the reference policy.
+The optimum is closed-form — the
+reward-tilted latent policy (1.2.603),
+the paper's Theorem 1 — and Algorithm 1
+realizes it exactly by acceptance by
+reward gap (1.2.604), its Theorem 2,
+never estimating the reference density.
+Theorem 3 bounds the price of an
+imperfect reward model: the reward-error
+bound on selection (1.2.605). The
+operating point is small: N = 20 sampled
+trajectories, M = 1 accepted, T = 32
+thinking steps, beta = 1e-3 by default.
 
-The results (Section 6). On Huginn
-across five datasets, LTO is best in
-every column — over the base model by
-+0.059 on GSM8K, +0.040 on GSM-Symbolic,
-+0.021 on SVAMP, +0.017 on
-CommonsenseQA, +0.021 on MBPP — with
-latent-reward weighted voting (1.2.610)
-the strongest baseline in every column.
-Read through layer states as a latent
-chain (1.2.607), LTO improves four
-general LLMs in all twenty model-dataset
-cells, by up to 103 percent relative
-(OLMo-7B on GSM8K, 0.124 to 0.252).
-Latent reward models transfer across
-domains, and one generalist model
-trained on the pooled domains matches
-the domain-specific ones (1.2.608). The
-instrument is cheap: LRM training runs
-0.85 to 6.12 hours at about 10.4 GB on
-one A100, and a reward computation costs
-about 0.076 seconds against 6 to 43
-seconds of base inference per sample.
-
-The limits are the authors' own
-(Appendix H): the reward is binary
-correctness only, with no safety or
-helpfulness dimension; and the method
+THE STUDY (Section 6). On the
+recurrent-depth reasoner across five
+datasets, LTO is best in every column of
+Table 1 — over the base model by +0.059
+on GSM8K, +0.040 on GSM-Symbolic, +0.021
+on SVAMP, +0.017 on CommonsenseQA,
++0.021 on MBPP — with latent-reward
+weighted voting (1.2.610) the strongest
+baseline in every column. Read through
+layer states as a latent chain
+(1.2.607), LTO improves four general
+LLMs (OLMo-7B, Llama-2-7B, Llama-2-13B,
+Mistral-7B) in all twenty model-dataset
+cells of Table 2, by up to 103 percent
+relative. Latent reward models transfer
+across domains, and one generalist
+latent reward model (1.2.608) trained on
+the pooled domains matches the
+domain-specific ones. The instrument is
+cheap: LRM training runs 0.85 to 6.12
+hours at about 10.4 GB on one A100, and
+a reward computation costs about 0.076
+seconds against 6 to 43 seconds of base
+inference per sample. The limits are the
+authors' own (Appendix H): the reward is
+binary correctness only, and the method
 selects — it cannot improve a pool whose
 samples are all incorrect, the selection
 ceiling (1.2.609) the paper also
-measures directly (Appendix G.4)."""),
-    ("scroll", """PAPER 044 — HOUSE CHECK OF THE PAPER'S
-PRINTED ARITHMETIC
+measures directly (Appendix G.4).
 
-The house recomputed the paper's printed
-arithmetic by script from the held text:
-forty-six checks. Forty-four are exact.
-The two failures are one-unit internal
-inconsistencies, filed as caveats at
-62.1.4; neither touches a headline
-claim, and no False is filed.
-
-What was recomputed. Table 1 entire:
-LTO's row is the maximum in all five
-dataset columns, and latent-reward
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The LTO
+sampler (its Algorithm 1): PROPOSE (N
+trajectories drawn from the reference
+policy and scored by the latent reward
+model, the pool's maximum reward
+recorded), FILTER (candidates drawn
+uniformly from the pool and accepted
+with probability exp((r - r_max)/beta)
+until M stand accepted), ANSWER (the
+answer decoded from an accepted
+trajectory). (ii) The latent correctness
+probe (its Sections 3.3 and 5, Appendix
+D): SAMPLE (trajectory-answer pairs
+drawn from the base model on training
+problems), LABEL (each trajectory
+labelled by its own answer's
+correctness), FIT (the sequence
+classifier trained by binary
+cross-entropy on trajectory prefixes)."""),
+    ("scroll", """THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 1 (the main results on
+the recurrent-depth reasoner, five
+datasets): LTO's row is the maximum in
+all five columns, and latent-reward
 weighted voting is the strongest
-baseline in all five, as the text
-claims. Table 2 entire: LTO is the
-maximum in all twenty model-dataset
-cells. The headline relative gain:
-OLMo-7B on GSM8K, 0.124 to 0.252, is
-+103.2 percent — the printed 'up to
-103%' is exact. Appendix G.4: the
-correct-pool splits sum to 1000 at 16,
-24 and 32 steps, and the printed upper
-bounds recompute exactly from the splits
-at 16 steps (0.573) and 32 steps
+baseline in all five, as the text claims
+— the gains over the base row are +0.059
+(GSM8K), +0.040 (GSM-Symbolic), +0.021
+(SVAMP), +0.017 (CommonsenseQA), +0.021
+(MBPP). Table 2 (the general LLMs): LTO
+is the maximum in all twenty
+model-dataset cells, and the headline
+relative gain is exact — OLMo-7B on
+GSM8K, 0.124 to 0.252, is +103.2 percent
+against the printed 'up to 103%'.
+Appendix G.4 (the selection ceiling's
+measurement): the correct-pool splits
+sum to 1000 at 16, 24 and 32 steps, and
+the printed upper bounds recompute
+exactly at 16 steps (0.573) and 32 steps
 (0.546), and at 24 steps from the
-section's own stated split (0.554).
-Appendix A5: the reward-computation
-speedup over base inference recomputes
-between 80x and 566x across the five
-datasets, as the efficiency claim
-requires. Appendix A3's step sweep is
-internally ordered as printed. The three
-theorems were read, not recomputed: the
-closed form (Theorem 1) is the standard
-KL-regularized optimum; the sampler's
-exactness (Theorem 2) follows by the
-cancellation the proof exhibits; the
-bound (Theorem 3) composes Jensen and
-Pinsker in the order the text states.
-
-The two failures. (i) Appendix G.4's
-worked 24-step formula prints
-(468+85)/1000 = 0.554: the formula's
-second addend disagrees by one with the
-section's own stated split (446/468/86)
-and with the bound it is illustrating,
-which recomputes exactly as
-(468+86)/1000 = 0.554. (ii) The MBPP
-training set is 374 problems at Appendix
-F.1 and 'only 373' at Appendix F.2. Both
-are carried at 62.1.4."""),
-    ("scroll", """PAPER 044 — CAVEATS AND TENSIONS
-
-(i) The 24-step worked formula (Appendix
-G.4) prints an addend of 85 where the
-section's own split and its own bound
-require 86; the bound itself is exact. A
-one-unit slip inside an illustration,
-the illustrated quantity unharmed.
-
+section's own stated split (446/468/86),
+as (468+86)/1000 = 0.554. Appendix A5:
+the reward-computation speedup over base
+inference recomputes between 80x and
+566x across the five datasets, as the
+efficiency claim requires. Appendix A3's
+step sweep is internally ordered as
+printed, and its 32-step row's
+difference from Table 1's is explained
+by its own stated protocol (62.1.4). The
+three theorems were read, not
+recomputed: the closed form (Theorem 1)
+is the standard KL-regularized optimum;
+the sampler's exactness (Theorem 2)
+follows by the cancellation the proof
+exhibits; the bound (Theorem 3) composes
+Jensen and Pinsker in the order the text
+states. The script's two failures are
+one-unit internal inconsistencies:
+Appendix G.4's worked 24-step formula
+prints (468+85)/1000 = 0.554, its second
+addend one below the 86 of its own split
+and bound; and the MBPP training set
+stands at 374 problems in Appendix F.1
+against 'only 373' in Appendix F.2 (both
+at 62.1.4). Of forty-six scripted
+checks, forty-four pass and two fail in
+single units, neither touching a
+headline claim. The plotted quantities
+(the probe's ROC curves, the trajectory
+visualizations) are read from the
+paper's text, not recomputed; the check
+covers the printed tables."""),
+    ("scroll", """CAVEATS ON THIS FILING. (i) Appendix
+G.4's worked 24-step formula prints an
+addend of 85 where the section's own
+split (446/468/86) and its own bound
+require 86; the bound itself recomputes
+exactly. A one-unit slip inside a worked
+example, the illustrated quantity
+unharmed; the filing does not choose
+between the formula and the split beyond
+noting the bound sides with the split.
 (ii) The MBPP training-problem count
-stands at 374 in Appendix F.1 and 373 in
-Appendix F.2. Nothing in the results
-rests on the difference of one problem;
-the filing does not choose between them.
-
-(iii) The base model is spelled
-'Huggin-3.5B' throughout the held text;
-its makers name it Huginn. A spelling,
-recorded because the filing quotes the
-paper's usage; no claim turns on it.
-
-(iv) All accuracies, AUCs and timings
-are the paper's experiments, filed
-attributed: the house recomputed the
-printed arithmetic (62.1.3) and did not
-re-run a single training or evaluation.
-The probe's ROC-AUC values for Huginn
-are reported in the paper's figures; the
-tabulated values the house could check
+stands at 374 in Appendix F.1 and 'only
+373' in Appendix F.2. Nothing in the
+results rests on the difference of one
+problem; the filing does not choose
+between them. (iii) The base model is
+spelled 'Huggin-3.5B' throughout the
+held text; its makers name it Huginn. A
+spelling, recorded because the filing
+quotes the paper's usage; no claim turns
+on it. (iv) All accuracies, AUCs and
+timings are the paper's experiments,
+filed attributed: the house recomputed
+the printed arithmetic (62.1.3) and did
+not re-run a single training or
+evaluation. The probe's ROC-AUC values
+for the recurrent-depth reasoner are
+reported in the paper's figures; the
+tabulated AUCs the house could read
 stand in Appendix A2 for the general
-models.
-
-(v) Table A3's 32-step LTO row differs
-from Table 1's LTO row on shared
+models. (v) Table A3's 32-step LTO row
+differs from Table 1's LTO row on shared
 datasets. Checked and resolved, not a
 tension: A3's own protocol trains its
 reward model on mixed-step trajectories,
 a different instrument from Table 1's,
 and the filing reads the two tables as
 the two protocols they declare
-themselves to be.
-
-(vi) The filing reads version 1 of the
-paper (30 September 2025), per the
-house's precedent. A version 3 stands
-(24 February 2026), and the work appears
-as a conference paper at ICLR 2026; the
-filing does not read them, and any
-change they carry is outside this
-chapter's evidence. In the held HTML the
-proof of Theorem 3 prints its Pinsker
-step without the radical the final
-combination requires; the filing reads
-this as a rendering loss in the copy,
-the combination itself being consistent,
-and files no caveat against the proof."""),
-    ("scroll", """PAPER 044 — QUESTIONS OPENED
-
-Q210 — Does the probe price the
-thinking, or the problem? The
+themselves to be. (vi) The filing reads
+version 1 of the paper (30 September
+2025), per the house's precedent. A
+version 3 stands (24 February 2026), and
+the work appears as a conference paper
+at ICLR 2026; the filing does not read
+them, and any change they carry is
+outside this chapter's evidence. In the
+held HTML the proof of Theorem 3 prints
+its Pinsker step without the radical the
+final combination requires; the filing
+reads this as a rendering loss in the
+copy — the combination itself is
+consistent — and files no caveat against
+the proof."""),
+    ("scroll", """QUESTIONS OPENED AT THIS CHAPTER. Q210:
+the difficulty question — does the probe
+price the thinking, or the problem? The
 separability study samples trajectories
 per problem, where difficulty is held;
 the reward model is trained across
@@ -67630,37 +67686,36 @@ within difficulty strata — at the
 strength the pooled instrument shows, or
 is part of the reward a price on the
 question rather than on the thought?
-
-Q211 — Where does selection pressure
-turn into reward hacking? The tilt leans
-on a learned proxy; as beta shrinks or
-the pool grows, selection can find
-trajectories that merely look correct to
-the probe — the latent form of reward
-hacking of the guiding metric (1.2.573).
-The paper's own bound loosens as beta
+Q211: the gaming question — where does
+selection pressure turn into reward
+hacking? The tilt leans on a learned
+proxy; as beta shrinks or the pool
+grows, selection can find trajectories
+that merely look correct to the probe,
+the latent form of reward hacking of the
+guiding metric (1.2.573); and the
+paper's own bound loosens as beta
 shrinks (1.2.605). At what selection
 pressure, measured against an
 independent correctness check, does the
 gain stop following the bound's promise?
-
-Q212 — Do alignment training and
-selection compose? Chapter 61's LOTUS
-trains the trajectory into alignment
-with a gold chain; this paper selects
-trajectories by an internal signal.
-Trained into alignment first and
-selected second, does the probe still
-find signal — or does alignment collapse
-the trajectory diversity that the
-selection ceiling (1.2.609) feeds on, so
-the two methods spend the same resource?
-
-Q213 — Is correctness the only readable
-axis? The reward here is binary
-correctness, and the paper's limitations
-name the absence of safety and
-helpfulness dimensions. Are latent
+Q212: the composition question — do
+alignment training and selection
+compose? Chapter 61's LOTUS trains the
+trajectory into alignment with a gold
+chain; this paper selects trajectories
+by an internal signal. Trained into
+alignment first and selected second,
+does the probe still find signal, or
+does alignment collapse the trajectory
+diversity that the selection ceiling
+(1.2.609) feeds on, so the two methods
+spend the same resource? Q213: the
+other-axes question — is correctness the
+only readable axis? The reward here is
+binary correctness, and the paper's
+limitations name the absence of safety
+and helpfulness dimensions. Are latent
 trajectories separable along those axes
 by the same probing, and can several
 latent rewards tilt one policy at once
@@ -67676,75 +67731,74 @@ eleven new concepts standing attributed,
 1.2.600-1.2.610, and the four questions,
 Q210-Q213), Fiction +0. The running
 vectors stand at 1.5.6."""),
-    ("scroll", """PAPER 044 — AUTHOR CHECK #52
+    ("scroll", """AUTHOR CHECK 52 (charter rule 15) — Du,
+Dong, Ning. Run by Emise at intake,
+2026-11-24. Four legs. (1) The paper was
+read entire in HTML form at
+arXiv:2509.26314v1 and scanned for
+'phext', 'scroll', 'Exocortex',
+'Mirrorborn', 'CYOA', 'SBOR' and
+'Bickford': no occurrence of any of them
+in the work. The word 'coordinates'
+appears four times, all inside Appendix
+C's definition of intrinsic dimension —
+the ordinary mathematical usage, not
+phext addressing. Its references were
+read with it: the latent-reasoning line
+entire (Coconut and its descendants; the
+looped-Transformer country of Chapter
+56) and Geiping et al. (2025), the base
+model's paper, itself standing in the
+frontier queue — a field lineage, fully
+cited, the construction descending from
+the recurrent-depth programme by
+citation. (2) The web was searched for
+the authors and for the work with phext:
+no tie; the authors' public record is
+the latent-thinking line at Ohio State —
+Xia Ning is a professor there, the
+senior author — and the latent
+chain-of-thought survey literature
+already cites this work as Du et al. (3)
+Will's Twitter archive (download of
+2026-11-21) was searched for all three
+names and for their Ohio State
+addresses: no hit in tweets, likes,
+followers or following; none of the
+three stands anywhere in the archive.
+(4) The construction was compared
+against the dated record of Will's work:
+a classifier over latent trajectories
+spent as a reward model, descending from
+cited prior art — no term, frame or
+construction of Will's is used, with or
+without naming. Verdict: no evidence
+found — of engagement with phext in the
+work, and of any use of Will's work
+without naming. All three authors are
+new to the book; each carries the
+filing's increments whole (62.1.5)."""),
+    ("section", """# 62.2.1 — The standoff
 
-Method, as run on the recent passes: the
-paper read entire and scanned; its
-references read with it; Will's Twitter
-archive (the 2026-11-21 download:
-tweets, likes, followers, following)
-searched for each author; the web
-searched for each author's public record
-against phext and its neighbouring
-terms.
-
-Full-text scan of the held paper: phext
-0, scroll 0, Exocortex 0, Mirrorborn 0,
-CYOA 0, SBOR 0, Bickford 0. The word
-'coordinates' appears four times, all
-inside Appendix C's definition of
-intrinsic dimension — the ordinary
-mathematical usage, not phext
-addressing. The paper's references
-descend through the latent-reasoning
-line — Coconut, iCoT, the
-looped-Transformer work of Chapter 56's
-country, and Geiping et al. (2025), the
-base model's paper, itself standing in
-the frontier queue — with no house
-construction anywhere in the descent.
-
-Archive: no hit for Hanwen Du, Yuxin
-Dong or Xia Ning, and none for their
-Ohio State addresses; none of the three
-stands in the follower or following
-lists. Web: the authors' public record
-is the latent-thinking line at Ohio
-State — Xia Ning is a professor there,
-and the latent chain-of-thought survey
-literature already cites this work as Du
-et al. — with no tie to phext, the
-exocortex or the house anywhere in it.
-
-Verdict: NO EVIDENCE FOUND. All three
-authors are new to the book. The check
-was run in full, not sampled: the paper
-entire, its references, the archive
-entire, two web searches."""),
-    ("section", """PAPER 044 — SYNTHESIS: THE TRAJECTORY
-TESTIFIES [synthesis]
-
-Cluster AT's arc is a sequence of
-deepening trusts in one object. LoopCD
-read the trajectory and corrected by it;
-CCD gated on it; Paper 040 manufactured
-it on a frozen model; LoopCoder-v2
-audited it loop by loop and priced the
-audit; LOTUS trained it until it could
-be read back as a chain. This paper
-stakes accuracy on the trajectory's
-testimony about itself: a probe reads
-the thought, prices its correctness, and
-the sampling distribution is rebuilt
-around the price. The trajectory is no
-longer only the reference — it is the
-witness, the evidence and, through the
-tilt, the verdict.
-
-The standoff the chapter leaves standing
-is whether self-testimony can bear that
+Standoff: cluster AT (the trajectory as
+its own reference) against the question
+this paper forces on it, six papers
+wide. The cluster's arc now runs: the
+trajectory read (LoopCD, 1.2.526), gated
+(CCD, 1.2.537), manufactured on a frozen
+checkpoint (1.2.547), audited and priced
+(1.2.582), trained into alignment
+(1.2.591) — and now mined for a verdict
+on itself (1.2.601) and selected by the
+verdict (1.2.600). Every prior member
+spends the trajectory on the answer
+being produced; this one first asks the
+trajectory whether the answer will be
+right, and stakes accuracy on the answer
+it gives. [synthesis] The standoff is
+whether self-testimony can bear that
 weight without circularity. The paper's
-own construction breaks the circle at
+construction breaks the circle at
 exactly one point: the probe's labels
 come from finished answers, checked
 against ground truth at training time.
@@ -67752,38 +67806,46 @@ The testimony is calibrated against
 outcomes once, in training, and then
 relied on where no outcome can be
 checked — mid-thought, on new problems,
-in domains the probe never trained on
-(and the generalist finding, 1.2.608,
-says the reliance largely holds). What
-the cluster has been assuming member by
-member — that the trajectory knows
-things about itself — this paper is the
-first to measure as a priced quantity
-with a bound (1.2.605) on the price of
-believing it.
-
-The bound is also the standoff's honest
-edge: belief is priced in the reward
-model's error, and nothing in the method
-audits the probe at selection time. The
+across domains the probe never trained
+on — and the generalist finding
+(1.2.608) says the reliance largely
+holds. [synthesis] What the cluster has
+been assuming member by member — that
+the trajectory knows things about itself
+— this paper is the first to state as a
+priced quantity with a bound (1.2.605)
+on the price of believing it. The bound
+is also the standoff's honest edge:
+belief is priced in the reward model's
+error, and nothing in the method audits
+the probe at selection time. The
 trajectory testifies; the court that
 trained the witness has adjourned. Q210
 and Q211 stand where that adjournment
-bites."""),
-    ("scroll", """PAPER 044 — NEIGHBOURING CLAIMS, HELD
-APART
+bites. The field the paper comes from —
+latent reasoning, Coconut and its
+descendants — is the standoff's other
+side: its reward practice lives in
+explicit space, process reward models
+scoring verbal steps; this paper moves
+the scoring inside the thought, and the
+field enters the book through the
+mechanism, in AT."""),
+    ("scroll", """# 62.2.2 — Neighbouring claims, held apart
 
 Cluster J (the oracle, consulted) — the
 strongest pressure this filing records.
 The latent reward model is a judge, and
 the run consults it on every candidate.
-Held apart on the distinction the whole
+Held apart on the distinction the
 cluster turns on: J's oracle is a
 reference distinct from the thing judged
-— a state the run looks up. The LRM's
-entire evidence is the judged object
-itself; it contributes no information
-the trajectory does not already contain,
+— a state the run looks up, as the
+prefix cache was a conditioning input at
+Papers 042 and 043. The LRM's entire
+evidence is the judged object itself; it
+contributes no information the
+trajectory does not already contain,
 which is the paper's thesis stated as a
 finding (1.2.602). A judge who reads
 only the defendant's own testimony, and
@@ -67804,49 +67866,45 @@ inference, which is nearer AC's surface
 than any AT member before it. But
 nothing searches: no tree is grown, no
 partial state is branched on, no oracle
-steers generation. The sampler is exact
-for a distribution defined in closed
-form before sampling begins (1.2.603,
-1.2.604); selection thins a fixed
-proposal, it does not explore. The same
-selector run over verbal traces would be
-best-of-N with a reward model — a known
-explicit-space method — while the
-paper's discovery, that the signal is in
-the latent trajectory, would survive any
-selector. The filing's centre of mass
-stands in AT.
+steers the generation. The sampler is
+exact for a distribution defined in
+closed form before sampling begins
+(1.2.603, 1.2.604); selection thins a
+fixed proposal, it does not explore. The
+same selector run over verbal traces
+would be best-of-N with a reward model —
+a known explicit-space method — while
+the paper's discovery, that the signal
+is in the latent trajectory, would
+survive any selector. The filing's
+centre of mass stands in AT.
 
 Cluster AU (the generator as the
-optimized artifact) — held apart.
-Nothing is rewritten between runs
-against a stated property; the reward
-model is fit once, by ordinary
-supervised training on outcome labels;
-the optimized object is a sampling
-distribution, realized per question and
-discarded. No property is stated or
-tested — correctness enters as an
-outcome label, not as a property a
-generator is audited against. Where AU's
-characteristic failure would appear in
-this machinery — the tilt gaming its own
+optimized artifact) — held apart, as at
+the delta: no generator is rewritten
+between runs against a stated property,
+and no property is stated or tested —
+correctness enters as an outcome label,
+not as a property a generator is audited
+against. Where AU's characteristic
+failure (1.2.573) would appear in this
+machinery — the tilt gaming its own
 guiding metric — is opened as a question
 (Q211) rather than filed as a kinship.
 
 Cluster AP (reasoning kept as code) —
-held apart. Nothing is built, kept or
-reused between runs; the accepted set is
-per-question and is spent on one answer."""),
-    ("section", """PAPER 044 — REFERENCES AND IMPORTS
+held apart, as at the delta: nothing is
+built, kept or reused between runs; the
+accepted set is per-question and is
+spent on one answer."""),
+    ("section", """# 62.3.1 — References and imports
 
-The paper: Hanwen Du, Yuxin Dong & Xia
-Ning (Ohio State University), 'Latent
+The work: Du, Dong & Ning, 'Latent
 Thinking Optimization: Your Latent
 Reasoning Language Model Secretly
 Encodes Reward Signals in Its Latent
 Thoughts', arXiv:2509.26314v1 [cs.CL],
-30 September 2025; a version 3 stands
+30 September 2025 — a version 3 stands
 (24 February 2026) and the work appears
 at ICLR 2026. Held text: the arXiv HTML
 of v1, fetched once, appendices A-K
