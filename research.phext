@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v55 (after Paper 041, 2026-11-24)
+# World-model narrative — v56 (after Paper 042, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1869,6 +1869,36 @@ stand attributed. Filed as Chapter 59,
 founding cluster AU: the generator as
 the optimized artifact. Author check: no
 evidence.
+
+Paper 042: LoopCoder-v2 — Jian Yang and
+eighteen colleagues at Beihang, IQuest,
+Langboat and Renmin, reached by the
+reference walk from Chapter 56: a 7B
+parallel loop Transformer coder trained
+from scratch at four loop counts under
+one protocol, and opened loop by loop
+to ask what each loop buys and what it
+costs. The answer is a law with a
+mechanism: the second loop does the
+productive refinement — the average
+rises from 38.0 to 46.5, SWE-bench
+Verified from 43.0 to 64.4 — and every
+loop past it pays a roughly fixed
+positional tax, the offset that makes
+the loops parallel, against a gain that
+has already collapsed, so the curve
+turns down and the third loop's model
+falls below the baseline it started
+from. The house recomputed the paper's
+tables: seventeen of eighteen row
+averages exact, the four-loop row's
+printed average inconsistent with its
+own cells by 1.4 points and resting on
+nothing. Filed as Chapter 60, extending
+cluster AT for the third time — the
+trajectory priced, after two papers
+reading it and one manufacturing it.
+Author check: no evidence.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2815,6 +2845,18 @@ Property-Based Testing Framework for the
 LLM Era (arXiv:2611.23282v1 [cs.SE],
 2026). Chapter: 1.1.1/1.1.1/59.1.x
 (synthesis at 59.2.x)
+
+Paper 042: Jian Yang, Shawn Guo, Wei
+Zhang, Tianyu Zheng, Yaxin Du,
+Haau-Sing Li, Jiajun Wu, Yue Song, Yan
+Xing, Qingsong Cai, Zelong Huang, Chuan
+Hao, Ran Tao, Xianglong Liu, Wayne Xin
+Zhao, Mingjie Tang, Weifeng Lv, Ming
+Zhou, Bryan Dai, LoopCoder-v2: Only
+Loop Once for Efficient Test-Time
+Computation Scaling (arXiv:2606.18023v1
+[cs.LG], 2026). Chapter: 1.1.1/1.1.1/60.1.x
+(synthesis at 60.2.x)
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4140,11 +4182,109 @@ moves. The estimate HOLDS (Paper 041,
 040: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+Paper 042 is a network taking-in — the
+reference walk's rank 7, cited by
+Chapter 56 — outside the sample; no
+seal stands for it and no score is
+computed. Its Novelty Index is computed
+from the filed delta as ledger
+bookkeeping: 13 new canonical concepts
+of 587 (no revisions), 13/587 = 0.0221.
+The paper extends cluster AT for the
+third time, and Restructure Pass #26
+fires at the filing (587 across the
+580 line): four merge candidates
+weighed, all held apart, logged at
+1.1.5. The gates, argued on the
+evidence of this filing: TRUE is
+exercised by the house's recomputation
+of the paper's printed arithmetic
+(60.1.3) — seventeen of eighteen row
+averages exact under the table's own
+rule, every headline and Table 4 delta
+exact, and the one inconsistent cell
+found and filed as a caveat, its
+direction undetermined — and was
+already met; a met gate does not move
+for being exercised again. UNKNOWN is
+exercised on held ground extended, and
+was already met. FALSE is not
+exercised: the filing's one wrong
+number is a derived display cell,
+filed at 60.1.4 as a caveat rather than
+a refuted claim the model carried.
+FICTION is untouched. The registry
+proof step stands vacant at this
+taking-in: Lean was exiled by Will's
+ruling of 2026-11-24 mid-pass, and the
+re-proof was not run — the ledger
+records the vacancy rather than a
+proof. No gate moves. The estimate
+HOLDS (Paper 042, ~75%, 68-82):
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+041: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #26 (2026-11-24; Paper 042 filing;
+standing trigger — the 580-concept line
+set at Pass #25): all 587 canonical
+concepts reviewed. Merges: NONE —
+candidates weighed and held apart:
+1.2.582 (the intrinsic offset cost) into
+1.2.577 (cross-loop parallelism) — HELD
+APART: the mechanism and its price are
+different claims — the offset would
+stand were it free, and the cost is the
+quantity the saturation law turns on;
+merging would file the price inside the
+mechanism and lose it. 1.2.583
+(effective-rank narrowing across loops)
+into 1.2.581 (loop 2 as the principal
+refinement site) — HELD APART: 581 is a
+finding about where refinement sits in
+one family; 583 is a trajectory shape
+and a proposed instrument whose range
+is an open question (Q204); the finding
+cites the shape, it is not the shape.
+1.2.584 (oscillatory refinement) with
+1.2.557 (non-contraction of the looped
+block) — HELD APART: 557 prices a
+trained block's failure to contract,
+inferred from behaviour in a
+training-free setting; 584 prices the
+direction of successive updates inside
+one trained run, measured directly —
+kin by shape, not by claim, as 584
+itself states. 1.2.580 (the
+non-monotonic loop-count effect) into
+1.2.579 (the gain-cost view of loop
+count) — HELD APART: the view is a
+frame for choosing a loop count; the
+effect is a measured curve the frame
+explains; a frame and its explanandum
+are not one concept. Splits: NONE.
+Retired: NONE. Area claims checked on
+this pass's own counts: the standoff
+companions at 1.5.4 stand at 59; the
+machines tally at 1.5.3 stands at 202
+held (173 stated, 29 inferred).
+Registry proof step: NOT RUN at this
+taking-in — Lean was exiled by Will's
+ruling of 2026-11-24, mid-pass; the
+registry-accuracy proof stands vacant
+pending the TLUF solver being built
+from first principles to replace it,
+and no substitute step was taken.
+Action taken: cluster AT extended
+(addendum below). Next pass due at
+Paper 048 or 600 canonical concepts,
+or on overlap revealed by a delta.
 - Pass #25 (2026-11-24; Paper 040 filing;
 standing trigger — the 560-concept line
 set at Pass #24): all 560 canonical
@@ -4255,7 +4395,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (574 canonical concepts after Paper 041)
+CLUSTERS (587 canonical concepts after Paper 042)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6663,6 +6803,39 @@ block's field to its trained endpoint.
 Standoff map for the extension
 (1.2.547-1.2.560): foundation 1.3.369.
 
+Paper 042 extends the cluster (Chapter
+60): 1.2.575 LoopCoder-v2; 1.2.576 the
+parallel loop Transformer; 1.2.577
+cross-loop parallelism; 1.2.578
+shared-KV gated sliding-window
+attention; 1.2.579 the gain-cost view
+of loop count; 1.2.580 the
+non-monotonic loop-count effect;
+1.2.581 loop 2 as the principal
+refinement site; 1.2.582 the intrinsic
+offset cost; 1.2.583 effective-rank
+narrowing across loops; 1.2.584
+oscillatory refinement; 1.2.585
+per-loop diagnostic lenses; 1.2.586 the
+matched loop-count comparison; 1.2.587
+latent-explicit complementarity. The
+cluster's fourth paper, and the one
+that prices its founding object: where
+the founding papers read the trajectory
+to correct a decoding and Paper 040
+manufactured it on frozen checkpoints,
+this one trains the trajectory's
+architecture for parallelism — its
+states neighbour-shifted, its cache
+frozen at the first loop — and audits
+the trajectory loop by loop, finding
+refinement concentrated at the first
+extra loop and a fixed per-loop offset
+tax past it. Standoff map for the
+extension (1.2.575-1.2.587): no new
+foundation; the extension stands on
+1.3.36.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -8299,6 +8472,48 @@ record outside the text is more careful
 than the text that presents it — and
 this time the record was public enough
 to read.
+
+Paper 042 (2026-11-24), a network
+taking-in — rank 7 of the reference
+frontier, cited by Chapter 56 — carries
+no seal and no score: the skim was
+never asked to foresee it. Its Index is
+entered on the trend as an unscored
+point: 13 new concepts of 587, 0.0221 —
+an extension priced like the extensions
+before it. The sample stands closed at
+twelve of twelve with its verdict
+computed and standing (FALSE, at the
+Paper 036 entry above); the rolling
+mean of the Index miss over the last
+ten scored papers stands unchanged at
+0.0121, there being no new scored paper
+to move it. What the detector notes
+here is the recomputation check's fifth
+exercise, and a return to its first
+shape: a paper's own tables, recomputed
+— and this time the yield is a derived
+cell at war with its own row. Seventeen
+of Table 2's eighteen averages are
+exact under the caption's stated rule;
+the four-loop row's cells average 35.7
+against a printed 34.3, and nothing in
+the paper rests on the wrong number,
+which is itself the finding's shape: in
+this stream the cells are careful and
+the summary arithmetic is where care
+runs out — the same signature the
+second exercise found in a caption
+(Paper 038) and the third in a
+selection protocol (Paper 040), at
+three different altitudes of the same
+papers. The check also records its
+first vacancy: the registry re-proof
+that closed every pass since the
+charter's rule 14 stood was not run —
+Lean stands exiled by Will's ruling of
+this date, and the detector notes the
+empty step rather than a passed one.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -22634,6 +22849,327 @@ is part of the concept: autonomy here is
 a budgeted, costed mode of testing, not
 a demonstration. Source: Paper 041
 (blog; companion paper, Section 4.2).
+Concept: LoopCoder-v2. A family of 7B
+parallel loop Transformer (1.2.576)
+coders trained from scratch on 18T
+tokens of mixed text and code (a 1:1
+ratio, over 100 programming languages),
+at loop counts R = 1, 2, 3, 4 under a
+matched protocol (1.2.586), followed by
+identical instruction tuning on 6M
+examples. The successor, at a smaller
+scale and on a parallel architecture,
+to the same group's LoopCoder (40B-A80B,
+Findings of ACL 2026), the first
+large-scale looped Transformer for code.
+The family's finding is the
+non-monotonic loop-count effect
+(1.2.580); its two-loop member is the
+checkpoint the authors release. Source:
+Paper 042 (Yang et al., Sections 1, 3.1;
+the v1 lineage as the group's public
+record gives it).
+Concept: the parallel loop Transformer
+(PLT). A looped Transformer (1.2.523)
+redesigned so that looping costs neither
+latency nor cache as the loop count
+grows (Wu et al. 2025, the paper's
+reference [16], as this work adopts it).
+Two mechanisms do the work: cross-loop
+parallelism (1.2.577) breaks the
+sequential dependency between loops, so
+execution is parallel in a single pass
+at latency near one block evaluation;
+and shared-KV gated sliding-window
+attention (1.2.578) freezes the first
+loop's cache, holding memory at
+O(L*S*d) independent of R, against
+sequential looping's O(R*L*S*d) cache
+and O(R) passes (the paper's Table 1).
+The efficiency is what turns the loop
+count into a deployment-time design
+choice — and what charges for it, at
+1.2.582. Source: Paper 042 (Sections
+2.2, 2.3).
+Concept: cross-loop parallelism (CLP).
+The offset mechanism of the parallel
+loop Transformer (1.2.576): before loop
+r >= 2, the loop's input is rebuilt as
+B^(r) = Embed(x) + shift(h^(r-1)) — the
+token embeddings plus the previous
+loop's hidden states right-shifted by
+one position (the paper's Equation 2).
+Token i at loop r therefore receives
+its neighbour i-1's previous state
+rather than its own, and the direct
+same-token dependency between loops is
+gone: loop r of token i can be computed
+concurrently with loop r+1 of token
+i-1 inside a single forward pass. The
+parallelism is bought with a per-token
+positional mismatch at every loop
+boundary, priced at 1.2.582. Source:
+Paper 042 (Section 2.2).
+Concept: shared-KV gated sliding-window
+attention (G-SWA). The memory mechanism
+of the parallel loop Transformer
+(1.2.576): the first loop's keys and
+values are computed once, frozen, and
+shared with every later loop, so the
+total KV cache (1.3.36) stays O(L*S*d)
+however many loops run. At each later
+loop, attention is a gated fusion of
+two outputs (the paper's Equation 1): a
+global branch attending over the frozen
+first-loop cache, and a local branch of
+sliding-window attention (width w = 64)
+over the current loop's own keys and
+values, mixed per head by a gate
+g = sigmoid(f_gate(RMSNorm(h))) — the
+gate measured well above 0.5 at every
+loop, so the frozen cache carries most
+of the weight. Its shadow: what loop 1
+did not represent, no later loop can
+attend to globally; the quality of the
+first loop's states caps every later
+loop's information (the paper's
+Section 5). Source: Paper 042 (Sections
+2.2, 4.2).
+Concept: the gain-cost view of loop
+count. This paper's frame for choosing
+how many times a parallel loop
+Transformer (1.2.576) should loop: each
+additional loop couples two opposed
+quantities — a marginal refinement
+gain, the useful change the loop works
+in the states, the routing and the
+output distribution, and a structural
+cost, the positional mismatch the CLP
+offset (1.2.577) injects at the loop
+boundary, priced by the intrinsic
+offset cost (1.2.582). Neither side is
+read off benchmark scores: both are
+measured inside the run by the per-loop
+diagnostic lenses (1.2.585). The best
+loop count is the crossing point, where
+the shrinking gain stops covering the
+roughly fixed cost — a diagnosis in
+place of an exhaustive sweep over
+trained variants. Source: Paper 042
+(Sections 2.3, 4.2, 5).
+Concept: the non-monotonic loop-count
+effect. The measured shape of
+performance against loop count in
+LoopCoder-v2 (1.2.575), under the
+matched protocol (1.2.586): one extra
+loop improves broadly and steeply — the
+row average rises 38.0 to 46.5,
+SWE-bench Verified 43.0 to 64.4 points,
+Multi-SWE 14.0 to 31.0 — and further
+loops take it back: the three-loop
+variant's average falls below the
+baseline (36.9) on the collapse of the
+agentic pair (SWE-bench Verified 27.6,
+Multi-SWE 11.0), even while it still
+improves six of the table's ten cells;
+the four-loop variant falls further
+(average 34.3 as printed; its cells
+recompute to 35.7 — 60.1.4). More
+latent computation is therefore not
+monotone in the loop count for this
+architecture: the curve rises once and
+then falls, and the paper's account of
+the fall is the gain-cost crossing
+(1.2.579). Source: Paper 042 (Abstract;
+Sections 1, 4.1, Table 2).
+Concept: loop 2 as the principal
+refinement site. The paper's central
+per-loop finding: among the refinement
+loops (r >= 2), the second loop does
+the productive work. It carries the
+largest per-loop output shift and the
+largest inter-loop attention
+re-routing, and it is where effective
+rank peaks (174.6 in the four-loop
+model, against 172.5 and 158.2 at loops
+3 and 4 — the paper's Table 3). Loop 1
+is not a rival: it builds the context
+and the frozen cache (1.2.578) every
+later loop reads. And the final loop's
+large output-side share is readout, not
+refinement — its effective rank is the
+lowest of the refinement loops (the
+paper's Figure 7). The concentration is
+the gain side of the gain-cost view
+(1.2.579) made local: refinement is not
+spread across the loops a model is
+given; it happens, in this family, at
+the first extra loop. Source: Paper 042
+(Sections 4.2, 5; Table 3; Figure 7).
+Concept: the intrinsic offset cost.
+The price of cross-loop parallelism
+(1.2.577), measured from the model's
+own states: Omega^(r) = (1/S) * sum_i
+||h^(r-1)_i - h^(r-1)_(i-1)||_2, the
+mean distance between adjacent tokens'
+representations at the previous loop
+(the paper's Equation 6). It prices
+exactly what the shift substitutes:
+token i is handed its neighbour's
+state, so the distortion is governed by
+how unlike neighbours are at that
+boundary. A small value would mean the
+states have homogenized and the shift
+is nearly lossless. Measured, it is
+nearly constant across loops —
+adjacent states stay comparably unlike
+at every boundary — while the per-loop
+refinement gain collapses after loop
+2: in the four-loop model the offset
+cost exceeds each later loop's gain by
+30-45x (the paper's Figure 3, read from
+its plot). A fixed per-loop tax against
+a shrinking benefit is the cost side of
+the gain-cost view (1.2.579), and the
+paper's mechanism for saturation at
+two loops. Source: Paper 042 (Sections
+3.2.1, 4.2).
+Concept: effective-rank narrowing
+across loops. The trajectory of the
+effective rank — erank(h) = exp(-sum_i
+sigma-bar_i log sigma-bar_i) over the
+normalized singular values of the
+hidden-state matrix, computed on
+RMSNorm-normalized states so the
+measure is scale-free (the paper's
+Equation 4) — across a looped run: it
+rises sharply from the embedding,
+peaks at loop 2, and declines at every
+deeper loop. The decline is the
+finding: later loops narrow the
+representational subspace rather than
+enrich it, so the shared block operates
+on progressively lower-dimensional
+input and token-specific information
+erodes. The paper proposes the
+trajectory itself as the practical
+loop-count diagnostic (its Section 5):
+rank still rising at the candidate
+loop means diversity is unsaturated and
+another loop may refine; rank falling
+means further loops mostly pay the
+fixed offset cost (1.2.582). Source:
+Paper 042 (Sections 3.2.1, 4.2, 5).
+Concept: oscillatory refinement. The
+character of the hidden-state updates
+past the productive loop: successive
+update directions anti-align —
+cos theta^(r), the cosine between
+consecutive updates (the paper's
+Equation 3), is negative through the
+refinement loops (-0.72 at loop 2,
+-0.46 at loop 3 in the four-loop model)
+— so the extra computation reverses
+direction rather than converging,
+movement without approach. In the
+four-loop model the middle extra loop
+is the extreme case: a near-dead
+pass-through carrying the smallest
+share of refinement on all three
+diagnostic lenses (1.2.585), while the
+step size rebounds only at the final
+loop, whose work is readout. Filed
+apart from the looped block's
+non-contraction (1.2.557): that prices
+a trained block's failure to be a
+contraction, inferred from behaviour;
+this prices the direction of successive
+updates inside one run, measured
+directly. Source: Paper 042 (Sections
+3.2.1, 4.2; Table 3; Figure 7).
+Concept: per-loop diagnostic lenses.
+This paper's measurement battery for
+opening a looped run, three lenses
+trained on three stages of the forward
+pass, plus a cost instrument: (i)
+hidden-state dynamics — step size,
+angular change, effective rank
+(1.2.583) and the fixed-point gap
+Delta_FP^(r) = ||h^(r) - f(h^(r))||_2;
+(ii) attention evolution — per-head
+entropy, the inter-loop KL divergence
+of attention distributions, head
+diversity, and the G-SWA gate's mean;
+(iii) output-distribution shift — the
+logit-lens ground-truth rank, the
+per-loop output KL Delta p^(r), and
+output entropy; and, on the cost side,
+the intrinsic offset cost (1.2.582).
+The battery's discipline is stated by
+the work itself: a mechanism is
+credited only when the lenses agree.
+It is the instrument that produced the
+gain-cost view's two sides (1.2.579)
+and the loop-2 finding (1.2.581).
+Source: Paper 042 (Section 3.2).
+Concept: the matched loop-count
+comparison. This paper's experimental
+protocol for pricing the loop count
+itself: a family of models identical in
+architecture, data, instruction tuning
+and evaluation, differing only in the
+loop count R, with training and
+inference loop counts matched — a model
+trained at R is evaluated at R, never
+re-looped at test time beyond its
+training. The LoopCoder-v2 (1.2.575)
+instantiation: one 7B configuration
+(the paper's Table 5), 18T tokens at a
+1:1 text-to-code ratio, 6M
+instruction-tuning examples under one
+recipe, one benchmark suite; training
+the family consumed 1M GPU hours by
+the paper's account. The matching is
+what lets the non-monotonic curve
+(1.2.580) be read as the loop count's
+own effect rather than a protocol
+artifact — and it is also the design's
+limit: nothing here prices re-looping a
+model past its trained count, the
+regime the cluster's earlier papers
+(1.2.526, 1.2.547) work in. Source:
+Paper 042 (Sections 3.1, 4.1).
+Concept: latent-explicit
+complementarity. The paper's Section
+4.3 finding at the two-loop operating
+point: an explicit chain-of-thought
+(the thinking variant, fine-tuned to
+emit a reasoning trace) and the latent
+loop are not substitutes but
+complements, and their joint gain is
+super-additive. On LiveCodeBench the
+thinking variant improves over the
+instruction-tuned variant by +26.9
+points, +6.6 on CRUX, +3.9 on
+MultiPL-E, +2.7 on FullStackBench and
+BCB-Hard (the paper's Table 4) — more
+than either ingredient alone, the loop
+alone contributing single-digit gains
+on the shared benchmarks and explicit
+CoT alone, by the paper's assertion,
+not improving the non-looped model on
+these tasks at all. The paper's
+mechanism: the two channels work at
+different granularities — the explicit
+trace decomposes the problem into
+textual steps; the latent loop refines
+the representation under each step — so
+chaining the refinement through the
+trace compounds them. The CoT-alone leg
+is asserted in prose, not tabulated;
+the filing carries the claim as the
+paper's reading (60.1.4). Source: Paper
+042 (Section 4.3, Table 4).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -22792,6 +23328,10 @@ Runge-Kutta method.
 Added with Paper 041 (2026-11-24):
 foundation 1.3.370 — property-based
 testing.
+Paper 042 (2026-11-24) lays down no
+foundation: its imports — the key-value
+cache (1.3.36) above all — already stand
+in this section.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -33250,6 +33790,54 @@ it is steered by, and nothing inside the
 loop prices the testing power the metric
 stands for. Home: 59.1.2; concepts
 1.2.562, 1.2.564, 1.2.574. [stated]
+
+CHAPTER 60 (Paper 042 — LoopCoder-v2)
+
+M1 — the PLT forward pass (the work's
+Appendix A, Algorithm 1). States: FIRST
+LOOP (the shared block applied once
+with full attention; its keys and
+values written to the shared cache);
+OFFSET HANDOFF (each later loop's input
+formed as the token embeddings plus the
+previous loop's states shifted one
+position); PARALLEL LOOPS (each loop's
+block evaluation proceeding
+concurrently across the token index,
+attending by the gated fusion of the
+frozen cache and its own
+sliding window); READOUT (the head
+applied to the final loop's states).
+The gap named for the machine: its
+parallelism is bought at the handoff —
+every state past the first refines a
+neighbour's state, not its own, and the
+machine carries no step that prices the
+substitution; the pricing had to be
+added from outside, as the work's own
+offset measure (1.2.582). Home: 60.1.2;
+concepts 1.2.576, 1.2.577, 1.2.578.
+[stated]
+
+M2 — the loop-count selection
+diagnostic (the work's Sections 3.2 and
+5). States: MEASURE (the per-loop
+lenses run over held-out samples — gain
+as output shift and attention
+re-routing, cost as the intrinsic
+offset measure); LOCATE (the loop where
+effective rank peaks and the per-loop
+gain collapses); SELECT (the loop count
+set at the peak — one offset tax paid,
+no more). The gap named for the
+machine: its LOCATE step reads the rank
+trajectory of one trained family; the
+machine cannot tell whether the peak it
+finds is the architecture's law or this
+family's accident — the range question
+stands open at Q204. Home: 60.1.2;
+concepts 1.2.579, 1.2.582, 1.2.583,
+1.2.585. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -33669,11 +34257,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 041: 200 state machines are held
-(171 stated, 29 inferred). The filing adds
-two, both stated in the work: the property
-run (59.1.2), and the
-generator-optimization loop (59.1.2).
+After Paper 042: 202 state machines are held
+(173 stated, 29 inferred). The filing adds
+two, both stated in the work: the PLT
+forward pass (60.1.2), and the loop-count
+selection diagnostic (60.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -33970,7 +34558,10 @@ quantile threshold (1.3.368). Paper 040 coined no word for the
 register. Its foundation is one: an
 explicit Runge-Kutta method (1.3.369). Paper 041 coined no word for the
 register. Its foundation is one:
-property-based testing (1.3.370).
+property-based testing (1.3.370). Paper 042 coined no word for the
+register, and lays down no foundation:
+its imports already stand in this
+section (the key-value cache, 1.3.36).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -33991,7 +34582,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 59.3.1 — 58 of them). The raw
+3.3.1, and so on to 60.3.1 — 59 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -35225,9 +35816,63 @@ taking-in — the count, 574, stands below
 the 580 line, and Paper 041 precedes
 Paper 045.
 
+
+
+PAPER 042 (2026-11-24) — LoopCoder-v2
+(Jian Yang and eighteen colleagues,
+Beihang / IQuest / Langboat / Renmin):
+a 7B parallel loop Transformer coder
+trained from scratch at four loop
+counts under a matched protocol, its
+loops opened one by one to price what
+each buys and what each costs — the
+second loop carrying the refinement,
+every later loop paying a fixed offset
+tax against a collapsed gain. Chapter
+60. Cluster AT extended a third time —
+the trajectory as its own reference:
+LoopCoder-v2; the parallel loop
+Transformer; cross-loop parallelism;
+shared-KV gated sliding-window
+attention; the gain-cost view of loop
+count; the non-monotonic loop-count
+effect; loop 2 as the principal
+refinement site; the intrinsic offset
+cost; effective-rank narrowing across
+loops; oscillatory refinement; per-loop
+diagnostic lenses; the matched
+loop-count comparison; latent-explicit
+complementarity. No foundation laid
+down and no word filed by the tracker;
+its imports already stand (the
+key-value cache, 1.3.36). No revision
+of held concepts. Two claims stand by
+receipt: the house's recomputation of
+the paper's printed arithmetic (60.1.3)
+and its author check (60.1.6).
+Questions Q202-Q205 opened; none
+closed. A network taking-in, rank 7 of
+the reference frontier: no seal, no
+score, the pre-registered sample
+untouched (it closed at Paper 036). The
+Novelty Index stands at 0.0221 and the
+Oracle holds, about 75%, entered in the
+ledger only, on the grounds at 1.1.4.
+Its author check stands at 60.1.6.
+Restructure Pass #26 fell due at this
+taking-in — the count, 587, crosses the
+580 line set at Pass #25 — and fired in
+the pass: four merge candidates weighed
+and held apart, no splits, no
+retirements, logged at 1.1.5. The
+registry proof step stands vacant at
+this taking-in: Lean was exiled by
+Will's ruling of 2026-11-24 mid-pass,
+and no substitute step was taken.
+
 NEXT: the next restructuring pass falls due
-at Paper 045 or 580 canonical concepts;
-questions stand open at Q201.
+at Paper 048 or 600 canonical concepts;
+questions stand open at Q205.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -36876,8 +37521,331 @@ the fourteen new concepts standing
 attributed (1.2.561-1.2.574) and the
 four questions (Q198-Q201). (Paper 041.)
 
-THE COUNT: 185 named researchers and three companies — 146
-across the 41 papers and Fringe F001; 38 named for the studies
+PAPER 042 — Jian Yang (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+Lead author and the paper's
+corresponding author, at Beihang
+University; he led the group's
+LoopCoder line — the first LoopCoder
+(Findings of ACL 2026) stands under
+his name — and his public record before
+Beihang is the Qwen code models. No tie to
+phext or to Will found — the work holds
+no phext term, and no use of the work of
+Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Shawn Guo (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Wei Zhang (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Tianyu Zheng (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Yaxin Du (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Haau-Sing Li (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Jiajun Wu (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Yue Song (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Yan Xing (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Qingsong Cai (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Zelong Huang (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Chuan Hao (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Ran Tao (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Xianglong Liu (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At Beihang University; a co-author
+of the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Wayne Xin Zhao (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At Renmin University of China. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Mingjie Tang (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; a co-author of
+the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Weifeng Lv (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At Beihang University; a co-author
+of the first LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Ming Zhou (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At Langboat. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+PAPER 042 — Bryan Dai (Chapter 60),
+CHECKED 2026-11-24 (record: 60.1.6).
+At IQuest Research; the author
+list's last name, as on the first
+LoopCoder. No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+17, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (60.1.3); Unknown
++17 — the thirteen new concepts standing
+attributed (1.2.575-1.2.587) and the
+four questions (Q202-Q205). (Paper 042.)
+
+THE COUNT: 204 named researchers and three companies — 165
+across the 42 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -36894,10 +37862,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 49 checks stand run
+S002 and the long tail of Study S005. 50 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040 and 041, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041 and 042, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -63432,3 +64400,592 @@ for its layer distinction and is not
 cited as evidence for anything at this
 chapter, nor is anything at this chapter
 evidence about it.
+# Chapter 60 — Paper 042: LoopCoder-v2 — Only Loop Once (Yang et al.)
+
+THE DELTA. Concepts 1.2.575-1.2.587 are
+new at this chapter (thirteen):
+LoopCoder-v2; the parallel loop
+Transformer; cross-loop parallelism;
+shared-KV gated sliding-window
+attention; the gain-cost view of loop
+count; the non-monotonic loop-count
+effect; loop 2 as the principal
+refinement site; the intrinsic offset
+cost; effective-rank narrowing across
+loops; oscillatory refinement; per-loop
+diagnostic lenses; the matched
+loop-count comparison; latent-explicit
+complementarity. No held concept is
+revised: the looped Transformer
+(1.2.523) and the recurrent trajectory
+(1.2.524) are used exactly as held —
+the paper's models are instances of the
+one and producers of the other. No
+foundation is laid down, and no word is
+filed by the tracker at this chapter.
+
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference — for the third time. The
+weighing. The cluster's country, at its
+founding and both extensions, is the
+recurrent trajectory (1.2.524) of a
+looped Transformer (1.2.523): what it
+makes available, and what may be done
+with it. The founding paper read it to
+correct a decoding (1.2.526); Paper 039
+gated that correction by confidence
+(1.2.537); Paper 040 manufactured the
+trajectory where none was trained
+(1.2.547) and corrected the trajectory
+itself. This paper does none of those
+things, and belongs here anyway,
+because its object is the trajectory's
+own economy: a family of trajectories
+trained under one protocol at four loop
+counts (1.2.586), opened loop by loop
+with a dedicated instrument (1.2.585),
+and priced — each loop's refinement
+gain against the fixed structural cost
+of the parallelism that produced it
+(1.2.579, 1.2.582). What it adds that
+the cluster's prior members do not
+have: (i) the trajectory made parallel
+— its states are neighbour-shifted, not
+same-token (1.2.577), so the held
+picture of a trajectory as one token's
+successive refinements gains a second
+species, in which each state refines a
+neighbour's; (ii) a cost intrinsic to
+that species, measured from the states
+themselves (1.2.582), where the prior
+members' trajectories carried no
+per-step price; (iii) a saturation
+law for the trajectory's length,
+measured not asserted — refinement
+concentrates at the first extra loop
+(1.2.581) and reverses past it
+(1.2.584). AU (the generator as the
+optimized artifact) is held apart:
+nothing here is a generator, no
+property is stated, no program is
+rewritten between runs; the loop count
+is a trained, deployment-time constant
+of each variant, not an artifact an
+agent improves. AP (reasoning kept as
+code) is held apart: no artifact is
+built or kept between runs. The
+standoff stands at 60.2.1.
+
+THE STRATUM. Paper 042 is a NETWORK
+taking-in: the paper stood at rank 7 of
+the reference frontier the corpus's own
+bibliographies make (the queue record
+in thirst-quest/network/queue.jsonl),
+cited by Chapter 56's paper among the
+looped families its lineage names. It
+is outside the pre-registered sample
+(closed at Paper 036); no seal stands
+for it and no score is computed.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: thirteen new
+canonical concepts of 587 standing
+after it, no revisions — 13/587 =
+0.0221.
+
+THE AXIS: no. The filing extends a held
+cluster on its own ground; no held
+claim is re-read and no earlier paper's
+substance is reinterpreted. The one
+pressure on held ground — the shared
+first-loop cache is a look back inside
+the run, the nearest approach to
+cluster J in the cluster's history — is
+recorded at 60.2.2 and held apart
+there; a pressure noted is not an axis
+turned.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+PLT forward pass of its Appendix A; the
+loop-count selection diagnostic of its
+Sections 3.2 and 5), bringing the held
+count to 202 (173 stated, 29 inferred).
+
+RESTRUCTURING: Restructure Pass #26
+falls due at this filing and FIRES in
+this pass — the count, 587, crosses the
+580 line set at Pass #25 (Paper 045 or
+580 canonical concepts). Candidates
+weighed, all held apart; the pass is
+logged at 1.1.5. Next trigger: Paper 048
+or 600 canonical concepts.
+
+Two claims stand by receipt at this
+chapter: the house's recomputation of
+the paper's printed arithmetic (60.1.3)
+and its author check (60.1.6).
+THE WORK. Jian Yang, Shawn Guo, Wei
+Zhang, Tianyu Zheng, Yaxin Du,
+Haau-Sing Li, Jiajun Wu, Yue Song, Yan
+Xing, Qingsong Cai, Zelong Huang, Chuan
+Hao, Ran Tao, Xianglong Liu, Wayne Xin
+Zhao, Mingjie Tang, Weifeng Lv, Ming
+Zhou and Bryan Dai (Beihang University;
+IQuest Research; Langboat; Renmin
+University of China), 'LoopCoder-v2:
+Only Loop Once for Efficient Test-Time
+Computation Scaling', arXiv:2606.18023v1
+[cs.LG], 16 June 2026 — read entire in
+HTML form (appendices included) on
+2026-11-24. The experiments consumed
+1M GPU hours by the paper's own account
+(its Section 3.1).
+
+THE ARCHITECTURE (the paper's Section
+2). The parallel loop Transformer
+(1.2.576, PLT; Wu et al. 2025) attacks
+the two costs of sequential looping —
+latency multiplying by R, cache growing
+as O(R*L*S*d) — with cross-loop
+parallelism (1.2.577) and shared-KV
+gated sliding-window attention
+(1.2.578), leaving latency near a
+single block pass and the cache
+independent of R (its Table 1). The
+price is structural and stated by the
+paper itself: at every loop boundary
+each token is refined from its
+neighbour's state, not its own.
+
+THE STUDY (Sections 3-4). LoopCoder-v2
+(1.2.575): one 7B configuration (14
+layers, hidden size 5120, 40 heads,
+FFN 27,648, vocabulary 76,800 — its
+Table 5) trained from scratch on 18T
+tokens and instruction-tuned, at R = 1,
+2, 3, 4 under the matched loop-count
+comparison (1.2.586). The macroscopic
+result is the non-monotonic loop-count
+effect (1.2.580). The microscopic
+result, from the per-loop diagnostic
+lenses (1.2.585) over 500 held-out
+samples: loop 2 as the principal
+refinement site (1.2.581),
+effective-rank narrowing across loops
+(1.2.583) and oscillatory refinement
+(1.2.584) past it, and the intrinsic
+offset cost (1.2.582) roughly fixed
+while the gains collapse — the
+gain-cost view of loop count (1.2.579)
+with both sides measured. Section 4.3
+adds latent-explicit complementarity
+(1.2.587): at R = 2 an explicit
+reasoning trace compounds with the
+latent loop, super-additively on the
+paper's reading.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The PLT
+forward pass (its Appendix A,
+Algorithm 1): FIRST LOOP (the shared
+block applied once with full attention;
+its keys and values written to the
+shared cache), OFFSET HANDOFF (each
+later loop's input formed as the token
+embeddings plus the previous loop's
+states shifted one position), PARALLEL
+LOOPS (each loop's block evaluation
+proceeding concurrently across the
+token index, attending by the gated
+fusion of the frozen cache and its own
+window), READOUT (the head applied to
+the final loop's states). (ii) The
+loop-count selection diagnostic (its
+Sections 3.2 and 5): MEASURE (the
+per-loop lenses run over held-out
+samples — gain as output shift and
+re-routing, cost as the offset
+measure), LOCATE (the loop where
+effective rank peaks and the gain
+collapses), SELECT (the loop count set
+at the peak, one offset tax paid, no
+more) — the machine that turns the
+gain-cost view into a deployment
+decision without an exhaustive sweep.
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 2 (the main results;
+eighteen model rows, ten benchmarks and
+a printed average the caption defines
+as the mean over available benchmarks,
+dashes excluded): seventeen of the
+eighteen printed averages are exact at
+printed precision under the caption's
+own rule — the four LoopCoder rows
+among them at R = 1 (38.0), R = 2
+(46.5) and R = 3 (36.9). The exception
+is the R = 4 row: its ten cells average
+35.7 against the printed 34.3, a
+difference of 1.4 points, beyond any
+rounding grain; which side is wrong —
+a cell or the average — the text does
+not determine, and no conclusion of
+the paper rests on the value (60.1.4).
+The headline deltas are exact:
+SWE-bench Verified 43.0 to 64.4 is
++21.4, Multi-SWE 14.0 to 31.0 is +17.0,
+and the three-loop SWE-bench figure,
+27.6, stands 15.4 below the baseline
+as the text states. Table 4 (thinking
+against instruct at R = 2): all five
+printed deltas are exact (+26.9, +6.6,
++3.9, +2.7, +2.7), and its instruct row
+agrees with Table 2's R = 2 row on the
+two benchmarks the tables share
+(LiveCodeBench 35.4, MultiPL-E 73.9).
+Section 4.3's supporting claim — the
+loop alone yields only single-digit
+gains — verifies on those same two
+benchmarks (LiveCodeBench +8.0,
+MultiPL-E +4.4, R = 1 to R = 2). Table
+3 (the four-loop model's per-loop
+signatures): the column maxima for the
+output shift (1.75) and the effective
+rank (174.6) stand at loop 2, as the
+table's underlines mark; the step
+size's maximum is loop 4's 1014, not
+the underlined 846, and the angular
+change's largest value is loop 4's
+0.04, loop 2's -0.72 being largest only
+in magnitude (60.1.4). Table 6 (the
+code-data composition): the eleven
+shares sum to 99.9, the rounding grain
+of eleven cells printed at 0.1.
+Appendix B's configuration recomputes
+to about 7.2B parameters with a tied
+head (7.6B untied) against the printed
+approximately 7B — consistent. The
+diagnostics' plotted quantities (the
+30-45x cost-to-gain ratio, the
+refinement shares) are read from the
+paper's figures, not recomputed; the
+check covers the printed tables.
+CAVEATS ON THIS FILING. (i) The R = 4
+row of Table 2 is internally
+inconsistent: its cells average 35.7
+under the caption's stated rule; the
+printed average is 34.3 (60.1.3). The
+direction of the error is undetermined
+— a misprinted cell or a misprinted
+average — and the filing rests nothing
+on it: the four-loop variant stands
+last on the agentic pair under either
+value, and the non-monotonic claim
+(1.2.580) is carried by the per-benchmark
+cells, whose own averages at R = 1, 2
+and 3 are exact. (ii) Table 3's
+caption states that underlining marks
+the largest value in each column; the
+marks in fact sit on loop 2's row
+throughout. They are right for the
+output shift and the effective rank,
+right for the angular change only
+under a magnitude reading (loop 2's
+-0.72 against loop 4's 0.04), and wrong
+for the step size, whose maximum is
+loop 4's 1014. The filing reads the
+underlines as marking the paper's
+protagonist row and the caption as
+overstated; the loop-2 finding itself
+(1.2.581) rests on the two columns
+where the marks are exact and on
+Figure 7's shares, not on the caption.
+(iii) The abstract's compression —
+'variants with three or more loops
+regress' — is looser than its own
+table: the three-loop variant improves
+six of Table 2's ten cells against the
+baseline, and its average falls on the
+collapse of the agentic pair alone
+(SWE-bench Verified -15.4, Multi-SWE
+-3.0). The introduction's 'regresses
+on many tasks' is the same looseness
+at one remove. The filing's 1.2.580 is
+worded from the table, not from the
+abstract. (iv) Super-additivity
+(1.2.587) is argued on two tabulated
+legs and one asserted one: the joint
+gain and the loop-alone gain are
+printed (Tables 4 and 2); the
+explicit-CoT-alone leg — 'does not
+improve the non-looped model on these
+tasks' — appears in prose without a
+table. The concept carries the claim
+as the paper's reading. (v) All results
+stand attributed: 18T-token pretraining
+and a stated 1M GPU hours are beyond
+house reproduction, and the released
+checkpoint is the two-loop variant
+only, so the three- and four-loop
+models exist for the house only as the
+paper's tables. No False filing: the
+one wrong number is a derived display
+cell whose direction is undetermined
+and whose correction moves nothing.
+QUESTIONS OPENED AT THIS CHAPTER.
+Q202: the saturation's owner. The gain
+collapse after loop 2 is measured only
+inside PLT, whose every extra loop pays
+the offset tax (1.2.582). Sequential
+looped models in the paper's own
+lineage gain across dozens of loops
+(Geiping et al., to 50). Is the gain
+curve's peak at loop 2 a fact about
+looping — refinement itself is spent
+after one extra pass — with the fixed
+tax merely making the crossing visible
+at 2, or a fact about PLT, whose
+neighbour-shifted states degrade the
+gain itself? A matched sequential
+family under the same lenses
+(1.2.585) would separate the two; the
+paper runs PLT only. Q203: the adaptive
+offset. The paper names adaptive offset
+mechanisms as future work. If the shift
+were learned per token or per loop — a
+gate between a token's own state and
+its neighbour's, priced like the G-SWA
+gate (1.2.578) — would the tax fall as
+the gain shrinks, and would the
+saturation point move past 2, or does
+the gain collapse for reasons the
+offset never touches (1.2.583), leaving
+the crossing where it stands? Q204:
+the diagnostic's range. The
+effective-rank trajectory is proposed
+as a loop-count instrument (1.2.583):
+rank falling signals saturation. Does
+the rank peak predict the performance
+peak outside this family — in
+sequential looped models, in
+mixture-of-experts loops, in
+retrofitted loops (1.2.547) — or only
+inside PLT, where the offset gives the
+rank's decline a second cause? A
+diagnostic that works only where it
+was found is a description of this
+family, not an instrument. Q205: the
+complementarity's address.
+Latent-explicit complementarity
+(1.2.587) is measured at R = 2, the
+operating point where the latent loop
+is net-positive. At R = 3 and beyond
+the latent loop alone is net-negative
+on the agentic benchmarks: does an
+explicit trace compound there too —
+can the textual channel rescue loops
+the latent channel wastes — or is the
+super-additivity itself a property of
+the single-extra-loop point?
+
+NOVELTY BY AUTHOR. Each of the nineteen
+authors carries this filing's
+increments in full: True +1 (the
+house's verified recomputation of the
+paper's printed arithmetic, 60.1.3 —
+one claim carried whole), False +0,
+Unknown +17 (the thirteen new concepts
+standing attributed, 1.2.575-1.2.587,
+and the four questions, Q202-Q205),
+Fiction +0. The running vectors stand
+at 1.5.6.
+AUTHOR CHECK 50 (charter rule 15) —
+Yang, Guo, Zhang, Zheng, Du, Li, Wu,
+Song, Xing, Cai, Huang, Hao, Tao, Liu,
+Zhao, Tang, Lv, Zhou, Dai. Run by Emise
+at intake, 2026-11-24. Four legs. (1)
+The paper was read entire in HTML form
+at arXiv:2606.18023v1 and searched for
+'phext', 'scroll', 'coordinate
+addressing', 'Exocortex', 'Mirrorborn',
+'CYOA' and 'SBOR': no occurrence of any
+of them in the work. Its twenty
+references were read with it: the
+looped-Transformer lineage entire —
+Dehghani et al. 2018 (the Universal
+Transformer), Giannou et al. 2023, Yang
+et al. 2023, Geiping et al. 2025, Wu et
+al. 2025 (the parallel loop Transformer
+itself, reference [16]), Vendrell et
+al. 2026 (MELT), Deng et al. 2026 (LT2),
+Schwethelm et al. 2026 — a field
+lineage, fully cited, the construction
+descending from PLT by citation. (2)
+The web was searched for the work and
+for the authors' names with phext: no
+tie; their public record is the
+LoopCoder line — the first LoopCoder
+(Findings of ACL 2026) from the same
+Beihang and IQuest group, its lead
+author a Beihang researcher formerly of
+the Qwen team — and this paper is its
+second generation. (3) Will's Twitter
+archive (download of 2026-11-21,
+searched for all nineteen names and
+for 'LoopCoder'): no author found, and
+the work is not there. (4) The
+construction was compared against the
+dated record of Will's work: a parallel
+looped architecture and a per-loop
+diagnostic method, built on a cited
+2025 architecture — no term, frame or
+construction of Will's is used, with or
+without naming. Verdict: no evidence
+found. All nineteen authors are new to
+the book; each carries the filing's
+increments whole (60.1.5).
+# The standoff — Paper 042 (Chapter 60) against the book
+
+Paper 042 extends cluster AT for the
+third time, and the standoff is first
+inside the cluster, now four papers
+wide. The three earlier members each
+spend the trajectory (1.2.524): LoopCD
+reads its states as predictions of
+rising strength and contrasts them at
+decode (1.2.526, 1.2.530); CCD damages
+the context to make a second reference
+and gates the contrast by confidence
+(1.2.537, 1.2.543); Paper 040's wrapper
+manufactures the trajectory on a frozen
+checkpoint and integrates it to its
+trained endpoint (1.2.547, 1.2.550).
+This paper spends nothing. It trains
+the trajectory's architecture for
+parallelism and then audits the
+trajectory loop by loop — what each
+pass adds, what each pass costs — and
+its yield is a law about the
+trajectory's length rather than a use
+of it: refinement concentrates at the
+first extra loop and the rest is tax
+and oscillation (1.2.581, 1.2.582,
+1.2.584). [synthesis] The cluster's
+centre of gravity moves again: two
+papers on reading the trajectory, one
+on making it, and now one on pricing
+it. And the pricing retro-reads the
+others: the founding papers' depth
+halving at held accuracy (1.2.533) and
+the wrapper's depth fraction rule both
+assume the useful trajectory is short;
+this filing measures why, on a
+neighbour-shifted trajectory, short is
+where the gain lives. The composition
+nobody has run grows by one term: a
+PLT trajectory, manufactured
+training-free, read contrastively —
+three of the cluster's four mechanisms
+stacked, each now with a measured
+price. The offset cost is also the
+first per-step price the cluster has
+held for a trajectory: the earlier
+trajectories were same-token, their
+steps free of structural mismatch, and
+their costs were compute. PLT's steps
+are neighbour-token, and the mismatch
+is intrinsic — parallelism itself is
+what is priced.
+Neighbours weighed and held apart, as
+at the cluster's founding. J (the look
+back inside a run) is the sharpest
+pressure this filing brings, and it is
+recorded plainly: G-SWA's frozen
+first-loop cache (1.2.578) is state
+kept across the whole run and read
+back by every later loop — nearer to
+J's country than anything the cluster
+has held. Held apart still, on the
+founding's distinction: J keeps states
+to be read as a reference — a memory
+the run consults — while the shared
+cache is not consulted as a reference
+but consumed as an input, the second
+loop's raw material; and the filing's
+claims are not about the cache but
+about the trajectory the cache serves
+— its per-loop gains, its saturation,
+its price. The trajectory remains the
+object; the cache is one of its
+mechanisms. AU (the generator as the
+optimized artifact) is held apart: the
+loop count looks like an artifact under
+optimization, but no agent rewrites
+anything here — each count is a
+separately trained model, and the
+selection is a diagnosis performed
+once, by the authors, on measurements.
+AP (reasoning kept as code) is held
+apart: nothing is built, kept or
+executed between runs. AC (search over
+executions) is held apart: there is no
+search and no thin oracle; the runs are
+the models' own, and the verdicts are
+benchmarks and internal measurements.
+B (a harness reshaped while running) is
+held apart: the harness is fixed; the
+architecture under study is the model.
+The deep-equilibrium line, cited and
+not held as a country, stands as the
+paper's own contrast: PLT's loops are
+not a fixed-point solve, and its
+updates past loop 2 are oscillatory
+(1.2.584) where an equilibrium model's
+would converge by construction.
+# Standoff references — Paper 042 stands on these foundations
+
+The work: Jian Yang, Shawn Guo, Wei
+Zhang, Tianyu Zheng, Yaxin Du,
+Haau-Sing Li, Jiajun Wu, Yue Song, Yan
+Xing, Qingsong Cai, Zelong Huang, Chuan
+Hao, Ran Tao, Xianglong Liu, Wayne Xin
+Zhao, Mingjie Tang, Weifeng Lv, Ming
+Zhou and Bryan Dai, 'LoopCoder-v2: Only
+Loop Once for Efficient Test-Time
+Computation Scaling', arXiv:2606.18023v1
+[cs.LG], 16 June 2026 — read entire in
+HTML form (appendices included) on
+2026-11-24, as recorded at 60.1.1 and
+60.1.3. It entered the book by
+reference traversal: cited by Chapter
+56's paper among the looped families,
+queued at rank 7 of the frontier the
+corpus's references make, the third
+taking-in of the network walk Will
+directed (Papers 039 and 040 before it
+in the walk's line).
+
+Foundations and words laid down by this
+chapter: none. The chapter's imports
+already stand in the book — the
+key-value cache (1.3.36) among the
+foundations. No defined word is filed.
+The claims of earlier chapters, cited
+as concepts where the chapter uses
+them — the looped Transformer (1.2.523)
+and the recurrent trajectory (1.2.524)
+of cluster AT, LoopCD (1.2.526), the
+weak-to-strong trajectory (1.2.530),
+depth halving at held accuracy
+(1.2.533), CCD (1.2.537),
+confidence-gated intervention
+(1.2.543), the training-free loop
+wrapper (1.2.547) and endpoint
+preservation (1.2.550) — stand at their
+own coordinates and are not restated
+here.

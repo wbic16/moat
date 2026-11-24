@@ -11,7 +11,10 @@ set_option maxRecDepth 32768
 -- entries (Paper 015, 2026-11-11) the `whnf` heartbeat budget of
 -- 200000 is exceeded while the 492-entry registry still fit.
 -- Raise it here too; the kernel re-checks regardless.
-set_option maxHeartbeats 1600000
+-- At 1421 entries (Paper 041, 2026-11-24) the 1600000 budget is
+-- exceeded in turn while the 1397-entry registry still fit; the
+-- budget doubles again on the same grounds.
+set_option maxHeartbeats 3200000
 
 /-!
 # The instance theorem
