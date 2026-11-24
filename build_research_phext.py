@@ -26289,6 +26289,67 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 037
+(2026-11-24): the phext stands at 1,326
+scrolls and the living registry exact at
+1,326 — True 527 (432 by definition, 95 by
+receipt), Unknown 790 (689 by the say-so of
+a source, 59 reasoned links, 40 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction
+7. The additions of the drawing: fourteen
+concepts, three foundations, one defined
+word, and the nine scrolls of a chapter —
+twenty-seven first entries. Among them one
+claim stands by receipt beyond the
+chapter's own checks: the house's
+verification of the release's headline
+arithmetic (55.1.3); the chapter's
+fourteen concepts stand attributed. No
+held scroll was carried in a new form, and
+no held standing moved. The chapter's own
+scrolls stand as their kinds stand: the
+record, the formal core, the results and
+the delta attributed; the house's check
+record and the author check by receipt —
+the checks as run; the synthesis a
+reasoned link; the open questions open;
+the standoff references stipulation.
+Restructure Pass #24 fell in this
+taking-in (522 canonical concepts,
+crossing the 520 line set at Pass #23): no
+merges, no splits, nothing retired; its
+record stands at 1.1.5. The model still
+holds no worked example of its own making.
+
+The counts at the drawing of Paper 036
+(2026-11-24): the phext stands at 1,299
+scrolls and the living registry exact at
+1,299 — True 520 (427 by definition, 93 by
+receipt), Unknown 770 (671 by the say-so of
+a source, 58 reasoned links, 39 open
+questions, 2 weighed estimates), False 2
+(both by refutation, kind naive), Fiction
+7. The additions of the drawing: fourteen
+concepts, four foundations, one defined
+word, and the nine scrolls of a chapter —
+twenty-eight first entries. Among them no
+concept stands by receipt; the chapter's
+fourteen concepts stand attributed. No held
+scroll was carried in a new form, and no
+held standing moved. The chapter's own
+scrolls stand as their kinds stand: the
+record, the formal core, the house's check
+record, the results and the delta
+attributed; the author check by receipt —
+the checks as run; the synthesis a reasoned
+link; the open questions open; the standoff
+references stipulation. No restructuring
+pass fell in this taking-in (508 canonical
+concepts; the next falls at Paper 040 or
+520). The model still holds no worked
+example of its own making.
+
 The counts at the drawing of Paper 035
 (2026-11-23): the phext stands at 1,271
 scrolls and the living registry exact at
@@ -26999,6 +27060,15 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.353 — Foundation: a Fredholm determinant of a [stipulation]
 - 1.1.1/1.1.1/1.3.354 — Foundation: the alpha-mixing coefficient. [stipulation]
 - 1.1.1/1.1.1/1.3.355 — Defined word: exceedance. Coined by the [stipulation]
+- 1.1.1/1.1.1/1.3.356 — Foundation: the Harish-Chandra module. A (g, [stipulation]
+- 1.1.1/1.1.1/1.3.357 — Foundation: the universal enveloping algebra [stipulation]
+- 1.1.1/1.1.1/1.3.358 — Foundation: Tor and Ext — the derived [stipulation]
+- 1.1.1/1.1.1/1.3.359 — Foundation: a Frechet space, and strict [stipulation]
+- 1.1.1/1.1.1/1.3.360 — Defined word: globalization. Coined by the [stipulation]
+- 1.1.1/1.1.1/1.3.361 — Foundation: O*NET. The United States [stipulation]
+- 1.1.1/1.1.1/1.3.362 — Foundation: an Elo rating. A number kept [stipulation]
+- 1.1.1/1.1.1/1.3.363 — Foundation: the first principal component. [stipulation]
+- 1.1.1/1.1.1/1.3.364 — Defined word: placement. The dataset's own [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -27140,6 +27210,11 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/52.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/53.1.6 — Paper 035 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/53.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/54.1.6 — Paper 036 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/54.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/55.1.3 — Paper 037 house verification: the release's headline arithmetic checked against its own data files by Emise's counts of 2026-11-24 (7,262 tasks; 30/134/321/6,777 by level; 6 domains, 34 fields, 318 subfields; 140 work activities; 26,803 ratings; 90,583 substeps streamed and counted; 43,458 researcher rows) [verified]
+- 1.1.1/1.1.1/55.1.6 — Paper 037 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/55.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -27640,6 +27715,34 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.492 — Concept: mesoscopic anti-clustering — [attributed]
 - 1.1.1/1.1.1/1.2.493 — Concept: cubic-exponential strong mixing — [attributed]
 - 1.1.1/1.1.1/1.2.494 — Concept: the big-block / small-block [attributed]
+- 1.1.1/1.1.1/1.2.495 — Concept: Casselman's comparison theorem — the [attributed]
+- 1.1.1/1.1.1/1.2.496 — Concept: the Casselman-Wallach representation [attributed]
+- 1.1.1/1.1.1/1.2.497 — Concept: the standard parabolic setting Q = [attributed]
+- 1.1.1/1.1.1/1.2.498 — Concept: Lie algebra homology H_i(u, pi) of [attributed]
+- 1.1.1/1.1.1/1.2.499 — Concept: the Harish-Chandra module pi_K — the [attributed]
+- 1.1.1/1.1.1/1.2.500 — Concept: the smooth completion (-)^infinity — [attributed]
+- 1.1.1/1.1.1/1.2.501 — Concept: the Tor comparison isomorphism — the [attributed]
+- 1.1.1/1.1.1/1.2.502 — Concept: the Ext comparison isomorphism — the [attributed]
+- 1.1.1/1.1.1/1.2.503 — Concept: the truncated quotients F_k = U(u) / [attributed]
+- 1.1.1/1.1.1/1.2.504 — Concept: closedness of u^k M in the (co)chain [attributed]
+- 1.1.1/1.1.1/1.2.505 — Concept: the smooth Bruhat filtration (J_a) [attributed]
+- 1.1.1/1.1.1/1.2.506 — Concept: the principal series representation [attributed]
+- 1.1.1/1.1.1/1.2.507 — Concept: the Casselman-Jacquet functor — [attributed]
+- 1.1.1/1.1.1/1.2.508 — Concept: the orbit comparison — Bruhat and [attributed]
+- 1.1.1/1.1.1/1.2.509 — Concept: SciNet — the object of Paper 037. [attributed]
+- 1.1.1/1.1.1/1.2.510 — Concept: the SciNet taxonomy of science — [attributed]
+- 1.1.1/1.1.1/1.2.511 — Concept: the leveled research task — the [attributed]
+- 1.1.1/1.1.1/1.2.512 — Concept: the ten task categories — the [attributed]
+- 1.1.1/1.1.1/1.2.513 — Concept: the substep decomposition — each [attributed]
+- 1.1.1/1.1.1/1.2.514 — Concept: task time in SciNet — two numbers [attributed]
+- 1.1.1/1.1.1/1.2.515 — Concept: the O*NET rating triple — every [attributed]
+- 1.1.1/1.1.1/1.2.516 — Concept: paper prevalence — the share of a [attributed]
+- 1.1.1/1.1.1/1.2.517 — Concept: the paper-expansion pipeline — [attributed]
+- 1.1.1/1.1.1/1.2.518 — Concept: the task dimensions — every [attributed]
+- 1.1.1/1.1.1/1.2.519 — Concept: the RL feasibility index — one [attributed]
+- 1.1.1/1.1.1/1.2.520 — Concept: the AI-completion Elo — every [attributed]
+- 1.1.1/1.1.1/1.2.521 — Concept: the work activity — SciNet's [attributed]
+- 1.1.1/1.1.1/1.2.522 — Concept: the researcher census — SciNet's [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -27906,6 +28009,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/53.1.5 — Paper 035 — the delta: what the model takes in [attributed]
 - 1.1.1/1.1.1/53.2.1 — Paper 035 — synthesis: the second term is the law [synthesis] [synthesis]
 - 1.1.1/1.1.1/53.2.2 — Paper 035 — Open questions Q176-Q179 [open]
+- 1.1.1/1.1.1/54.1.1 — Paper 036 delta: Casselman's comparison conjecture proved (Xiao & Yu) -- fourteen concepts (1.2.495-1.2.508), no revision of held concepts, cluster AR founded (representation theory of real reductive groups), no concept by receipt, taken in as a paper of the test's sample (slot 12 of 12, far stratum 3 of 3, closing the sample), its seal committed blind in the quest log [attributed]
+- 1.1.1/1.1.1/54.1.2 — Paper 036 — the formal core: what the paper states, and the machines it runs [attributed]
+- 1.1.1/1.1.1/54.1.3 — Paper 036 — the house's check record [attributed]
+- 1.1.1/1.1.1/54.1.4 — Paper 036 — the results, as claimed, and where the paper places itself [attributed]
+- 1.1.1/1.1.1/54.1.5 — Paper 036 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/54.2.1 — Paper 036 — synthesis: completion is invisible to homology [synthesis] [synthesis]
+- 1.1.1/1.1.1/54.2.2 — Paper 036 — Open questions Q180-Q182 [open]
+- 1.1.1/1.1.1/55.1.1 — Paper 037 delta: SciNet, the anatomy of science (Alamos & Althoff) -- fourteen concepts (1.2.509-1.2.522), no revision of held concepts, cluster AS founded (the anatomy of research work), one claim by receipt (the house verification of the release's headline arithmetic at 55.1.3), a Will-posted taking-in outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/55.1.2 — Paper 037 — the formal core: what the dataset states, and the machines it runs [attributed]
+- 1.1.1/1.1.1/55.1.4 — Paper 037 — the results, as claimed, and where the work places itself [attributed]
+- 1.1.1/1.1.1/55.1.5 — Paper 037 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/55.2.1 — Paper 037 — synthesis: science, spaghettified [synthesis] [synthesis]
+- 1.1.1/1.1.1/55.2.2 — Paper 037 — Open questions Q183-Q185 [open]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -58399,7 +58515,21 @@ with the epoch it happened in, by the
 house's standing clock. Both rulings bind
 the integration work, not the dataset;
 they stand here, attributed, and no part
-of them is filed in the paper scrolls."""),
+of them is filed in the paper scrolls.
+
+[synthesis] A further ruling of Will's,
+given 2026-11-24 (EE 528) and recorded
+here as his: phext-lattice will move to
+v2, with the SciNet deep integration as
+its forcing function — the gap audit
+counts 9 blocks to the v2 gate; libphext's
+own line stays 1.0-grade, with 4 blocks.
+The dataset's integration is thus the load
+that the lattice's next major version is
+built to carry; the ruling binds the
+house's tooling programme, and stands
+here, attributed, as the 6DUML framing
+and the fork do."""),
     ("scroll", """# Paper 037 — Open questions Q183-Q185
 
 Q183. The survey test (the work's own

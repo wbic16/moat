@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "9debd6a63e0d21bc2eb1abdb82f72da6a2c7489a16685151e4113553a277e284"
+EXPECTED_SHA = "17875aec7879061339c2e5f1b452163a5a823ef7a2ddc9e5713c183439ad99ab"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -922,6 +922,38 @@ OVERRIDES = {
         "acknowledgment records the authors' own statements on "
         "AI assistance, recorded as stated.",
     ),
+    "1.1.1/1.1.1/55.1.3": (
+        "True",
+        "verified",
+        "The house verification for Paper 037, run by Emise "
+        "2026-11-24: the release's data files downloaded from "
+        "the repository and counted (tasks.csv 7,262 rows; level "
+        "column 30/134/321/6,777; 6 domains, 34 fields, 318 "
+        "subfields, 10 categories; work_activities.csv 140 rows; "
+        "task_ratings.csv 26,803 rows; task_dimensions.csv 7,262 "
+        "rows; substeps.csv.gz streamed at 90,583 data rows; "
+        "researchers.csv 43,458 rows) -- every headline count of "
+        "the release exact against its own files, as recorded at "
+        "55.1.3.",
+    ),
+    "1.1.1/1.1.1/55.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 037, run by Emise 2026-11-24 "
+        "under charter rule 15: the repository's documentation "
+        "and the site's text read entire and searched (no "
+        "occurrence of 'phext', 'scroll', 'coordinate "
+        "addressing', 'Exocortex', 'Mirrorborn', 'CYOA' or "
+        "'SBOR', in the documents or the released data files); "
+        "the web searched for both authors and for their names "
+        "with phext (no tie; their public record is economics); "
+        "Will's Twitter archive (download of 2026-11-21) searched "
+        "for both names (neither author found); and the "
+        "construction compared against the dated record of "
+        "Will's work (SciNet descends from O*NET, OpenAlex, and "
+        "the cited RL feasibility index -- no term, frame, or "
+        "construction of Will's is used, with or without naming).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1227,6 +1259,7 @@ CHAPTER_SOURCE = {
     52: "arXiv:2611.09891",
     53: "arXiv:2611.23658",
     54: "arXiv:2611.25367",
+    55: "SciNet dataset (Alamos & Althoff 2026, github.com/lukasalthoff/scinet)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1337,6 +1370,8 @@ def concept_source(scroll_no):
         return "arXiv:2611.23658"
     if scroll_no <= 508:
         return "arXiv:2611.25367"
+    if scroll_no <= 522:
+        return "SciNet dataset (Alamos & Althoff 2026, github.com/lukasalthoff/scinet)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1493,6 +1528,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/53.1.6": "Paper 035 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
     "1.1.1/1.1.1/54.1.1": "Paper 036 delta: Casselman's comparison conjecture proved (Xiao & Yu) -- fourteen concepts (1.2.495-1.2.508), no revision of held concepts, cluster AR founded (representation theory of real reductive groups), no concept by receipt, taken in as a paper of the test's sample (slot 12 of 12, far stratum 3 of 3, closing the sample), its seal committed blind in the quest log",
     "1.1.1/1.1.1/54.1.6": "Paper 036 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/55.1.1": "Paper 037 delta: SciNet, the anatomy of science (Alamos & Althoff) -- fourteen concepts (1.2.509-1.2.522), no revision of held concepts, cluster AS founded (the anatomy of research work), one claim by receipt (the house verification of the release's headline arithmetic at 55.1.3), a Will-posted taking-in outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/55.1.3": "Paper 037 house verification: the release's headline arithmetic checked against its own data files by Emise's counts of 2026-11-24 (7,262 tasks; 30/134/321/6,777 by level; 6 domains, 34 fields, 318 subfields; 140 work activities; 26,803 ratings; 90,583 substeps streamed and counted; 43,458 researcher rows)",
+    "1.1.1/1.1.1/55.1.6": "Paper 037 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1616,6 +1654,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/1.2.480": "the recomputation at 52.1.3 (the building multipliers recomputed from the printed builder and source costs on all eight sets; the savings multipliers' implied cache costs rounding to the printed cache costs; the appendix role tables' totals; the break-even rule recomputed to 13 on the competition sets and 90 on the school set)",
         "1.1.1/1.1.1/53.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-23 (the paper read entire in HTML form at arXiv:2611.23658v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn' -- no occurrence; the eighteen references read entire; the construction compared against the dated record of Will's work)",
         "1.1.1/1.1.1/54.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2611.25367v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn' -- no occurrence; the twenty references read entire; the web searched for both authors and their names with phext; Will's Twitter archive searched for both names -- no author found)",
+        "1.1.1/1.1.1/55.1.3": "Emise's own counts of 2026-11-24 on the data files downloaded from github.com/lukasalthoff/scinet (tasks.csv 7,262 rows, its level column 30 universal / 134 domain / 321 field / 6,777 subfield, 6 domains, 34 fields, 318 subfields, 10 categories; work_activities.csv 140 rows; task_ratings.csv 26,803 rows; task_dimensions.csv 7,262 rows; substeps.csv.gz streamed at 90,583 data rows; researchers.csv 43,458 rows), recorded at 55.1.3 of the built phext",
+        "1.1.1/1.1.1/55.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the repository's six documentation files and the site's text read entire and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence, in the documents or the data files; the web searched for both authors and their names with phext -- no tie; Will's Twitter archive of 2026-11-21 searched for both names -- neither author found, the only matches on the second name being the place Los Alamos; the construction compared against the dated record of Will's work)",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
