@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 69624,
-  "title": "World-model narrative \u2014 v49 (after Paper 035, 2026-11-23)"
+  "chars": 70432,
+  "title": "World-model narrative \u2014 v50 (after Paper 036, 2026-11-24)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 41435,
+  "chars": 41595,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 58683,
+  "chars": 59744,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 115861,
+  "chars": 117005,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 59587,
+  "chars": 63429,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2500,8 +2500,78 @@
   "title": "Concept: the big-block / small-block"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.495",
+  "chars": 956,
+  "title": "Concept: Casselman's comparison theorem \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.496",
+  "chars": 659,
+  "title": "Concept: the Casselman-Wallach representation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.497",
+  "chars": 823,
+  "title": "Concept: the standard parabolic setting Q ="
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.498",
+  "chars": 672,
+  "title": "Concept: Lie algebra homology H_i(u, pi) of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.499",
+  "chars": 530,
+  "title": "Concept: the Harish-Chandra module pi_K \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.500",
+  "chars": 733,
+  "title": "Concept: the smooth completion (-)^infinity \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.501",
+  "chars": 728,
+  "title": "Concept: the Tor comparison isomorphism \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.502",
+  "chars": 606,
+  "title": "Concept: the Ext comparison isomorphism \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.503",
+  "chars": 682,
+  "title": "Concept: the truncated quotients F_k = U(u) /"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.504",
+  "chars": 715,
+  "title": "Concept: closedness of u^k M in the (co)chain"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.505",
+  "chars": 770,
+  "title": "Concept: the smooth Bruhat filtration (J_a)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.506",
+  "chars": 902,
+  "title": "Concept: the principal series representation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.507",
+  "chars": 938,
+  "title": "Concept: the Casselman-Jacquet functor \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.508",
+  "chars": 1116,
+  "title": "Concept: the orbit comparison \u2014 Bruhat and"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 6573,
+  "chars": 6776,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -4275,6 +4345,31 @@
   "title": "Defined word: exceedance. Coined by the"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.356",
+  "chars": 516,
+  "title": "Foundation: the Harish-Chandra module. A (g,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.357",
+  "chars": 504,
+  "title": "Foundation: the universal enveloping algebra"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.358",
+  "chars": 536,
+  "title": "Foundation: Tor and Ext \u2014 the derived"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.359",
+  "chars": 593,
+  "title": "Foundation: a Frechet space, and strict"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.360",
+  "chars": 375,
+  "title": "Defined word: globalization. Coined by the"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
   "chars": 49295,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
@@ -4311,27 +4406,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 103892,
+  "chars": 106104,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21915,
+  "chars": 21934,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 13424,
+  "chars": 13749,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 42948,
+  "chars": 44563,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 51921,
+  "chars": 53639,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -6353,5 +6448,50 @@
   "coordinate": "1.1.1/1.1.1/53.3.1",
   "chars": 902,
   "title": "Standoff references \u2014 Paper 035 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.1",
+  "chars": 1087,
+  "title": "Paper 036 \u2014 A proof of Casselman's comparison conjecture (Xiao & Yu)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.2",
+  "chars": 4885,
+  "title": "Paper 036 \u2014 the formal core: what the paper states, and the machines it runs"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.3",
+  "chars": 915,
+  "title": "Paper 036 \u2014 the house's check record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.4",
+  "chars": 1398,
+  "title": "Paper 036 \u2014 the results, as claimed, and where the paper places itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.5",
+  "chars": 5618,
+  "title": "Paper 036 \u2014 the delta: what the model takes in"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.1.6",
+  "chars": 1862,
+  "title": "Paper 036 \u2014 author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.2.1",
+  "chars": 944,
+  "title": "Paper 036 \u2014 synthesis: completion is invisible to homology [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.2.2",
+  "chars": 1122,
+  "title": "Paper 036 \u2014 Open questions Q180-Q182"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/54.3.1",
+  "chars": 777,
+  "title": "Standoff references \u2014 Paper 036 stands on these foundations"
  }
 ]
