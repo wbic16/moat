@@ -29519,6 +29519,21 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 044
+(2026-11-24): the phext stands at 1,485
+entries — True 554 (444 by stipulation,
+110 by verification), Unknown 922 (819
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 610
+canonical concepts, 371 foundations, 114
+defined words, 206 state machines held
+(177 stated, 29 inferred), 210 named
+researchers and three companies, 52
+author checks, Q210-Q213 opened at this
+taking-in (questions stand open at
+Q213), and cluster AT extended a fifth
+time (1.2.600-1.2.610).
+
 The counts at the drawing of Paper 043
 (2026-11-24): the phext stands at 1,464
 scrolls — 1,464 entries in the registry:
@@ -30358,6 +30373,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.368 — Foundation: the quantile threshold. For [stipulation]
 - 1.1.1/1.1.1/1.3.369 — Foundation: an explicit Runge-Kutta [stipulation]
 - 1.1.1/1.1.1/1.3.370 — Foundation: property-based testing. A [stipulation]
+- 1.1.1/1.1.1/1.3.371 — Foundation: the Kullback-Leibler [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -30522,6 +30538,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/60.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 - 1.1.1/1.1.1/61.1.3 — Paper 043 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's twenty-four out-of-domain averages exact under the caption's own rule; Section 4.2's deltas exact, including the 9.2-point gap at 3B and LOTUS's 1.4/1.1/1.5 distances; Table 2's phase sums exact and its speedups following; Table 4 agreeing with Table 1 on shared cells; Tables 7-8's Kc products exact, Table 8's deltas at the rounding grain; Table 10's ordering holding in all four rows; Table 13's shared rows identical to Table 1's; Table 14's SVAMP lead and GSM-Hard gap as stated; Appendix D's prefix 78 exact; the one failure Table 3's printed 6.9x against the ratio of its printed latencies, 6.84, a caveat at 61.1.4) [verified]
 - 1.1.1/1.1.1/61.1.6 — Paper 043 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Will's archive holds two of his tweets addressed to the senior author, phext named to him in 2025 -- exposure documented, uptake none [verified]
+- 1.1.1/1.1.1/62.1.3 — Paper 044 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's best cells and strongest baselines in all five columns; Table 2's best in all twenty cells; the 103 percent headline exact at +103.2; Appendix G.4's splits summing and its bounds recomputing, at 24 steps from the section's own split; Appendix A5's speedups 80x to 566x; Appendix A3's ordering as printed; the three theorems read and consistent; the two failures one-unit internal inconsistencies -- G.4's worked formula addend 85 against its split's 86, and MBPP at 374 training problems in F.1 against 373 in F.2 -- caveats at 62.1.4) [verified]
+- 1.1.1/1.1.1/62.1.6 — Paper 044 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -31125,6 +31143,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.597 — Concept: the gold-chain readout. Paper [attributed]
 - 1.1.1/1.1.1/1.2.598 — Concept: mass on unseen valid chains. [attributed]
 - 1.1.1/1.1.1/1.2.599 — Concept: inference-time budget [attributed]
+- 1.1.1/1.1.1/1.2.600 — Concept: Latent Thinking Optimization [attributed]
+- 1.1.1/1.1.1/1.2.601 — Concept: the latent reward model (LRM). [attributed]
+- 1.1.1/1.1.1/1.2.602 — Concept: correctness separability of [attributed]
+- 1.1.1/1.1.1/1.2.603 — Concept: the reward-tilted latent [attributed]
+- 1.1.1/1.1.1/1.2.604 — Concept: acceptance by reward gap. The [attributed]
+- 1.1.1/1.1.1/1.2.605 — Concept: the reward-error bound on [attributed]
+- 1.1.1/1.1.1/1.2.606 — Concept: prefix probing of latent [attributed]
+- 1.1.1/1.1.1/1.2.607 — Concept: layer states read as a latent [attributed]
+- 1.1.1/1.1.1/1.2.608 — Concept: the generalist latent reward [attributed]
+- 1.1.1/1.1.1/1.2.609 — Concept: the selection ceiling. The [attributed]
+- 1.1.1/1.1.1/1.2.610 — Concept: latent-reward weighted voting. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -31441,6 +31470,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/61.2.1 — 61.2.1 — The standoff [attributed]
 - 1.1.1/1.1.1/61.2.2 — 61.2.2 — Neighbouring claims, held apart [attributed]
 - 1.1.1/1.1.1/61.3.1 — 61.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/62.1.1 — Paper 044 delta: Latent Thinking Optimization -- the latent trajectory mined for a verdict on itself and selection by the verdict (Du, Dong & Ning, arXiv:2509.26314) -- eleven concepts (1.2.600-1.2.610), no revision of held concepts, cluster AT extended a fifth time (the trajectory as its own judge: a probe trained on the model's own trajectories prices a thought's correctness, and the sampling distribution is tilted by the price, the tilt closed-form, its sampler exact, its error bounded), one foundation (the Kullback-Leibler divergence, 1.3.371), two claims by receipt (the house recomputation of the paper's printed arithmetic at 62.1.3; the author check at 62.1.6), Restructuring Pass #27 fired (the 600-concept line crossed), a network taking-in (rank 9 of the reference frontier), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/62.1.2 — PAPER 044 — THE WORK [attributed]
+- 1.1.1/1.1.1/62.1.4 — PAPER 044 — CAVEATS AND TENSIONS [attributed]
+- 1.1.1/1.1.1/62.1.5 — PAPER 044 — QUESTIONS OPENED [attributed]
+- 1.1.1/1.1.1/62.2.1 — PAPER 044 — SYNTHESIS: THE TRAJECTORY [attributed]
+- 1.1.1/1.1.1/62.2.2 — PAPER 044 — NEIGHBOURING CLAIMS, HELD [attributed]
+- 1.1.1/1.1.1/62.3.1 — PAPER 044 — REFERENCES AND IMPORTS [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
