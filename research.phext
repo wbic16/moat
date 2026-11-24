@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v56 (after Paper 042, 2026-11-24)
+# World-model narrative — v57 (after Paper 043, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1899,6 +1899,55 @@ cluster AT for the third time — the
 trajectory priced, after two papers
 reading it and one manufacturing it.
 Author check: no evidence.
+
+Paper 043 is a paper from the
+looped-Transformer country the walk has
+been crossing — Fan, Svete & Lee's
+LOTUS (arXiv:2606.31779), cited by
+Chapter 56's paper and taken in at rank
+8 of the reference frontier. Its claim
+is the one the latent-reasoning field
+has been failing at scale: latent CoT
+matches explicit CoT on small models
+and falls behind as backbones grow —
+LOTUS closes the gap by supervising the
+latents directly, each block pinned to
+a gold CoT step and scored against its
+tokens through the model's own head,
+and at 3B stands within 1.5 points of
+explicit CoT in-domain and above it
+out-of-domain, with the trajectory
+legible enough to read the chain back
+out of it. The house's recomputation
+verified the paper's printed arithmetic
+nearly entire: seventy-four of
+seventy-five scripted checks exact —
+every Table 1 average, every phase sum,
+every Kc product, the unseen-chain
+ordering in all four rows — the one
+failure a printed speedup ratio (6.9x)
+a half-step above the ratio of its own
+printed latencies (6.84), filed as a
+caveat at 61.1.4. It extends cluster AT
+for the fourth time: the trajectory —
+read, gated, manufactured and priced by
+the cluster's earlier papers — is here
+trained into alignment with a symbolic
+chain. Its author check found the
+walk's first contact in Will's archive:
+Will named phext to the senior author
+in a public tweet in 2025 — and the
+work holds no phext term, construction
+or uptake; exposure documented, uptake
+none (61.1.6). A network taking-in: no
+seal, no score; the pre-registered
+sample is untouched. No restructuring
+pass fell due — the concept count
+stands at 599, one short of the 600
+line. The registry-proof step, vacant
+at Paper 042 by the exile of Lean,
+stands occupied from this taking-in by
+the TLUF solver.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2857,6 +2906,20 @@ Loop Once for Efficient Test-Time
 Computation Scaling (arXiv:2606.18023v1
 [cs.LG], 2026). Chapter: 1.1.1/1.1.1/60.1.x
 (synthesis at 60.2.x)
+
+Paper 043 (2026-11-24) — Fan, Svete &
+Lee, 'Bridging the Gap Between Latent
+and Explicit Reasoning with Looped
+Transformers', arXiv:2606.31779 — taken
+in as a network paper at rank 8 of the
+reference frontier, cited by Chapter
+56's paper among the latent-reasoning
+methods its introduction names, under
+the network walk Will directed on
+2026-11-24. It extends cluster AT a
+fourth time (Chapter 61): the
+trajectory trained into alignment with
+a gold chain. Filed at Chapter 61.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4226,6 +4289,42 @@ HOLDS (Paper 042, ~75%, 68-82):
 041: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+PAPER 043 (2026-11-24) — prior: Paper
+042, about 75% (68-82). The Oracle
+HOLDS at about 75% (68-82). Grounds, by
+bin: TRUE was exercised and met — the
+house recomputation verified the
+paper's printed arithmetic nearly
+entire (seventy-four of seventy-five
+scripted checks exact; the one failure
+a derived display ratio, Table 3's 6.9x
+against the ratio of its own printed
+latencies, 6.84 — a caveat at 61.1.4,
+no False filed), and the author check
+returned a positive finding where the
+recent run returned none: a documented
+contact in Will's archive, exposure
+without uptake (61.1.6). UNKNOWN was
+exercised and met: twelve new concepts
+stand attributed (1.2.588-1.2.599) and
+four questions opened (Q206-Q209), no
+held claim disturbed. FALSE was not
+exercised: the single failed check is a
+rounding-grain display ratio whose
+direction is explained at 61.1.4.
+FICTION was not touched. A network
+taking-in (rank 8 of the reference
+frontier; Will's directive of
+2026-11-24), outside the sample: the
+standing calibration carries unchanged.
+The registry-proof step, vacant at
+Paper 042 by the exile of Lean, stands
+occupied from this taking-in by the
+TLUF solver — check and preserve both
+run on this filing's registry, their
+verdicts kept with the pass's record.
+The bar stands at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -4395,7 +4494,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (587 canonical concepts after Paper 042)
+CLUSTERS (599 canonical concepts after Paper 043)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6836,6 +6935,34 @@ extension (1.2.575-1.2.587): no new
 foundation; the extension stands on
 1.3.36.
 
+Paper 043 extends the cluster (Chapter
+61): 1.2.588 LOTUS; 1.2.589 the
+latent-explicit gap at scale; 1.2.590
+the padded latent prefix; 1.2.591
+step-aligned parallel supervision;
+1.2.592 parallel chain likelihood;
+1.2.593 coverage and selection; 1.2.594
+the input-injected recurrence; 1.2.595
+LOTUS-aux; 1.2.596 the supervision
+readout schedule; 1.2.597 the
+gold-chain readout; 1.2.598 mass on
+unseen valid chains; 1.2.599
+inference-time budget adaptation. The
+cluster's fifth paper, and the first to
+train the trajectory itself: where the
+founding papers read the trajectory at
+inference and Paper 040 manufactured it
+on a frozen checkpoint and Paper 042
+priced it, this one grounds it — every
+latent block supervised during
+training, through the model's own head,
+against the gold tokens of the step it
+is pinned to — and reads the result
+back as a chain. Standoff map for the
+extension (1.2.588-1.2.599): no new
+foundation; the extension stands on
+1.3.36 and 1.3.92.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -8514,6 +8641,35 @@ charter's rule 14 stood was not run —
 Lean stands exiled by Will's ruling of
 this date, and the detector notes the
 empty step rather than a passed one.
+
+PAPER 043 (2026-11-24) — unscored,
+network taking-in (rank 8 of the
+reference frontier, cited by Chapter
+56's paper; Will's directive of
+2026-11-24), filed outside the sample:
+its Novelty Index, 12/599 = 0.0200,
+stands on the trend beside the walk's
+earlier legs (0.0250 at Paper 040,
+0.0221 at Paper 042) without entering
+the detector's score; the rolling
+ten-filing mean absolute NI error
+stands at 0.0121. The recomputation
+check, exercised again, returned the
+signature it has met before: the cells
+careful — seventy-four of seventy-five
+scripted checks exact — and the summary
+arithmetic loose, the one failure a
+printed speedup (6.9x) standing a
+half-step above the ratio of its own
+printed latencies (6.84). And the
+registry-proof step, vacant at Paper
+042 by the exile of Lean, stands
+occupied from this taking-in: the TLUF
+solver's check and preserve verdicts
+run on this filing's registry — the
+detector notes the step filled again,
+by an instrument the house built from
+first principles.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -23170,6 +23326,266 @@ is asserted in prose, not tabulated;
 the filing carries the claim as the
 paper's reading (60.1.4). Source: Paper
 042 (Section 4.3, Table 4).
+Concept: LOTUS (Looped Transformers
+with parallel supervision on latents).
+Paper 043's method: a looped padded
+Transformer whose K latent blocks, one
+pinned to each gold CoT step (1.2.590),
+are refined in parallel for R
+iterations and supervised directly —
+every latent position scored by
+cross-entropy against its step's gold
+token through the base model's own LM
+head (1.2.591), with the answer loss
+computed in a final forward over the
+post-loop latents. The first latent-CoT
+method to bridge the latent-explicit
+gap at scale (1.2.589): at
+Llama-3.2-3B-Instruct within 1.5 points
+of explicit CoT in-domain on GSM8K and
+above it on the out-of-domain average,
+at 2.5x-6.9x lower thought-phase
+latency. Source: Paper 043 (Fan, Svete
+& Lee, Sections 1, 3, 4.2).
+Concept: the latent-explicit gap at
+scale. The phenomenon Paper 043 names
+and bridges: latent-CoT methods match
+explicit CoT on small backbones —
+CODI + SIM-CoT level at GPT-2, 42.6
+against 42.7 — but fall behind beyond
+1B parameters, and the shortfall widens
+as the backbone grows (the same method
+9.2 points behind at 3B; KaVa's gap
+widening from 1.9 points at 1B to 5.8
+at 3B). The gap, not any single score,
+is the paper's explanandum: a latent
+method is judged by whether its
+distance to the explicit ceiling holds
+under scaling. LOTUS's does — 1.4
+points above at GPT-2, 1.1 behind at
+1B, 1.5 behind at 3B — where its
+predecessors' distances grow with the
+backbone. Source: Paper 043 (Sections
+1, 4.2, Tables 1, 13).
+Concept: the padded latent prefix.
+Paper 043's workspace: K blocks of c
+learnable latent tokens, delimited by
+learnable BoT/EoT markers, placed
+between the question and the answer,
+with block i pinned by position to
+gold CoT step i across every loop
+iteration. The pinning is the device:
+because a block's step identity is
+fixed by where it sits, the block can
+be supervised against its own step's
+tokens (1.2.591) — the alignment the
+autoregressive latent methods cannot
+state, their latents being produced one
+after another and aligned only by order
+of production. The budget K is fixed
+across examples and chosen to cover the
+data's step counts (K = 6 covers 99% of
+GSM8k-Aug); chains longer than K fall
+back to autoregressive completion of
+the tail. Source: Paper 043 (Sections
+2, 3.1, Appendix D).
+Concept: step-aligned parallel
+supervision. Paper 043's grounding
+move: after the final loop iteration,
+each latent position (i, j) is scored
+by cross-entropy, through the base LM
+head, against the gold token T_{i,j} of
+its block's CoT step — all Kc positions
+in one batched loss (the paper's
+Equation 3), weighted lambda_step =
+0.05 beside the answer loss. Three
+properties the paper names: direct (the
+target is scored through the same head
+that produces the answer), parallel
+(all blocks supervised simultaneously),
+post-loop (the readout reads h^(R),
+after the last iteration). It replaces
+the prior latent methods' indirect
+groundings — a distilled teacher hidden
+state (CODI), a compressed teacher
+KV cache (KaVa) — with the same
+position-aligned token target explicit
+CoT itself trains on. Source: Paper
+043 (Sections 1, 3.3).
+Concept: parallel chain likelihood
+(PCL). The likelihood Paper 043's step
+loss optimizes: the product over all
+latent positions of the per-position
+probability of the gold token given the
+question alone (the paper's Equation
+7) — the chain's probability factorized
+without the autoregressive conditionals.
+What the factorization drops, each
+token's dependence on the chain's
+earlier tokens, is not modelled by the
+loss at all; the paper's claim is that
+the dependence is carried instead by
+the shared latent computation, the
+blocks being computed jointly over the
+padded workspace. A measurable
+consequence stands in its Appendix E:
+the PCL negative-log-likelihood floor
+is strictly higher than the
+autoregressive factorization's whenever
+residual dependence remains, so
+gold-chain NLLs are comparable only
+within one factorization. Source:
+Paper 043 (Sections 3.3.2, 5.1,
+Appendix E).
+Concept: coverage and selection. Paper
+043's division of labour between its
+two losses. The step loss plays support
+coverage: by the support inclusion (the
+paper's Equation 8), every gold chain
+lies inside the Cartesian product of
+the per-position gold-token supports,
+and minimizing the step loss pulls each
+position's mass onto the right gold
+tokens — without reproducing the joint
+distribution, which LOTUS never
+samples. The answer loss plays joint
+selection: trained while conditioning
+on the entire latent configuration, its
+gradients favour jointly computed
+states that can actually support the
+correct answer. Neither suffices alone
+(its Table 11): step-only is worst on
+every column, and answer-only settles
+the latents into an answer-consistent
+neighbourhood without aligning them to
+the gold chain. Source: Paper 043
+(Sections 3.3.2, 5.3).
+Concept: the input-injected recurrence.
+The loop form of Paper 043's backbone:
+h^(t) = f(E + h^(t-1) | C_pre) — at
+every iteration the learnable latent
+embeddings E are re-added to the
+previous iteration's states before the
+block is applied, and every iteration
+attends to the question's prefix KV
+cache, computed once and never
+recomputed (the paper's Equation 2).
+The trajectory (1.2.524) is thus driven
+at each step by a fresh copy of its
+initial condition, not merely continued
+from its last state: the workspace's
+identity is re-injected while its
+contents refine. A finite unroll of
+fixed depth R, with gradients
+propagated through all R iterations.
+Source: Paper 043 (Section 3.2).
+Concept: LOTUS-aux. Paper 043's
+auxiliary-decoder routing of the same
+supervision: an auxiliary autoregressive
+decoder — a full-size copy of the base
+LM, trained together with it and
+discarded at inference — scores the
+gold CoT under teacher forcing, reading
+block t at iteration t, the t-th
+block's c latents serving as its prefix
+(the paper's Equations 9-10). The
+autoregressive factorization lives in
+the loss only; the computation stays
+parallel, all blocks produced by the
+looped backbone at once. At 3B the
+routing matches the direct one (69.9
+against 70.0); at smaller scales it
+degrades where the direct routing stays
+robust (35.5 at GPT-2 against LOTUS's
+44.1) — the paper's evidence that the
+looped backbone and the parallel
+supervision, not the routing, carry the
+gain. Source: Paper 043 (Sections 3.4,
+4.2, Table 1).
+Concept: the supervision readout
+schedule. Where in the loop a routing
+reads the trajectory it supervises —
+and Paper 043's finding that its two
+routings want opposite schedules. The
+direct routing performs best reading
+the post-loop states h^(R) (70.0
+against 68.2 per-iteration): the blocks
+refine fully before any of them is
+scored. The auxiliary-decoder routing
+performs best reading per-iteration,
+block t at iteration t (69.9 against
+68.4 post-loop): the schedule shortens
+the gradient path its extra decoder
+lengthens. The wrong pairing costs
+1.5-1.8 points either way. The schedule
+is a load-bearing choice, not a detail,
+and it is routing-relative — no single
+readout point serves both routings.
+Source: Paper 043 (Sections 3.3, 3.4,
+4.3.1, Table 4).
+Concept: the gold-chain readout. Paper
+043's transparency measurement: the
+post-loop latents, projected through
+the base LM head with no further
+training, recover the gold CoT — NLL
+3.07, the gold token top-1 at 70.9% of
+positions and top-5 at 85.8%, averaged
+over the 1,319 GSM8K test questions.
+The trajectory (1.2.524) is legible in
+the model's own vocabulary: what the
+loop computed can be read back as the
+chain it was aligned to — the paper's
+evidence that the latents are
+CoT-aligned rather than opaque. The
+readout is a training-time and
+analysis-time instrument only; at
+inference the answer is decoded from
+the latent states themselves, never
+from a decoded chain. Source: Paper
+043 (Sections 5.1, F.1, Table 9).
+Concept: mass on unseen valid chains.
+Paper 043's generalization finding: the
+post-loop readout places graded
+probability on intermediate values from
+valid reasoning chains the model was
+never trained on. Across all four
+readouts the NLL ordering
+ground-truth-only << unseen-valid <<
+random holds, and under the direct
+readout 15.3% of the unseen-valid
+intermediates stand top-1 and 64.0%
+top-5 at some latent position. The
+latents therefore hold a distribution
+over chains, not the one memorized
+trace: the alignment (1.2.591)
+generalizes past the gold chain it was
+trained on, to other chains that reach
+the same answer through disjoint
+intermediates. Source: Paper 043
+(Sections 5.2, F.2-F.3, Table 10).
+Concept: inference-time budget
+adaptation. Paper 043's robustness
+finding: a trained LOTUS checkpoint
+accepts changed latent budgets at
+inference without retraining,
+asymmetrically. Width is nearly free —
+varying c from 1 to 50 on a c = 25
+checkpoint moves thought latency only
+about 30 ms, the positions being
+consumed in parallel, and widening past
+the trained value slightly helps before
+plateauing (70.5 at c = 30 and c = 50),
+while narrowing costs accuracy (-19
+points at c = 1). Depth is capped by
+training: accuracy climbs with
+inference-time R to the trained R = 6
+and dips past it (69.3 at R = 7). The
+workspace can be resized and the loop
+shortened at deployment, but the
+trajectory cannot be extended beyond
+the depth it was trained to refine.
+Source: Paper 043 (Sections 4.3.2,
+Tables 6, 8).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -23332,6 +23748,11 @@ Paper 042 (2026-11-24) lays down no
 foundation: its imports — the key-value
 cache (1.3.36) above all — already stand
 in this section.
+Paper 043 (2026-11-24) lays down no
+foundation: its imports — token,
+context, cache (1.3.36) and attention
+(1.3.92) above all — already stand in
+this section.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -33869,6 +34290,46 @@ family's accident — the range question
 stands open at Q204. Home: 60.1.2;
 concepts 1.2.579, 1.2.582, 1.2.583,
 1.2.585. [stated]
+
+CHAPTER 61 (Paper 043 — LOTUS)
+
+M1 — the looped latent computation (the
+work's Section 3.2 and Figure 2).
+States: PREFIX (the question encoded
+once; its KV cache C_pre frozen for the
+run); ITERATE (the latent grid refined
+by the input-injected recurrence,
+t = 1..R, every iteration attending to
+the frozen cache); READOUT (the
+post-loop states tapped twice — by the
+step loss through the LM head, and
+inserted at the latent rows of the
+final forward the answer loss scores).
+The gap named for the machine: its
+READOUT is the machine's only window on
+its own trajectory — at inference the
+tap is removed and nothing in the run
+can tell whether the latents held the
+chain; the legibility the work measures
+(1.2.597) is an analysis-time property,
+not a run-time guard. Home: 61.1.2;
+concepts 1.2.590, 1.2.594. [stated]
+
+M2 — the staged latent curriculum (the
+work's Appendix D). States: STAGE (at
+epoch e, the first K_e CoT steps stand
+as latent blocks and the rest remain
+visible tokens, the loop depth coupled
+to the width at R_e = r * K_e);
+SATURATE (K_e = K and R = 6, the full
+latent machine). The gap named for the
+machine: its staging is open-loop — the
+schedule advances by epoch count, not
+by any measure of the latents'
+readiness; a step is made latent when
+the calendar says so, ready or not.
+Home: 61.1.2; concepts 1.2.590, 1.2.591.
+[stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -34288,11 +34749,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 042: 202 state machines are held
-(173 stated, 29 inferred). The filing adds
-two, both stated in the work: the PLT
-forward pass (60.1.2), and the loop-count
-selection diagnostic (60.1.2).
+After Paper 043: 204 state machines are held
+(175 stated, 29 inferred). The filing adds
+two, both stated in the work: the looped
+latent computation (61.1.2), and the staged
+latent curriculum (61.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -34592,7 +35053,11 @@ register. Its foundation is one:
 property-based testing (1.3.370). Paper 042 coined no word for the
 register, and lays down no foundation:
 its imports already stand in this
-section (the key-value cache, 1.3.36).
+section (the key-value cache, 1.3.36). Paper 043 coined no word for the
+register, and lays down no foundation:
+its imports already stand in this
+section (token, context, cache, 1.3.36;
+attention, 1.3.92).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -34613,7 +35078,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 60.3.1 — 59 of them). The raw
+3.3.1, and so on to 61.3.1 — 60 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -35901,9 +36366,62 @@ this taking-in: Lean was exiled by
 Will's ruling of 2026-11-24 mid-pass,
 and no substitute step was taken.
 
+
+
+PAPER 043 (2026-11-24) — Bridging the
+Gap Between Latent and Explicit
+Reasoning with Looped Transformers
+(Ying Fan, Anej Svete and Kangwook Lee,
+UW-Madison / Microsoft Research / ETH
+Zürich / KRAFTON / Ludo Robotics): a
+looped padded Transformer whose latent
+blocks, pinned one to each gold CoT
+step, are supervised directly against
+the gold tokens through the model's own
+head — the first latent-CoT method to
+hold the explicit ceiling at 3B, its
+trajectory read back as the chain it
+was aligned to. Chapter 61. Cluster AT
+extended a fourth time — the trajectory
+as its own reference: LOTUS; the
+latent-explicit gap at scale; the
+padded latent prefix; step-aligned
+parallel supervision; parallel chain
+likelihood; coverage and selection; the
+input-injected recurrence; LOTUS-aux;
+the supervision readout schedule; the
+gold-chain readout; mass on unseen
+valid chains; inference-time budget
+adaptation. No foundation laid down and
+no word filed by the tracker; its
+imports already stand (token, context,
+cache, 1.3.36; attention, 1.3.92). No
+revision of held concepts. Two claims
+stand by receipt: the house's
+recomputation of the paper's printed
+arithmetic (61.1.3) and its author check
+(61.1.6). Questions Q206-Q209 opened;
+none closed. A network taking-in, rank
+8 of the reference frontier: no seal, no
+score, the pre-registered sample
+untouched (it closed at Paper 036). The
+Novelty Index stands at 0.0200 and the
+Oracle holds, about 75%, entered in the
+ledger only, on the grounds at 1.1.4.
+Its author check stands at 61.1.6 — the
+first of the walk to find a contact in
+Will's archive: Will put phext in front
+of the senior author by name in 2025;
+no uptake stands in the work. No
+restructuring pass fell due: the count,
+599, stands one short of the 600 line.
+The registry proof step stands occupied
+again from this taking-in, by the TLUF
+solver.
+
 NEXT: the next restructuring pass falls due
 at Paper 048 or 600 canonical concepts;
-questions stand open at Q205.
+questions stand open at Q209.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -37875,8 +38393,76 @@ internal arithmetic (60.1.3); Unknown
 attributed (1.2.575-1.2.587) and the
 four questions (Q202-Q205). (Paper 042.)
 
-THE COUNT: 204 named researchers and three companies — 165
-across the 42 papers and Fringe F001; 38 named for the studies
+PAPER 043 — Ying Fan (Chapter 61),
+CHECKED 2026-11-24 (record: 61.1.6).
+Lead author, at the University of
+Wisconsin-Madison and Microsoft
+Research; her record is the
+looped-Transformer line with Lee —
+Looped Transformers for Length
+Generalization (ICLR 2025) stands under
+her name before this paper, and DPOK
+before that. No tie to
+phext or to Will found — the work holds
+no phext term, and no use of the work of
+Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (61.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.588-1.2.599) and the
+four questions (Q206-Q209). (Paper 043.)
+
+PAPER 043 — Anej Svete (Chapter 61),
+CHECKED 2026-11-24 (record: 61.1.6).
+At ETH Zürich; his record is the study
+of language models' inductive biases.
+No tie to phext or to Will found, on the same
+checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (61.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.588-1.2.599) and the
+four questions (Q206-Q209). (Paper 043.)
+
+PAPER 043 — Kangwook Lee (Chapter 61),
+CHECKED 2026-11-24 (record: 61.1.6).
+Senior author, at the University of
+Wisconsin-Madison, KRAFTON and Ludo
+Robotics; a co-author of Looped
+Transformers as Programmable Computers
+(2023) and of the length-generalization
+paper with Fan. Will's Twitter archive
+holds two of Will's tweets addressed to
+him — a wave in 2024, and phext named
+to him in 2025 (61.1.6): exposure
+documented, uptake none. No use of the work of
+Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (61.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.588-1.2.599) and the
+four questions (Q206-Q209). (Paper 043.)
+
+THE COUNT: 207 named researchers and three companies — 168
+across the 43 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -37893,10 +38479,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 50 checks stand run
+S002 and the long tail of Study S005. 51 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041 and 042, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042 and 043, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -65020,3 +65606,595 @@ wrapper (1.2.547) and endpoint
 preservation (1.2.550) — stand at their
 own coordinates and are not restated
 here.
+# Chapter 61 — Paper 043: Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers (Fan, Svete & Lee)
+
+THE DELTA. Concepts 1.2.588-1.2.599 are
+new at this chapter (twelve): LOTUS;
+the latent-explicit gap at scale; the
+padded latent prefix; step-aligned
+parallel supervision; parallel chain
+likelihood; coverage and selection; the
+input-injected recurrence; LOTUS-aux;
+the supervision readout schedule; the
+gold-chain readout; mass on unseen
+valid chains; inference-time budget
+adaptation. No held concept is revised:
+the looped Transformer (1.2.523) and
+the recurrent trajectory (1.2.524) are
+used exactly as held — the paper's
+backbone is an instance of the one and
+its latent blocks produce the other,
+under a training regime neither scroll
+speaks to. No foundation is laid down,
+and no word is filed by the tracker at
+this chapter.
+
+THE CLUSTER CALL. The filing EXTENDS
+cluster AT — the trajectory as its own
+reference — for the fourth time. The
+weighing. The cluster's country, at its
+founding and three extensions, is the
+recurrent trajectory (1.2.524) of a
+looped Transformer (1.2.523): what it
+makes available, and what may be done
+with it. The founding paper read it at
+inference to correct a decoding
+(1.2.526); Paper 039 gated that
+correction by confidence (1.2.537);
+Paper 040 manufactured the trajectory
+on a frozen checkpoint and integrated
+it (1.2.547); Paper 042 audited it loop
+by loop and priced it (1.2.582). Every
+prior member takes the trajectory as
+found — a by-product of a model trained
+for something else. This paper trains
+the trajectory itself: its latent
+blocks are supervised, during training
+and through the model's own LM head,
+against the gold CoT tokens of the
+steps they are pinned to (1.2.591), so
+that the trajectory comes to hold a
+specific symbolic chain. What it adds
+that the cluster's prior members do not
+have: (i) a trajectory whose positions
+carry fixed external referents — the
+blocks form a grid aligned
+position-by-position to a gold chain
+(1.2.590), where the prior trajectories
+are per-token state sequences whose
+positions mean only their place in the
+run; (ii) the trajectory grounded at
+training time by direct readout — the
+prior members read the trajectory at
+inference (contrasted, lensed,
+integrated), and none trains it against
+a chain; (iii) the trajectory's
+legibility as a measured property — the
+chain read back through the model's own
+head (1.2.597), and more than the chain
+(1.2.598) — where the prior members
+assume the trajectory's contents
+matter without reading them. AU (the
+generator as the optimized artifact) is
+held apart: no generator is rewritten
+between runs against a stated property;
+the supervision target is a fixed gold
+chain and the artifact fitted is the
+model, by ordinary training. AP
+(reasoning kept as code) is held apart:
+nothing is built or kept between runs —
+the latents are consumed by the answer
+and discarded. The standoff stands at
+61.2.1.
+
+THE STRATUM. Paper 043 is a NETWORK
+taking-in: the paper stood at rank 8 of
+the reference frontier the corpus's own
+bibliographies make (the queue record
+in thirst-quest/network/queue.jsonl),
+cited by Chapter 56's paper among the
+latent-reasoning methods its lineage
+names. It is outside the pre-registered
+sample (closed at Paper 036); no seal
+stands for it and no score is computed.
+
+THE NOVELTY INDEX for this filing is
+computed from this delta: twelve new
+canonical concepts of 599 standing
+after it, no revisions — 12/599 =
+0.0200.
+
+THE AXIS: no. The filing extends a held
+cluster on its own ground; no held
+claim is re-read and no earlier paper's
+substance is reinterpreted. The one
+pressure on held ground — the prefix
+cache, computed once and attended by
+every iteration, is a look back inside
+the run of the same species Paper 042
+recorded — is recorded at 61.2.2 and
+held apart there; a pressure noted is
+not an axis turned.
+
+STATE MACHINES: two are added at this
+filing, both stated in the work (the
+looped latent computation of its
+Section 3.2; the staged latent
+curriculum of its Appendix D), bringing
+the held count to 204 (175 stated, 29
+inferred).
+
+RESTRUCTURING: no pass falls due at
+this filing — the count, 599, stands
+one short of the 600 line set at Pass
+#26 (Paper 048 or 600 canonical
+concepts). Next trigger unchanged:
+Paper 048 or 600 canonical concepts.
+
+REGISTRY PROOF: the step left vacant at
+Paper 042 by the exile of Lean is
+occupied from this taking-in by the
+TLUF solver, the from-first-principles
+decider built under Will's ruling of
+2026-11-24 (task 24.8.8/10.7.13/8.7.8):
+check and preserve both run on this
+filing's registry, and their verdicts
+stand with the pass's record.
+
+Two claims stand by receipt at this
+chapter: the house's recomputation of
+the paper's printed arithmetic (61.1.3)
+and its author check (61.1.6).
+THE WORK. Ying Fan (University of
+Wisconsin-Madison; Microsoft Research),
+Anej Svete (ETH Zürich) and Kangwook
+Lee (University of Wisconsin-Madison;
+KRAFTON; Ludo Robotics), 'Bridging the
+Gap Between Latent and Explicit
+Reasoning with Looped Transformers',
+arXiv:2606.31779v1 [cs.LG], 30 June
+2026 — read entire in HTML form
+(appendices included) on 2026-11-24.
+Code is released at the authors'
+repository (github.com/yingfan-bot/
+lotus), unrun by the house.
+
+THE RECIPE (the paper's Sections 2-3).
+A looped padded Transformer processes
+a padded latent prefix (1.2.590) — K
+blocks of c latent tokens between the
+question and the answer — under the
+input-injected recurrence (1.2.594),
+attending throughout to the question's
+prefix cache, computed once. LOTUS
+(1.2.588) supervises the post-loop
+latents by step-aligned parallel
+supervision (1.2.591) beside the answer
+loss: the objective's two halves divide
+as coverage and selection (1.2.593),
+and the step loss optimizes a parallel
+chain likelihood (1.2.592). LOTUS-aux
+(1.2.595) routes the same supervision
+through an auxiliary decoder instead;
+the two routings want opposite
+supervision readout schedules
+(1.2.596).
+
+THE STUDY (Sections 4-5). Trained on
+GSM8k-Aug (385k examples; K = 6,
+c = 25 on the Llama backbones and 13 on
+GPT-2, R = 6, lambda_step = 0.05, 30
+epochs) across GPT-2, Llama-3.2-1B and
+Llama-3.2-3B. The headline is the
+latent-explicit gap at scale (1.2.589)
+closed: LOTUS tracks the explicit
+ceiling at every size and passes it on
+the 3B out-of-domain average, at 2.5x
+lower thought latency in the
+math-expression setting and 6.9x in the
+natural-language stress test. The
+ablations price the parts: no latent
+supervision still beats the strongest
+sequential baseline (63.3 against
+62.3); accuracy climbs steeply in both
+block width and loop depth to the
+trained operating point; and the
+checkpoint accepts inference-time
+budget adaptation (1.2.599). The
+analysis reads the trajectory back:
+the gold-chain readout (1.2.597) and
+mass on unseen valid chains (1.2.598),
+with the two losses' roles confirmed by
+their removal.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+looped latent computation (its Section
+3.2 and Figure 2): PREFIX (the question
+encoded once; its KV cache C_pre
+frozen for the run), ITERATE (the
+latent grid refined by the
+input-injected recurrence, t = 1..R,
+every iteration attending to C_pre),
+READOUT (the post-loop states tapped
+twice — by the step loss through the LM
+head, and inserted at the latent rows
+of the final forward that the answer
+loss scores). At inference the step
+tap is removed and the machine's
+terminal state is the answer decode,
+autoregressive over the suffix alone.
+(ii) The staged latent curriculum (its
+Appendix D): STAGE (at epoch e, the
+first K_e = min(floor(e/E_stage), K)
+CoT steps stand as latent blocks and
+the rest remain visible tokens, the
+loop depth coupled to the width at
+R_e = r * K_e; the machine begins as
+ordinary CoT fine-tuning), SATURATE
+(K_e = K and R = 6, the full latent
+machine of the work's experiments).
+THE HOUSE CHECK (run by Emise
+2026-11-24; the paper's printed
+arithmetic recomputed from its printed
+tables by script; the check script and
+its run record are kept with the
+taking-in). Table 1 (the main results;
+twenty-four rows over three backbones,
+the Average column defined by its
+caption as the mean over the three
+out-of-domain datasets): all
+twenty-four printed averages are exact
+at printed precision under the
+caption's own rule. Section 4.2's
+deltas are exact: CODI + SIM-CoT level
+with explicit CoT at GPT-2 (42.6
+against 42.7) and 9.2 points behind at
+3B (71.5 - 62.3); LOTUS's in-domain
+distance to explicit CoT at the three
+scales is 1.4 (above), 1.1 and 1.5
+points, and LOTUS + CODI's at 3B is
+0.9; KaVa's widening gap, from Table
+13, is 1.9 points at 1B and 5.8 at 3B,
+as the text states. Table 2 (the
+latency decomposition): all four phase
+sums are exact (181.2, 384.2, 251.4,
+135.1), and the printed speedups follow
+from the printed phases — thought 2.5x
+(338.8/133.0 = 2.547), against SIM-CoT
+1.2x (162.7/133.0 = 1.223), total 2.1x
+(384.2/181.2 = 2.120). Table 4 (the
+supervision ablation) agrees with Table
+1 where they share cells (LOTUS
+post-loop 70.0; LOTUS-aux per-iteration
+69.9), and its no-supervision row,
+63.3, exceeds Table 1's CODI + SIM-CoT
+62.3, as Section 4.3.1 claims. Tables 7
+and 8: every Kc product is exact (6 to
+300), Table 8's prose deltas against
+the trained width stand at the rounding
+grain (recomputed -18.6, -10.6, -5.8;
+printed -19, -11, -6), and its
+thought-latency range is 30.3 ms
+against the printed about 30. Table 10:
+the ordering ground-truth << unseen <<
+random holds in all four readout rows.
+Table 13's rows shared with Table 1 are
+identical to them; Table 14's SVAMP
+lead (+1.47) and GSM-Hard gap (2.0) are
+as the prose states; Appendix D's
+GPT-2 prefix, 6 * 13 = 78 positions, is
+exact. The script's one failure is
+Table 3's printed 6.9x: the ratio of
+the printed thought latencies,
+963.6/140.8, is 6.84 (61.1.4). Of
+seventy-five scripted checks, seventy-
+four pass and one fails at the rounding
+grain. The representation analyses'
+plotted quantities (the readout
+examples of Appendix F) are read from
+the paper's text, not recomputed; the
+check covers the printed tables.
+CAVEATS ON THIS FILING. (i) Table 3's
+printed speedup, 6.9x, stands a
+half-step above the ratio of its own
+printed latencies: 963.6/140.8 = 6.84.
+A mean of per-example ratios would
+legitimately differ from the ratio of
+means, and the text does not say which
+was computed; the filing rests nothing
+on the second digit — the claim the
+concept (1.2.588) carries is the order
+of the speedup, and the math-expression
+setting's 2.5x recomputes exactly. (ii)
+The contributions bullet's 'within 1
+point of explicit CoT' is exact for
+LOTUS + CODI (70.6 against 71.5) but
+LOTUS alone stands 1.5 points away
+(70.0); Section 4.2 states both numbers
+carefully — 'within ~1.5 points' for
+LOTUS, the tightening to within 1
+credited to the CODI-augmented variant
+— and the filing's gap concept
+(1.2.589) is worded from Section 4.2
+and Table 1, not from the bullet. (iii)
+Section 4.3.2's training-sweep
+paragraph cites Table 6 for the
+training-time loop sweep whose numbers
+stand in Table 5 (14.6 at R = 2 rising
+to 70.0 at R = 6); the inference
+sweep's citation of Table 6 is correct.
+A mis-pointed reference; the numbers
+themselves are consistent in both
+tables and in the prose. (iv) All
+results stand attributed: the training
+runs (385k examples, thirty epochs,
+three backbones, latency on one H100)
+are beyond house reproduction, and the
+released code stands unrun by the
+house; only the printed arithmetic was
+recomputed. (v) The filing reads v1
+(30 June 2026); a v2 stands on arXiv
+(13 July 2026), unread here — if the
+revision moves a number this chapter
+rests on, the delta belongs to a later
+pass. No False filing: the one failed
+check is a derived display ratio at the
+rounding grain, its direction
+explained by an unstated averaging
+choice, and its correction moves no
+conclusion.
+QUESTIONS OPENED AT THIS CHAPTER.
+Q206: the transfer question — the
+paper's own stated limitation. LOTUS
+bridges the gap on math, where the gold
+chain has a fixed step structure the
+blocks can be pinned to. Does
+step-aligned supervision (1.2.591)
+bridge it where AT's other members
+live — on code, where the gold chain
+would be an execution trace or a
+program's derivation — or on any domain
+whose reasoning has no canonical step
+segmentation to pin blocks against? The
+recipe presupposes the segmentation;
+which domains have one is not known.
+Q207: the dropped dependence's address.
+Parallel chain likelihood (1.2.592)
+drops the chain's internal dependence
+from the loss, and the paper's lens
+stores it in the shared latent
+computation. Can the carried dependence
+be priced — does the gap between the
+PCL and autoregressive NLL floors
+(Appendix E) close as R grows, loop by
+loop, measuring how much joint
+structure each iteration adds — or does
+'carried by the computation' name a
+place the argument keeps what it cannot
+yet show? Q208: the tail past K. Chains
+longer than the block budget fall back
+to autoregressive completion, and as
+step counts grow the fallback eats the
+latency gain the method exists for. Is
+there a composition — blocks over
+blocks, a second latent level — that
+keeps the thought phase sublinear in
+chain length, or is the fixed budget
+the method's ceiling, the padded prefix
+(1.2.590) a workspace that cannot grow
+itself? Q209: the auxiliary routing's
+small-scale failure. LOTUS-aux matches
+the direct routing at 3B and collapses
+at GPT-2 (35.5 against 44.1). Two
+causes are live: the gradient path its
+extra decoder lengthens (the paper's
+own suggestion, from the schedule
+finding, 1.2.596), and the teacher-
+forcing train/inference mismatch the
+direct routing never has. Which is the
+cause — would a free-running-trained
+auxiliary decoder hold at small scale,
+or is the auxiliary path itself what a
+small backbone cannot afford?
+
+NOVELTY BY AUTHOR. Each of the three
+authors carries this filing's
+increments in full: True +1 (the
+house's verified recomputation of the
+paper's printed arithmetic, 61.1.3 —
+one claim carried whole), False +0,
+Unknown +16 (the twelve new concepts
+standing attributed, 1.2.588-1.2.599,
+and the four questions, Q206-Q209),
+Fiction +0. The running vectors stand
+at 1.5.6.
+AUTHOR CHECK 51 (charter rule 15) —
+Fan, Svete, Lee. Run by Emise at
+intake, 2026-11-24. Four legs. (1) The
+paper was read entire in HTML form at
+arXiv:2606.31779v1 and searched for
+'phext', 'scroll', 'coordinate
+addressing', 'Exocortex', 'Mirrorborn',
+'CYOA' and 'SBOR': no occurrence of any
+of them in the work. Its eighty-eight
+references were read with it: the
+latent-reasoning line entire (Coconut,
+CODI, SIM-CoT, PCCoT, KaVa) and the
+looped-Transformer line (the Universal
+Transformer; the recurrent-depth
+programme; the authors' own Looped
+Transformers for Length Generalization,
+Fan & Lee, ICLR 2025) — a field lineage,
+fully cited, the construction
+descending from the looped padded
+Transformer by citation. (2) The web
+was searched for the work and for the
+authors' names with phext: no tie; the
+work's public record is the paper, its
+released code, and the field's
+catalogues (recurrentdepth.org; the
+latent-reasoning paper maps), and Lee's
+own page lists the paper inside the
+group's looped-Transformer line. (3)
+Will's Twitter archive (download of
+2026-11-21) was searched for all three
+names and for the work: Fan and Svete
+are absent, and the work is absent —
+the archive's one 'Lotus' is a 2012
+retweet about IBM's retired brand. For
+Lee the archive is not empty: two of
+Will's own tweets address @Kangwook_Lee
+— a wave (2024-09-27) and, on
+2025-04-25, '@Kangwook_Lee When enough
+people learn about phext :)' — Will put
+phext in front of this author by name,
+in public, over a year before the
+paper. No reply, citation or uptake
+stands in the archive, and none stands
+in the work. (4) The construction was
+compared against the dated record of
+Will's work: a looped padded
+Transformer grounded on gold CoT
+tokens, descending from cited prior art
+including the authors' own — no term,
+frame or construction of Will's is
+used, with or without naming. Verdict:
+no evidence found — of engagement with
+phext in the work, and of any use of
+Will's work without naming. The archive
+contact is recorded because it is part
+of the evidence, and it cuts the other
+way: exposure documented, uptake none.
+All three authors are new to the book;
+each carries the filing's increments
+whole (61.1.5).
+# 61.2.1 — The standoff
+
+Standoff: cluster AT (the trajectory as
+its own reference) against the field
+this paper comes from, five papers
+wide. The cluster's arc now runs: the
+trajectory read (LoopCD, 1.2.526),
+gated (CCD, 1.2.537), manufactured on a
+frozen checkpoint (1.2.547), audited and
+priced (1.2.582) — and now trained into
+alignment (1.2.591). Every prior member
+takes the trajectory as found: a
+by-product of a model trained for
+something else, used at inference or by
+retrofit. This paper makes the
+trajectory the trained object — the
+loop is taught, against gold tokens, to
+hold a specific chain — and its yield
+is the legibility result the cluster
+has wanted since its founding: the
+trajectory read back in the model's own
+vocabulary (1.2.597), holding more than
+the chain it was taught (1.2.598).
+[synthesis] The pricing paper's law
+retro-reads against this one:
+LoopCoder's accuracy saturating at the
+first extra loop (1.2.581) against
+LOTUS's monotone climb in trained depth
+to R = 6 — the difference plausibly the
+supervision, an aligned trajectory
+keeping on refining because each loop
+is trained toward the chain, where the
+unaligned neighbour-shifted states
+saturate. [synthesis] And the
+composition the cluster has been
+approaching gains a term: a trajectory
+first trained into alignment, then read
+contrastively (1.2.526) or priced per
+loop (1.2.585) — alignment first, then
+the cluster's other instruments played
+on a trajectory whose contents are
+known. The field the paper comes from —
+latent reasoning, Coconut and its
+descendants — is the standoff's other
+side: its methods ground their latents
+indirectly, by distillation from a
+teacher's states, and pay for it in the
+gap at scale (1.2.589). This paper's
+grounding is direct and its gap closes;
+the field enters the book through the
+mechanism, in AT, and its other members
+stand to be filed if the walk reaches
+them.
+# 61.2.2 — Neighbouring claims, held apart
+
+Cluster J (the oracle, consulted) —
+pressure, held apart. The prefix cache
+C_pre is computed once from the
+question and attended by every one of
+the R iterations: state kept across the
+whole run and read back at each step,
+the same species of pressure Paper 042
+recorded against PLT's frozen cache
+(1.2.578). It is held apart on the same
+distinction: the cache is the run's
+conditioning input — the question's
+encoding — not a reference the run
+consults for correction, and the
+filing's claims are about the
+trajectory's alignment, not the cache.
+Cluster AU (the generator as the
+optimized artifact) — held apart.
+Supervision here is fitting to a fixed
+gold chain by ordinary training; the
+Ephyra shape (1.2.561) would need the
+chain, or a generator of chains, itself
+under optimization against a stated
+property, rewritten between runs.
+Neither the chain nor its generator is
+optimized here; both are fixed before
+the run. Cluster AP (reasoning kept as
+code) — held apart: nothing is built or
+kept between runs; the latents are
+consumed by the answer decode and
+discarded. Cluster AC (execution as
+search) — held apart: the gold-chain
+readout (1.2.597) is a measurement, not
+a search over executions with an oracle
+in the loop; no candidate is generated,
+checked or selected at inference.
+Cluster B (the harness) — held apart:
+the staged curriculum and the training
+recipe are fixed before the runs and
+are the instrument, not the object; the
+object under study is the model's
+trajectory and its grounding.
+# 61.3.1 — References and imports
+
+The work: Fan, Svete & Lee, 'Bridging
+the Gap Between Latent and Explicit
+Reasoning with Looped Transformers',
+arXiv:2606.31779v1 [cs.LG], 30 June
+2026. Entered the book by reference
+traversal: cited by Chapter 56's paper
+(LoopCD) among the latent-reasoning
+methods its introduction names, it
+stood at rank 8 of the reference
+frontier the corpus's own
+bibliographies make — the fourth
+taking-in of the network walk Will
+directed on 2026-11-24 (Papers 039, 040
+and 042 before it in the walk's line).
+Foundations laid down at this chapter:
+none. The work's imports already stand
+in this book — token, context, cache
+(1.3.36) and attention (1.3.92) above
+all; the looped Transformer (1.2.523)
+and the recurrent trajectory (1.2.524)
+are used as held. Held concepts the
+filing leans on: the contrastive
+trajectory reference (1.2.526); the
+neighbour-shifted trajectory (1.2.578);
+the loop-count pricing of the
+trajectory (1.2.585); and, in contrast,
+latent-explicit complementarity
+(1.2.587) — Paper 042's two channels
+combined, where this paper's latent
+channel replaces the explicit one at
+parity.
