@@ -26761,6 +26761,15 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 038
+(2026-11-24): the phext stands at 1,352
+scrolls — 1,352 entries in the registry:
+True 533 (436 by stipulation, 97 by
+verification), Unknown 810 (707 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+536.
+
 The counts at the drawing of Paper 037
 (2026-11-24): the phext stands at 1,326
 scrolls and the living registry exact at
