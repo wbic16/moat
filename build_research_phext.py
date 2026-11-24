@@ -29246,6 +29246,15 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 043
+(2026-11-24): the phext stands at 1,464
+scrolls — 1,464 entries in the registry:
+True 551 (443 by stipulation, 108 by
+verification), Unknown 904 (801 attributed,
+60 synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7. Canonical concepts:
+599.
+
 The counts at the drawing of Paper 042
 (2026-11-24): the phext stands at 1,443
 scrolls — 1,443 entries in the registry:
@@ -30239,6 +30248,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/60.1.3 — Paper 042 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 2's eighteen row averages under the caption's own rule -- seventeen exact, the R = 4 row's cells averaging 35.7 against the printed 34.3, direction undetermined, nothing resting on it; headline deltas exact; Table 4's five deltas exact and its instruct row agreeing with Table 2 on the shared benchmarks; Section 4.3's single-digit loop-alone gains verified there; Table 3's output-shift and effective-rank maxima at loop 2, its step-size maximum at loop 4 unmarked; Table 6's shares summing to 99.9, the rounding grain; Appendix B's configuration recomputing to about 7.2B parameters against the printed approximately 7B) [verified]
 - 1.1.1/1.1.1/60.1.6 — Paper 042 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/60.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/61.1.3 — Paper 043 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's twenty-four out-of-domain averages exact under the caption's own rule; Section 4.2's deltas exact, including the 9.2-point gap at 3B and LOTUS's 1.4/1.1/1.5 distances; Table 2's phase sums exact and its speedups following; Table 4 agreeing with Table 1 on shared cells; Tables 7-8's Kc products exact, Table 8's deltas at the rounding grain; Table 10's ordering holding in all four rows; Table 13's shared rows identical to Table 1's; Table 14's SVAMP lead and GSM-Hard gap as stated; Appendix D's prefix 78 exact; the one failure Table 3's printed 6.9x against the ratio of its printed latencies, 6.84, a caveat at 61.1.4) [verified]
+- 1.1.1/1.1.1/61.1.6 — Paper 043 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Will's archive holds two of his tweets addressed to the senior author, phext named to him in 2025 -- exposure documented, uptake none [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -30832,6 +30843,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.585 — Concept: per-loop diagnostic lenses. [attributed]
 - 1.1.1/1.1.1/1.2.586 — Concept: the matched loop-count [attributed]
 - 1.1.1/1.1.1/1.2.587 — Concept: latent-explicit [attributed]
+- 1.1.1/1.1.1/1.2.588 — Concept: LOTUS (Looped Transformers [attributed]
+- 1.1.1/1.1.1/1.2.589 — Concept: the latent-explicit gap at [attributed]
+- 1.1.1/1.1.1/1.2.590 — Concept: the padded latent prefix. [attributed]
+- 1.1.1/1.1.1/1.2.591 — Concept: step-aligned parallel [attributed]
+- 1.1.1/1.1.1/1.2.592 — Concept: parallel chain likelihood [attributed]
+- 1.1.1/1.1.1/1.2.593 — Concept: coverage and selection. Paper [attributed]
+- 1.1.1/1.1.1/1.2.594 — Concept: the input-injected recurrence. [attributed]
+- 1.1.1/1.1.1/1.2.595 — Concept: LOTUS-aux. Paper 043's [attributed]
+- 1.1.1/1.1.1/1.2.596 — Concept: the supervision readout [attributed]
+- 1.1.1/1.1.1/1.2.597 — Concept: the gold-chain readout. Paper [attributed]
+- 1.1.1/1.1.1/1.2.598 — Concept: mass on unseen valid chains. [attributed]
+- 1.1.1/1.1.1/1.2.599 — Concept: inference-time budget [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -31141,6 +31164,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/60.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
 - 1.1.1/1.1.1/60.2.1 — The standoff — Paper 042 (Chapter 60) against the book [attributed]
 - 1.1.1/1.1.1/60.2.2 — Neighbours weighed and held apart, as [attributed]
+- 1.1.1/1.1.1/61.1.1 — Paper 043 delta: LOTUS -- the latent trajectory trained into alignment with the gold CoT chain (Fan, Svete & Lee, arXiv:2606.31779) -- twelve concepts (1.2.588-1.2.599), no revision of held concepts, cluster AT extended a fourth time (the trajectory trained: blocks pinned to gold steps and supervised through the model's own head, the chain read back from the post-loop states), no foundation and no defined word, two claims by receipt (the house recomputation of the paper's printed arithmetic at 61.1.3; the author check at 61.1.6), a network taking-in (rank 8 of the reference frontier), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/61.1.2 — THE WORK. Ying Fan (University of [attributed]
+- 1.1.1/1.1.1/61.1.4 — CAVEATS ON THIS FILING. (i) Table 3's [attributed]
+- 1.1.1/1.1.1/61.1.5 — QUESTIONS OPENED AT THIS CHAPTER. [attributed]
+- 1.1.1/1.1.1/61.2.1 — 61.2.1 — The standoff [attributed]
+- 1.1.1/1.1.1/61.2.2 — 61.2.2 — Neighbouring claims, held apart [attributed]
+- 1.1.1/1.1.1/61.3.1 — 61.3.1 — References and imports [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
