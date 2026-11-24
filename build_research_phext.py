@@ -27541,6 +27541,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.362 — Foundation: an Elo rating. A number kept [stipulation]
 - 1.1.1/1.1.1/1.3.363 — Foundation: the first principal component. [stipulation]
 - 1.1.1/1.1.1/1.3.364 — Defined word: placement. The dataset's own [stipulation]
+- 1.1.1/1.1.1/1.3.365 — Foundation: pass@k. A way of scoring a [stipulation]
+- 1.1.1/1.1.1/1.3.366 — Foundation: the Jensen-Shannon divergence. [stipulation]
+- 1.1.1/1.1.1/1.3.367 — Defined word: coda. The word as the [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -27687,6 +27690,9 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/55.1.3 — Paper 037 house verification: the release's headline arithmetic checked against its own data files by Emise's counts of 2026-11-24 (7,262 tasks; 30/134/321/6,777 by level; 6 domains, 34 fields, 318 subfields; 140 work activities; 26,803 ratings; 90,583 substeps streamed and counted; 43,458 researcher rows) [verified]
 - 1.1.1/1.1.1/55.1.6 — Paper 037 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
 - 1.1.1/1.1.1/55.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
+- 1.1.1/1.1.1/56.1.3 — Paper 038 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (every delta and mean delta of Tables 1(a), 1(b), 3(b) and A6 exact at printed precision; Table A7's seven FLOP multipliers exact from their head and coda shares; Table A9's six half-depth fractions and removed shares consistent at printed precision, removed shares 22.5% to 48.2%; Appendix C.1's improvement counts 6 of 10 and 9 of 10 as stated; one tension: Table A5's caption overstates its Looped-Qwen3 MMLU-Pro cell by one displayed unit) [verified]
+- 1.1.1/1.1.1/56.1.6 — Paper 038 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake [verified]
+- 1.1.1/1.1.1/56.3.1 — Standoff references for its chapter: the foundation coordinates that the claims of the chapter depend on (pointers only, no claim of their own) [stipulation]
 """),
     ("scroll", """# Registry: False
 
@@ -28215,6 +28221,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.520 — Concept: the AI-completion Elo — every [attributed]
 - 1.1.1/1.1.1/1.2.521 — Concept: the work activity — SciNet's [attributed]
 - 1.1.1/1.1.1/1.2.522 — Concept: the researcher census — SciNet's [attributed]
+- 1.1.1/1.1.1/1.2.523 — Concept: the looped Transformer — the [attributed]
+- 1.1.1/1.1.1/1.2.524 — Concept: the recurrent trajectory. For one [attributed]
+- 1.1.1/1.1.1/1.2.525 — Concept: contrastive decoding. A decoding [attributed]
+- 1.1.1/1.1.1/1.2.526 — Concept: LoopCD. Paper 038's method: [attributed]
+- 1.1.1/1.1.1/1.2.527 — Concept: LoopCD-Logits. The logit-space [attributed]
+- 1.1.1/1.1.1/1.2.528 — Concept: LoopCD-Hidden. The hidden-space [attributed]
+- 1.1.1/1.1.1/1.2.529 — Concept: the guidance strength. The [attributed]
+- 1.1.1/1.1.1/1.2.530 — Concept: the weak-to-strong trajectory. [attributed]
+- 1.1.1/1.1.1/1.2.531 — Concept: the two parts of the contrast. [attributed]
+- 1.1.1/1.1.1/1.2.532 — Concept: the concentration on close [attributed]
+- 1.1.1/1.1.1/1.2.533 — Concept: depth halving at held accuracy. [attributed]
+- 1.1.1/1.1.1/1.2.534 — Concept: coda attenuation. What a coda [attributed]
+- 1.1.1/1.1.1/1.2.535 — Concept: the completed-iteration [attributed]
+- 1.1.1/1.1.1/1.2.536 — Concept: burn-in under noise [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -28494,6 +28514,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/55.1.5 — Paper 037 — the delta: what the model takes in [attributed]
 - 1.1.1/1.1.1/55.2.1 — Paper 037 — synthesis: science, spaghettified [synthesis] [synthesis]
 - 1.1.1/1.1.1/55.2.2 — Paper 037 — Open questions Q183-Q185 [open]
+- 1.1.1/1.1.1/56.1.1 — Paper 038 delta: Decoding Looped Transformers Better for (Almost) Free (Liu, Zheng, Chen, Dilip, Bai, Jiao, Wang & Zhang) -- fourteen concepts (1.2.523-1.2.536), no revision of held concepts, cluster AT founded (the trajectory as its own reference: contrastive decoding along the recurrence), one claim by receipt (the house check of the paper's internal arithmetic at 56.1.3), a Will-posted taking-in outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/56.1.2 — Paper 038 — the formal core: the loop, the contrast, and the machines it runs [attributed]
+- 1.1.1/1.1.1/56.1.4 — Paper 038 — the results, as claimed, and the work's limits [attributed]
+- 1.1.1/1.1.1/56.1.5 — Paper 038 — the delta: what the model takes in [attributed]
+- 1.1.1/1.1.1/56.2.1 — Paper 038 — synthesis: the cheapest aligned pair is the one already computed [synthesis] [synthesis]
+- 1.1.1/1.1.1/56.2.2 — Paper 038 — Open questions Q186-Q189 [open]
 """),
     ("scroll", """# Registry: Fiction
 
