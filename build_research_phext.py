@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v51 (after Paper 037, 2026-11-24)
+    ("scroll", """# World-model narrative — v52 (after Paper 038, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1772,6 +1772,28 @@ crosses 520, so Restructure Pass #24 runs
 inside the taking-in and finds nothing to
 merge, split or retire. Author check: no
 evidence.
+
+Paper 038: Decoding Looped Transformers
+Better for (Almost) Free — Weihao Liu and
+seven co-authors at Apple, posted by Will
+as a bare link. A looped Transformer reads
+out a prediction after every recurrent
+iteration and ordinary decoding keeps only
+the last; LoopCD contrasts the final state
+against the first, steering each token by
+the direction recurrence itself travelled
+— no second model, no training. The gains
+are large where decisions are close, and
+they let the loop run at half its
+iterations for 22.5% to 48.2% fewer FLOPs.
+The house checked the paper's arithmetic
+against its own tables and found it exact,
+bar one caption that overstates its table
+by a single displayed unit. Filed as
+Chapter 56, founding cluster AT, the
+trajectory as its own reference — the
+book's first country of decoding. Author
+check: no evidence.
 """),
     ("scroll", """# Source index
 
@@ -2685,6 +2707,15 @@ SciNet: The Anatomy of Science [dataset]
 v1.10.0; site anatomyofscience.com, 2026).
 Chapter: 1.1.1/1.1.1/55.1.x (synthesis at
 55.2.x)
+
+Paper 038: Weihao Liu, Huangjie Zheng,
+Tianrong Chen, Rohit Dilip, Richard He
+Bai, Yizhu Jiao, Yuyang Wang, Ruixiang
+Zhang, Decoding Looped Transformers
+Better for (Almost) Free
+(arXiv:2610.02185v1 [cs.LG], 2026).
+Chapter: 1.1.1/1.1.1/56.1.x (synthesis at
+56.2.x)
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -3880,6 +3911,36 @@ moves. The estimate HOLDS (Paper 037,
 036: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
 is ledger bookkeeping, not calibration
 evidence.
+
+Paper 038 is a Will-posted taking-in,
+outside the sample; no seal stands for it
+and no score is computed. Its Novelty
+Index is computed from the filed delta as
+ledger bookkeeping: 14 new canonical
+concepts of 536 (no revisions), 14/536 =
+0.0261. The paper founds cluster AT, the
+trajectory as its own reference. The
+gates, argued on the evidence of this
+filing: TRUE is exercised by the house's
+own check of the paper's internal
+arithmetic (56.1.3) and was already met —
+a met gate does not move for being
+exercised again. UNKNOWN is exercised on
+wholly new ground and was already met.
+FALSE is not exercised: the one tension
+the check found — a caption overstating
+its table by one displayed unit (56.1.4) —
+files as a caveat against the caption's
+phrasing, not as a refuted claim the model
+carried, and the appendix's own accurate
+count stands in its place; no False
+filing arises and the gate stays where it
+stood. FICTION is untouched. No gate
+moves. The estimate HOLDS (Paper 038,
+~75%, 68-82): 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ (prior, Paper
+037: ~75%, 68-82: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜). The bar
+is ledger bookkeeping, not calibration
+evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -3939,7 +4000,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (522 canonical concepts after Paper 037)
+CLUSTERS (536 canonical concepts after Paper 038)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -6263,6 +6324,38 @@ filed, the kinships being of shape, not of
 claim. Standoff map for cluster AS
 (1.2.509-1.2.522): foundations
 1.3.361-1.3.363, defined word 1.3.364.
+
+CLUSTER AT — THE TRAJECTORY AS ITS OWN
+REFERENCE: CONTRASTIVE DECODING ALONG THE
+RECURRENCE (founded at Paper 038,
+2026-11-24): 1.2.523 the looped
+Transformer; 1.2.524 the recurrent
+trajectory; 1.2.525 contrastive decoding;
+1.2.526 LoopCD; 1.2.527 LoopCD-Logits;
+1.2.528 LoopCD-Hidden; 1.2.529 the guidance
+strength; 1.2.530 the weak-to-strong
+trajectory; 1.2.531 the two parts of the
+contrast; 1.2.532 the concentration on
+close decisions; 1.2.533 depth halving at
+held accuracy; 1.2.534 coda attenuation;
+1.2.535 the completed-iteration reference;
+1.2.536 burn-in under noise initialization.
+A field the book had not entered: no
+concept before this filing was a decoding
+rule, and none steered a final prediction
+by an earlier prediction of the same token
+from the same network. Neighbours weighed
+and held apart at the founding (56.1.5):
+J (the look back inside a run — states
+kept for the forward pass itself, not for
+a contrast of readouts), AP (reasoning
+kept as code — an artifact built between
+runs; here nothing is built or kept), B
+(a harness reshaped while running; here
+the model is untouched and only the
+readout moves). Standoff map for cluster
+AT (1.2.523-1.2.536): foundations
+1.3.365-1.3.366, defined word 1.3.367.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -7691,6 +7784,38 @@ headline arithmetic against its own files
 this size the tracker has run on a work
 that is not a proof, and it landed exact
 on every count.
+
+Paper 038 (2026-11-24), a Will-posted
+taking-in, carries no seal and no score:
+the skim was never asked to foresee it,
+and the signs above are not moved by it.
+Its Index is entered on the trend as an
+unscored point: 14 new concepts of 536,
+0.0261, a founding of the same size as the
+far foundings of the sample's late papers.
+The sample stands closed at twelve of
+twelve with its verdict computed and
+standing (FALSE, at the Paper 036 entry
+above); the rolling mean of the Index miss
+over the last ten scored papers stands
+unchanged at 0.0121, there being no new
+scored paper to move it. What the detector
+notes in this taking-in is of another
+kind: the filing's one receipt — the
+house's check of the paper's internal
+arithmetic (56.1.3) — is a verification of
+a new shape for the tracker: not a count
+of a work's files but a recomputation of
+its printed claims against its printed
+tables, which landed exact at every point
+checked, bar one caption's overstatement
+of a single displayed unit. Consistency is
+not verification of the benchmarks
+themselves, and the filing keeps them
+attributed; but a paper whose arithmetic
+disagrees with itself would have been
+caught here, and that is a gate the
+tracker did not hold before this filing.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -20897,6 +21022,304 @@ tasks per hundred of these researchers,
 and the site's geography counts AI papers
 against them. Source: Paper 037 (README.md,
 researchers.csv)."""),
+       ("scroll", """Concept: the looped Transformer — the
+object of Paper 038. A Transformer that
+runs one shared block of layers again and
+again: the block's parameters are stored
+once, and depth is bought with repetitions
+(recurrent iterations) instead of
+parameters. Families differ in what loops:
+Ouro repeats its whole decoder stack;
+Huginn, Parcae and Looped-Qwen3 repeat a
+middle block between fixed layers before
+it (the prelude) and after it (the coda,
+1.3.367). Each iteration takes the state
+the last one left and refines it, so one
+network holds a whole trajectory of states
+(1.2.524) for a single input. The lineage
+as the paper gives it: Dehghani et al.
+2019, and the latent-reasoning families of
+2025-2026 (Zhu et al.; Geiping et al.;
+Prairie et al.; Chen et al.). Source:
+Paper 038."""),
+    ("scroll", """Concept: the recurrent trajectory. For one
+input prefix, the states h_0, h_1, ..., h_R
+a looped Transformer (1.2.523) passes
+through: h_0 the block's starting state,
+each later state one more application of
+the shared block, h_R the state the output
+layers read. Every state on the trajectory
+can be sent through the same coda and
+head, and each yields a distribution over
+the same next token — the states differ
+only in how much computation stands behind
+them. Ordinary decoding keeps h_R and
+throws the rest away. The trajectory is
+the paper's raw material: a sequence of
+predictions of rising strength from a
+single network (1.2.530), and the store
+LoopCD (1.2.526) draws its reference from.
+Source: Paper 038."""),
+    ("scroll", """Concept: contrastive decoding. A decoding
+rule (Li et al. 2023): take a strong
+predictor's distribution and a weaker,
+aligned reference's, and move the choice
+away from the reference — in logit form,
+z' = z_s + w(z_s - z_w) — so what the
+strong predictor knows that the weak one
+does not is amplified. The reference must
+be aligned: the same vocabulary, the same
+task, the same kinds of errors made more
+strongly. The known ways of getting one
+all cost something: a second, smaller
+model; a perturbed prompt (context-aware
+decoding); an intermediate layer of the
+same dense model (DoLa). Kin in diffusion
+models: classifier-free guidance and
+autoguidance, which contrast a model
+against a degraded version of itself.
+Paper 038's move is to find the pair
+inside one recurrent trajectory (1.2.526).
+Source: Paper 038 (the lineage as the
+paper states it)."""),
+    ("scroll", """Concept: LoopCD. Paper 038's method:
+contrastive decoding (1.2.525) whose weak
+and strong predictors are two states of
+one looped Transformer (1.2.523) on one
+prefix — the first recurrent state h_1 as
+the weak reference, the final state h_R as
+the strong prediction — the pair the
+recurrence supplies aligned, for no extra
+model and no training. The guided
+prediction continues the change recurrence
+itself made from the first state to the
+last. Two forms, by where the contrast is
+applied: in logit space (1.2.527) and in
+hidden space (1.2.528); one strength, set
+two ways (1.2.529). Reported across four
+families (Ouro, Huginn, Parcae,
+Looped-Qwen3): gains at full depth on
+reasoning, code and scoring suites, and
+accuracy held at half the iterations
+(1.2.533). Source: Paper 038."""),
+    ("scroll", """Concept: LoopCD-Logits. The logit-space
+form of LoopCD (1.2.526): both states pass
+through the coda and head, and the
+contrast is taken between the two logit
+vectors: z' = z_R + w(z_R - z_1). The cost
+is one extra pass through the layers after
+the loop — a FLOP multiplier of 1.010 to
+1.306 across the paper's families, set by
+how much of the network sits after the
+loop (nothing for Ouro; a seventeen-layer
+frozen tail for Looped-Qwen3). In
+probability form the update is
+p'(v) proportional to p_s(v) raised
+against the ratio (p_s(v)/p_w(v))^w. It
+carries the paper's headline reasoning
+gain — Ouro-2.6B-Thinking, AIME 2024
+pass@1 (1.3.365) from 61.88% to 73.33%
+under the adaptive rule — and it is the
+only form the adaptive strength rule
+(1.2.529) can serve, since it computes the
+unguided logits that rule reads. Source:
+Paper 038."""),
+    ("scroll", """Concept: LoopCD-Hidden. The hidden-space
+form of LoopCD (1.2.526): the contrast is
+taken before the output layers,
+h' = h_R + w(h_R - h_1), and the combined
+state passes through the coda and head
+once — the baseline's single output pass,
+so the form adds no output computation at
+all (a FLOP multiplier of 1.000 in the
+paper's accounting). Its reference must be
+a post-burn-in state where the recurrence
+starts from noise (1.2.536), and its
+strength is fixed only: the adaptive rule
+would need the unguided output pass this
+form exists to avoid. What it keeps of the
+logit form's gain depends on the coda it
+must cross (1.2.534); on Huginn it carries
+the paper's largest code gain (HumanEval
+pass@1 from 22.56% to 31.71%). Source:
+Paper 038."""),
+    ("scroll", """Concept: the guidance strength. The
+coefficient w >= 0 of a LoopCD update
+(1.2.526): how far past the final
+prediction the contrast extrapolates.
+w = 0 is ordinary decoding; w < 0 walks
+back toward the weak reference and
+degrades accuracy everywhere the paper
+looks, reaching the reference's own
+accuracy at w = -1 — the symmetry that
+certifies the contrast vector as the
+direction of improvement. Two rules set
+it. Fixed: one constant per setting —
+about 0.5 for scoring, 0.2 to 0.3 for
+generation, whose window is narrower
+because early shifts compound across a
+generated prefix. Adaptive (logit form
+only): w = w_max [1 - (p_(1) - p_(2))],
+from the top-two probability margin of the
+unguided prediction — full strength on
+contested tokens, withheld as one
+candidate settles the question. Source:
+Paper 038."""),
+    ("scroll", """Concept: the weak-to-strong trajectory.
+The premise LoopCD (1.2.526) stands on,
+and the paper's measurement of it: read
+alone, the first recurrent state's
+prediction trails the final state's by 4.0
+to 23.7 points on the paper's
+seven-benchmark mean, and the prediction
+climbs steadily across iterations — one
+network holding a graded family of
+predictors. The movement is front-loaded:
+the divergence (1.3.366) from the final
+prediction falls from 0.71 bits after
+Ouro-1.4B's first pass to 0.013 after its
+third, and from 3.0 nats after Huginn's
+first step to 0.04 after its sixteenth.
+And the gain a reference buys tracks its
+disagreement with the final prediction,
+not its own accuracy: Huginn's first state
+disagrees on 51.3% of questions and buys
+3.07 points; its sixteenth, nearly as
+accurate as the final, disagrees on 7.3%
+and buys 0.17. What the reference supplies
+is a direction, priced by how far the
+trajectory still had to travel. Source:
+Paper 038."""),
+    ("scroll", """Concept: the two parts of the contrast.
+The paper's decomposition of the logit
+contrast z_R - z_1: a part parallel to
+z_R, which rescales all logits together —
+a temperature change, preserving the order
+of tokens — and a part orthogonal to z_R,
+which changes relative distances and so
+re-ranks tokens. Measured on HellaSwag,
+the orthogonal part alone matches or beats
+the whole update (Ouro-1.4B +1.72 against
++0.76 at w = 0.5; Ouro-2.6B +2.27 against
++1.56): the gain is re-ranking, not
+sharpening. The hidden form (1.2.528),
+read through a final normalization that
+discards magnitude, is in effect the
+orthogonal part alone — its answers
+diverge from the pure re-ranking's on 205
+of 10,042 verdicts, from the full update's
+on 508, and its update vector stands at
+cosine 0.96 to the re-ranking part against
+0.25 to the whole. Whether the parallel
+part helps is benchmark-dependent: it
+costs on HellaSwag and pays on
+ARC-Challenge. Source: Paper 038."""),
+    ("scroll", """Concept: the concentration on close
+decisions. Where LoopCD's gains land: the
+update can only flip a decision whose
+top-two gap the push exceeds, so settled
+predictions stand untouched and the
+undecided move. Grouped in fifths by the
+unguided prediction's confidence, the
+least confident fifth takes +6.4 to +13.3
+points across the paper's models on
+ARC-Challenge and the most confident at
+most +0.4; between 3.9% and 14.9% of
+answers change at all, and the net gain
+(2.1 to 3.5 points) is the excess of fixed
+over broken among the close ones. This is
+the dynamic the adaptive strength rule
+(1.2.529) is built to serve, and its
+shadow is overshoot: at w = 1.0 the push
+reaches settled fifths and flips corrected
+answers back, so the least-confident
+fifth's own gain falls (Ouro-1.4B +6.4 at
+w = 0.5, +3.9 at w = 1.0). Source:
+Paper 038."""),
+    ("scroll", """Concept: depth halving at held accuracy.
+The paper's efficiency result: because
+guidance buys accuracy at fixed depth, the
+depth can be spent instead. At half the
+recurrent iterations, LoopCD matches or
+beats the unguided full-depth model on the
+seven-benchmark mean in all six settings
+tried (Huginn, Parcae, Looped-Qwen3) —
+Huginn at sixteen of thirty-two iterations
+stands +1.02 points above its full-depth
+baseline under the logit form and +0.51
+under the hidden form — at 0.52 to 0.78 of
+the full forward FLOPs, a saving of 22.5%
+to 48.2%. The saving is bounded by the
+loop's share of the pass, and the logit
+form pays back its readout layers; the
+unguided halved model loses 0.17 to 1.29
+points, which is the deficit guidance
+closes. Source: Paper 038."""),
+    ("scroll", """Concept: coda attenuation. What a coda
+(1.3.367) does to a contrast injected
+before it: each post-loop layer damps the
+guided direction, so the hidden form's
+(1.2.528) kept share of the logit form's
+gain falls as the coda deepens — Huginn,
+two coda layers: 0.83 gained against the
+logit form's 0.74, the hidden form ahead;
+Parcae-1.3B, eight: 0.85 against 1.38,
+about sixty per cent kept. At the
+zero-coda extreme (Ouro) the relation
+inverts: with only a normalization between
+state and head, the hidden update moves
+the output distribution further than the
+logit update at the same strength, and its
+best strength sits lower. The same damping
+reads in divergence (1.3.366): at fixed w
+the hidden form's output divergence
+exceeds the logit form's in Ouro and falls
+below it behind a coda. Source: Paper 038."""),
+    ("scroll", """Concept: the completed-iteration
+reference. The paper's boundary on what
+may serve as a contrastive reference in a
+looped model: only states at the end of a
+complete iteration. Inside a pass the
+prediction drifts wildly — the divergence
+(1.3.366) from the final prediction spikes
+to 0.57-0.84 bits across a pass's inner
+layers even in the last pass — and
+sweeping inner layers as references costs
+up to 20.6 and 24.9 points below ordinary
+decoding on the two Ouro models, where the
+completed first state gains 2.1 and 2.6.
+The contrast with dense models is the
+point: layer-contrast methods (DoLa, at
+1.2.525) work because a dense network's
+layers are trained exit points; a loop's
+inner layers are not exits at all. The
+axis of contrast in a looped model is
+time — completed iterations — not depth
+within a pass. Source: Paper 038."""),
+    ("scroll", """Concept: burn-in under noise
+initialization. Huginn starts its
+recurrent state from Gaussian noise, and
+its early trajectory is the noise being
+removed: the state moves on a sphere of
+near-constant norm (76.4, spread 0.05)
+along a path six times longer than its net
+displacement — a random walk, for every
+one of the 1,172 ARC-Challenge questions
+measured. The first hidden state is
+therefore dominated by the noise-removal
+step, and contrasting it in hidden space
+amplifies unprojected noise: the hidden
+form's gain at the first state is -0.58
+points, peaking instead at the sixth state
+(+0.83). The logit form is immune at the
+same state, because the coda and head
+project the noise away before the contrast
+is taken. The paper's rule: a hidden-space
+reference is chosen after burn-in, by the
+model's initialization — deterministic
+starts (Parcae, Looped-Qwen3) use the
+first state in both spaces. Source:
+Paper 038."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -21043,6 +21466,9 @@ Ext; a Frechet space and strict exactness.
 Added with Paper 037 (2026-11-24):
 foundations 1.3.361-1.3.363 — O*NET; an
 Elo rating; the first principal component.
+Added with Paper 038 (2026-11-24):
+foundations 1.3.365-1.3.366 — pass@k; the
+Jensen-Shannon divergence.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -25593,6 +26019,52 @@ task is different work in different
 subfields. A task with many placements
 carries many times and many ratings, one
 per placement. Source: Paper 037."""),
+       ("scroll", """Foundation: pass@k. A way of scoring a
+model that answers by sampling: draw
+answers to one problem independently; the
+score is the share of problems where at
+least one of k draws is right. Estimated
+without bias from n draws per problem by
+counting, for each problem, the chance
+that a k-subset of the draws holds a right
+answer. pass@1 is the single-draw score;
+pass@10 rewards coverage — a model can
+raise it by spreading its answers across
+problems even while each single answer
+grows less likely to be right, a split
+Paper 038 catches in the open (its
+Looped-Qwen3 block). Builds on: sampling,
+probability, counting. Source: Paper 038."""),
+    ("scroll", """Foundation: the Jensen-Shannon divergence.
+A measure of how far apart two probability
+distributions stand: take their average
+distribution, measure each one's
+Kullback-Leibler divergence from that
+average, and halve the sum. Unlike the
+Kullback-Leibler divergence it is
+symmetric — the distance from P to Q
+equals the distance from Q to P — and
+bounded: at most 1 bit when logarithms are
+base 2, so it reads as a fraction of one
+yes-no question. Paper 038 uses it as the
+ruler for how far an intermediate
+prediction stands from the final one.
+Builds on: probability distribution,
+logarithm. Source: Paper 038."""),
+    ("scroll", """Defined word: coda. The word as the
+looped-Transformer literature uses it,
+filed by the tracker at Paper 038: the
+fixed layers that stand after a recurrent
+block and before the output head — the
+readout a looped model's states must cross
+to become predictions. Its partner word is
+prelude, the fixed layers before the
+block. A model's coda depth prices what a
+signal injected before it keeps (1.2.534),
+and whether an early state can be read out
+at all for the logit form of LoopCD
+(1.2.527) is set by what its coda costs.
+Source: Paper 038."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -31191,7 +31663,50 @@ not narrate is priced by inference at the
 higher levels and missed at the subfield
 level — the machine sees the literature's
 self-portrait, not the work. Home:
-55.1.2; concept 1.2.516. [stated]"""),
+55.1.2; concept 1.2.516. [stated]
+
+CHAPTER 56 (Paper 038 — Decoding Looped
+Transformers Better for (Almost) Free)
+
+M1 — the LoopCD decoding loop (the paper's
+Sections 2-3). States, per token: ITERATED
+(the shared block applied R times from
+h_0; the first state h_1 kept aside); READ
+OUT (the final state through coda and
+head; the logit form reads h_1 out too);
+CONTRASTED (Eq. 2 in hidden space or Eq. 3
+in logit space, at strength w); GATED (the
+adaptive form only: w set from the
+unguided prediction's top-two margin,
+Eq. 4); EMITTED (the token drawn from the
+guided distribution, and the loop returns
+to ITERATED for the next token). The gap
+named for the machine: it trusts the
+first state as the weak pole — where the
+recurrence starts from noise, the hidden
+form's contrast amplifies the noise it
+means to subtract, and the reference must
+wait for burn-in (1.2.536). Home: 56.1.2;
+concepts 1.2.526, 1.2.527, 1.2.528,
+1.2.529. [stated]
+
+M2 — the depth-halving substitution (the
+paper's Section 4.3 and Appendix D).
+States: FULL DEPTH (the unguided baseline
+set at R iterations); HALVED (the loop run
+at R/2 unguided, its deficit measured —
+0.17 to 1.29 points on the scoring mean);
+GUIDED AT HALF (LoopCD applied at the
+halved depth, the deficit closed in all
+six settings); ACCOUNTED (the forward
+FLOPs taken as a fraction of the full
+pass, guidance overhead included — 0.52 to
+0.78). The gap named for the machine: its
+savings are bounded by the loop's share of
+the pass — a model whose work sits outside
+the loop has little to halve, and the
+logit form pays its readout back. Home:
+56.1.2; concept 1.2.533. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -31611,14 +32126,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 037: 192 state machines are held
-(163 stated, 29 inferred). The filing adds
-five, all stated in the work: the taxonomy
-descent (55.1.2), the paper-expansion
-pipeline (55.1.2), the rating machine
-(55.1.2), the decomposition-and-timing
-machine (55.1.2), and the prevalence
-judging machine (55.1.2).
+After Paper 038: 194 state machines are held
+(165 stated, 29 inferred). The filing adds
+two, both stated in the work: the LoopCD
+decoding loop (56.1.2), and the
+depth-halving substitution (56.1.2).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -31902,6 +32414,13 @@ working word, filed as a defined word. Its
 foundations are three: O*NET (1.3.361); an
 Elo rating (1.3.362); and the first
 principal component (1.3.363).
+
+Paper 038 coined one word for the register:
+coda (1.3.367) — the looped-Transformer
+literature's own working word, filed as a
+defined word. Its foundations are two:
+pass@k (1.3.365); and the Jensen-Shannon
+divergence (1.3.366).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -31922,7 +32441,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 55.3.1 — 54 of them). The raw
+3.3.1, and so on to 56.3.1 — 55 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -32967,9 +33486,51 @@ check stands at 55.1.6. Restructure Pass
 splits, nothing retired — its record
 stands at 1.1.5.
 
+
+
+PAPER 038 (2026-11-24) — Decoding Looped
+Transformers Better for (Almost) Free
+(Liu, Zheng, Chen, Dilip, Bai, Jiao, Wang,
+Zhang), a training-free contrastive
+decoding method for looped Transformers:
+the final recurrent state contrasted
+against the first, in logit space at one
+extra readout or in hidden space at none,
+across the Ouro, Huginn, Parcae and
+Looped-Qwen3 families. Chapter 56. Cluster
+AT founded — the trajectory as its own
+reference: the looped Transformer; the
+recurrent trajectory; contrastive
+decoding; LoopCD; LoopCD-Logits;
+LoopCD-Hidden; the guidance strength; the
+weak-to-strong trajectory; the two parts
+of the contrast; the concentration on
+close decisions; depth halving at held
+accuracy; coda attenuation; the
+completed-iteration reference; burn-in
+under noise initialization. Two
+foundations laid down: pass@k (1.3.365)
+and the Jensen-Shannon divergence
+(1.3.366). One word filed by the tracker:
+coda (1.3.367). No revision of held
+concepts. One claim stands by receipt:
+the house's check of the paper's internal
+arithmetic (56.1.3). Questions Q186-Q189
+opened; none closed. A Will-posted
+taking-in: no seal, no score, the
+pre-registered sample untouched (it closed
+at Paper 036). The Novelty Index stands at
+0.0261 and the Oracle holds, about 75%,
+entered in the ledger only, on the grounds
+at 1.1.4. Its author check stands at
+56.1.6. No restructuring pass fell due:
+the count, 536, stands short of the 560
+line and Paper 038 of the Paper 042 line
+set at Pass #24.
+
 NEXT: the next restructuring pass falls due
 at Paper 042 or 560 canonical concepts;
-questions stand open at Q185.
+questions stand open at Q189.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -34234,8 +34795,149 @@ standing attributed (1.2.509-1.2.522) and
 the three questions (Q183-Q185). (Paper
 037.)
 
-THE COUNT: 164 named researchers and three companies — 125
-across the 37 papers and Fringe F001; 38 named for the studies
+PAPER 038 — Weihao Liu (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). First
+and correspondence author, a doctoral
+student at the University of Illinois
+Chicago; the work was done during his
+Apple internship, and his research record
+is language-model reasoning, latent
+reasoning and looped Transformers. No tie
+to phext or to Will found — the work holds
+no phext term, and no use of the work of
+Will without naming found. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of his
+stood in the book before. The increments
+are this filing's own: True +1 — the
+paper's internal arithmetic, verified by
+the house against its own tables (56.1.3),
+one claim carried whole; Unknown +18 — the
+fourteen new concepts of the filing
+standing attributed (1.2.523-1.2.536) and
+the four questions the filing opens (Q186,
+Q187, Q188, Q189). (Paper 038.)
+
+PAPER 038 — Huangjie Zheng (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work. No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole, as the
+rule stands: True +1 — the verified
+internal arithmetic (56.1.3); Unknown +18
+— the fourteen new concepts standing
+attributed (1.2.523-1.2.536) and the four
+questions (Q186-Q189). (Paper 038.)
+
+PAPER 038 — Tianrong Chen (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work; the paper's own references carry his
+earlier 'Analog Bits' (2022), on
+self-conditioning in diffusion models. No
+tie to phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24): True
+1, False 0, Unknown 18, Fiction 0. The
+opening balance was drawn first, at
+(0, 0, 0, 0). The increments are this
+filing's own, carried whole: True +1 — the
+verified internal arithmetic (56.1.3);
+Unknown +18 — the fourteen new concepts
+standing attributed (1.2.523-1.2.536) and
+the four questions (Q186-Q189). (Paper
+038.)
+
+PAPER 038 — Rohit Dilip (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work. No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole: True +1
+— the verified internal arithmetic
+(56.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.523-1.2.536) and the four questions
+(Q186-Q189). (Paper 038.)
+
+PAPER 038 — Richard He Bai (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work. No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole: True +1
+— the verified internal arithmetic
+(56.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.523-1.2.536) and the four questions
+(Q186-Q189). (Paper 038.)
+
+PAPER 038 — Yizhu Jiao (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work. No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole: True +1
+— the verified internal arithmetic
+(56.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.523-1.2.536) and the four questions
+(Q186-Q189). (Paper 038.)
+
+PAPER 038 — Yuyang Wang (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). One of
+eight authors, of Apple: here, the same
+work. No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole: True +1
+— the verified internal arithmetic
+(56.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.523-1.2.536) and the four questions
+(Q186-Q189). (Paper 038.)
+
+PAPER 038 — Ruixiang Zhang (Chapter 56),
+CHECKED 2026-11-24 (record: 56.1.6). Second
+correspondence author, of Apple: here, the
+same work, which he announced publicly on
+its release. No tie to phext or to Will
+found, on the same checks. NOVELTY SCORE
+(first drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown 18,
+Fiction 0. The opening balance was drawn
+first, at (0, 0, 0, 0). The increments are
+this filing's own, carried whole: True +1
+— the verified internal arithmetic
+(56.1.3); Unknown +18 — the fourteen new
+concepts standing attributed
+(1.2.523-1.2.536) and the four questions
+(Q186-Q189). (Paper 038.)
+
+THE COUNT: 172 named researchers and three companies — 133
+across the 38 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -34252,10 +34954,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 45 checks stand run
+S002 and the long tail of Study S005. 46 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036 and 037, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037 and 038, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -58587,6 +59289,451 @@ chapter. The claims of earlier chapters,
 cited as concepts where the chapter uses
 them, stand at their own coordinates and
 are not restated here."""),
+    ("chapter", """# Paper 038 — Decoding Looped Transformers Better for (Almost) Free (Liu et al.)
+
+Source: 'Decoding Looped Transformers
+Better for (Almost) Free', by Weihao Liu
+(University of Illinois Chicago; the work
+done at an Apple internship), Huangjie
+Zheng, Tianrong Chen, Rohit Dilip,
+Richard He Bai, Yizhu Jiao, Yuyang Wang
+and Ruixiang Zhang (Apple) —
+arXiv:2610.02185v1 [cs.LG], 1 October 2026,
+read entire in HTML form, appendices
+included. Correspondence: Weihao Liu and
+Ruixiang Zhang. Taken in as Paper 038:
+posted by Will in the MOAT chat on
+2026-11-24 as a bare link — a Will-posted
+taking-in, outside the pre-registered
+sample, which closed at Paper 036; no
+blind seal stands for it (the P022
+precedent for Will-posted works). This
+chapter is the delta record: what the
+work adds (Chapter 56's concepts,
+1.2.523-1.2.536, founding cluster AT),
+what it changes in held scrolls (nothing),
+its evidence, and its tensions and limits."""),
+    ("scroll", """# Paper 038 — the formal core: the loop, the contrast, and the machines it runs
+
+THE OBJECT. A looped Transformer (1.2.523)
+applies one shared block f for R recurrent
+iterations: h_0 -> h_1 -> ... -> h_R, and
+the final state is read out through the
+coda and head, z_R = lm_head(coda(h_R)),
+p_R = softmax(z_R) (the paper's Eq. 1).
+Every intermediate state can be read out
+the same way; standard decoding discards
+all but h_R. The states form the recurrent
+trajectory (1.2.524).
+
+THE METHOD. LoopCD (1.2.526) takes the
+first state h_1 as an aligned weak
+reference for the final state and
+extrapolates away from it, in the line of
+contrastive decoding (1.2.525). In hidden
+space (Eq. 2): h' = h_R + w(h_R - h_1),
+then one pass through coda and head —
+LoopCD-Hidden (1.2.528). In logit space
+(Eq. 3): z_1 and z_R both read out, and
+z' = z_R + w(z_R - z_1), at the price of
+one extra readout — LoopCD-Logits
+(1.2.527); its probability form is
+p'(v) proportional to p_s(v) (p_s(v) /
+p_w(v))^w (Appendix A.3). The strength w
+(1.2.529) is fixed per setting, or, for
+the logit form, adaptive (Eq. 4):
+w = w_max [1 - (p_(1) - p_(2))], from the
+unguided prediction's top-two margin.
+
+THE MACHINES (charter rule 13). Two
+machines are stated in the work, drawn at
+1.5.2: the LoopCD decoding loop — iterate,
+read out, contrast, gate, emit, per token;
+and the depth-halving substitution of
+Section 4.3 — run at half the iterations
+under guidance, and account the saved
+FLOPs. The analysis chapters state the
+dynamics the machines run on: the
+weak-to-strong trajectory (1.2.530), the
+contrast's two parts (1.2.531), the
+concentration on close decisions
+(1.2.532), coda attenuation (1.2.534), the
+completed-iteration boundary (1.2.535),
+and burn-in under noise initialization
+(1.2.536)."""),
+    ("scroll", """# Paper 038 — the house's check record
+
+THE FETCH. The paper was read entire on
+2026-11-24 in its HTML form at
+arXiv:2610.02185v1 — abstract, six
+sections, and appendices A-H, references
+included.
+
+THE HOUSE CHECK. The house does not re-run
+benchmarks; what it can check is whether
+the paper's arithmetic agrees with
+itself. A battery was run over the printed
+tables (the script and its values stand
+with this taking-in's record): every
+printed delta of Tables 1(a), 1(b), 3(b)
+and A6 recomputed from the printed cells —
+all exact at printed precision; every
+printed mean delta recomputed — all exact;
+the headline FLOP range recomputed from
+Table A9's six half-depth fractions —
+removed shares 22.5% to 48.2%, fractions
+0.52 to 0.78, as the abstract and Section
+4.3 state, the pairs consistent at the
+tables' printed precision (fractions carry
+two decimals against the removals' one);
+Table A7's seven FLOP multipliers
+recomputed from their head and coda shares
+— all exact; Appendix C.1's row counts
+recomputed — GSM8K improves in six of ten
+rows, MMLU-Pro in nine of ten, as the text
+states; the conclusion's 'five to seven
+points' read against Table 1(a)'s four
+mean deltas — 5.27, 6.22, 6.70, 7.33,
+standing at 5.75 and 7.02 by model. One
+tension found, recorded at 56.1.4: a
+caption that overstates its own table by
+one displayed unit. These consistencies
+stand by receipt: this scroll is the
+receipt.
+
+WHAT STANDS ATTRIBUTED. Every benchmark
+number itself — the scores, the gains,
+the divergences, the sweeps — stands as
+the authors report it, not re-run by the
+house. The check above settles that the
+paper's claims agree with its tables; it
+settles nothing about the world the tables
+describe."""),
+    ("scroll", """# Paper 038 — the results, as claimed, and the work's limits
+
+THE RESULTS, AS REPORTED. At full depth,
+across four families: Ouro-2.6B-Thinking
+under adaptive LoopCD-Logits — AIME 2024
+pass@1 (1.3.365) 61.88% to 73.33%, AIME
+2025 49.58% to 56.88%, OlympiadBench
+64.05% to 67.29%; mean reasoning gains of
+5.27 to 7.33 points over the four
+configurations. Huginn under LoopCD-Hidden
+— HumanEval pass@1 22.56% to 31.71% at
+R = 32. Every multiple-choice configuration
+improves its seven-benchmark mean under
+the logit form (+0.29 to +1.59); the hidden
+form improves every configuration it is
+run on. At half depth, all six settings
+match or beat the full-depth unguided
+baseline at 22.5% to 48.2% fewer forward
+FLOPs (1.2.533). The mechanism findings
+stand at 1.2.530-1.2.536: gains track the
+reference's disagreement; the re-ranking
+part of the contrast carries them; they
+concentrate on the least confident fifth
+of questions; and on Looped-Qwen3's
+reasoning block pass@1 falls while pass@10
+rises — guidance widening coverage across
+sampled trajectories, as the authors read
+it.
+
+THE LIMITS, AS THE WORK STATES OR SHOWS
+THEM. The FLOP counts are theoretical
+arithmetic at a 512-token prefill, not
+wall-clock measurements (the paper's own
+note). Strengths were chosen by screening
+sweeps on the same suites that report them
+(Appendix B.4, G.1) — the paper discloses
+the procedure; the suites are not held
+out from the tuning. The AIME sets hold 30
+problems each: a three-point pass@10 swing
+is one problem. GSM8K moves both ways
+under guidance (six of ten rows up, the
+worst -1.29). The two Huginn HumanEval
+baselines differ between tables — 23.17
+for the logit runs, 22.56 for the hidden
+runs — by the paper's stated design:
+hidden-state runs are paired with their
+own dedicated baselines (Appendix B.1),
+and the changes, not the absolutes, are
+the comparable quantities.
+
+THE ONE TENSION. Table A5's caption claims
+LoopCD-Logits 'holds or raises MMLU-Pro in
+every configuration'; its Looped-Qwen3
+fixed cell stands at 58.85 against a
+baseline of 58.86 — down one displayed
+unit — and Appendix C.1's own text counts
+MMLU-Pro improving in nine of ten rows.
+The caption overstates the table it
+captions by the smallest unit the table
+prints. Recorded as found; the filing
+carries the appendix text's count, which
+the house's check confirms."""),
+    ("scroll", """# Paper 038 — the delta: what the model takes in
+
+WHERE THE WORK LIVES. Cluster AT is
+FOUNDED — the trajectory as its own
+reference: concepts 1.2.523-1.2.536. The
+founding argument is the object itself.
+The book holds architectures that route
+(D), harnesses that rewrite themselves
+(B), a cache that keeps a run's states for
+looking back (J), and reasoning kept as
+code between runs (AP) — but no held
+concept is a decoding rule, and none takes
+a model's own earlier computation as the
+reference its final answer is steered by.
+The paper's ground — inference-time
+guidance drawn from the recurrent
+trajectory — had no country. Neighbours
+weighed and held apart at the founding:
+J (the look back inside a run — its states
+serve the forward pass itself, kept so the
+model can attend back; AT's reference
+serves only the decoding rule, and the
+contrast between two readouts is the new
+object); AP (reasoning kept as code — its
+artifact is built once and invoked between
+runs; AT builds nothing, keeps nothing,
+and spends only what the current run
+already computed); B (the harness reshaped
+while running — AT reshapes no machinery;
+the model is untouched and only the
+readout moves). No cross-cluster link is
+filed: the kinships are of kind, and kind
+is not a claim.
+
+THE AXIS JUDGMENT, IN WRITING. (a) The
+centre of gravity — a prediction steered
+by the model's own earlier prediction of
+the same token — is ground the model held
+no slot for (toward). (b) No held concept
+is re-read to receive it: the filing's
+moves found a country rather than
+re-drawing one (against). (c) Its bridges
+to held ground run by kind, not by shared
+machinery — the foundations it needs are
+two measuring instruments laid down at
+level zero (against). Two of three legs
+against: no axis. A cluster founding is
+not by itself an axis (the standing
+precedent of the far foundings). This is a
+Will-posted taking-in: no seal stands, no
+score is computed, and the pre-registered
+sample, closed at Paper 036, is untouched.
+
+WHAT IS NEW. Fourteen concepts
+(1.2.523-1.2.536), no held concept revised.
+Two foundations laid down (1.3.365-1.3.366)
+and one defined word filed (1.3.367).
+Links: 20 within the cluster, none across
+— 523-524, 523-526, 524-526, 524-530,
+524-535, 525-526, 526-527, 526-528,
+526-529, 526-533, 527-531, 527-533,
+528-531, 528-533, 528-534, 529-532,
+530-532, 530-535, 530-536, 531-532.
+Questions Q186-Q189 opened (56.2.2); none
+closed. The Novelty Index of the filing:
+14 new of 536 canonical concepts after, no
+revisions — 14/536 = 0.0261.
+
+NO RESTRUCTURE PASS falls in this
+taking-in: the count, 536, stands short of
+the 560 line, and Paper 038 of the Paper
+042 line, set at Pass #24.
+
+NOVELTY BY AUTHOR — Weihao Liu: True +1,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Huangjie Zheng: True
++1, False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Tianrong Chen: True
++1, False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Rohit Dilip: True +1,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Richard He Bai: True
++1, False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Yizhu Jiao: True +1,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Yuyang Wang: True +1,
+False +0, Unknown +18, Fiction +0.
+NOVELTY BY AUTHOR — Ruixiang Zhang: True
++1, False +0, Unknown +18, Fiction +0.
+The True increment is the filing's own
+verification, one claim carried whole by
+each author: the paper's internal
+arithmetic stands checked against its own
+tables (56.1.3). The Unknown increments
+are the fourteen new concepts standing
+attributed (1.2.523-1.2.536) and the four
+questions the filing opens (Q186, Q187,
+Q188, Q189)."""),
+    ("scroll", """# Paper 038 — author check
+
+Run 2026-11-24, the forty-sixth check of
+the series. The authors are named on the
+work: Weihao Liu, a doctoral student at
+the University of Illinois Chicago, the
+work done during his Apple internship and
+he a correspondence author; and Huangjie
+Zheng, Tianrong Chen, Rohit Dilip, Richard
+He Bai, Yizhu Jiao, Yuyang Wang and
+Ruixiang Zhang, of Apple — Zhang the
+second correspondence author, who
+announced the paper publicly on its
+release. The legs of the check, as run:
+(1) the work itself, read entire in HTML
+form, searched for the terms of Will's
+work (phext, scroll, coordinate
+addressing, Exocortex, Mirrorborn, CYOA,
+SBOR): no occurrence. Its forty-four
+references were read with it: the
+construction descends from contrastive
+decoding (Li et al. 2023) and the looped
+Transformer line (Dehghani et al. 2019;
+Zhu et al. 2025a; Geiping et al. 2025;
+Prairie et al. 2026; Chen et al. 2026),
+every ancestor cited by the paper itself.
+(2) The web, searched for the authors and
+for their names with phext: their public
+record is machine learning research —
+Liu's in language-model and latent
+reasoning at UIC and in his internships;
+no tie to phext or to Will found. (3)
+Will's Twitter archive (download of
+2026-11-21), searched for all eight names:
+no author found. (4) The construction
+compared against the dated record of
+Will's work: the paper's machinery is
+decoding mathematics over recurrent
+states; no term, frame, or construction of
+Will's is used, with or without naming.
+Verdict, on the evidence checked: no
+evidence found."""),
+    ("section", """# Paper 038 — synthesis: the cheapest aligned pair is the one already computed [synthesis]
+
+[synthesis] What this filing leaves in the
+model is a new verb. The book could say
+how models are built, routed, cached and
+checked; it could not say how a finished
+computation is steered at the moment of
+reading. LoopCD's lesson, read as the
+house's own practice would read it: the
+aligned weak reference that contrastive
+decoding always had to buy — a second
+model, a perturbed prompt, a shallower
+layer — was already inside the run,
+computed and discarded. The pair costs
+nothing because the work was already done;
+only the keeping was missing.
+
+[synthesis] The shape recurs where the
+book has been before, at other objects.
+Cluster AP keeps reasoning between runs so
+it need not be re-derived; cluster J keeps
+a run's states so the model can look back;
+this filing keeps two readouts of one
+trajectory so the answer can be steered by
+their difference. Three keepings, three
+objects — what is kept, and what the
+keeping buys, differ each time, and the
+delta scroll (56.1.5) holds the clusters
+apart on exactly that. But the family's
+resemblance is the synthesis's own
+observation: in this corner of the field,
+progress keeps arriving as the discovery
+that something already computed was worth
+keeping.
+
+[synthesis] One finding is filed here
+because it is the house's to watch, not
+the paper's to answer: the reference that
+guides best is the earliest completed one
+— the state that disagrees most with where
+the trajectory settled (1.2.530, 1.2.535).
+Guidance priced by disagreement, not by
+competence, is a shape this tracker has
+met in its own skim, where the seal is
+priced before the reading. Whether the
+resemblance is more than shape is not
+claimed; it is written down so the book
+can notice if it meets it a third time."""),
+    ("scroll", """# Paper 038 — Open questions Q186-Q189
+
+Q186. The reference-depth law (1.2.530,
+1.2.535). Gain tracks a reference's
+disagreement with the final prediction,
+and the earliest completed state is the
+best reference in every sweep the paper
+runs. Is that a law of recurrent
+trajectories or an artifact of the depths
+tried — at larger iteration counts (Ouro
+beyond four passes, Huginn beyond
+thirty-two), does some later state, still
+disagreeing, buy more than the first? The
+same sweep on deeper checkpoints decides.
+
+Q187. The coverage split (1.3.365; 56.1.4).
+On Looped-Qwen3's reasoning block,
+guidance lowers pass@1 while raising
+pass@10 — per-sample success traded for
+coverage across samples. At a fixed total
+sample budget, which side wins as the
+budget grows: does pass@k keep separating
+the guided model from its baseline at
+k = 100, or does the baseline's sharper
+per-sample aim close the gap? A sampling
+run at larger k on the same block decides.
+
+Q188. Coda attenuation as a function
+(1.2.534). Retention of the hidden form's
+gain is measured at coda depths 0, 2 and 8
+— ahead, whole, and about sixty per cent.
+Is retention a smooth function of coda
+depth alone, so the four-layer point
+(Parcae-370M, whose hidden form the paper
+does not report) is predictable from the
+three — or does it turn on the coda's
+width and kind, not only its depth? The
+missing Parcae-370M hidden run decides the
+first reading; a width-matched pair would
+decide the second.
+
+Q189. Trained for the pair [synthesis]
+(56.1.4; 1.2.530). The paper closes by
+conjecturing that models trained with
+their intermediate predictions in mind —
+Ouro, which supervises readouts after
+every pass — make the weak-strong pair
+more useful, and Ouro's gains are the
+paper's largest. Is the LoopCD gain of a
+checkpoint predictable from how its
+intermediate readouts were trained —
+supervised, sampled-depth, or retrofitted
+— before any guidance is run? A gain table
+across checkpoints of known training, read
+against their recipes, decides."""),
+    ("section", """# Standoff references — Paper 038 stands on these foundations
+
+The work: Weihao Liu, Huangjie Zheng,
+Tianrong Chen, Rohit Dilip, Richard He
+Bai, Yizhu Jiao, Yuyang Wang and Ruixiang
+Zhang, 'Decoding Looped Transformers
+Better for (Almost) Free',
+arXiv:2610.02185v1 [cs.LG], 1 October 2026
+— read entire in HTML form (appendices
+included) on 2026-11-24, as recorded at
+56.1.1 and 56.1.3.
+
+Foundations and words laid down by this
+chapter: pass@k (1.3.365); the
+Jensen-Shannon divergence (1.3.366); and
+the defined word coda (1.3.367), filed by
+the tracker at this chapter. The claims of
+earlier chapters, cited as concepts where
+the chapter uses them, stand at their own
+coordinates and are not restated here."""),
 ]
 
 def main():
