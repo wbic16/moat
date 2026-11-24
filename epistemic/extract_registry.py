@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "0a42e057da377e3d25e3d6f20df2dd5ab6931cd358c4674b26be7a6a17c6e413"
+EXPECTED_SHA = "e99134ca75fa24adc8f25dc56c4f67697a0ca861d9dc58969342f09f278d0862"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -988,6 +988,41 @@ OVERRIDES = {
         "or construction of Will's is used, with or without "
         "naming).",
     ),
+    "1.1.1/1.1.1/57.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 039, run by Emise 2026-11-24: "
+        "the paper's printed arithmetic recomputed from its "
+        "printed tables (Table 1's twelve CCD-over-Base gains "
+        "all positive, +1.66 to +5.00; CCD against MTI eight "
+        "wins, one tie, three losses; Table 2's printed deltas "
+        "+2.92 and +2.49 exact; Table 3 eleven of twelve cells "
+        "strictly above Base, none below; Section 3.4's means "
+        "consistent as differences) -- the paper's claims agree "
+        "with its tables at every point checked, bar the two "
+        "prose loosenesses recorded at 57.1.4, as recorded at "
+        "57.1.3.",
+    ),
+    "1.1.1/1.1.1/57.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 039, run by Emise 2026-11-24 "
+        "under charter rule 15: the paper read entire in HTML "
+        "form and searched (no occurrence of 'phext', 'scroll', "
+        "'coordinate addressing', 'Exocortex', 'Mirrorborn', "
+        "'CYOA' or 'SBOR' in the work); its references read with "
+        "it; the web searched for the authors and for their "
+        "names with phext (no tie; their public record is "
+        "machine learning research at Peking University and the "
+        "University of Edinburgh); Will's Twitter archive "
+        "(download of 2026-11-21) searched for all seven names "
+        "and the title (no author found); and the construction "
+        "compared against the dated record of Will's work (the "
+        "paper descends from contrastive decoding, Li et al. "
+        "2023, DoLa and DeepConf, all cited -- no term, frame, "
+        "or construction of Will's is used, with or without "
+        "naming).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1295,6 +1330,7 @@ CHAPTER_SOURCE = {
     54: "arXiv:2611.25367",
     55: "SciNet dataset (Alamos & Althoff 2026, github.com/lukasalthoff/scinet)",
     56: "arXiv:2610.02185",
+    57: "arXiv:2602.18232",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1409,6 +1445,8 @@ def concept_source(scroll_no):
         return "SciNet dataset (Alamos & Althoff 2026, github.com/lukasalthoff/scinet)"
     if scroll_no <= 536:
         return "arXiv:2610.02185"
+    if scroll_no <= 546:
+        return "arXiv:2602.18232"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1571,6 +1609,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/56.1.1": "Paper 038 delta: Decoding Looped Transformers Better for (Almost) Free (Liu, Zheng, Chen, Dilip, Bai, Jiao, Wang & Zhang) -- fourteen concepts (1.2.523-1.2.536), no revision of held concepts, cluster AT founded (the trajectory as its own reference: contrastive decoding along the recurrence), one claim by receipt (the house check of the paper's internal arithmetic at 56.1.3), a Will-posted taking-in outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/56.1.3": "Paper 038 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (every delta and mean delta of Tables 1(a), 1(b), 3(b) and A6 exact at printed precision; Table A7's seven FLOP multipliers exact from their head and coda shares; Table A9's six half-depth fractions and removed shares consistent at printed precision, removed shares 22.5% to 48.2%; Appendix C.1's improvement counts 6 of 10 and 9 of 10 as stated; one tension: Table A5's caption overstates its Looped-Qwen3 MMLU-Pro cell by one displayed unit)",
     "1.1.1/1.1.1/56.1.6": "Paper 038 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
+    "1.1.1/1.1.1/57.1.1": "Paper 039 delta: Thinking by Subtraction: Confidence-Driven Contrastive Decoding for LLM Reasoning (Tang, Gao, Zhao, Ma, Jin, Yang & Zou) -- ten concepts (1.2.537-1.2.546), no revision of held concepts, cluster AT extended (the reference made, by damaging the context; the contrast gated, by confidence), one foundation (the quantile threshold, 1.3.368), one claim by receipt (the house check of the paper's internal arithmetic at 57.1.3), the first network taking-in (reference traversal from Chapter 56's bibliography, queue rank 5), outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/57.1.3": "Paper 039 house check: the paper's printed arithmetic recomputed from its printed tables by Emise on 2026-11-24 (Table 1's twelve CCD-over-Base gains all positive, +1.66 to +5.00; CCD against MTI eight wins, one tie, three losses; Table 2's two printed deltas exact, +2.92 and +2.49; Table 3 eleven of twelve cells strictly above Base and none below; Section 3.4's printed means consistent as differences, the correct/incorrect separation widening by 0.64; two tensions: Section 3.2.1's 'approximately 3-5%' runs looser than the 14B row's gains, and Section 3.3's 'all configurations outperform' carries one exact tie)",
+    "1.1.1/1.1.1/57.1.6": "Paper 039 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake",
 }
 
 
@@ -1698,6 +1739,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/55.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the repository's six documentation files and the site's text read entire and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence, in the documents or the data files; the web searched for both authors and their names with phext -- no tie; Will's Twitter archive of 2026-11-21 searched for both names -- neither author found, the only matches on the second name being the place Los Alamos; the construction compared against the dated record of Will's work)",
         "1.1.1/1.1.1/56.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (the check script and its run record kept with the taking-in: every printed delta and mean delta of Tables 1(a), 1(b), 3(b) and A6 recomputed from the printed cells, all exact at printed precision; Table A7's seven FLOP multipliers recomputed from their head and coda shares, all exact; Table A9's six fraction/removal pairs consistent within the printed rounding grain; Appendix C.1's row counts 6/10 and 9/10 as stated; the conclusion's five-to-seven range read against Table 1(a)), recorded at 56.1.3 of the built phext",
         "1.1.1/1.1.1/56.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2610.02185v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence; its forty-four references read with it; the web searched for the authors and their names with phext; Will's Twitter archive of 2026-11-21 searched for all eight names -- no author found)",
+        "1.1.1/1.1.1/57.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (the check script and its run record kept with the taking-in: every CCD-over-Base gain of Table 1 recomputed from the printed cells, all twelve positive; the CCD-against-MTI comparison counted cell by cell; Table 2's two printed deltas recomputed exactly; Table 3's twelve cells compared against their Base rows; Section 3.4's printed means differenced), recorded at 57.1.3 of the built phext",
+        "1.1.1/1.1.1/57.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2602.18232v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its references read with it; the web searched for the authors and their names with phext; Will's Twitter archive of 2026-11-21 searched for all seven names and the title -- no author found)",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
         "1.1.1/1.1.1/8.1.2": "~/workspace/aeneas-study/STUDY.md (Emise's measurements of the repo, 2026-11-06)",
