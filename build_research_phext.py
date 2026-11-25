@@ -2492,7 +2492,7 @@ the tracker before this chapter, in
 Will's Twitter archive not at all,
 and the web shows no tie; the five
 are entered fresh at 1.5.6, their
-vector True +2, Unknown +19.
+vector True +1, Unknown +15.
 Q250-Q253 open.
 """),
     ("scroll", """# Source index
