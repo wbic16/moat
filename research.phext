@@ -7481,6 +7481,204 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #45 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 961 canonical concepts cross
+the 960 line set by Pass #44, crossed
+at Paper 085's filing): merges
+weighed, five, and held apart, each on
+its record.
+(i) 1.2.947, Casselman's comparison
+theorem at the minimal parabolic, into
+1.2.495, Casselman's comparison
+theorem: the newer scroll names the
+relation itself — the
+minimal-parabolic case of the
+comparison the book already holds, the
+case the held scroll's own closing
+clause names as the field's prior held
+result (Hecht-Taylor; Li-Liu-Yu),
+filed at its source five years before
+the general case. A special case
+proved first is not the theorem that
+later generalizes it. Held apart in
+both directions. The held scroll
+quantifies over every standard
+parabolic Q of a real linear reductive
+group, and buys as part of the theorem
+that every differential of the
+Chevalley-Eilenberg complex has closed
+image and the homology is a
+Casselman-Wallach representation of L
+— conclusions the minimal case nowhere
+states. The newer scroll states the
+homology and cohomology forms
+together, with no completion taken on
+either side, and carries its own proof
+spine — duality, Hecht-Taylor's
+reduction, the two-filtration descent
+of 1.2.952 — run on distribution
+theory alone, none of the D-module
+machinery of the minimal-globalization
+proofs. Filing the prior case inside
+its generalization would bury which
+proof the field held, and for how
+long, inside the theorem that
+superseded it.
+(ii) 1.2.948, the closedness theorem
+(n^k V is closed), into 1.2.504,
+closedness of u^k M in the (co)chain
+spaces — the nearest pair this pass
+has weighed: one theorem-shape, the
+unclosed span already closed, standing
+in two loci. Held apart. The held
+scroll's subspaces live inside the
+Chevalley-Eilenberg chain and cochain
+spaces at a general parabolic, proved
+closed as kernels of continuous maps
+into a Hausdorff H_0, through the
+finite-dimensional-coefficient
+comparison; their work is to make the
+quotient topologies on homology
+Hausdorff, the analytic content behind
+the comparison. The newer scroll's
+subspace n^k V lives inside the
+representation itself, at the minimal
+parabolic, proved closed by finite
+codimension from 1.2.947 — and it is
+the removal of Casselman's closure
+bar, the form the automatic continuity
+theorem always wanted; its corollary
+carries the closedness into the Koszul
+complexes of V, not the
+Chevalley-Eilenberg complex of the
+held scroll. Same shape, different
+spaces, different mechanisms,
+different theorems bought. The filing
+filed them apart on this ground; the
+pass confirms the filing.
+(iii) 1.2.949, the Casselman-Jacquet
+module (the locally nilpotent part),
+into 1.2.507, the Casselman-Jacquet
+functor: one name, two directions of
+construction. Held apart. The held
+scroll's functors divide out — CJ_U(V)
+the u-adic completion of a
+Harish-Chandra module, its smooth form
+the inverse limit over the closures —
+and Paper 036's comparison chain runs
+through the quotient. The newer scroll
+divides nothing out: it selects
+within, the part of a U(n')-module the
+nilradical already kills at finite
+order, an algebraic subobject with no
+topology and no closure, left exact
+and not right exact in general — and
+it is the object the orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+Filing the part inside the quotient
+would blur the direction on which the
+cluster's exactness questions turn:
+1.2.950's exactness is proved for the
+selecting functor, 1.2.934's
+surjectivity for the dividing one.
+(iv) 1.2.951, the regular-density form
+of the cell's Jacquet module, into
+1.2.941, polynomial densities on the
+fibre: the density identity in two
+settings — on both sides, the finite
+distributions are exactly the regular
+densities. Held apart. The newer
+scroll characterizes the locally
+nilpotent part (1.2.949) of the
+tempered distributions on a Bruhat
+cell: on the nilpotent homogeneous
+space N/U a distribution killed by n^k
+is a regular function of bounded
+degree times the invariant density,
+polynomial and regular function
+coinciding there, the general
+coefficients reached by a composition
+series of the coefficient module; it
+is the bottom of Paper 084's proof,
+the identity the scalar comparison
+(1.2.953) is stated about. The held
+scroll characterizes the I_N-finite
+vectors along the fibre of a Q-orbit
+bundle: polynomials of degree bounded
+by k against the invariant density, a
+finite-dimensional space, the general
+coefficients carried by a base
+distribution tensored with the fibre
+density; its work is to leave finitely
+many scalar integrals for the
+continuation (1.2.943). Different
+finiteness — annihilation by a power
+of n against finiteness under the
+group action — different spaces,
+different proofs downstream.
+(v) 1.2.960, the automatic extension
+theorems, into 1.2.939, the
+equivariant extension theorem: the
+extension shape in two theories — the
+newer scroll names the kinship itself,
+extension across a stable open, priced
+at the boundary. Held apart. The held
+scroll extends the distributions
+themselves: restriction from the flag
+variety to a Q-stable Nash open is
+surjective on I_N-finite tempered
+distributions, with contravariant
+exactness in the Casselman-Wallach
+coefficients, proved by the normal
+presentation and the Mellin
+continuation. The newer scroll extends
+homology: the boundary quotient's
+Schwartz homology vanishes under
+stabilizer-homology conditions,
+extension by zero is injective one
+degree down and a surjective open map
+in its own degree — openness by the
+work's own lemma — and the finite-rank
+form runs through the vanishing
+criterion (1.2.961). One prices the
+boundary in the objects, the other in
+their homology; a vanishing theorem
+about a boundary quotient is not the
+surjectivity that extends a
+distribution.
+Splits: none — no concept of the
+fifteen (1.2.947-1.2.961) carries two
+claims that pull apart; the compound
+ones hold one claim each — 1.2.952's
+two filtrations (Bruhat across cells,
+transversal within a cell) are one
+descent, the machine the comparison of
+1.2.947 is proved by; 1.2.954's two
+identifications (Theorems 1.8 and 7.7)
+are the one theory's placement against
+its neighbours, not a second claim;
+1.2.956's relative projectivity is the
+category's homological engine, the
+package its Theorem 5.9 closes;
+1.2.960's three theorems are one shape
+at three strengths — engine, extension
+reading, finite-rank form. The split
+of 1.2.884, declined at Passes #43 and
+#44, was re-weighed and stands
+declined: the filter's text has not
+changed since Paper 077 and nothing in
+Papers 084-085 touches it — no new
+evidence reopens it. Retired: none.
+The standoff companions at 1.5.4 stand
+at 102. State machines stand at 324
+(287 stated, 37 inferred), unchanged —
+no taking-in. Registry entries 2,215
+before and after; the pass's trace is
+this record and the path entry at
+1.5.5. Next restructuring pass due at
+Paper 105 or 980 canonical concepts.
 - Pass #44 (2026-11-25;
 standalone pass — no taking-in;
 concept-count trigger — 946
@@ -60453,12 +60651,42 @@ Theorem 1.15 and Proposition 7.11 —
 and the concept ledger reaches 961,
 across Pass #44's 960 line.
 
-NEXT: Restructuring Pass #45 stands
-due before Paper 086 — the
-960-concept line set by Pass #44 was
-crossed at this filing (961 canonical
-concepts); the next paper is Paper
-086; questions stand open at Q383.
+
+
+Restructuring Pass #45 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 961 canonical
+concepts cross the 960 line set by
+Pass #44, at Paper 085's filing. Five
+merges weighed and held apart, each on
+its record at 1.1.5: the
+minimal-parabolic comparison theorem
+against the general comparison it
+precedes; the closedness of n^k V
+inside the representation against the
+closedness of u^k M inside the chain
+spaces — the nearest pair the pass
+weighed, one shape in two loci; the
+Casselman-Jacquet module as the
+locally nilpotent part against the
+Casselman-Jacquet functor that divides
+out; the regular-density form of the
+cell's Jacquet module against the
+polynomial densities on the fibre; the
+automatic extension theorems against
+the equivariant extension theorem —
+the same shape in two theories.
+Splits: none. Retired: none. The
+registry stands at 2,215 entries and
+961 concepts, unchanged in standing;
+the pass's trace is its record and
+this entry.
+
+NEXT: the next restructuring pass
+falls due at Paper 105 or 980
+canonical concepts; the next paper is
+Paper 086; questions stand open at
+Q383.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
