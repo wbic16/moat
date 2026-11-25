@@ -7760,6 +7760,294 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #47 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 1,007 canonical concepts
+cross the 1000 line set by Pass #46,
+crossed at Paper 089's filing):
+merges weighed, five, and held apart,
+each on its record.
+(i) 1.2.998, the transversal degree
+filtration of T(Y, E), into 1.2.952,
+the transversal degree filtration and
+the Bruhat filtration of I(sigma) —
+the nearest pair this pass has
+weighed: one construction standing at
+two grains, the held scroll's own
+text naming the newer work as the one
+it reviews and refines
+(Casselman-Hecht-Milicic, its
+reference [8]). Held apart. The newer
+scroll defines T(Y, E) for a general
+closed subanalytic submanifold Y of
+an ambient manifold X, on a
+subanalytic neighbourhood of Y and
+independently of the choice (Lemmas
+2.5-2.6); its filtration F_p is the
+annihilator of the sections flat to
+order p+1 along Y; its model case is
+exact — for Y = {x_n = 0} in R^n,
+F_p T(Y) is {T : x_n^{p+1} T = 0},
+and T(Y) is the direct sum over i of
+the i-th normal derivatives of
+F_0 T(Y) — and each step is a
+filtered right module over the ring
+Diff(E) of E-valued differential
+operators, for a general locally
+convex E (Lemma 2.10). The held
+scroll stands on one Bruhat cell:
+its graded form is algebraic (Lemma
+2.5), Gr^p T(C(w), E(sigma))
+isomorphic as a U(p)-module to
+L_p(w) tensor over R(C(w)) of
+S(C(w), E(sigma))' — the same graded
+shape the newer work states at its
+own Lemma 4.3, filed at 1.2.1001 —
+and above the cells it carries the
+Bruhat filtration of I(sigma) itself
+(Lemma 2.1), which in the newer work
+is filed at 1.2.999 and 1.2.1000, not
+here. And the held scroll holds the
+two refinements of [8] it states as
+its own work: the stratification
+ordered one cell at a time by
+dimension, where [8]'s was coarser,
+and the coefficient module V_sigma
+allowed a nontrivial N-action, where
+[8] assumed it trivial — claims about
+the difference between the two
+works, which neither scroll can hold
+for the other. Filing the general
+machine inside the cell refinement
+would lose the model case, the
+neighbourhood independence and the
+Diff(E)-module; filing the refinement
+inside the machine would lose the
+refinements themselves and the
+descent the comparison (1.2.947) is
+proved by.
+(ii) 1.2.1000, the Bruhat filtration
+of the smooth principal series, into
+1.2.505, the smooth Bruhat filtration
+(J_a) and its quotients: the founding
+form arriving fifty-three chapters
+after its descendant — the newer
+scroll names the descent itself:
+'This is the founding form of the
+Bruhat filtration: the smooth Bruhat
+filtration (J_a) of Paper 036
+(1.2.505)'. Held apart. The held
+filtration runs on J = Ind_P^G sigma,
+its steps the sections flat along
+the closed unions of Q-orbits, and
+its quotients carry Corollary 1.5's
+closedness package — closed (co)chain
+differentials, Casselman-Wallach
+homology, u^k M closed in M for every
+k >= 1 — the analytic content the
+comparison theorem (1.2.495) spends,
+bought by that theorem and standing
+nowhere in the newer work. The newer
+filtration runs at a minimal
+parabolic, its steps closed
+G-submodules of Ind^infty(sigma), and
+Theorem 4.1 computes its graded
+module entire: the direct sum over p
+and over the cells of Bruhat length p
+of J(w, sigma), the duals of the
+tempered distributions supported on
+the cells, with their transversal-
+degree filtrations — a graded
+computation the held scroll never
+makes: its quotients carry quotient
+topologies and homology, not
+distribution duals. Filing the
+founding form inside the descendant
+would lose the graded computation;
+filing the descendant inside the
+founding form would lose the
+closedness package the whole
+comparison cluster spends.
+(iii) 1.2.999, the stratification
+filtration and its graded object,
+into 1.2.963, the Bruhat filtration
+by support: one Bruhat shape standing
+on the two sides of the duality —
+sections against distributions. Held
+apart. The newer scroll is a general
+machine: a manifold X under a finite
+stratification by locally closed
+subanalytic submanifolds, C_p^infty(E)
+the smooth sections flat on the
+unions Z_p of the strata of smaller
+dimension, and Theorem 3.1 computes
+its graded object entire — the direct
+sum over p of the duals of the spaces
+T(Z_p - Z_{p-1}, E), the tempered
+distributions supported on the open
+stratum piece, with the transversal-
+degree filtration on each; Theorem
+3.4 is its orbit form, and Lemma 3.5
+adds that under a compact group of
+symmetries the transversal pieces are
+invariant subspaces. The held
+filtration lives inside one induced
+representation: its steps are the
+distributions of I(sigma, lambda)
+supported on the closed unions of
+Bruhat cells, isolated one cell at a
+time by the restrictions Res_i, and
+its quotients are not duals of
+anything — they are the cell's own
+contribution, identified with the
+orbitwise model (1.2.964) when the
+nonvanishing criterion (1.2.967)
+prices them. The newer scroll's
+graded pieces are duals by
+construction; the held scroll's
+quotients are submodules by
+construction. Filing the machine
+inside the representation would lose
+the general stratification theorem
+and the symmetry lemma; filing the
+representation's filtration inside
+the machine would lose the model
+identification the whole of Paper
+086's description hangs on.
+(iv) 1.2.1001, the graded pieces over
+a Bruhat cell, into 1.2.964, the
+orbitwise model: two computations of
+what one cell contributes, in two
+theories. Held apart. The newer
+scroll factorizes the cell's own
+distribution space: T(C(w), E) =
+T(N cap U^w) tensor E_w^*, the cell's
+distributions against the dual fibre
+(Lemma 4.2); its transversal graded
+piece is L_p(w) tensor over R(C(w))
+of S(C(w))' tensor E_w^* (Lemma
+4.3), where L_p(w) is the space of
+polynomial densities of transversal
+degree p along the cell; and L_p(w)
+itself carries a finite filtration,
+N-equivariant, whose graded pieces
+are copies of R(C(w)) (Lemma 4.4) —
+the cell's contribution built,
+finitely many layers deep, from the
+cell's own function ring and its
+Schwartz dual, its coefficients the
+fixed fibre E_w. The held scroll's
+model is representation-theoretic:
+I_i^0 is the image under the normal-
+derivative operator E of the
+polynomial densities on the cell
+valued in the Levi side's own
+generalized Jacquet module at the
+twisted character, J^{w_i^{-1} eta}_0
+of sigma tensor e^{lambda+rho},
+spread over the cell by delta_i; and
+it carries Lemma 2.9's containment —
+the restriction Res_i of every
+element of I_i lies inside the model —
+with exhaustion reserved to Theorem
+4.7 (1.2.967), a claim about the
+induced representation that the newer
+scroll, which computes a graded
+module and stops, nowhere makes.
+Filing the factorization inside the
+model would lose the function-ring
+layers; filing the model inside the
+factorization would lose the
+Jacquet-module values and the
+containment.
+(v) 1.2.985, the four canonical
+globalizations, into 1.2.500, the
+smooth completion (-)^infinity —
+Casselman-Wallach globalization: the
+five-term chain against its middle
+link. Held apart. The held scroll is
+one functor: for a Harish-Chandra
+module W, W^infinity is its
+Casselman-Wallach globalization, the
+unique Casselman-Wallach
+representation (1.2.496) whose
+K-finite vectors are W, guaranteed by
+the Casselman-Wallach globalization
+theorem — and in Paper 036 the
+functor is spent on homology, the
+hinge of the comparison (1.2.495) and
+of its Tor and Ext forms (1.2.501,
+1.2.502). The newer scroll is the
+chain entire — the minimal
+globalization V^omega, the smooth
+V^infty, a Hilbert globalization, the
+distribution globalization V^-infty,
+the maximal V^-omega — each
+depending only on the infinitesimal
+equivalence class of V_K, never on
+the Hilbert space chosen to build it;
+and its load-bearing clause stands at
+the chain's ends: an invariant
+Hermitian form on V_K extends
+uniquely to continuous forms on
+V^omega and on V^infty, and, unless
+V_K is finite-dimensional, admits no
+continuous extension to V^-infty or
+to V^-omega — Theorem 1.5's last
+clause, proved as Theorem 9.16 and
+filed at 1.2.996, the fact the
+unitarity problem (1.2.986) is
+organized around, standing nowhere in
+the held scroll. That the chain is
+canonical at all is a further claim,
+filed at its own scroll (the norm
+canonicity, 1.2.987). Filing the
+chain inside the functor would lose
+the two ends and the forms clause;
+filing the functor inside the chain
+would lose the uniqueness theorem in
+the exact form the comparison spends
+it.
+Splits: none — no concept of the
+twenty-three (1.2.985-1.2.1007)
+carries two claims that pull apart;
+the compound ones hold one claim
+each — 1.2.985's chain and its forms
+clause are Theorem 1.5's one
+statement, the frame and its engine
+in a single scroll; 1.2.992's maximal
+form and 1.2.995's minimal form of
+cohomological induction are a dual
+pair joined by Serre duality
+(1.2.994), two constructions, not one
+claim in two seats; 1.2.999's
+stratification filtration and its
+orbit form (Theorem 3.4) are one
+machine and its specialization, the
+specialization to the flag variety
+itself filed at 1.2.1000; 1.2.1003's
+dual vanishing and its one-
+dimensional Whittaker homology are
+one theorem's two clauses, the
+nonvanishing stated exactly where
+the vanishing stops (Theorem 5.12
+with Proposition 5.13). The split of
+1.2.884, declined at Passes #43, #44,
+#45 and #46, was re-weighed and
+stands declined: the filter's text
+has not changed since Paper 077 and
+nothing in Papers 088-089 touches it
+— no new evidence reopens it.
+Retired: none. The standoff
+companions at 1.5.4 stand at 106.
+State machines stand at 346 (309
+stated, 37 inferred), unchanged — no
+taking-in. Registry entries 2,297
+before and after; the pass's trace is
+this record and the path entry at
+1.5.5. Next
+restructuring pass due at Paper 115
+or 1020 canonical concepts.
 - Pass #46 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 984 canonical concepts cross
@@ -63912,13 +64200,54 @@ page, and the concept ledger reaches
 at the Bruhat filtration itself
 (1.2.1000).
 
-NEXT: Restructuring Pass #47 stands
-due before Paper 090 — the
-1,000-concept line is crossed by
-this filing (the Paper 110 line
-stands beyond it); the next paper
-is Paper 090; questions stand open
-at Q402.
+
+
+Restructuring Pass #47 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 1,007
+canonical concepts cross the 1000
+line set by Pass #46, at Paper 089's
+filing. Five merges weighed and held
+apart, each on its record at 1.1.5:
+the transversal degree filtration of
+T(Y, E) against the transversal
+degree filtration of the cell in
+I(sigma) — the nearest pair the pass
+weighed, one construction at two
+grains, the held scroll's refinements
+of the newer work standing as claims
+of their own; the Bruhat filtration
+of the smooth principal series
+against the smooth Bruhat filtration
+(J_a) — the founding form arriving
+fifty-three chapters after its
+descendant, kept apart by the
+descendant's closedness package and
+the founder's graded computation;
+the stratification filtration against
+the Bruhat filtration by support —
+sections against distributions, a
+general machine against one
+representation's skeleton; the graded
+pieces over a Bruhat cell against
+the orbitwise model — the cell's own
+function ring against the Levi side's
+Jacquet module as the cell's values;
+the four canonical globalizations
+against the smooth completion — the
+five-term chain against its middle
+link, kept apart by the forms clause
+at the chain's ends. Splits: none.
+Retired: none. The registry stands
+at 2,297 entries and 1,007 concepts,
+unchanged in standing; the pass's
+trace is its record and this entry.
+
+NEXT: the next restructuring pass
+falls due at Paper 115 or 1020
+canonical concepts; the next paper is
+Paper 090; questions stand open at
+Q402.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
