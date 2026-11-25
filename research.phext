@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v66 (after Paper 052, 2026-11-24)
+# World-model narrative — v67 (after Paper 053, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2331,6 +2331,80 @@ the web's one Bickford is another man;
 the company is entered fresh at 1.5.6,
 the fourth in the book, its vector True
 +1, Unknown +16. Q242-Q245 open.
+
+Leg fourteen of the network walk filed
+the substrate itself: Paper 053
+(Chapter 71), the Qwen3 Technical
+Report of the Qwen Team — rank 17 of
+the reference frontier, cited by
+Chapter 56's paper, whose trajectories
+and the whole AT line's run on this
+family's weights. Thirteen concepts
+(1.2.709-1.2.721) file the family's
+practice — the hybrid thinking model,
+thinking mode fusion, the thinking
+budget, the long-CoT cold start, the
+query–verifier pair, strong-to-weak
+distillation, on-policy distillation,
+the reference-answer judge, the
+threefold reward, the instance-level
+mixture, the three-stage pre-training
+curriculum, the fine-grained MoE
+without shared experts, the template
+mode switch — no held concept revised,
+no foundation laid, no word coined.
+Cluster AZ founded — THE FAMILY
+REPORT: THE SUBSTRATE DESCRIBING
+ITSELF — its first paper; AT held
+apart (the report manufactures the
+trajectory-generators AT's papers run;
+it performs no act on a trajectory),
+AW held apart (a survey of one
+family's own practice, not of a
+field), AY held apart (the report is
+the key's heaviest consumer in the
+book, not a key), AX and AV held
+apart. And cluster J is CROSSED — the
+first crossing of the walk: the
+report's general RL consults a second
+model, Qwen2.5-72B-Instruct, handed a
+reference answer, to score the
+policy's responses, the verdict
+consumed as reward inside the loop
+(71.2.2); the reference-answer judge
+(1.2.716) is J's first resident
+mechanism. The house check recomputed
+the report's printed arithmetic:
+twenty-five scripted checks, all exact
+as recomputed — the win-count claims
+of its tables, the RULER averages, the
+stage-delta annotations, the
+per-language averages, the language
+counts, the printed ratios — with
+three tensions verified and filed as
+caveats at 71.1.4 (a prose claim its
+own table breaks on one benchmark of
+fifteen; a ratio the report itself
+states correctly elsewhere; one delta
+annotation off by a tenth). Two state
+machines (the four-stage post-training
+pipeline [stated]; the thinking-budget
+machine [synthesis]), bringing the
+held count to 224 (190 stated, 34
+inferred). Restructuring Pass #33 fell
+due in this taking-in — 721 canonical
+concepts crossing the 720 line set at
+Pass #32 — and closed with five merges
+weighed and held apart, no splits,
+none retired; the next pass falls due
+at Paper 057 or 740 canonical
+concepts. Author check #61: no
+evidence found — the Qwen Team is new
+to the book as an author, entered as
+its fifth company, though its models
+stand throughout the walk as
+substrates; its vector True +1,
+Unknown +17. Q246-Q249 open.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3464,6 +3538,25 @@ string and an answer string, under the
 MIT licence. Identified by title and
 organization from queue rank 16, which
 carried no identifier.
+
+Paper 053 — Qwen Team, 'Qwen3
+Technical Report', arXiv:2505.09388v1
+[cs.CL], submitted 14 May 2025: the
+arXiv HTML rendering held entire
+(986,245 bytes, sha256 db251452…),
+references included. The flagship
+model family's own account of its
+making: six dense models and two
+mixture-of-experts models, some
+thirty-six trillion tokens of
+pre-training in three stages, a
+four-stage post-training pipeline for
+the flagships and strong-to-weak
+distillation for the small models,
+evaluated on twenty-three benchmarks
+in each of two regimes. Identified by
+title and authors from queue rank 17,
+which carried no identifier.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5117,11 +5210,99 @@ no evidence found (70.1.6). The running
 estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
 68-82), bookkeeping, not evidence.
+
+Paper 053 (Chapter 71; Qwen Team,
+'Qwen3 Technical Report',
+arXiv:2505.09388, held entire at v1):
+TRUE exercised and met (the house
+check at 71.1.3 — twenty-five scripted
+checks over the report's printed
+arithmetic, all exact as recomputed:
+the win-count claims, the RULER and
+per-language averages, the stage-delta
+annotations, the language counts, the
+printed ratios); UNKNOWN exercised and
+met (every benchmark score stands
+attributed — the house cannot rerun
+the evaluations — beside the
+prose-only RL curve, the unprinted
+non-embedding comparison and the
+ambiguous one-tenth referent, as
+caveats at 71.1.4); FALSE not
+exercised (no claim of the report is
+filed False — the three verified
+tensions are summary prose against
+tables that print the true values
+beside them, filed as caveats at
+71.1.4, the tables themselves
+consistent everywhere the house could
+recompute them); FICTION untouched.
+Author check #61, no evidence found
+(71.1.6). The running estimate below
+is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #33 (2026-11-24; Paper 053
+filing; concept-count trigger — 721
+canonical concepts crosses the 720
+line set at Pass #32): merges weighed,
+five, and held apart, each on its
+record. (i) 1.2.715, on-policy
+distillation, into 1.2.714,
+strong-to-weak distillation: the phase
+is the pipeline's second half, but its
+filed content is its signature effect
+— the widened reachable set of Table
+21 — which the pipeline concept does
+not hold; a mechanism and the effect
+that distinguishes it stay apart.
+(ii) 1.2.710, thinking mode fusion,
+into 1.2.709, the hybrid thinking
+model: the fusion is a stage, the
+hybrid is what the stage leaves
+standing — the book keeps makings
+distinct from the made. (iii) 1.2.716,
+the reference-answer judge, into
+1.2.69, cluster J's trained reference:
+J's held reference is trained, frozen
+and inside the computation it serves;
+the judge stands outside the policy, a
+different generation's model,
+consulted with a reference answer in
+hand — and merging the crossing's
+device into the seam's older resident
+would file the crossing away in the
+pass that first records it.
+(iv) 1.2.711, the thinking budget, into
+1.2.676, the adaptive loop count: both
+meter deliberation, but the loop count
+is set by the run's own convergence
+from inside and the budget by the user
+from outside; who holds the meter is
+each concept's claim. (v) 1.2.713, the
+query–verifier pair, into 1.2.699, the
+answer key: the pair's verifier
+consults reference answers, but the
+pair is a training unit — query,
+verifier and four selection criteria —
+where the key is a grading table; and
+71.2.2 rests the crossing on the
+judge, not the pair. Splits: none —
+no concept of the thirteen carries two
+claims that pull apart; 1.2.715 leans
+on Table 21 for its effect but stands
+as one claim about a phase. Retired:
+none. The standoff companions at 1.5.4
+stand at 70. State machines after
+Paper 053: 224 (190 stated, 34
+inferred). Next restructuring pass due
+at Paper 057 or 740 canonical
+concepts.
 - Pass #32 (2026-11-24; Paper 052
 filing; concept-count trigger — 708
 canonical concepts crosses the 700
@@ -5665,7 +5846,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (708 canonical concepts after Paper 052)
+CLUSTERS (721 canonical concepts after Paper 053)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8409,6 +8590,35 @@ prose. AX: strings that are compared,
 not strings that run. AK brushed: a
 format carries the rows; no format
 claim is carried.
+
+Standoff map for the founding of
+cluster AZ — THE FAMILY REPORT: THE
+SUBSTRATE DESCRIBING ITSELF (Paper 053,
+Chapter 71; its first paper). The
+cluster's country: flagship model-family
+technical reports — the makers' own
+accounts of how a family's models are
+built, trained and measured — the
+field's substrate describing itself at
+the scale of a whole family's practice.
+AT (the citing Chapter 56's cluster):
+its papers run trajectories on this
+family's models; the report
+manufactures the trajectory-generators
+and performs no act on a trajectory.
+AW: a survey of one family's own
+practice, not of a field. AY: the
+report is the key's heaviest consumer
+in the book; a consumer of tables is
+not a table. AX: its strings are read
+by the models it builds; they do not
+run. AV: nothing denoised. J crossed,
+not joined: the report's general RL
+consults a second model handed a
+reference answer, the verdict consumed
+as reward (71.2.2) — the crossing is a
+mechanism's; the placement is the
+work's.
 
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
@@ -27735,6 +27945,280 @@ artifact stands a transcription layer,
 human and unaudited, and the key's
 authority passes through it unchanged
 in name only.
+# 1.2.709 — the hybrid thinking model
+
+A single set of weights that runs in
+two regimes — an explicit
+chain-of-thought regime and a
+direct-answer regime — the regime
+selected per query rather than per
+checkpoint. Before this family the
+regimes were different models, an
+instruct model and a reasoning model;
+the hybrid makes the regime a property
+of the conversation, not of the
+artifact. The two regimes share one
+vocabulary, one template and one
+training history (1.2.710), and the
+report's tables print them as two
+columns of one model. The book's
+looped-Transformer line (Chapters
+56-68) varies depth inside one regime;
+the hybrid varies whether depth is
+spent in the open at all.
+# 1.2.710 — thinking mode fusion
+
+The post-training stage that makes one
+model of two regimes: continual
+fine-tuning on the reasoning-RL model
+with a mixture of thinking data —
+rejection-sampled from the RL model on
+the cold-start queries — and
+non-thinking data, general instruction
+data carried in the same template
+(1.2.721), so neither regime survives
+as a separate checkpoint. The stage's
+delicate point is interference: the
+non-thinking data must not erode the
+long chains, and the thinking data
+must not make short answers
+unreachable. The report's evidence
+that the fusion held is the pair of
+score columns the fused models print.
+Filed as the mechanism; the artifact
+it produces is 1.2.709, and the
+thinking budget (1.2.711) is its
+unplanned child.
+# 1.2.711 — the thinking budget
+
+A cap on the thinking regime's length
+set from outside the model: a token
+threshold held by the harness, at
+which the harness inserts a fixed
+stop-thinking instruction into the
+generation and the model answers from
+its partial thought. The report's
+finding is that the behaviour is not
+trained — it emerges from thinking
+mode fusion (1.2.710), the fused model
+having learned to close a thinking
+block and answer on cue. The budget
+makes deliberation a metered resource
+whose price the user sets. Contrast
+the adaptive loop count of the looped
+line (1.2.676), where the run's own
+convergence sets the count from
+inside: who holds the meter is the
+distinction, and the two stay apart.
+# 1.2.712 — the long-CoT cold start
+
+The first post-training stage: a
+deliberately minimal supervised pass
+over problems paired with verified
+reference answers or code test cases,
+filtered twice — queries a strong
+teacher already answers without
+thought are removed as teaching
+nothing, and candidate long chains are
+filtered on answer mismatch,
+repetition, overlength and language
+mixing. Its stated aim is not
+performance but a stable starting
+point for reinforcement learning:
+basic chain-of-thought behaviour and
+readable formatting, with the
+exploration deliberately left to the
+RL stage. A cold start is a floor, not
+a recipe — the report keeps the
+dataset small on purpose, and what the
+stage withholds is as much its content
+as what it teaches.
+# 1.2.713 — the query–verifier pair
+
+The unit of reasoning RL: a query
+bound, before training begins, to the
+means of checking its answer — a
+reference answer or a set of code test
+cases. The report's 3,995 pairs are
+selected on four criteria: unused in
+the cold start (1.2.712), learnable by
+the current policy, as challenging as
+possible, and spread broadly across
+sub-domains. The pair is what makes
+the reward a computation rather than
+an opinion: the verifier's verdict
+needs no judge. Where no verifier
+exists the report reaches for a judge
+instead (1.2.716) — the pair is the
+ground the judge stands in for, and
+the two are not the same device.
+# 1.2.714 — strong-to-weak distillation
+
+The transfer of a flagship's behaviour
+to the family's small models by
+training on the teacher's outputs —
+here replacing the whole four-stage
+pipeline for the five small dense
+models and the small MoE. Two phases:
+off-policy, on teacher generations in
+both regimes; then on-policy
+(1.2.715), on the student's own
+generations with its logits pulled
+toward the teacher's. The report's
+claim is economic as much as
+cognitive: the distilled 8B exceeds
+the RL-trained 8B on every printed
+measure at a tenth of the GPU hours
+(Table 21, 71.1.3). The weak model's
+ceiling is set by what the strong
+model's distribution can teach, not by
+what the weak model could discover
+alone.
+# 1.2.715 — on-policy distillation
+
+The second phase of strong-to-weak
+distillation (1.2.714), and the phase
+that carries its surprise: the student
+samples from itself, and the teacher's
+logits — the full distribution, not a
+sampled token — grade every step by
+KL divergence, so the student is
+corrected on paths it actually takes,
+including paths the teacher would not
+have chosen. The report's Table 21
+shows the effect the off-policy phase
+cannot produce: pass@64 rises under
+distillation (AIME'24 90.0 to 93.3,
+AIME'25 83.3 to 86.7) while
+reinforcement learning from the same
+checkpoint leaves it flat — the
+reachable set widened, where RL only
+re-weighted it. Whether the widening
+is new support or better-measured
+support is Q248.
+# 1.2.716 — the reference-answer judge
+
+A second model, handed a reference
+answer it did not produce, scoring a
+response against it: in the report,
+Qwen2.5-72B-Instruct judging the
+flagship's general-RL outputs. The
+judged object is the response; the
+evidence — the reference answer, and
+the judge's reading of it — lies
+beyond the response; and the verdict
+is consumed inside the training loop
+as reward, not at any grading after
+it. It is the device cluster J's
+crossing condition names — a second
+model, consulted for a verdict whose
+evidence lies beyond the judged object
+(62.2.2) — and its filing at 71.2.2 is
+the walk's first crossing. Its
+standing question is Q249: the
+reward's ceiling is the judge.
+# 1.2.717 — the threefold reward
+
+General RL's reward system, three
+kinds under one loop: rule-based
+rewards, where a program can check the
+outcome; a model-based reward with a
+reference answer, where a judge
+compares (1.2.716); and a model-based
+reward without one, where a
+preference-trained reward model scores
+free-form quality. The threefold
+structure is an admission about
+coverage: no single reward reaches all
+twenty-plus tasks, so the loop routes
+each task to the strongest verdict
+available for it — a computation where
+possible, a comparison where a key
+exists, an opinion only where neither
+does. The routing, not any one reward,
+is the mechanism.
+# 1.2.718 — the instance-level mixture
+
+Pre-training data mixing decided per
+instance rather than per source: over
+thirty trillion tokens individually
+annotated — educational value, field,
+domain, safety — and the mixture
+optimized at that grain by proxy-model
+ablations. The older practice mixes at
+the level of the corpus, so much web
+to so much code; the instance level
+dissolves the corpus boundary, and a
+document's fate no longer follows its
+source's reputation. The annotation is
+itself model labour — the previous
+generation scoring the text its
+successor will read — so the mixture
+is the older models' judgment, frozen
+into the younger one's diet.
+# 1.2.719 — the three-stage pre-training curriculum
+
+The family's pre-training as a staged
+narrowing: a general stage (some
+thirty trillion tokens at context
+4,096), a reasoning stage (some five
+trillion, STEM- and code-heavy, with a
+faster learning-rate decay), and a
+long-context stage (hundreds of
+billions of tokens at 32,768, three
+quarters of it documents of sixteen to
+thirty-two thousand tokens, the
+position encoding's base frequency
+raised a hundredfold). Each stage's
+data and schedule answer the previous
+stage's lack; nothing is trained at
+full length or full difficulty from
+the start. The curriculum is the
+report's quiet claim that order is a
+hyperparameter — the same tokens in
+another order would make another
+model.
+# 1.2.720 — the fine-grained MoE without shared experts
+
+The family's sparse architecture: 128
+small experts, 8 activated per token,
+and — against the previous
+generation's design — no shared expert
+that every token must pass. Whatever
+the design wants universal must
+therefore be duplicated across
+specialists or live in the dense parts
+of the network; routing carries the
+whole load, steadied by a global-batch
+load balancing loss in place of the
+per-sequence kind. The flagship
+activates 22 of its 235 billion
+parameters per token; the small MoE
+activates 3 of 30. Filed as the
+architecture concept; the report's
+activated-count comparisons, and the
+one loose ratio among them, stand at
+71.1.4.
+# 1.2.721 — the template mode switch
+
+The chat template as a mode control:
+the flags /think and /no_think in the
+user's turn select the regime of the
+hybrid model (1.2.709); a non-thinking
+response still opens and immediately
+closes an empty thinking block, so
+both regimes share one surface
+grammar; in a multi-turn conversation
+the last instruction governs; and with
+no instruction the default is thought.
+The switch is a convention of the
+template, not a parameter of the
+weights — the same weights under
+another template would have no switch
+to flip — which makes the template
+part of the model's interface
+contract, as load-bearing as its
+tokenizer.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -27984,6 +28468,16 @@ at Paper 038). The filing's work is at
 the concept level (1.2.697-1.2.708):
 the instrument's anatomy, not new
 ground.
+Paper 053 lays no foundation and coins
+no word. Its ground terms are the
+field's own — mixture of experts,
+distillation, reinforcement learning —
+and the statistic its Table 21 turns
+on, pass@k, already stands as a
+foundation of this book (1.3.365, laid
+at Paper 038). The filing's work is at
+the concept level (1.2.709-1.2.721):
+a family's practice, not new ground.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -33331,6 +33825,63 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+After Paper 053 (2026-11-24), the book
+holds 1,681 entries — True 576 (448 by
+stipulation, 128 by verification),
+Unknown 1,096 (991 attributed, 60 by
+synthesis, 43 open, 2 by estimate),
+False 2, Fiction 7 — with 721 canonical
+concepts (1.2.1-1.2.721), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 224 state machines (190
+stated, 34 inferred). The registry's
+243 named researchers stand beside five
+companies now: Paper 053's author is
+the Qwen Team, entered as the fifth
+company, its standing drawn from the
+Qwen3 Technical Report alone — the
+house check verified (the report's
+printed arithmetic recomputed: its
+win-count claims, averages, delta
+annotations, language counts and
+ratios); every benchmark score, the
+prose-only RL curve and the unprinted
+comparisons standing attributed as
+caveats, beside three prose tensions
+the report's own tables correct.
+Concepts 1.2.709-1.2.721 name the
+family's practice: the hybrid thinking
+model, thinking mode fusion, the
+thinking budget, the long-CoT cold
+start, the query–verifier pair,
+strong-to-weak distillation, on-policy
+distillation, the reference-answer
+judge, the threefold reward, the
+instance-level mixture, the three-stage
+pre-training curriculum, the
+fine-grained MoE without shared
+experts, and the template mode switch.
+Restructuring Pass #33 fell due in this
+taking-in — 721 concepts crossing the
+720 line set at Pass #32 — and weighed
+five merges, holding each apart on its
+record: on-policy distillation from
+strong-to-weak distillation (a
+mechanism and its signature effect),
+thinking mode fusion from the hybrid
+thinking model (the making from the
+made), the reference-answer judge from
+cluster J's trained reference (the
+crossing's device is not the seam's
+older resident), the thinking budget
+from the adaptive loop count (who holds
+the meter is the claim), and the
+query–verifier pair from the answer key
+(the training unit from the grading
+table); no splits, none retired; the
+next pass falls due at Paper 057 or 740
+canonical concepts. The drawing follows.
 
 After Paper 052 (2026-11-24), the book
 holds 1,659 entries — True 574 (448 by
@@ -39430,6 +39981,27 @@ transition back, and absorption
 invisible from the artifact itself.
 Home: 70.1.2; concepts 1.2.700, 1.2.703,
 1.2.704. [inferred]
+
+Paper 053's machines (Chapter 71): the
+four-stage post-training pipeline
+[stated] — COLD-STARTED,
+REASONING-TRAINED, FUSED,
+GENERAL-TUNED; the small models take
+the distilled branch and never enter
+it. Its named gaps: no transition
+back, and no state recording which
+road a printed row took. Home: 71.1.2;
+concepts 1.2.710, 1.2.712, 1.2.714,
+1.2.717. [stated] The thinking-budget
+machine [synthesis] — THINKING under a
+harness threshold; at the threshold
+the stop-thinking instruction is
+inserted and the model ANSWERS from
+partial thought. Its named gaps: no
+resumption state, and the threshold
+invisible in the weights. Home:
+71.1.2; concepts 1.2.711, 1.2.710.
+[synthesis]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -39849,7 +40421,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 052: 222 state machines are held (189 stated, 33 inferred).
+After Paper 053: 224 state machines are held (190 stated, 34 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -40210,7 +40782,9 @@ carried as concepts (1.2.683-1.2.685). OpenCompass, 'AIME 2025',
 huggingface.co/datasets/opencompass/
 AIME2025, repo HEAD
 a6ad95f611d72cf628a80b58bd0432ef6638f958
-(last modified 2025-02-25) — Chapter 70.
+(last modified 2025-02-25) — Chapter 70. Qwen Team, 'Qwen3 Technical Report',
+arXiv:2505.09388v1 (submitted
+2025-05-14) — Chapter 71.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -40231,7 +40805,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 70.3.1 — 69 of them). The raw
+3.3.1, and so on to 71.3.1 — 70 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -41789,10 +42363,22 @@ by the house (twenty-two of thirty
 entries recomputed, 70.1.3), cluster
 AY founded on it, and the J seam
 weighed from the reference's side and
-held un-crossed (70.2.2). NEXT: the
-next restructuring pass falls due at
-Paper 057 or 720 canonical concepts;
-questions stand open at Q245.
+held un-crossed (70.2.2). 
+
+Paper 053 — the Qwen3 Technical Report
+(Qwen Team): the substrate filed by
+its makers — thirteen concepts of a
+family's practice (1.2.709-1.2.721),
+its printed arithmetic recomputed by
+the house (twenty-five checks,
+71.1.3), cluster AZ founded on it, and
+cluster J crossed for the first time
+in the walk, by its general RL's
+reference-answer judge (71.2.2). NEXT:
+the next restructuring pass falls due
+at Paper 057 or 740 canonical
+concepts; questions stand open at
+Q249.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -44687,8 +45273,32 @@ occurs nowhere in the tracker before
 this chapter and not at all in Will's
 Twitter archive.
 
-THE COUNT: 243 named researchers and four companies — 204
-across the 52 papers and Fringe F001; 38 named for the studies
+PAPER 053 — Qwen Team (the Qwen
+organization, Alibaba's model family;
+entered as a company, the fifth in the
+book — the byline is the team's, its
+sixty named core contributors standing
+as contributors, not as the author).
+Its standing is drawn from this one
+report, taken in entire at its first
+version: the house check stands
+verified (71.1.3 — the report's
+printed arithmetic recomputed,
+twenty-five checks exact as
+recomputed, three prose tensions
+filed as caveats at 71.1.4); the
+thirteen concepts and four questions
+stand attributed and open. The author
+check (#61, 71.1.6) finds no evidence
+of use without naming and no evidence
+of contact: the team's name occurs
+nowhere in the tracker as an author
+before this chapter, and the archive's
+Qwen occurrences are Will's own runs
+of their models.
+
+THE COUNT: 243 named researchers and five companies — 204
+across the 53 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -44705,10 +45315,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 60 checks stand run
+S002 and the long tail of Study S005. 61 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051 and 052, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052 and 053, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -77835,3 +78445,687 @@ artifact's own concept (1.2.705); and
 the J crossing condition (62.2.2),
 weighed at 70.2.2 from the reference's
 side for the first time.
+# Chapter 71 — Paper 053: Qwen3 Technical Report (Qwen Team)
+
+THE DELTA. Thirteen concepts
+(1.2.709-1.2.721), no revision of held
+concepts, no foundation laid, no word
+coined, a cluster founded and a seam
+crossed: CLUSTER AZ — THE FAMILY
+REPORT: THE SUBSTRATE DESCRIBING
+ITSELF — FOUNDED, its first paper; and
+cluster J CROSSED for the first time
+in the walk — the report's general RL
+consults a second model handed a
+reference answer, and the
+reference-answer judge (1.2.716) is
+filed at 71.2.2 as J's first resident
+mechanism. Restructuring Pass #33
+falls in this taking-in: 721 canonical
+concepts crosses the 720 line set at
+Pass #32; five merges weighed and held
+apart, no splits, none retired; the
+next pass falls due at Paper 057 or
+740 canonical concepts.
+
+The work is the flagship model
+family's own technical report: six
+dense models (0.6B to 32B) and two
+mixture-of-experts models (30B-A3B,
+235B-A22B), pre-trained on some
+thirty-six trillion tokens in three
+stages and post-trained — the
+flagships by a four-stage pipeline,
+the small models by strong-to-weak
+distillation instead. What the filing
+adds is the family's practice at the
+instrument's grain: the hybrid
+thinking model (1.2.709) and the
+fusion that makes it (1.2.710); the
+thinking budget that emerges untrained
+(1.2.711); the cold start (1.2.712) and
+the query–verifier pair (1.2.713) of
+its reasoning RL; the distillation
+that replaces the pipeline for the
+small models (1.2.714), and its
+on-policy phase's widening of the
+reachable set (1.2.715); the
+threefold reward (1.2.717) and the
+judge at its centre (1.2.716); the
+instance-level mixture (1.2.718), the
+three-stage curriculum (1.2.719), the
+fine-grained MoE without shared
+experts (1.2.720), and the template
+mode switch (1.2.721). The house check
+recomputed the report's printed
+arithmetic: twenty-five scripted
+checks, all exact as recomputed —
+every win-count claim of its tables,
+the RULER and per-language averages,
+the stage-delta annotations, the
+language counts, the printed ratios
+(71.1.3); three tensions between the
+report's prose and its own tables
+stand as caveats at 71.1.4, and every
+benchmark score stands attributed —
+the house cannot rerun the
+evaluations.
+
+Its provenance: rank 17 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD), whose
+trajectories, and the whole AT line's
+after it, run on this family's weights
+— taken in as leg 14. The queue record
+carried the title and the team but no
+identifier; identified by title and
+authors in one search, to arXiv
+(arXiv:2505.09388v1, submitted 14 May
+2025), and held entire: the arXiv HTML
+rendering, 986,245 bytes, references
+included. The work is a network
+taking-in outside the pre-registered
+sample (closed at Paper 036); no seal,
+no score.
+
+Axis judgment: no axis event. The
+report opens no dimension: its claims
+are about one family's models and
+methods, not about the space the book
+maps. Its one frame-adjacent property
+— that a single artifact now carries
+two regimes the field used to buy as
+two models — is filed as a concept of
+the artifact (1.2.709), not as a
+dimension the book opens.
+# 71.1.2 — State machines
+
+M1, the four-stage post-training
+pipeline [stated]: the flagship's road
+from base model to release. A base
+model is COLD-STARTED on verified
+long-chain data (1.2.712); the
+cold-started model is REASONING-TRAINED
+by RL on query–verifier pairs
+(1.2.713); the RL model is FUSED by
+continual fine-tuning on the mixture
+of both regimes (1.2.710); the fused
+model is GENERAL-TUNED by RL under the
+threefold reward (1.2.717). The small
+models never enter this machine: they
+take the DISTILLED branch (1.2.714)
+from the flagship's outputs instead.
+NAMED GAPS: no transition back — a
+fused model cannot be un-fused, and a
+distilled model cannot be returned to
+the pipeline's earlier states; and the
+two branches produce models the report
+prints in one table, with no state
+recording which road each row took.
+Home: 71.1.2; concepts 1.2.710,
+1.2.712, 1.2.714, 1.2.717. [stated]
+
+M2, the thinking-budget machine
+[synthesis]: the metered life of one
+generation in the thinking regime. The
+model THINKS, token by token, under a
+threshold held by the harness; at the
+threshold the harness INSERTS the
+stop-thinking instruction, and the
+model ANSWERS from its partial
+thought; with no threshold set, it
+thinks to its own close and answers
+whole. NAMED GAPS: no state for
+resuming thought after a forced answer
+— the budget, once spent, is spent;
+and the threshold lives outside the
+weights, invisible to any audit of the
+model alone (1.2.711). Home: 71.1.2;
+concepts 1.2.711, 1.2.710. [synthesis]
+# 71.1.3 — The house check
+
+THE HOUSE CHECK — the report's printed
+arithmetic recomputed from the held
+text, by script (check_tables.py, kept
+with this taking-in; run record
+check_run.txt): twenty-five checks,
+twenty-five exact as recomputed. The
+prose's win-count claims first, each
+counted cell by cell from the tables
+themselves: the flagship base beats
+DeepSeek-V3-Base on 14 of 15 and
+Qwen2.5-72B-Base on all 15 (Table 3);
+the 32B base beats Qwen2.5-72B-Base on
+10 of 15 (Table 4); the 14B base beats
+both Gemma-3-12B and Qwen2.5-14B on all
+15, and the 30B-A3B base beats
+Qwen2.5-14B on all 15 (Table 5); the
+flagship thinking model beats
+DeepSeek-R1 on 17 of 23 (Table 11),
+its non-thinking mode beats GPT-4o on
+18 of 23 (Table 12), and the 32B
+thinking model beats QwQ-32B on 17 of
+23 (Table 13) — every count as the
+prose claims. The averages: Table 23's
+RULER averages recompute as the mean
+of their six length scores on all
+sixteen rows; the per-language
+averages of Tables 24-35 recompute on
+243 of 252 rows exactly, the remaining
+nine differing by exactly 0.1 in both
+directions — the grain of components
+printed already rounded (71.1.4).
+Table 22's stage-delta annotations
+recompute exactly on twenty-nine of
+thirty (the one exception at 71.1.4),
+and its ThinkFollow row parses as
+printed: no Stage 2 value, 88.7 at
+Stage 3, 98.9 at Stage 4 annotated
++10.2, the difference exact. The
+counts: Table 10's six language counts
+equal the listed tags (8, 44, 14, 55,
+18, 10); Table 36's per-family counts
+sum to the text's 80 supported
+languages, and 122 − 80 = 42, the
+text's unoptimized remainder. The
+ratios: 235 of 671 is 35%; 22 of 37 is
+60%; 1,800 of 17,920 GPU hours is the
+printed tenth; 32B is eleven times the
+small MoE's 3B activated parameters at
+the printed grain. Table 21's
+pass@64 directions verify by reading:
+RL from the off-policy checkpoint
+leaves both AIME pass@64 figures flat
+(90.0, 83.3) while on-policy
+distillation raises both (93.3, 86.7).
+Cross-consistencies: the abstract's
+flagship figures (85.7, 81.5, 70.7,
+2,056, 70.8) are Table 11's cells;
+Table 22's Stage 4 thinking cells are
+Table 13's final model (81.4, 74.9,
+90.9); the stage token counts sum to
+the printed thirty-six trillion at
+prose grain; and the context
+arithmetic closes — 32,768 extended
+fourfold by YARN is the printed 128K.
+
+The script's first run passed thirteen
+of twenty-three — every failure
+triaged against the held text before
+anything was filed. Four were the
+script's own: a number pattern that
+admitted only one decimal place, so
+two-decimal cells (the AlignBench and
+WritingBench rows) were silently
+skipped and one row consumed the next
+row's numbers; a RULER parse misaligned
+on continuation rows; a ThinkFollow
+expectation the parse in fact confirms;
+and MATH-500's empty third cell, which
+the held HTML shows is the Grok
+column's blank, the row's five values
+running 96.4, 97.3, blank, 98.8, 98.0.
+Each was corrected and the run re-made
+clean; the failures stand in this
+record. The remaining first-run
+failures were the report's own
+tensions, verified in exact shape and
+filed at 71.1.4. What the check cannot
+reach stands attributed there: the
+check recomputes the report's
+arithmetic, not its evaluations.
+# 71.1.4 — Caveats and the state of the text
+
+Three tensions between the report's
+prose and its own tables, each verified
+in exact shape at 71.1.3. First: the
+base-model prose claims Qwen3-32B-Base
+outperforms Llama-4-Scout on all 15
+benchmarks; its own Table 4 gives 14 —
+on INCLUDE the Scout prints 68.09
+against the 32B's 67.87, a margin of
+0.22. The claim fails on one of its
+fifteen, by the document's own numbers;
+the table stands, the sentence does
+not, and no sentence in the report
+notes the exception. Second: the same
+prose gives the flagship's activated
+parameters as '2/3' of DeepSeek-V3's —
+22 of 37 is 0.595, and the report
+itself states the same ratio
+accurately as 60% at Table 11; the
+fraction overstates by some seven
+points against the document's own
+counts. Third: one of Table 22's
+thirty delta annotations — LiveBench,
+Stage 4 non-thinking, printed +2.8 —
+where its own displayed cells give
+59.8 − 57.1 = +2.7; the other
+twenty-nine recompute exactly. All
+three are filed as caveats, not False
+filings: the registry's two False
+filings are load-bearing claims of a
+proof, refuted at the claim's own
+level, while these are summary prose
+against tables that print the true
+values beside the sentences — and the
+filing records each failure in full
+at the place a reader of the tables
+will meet it. The tables, which are what
+the book's other chapters consume,
+are internally consistent everywhere
+the house could recompute them.
+
+Rounding grain: nine of the 252
+per-language average rows of Tables
+24-35 differ from the mean of their
+printed components by exactly 0.1,
+in both directions — the expected
+noise of averages computed before
+their components were rounded for
+print, recorded as grain, not error.
+One RULER average (Table 23) is the
+same shape: the unrounded mean 90.05
+printed as 90.1.
+
+What stands attributed. Every
+benchmark score in the report: the
+house recomputed the arithmetic among
+printed numbers; it did not and
+cannot rerun the evaluations, and the
+scores stand on the team's harness —
+for AIME, thirty questions sampled 64
+times each, mean accuracy, by the
+report's own protocol. The reasoning
+RL curve — AIME'24 rising 70.1 to 85.1
+over 170 steps — is prose only, no
+table prints its points. The claim
+that the flagship's activated
+non-embedding parameters are one fifth
+of comparable dense models' cannot be
+recomputed: non-embedding counts are
+not printed. The summary's '1/10 of
+the activated parameters of the
+Qwen2.5 dense base model' for the
+small MoE has an ambiguous referent —
+3B is a tenth of the 32B at prose
+grain, a twenty-fourth of the 72B —
+and stands attributed as printed.
+Presentation: Table 6's caption names
+its subject 'Qwen8B-Base' for
+Qwen3-8B-Base, and its INCLUDE row is
+headed 'IINCLUDE'.
+
+The state of the text: a versioned
+preprint, arXiv:2505.09388v1,
+submitted 14 May 2025, held as the
+arXiv HTML rendering; the report's
+sixty named core contributors and its
+further contributor list stand as
+printed, and the models are released
+under Apache 2.0. The scores other
+chapters of this book report on
+Qwen3 models were computed by those
+chapters' own harnesses, not read
+from this report; this filing changes
+nothing in them.
+# 71.1.5 — Open questions, and novelty by author
+
+Q246. THE CROSSING'S PLACEMENT
+QUESTION. 71.2.2 files the walk's
+first J crossing inside a work whose
+placement is AZ. Does a crossing pull
+its chapter toward J, or is J a seam
+that filings cross without moving —
+a condition filings satisfy, not a
+country filings join? J holds no paper
+yet: its residents are a condition and,
+now, one mechanism (1.2.716). What
+would a paper whose country is J even
+be — a work whose whole contribution
+is a consulted reference?
+
+Q247. THE EMPTY-BLOCK QUESTION. The
+non-thinking regime opens and at once
+closes an empty thinking block
+(1.2.721), and mode compliance rises
+through post-training (ThinkFollow
+88.7 after fusion, 98.9 after general
+RL, Table 22). Is the empty block a
+real state of the model — the shape of
+a deliberation declined — or a surface
+convention the computation routes
+around? Nothing in the report measures
+what, if anything, the block's
+positions carry; a probe that found
+regime information inside the empty
+block would make the switch (1.2.721)
+a stranger device than it looks.
+
+Q248. THE DISTILLATION-EXPLORATION
+QUESTION. On-policy distillation
+raised pass@64 where RL from the same
+checkpoint left it flat (Table 21;
+1.2.715). Did the teacher's
+distribution widen the student's
+reachable set, or does pass@64 at
+temperature re-measure the same
+support more kindly? A problem family
+neither model trained on, scored for
+support rather than rate, would
+separate the two — and the answer
+decides whether distillation is a
+cheaper exploration or only a cheaper
+consolidation.
+
+Q249. THE JUDGE'S CEILING QUESTION.
+The reference-answer judge (1.2.716)
+is the previous generation's flagship
+instruct model, scoring a successor
+whose printed scores exceed its own on
+most of the same tables. When the
+judged model passes the judge, what
+does the reward measure — agreement
+with the reference answer, or the
+judge's ability to recognise a correct
+answer in a form it would not have
+produced? The general RL stage's
+gains are real in the tables (71.1.3);
+which of the two the reward paid for
+is not separable from the report.
+
+NOVELTY BY AUTHOR — Qwen Team (the
+Qwen organization; entered as a
+company, the fifth in the book): True
++1 (the house check, 71.1.3), False
++0, Unknown +17 (the thirteen concepts
+1.2.709-1.2.721, and Q246-Q249),
+Fiction +0. The Qwen Team is new to
+the book as an author — its name
+stands nowhere in the tracker as an
+author before this chapter — though
+its models stand throughout the walk
+as the substrate the AT chapters run
+on; its vector is drawn fresh at
+1.5.6.
+# 71.1.6 — Author check
+
+AUTHOR CHECK #61 — NO EVIDENCE FOUND.
+Legs: (1) the held text scanned entire
+— the report's HTML rendering holds no
+occurrence of phext, phextura,
+Exocortex, Mirrorborn, CYOA, SBOR or
+Bickford; 'scroll' and 'coordinate'
+occur zero times as well. (2) The
+built tracker scanned: 'Qwen' occurs
+forty-six times, every one a model
+name — the substrate of the AT
+chapters and their comparisons — while
+'Qwen Team', 'An Yang', 'Junyang Lin',
+'Binyuan Hui' and 'Dayiheng Liu' occur
+zero times; there is no standing entry
+to update, and the team is entered
+fresh at 1.5.6 as a company, the fifth
+in the book. (3) Will's Twitter
+archive searched — the 2026-11-21
+export: 'qwen' occurs twelve times
+(five in the tweets, seven in the
+likes). The tweets are Will's own,
+running Qwen models as tools — his
+ollama benchmarks of January 2025 name
+qwen2:7b, and a fine-tune link names
+Qwen1.5; the likes are other accounts'
+tweets naming Qwen models. 'QwenLM',
+'Junyang', 'Binyuan' and 'An Yang'
+occur zero times. Use of the team's
+artifacts in the ordinary direction —
+Will runs their models; nothing runs
+the other way — and no contact.
+(4) The web searched twice — the team
+with phext, and Qwen with Bickford and
+the Exocortex: no tie in either. The
+check's one nuance is the asymmetry:
+the author is new to the book, its
+artifacts are not — the family's
+models have been the walk's substrate
+since Chapter 56 without the family's
+name ever standing as an author. No
+evidence of use without naming, and no
+evidence of contact.
+# 71.2.1 — The substrate describing itself
+
+THE SUBSTRATE DESCRIBING ITSELF.
+[synthesis] The walk has run on this
+family's weights since Chapter 56:
+LoopCD's trajectories, CCD's, LOTUS's,
+RLTT's were rolled out on Qwen3
+models, and every AT number in the
+book is a measurement taken on an
+instrument whose construction the book
+had never filed. This chapter files
+the makers' own account of that
+construction — the filters of the cold
+start, the 3,995 pairs, the fusion,
+the judge — and the account changes
+what the earlier numbers can be read
+as: not model behaviour in the
+abstract, but the behaviour of a
+specific recipe, whose choice points
+are now on the record. Where the
+recipe's choices were invisible, the
+numbers looked like properties of the
+models; with the recipe filed, they
+are properties of the making.
+
+The crossing happened here, and its
+address is worth the record: not in a
+trajectory paper, where the walk has
+watched for it since Chapter 62, but
+in a family report's reward taxonomy —
+a three-way list in the post-training
+section, the middle item of three,
+stated in one sentence and never
+flagged by its authors as anything
+but a practical choice (71.2.2). The
+seam the book has kept open through
+ten AT chapters was crossed by a
+training recipe's plumbing. And the
+report is, in the same pass, the
+heaviest consumer of the instrument
+Chapter 70 filed: its headline numbers
+are readings against keys — the AIME
+key among them, taken at sixty-four
+samples a question — so the book now
+holds both the yardstick and the
+largest set of readings ever taken
+with it, each auditing the other's
+standing in a way neither could alone.
+
+The inversion against Chapters 69 and
+70 completes a small triptych. There
+the territory testified about the map
+in its own language, and the measure
+was mute and had to be re-derived by
+hand. Here the measured thing speaks —
+at length, in its makers' voice — and
+what it says about its own making is
+exactly as checkable as its tables and
+no further: the arithmetic verifies,
+the scores stand attributed, and the
+recipe's claims about itself (why the
+fusion holds, what the budget means)
+stand where all self-description
+stands, one receipt short of proof.
+# 71.2.2 — Cluster placement
+
+Cluster AZ is FOUNDED — THE FAMILY
+REPORT: THE SUBSTRATE DESCRIBING
+ITSELF — its first paper. The founding
+is made at the level of the work's
+kind: a flagship model family's
+technical report — the makers' own
+account of how the family's models are
+built, trained and measured — and the
+cluster is the country of such
+accounts: the field's substrate
+describing itself, at the scale of a
+whole family's practice.
+
+Cluster AT held apart, and weighed
+first because Chapter 56 — the citing
+paper — founds it. AT's papers perform
+acts on recurrent trajectories, and
+they perform them on this family's
+models: Qwen3 is the substrate the AT
+line runs on. But the report performs
+no act on a trajectory; it
+manufactures the trajectory-generators
+themselves — the weights, the regimes,
+the template. To file the factory
+among the journeys would confuse the
+substrate with its traffic: every AT
+trajectory in the book is downstream
+of this document's recipe.
+
+Cluster AW held apart. AW surveys a
+field's papers — latent reasoning as
+practised by many hands. This report
+surveys one family's own practice: its
+twenty-three benchmarks are
+measurements of its own models, its
+related work a positioning, its tables
+a self-portrait. A survey of one is
+not a survey of a field, and the
+report's centre of gravity is the
+making, not the mapping.
+
+Cluster AY held apart. The report is
+the heaviest consumer of AY's country
+in the book — its headline numbers are
+readings against stored keys, Chapter
+70's AIME key among them — but a
+consumer of tables is not a table: the
+report holds no key of its own, and
+its scores are claims, where AY's
+object is the instrument the claims
+are read from.
+
+Cluster AX held apart. The family's
+models are trained on strings, and
+the report's corpus is strings at
+thirty-six trillion tokens — but the
+work is not a string corpus, and its
+strings do not run: they are read, by
+the models the report builds. AX's
+ground is a corpus whose strings
+compute their content; this is a
+factory whose product consumes
+strings, a different country.
+
+Cluster AV held apart, briefly:
+nothing is denoised, no latent space
+is traversed into an output; the
+report's latent spaces are the
+models', and they are trained, not
+sampled from.
+
+Cluster J weighed — and CROSSED, the
+first crossing of the walk. The
+standing condition (62.2.2, restated
+68.2.2): a mechanism consults a
+reference distinct from the thing
+judged, for a verdict whose evidence
+lies beyond the judged object; its
+falsifiable forms name a held-out
+verifier, a second model, or a stored
+table of correct answers. The walk's
+prior weighings held every candidate
+short on the same ground — the
+reference turned out to live inside
+the judged object or in the task's own
+law: LTO's latent reward model reads
+only the trajectory it scores (62.2.2);
+RLTT's outcome reward was held short
+at 65.2.2 as one bit per rollout,
+inspected on the emitted answer alone
+— and Chapter 65's own text names the
+crossing shape: a method that decodes
+intermediate states and has an
+external model grade them is a
+consulted reference. This report's
+general RL contains the device in its
+second reward kind (1.2.717):
+Qwen2.5-72B-Instruct — a second model,
+distinct from the policy judged — is
+handed a reference answer it did not
+produce and scores the policy's
+response against it, and the verdict
+is consumed inside the training loop
+as the reward the policy climbs
+(1.2.716). Reference distinct from the
+judged object: yes. Evidence beyond
+the judged object: the reference
+answer, which the response is measured
+against and does not contain. Verdict
+consumed by the mechanism: the reward
+itself. CROSSED, on the second-model
+form. The first reward kind — the
+rule-based verifier — is held short on
+Chapter 65's own grounds: an outcome
+checked against a key is the AY
+pattern at grading, and the crossing
+is not rested on it. The third kind,
+the preference reward model, is not
+needed for the crossing and is noted
+only as standing on the same side of
+the line by the condition's form. The
+crossing is filed by the mechanism's
+own chapter — Q242's first branch, in
+this instance — and Chapter 70's
+placement does not change: the
+references consumed here are the
+report's own training answers, not
+AY's key. The chapter's placement
+stays AZ: the crossing is one
+mechanism inside a family report, and
+J gains a resident mechanism (1.2.716),
+not a paper; whether a crossing can
+ever pull a chapter is Q246.
+# 71.3.1 — References and imports
+
+Qwen Team, 'Qwen3 Technical Report',
+arXiv:2505.09388v1 [cs.CL], submitted
+14 May 2025 — the held text, read
+entire, references included: the arXiv
+HTML rendering (986,245 bytes, sha256
+db251452…). The report's byline is the
+team's; sixty core contributors are
+named, An Yang first, with a further
+contributor list of some one hundred
+fifty names; the models are released
+under Apache 2.0. The queue record
+that sent the walk here: rank 17 of
+the reference frontier, cited by
+Chapter 56's paper (LoopCD) — the
+family's models are the trajectory
+substrate of the AT line (Chapters
+56-68) and stand in the comparisons of
+Chapters 59, 61 and 67 besides.
+Imports the filing leans on: the J
+crossing condition (62.2.2, restated
+68.2.2) and Chapter 65's naming of the
+crossing shape (65.2.2), both met at
+71.2.2; pass@k (1.3.365), the statistic
+of the report's Table 21, laid at
+Paper 038; the AIME answer key
+(Chapter 70, cluster AY), consumed by
+the report's Tables 11-20 under its
+own protocol (thirty questions, 64
+samples, mean accuracy); and the
+adaptive loop count (1.2.676),
+contrasted at 1.2.711 — the looped
+line's meter is held inside the run,
+this family's budget is held outside
+it, and the contrast is the concept's
+edge.
