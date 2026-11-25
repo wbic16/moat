@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v88 (after Paper 074, 2026-11-25)
+    ("scroll", """# World-model narrative — v89 (after Paper 075, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3262,6 +3262,66 @@ numbers, the parameter ratio not
 the ratio of the printed sizes.
 All five authors are new to the
 book.
+
+Paper 075 — Sakaguchi et al.,
+'WinoGrande: An Adversarial
+Winograd Schema Challenge at
+Scale' (arXiv:1907.10641v2),
+filed as Chapter 93. The
+examination country gains its
+largest small table: the Winograd
+schema manufactured — thirty-eight
+thousand twin sentences
+crowdsourced around random anchor
+words, validated by majority
+vote, and debiased by AfLite, the
+adversarial filter the book
+already held from its PIQA
+instance, here founded and named,
+its scroll revised in place
+(1.2.884). Its twins turn on a
+trigger word; a third of the
+debiased questions stand with
+their twin broken by the filter;
+the filter's discards are
+released as the training pool,
+and the headline models train on
+the union of kept and discarded.
+Humans score 94.0 and the best
+model 79.1, trained on the full
+forty thousand; trained on the
+debiased nine thousand alone, the
+work's own footnote reports
+chance. Underneath stands the
+work's suspicion — that the era's
+scores are earned for the wrong
+reasons — turned on its own five
+transfer triumphs and left open
+as a question. Seven concepts
+(1.2.889-1.2.895) and one held
+concept revised; cluster AY
+extended to eleven papers; the
+infrastructure founding weighed
+under Chapter 84's condition and
+declined an eighth time; cluster
+J weighed a twenty-second time
+and not joined — the filter's
+verdicts are spent at
+construction, the majority vote
+is the key itself, and no verdict
+is spent inside any judged
+computation. The house check
+recomputed the work's internal
+arithmetic: forty-eight
+declarations, all pass, and
+twenty-three hand checks, two of
+them designed negatives — the
+collected questions overstated
+against the twin count, and a
+borrowed dataset's split that
+does not sum. Two authors return
+from Paper 074; two are new to
+the book.
 """),
     ("scroll", """# Source index
 
@@ -4557,6 +4617,10 @@ Paper 074 — Bisk et al., 'PIQA:
 Reasoning about Physical
 Commonsense in Natural Language',
 arXiv:1911.11641v1 — Chapter 92.
+
+Paper 075 — Sakaguchi et al., 'WinoGrande:
+An Adversarial Winograd Schema Challenge at Scale',
+arXiv:1907.10641v2 — Chapter 93.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6708,6 +6772,37 @@ falls due: the count stands at
 888 canonical concepts, and Pass
 #41 set the next trigger at Paper
 085 or 900 concepts.
+
+Paper 075 (Sakaguchi et al.,
+WinoGrande: An Adversarial
+Winograd Schema Challenge at
+Scale) entered seven concepts
+(1.2.889-1.2.895) and five
+questions (Q335-Q339), laid no
+foundation, and revised one held
+concept (1.2.884, the adversarial
+filter — founded here as AfLite,
+its general form and its measured
+effect now standing in the
+scroll); its house check
+recomputed the work's internal
+arithmetic — forty-eight
+declarations, all pass, and
+twenty-three hand checks, two of
+them designed negatives, the
+check working as designed against
+the work's own pages — and its
+author check found no evidence of
+use without naming; two authors
+return from Paper 074, their
+vectors drawn in this chapter's
+entry, and two are new to the
+book. Per author: True +1,
+Unknown +12. No restructuring
+falls due: the count stands at
+895 canonical concepts, and Pass
+#41 set the next trigger at Paper
+085 or 900 concepts.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8199,7 +8294,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (888 canonical concepts after Paper 074)
+CLUSTERS (895 canonical concepts after Paper 075)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11785,6 +11880,92 @@ and they reach back to Chapter
 56, whose bibliography queued the
 paper.
 
+Standoff map for the extension of
+cluster AY — THE TWIN SCHEMA: THE
+WINOGRAD CHALLENGE AT SCALE
+(Paper 075, Chapter 93; its
+eleventh paper). The extension is
+made on the country's own
+definition, past Chapters 83, 84,
+88, 89, 90, 91 and 92: the
+residents before it were a grader
+alone, a table audited, a coding
+set, a synthesis set, a table
+whose key is worked, the union
+table of the whole curriculum,
+and the pair; this one is the
+twin — one frame, one blank, two
+fillers, the answer flipping at a
+trigger word, over forty-four
+thousand crowdsourced problems.
+What the eleventh resident adds
+is the twin schema (1.2.889), the
+trigger word (1.2.890), the
+broken twin (1.2.891), the
+residue release (1.2.892), the
+wrong-reasons score (1.2.893),
+the seeded topic (1.2.894) and
+the polarity pattern (1.2.895);
+and it founds the adversarial
+filter (1.2.884), which the tenth
+resident held from use — that
+scroll is revised in place at
+this filing, its general form and
+measured effect now standing
+there; no foundation is laid. The
+infrastructure founding deferred
+at Chapter 83 and declined at
+Chapters 84, 88, 89, 90, 91 and
+92 was reweighed under its
+restated condition — a work whose
+center of mass is apparatus
+itself, no table of its own — and
+declined an eighth time: this
+work has two tables, and its
+apparatus — a crowdsourcing
+procedure, a filter — exists to
+build them; the filter's founding
+is filed as a held concept's
+revision, not a new country. J
+weighed a twenty-second time and
+not joined: the filter's verdicts
+are spent at construction, before
+any judged computation exists;
+the validation majority and the
+human vote are the key itself;
+and the fill-in scorer consults
+no reference — no verdict is
+spent inside any judged
+computation, and 1.2.716 remains
+its only resident (93.2.2). O:
+the pricing of judges; this work
+grades models against a key and
+prices items for removal, and
+prices no judge. AZ: no family
+reports itself; models are
+examined, not chronicled. AX: no
+mathematics presented as strings.
+AV: nothing denoised, and the
+filter discards data without
+guiding a sampling process. AT:
+no trajectory.
+Standoff map for the extension of
+cluster AY (1.2.889-1.2.895): the
+new concepts stand beside the
+country's other tables — the
+paired examination (1.2.882) and
+the breadth examination (1.2.875)
+among them — and against the
+adversarial filter (1.2.884)
+revised at this same filing,
+which constitutes this work's
+debiased table before it, as it
+constituted the pair's table in
+Chapter 92; and they reach back
+to Chapter 56, whose bibliography
+queued the paper, and forward to
+Chapter 92, whose paper cites it.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -14364,6 +14545,20 @@ built tracker holds none of the
 five full names before this
 chapter, the Twitter archive
 holds none of the five and not
+the work's name, and the open web
+ties no author to phext.
+
+Paper 075 (Sakaguchi et al.,
+WinoGrande: An Adversarial
+Winograd Schema Challenge at
+Scale): no evidence found of use
+without naming — the held paper
+text is clean on all nine terms,
+the built tracker holds two of
+the four names only as Paper
+074's standings and the other two
+not at all, the Twitter archive
+holds none of the four and not
 the work's name, and the open web
 ties no author to phext.
 """),
@@ -37333,7 +37528,56 @@ Whether the table's difficulty is
 a property of physical
 commonsense or of one model's
 blind spots is Q333. (Paper 074,
-Chapter 92.)"""),
+Chapter 92.)
+
+REVISED at Paper 075 (Chapter
+93), 2026-11-25: the filter this
+scroll names from its PIQA
+instance is AfLite, and its
+founding filing is the
+WinoGrande paper (Sakaguchi et
+al., arXiv:1907.10641v2), which
+Chapter 93 files. The founding
+form generalizes the instance
+held here. The embeddings are a
+fine-tuned RoBERTa's — fine-tuned
+on 6,000 of the work's own
+instances, which are then
+discarded entire; the PIQA
+instance used BERT-Large on
+5,000. The ensemble is sixty-four
+linear classifiers on random
+partitions; each instance is
+scored by the fraction of the
+ensemble whose prediction matches
+its label; the top five hundred
+scoring at or above 0.75 are
+removed per phase, iterated until
+a phase removes fewer than five
+hundred. The founding also
+measures what the instance here
+could not: on the first principal
+component of the embeddings, the
+label separation falls from a KL
+divergence of 2.53 to 0.12 under
+AfLite, where random reduction
+reaches only 2.51 and lexical PMI
+filtering 2.42 — the bias it
+catches best is structural, a
+sentence's polarity pattern
+(1.2.895), which no word-level
+instrument can express. And the
+name stands here now: AfLite, the
+light form of adversarial
+filtering — light because it
+filters a finished pool where its
+parent algorithm generated and
+modified instances, and never
+retrains its embedder as it goes.
+The gap named below stands, and
+gains its founding form: the bias
+removed is one model's portrait,
+here RoBERTa's."""),
     ("scroll", """# 1.2.885 — reporting bias
 
 The silence of text about the
@@ -37509,6 +37753,333 @@ model learns from those items —
 physics, or the annotators'
 convenience — is Q332. (Paper
 074, Chapter 92.)"""),
+       ("scroll", """# 1.2.889 — the twin schema
+
+An examination whose item is a
+pair of sentences. Each twin
+shares one frame, one blank and
+two candidate fillers; the two
+sentences differ only at a
+trigger word (1.2.890), and the
+correct filler flips between
+them — the trophy is too large
+for the suitcase in one, too
+small in the other. The examined
+never writes and never resolves
+a pronoun in the wild: it fills
+each blank separately, choosing
+one of the two names. Two
+hundred seventy-three such
+pairs, expert-crafted, were the
+whole of the original challenge;
+this work collects thirty-eight
+thousand twins by crowdsourcing
+and ships forty-four thousand
+problems. Its delta against the
+paired examination (1.2.882) is
+where the pairing lives. There,
+two solutions to one goal stand
+inside a single item, and the
+examined chooses between them
+face to face. Here the pair is
+two items, not one: the second
+sentence exists to cancel the
+first's biases — whatever
+association makes one filler
+plausible in one twin is
+reversed in its sibling, so a
+model that answers by
+association contradicts itself
+across the pair. The pairing is
+a discipline of construction,
+imposed at authorship and
+audited at validation; and it is
+fragile in a way the paired
+examination's is not, because
+the work's own filter acts on
+instances and can ship one twin
+without the other (1.2.891).
+(Paper 075, Chapter 93.)"""),
+    ("scroll", """# 1.2.890 — the trigger word
+
+The single word at which a twin
+turns. In the twin schema
+(1.2.889) the two sentences are
+identical but for the trigger —
+large for small, predators for
+meaty, had forgotten for had not
+— and the correct filler flips
+with it: the trigger is the
+item's whole payload, the one
+place where the physics or the
+social fact enters. Its delta
+is against the pivot word
+(1.2.887). The pivot is a
+diagnostic, found after the
+fact: a finished table is
+repriced per differing word, and
+the spread of the prices is the
+finding. The trigger is
+constitutive, fixed before the
+fact: the item is built around
+the flip, annotators are
+instructed to produce it, and a
+pair whose flip fails validation
+is discarded before it can
+become data. The trigger is
+also where the bias enters. A
+flip that can be read off word
+association — the lions are the
+predators, never the meaty ones
+— makes the twin solvable
+without the fact it tests, and
+the count of such items in the
+expert original stands at 13.5
+percent on the work's cited
+authority. The whole apparatus
+of the work — the validation's
+third test, the filter — exists
+because the trigger, the item's
+smallest part, is where a
+sentence can stop testing
+commonsense and start testing
+vocabulary. (Paper 075,
+Chapter 93.)"""),
+    ("scroll", """# 1.2.891 — the broken twin
+
+A twin shipped without its
+sibling. The twin schema
+(1.2.889) is a discipline of
+pairs: each sentence's biases
+are cancelled by the other, in
+which the trigger (1.2.890)
+flips the answer. But the work's
+filter, AfLite (1.2.884), acts
+on instances, not on pairs — it
+scores each question alone
+against the ensemble and removes
+what the embeddings predict. So
+a twin can lose one member and
+keep the other, and in the
+debiased release about one third
+of the questions stand as
+singletons, their flips unshipped.
+The delta is against every other
+pairing in the examination
+country. The paired examination
+(1.2.882) cannot lose its pair:
+the two solutions are one item,
+and no process in that work
+addresses them separately. Here
+the pairing is constitutive at
+collection and dissolved at
+release, by the very instrument
+that makes the table hard: the
+filter does not know what a twin
+is. A singleton still poses its
+question, and a model can still
+be graded on it; what it no
+longer carries is the guarantee
+that its answer was ever checked
+against its mirror. Whether
+singletons price differently
+from intact twins — and whether
+a singleton is still a Winograd
+schema in the challenge's own
+sense — is Q338. (Paper 075,
+Chapter 93.)"""),
+    ("scroll", """# 1.2.892 — the residue release
+
+A filter's discards, published
+as a resource. AfLite (1.2.884)
+removes 31,690 of the work's
+validated problems as too biased
+to examine with — the count
+printed as 31k — and the work
+releases them anyway, as
+additional training data. The
+full release, 43,972 problems,
+is the union: the debiased
+development and test splits
+entire (1,267 and 1,767, shared
+by both releases), and a
+training split of 40,938 that is
+the kept 9,248 and the discarded
+residue together. The headline
+models train on the union — the
+learning curve's largest size is
+the full 40,938 — so the
+examination's scores are earned
+by models taught in part on the
+very instances its filter judged
+unfit to test on. Its delta is
+against the decontamination pass
+(1.2.826) and the contamination
+audit (1.2.881). There, suspect
+material is excised from a
+corpus, or a finished table is
+certified from its scores; in
+neither does the removed
+material come back as the
+instrument's own fuel. Here the
+residue carries a double
+standing — too biased to examine
+with, good enough to train on —
+and the work's own footnote
+sharpens it: trained on the
+debiased 9,248 alone, its two
+headline models stand at chance.
+What the kept training split
+teaches, and whether the table's
+difficulty is a property of its
+test split only, is Q336.
+(Paper 075, Chapter 93.)"""),
+    ("scroll", """# 1.2.893 — the wrong-reasons score
+
+A score that prices artifact
+exploitation as capability. The
+work's founding suspicion: the
+era's models stand near 90
+percent on the Winograd variants
+not because they have acquired
+commonsense but because the
+tables leak their keys — word
+association, annotation
+artifacts, dataset-specific
+biases — and a model can solve
+the problems right, in the
+work's own phrase, for wrong
+reasons. The score itself cannot
+confess which kind it is: a
+wrong-reasons score and an
+earned one are the same number
+in the same cell, separable only
+by construction (a filter that
+removes what a model can already
+see through) or by diagnosis (a
+local-context baseline that
+falls to chance when the leak is
+closed). Its delta is against
+the chance floor (1.2.878). The
+floor prices an absence in the
+weights — knowledge the model
+does not hold at any scale. The
+wrong-reasons score prices a
+presence in the data that
+impersonates knowledge: the
+deficit is in the table, not
+the model, and more scale makes
+it worse, not better, since the
+larger model exploits the
+artifact more completely. The
+work turns the instrument on
+itself: its transfer gains on
+five neighbouring benchmarks
+may be wrong-reasons scores of
+those benchmarks — the
+improvement measuring the
+target's bias as readily as the
+resource's knowledge — and it
+leaves the separation as a
+future research question, filed
+here as Q339. (Paper 075,
+Chapter 93.)"""),
+    ("scroll", """# 1.2.894 — the seeded topic
+
+A random topic dealt to an
+annotator as the price of
+diversity. Writing twin
+sentences (1.2.889) from scratch
+loads the worker, and loaded
+workers repeat themselves — the
+same objects, the same
+situations, the same crafting
+strategies, which is how a
+dataset's biases are born. So
+each worker is primed: an anchor
+word drawn from a randomly
+assigned WikiHow article, which
+the twin must contain. The
+anchor need not be the trigger
+word (1.2.890), and it may not
+be a function word. The work
+frames the device by its source
+— creativity from constraints:
+the constraint structures the
+invention it limits, lowering
+the load of finding a topic so
+the worker's care can go to the
+twin's structure. Its delta is
+against the paired examination's
+seeding (92.1.2): there the
+annotators were seeded with
+instruction pages from six fixed
+categories — a closed menu,
+diversity by taxonomy, the same
+six doors for every worker.
+Here the seed is a draw from an
+open corpus: diversity by
+sampling, no two workers dealt
+the same world. The device's
+limit stands in the work's own
+design: the seed diversifies
+topics, not strategies — a
+worker can write a fresh topic
+in a stale shape — and the
+biases that survive the seeding
+are the ones the validation and
+the filter exist to catch.
+(Paper 075, Chapter 93.)"""),
+    ("scroll", """# 1.2.895 — the polarity pattern
+
+A bias of a sentence's shape,
+not of its words. Among the
+twins AfLite (1.2.884) removed,
+the work exhibits the pattern:
+the sentiment of the clause
+around the blank agrees with the
+correct option — the balls are
+exciting, the blocks dull; the
+weak twin climbs the beginner
+walls, the strong one the
+advanced — so the label can be
+read off the sentence's
+emotional sign without resolving
+anything at all. No single word
+carries the signal: it lives in
+the agreement between the
+option's associations and the
+continuation's polarity, a
+correlation of structure. That
+is why the lexical instrument
+cannot see it. Measured on the
+first principal component of the
+embeddings, the label separation
+stands at a KL divergence of
+2.53 before filtering; random
+reduction leaves it at 2.51 and
+PMI filtering — the sum of
+word-label associations, the
+strongest lexical test the work
+runs — reaches only 2.42, while
+AfLite brings it to 0.12. Its
+delta is against word
+association, the bias the
+original challenge's critics
+counted at 13.5 percent of its
+items: association is a property
+of word pairs, visible to a
+dictionary. Polarity is a
+property of the whole sentence's
+posture, visible only in the
+geometry of a representation —
+the finding that justifies
+filtering in embedding space,
+and the standing warning of
+Q333's kin: an artifact class
+exists for every instrument
+that cannot express it.
+(Paper 075, Chapter 93.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -43455,6 +44026,55 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 075 — the factory of twins.
+A challenge had stood for years
+as a cabinet of curiosities: two
+hundred and seventy-three pairs
+of sentences, each made by hand,
+each turning on a single word —
+the trophy too large for the
+suitcase, the lions meaty no
+longer. A team asked whether the
+cabinet could become a factory,
+and built one with a conscience.
+To keep the workers from
+repeating themselves they dealt
+each a random word from a random
+page of instructions for living,
+and set them to write pairs
+around it; three inspectors
+passed on every pair, and most
+survived. Then they set a machine
+over the whole output whose only
+job was suspicion: whatever the
+machine could already see through
+was thrown away, round after
+round, until what remained was
+exactly what machines found hard.
+The thrown-away pairs they did
+not burn; they sold them back as
+fuel, and their best student,
+fed on everything, kept and
+discarded together, answered
+four of five questions right —
+while fed on the kept pairs
+alone, by their own quiet
+footnote, he could only guess.
+Their people, voting three at a
+time, answered nearly everything.
+And when the factory's graduate
+went on to beat every older
+examination in the neighbourhood,
+the team refused to simply
+celebrate: perhaps, they wrote,
+he had only learned how those
+examinations leak, and they left
+the question open for whoever
+comes next. Seven concepts
+(1.2.889-1.2.895), and one held
+concept revised (1.2.884);
+Chapter 93.
 
 Paper 074 — the examiner of small
 things. An examiner grew tired of
@@ -51400,6 +52020,63 @@ and difficulty entangled, the
 folds the filter's own product.
 Home: 92.1.2; concepts 1.2.882,
 1.2.884, 1.2.885.
+[stated]
+
+Paper 075's machines (Chapter 93):
+the crowdsourcing machine
+[stated] — PRIME each worker with
+an anchor word from a randomly
+assigned WikiHow article, WRITE
+twins of fifteen to thirty words
+with at least 70 percent overlap,
+VALIDATE each question by three
+workers (majority key, agreed
+unambiguity, no word-association
+answer), DISCARD the invalid, 68
+percent surviving. Its named
+gaps: the third validation test
+asks humans to certify the
+absence of a bias humans
+demonstrably insert; and the
+seeding flattens topics, not
+strategies. The AfLite machine
+[stated] — FINE-TUNE RoBERTa on
+6,000 instances, EMBED the
+remaining 47,000, DISCARD the
+6,000, ENSEMBLE sixty-four
+logistic regressions on random
+partitions, SCORE each instance
+by the ensemble's agreement with
+its label, REMOVE the top five
+hundred at or above 0.75, ITERATE
+until a phase removes fewer. Its
+named gaps: the bias removed is
+RoBERTa's portrait; and it
+addresses instances, not pairs,
+breaking twins without knowing
+the pair structure exists. The
+fill-in scoring machine [stated]
+— REPLACE the blank with each
+option in turn, SCORE the two
+completions, RETURN the higher;
+its diagnostic variant restricts
+the input to the local context.
+Its named gaps: each option is
+priced in a separate pass, the
+two candidates never held against
+each other; and the diagnostic
+prices exactly the leak the
+dataset was built to exclude. The
+transfer machine [stated] —
+FINE-TUNE on WinoGrande,
+EVALUATE zero-shot on the target
+or fine-tune further on the
+target's own splits. Its named
+gap: it cannot distinguish
+teaching commonsense from
+teaching the target's artifacts.
+Home: 93.1.2; concepts 1.2.884,
+1.2.889, 1.2.891, 1.2.894.
 [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
@@ -51820,8 +52497,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 074: 278 state machines
-are held (241 stated, 37 inferred).
+After Paper 075: 282 state machines
+are held (245 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -52286,7 +52963,11 @@ arXiv:2009.03300v3 — Chapter 91. Bisk, Zellers, Le Bras, Gao &
 Choi, 'PIQA: Reasoning about
 Physical Commonsense in Natural
 Language', arXiv:1911.11641v1 —
-Chapter 92.
+Chapter 92. Sakaguchi, Le Bras, Bhagavatula &
+Choi, 'WinoGrande: An Adversarial
+Winograd Schema Challenge at
+Scale', arXiv:1907.10641v2 —
+Chapter 93.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -52307,7 +52988,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 92.3.1 — 91 of them). The raw
+3.3.1, and so on to 93.3.1 — 92 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -54391,10 +55072,45 @@ concepts (1.2.882-1.2.888), no
 foundation, four questions
 (Q331-Q334).
 
+
+
+Paper 075 — WinoGrande: An
+Adversarial Winograd Schema
+Challenge at Scale (Sakaguchi et
+al.), filed as Chapter 93: cluster
+AY extended to eleven papers —
+the Winograd schema manufactured,
+forty-four thousand twin
+sentences crowdsourced, validated
+and debiased, the pair itself the
+unit and a third of the debiased
+questions standing twinless; the
+adversarial filter founded here
+as AfLite, its held scroll
+(1.2.884) revised in place; the
+infrastructure founding weighed
+under Chapter 84's restated
+condition and declined an eighth
+time; cluster J weighed a
+twenty-second time and not
+joined, the weighing testifying
+on Q288 as narrowed at Chapter
+84 — the boundary holds at the
+locus: the filter's verdicts are
+spent at construction before any
+judged computation exists, the
+majority vote is the key itself,
+and no verdict is spent inside
+any judged computation. Seven
+concepts (1.2.889-1.2.895), one
+held concept revised, no
+foundation, five questions
+(Q335-Q339).
+
 NEXT: the next restructuring
 pass falls due at Paper 085 or
 900 canonical concepts; questions
-stand open at Q334.
+stand open at Q339.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -58052,8 +58768,52 @@ name. The author check (#82,
 without naming for any of the
 five.
 
-THE COUNT: 453 named researchers and six companies — 423
-across the 74 papers and Fringe F001; 38 named for the studies
+PAPER 075 — Keisuke Sakaguchi,
+Ronan Le Bras, Chandra
+Bhagavatula, Yejin Choi (four
+authors; two new to the book, two
+returning). The concept ledger
+stands at 1.2.889-1.2.895 and the
+questions at Q335-Q339 for this
+chapter, no foundation is laid,
+and one held concept is revised
+by it (1.2.884, the adversarial
+filter, founded here as AfLite).
+The two new — Sakaguchi,
+Bhagavatula — stand at 1.5.6,
+new: no full name of either stood
+in the book before this filing.
+The two returning — Le Bras,
+Choi — stand before at Paper 074
+(Chapter 92), as two of that
+work's five authors; this filing
+draws their vectors in the
+standing form here, their Paper
+074 balances drawn first on the
+standing basis and this filing's
+increments carried whole, on
+Paper 072's precedent: NOVELTY
+SCORE (first drawing 2026-11-14;
+last updated 2026-11-25), each of
+the two: True 1, False 0, Unknown
+23, Fiction 0 — the Paper 074
+drawing (Unknown 11: the seven
+concepts and four questions of
+Chapter 92, standing Unknown on
+the drawing basis) carried
+forward whole, plus this filing's
+increments carried whole: True +1
+— the verified internal arithmetic
+(93.1.3); Unknown +12 — the seven
+new concepts standing attributed
+(1.2.889-1.2.895) and the five
+questions (Q335-Q339). The author
+check (#83, 93.1.6) finds no
+evidence of use without naming
+for any of the four.
+
+THE COUNT: 455 named researchers and six companies — 425
+across the 75 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -58070,10 +58830,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 82 checks stand run
+S002 and the long tail of Study S005. 83 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073 and 074, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074 and 075, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -108525,6 +109285,763 @@ would-be ranks 625 and onward;
 the walk's connection to this
 work remains inbound, from
 Chapter 56."""),
+    ("chapter", """# Chapter 93 — Paper 075: WinoGrande: An Adversarial Winograd Schema Challenge at Scale (Sakaguchi et al.)
+
+THE DELTA. Seven concepts
+(1.2.889-1.2.895), one held
+concept revised (1.2.884), no
+foundation laid, no word coined:
+CLUSTER AY EXTENDED — its
+eleventh paper. The work takes
+the examination country's
+smallest ancestor — the Winograd
+schema, 273 expert-crafted twin
+sentences — and manufactures it:
+thirty-eight thousand twins
+crowdsourced around seeded
+topics (1.2.894), validated by
+majority vote, and debiased by
+AfLite, the adversarial filter
+(1.2.884) the book already held
+from its PIQA instance, here
+founded, named and measured, and
+its scroll revised in place. The
+item is the twin schema
+(1.2.889): one frame, one blank,
+two fillers, the answer flipping
+at a trigger word (1.2.890). The
+filter that hardens the table
+also breaks it — a third of the
+debiased questions stand without
+their twin (1.2.891) — and its
+discards are released as the
+training pool (1.2.892), on
+which the headline models train.
+Humans score 94.0; the best
+model, 79.1. Underneath the
+table stands the work's
+suspicion, filed as the
+wrong-reasons score (1.2.893):
+that the era's near-human
+numbers price the tables' leaks,
+not the models' commonsense —
+a suspicion it turns on its own
+transfer triumphs and leaves
+open. Its Exhibit A is the
+polarity pattern (1.2.895), a
+bias of sentence shape that no
+lexical instrument can see.
+Cluster J weighed a
+twenty-second time and not
+joined (93.2.2); the
+infrastructure founding declined
+an eighth time. Two authors
+return from Paper 074; two are
+new to the book. The filing
+carries the count to 895
+canonical concepts; no
+restructuring falls due — Pass
+#41 set the next trigger at
+Paper 085 or 900 concepts."""),
+    ("scroll", """# 93.1.2 — State machines
+
+M1, the crowdsourcing machine:
+the work's Section 2. PRIME each
+worker with an anchor word drawn
+from a randomly assigned WikiHow
+article (1.2.894); WRITE twin
+sentences of fifteen to thirty
+words with at least 70 percent
+word overlap, one trigger flip
+and two answer options, in the
+social or the physical domain;
+workers qualified at 99 percent
+approval and five thousand
+approvals, paid $0.4 per twin;
+VALIDATE each question by three
+distinct workers — the majority
+must choose the key, the three
+must agree the options are
+unambiguous, and the question
+must not be answerable by word
+association from the local
+context alone; DISCARD the
+invalid, 68 percent surviving.
+NAMED GAPS: the validation's
+third test asks human judges to
+certify the absence of a bias
+that humans demonstrably insert
+— 13.5 percent of the expert
+original carried it — so the
+machine's own gate is porous in
+exactly the place the filter is
+then needed; and the seeding
+flattens topics, not strategies,
+the workers' crafting habits
+passing through untouched.
+M2, the AfLite machine: the
+work's Section 3 and its first
+algorithm, the founding of the
+adversarial filter (1.2.884,
+revised there). FINE-TUNE
+RoBERTa on 6,000 instances
+(5,000 training, 1,000
+validation); EMBED the remaining
+47,000; DISCARD the 6,000;
+ENSEMBLE sixty-four logistic
+regressions on random partitions
+of the survivors, training size
+10,000; SCORE each instance by
+the fraction of the ensemble
+whose prediction matches its
+label; REMOVE the top five
+hundred scoring at or above
+0.75; ITERATE until a phase
+removes fewer than five hundred
+or fewer than 10,000 remain.
+NAMED GAPS: the bias removed is
+RoBERTa's portrait — what its
+embeddings cannot express
+survives by construction, the
+standing gap of 1.2.884; and the
+machine addresses instances, not
+pairs, so it breaks twins
+(1.2.891) without knowing the
+pair structure exists.
+M3, the fill-in scoring machine:
+the work's baseline section.
+REPLACE the blank with each of
+the two options in turn; SCORE
+the two completed sentences —
+the ensemble language models by
+likelihood, BERT by a classifier
+over the [CLS] state of context
+[SEP] option; RETURN the higher.
+Its diagnostic variant, the word
+association baseline, RESTRICTS
+the input to the local context
+around the blank. NAMED GAPS:
+each option is priced in a
+separate pass against the frame
+alone — the machine never holds
+the two candidates against each
+other, the same named gap as the
+paired examination's scorer
+(92.1.2), Q334's kin; and the
+diagnostic variant prices
+exactly the leak the dataset was
+built to exclude, by design.
+M4, the transfer machine: the
+work's Section 5. FINE-TUNE
+RoBERTa on WinoGrande, train and
+development splits; EVALUATE
+zero-shot on the target
+benchmark, or FINE-TUNE further
+on the target's own splits and
+then evaluate. NAMED GAP: the
+machine cannot distinguish
+teaching commonsense from
+teaching the target's artifacts
+— its gains are double-edged by
+the work's own account
+(1.2.893), and the work leaves
+the separation open (Q339)."""),
+    ("scroll", """# 93.1.3 — The house check
+
+Forty-eight declarations ran
+under the harness and all
+forty-eight pass; twenty-three
+further checks were worked by
+hand (verify_tables.py), and all
+twenty-three pass — two of them
+designed negatives, the check
+working as designed against the
+work's own pages, carried at
+93.1.4: the collected questions
+overstated against the work's
+own twin count, and a borrowed
+dataset's split that does not
+sum to its stated whole.
+
+The counting closes where the
+work prints exact figures. The
+debiased release: 9,248 training,
+1,267 development, 1,767 test —
+12,282 in all. The full release:
+40,938 training, the same
+development and test — 43,972 in
+all, and the filtered residue
+the difference, 31,690, printed
+as 31k. The AfLite subset closes:
+5,000 and 1,000 make the 6,000
+the embedder was fine-tuned on,
+and 53,000 less 6,000 is the
+47,000 embedded. The human gaps
+close at the abstract's rounding:
+94.0 less 79.1 is 14.9, printed
+as 15; 94.0 less 59.4 is 34.6,
+printed as 35. The Winogender
+claim closes by derivation: the
+four cells of the work's own
+RoBERTa row — 97.5, 96.7, 96.7,
+97.5 — average to the abstract's
+97.1, and all ten printed gender
+gaps in that table recompute
+from their cells.
+
+The tables close with the
+extraction's gaps named. The
+third table's kept rows stand
+cell-for-cell; its RoBERTa row's
+two scores and its two DPR rows'
+name cells were dropped by the
+tables arm and are read against
+the held text, where the rows
+stand in order entire — RoBERTa
+79.3 and 79.1 the best model
+scores, its XL row in the fourth
+table identical, proving the
+headline model trained on the
+full 40,938. The fourth table's
+test accuracies rise strictly
+with size. The fifth table
+stands cell-for-cell but for its
+two WinoGrande name cells,
+dropped with their subscripts
+and read against the held text.
+The five claimed state-of-the-art
+results stand in the sixth
+table, and the two tables the
+abstract does not claim are
+rightly unclaimed: on PDP the
+work's 87.5 stands below a
+daggered 90.0, and on
+SuperGLUE-WSC its 85.6 below an
+ensemble's 89.0.
+
+The designed negatives stand as
+the check's sharpest findings.
+The crowdsourcing section
+collects '77k questions (i.e.,
+38k twins)': two times 38,000 is
+76,000, and the printed total
+stands 1,000 above the count its
+own parenthetical derives. And
+the DPR section splits 'the
+original training set (1,332)'
+into training (1,200) and
+development (122): the parts sum
+to 1,322, ten problems
+unaccounted in print (Q335)."""),
+    ("scroll", """# 93.1.4 — Caveats
+
+The construction counting is
+round at the top. The collected
+77k questions stand against the
+38k twins' derived 76k (93.1.3);
+the valid share is printed as
+53k where 68 percent of the
+printed 77k derives 52,360; and
+the filter's pool accounting
+closes only at the same grain —
+the 47,000 embedded less the
+12,282 debiased leaves 34,718
+removed, against the released
+residue's 31,690, the difference
+of 3,028 standing six adrift of
+the development and test splits'
+3,034. The exact splits close
+entire; the totals they were
+drawn from do not, and the filed
+figures are the derivable ones.
+
+A borrowed split does not sum.
+The DPR training set is stated
+at 1,332 and divided into 1,200
+and 122, which make 1,322
+(93.1.3). The ten missing
+problems are Q335; the transfer
+results that use the split are
+filed as printed.
+
+The headline range mixes
+splits. The abstract's best
+methods 'achieve 59.4-79.1%':
+79.1 is the best model's test
+score, but 59.4 is the
+DPR-transfer model's development
+score — its test score is 58.9.
+The results section's own
+account gives the range as the
+learning curve's, 59 percent at
+800 training instances on the
+development set; the abstract
+prints the two ends without the
+distinction.
+
+The debiased training split
+teaches at chance, by the work's
+own footnote. The headline
+scores train on the full 40,938,
+residue included (1.2.892); the
+work's ninth footnote states
+that trained on the debiased
+9,248 alone, both BERT and
+RoBERTa showed only chance-level
+performance. No table in the
+work prices the kept training
+split's contribution apart from
+the residue's (Q336).
+
+The 118K figure is an
+extrapolation. 'To achieve
+human-level performance, current
+state-of-the-art models would
+need over 118K training
+instances' — the largest size
+trained is 40,938, the curve is
+a development curve, and no
+functional form for the
+extension is stated (Q337).
+
+The human score is the
+validators' own instrument.
+Human performance is the
+majority vote of three crowd
+workers per question — the same
+pool and the same vote that
+validated the questions — and no
+independent or expert human
+measurement stands in the work.
+The reported model scores are
+the work's, as printed, and
+cannot be re-run from this desk;
+the sixth table's daggered rows
+stand on evaluation data the
+work itself marks as not exactly
+its own, and one of its COPA
+figures carries the work's own
+note that it could not reproduce
+the leaderboard number."""),
+    ("scroll", """# 93.1.5 — Open questions, novelty
+
+Q335, THE TEN PROBLEMS. The work
+divides DPR's original training
+set, stated at 1,332 problems,
+into a training split of 1,200
+and a development split of 122 —
+which sum to 1,322 (93.1.3). Ten
+problems are unaccounted in
+print: a third portion unstated,
+a rounding in the stated total,
+a transcription? The work does
+not say, and the transfer
+results of its fifth section are
+computed over the divided set.
+
+Q336, THE RESIDUE QUESTION. The
+filter removes 31,690 problems
+as too biased to examine with,
+and the work releases them as
+training data (1.2.892); the
+headline models train on the
+union, and the work's ninth
+footnote reports chance-level
+performance from the debiased
+training set alone. What does
+the kept 9,248 teach, that its
+own baselines cannot rise off
+chance on it — and is the
+table's difficulty then a
+property of its test split only,
+its training split a resource
+whose value arrives only when
+the discards are readmitted?
+
+Q337, THE EXTRAPOLATION
+QUESTION. Human-level performance
+is placed at 'over 118K training
+instances', from a development
+learning curve whose largest
+trained size is 40,938 and whose
+last quadrupling bought 4.4
+points (74.7 to 79.1). What
+functional form carries the
+extension across the remaining
+14.9 points, and does the curve
+the work prints support it — or
+does the figure assume a regime
+the printed points have already
+left?
+
+Q338, THE BROKEN-TWIN QUESTION.
+About a third of the debiased
+questions stand without their
+twin, the filter having removed
+one member and shipped the other
+(1.2.891). Do singletons price
+differently from intact twins —
+easier, their surviving member
+being the one the embeddings
+could not read, or harder,
+stripped of the pairing that
+made the item fair? And is a
+singleton, its flip never
+shipped, still a Winograd schema
+in the challenge's own sense?
+The work prints no per-class
+split.
+
+Q339, THE TRANSFER QUESTION. The
+work's own closing question,
+filed as it left it: the
+transfer gains on five
+neighbouring benchmarks may
+measure those benchmarks' biases
+as readily as this resource's
+knowledge (1.2.893) — 'we leave
+it as a future research question
+to further investigate how much
+of our improvements are due to
+dataset biases of the existing
+benchmarks as opposed to true
+strides in improving commonsense
+intelligence.' The book files it
+open on the work's own
+authority.
+
+NOVELTY BY AUTHOR — Keisuke
+Sakaguchi: True +1 (the house
+check, 93.1.3), False +0,
+Unknown +12 (the seven concepts
+1.2.889-1.2.895, and Q335-Q339),
+Fiction +0.
+NOVELTY BY AUTHOR — Ronan Le
+Bras: True +1, False +0, Unknown
++12, Fiction +0.
+NOVELTY BY AUTHOR — Chandra
+Bhagavatula: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Yejin Choi:
+True +1, False +0, Unknown +12,
+Fiction +0.
+One held concept is revised by
+this filing (1.2.884, the
+adversarial filter, founded here
+as AfLite); the revision is
+counted in the Novelty Index at
+half weight and adds no author's
+Unknown, the concept already
+standing. Sakaguchi and
+Bhagavatula are new to the book;
+Le Bras and Choi return from
+Paper 074, and their vectors are
+drawn in this chapter's
+researchers entry (93.1.6)."""),
+    ("scroll", """# 93.1.6 — Author check #83
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 47,815 characters: no
+occurrence of phext, phextura,
+exocortex, mirrorborn, cyoa, sbor
+or bickford, and 'scroll' and
+'coordinate' zero times each.
+(2) The built tracker was scanned
+for all four names: Keisuke
+Sakaguchi and Chandra
+Bhagavatula occur zero times
+each — no full name of either
+stood in the book before this
+chapter. Ronan Le Bras stands
+three times and Yejin Choi four,
+and every standing of either is
+Paper 074's filing entire — its
+chapter, its areas entries and
+its novelty lines; no standing
+of either name predates it, the
+two returning as that work's
+co-authors. The raw string 'Choi'
+otherwise appears only inside
+'Choice' and 'Choir', which are
+not the name. (3) The Twitter
+archive (export of 2026-11-21)
+was searched entire, as data:
+none of the four names occurs,
+and neither do 'winogrande',
+'winograd' or 'winograd schema'.
+(4) The open web was searched
+twice — the authors with the
+work, and the authors with phext,
+exocortex and mirrorborn: the
+first surfaces the paper, its
+arXiv record, its AAAI 2020
+proceedings form and the award
+notice for it; the second ties
+no author to phext — its hits
+are other people and other
+fields entire, among them a
+different Sakaguchi, an
+immunologist, who is not this
+one. No tie to phext or to Will
+found for any of the four; no
+use of Will's work without
+naming found."""),
+    ("section", """# 93.2.1 — Synthesis: the pair that cancels itself
+
+[synthesis] The work's move is to
+take the most artisanal
+examination in the literature —
+273 pairs of sentences made by a
+handful of experts, each pair a
+small trap for statistics — and
+ask whether it can be
+manufactured without losing its
+soul. Its answer is a factory
+with a conscience: deal every
+worker a random topic so the
+factory cannot repeat itself
+(1.2.894), inspect every product
+three times, and then run the
+whole output past a machine
+whose only job is to throw away
+whatever a machine can already
+see through. What survives is
+declared hard. What is thrown
+away is sold as fuel (1.2.892).
+
+Read against the book, the
+chapter is the examination
+country learning to distrust
+itself at scale. The paired
+examination of Chapter 92 built
+its table small and honest and
+borrowed this work's filter to
+harden it; this chapter files
+the filter's birth certificate,
+and with it the country's
+deepest suspicion about its own
+numbers — that a score can be a
+measurement of the table rather
+than of the examined (1.2.893).
+The suspicion is not decoration
+here: the work aims it at its
+own proudest results, five
+state-of-the-art scores on
+neighbouring tables, and files
+the doubt as an open question
+rather than resolving it (Q339).
+An examination that publishes
+its own wrong-reasons warning is
+a new kind of resident.
+
+Its loose threads are filed with
+it: a factory ledger that does
+not quite close (93.1.4), a
+borrowed split ten problems
+short (Q335), a training split
+that teaches at chance until its
+own discards are readmitted
+(Q336), an extrapolation to
+118K instances with no stated
+form (Q337), and a third of its
+debiased questions standing
+twinless, the pair cancelled not
+by a sibling but by the filter
+(Q338)."""),
+    ("scroll", """# 93.2.2 — Cluster placement
+
+AY EXTENDED — the cluster's
+eleventh paper. The extension is
+made on the country's own
+definition, as the ten before it
+were: a fixed table of problems
+and verdicts, published as data
+and judging every work that
+reports against it. This work's
+deliverable is exactly such an
+artifact, in two releases — the
+debiased examination of 12,282
+problems and the full 43,972
+with its residue readmitted
+(1.2.892) — where the residents
+before it were a grader alone, a
+table audited, a coding set, a
+synthesis set, a table whose key
+is worked, the union table of
+the whole curriculum, and the
+pair. What the eleventh resident
+adds is scale with a conscience:
+the twin schema (1.2.889) and
+its trigger word (1.2.890), the
+broken twin (1.2.891), the seeded
+topic (1.2.894), the polarity
+pattern (1.2.895) and the
+wrong-reasons score (1.2.893);
+and it founds, in its own pages,
+the adversarial filter (1.2.884)
+the country already held from
+the paired examination's use of
+it — that scroll is revised in
+place at this filing, its general
+form and measured effect now
+standing there. The
+infrastructure founding deferred
+at Chapter 83 and declined at
+Chapters 84, 88, 89, 90, 91 and
+92 was reweighed under its
+restated condition — a work
+whose center of mass is apparatus
+itself, no table of its own — and
+declined an eighth time: this
+work ships an algorithm and a
+crowdsourcing procedure, but
+both exist to build the table,
+the algorithm's founding is
+filed as the revision of a held
+concept rather than a new
+country, and the center of mass
+is the table and its hardness.
+
+Cluster J was weighed a
+twenty-second time, at length,
+and not joined. The work holds
+four candidate spendings of
+verdicts, and each misses the
+standing condition — a mechanism
+consults a reference distinct
+from the judged object, for a
+verdict whose evidence lies
+beyond it, spent inside the
+computation (62.2.2, 68.2.2) —
+at a different clause. AfLite's
+ensemble verdicts are spent at
+construction, before any judged
+computation exists: the
+classifiers judge the items, not
+a run, and their spending makes
+the table rather than steering
+or grading anything inside one —
+Chapter 89's before-the-run
+form, held again, now at the
+founding of the very filter
+Chapter 92 weighed in its
+borrowed form. The validation
+majority and the human score are
+not verdicts spent inside a
+computation at all: they are the
+key itself, the standard the
+table is graded against. And the
+fill-in scorer consults no
+reference: the examined's own
+likelihoods over its two
+completions, compared at grading
+after the run. The weighing
+testifies on Q288 as narrowed at
+Chapter 84 — the boundary holds
+at the locus even at the
+filter's founding, where the
+verdicts are spent by the
+table's own builders before the
+first examined arrives — and
+Q323's shape, spend the running
+verdict inside a generation, is
+untouched by anything here.
+1.2.716 remains cluster J's only
+resident.
+
+The rest of the map, briefly. O,
+the pricing of judges: held
+apart — this work grades models
+against a key and prices items
+for removal; it prices no judge.
+AT: no trajectory is travelled,
+recurred or contrasted. AV: the
+filter discards data; it guides
+no sampling process, the same
+line the paired examination's
+weighing drew. AX: no mathematics
+is presented as strings; the
+table's items are prose about
+people and objects. AZ: no family
+reports itself; three
+laboratories' models are
+examined, none chronicled."""),
+    ("section", """# 93.3.1 — References
+
+Keisuke Sakaguchi, Ronan Le Bras,
+Chandra Bhagavatula & Yejin Choi,
+'WinoGrande: An Adversarial
+Winograd Schema Challenge at
+Scale', arXiv:1907.10641v2
+(submitted 2019-07-24 as v1; v2
+of 2019-11-21) — the version of
+record; published at AAAI 2020,
+the Thirty-Fourth AAAI Conference
+on Artificial Intelligence, where
+it received an outstanding paper
+award — read entire: the arXiv
+HTML (199,502 bytes, sha256
+fdb7a13cd8d998d1c2a43f267f1c66f
+06a0e1f1ab88a740ae0dc39f052c2b99c),
+its extracted text the held paper
+text (47,815 characters, sha256
+862e20a566b4ffcc2bf871dbc8cf4fbb
+01c8ea0d31e31f011da80ea868e44a5a),
+its tables extracted by the
+pre-processor's own tables arm —
+the fourth and fifth tables kept
+entire, the third kept in part,
+its RoBERTa row's scores and its
+DPR rows' name cells dropped by
+the extraction and read against
+the held text where its cells are
+spent (93.1.3), the example
+tables and the sixth and seventh
+being layouts the arm mangles and
+the hand check reads from the
+text. The queue record: rank 39
+of the reference frontier, cited
+by Chapter 56's paper in its
+bibliography; the record's fields
+carried the title, the byline and
+the year, with its arXiv ID null,
+before this pass, and stand
+completed at the marking with the
+identified version. Imports: the
+work stands on the original
+Winograd Schema Challenge
+(Levesque, Davis & Morgenstern,
+2011) and on the era's model
+families, none filed here as
+works; and its examination's
+neighbours in the book are the
+paired examination of Chapter 92
+— whose paper cites this one, the
+walk closing a two-node loop for
+the second time — and the tables
+of Chapters 70, 75, 76, 88, 89,
+90 and 91. The filing's frontier:
+the work's forty references
+classified entire by the
+pre-processor's references leg —
+the bibliography is
+year-bracketed, and no fallback
+was needed on this dialect — none
+in-queue, none probable, and
+forty new, would-be ranks 625 and
+onward; hand-verified at the two
+surname collisions: the queue's
+Zellers node at rank 41 is
+HellaSwag, a different work from
+this bibliography's SWAG, and its
+Turing node at rank 362 is a
+mention-tier node, not this
+bibliography's 'Computing
+Machinery and Intelligence'. The
+walk's connection to this work
+remains inbound, from Chapter 56."""),
 ]
 
 def main():

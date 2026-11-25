@@ -30,7 +30,7 @@
   "fiction-device": 7
  },
  "warrant_bad_targets": [],
- "checksum_declared": "5aed7048954fb3320372c032c81882e2",
- "checksum_recomputed": "5aed7048954fb3320372c032c81882e2",
+ "checksum_declared": "23e8af8b14d4a599c6f57192610a5ed0",
+ "checksum_recomputed": "23e8af8b14d4a599c6f57192610a5ed0",
  "checksum_ok": true
 }
