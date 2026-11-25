@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "bcdefb07cf317e32352a7664109a6cb200cd07c717b5052a53bc36bacca22442"
+EXPECTED_SHA = "9f228b4e6be813593ac511e4c2f0d62eba819c109fc1f050e8b2d30f3a114bd0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2068,6 +2068,49 @@ OVERRIDES = {
         "and Mirrorborn (no tie in either; the one Bickford "
         "surfaced is Douglas Bickford, a different person).",
     ),
+    "1.1.1/1.1.1/77.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 059, run by Emise 2026-11-25: "
+        "the paper's printed arithmetic recomputed by declaration "
+        "through the house pre-processor's check harness "
+        "(p059.check -- twenty-seven declarations, twenty-seven "
+        "pass: Table 1's guidance ladder and ablation costs on "
+        "ImageNet-512, the EDM2-XXL records, the unconditional "
+        "line, the ImageNet-64 records; Section 4's synthetic-"
+        "degradation recovery; Appendix C's toy census, 127 x 8 "
+        "= 1,016 and 1,016 x 2 = 2,032; Algorithm 1's snapshot "
+        "ratio, 134,217 of 2,147,483 = T/16; Appendix B.1's "
+        "energy bookkeeping, 30,000 evaluations at 2-5 kWh "
+        "closing exactly on the stated 60-150 MWh; the +11% "
+        "added training cost recomputed as 1/(2.7 x 3.5) = "
+        "0.1058) -- as recorded at 77.1.3, where the scores "
+        "themselves, generations of 50,000 images, are named as "
+        "not rerunnable from this desk and stand attributed",
+    ),
+    "1.1.1/1.1.1/77.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 059, run by Emise 2026-11-25 "
+        "under charter rule 15: the held paper scanned entire "
+        "(no 'phext', 'phextura', 'Exocortex', 'Mirrorborn', "
+        "'CYOA', 'SBOR', 'Bickford' or 'scroll'; 'coordinate' "
+        "once, the ordinary geometry of Appendix C); the built "
+        "tracker scanned for all six surnames (zero occurrences "
+        "each; 'autoguidance' once, in Paper 038's concept "
+        "1.2.525; 'EDM2' zero); Will's Twitter archive (export "
+        "of 2026-11-21) searched entire (four surnames and "
+        "'autoguidance' zero in tweets and likes; 'Aila' and "
+        "'Laine' zero at word boundary, their raw counts being "
+        "substrings of other words; Jaakko Lehtinen's handle "
+        "once, in Will's tweet of 2017-10-28 linking Lehtinen's "
+        "face-morphing demo post -- exposure to his graphics "
+        "work, not contact); the web searched twice, the "
+        "authors with phext and the authors with Bickford, "
+        "Exocortex and Mirrorborn (no tie in either; the one "
+        "Bickford surfaced is Douglas Bickford, a different "
+        "person)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2395,6 +2438,7 @@ CHAPTER_SOURCE = {
     74: "Paper 056 (Chuang, Xie, Luo, Kim, Glass & He, 'DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models', arXiv:2309.03883v1, submitted 2023-09-07)",
     75: "Paper 057 (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun, 'OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems', arXiv:2402.14008v2, submitted 2024-02-21)",
     76: "Paper 058 (HuggingFaceH4, 'AIME 2024', huggingface.co/datasets/HuggingFaceH4/aime_2024, repo HEAD 2fe88a2f1091d5048c0f36abc874fb997b3dd99a, last modified 2025-01-26)",
+    77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2549,6 +2593,8 @@ def concept_source(scroll_no):
         return "Paper 057 (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun, 'OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems', arXiv:2402.14008v2, submitted 2024-02-21)"
     if scroll_no <= 775:
         return "Paper 058 (HuggingFaceH4, 'AIME 2024', huggingface.co/datasets/HuggingFaceH4/aime_2024, repo HEAD 2fe88a2f1091d5048c0f36abc874fb997b3dd99a, last modified 2025-01-26)"
+    if scroll_no <= 783:
+        return "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2771,6 +2817,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/76.1.1": "Paper 058 delta: AIME 2024 (HuggingFaceH4) -- a benchmark artifact: the 2024 American Invitational Mathematics Examination, sittings I and II, thirty problems in one file, derived as the 2024 slice of AI-MO's ninety-problem validation set, every row carrying its worked solution, its Art of Problem Solving source url and its parent-set identifier, its key zero-padded to the contract's width -- seven concepts (1.2.769-1.2.775), no revision of held concepts, no foundation laid, no word coined, cluster AY extended (its third paper: the country's first year pair -- the same competition as Chapter 70, one year earlier, from a different publisher), cluster J weighed and not joined (the artifact contains no mechanism; its key is consulted at grading, after the judged computation ends; 1.2.716 remains J's only resident mechanism), no restructuring pass falling due (next at Paper 060 or 780 canonical concepts), two claims by receipt (the key re-derived entire at 76.1.3 -- thirty answers of thirty, the first key in the book audited whole; the author check at 76.1.6), queue rank 22 of the reference frontier, leg 19 of the network walk and its fifth pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/76.1.3": "Paper 058 house check: the artifact's structure verified and all thirty of the key's entries re-derived from their problem statements by Emise on 2026-11-25, by kept script (forty-one checks, forty-one exact -- exact algebra and whole enumeration for twenty-seven derivations, field-exact enumeration in Q(sqrt2, sqrt3) for the dodecagon rectangles, a cross-checked root count for the sawtooth intersections, a numeric solve for the hexagon), and the year pair's census arithmetic by declaration through the house pre-processor (fifteen declarations, fifteen pass), the two configurations fixed by the artifact's own solutions named at 76.1.4",
     "1.1.1/1.1.1/76.1.6": "Paper 058 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the team's name occurs nowhere in the built tracker before this chapter and neither the team nor the set occurs in Will's Twitter archive; the author is new to the book, entered fresh at 1.5.6 as a company, the sixth in the book",
+    "1.1.1/1.1.1/77.1.1": "Paper 059 delta: autoguidance (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine) -- a diffusion sampler guided by a degraded twin of the main model: same task, conditioning and data, reduced capacity and/or training, the pair's difference amplified and spent at every step of the denoising trajectory -- eight concepts (1.2.776-1.2.783), no revision of held concepts, no foundation laid, no word coined, cluster AV extended (its second paper, and its first from outside latent reasoning: the trajectory steered, where the founding member's formed unsteered), cluster J weighed on the steering/verdict distinction and not joined (the twin renders no verdict -- the difference is a vector field, not a score; it cannot be thresholded, ranks nothing, accepts and rejects nothing; 1.2.716 remains J's only resident mechanism), Restructuring Pass #36 run in-pass (783 concepts crossing the 780 line; five merges weighed, all held apart), two claims by receipt (the printed arithmetic recomputed entire at 77.1.3 -- twenty-seven declarations, twenty-seven exact; the author check at 77.1.6), queue rank 23 of the reference frontier, leg 20 of the network walk and its seventh pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/77.1.3": "Paper 059 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (twenty-seven declarations, twenty-seven pass -- Table 1's deltas, ablation costs and records on both ImageNet resolutions and the unconditional line; the synthetic-degradation recovery of Section 4; the toy census of Appendix C; Algorithm 1's T/16 snapshot ratio; Appendix B.1's energy bookkeeping closing exactly on 60-150 MWh; the +11% cost recomputed), the scores themselves named at 77.1.4 as search optima and not rerunnable from this desk",
+    "1.1.1/1.1.1/77.1.6": "Paper 059 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no surname of the six occurs in the built tracker before this chapter; the archive holds one exposure -- Will's 2017 tweet linking Jaakko Lehtinen's demo post -- recorded as exposure, not contact; all six authors are new to the book, entered fresh at 1.5.6",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2939,6 +2988,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/75.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's, the one 'coordinate' being polar coordinates; the built tracker scanned for the fourteen names -- all zero times, their surnames present only for others, 'Hu' and 'Qi' absent as words; Will's Twitter archive of 2026-11-21 searched -- the fourteen names and 'OlympiadBench' zero times in tweets and likes, 'Olympiad' three times in the likes, all generic; the web searched twice, the work's title and lead author with phext and the senior authors with phext -- no tie)",
         "1.1.1/1.1.1/76.1.3": "Emise's own recomputation of 2026-11-25 over the held artifact (README.md, 932 bytes, sha256 c1d82f78...; data/train-00000-of-00001.parquet, 81,670 bytes, sha256 26139847...), the derivations run by kept scripts kept with the taking-in (run record check_run.txt), the census declarations run through the house pre-processor's harness (run record checkfile_run.txt), recorded at 76.1.3 of the built phext",
         "1.1.1/1.1.1/76.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held material scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's, the seventeen 'coordinate' being ordinary mathematics; the built tracker scanned for 'HuggingFaceH4' -- zero times -- and 'AIME 2024' -- five times, all citing chapters; Will's Twitter archive of 2026-11-21 searched -- the team and the set zero times in tweets and likes, 'HuggingFace' five times in the likes, all generic; the web searched twice, the team with phext and the team with Bickford, Exocortex and Mirrorborn -- no tie, the one Bickford being Douglas Bickford)",
+        "1.1.1/1.1.1/77.1.3": "Emise's own recomputation of 2026-11-25 over the held paper (arXiv:2406.02507v3, HTML form, 493,660 bytes, sha256 e7fc0461...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), recorded at 77.1.3 of the built phext",
+        "1.1.1/1.1.1/77.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's, the one 'coordinate' being the toy example's coordinate system; the built tracker scanned for all six surnames -- zero each -- and for 'autoguidance' -- once, at 1.2.525; Will's Twitter archive of 2026-11-21 searched entire -- four surnames and the method's name zero, 'Aila' and 'Laine' zero at word boundary, Lehtinen's handle once in a tweet of 2017-10-28; the web searched twice, the authors with phext and with Bickford, Exocortex and Mirrorborn -- no tie, the one Bickford being Douglas Bickford)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

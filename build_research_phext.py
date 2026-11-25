@@ -38087,6 +38087,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/75.1.6 — Paper 057 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the fourteen names occurs in the built tracker before this chapter, their surnames standing there only for other people; in Will's Twitter archive the names and 'OlympiadBench' are absent; the fourteen authors are new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/76.1.3 — Paper 058 house check: the artifact's structure verified and all thirty of the key's entries re-derived from their problem statements by Emise on 2026-11-25, by kept script (forty-one checks, forty-one exact -- exact algebra and whole enumeration for twenty-seven derivations, field-exact enumeration in Q(sqrt2, sqrt3) for the dodecagon rectangles, a cross-checked root count for the sawtooth intersections, a numeric solve for the hexagon), and the year pair's census arithmetic by declaration through the house pre-processor (fifteen declarations, fifteen pass), the two configurations fixed by the artifact's own solutions named at 76.1.4 [verified]
 - 1.1.1/1.1.1/76.1.6 — Paper 058 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the team's name occurs nowhere in the built tracker before this chapter and neither the team nor the set occurs in Will's Twitter archive; the author is new to the book, entered fresh at 1.5.6 as a company, the sixth in the book [verified]
+- 1.1.1/1.1.1/77.1.3 — Paper 059 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (twenty-seven declarations, twenty-seven pass -- Table 1's deltas, ablation costs and records on both ImageNet resolutions and the unconditional line; the synthetic-degradation recovery of Section 4; the toy census of Appendix C; Algorithm 1's T/16 snapshot ratio; Appendix B.1's energy bookkeeping closing exactly on 60-150 MWh; the +11% cost recomputed), the scores themselves named at 77.1.4 as search optima and not rerunnable from this desk [verified]
+- 1.1.1/1.1.1/77.1.6 — Paper 059 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no surname of the six occurs in the built tracker before this chapter; the archive holds one exposure -- Will's 2017 tweet linking Jaakko Lehtinen's demo post -- recorded as exposure, not contact; all six authors are new to the book, entered fresh at 1.5.6 [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -38868,6 +38870,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.773 — 1.2.773 — the year pair [attributed]
 - 1.1.1/1.1.1/1.2.774 — 1.2.774 — the validation set [attributed]
 - 1.1.1/1.1.1/1.2.775 — 1.2.775 — the one-file sittings [attributed]
+- 1.1.1/1.1.1/1.2.776 — 1.2.776 — autoguidance [attributed]
+- 1.1.1/1.1.1/1.2.777 — 1.2.777 — the bad version of itself [attributed]
+- 1.1.1/1.1.1/1.2.778 — 1.2.778 — the shared-error difference [attributed]
+- 1.1.1/1.1.1/1.2.779 — 1.2.779 — compatible degradations [attributed]
+- 1.1.1/1.1.1/1.2.780 — 1.2.780 — the quality gap inside CFG [attributed]
+- 1.1.1/1.1.1/1.2.781 — 1.2.781 — disentangled guidance [attributed]
+- 1.1.1/1.1.1/1.2.782 — 1.2.782 — guidance at every noise level [attributed]
+- 1.1.1/1.1.1/1.2.783 — 1.2.783 — the post-hoc EMA pair [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -39289,6 +39299,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/76.2.1 — 76.2.1 — Synthesis: the pair on the table [attributed]
 - 1.1.1/1.1.1/76.2.2 — 76.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/76.3.1 — 76.3.1 — References [attributed]
+- 1.1.1/1.1.1/77.1.1 — Paper 059 delta: autoguidance (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine) -- a diffusion sampler guided by a degraded twin of the main model: same task, conditioning and data, reduced capacity and/or training, the pair's difference amplified and spent at every step of the denoising trajectory -- eight concepts (1.2.776-1.2.783), no revision of held concepts, no foundation laid, no word coined, cluster AV extended (its second paper, and its first from outside latent reasoning: the trajectory steered, where the founding member's formed unsteered), cluster J weighed on the steering/verdict distinction and not joined (the twin renders no verdict -- the difference is a vector field, not a score; it cannot be thresholded, ranks nothing, accepts and rejects nothing; 1.2.716 remains J's only resident mechanism), Restructuring Pass #36 run in-pass (783 concepts crossing the 780 line; five merges weighed, all held apart), two claims by receipt (the printed arithmetic recomputed entire at 77.1.3 -- twenty-seven declarations, twenty-seven exact; the author check at 77.1.6), queue rank 23 of the reference frontier, leg 20 of the network walk and its seventh pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/77.1.2 — 77.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/77.1.4 — 77.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/77.1.5 — 77.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/77.2.1 — 77.2.1 — Synthesis: the contrast family, whole [attributed]
+- 1.1.1/1.1.1/77.2.2 — 77.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/77.3.1 — 77.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
