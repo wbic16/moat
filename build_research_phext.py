@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v99 (after Paper 085, 2026-11-25)
+    ("scroll", """# World-model narrative — v100 (after Paper 086, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3732,6 +3732,42 @@ The theory files as eight concepts
 revised. The concept ledger reaches
 961, across Pass #44's 960 line.
 Cluster AR stands at five papers.
+
+Hundred-and-fourth walk: the
+orbitwise anatomy (Paper 086, Chapter
+104). The queue's rank 56 was a work
+record mined from Chapter 54's
+bibliography — 'N. Abe', a title
+carrying extraction noise, no arXiv
+form to find. The held records named
+it: Noriyuki Abe's 'Generalized
+Jacquet modules of parabolically
+induced representations', Publ. Res.
+Inst. Math. Sci. 48 (2012), 419-473 —
+the work Chapter 54 cites as [Abe12]
+and Paper 083's chapter spends as its
+first reference, the Bruhat-filtration
+study whose Proposition 4.4 and
+Lemmas 4.5-4.6 its pole removal
+follows. The filing holds the
+cluster's orbitwise anatomy at its
+source: the generalized Jacquet
+modules, the filtration by support,
+the polynomial densities on each cell
+valued in the Levi side's own Jacquet
+modules, the continuation and pole
+removal that reach them, the
+criterion that prices them, the
+twisting functor that names their
+algebraic form, the transport to the
+K-finite dual, and the Whittaker
+counts that close the description —
+with the appendix's local
+characterization beneath them all.
+The theory files as twelve concepts
+(1.2.962-1.2.973); no held concept is
+revised. The concept ledger reaches
+973. Cluster AR stands at six papers.
 """),
     ("scroll", """# Source index
 
@@ -5048,7 +5084,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -7502,6 +7538,27 @@ Paper 085 — Yangyang
   five machines. The concept
   ledger reaches 961, across
   Pass #44's 960 line.
+Paper 086 — Noriyuki
+  Abe (2012), 'Generalized
+  Jacquet modules of
+  parabolically induced
+  representations', Publ.
+  Res. Inst. Math. Sci. 48
+  (2012), 419–473 — identified
+  from the queue's rank-56
+  work record (w:abe|2012),
+  the form Chapter 54's
+  bibliography cites as
+  [Abe12] and Paper 083's
+  text spends as its
+  reference [1]; filed as
+  Chapter 104, cluster AR's
+  sixth paper. Twelve
+  concepts (1.2.962-1.2.973),
+  no revision, no foundation,
+  five questions (Q384-Q388),
+  six machines. The concept
+  ledger reaches 973.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -9952,7 +10009,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (961 canonical concepts after Paper 085)
+CLUSTERS (973 canonical concepts after Paper 086)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12356,7 +12413,39 @@ beneath the comparison (Chapter 54),
 its foundation (Chapter 100), its
 coefficients (Chapter 101) and its
 prior case (Chapter 102) stands the
-homology theory all four presuppose.
+homology theory all four presuppose.Paper 086 extends the cluster (Chapter
+104): 1.2.962 the generalized Jacquet
+modules; 1.2.963 the Bruhat filtration
+by support; 1.2.964 the orbitwise
+model; 1.2.965 the pairing integral's
+meromorphic continuation; 1.2.966 the
+deformation and pole removal; 1.2.967
+the nonvanishing criterion; 1.2.968
+the generalized twisting functor;
+1.2.969 the successive-quotient
+theorem; 1.2.970 the dual transport;
+1.2.971 the Whittaker dimension
+formulas; 1.2.972 the
+finite-dimensional collapse; 1.2.973
+the polynomial-density
+characterization — the orbitwise
+anatomy of the induced
+representation's Jacquet modules,
+filed at its source: the work Chapter
+54's bibliography carries as [Abe12]
+and Paper 083's text spends as its
+reference [1], for the
+Bruhat-filtration study and for the
+analytic input its pole removal
+follows. The cluster's descent
+continues: beneath the homology
+substrate (Chapter 103) stands the
+filtration anatomy the founding
+chapter's language presupposes, and
+the pole-removal engine of Chapter
+101 stands revealed as this work's
+Section 4, built in 2012 for the
+induced case.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -16788,6 +16877,19 @@ Schwartz homologies inside Q375 — and
 the new authors' full names nowhere
 at all). Check #93: NO EVIDENCE
 (103.1.6).
+
+— and Paper 086's none (Noriyuki Abe:
+a new name to the book in full, no
+prior standing to check against
+beyond the archive and the web; the
+work itself stood in the book before
+its filing — as queue rank 56 out of
+Chapter 54's bibliography, and as
+the reference [1] inside Chapter
+101, its lemmas named in Paper 083's
+concept scrolls — and the author's
+full name nowhere at all). Check
+#94: NO EVIDENCE (104.1.6).
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -42822,6 +42924,434 @@ work's acknowledgements thank Jun Yu
 — the citing chapter's co-author —
 for pointing the mistakes out
 (103.1.4). (Paper 085, Chapter 103.)"""),
+    ("scroll", """# 1.2.962 — The generalized Jacquet modules
+
+Definition 2.1 of the work (stated
+first as Definition 1.1). Let V be a
+moderate growth Frechet representation
+of the connected semisimple linear Lie
+group G (or a (g, K)-module), and eta
+a character of the nilpotent algebra
+n_0 of a minimal parabolic. The
+generalized Jacquet modules are the
+two spaces of generalized
+eta-eigenvectors for n_0:
+J^eta_0(V) = {x in V' : (X - eta(X))^k
+x = 0 for some k >= 1, every X in
+n_0}, inside the continuous dual, and
+J^eta_*(V) the same condition inside
+(V_{K-finite})*, the algebraic dual of
+the K-finite part. By Remark 2.2 the
+condition is one condition: x is
+annihilated by some power (Ker eta)^k
+of the ideal Ker eta in U(n_0). At
+eta = 0 the construction is
+conservative at its origin: J^0_0(V)
+is Casselman's Jacquet module J*(V)
+itself, by Wallach's automatic
+continuity theorem [Wal83, Theorem
+4.8] — the generalization adds the
+character and loses nothing at zero.
+The work's title object: the two
+variants, Frechet dual and K-finite
+dual, run in parallel through every
+section that follows, and the induced
+case I(sigma, lambda) is the theory's
+test object (1.2.963-1.2.972).
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.963 — The Bruhat filtration by support
+
+Section 2 of the work. Let
+I(sigma, lambda) = C^infinity-Ind
+from a parabolic P containing the
+minimal P_0, and enumerate the Weyl
+coset representatives W(M) = {w_1,
+..., w_r} so that the Bruhat cells
+O_i = N_0 w_i P/P of G/P ascend in
+dimension. With U_i the complement of
+the closed union Z_{i-1} of the
+smaller cells and Res_i the
+restriction of distributions to U_i,
+the Bruhat filtration is the chain of
+submodules I_i of I(sigma, lambda)
+whose elements are the distributions
+supported on the closed unions:
+Res_i maps I_i injectively into the
+tempered distributions on U_i
+supported on the closed cell O_i-bar.
+Each step isolates one cell; the
+quotient I_i/I_{i-1} is the cell's own
+contribution, and the filtration is
+the skeleton the whole description
+hangs on — the model of each step
+(1.2.964), its analytic construction
+(1.2.965, 1.2.966), its pricing
+(1.2.967) and its algebraic form
+(1.2.969). The filtration is the
+distribution-valued sibling of the
+smooth Bruhat filtration of Paper 036
+(1.2.505): the same Bruhat order, run
+on the induced representation itself
+rather than on the Jacquet functor's
+domain, and the construction Paper
+083's chapter cites this work for
+('Abe used the Bruhat filtration to
+study generalized Jacquet modules').
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.964 — The orbitwise model
+
+Section 2 of the work. On the i-th
+Bruhat cell O_i, with N_i its
+unipotent parametrization and delta_i
+the cell's base distribution, the
+model space I_i^0 is the image under
+the normal-derivative operator E of
+the polynomial densities on the cell
+valued in the Levi side's own
+generalized Jacquet module:
+I_i^0 = E((P(N_i) eta_i^{-1} tensor
+J^{w_i^{-1} eta}_0(sigma tensor
+e^{lambda+rho})) delta_i), where
+eta_i is the character transported to
+the cell. Lemma 2.9 places the
+filtration inside the model: the
+restriction Res_i of every element of
+I_i is such a normal derivative —
+Im Res_i is contained in I_i^0. The
+description is recursive in the
+work's own sense: a Bruhat cell's
+content is not a function space but
+the smaller Levi group's generalized
+Jacquet module at the twisted
+character w_i^{-1} eta, spread over
+the cell as polynomial densities and
+lifted off it by normal derivatives.
+That the model exhausts the quotient
+is not Section 2's claim — it is
+Theorem 4.7's (1.2.967), reached by
+the analytic machinery of Section 4
+(1.2.965, 1.2.966). The local fact
+beneath the model — a distribution
+annihilated by a power of Ker eta is
+a polynomial density — is the
+appendix's characterization
+(1.2.973). (Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.965 — The pairing integral's meromorphic continuation
+
+Proposition 4.4 of the work, the
+analytic input of Section 4. For a
+model element x = E((f eta_i^{-1}
+tensor u^0) delta_i) of I_i^0
+(1.2.964), the pairing of x against
+the induced representation's sections
+over the cell is the integral
+I_{f, u^0}(phi_lambda), taken over
+N_i. It converges absolutely when
+<alpha-check, Re lambda> is large for
+every simple root outside the Levi,
+and it extends to a meromorphic
+function of lambda on all of a*. Two
+holomorphicity statements price the
+poles: at the top cell (i = r) the
+extension is holomorphic when the
+support of eta is all of Pi; and at a
+given lambda it is holomorphic when
+<alpha-check, lambda + nu> avoids the
+non-positive integers for every
+exponent nu of the Levi side's
+generalized Jacquet module — the
+poles that remain are those of the
+Knapp-Stein intertwining operators
+[KS80]. The integral is the bridge
+between the model, which is written
+at one lambda, and the module, which
+lives at every lambda: elements are
+reached from the region where the
+integral converges by continuation,
+and the deformation of Lemma 4.5
+(1.2.966) is this continuation read
+along the line lambda + t rho.
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.966 — The deformation and pole removal
+
+Lemmas 4.5 and 4.6 of the work.
+Lemma 4.5 deforms: every x in I_i^0
+extends to a family x_t in
+I_i(lambda + t rho), meromorphic in
+t, holomorphic as a distribution on
+the open cell U_i, restricting to x
+at t = 0 — and the deformation
+respects the equations: Ex = 0
+implies Ex_t = 0 for every E in
+U(g). Lemma 4.6 removes the poles:
+under the criterion's three
+conditions (eta unitary; eta zero on
+Ad(w_i)n intersect n_0; the Levi
+side's generalized Jacquet module
+nonzero), the deformation can be
+chosen holomorphic at t = 0. The
+mechanism is an induction on the
+pole order: the Laurent coefficients
+of any meromorphic deformation lie
+one filtration step down, in
+I_{i-1}(lambda); by induction on i
+each coefficient is itself deformed
+holomorphically; subtracting the
+deformed coefficients drops the pole
+order, and induction on the order
+closes at a holomorphic deformation.
+This is the move the cluster already
+runs on: Paper 083's pole removal
+along the orbit filtration (1.2.945)
+names this work's Proposition 4.4
+and Lemmas 4.5-4.6 as the analytic
+input it follows — filed here at its
+source. (Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.967 — The nonvanishing criterion
+
+Theorem 4.7 of the work (Theorem
+1.2(1)-(2)), standing on Section 3's
+vanishing lemma. The lemma first:
+every element of the model I_i^0 is
+annihilated by a power of Ker eta',
+where eta' is eta modified to be
+trivial on the cell direction
+w_i N w_i^{-1} intersect N_0 (Lemma
+3.1) — the necessary condition, read
+off the cell's own geometry. The
+criterion then prices the Bruhat
+quotients exactly: I_i/I_{i-1} is
+nonzero if and only if (a) eta is
+unitary, (b) eta vanishes on
+Ad(w_i)n intersect n_0, and (c) the
+Levi side's generalized Jacquet
+module J^{w_i^{-1} eta}_0(sigma
+tensor e^{lambda+rho}) is nonzero —
+and when the three hold, the quotient
+is the model itself: I_i/I_{i-1} is
+isomorphic to I_i^0 (1.2.964). The
+global clause stands beside the
+cell-wise one: if eta is not unitary,
+J^eta_0(I(sigma, lambda)) = 0 entire
+— no cell contributes. Unitarity,
+vanishing on the cell's nilpotent
+intersection, and the Levi side's
+nonvanishing: the filtration's pieces
+are present exactly where the three
+agree, and the criterion is what
+turns Section 2's inclusion (Lemma
+2.9) into Section 4's identification.
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.968 — The generalized twisting functor
+
+Section 5 of the work. For w in
+W(M) and a character eta, take a
+root-vector basis e_1, ..., e_m of
+Ad(w)u_0 intersect u_0 ordered so the
+partial sums span an ideal chain, and
+localize the enveloping algebra at
+the shifted root vectors
+e_j - eta(e_j). The bimodule
+S_{w, eta} is the tensor product over
+j of the quotient rings
+U(g)_{e_j - eta(e_j)}/U(g); it does
+not depend on the chosen basis or its
+ordering (Proposition 5.1). The
+generalized twisting functor is
+T_{w, eta} V = S_{w, eta} tensor_{U(g)}
+wV, the twist of the module by w
+followed by the localized tensor.
+Arkhipov's twisting functor T_w
+[Ark04] is the unshifted case: at eta
+trivial every localization point
+e_j - eta(e_j) is e_j itself. The
+character's whole effect on the
+algebra is that shift — the points at
+which the algebra is allowed to
+invert move by eta along each root
+vector. The functor is the algebraic
+form the Bruhat quotients take
+(1.2.969): what analytic continuation
+builds in Section 4, localization
+names in Section 5. (Paper 086,
+Chapter 104.)"""),
+    ("scroll", """# 1.2.969 — The successive-quotient theorem
+
+Theorem 6.1 of the work (Theorem
+1.2(3), proved in the section headed
+'The module I_i/I_{i-1}'). Under the
+nonvanishing criterion's conditions
+(1.2.967), each successive quotient
+of the Bruhat filtration is a twisted
+induction of the Levi side's
+generalized Jacquet module:
+I_i/I_{i-1} is isomorphic to
+T_{w_i, eta}(U(g) tensor_{U(p)} J_i),
+where J_i = J^{w_i^{-1} eta}_0(sigma
+tensor e^{lambda+rho}) carries the
+trivial action of n. The quotient
+therefore has the character of an
+induced representation — it is built
+from J_i by induction U(g)
+tensor_{U(p)} — and a different
+module structure: the generalized
+twisting functor (1.2.968) is applied
+after the induction, and the twist is
+exactly the difference between the
+quotient and the induced module it
+resembles. With Theorem 4.7's
+identification of the quotient with
+the orbitwise model (1.2.964), the
+work's description of J^eta_0 of an
+induced representation stands in
+three registers at once: geometric
+(the model on the cell), analytic
+(the continuation that reaches it),
+and algebraic (the twisted
+induction). (Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.970 — The dual transport
+
+Section 7 of the work (Proposition
+7.1 and Theorem 7.5, the latter being
+Theorem 1.3). Three functors mediate
+between the Jacquet module and its
+generalization on the K-finite dual
+side: J(V) = (lim<- V/n_0^k V) with
+its a-finite part taken, the
+inverse-limit Jacquet module;
+Gamma_eta(V) = {v : (Ker eta)^k v = 0
+for some k}, the eta-torsion functor;
+and C(V) = ((V*)_{h-finite})*, the
+double dual over h-finite vectors.
+Proposition 7.1 identifies the second
+generalized Jacquet module (1.2.962)
+through them: J^eta_*(V) is
+isomorphic to Gamma_eta(J(V)*) and to
+Gamma_eta(C(J*(V))) — proved by
+reducing a general eta to Matumoto's
+nondegenerate case [Mat90, Theorem
+4.9.2] through the parabolic P_eta of
+the support of eta. Theorem 7.5
+transports the filtration: the
+transported filtration I-tilde_i =
+Gamma_eta(C(I_i)) of J^eta_*(I(sigma,
+lambda)) has successive quotients
+Gamma_eta(C(T_{w_i}(U(g) tensor_{U(p)}
+J*(sigma tensor e^{lambda+rho})))) —
+the untwisted theory's quotients,
+carried across Gamma_eta after C. The K-finite-dual
+theory is not rebuilt; it is the
+eta = 0 theory transported.
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.971 — The Whittaker dimension formulas
+
+Theorems 8.8 and 8.16 of the work
+(Theorem 1.4(1)-(2)). Whittaker
+vectors are the eta-eigenvectors of
+Definition 3.9: Wh_eta(V) = {v in V :
+Xv = eta(X)v for every X in n_0}.
+Theorem 8.8 counts them on the
+Frechet dual side: under (a) the
+exponent-avoidance condition
+<alpha-check, lambda + nu> not in
+Z_{<=0} for the Levi side's exponents
+and (b) an infinitesimal-character
+separation between distinct cells,
+dim Wh_eta(I(sigma, lambda)') equals
+the sum over w in W(M) with eta
+trivial on wNw^{-1} intersect N_0 of
+dim Wh_{w^{-1} eta}((sigma tensor
+e^{lambda+rho})'). Theorem 8.16
+counts them on the K-finite dual
+side, under the separation hypothesis
+alone: dim Wh_eta((I(sigma,
+lambda)_{K-finite})*) equals the sum
+over w in W(M) of dim Wh_{w^{-1}
+eta}((sigma_{M intersect
+K-finite})*). The induced
+representation's Whittaker vectors
+are counted cell by cell from the
+Levi side's, the admissible cells
+being exactly the criterion's cells
+(1.2.967(b)); on the model, the
+vectors themselves are the pure
+tensors (eta_i^{-1} tensor u^0)
+delta_i with u^0 a Levi-side
+Whittaker vector (Proposition 8.7).
+(Paper 086, Chapter 104.)"""),
+    ("scroll", """# 1.2.972 — The finite-dimensional collapse
+
+Theorem 8.20 of the work (Theorem
+1.5), stated in the Introduction as
+'the following theorem announced by
+T. Oshima' — from a talk at the
+National University of Singapore,
+January 11, 2006 — and proved in
+Section 8 as a corollary of Theorems
+8.8 and 8.16. When sigma is the
+irreducible finite-dimensional
+representation of M of highest weight
+nu-hat, the cell-by-cell sums of the
+Whittaker dimension formulas
+(1.2.971) collapse to a product: dim
+Wh_eta(I(sigma, lambda)') =
+#W(supp eta, Theta) x dim_{M_0}
+(lambda + nu-hat), where W(Theta_1,
+Theta_2) counts the Weyl elements
+carrying one support set clear of the
+other (Definition 8.17) and
+dim_{M_0} is the dimension of the
+finite-dimensional irreducible of
+M_0 A_0 at the shifted weight; and
+the K-finite dual count is the same
+product with one further factor,
+#W_{supp eta}. The Levi side's
+Whittaker spaces are then
+one-dimensional-or-zero by Lemma
+8.19's highest-weight computation,
+so nothing remains to sum: the count
+is a Weyl-group cardinality times a
+single dimension. The statement is
+the work's only result it credits to
+another's announcement; its proof is
+the work's own. (Paper 086, Chapter
+104.)"""),
+    ("scroll", """# 1.2.973 — The polynomial-density characterization
+
+Appendix A of the work (Proposition
+A.4 and Corollary A.5, over the
+L-distribution apparatus of A.1-A.2).
+Let N be a connected nilpotent Lie
+group, eta a character of its Lie
+algebra, and V a Frechet space. A
+tempered L-distribution on N
+annihilated by some power (Ker eta)^k
+is a polynomial density: it has the
+form (P(N) eta^{-1} tensor V') delta,
+a polynomial on N times the character
+density, valued in V'; and every such
+density is so annihilated. Corollary
+A.5 adds the descent: membership in
+the distribution space D^0(U, L) is
+inherited through the annihilation —
+a distribution annihilated into the
+space was already of the polynomial
+form. This is the local fact the
+whole orbitwise description stands
+on: applied cell by cell, it is why
+the model of a Bruhat quotient
+(1.2.964) consists of polynomial
+densities valued in the Levi side's
+Jacquet module, and why the model's
+elements are finite-order normal
+derivatives rather than arbitrary
+distributions. The appendix states it
+at the generality the cells need —
+any nilpotent group, any character —
+and the work's Remark A.1 leaves the
+tempered spaces' dependence on the
+chosen compactification open (Q384).
+(Paper 086, Chapter 104.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -48768,6 +49298,24 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 086 draws no vectors and updates
+none. Noriyuki Abe enters undrawn,
+awaiting a first drawing of his own.
+The book holds him first as the
+author of the orbitwise description
+the comparison cluster's filtration
+language presupposes — his
+deformation lemmas spent by Paper
+083's chapter as the analytic input
+of its pole removal, his Bruhat
+filtration cited by the founding
+chapter fifty chapters before his
+own chapter arrived. This filing's
+increments are carried whole by the
+author (True +1, Unknown +17) on the
+standing basis, awaiting a first
+drawing of the new shape.
 
 Paper 085 draws no vectors and updates
 none. Yangyang Chen and Binyong Sun
@@ -57393,7 +57941,9 @@ four stated.
 
 Paper 084's machines (Chapter 102): the two-filtration descent machine (the comparison descended along the Bruhat filtration to one Bruhat cell, then along the transversal degree filtration to transverse order zero, the scalar case climbing both); the Jacquet exactness machine (the nilpotent part of each sequence in the Bruhat package computed on both sides, exactness checked piece by piece, no general criterion offered); the dimension induction machine (the scalar comparison on N/U reduced through one-dimensional central subgroups, both sides' c-cohomology computed first, the five lemma closing through degenerate Hochschild-Serre sequences); the duality-and-resolution machine (the homological comparison translated to the cohomological by duality over [9]'s finite-dimensionality, then reduced to principal series by a resolution under the subrepresentation theorem, two spectral sequences compared, the second degenerating at E_2).
 
-Paper 085's machines (Chapter 103): the coinvariant machine (Theorem 1.4's identity won for the trivial representation by a dimension count through de Rham cohomology, tensored to every Frechet module, converted from the Lie algebra action to (g − 1)-sums by Dixmier-Malliavin, and split over the group's components); the resolution machine (a representation presented by its integration surjection, resolved by relatively projective terms under strong arrows, coinvariants taken degreewise as Frechet spaces, homology read off independent of the resolution — its Hausdorffness left open outside finite dimension); the Shapiro machine (a subgroup representation produced to the group, its resolution produced termwise with exactness and relative projectivity preserved, its coinvariants identified with the subgroup-side complex by Frobenius reciprocity, every identification carrying its modular characters); the de Rham resolution machine (the trivial representation resolved by the extended de Rham complex of G/K with Schwartz coefficients, tensored with the representation, its coinvariants computed termwise to the (g, K)-complex — the theory's central identification); the Borel filtration machine (the boundary quotient filtered by order of vanishing, its graded pieces moved to stabilizers by Shapiro's lemma, vanishing and finiteness checked degree by degree, the limit taken by Mittag-Leffler, the orbits of the closed complement peeled one at a time)."""),
+Paper 085's machines (Chapter 103): the coinvariant machine (Theorem 1.4's identity won for the trivial representation by a dimension count through de Rham cohomology, tensored to every Frechet module, converted from the Lie algebra action to (g − 1)-sums by Dixmier-Malliavin, and split over the group's components); the resolution machine (a representation presented by its integration surjection, resolved by relatively projective terms under strong arrows, coinvariants taken degreewise as Frechet spaces, homology read off independent of the resolution — its Hausdorffness left open outside finite dimension); the Shapiro machine (a subgroup representation produced to the group, its resolution produced termwise with exactness and relative projectivity preserved, its coinvariants identified with the subgroup-side complex by Frobenius reciprocity, every identification carrying its modular characters); the de Rham resolution machine (the trivial representation resolved by the extended de Rham complex of G/K with Schwartz coefficients, tensored with the representation, its coinvariants computed termwise to the (g, K)-complex — the theory's central identification); the Borel filtration machine (the boundary quotient filtered by order of vanishing, its graded pieces moved to stabilizers by Shapiro's lemma, vanishing and finiteness checked degree by degree, the limit taken by Mittag-Leffler, the orbits of the closed complement peeled one at a time).
+
+Paper 086's machines (Chapter 104): the Bruhat filtration machine (the induced representation filtered by support on the closed Bruhat cell unions, restricted injectively to tempered distributions on each open cell, and modeled by normal derivatives of polynomial densities — an inclusion at this stage, equality waiting on Section 4); the analytic-continuation machine (a model element paired against the induced sections over the cell, the integral convergent for Re lambda large, continued meromorphically with its poles priced by the Knapp-Stein intertwining operators, and deformed along lambda + t rho with its equations preserved); the pole-removal machine (a meromorphic deformation's Laurent coefficients read off one filtration step down, each deformed holomorphically by induction on the cell, subtracted to drop the pole order, induction on the order closing at a holomorphic deformation); the twisting machine (a module twisted by w, localized at the shifted root vectors e_j - eta(e_j) along the ideal-chain ordering, and tensored with the bimodule S_{w, eta} — its canonicity a proved theorem, not a form); the dual-transport machine (the untwisted Jacquet module dualized over its h-finite part, its eta-torsion extracted, the composite identified with J^eta_* and the filtration transported quotient by quotient — proved by reduction to the nondegenerate case through the parabolic of eta's support); the Whittaker counting machine (the quotients' Whittaker spaces computed on the model as pure tensors, the exact sequences split by infinitesimal-character separation, and the dimensions summed over the admissible Weyl elements, collapsing to a Weyl count times one dimension at finite-dimensional sigma)."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -57813,40 +58363,42 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 085
+# 1.6.5 — The tally at Paper 086
 
-THE REGISTRY: 2,215 entries. True 646
-(stipulated 454, verified 192); Unknown
-1,560 (attributed 1,417, open 75,
-synthesis 66, estimate 2); False 2;
+THE REGISTRY: 2,236 entries. True 648
+(stipulated 454, verified 194); Unknown
+1,579 (attributed 1,434, open 76,
+synthesis 67, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.961 — 961 canonical concepts over
-381 foundations. State machines: 324
-held (287 stated, 37 inferred).
+1.2.973 — 973 canonical concepts over
+381 foundations. State machines: 330
+held (293 stated, 37 inferred).
 
-THE RESEARCHERS: 481 named and six
-companies; 453 stand across the eighty-
-five papers. Paper 085's increment: two
-new names — Yangyang Chen and Binyong
-Sun enter with this filing, the authors
-of the homology theory the comparison
-cluster stands on, their work standing
-in the book before them as a frontier
-record and as the family inside Q375.
-The increments (True +1, Unknown +12)
-are carried whole by each of the two
-authors, on the standing basis (eight
-concepts attributed, four questions
-open, the house check verified).
+THE RESEARCHERS: 482 named and six
+companies; 454 stand across the eighty-
+six papers. Paper 086's increment: one
+new name — Noriyuki Abe enters with
+this filing, the author of the
+orbitwise description the comparison
+cluster's filtration language
+presupposes, his work standing in the
+book before him as a queue record out
+of the founding chapter's bibliography
+and as the first reference inside
+Paper 083's chapter. The increments
+(True +1, Unknown +17) are carried
+whole by the author, on the standing
+basis (twelve concepts attributed,
+five questions open, the house check
+verified).
 
-Paper 085 draws no vectors and updates
-none. Yangyang Chen and Binyong Sun
-enter undrawn, awaiting their first
-drawing. This filing's increments are
-carried whole by each author (True +1,
-Unknown +12) on the standing basis,
-awaiting a first drawing of the new
-shape.
+Paper 086 draws no vectors and updates
+none. Noriyuki Abe enters undrawn,
+awaiting his first drawing. This
+filing's increments are carried whole
+by the author (True +1, Unknown +17)
+on the standing basis, awaiting a
+first drawing of the new shape.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -58426,7 +58978,38 @@ asymptotic expansions). The frontier
 tool's own classification — all
 thirty-two new — was corrected entire
 by hand: the tool keys by citation
-fragments, the queue by titles.
+fragments, the queue by titles. Paper 086's frontier (104.3.1): twenty
+references — four already queued
+(rank 59 — Casselman-Hecht-Milicic's
+Bruhat filtrations and Whittaker
+vectors, the third member of Chapter
+54's own spend and the comparison
+Q386 is filed against; rank 62 —
+Corwin-Greenleaf's Representations of
+nilpotent Lie groups; rank 63 —
+Casselman's Canonical extensions,
+queued from Paper 083's frontier;
+and rank 64 — Wallach's Real
+reductive groups I, the automatic
+continuity theorem's home), none
+already filed, sixteen new at
+would-be ranks 653-668 (Abe's own
+Jacquet modules of principal series,
+Andersen-Lauritzen, Arkhipov,
+Casselman's Jacquet modules for real
+reductive groups, Goodman, Jacquet,
+Knapp, Knapp-Stein, Kolk-Varadarajan,
+Kostant twice, Lynch, Matumoto,
+Schwartz's Theorie des distributions,
+Wallach's asymptotic expansions, and
+Yamashita). The refs leg returned 0
+on the alpha-keyed bibliography, so
+the frontier stands hand-built
+entire: every reference read from the
+held text and probed against the
+queue by title and by author-and-
+year, with two near-misses recorded
+at 104.3.1.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -58447,7 +59030,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 103.3.1 — 102 of them). The raw
+3.3.1, and so on to 104.3.1 — 103 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -60946,11 +61529,51 @@ registry stands at 2,215 entries and
 the pass's trace is its record and
 this entry.
 
+16. Paper 086 (Chapter 104) — Abe,
+'Generalized Jacquet modules of
+parabolically induced
+representations', Publ. Res. Inst.
+Math. Sci. 48 (2012): cluster AR
+extended to six papers — the work
+Chapter 54's bibliography carries as
+[Abe12] and Paper 083's text spends
+as its reference [1], for the
+Bruhat-filtration study of
+generalized Jacquet modules and the
+analytic input (Proposition 4.4,
+Lemmas 4.5-4.6) its pole removal
+follows, filed at its source: the
+generalized Jacquet modules, the
+filtration by support, the orbitwise
+model in polynomial densities,
+continuation and pole removal, the
+nonvanishing criterion, the twisting
+functor and the successive-quotient
+theorem, the dual transport, and the
+Whittaker dimension formulas with
+their finite-dimensional collapse;
+no held concept revised (1.2.505,
+1.2.945 and 1.2.941 weighed and
+held — each states its own paper's
+construction truly); cluster J
+weighed a thirty-third time and not
+joined — filtrations, localizations
+and transports that transform their
+object, not verdicts consulted
+inside a judged computation. Twelve
+concepts (1.2.962-1.2.973), no
+revision, no foundation, five
+questions (Q384-Q388). The version
+of record is the published journal
+version itself — no arXiv form
+exists — and the concept ledger
+reaches 973.
+
 NEXT: the next restructuring pass
 falls due at Paper 105 or 980
-canonical concepts; the next paper is
-Paper 086; questions stand open at
-Q383.
+canonical concepts; the next paper
+is Paper 087; questions stand open
+at Q388.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -64910,8 +65533,10 @@ PAPER 084 — Ning Li, Gang Liu & Jun Yu (three authors; Ning Li and Gang Liu ne
 
 PAPER 085 — Yangyang Chen & Binyong Sun (two authors; both new to the book). Each author, carried whole: True +1, Unknown +12 (eight concepts, four questions).
 
-THE COUNT: 481 named researchers and six companies — 453
-across the 85 papers and Fringe F001; 38 named for the studies
+PAPER 086 — Noriyuki Abe (one author; new to the book by full name — the surname stood in the book before this filing only inside this work's own citations). Each author, carried whole: True +1, Unknown +17 (twelve concepts, five questions).
+
+THE COUNT: 482 named researchers and six companies — 454
+across the 86 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -64928,10 +65553,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 93 checks stand run
+S002 and the long tail of Study S005. 94 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084 and 085, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085 and 086, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -123711,6 +124336,966 @@ stands due before Paper 086 — the
 960-concept line set by Pass #44 was
 crossed at this filing (961
 canonical concepts)."""),
+    ("chapter", """# Chapter 104 — Paper 086: Generalized Jacquet modules of parabolically induced representations (Abe)
+
+Noriyuki Abe (Graduate School of
+Mathematical Sciences, University of
+Tokyo), 'Generalized Jacquet modules
+of parabolically induced
+representations', Publ. Res. Inst.
+Math. Sci. 48 (2012), no. 2, 419-473,
+DOI 10.2977/PRIMS/75 — the version of
+record is the published journal
+version itself: no arXiv form exists
+(the author's own publication list
+carries the work as a journal article
+only), and the journal text is held
+whole from the publisher, EMS Press.
+MSC Primary 22E46, Secondary 11F70;
+keywords as printed: Jacquet module,
+parabolically induced representation,
+Bruhat filtration, twisting functor,
+Frechet representation, Whittaker
+vector. Communicated by M. Kashiwara;
+received April 10, 2010, revised
+October 7, 2010 and June 17, 2011.
+Queue rank 56 — a work record, key
+w:abe|2012, its title carrying
+extraction noise and its author
+standing as 'N. Abe', mined from
+Chapter 54's ground: the citing
+chapter's bibliography carries the
+work in this journal form as [Abe12],
+and Paper 083's chapter spends it as
+its reference [1] — 'Abe used the
+Bruhat filtration to study
+generalized Jacquet modules of
+parabolically induced
+representations' — naming its
+Proposition 4.4 and Lemmas 4.5-4.6 as
+the analytic input its own pole
+removal follows; both stand in the
+held text at those numbers (104.1.3).
+Support as printed: the Japan Society
+for the Promotion of Science Research
+Fellowships for Young Scientists; the
+author thanks his advisor Hisayosi
+Matumoto.
+
+HELD SCOPE: ENTIRE. The publisher's
+PDF was fetched once and is held
+whole (paper.pdf, 656,753 bytes); the
+extracted text (175,385 bytes, 3,117
+lines) is the house check's ground
+(104.1.3).
+
+THE DELTA: cluster AR — the
+representation theory of real
+reductive groups, founded at Chapter
+54 — gains its sixth paper, and with
+it the orbitwise anatomy the
+cluster's filtration language
+presupposes. The work defines the
+generalized Jacquet modules (1.2.962)
+and describes them for a
+parabolically induced representation
+through the Bruhat filtration by
+support (1.2.963): each cell's piece
+is modeled by polynomial densities
+valued in the Levi side's own
+generalized Jacquet module (1.2.964),
+standing on the appendix's local
+characterization (1.2.973); the model
+is reached analytically by the
+pairing integral's meromorphic
+continuation (1.2.965) and the
+deformation and pole removal
+(1.2.966); the nonvanishing criterion
+(1.2.967) prices every quotient; the
+generalized twisting functor
+(1.2.968) gives the quotients their
+algebraic form in the
+successive-quotient theorem
+(1.2.969); the dual transport
+(1.2.970) carries the description to
+the K-finite dual; and the Whittaker
+dimension formulas (1.2.971) close
+the description with counts, which
+collapse for finite-dimensional sigma
+(1.2.972). No held concept is
+revised: 1.2.505, 1.2.945 and 1.2.941
+were weighed and held (104.2.2) —
+each states its own paper's
+construction truly, and the founding
+relations are citations standing in
+the held scrolls, not restatements.
+No foundation is laid: the
+moderate-growth Frechet setting is
+the cluster's own ground, filed
+inside the concepts that use it. Six
+machines are stated (104.1.2). Five
+questions open (Q384-Q388, 104.1.5).
+The concept ledger reaches 973; no
+restructuring is due — Pass #45 set
+the next trigger at Paper 105 or 980
+canonical concepts."""),
+    ("scroll", """# 104.1.2 — The formal core: six stated machines
+
+THE SETTING AND THE THEOREMS. G is a
+connected semisimple linear Lie
+group, P_0 a minimal parabolic, eta a
+character of its nilpotent algebra
+n_0, and I(sigma, lambda) the
+representation induced from a
+parabolic P containing P_0. The work
+defines the generalized Jacquet
+modules J^eta_0 and J^eta_* (1.2.962)
+and describes J^eta_0(I(sigma,
+lambda)) orbit by orbit: the Bruhat
+filtration by support (1.2.963)
+breaks the induced representation
+over the cells of G/P; on each cell
+the piece is a normal derivative of
+polynomial densities valued in the
+Levi side's generalized Jacquet
+module at the twisted character
+(1.2.964), a local form the
+appendix's characterization
+(1.2.973) supplies. Section 4's
+analysis reaches the model from the
+module: the pairing integral
+continues meromorphically (1.2.965),
+its deformations shed their poles
+(1.2.966), and the nonvanishing
+criterion (1.2.967) identifies the
+quotients with the model exactly
+where unitarity, vanishing on the
+cell's intersection, and the Levi
+side's nonvanishing agree. Section 5
+names the quotients algebraically —
+twisted inductions under the
+generalized twisting functor
+(1.2.968, 1.2.969) — Section 7
+transports the whole description to
+the K-finite dual (1.2.970), and
+Section 8 counts Whittaker vectors
+cell by cell (1.2.971), the counts
+collapsing to a product when sigma is
+finite-dimensional (1.2.972).
+
+STATE MACHINES (charter rule 13) —
+six, all stated by the work, drawn
+here:
+M1 — the Bruhat filtration machine
+of Section 2. States: I(sigma,
+lambda); FILTERED by support on the
+closed unions Z_i of Bruhat cells;
+RESTRICTED to the open cell
+complement U_i, the restriction Res_i
+injective into tempered distributions
+supported on the closed cell; MODELED
+by normal derivatives of polynomial
+densities (Lemma 2.9: the restriction
+lands inside the model I_i^0). The
+gap named: the model at this stage is
+an inclusion, not an equality — that
+the quotient is the model waits for
+Section 4's analysis (Theorem 4.7),
+and the tempered distributions it
+runs on are defined through a chosen
+compactification whose independence
+the work leaves open (Q384).
+M2 — the analytic-continuation
+machine of Section 4. States: a model
+element x in I_i^0; PAIRED against the
+induced representation's sections
+over the cell, the integral
+convergent for Re lambda large;
+CONTINUED meromorphically to all of
+a*, its poles priced by the
+Knapp-Stein intertwining operators
+(Proposition 4.4); DEFORMED along
+lambda + t rho with every annihilating
+equation preserved (Lemma 4.5). The
+gap named: the deformation is
+meromorphic — holomorphicity at
+t = 0 is approached, never given, and
+buying it is the next machine's whole
+work.
+M3 — the pole-removal machine of
+Lemmas 4.5-4.6. States: a meromorphic
+deformation of pole order p; its
+LAURENT COEFFICIENTS read off — they
+lie one filtration step down, in
+I_{i-1}(lambda); each coefficient
+DEFORMED holomorphically by
+induction on i; the deformed
+coefficients SUBTRACTED, dropping
+the pole order; induction on p
+closing at a holomorphic deformation
+(Lemma 4.6). The gap named: the
+machine runs only under its three
+hypotheses — unitarity, vanishing on
+the cell's intersection, the Levi
+side's nonvanishing — and outside
+them the quotient it would compute
+is zero anyway (Theorem 4.7): the
+gap and the criterion are the same
+fact read from two sides.
+M4 — the twisting machine of Section
+5. States: a module V; TWISTED by w
+to wV; LOCALIZED at the shifted root
+vectors e_j - eta(e_j) along the
+ideal-chain ordering of the root
+basis; TENSored with the bimodule
+S_{w, eta} to T_{w, eta} V. The gap
+named: the construction passes
+through an ordering of the root
+vectors, and its canonicity is a
+theorem (Proposition 5.1), not a
+form — the functor is well-defined
+because independence is proved, and
+a reader who skips the proof holds a
+construction, not yet a functor.
+M5 — the dual-transport machine of
+Section 7. States: J*(V), the
+untwisted Jacquet module; DUALIZED
+with the h-finite part taken, C(V);
+its ETA-TORSION extracted by
+Gamma_eta; the composite identified
+with J^eta_*(V) (Proposition 7.1),
+the filtration transported quotient
+by quotient (Theorem 7.5). The gap
+named: the identification is proved
+by reduction — a general eta is
+moved to Matumoto's nondegenerate
+case through the parabolic P_eta of
+its support — so the transport is
+established by changing the group,
+not by a direct argument at eta, and
+the intermediate category O'_{P_0}
+finiteness conditions are carried,
+not examined.
+M6 — the Whittaker counting machine
+of Section 8. States: the two
+filtrations, Frechet and transported;
+their quotients' Whittaker spaces
+COMPUTED on the model (Proposition
+8.7: the pure tensors (eta_i^{-1}
+tensor u^0) delta_i); the exact
+sequences SPLIT by
+infinitesimal-character separation
+through the block decomposition of
+the category; DIMENSIONS summed over
+the admissible Weyl elements
+(Theorems 8.8, 8.16), collapsing at
+finite-dimensional sigma (Theorem
+8.20). The gap named: the count runs
+only under its separation hypotheses
+— where infinitesimal characters
+collide across cells the splitting
+fails, and the work offers no count
+there (Q388).
+Tracker total after this filing: 330
+state machines (293 stated, 37
+inferred)."""),
+    ("scroll", """# 104.1.3 — House check: what the held text closes
+
+Run against the held text (175,385
+bytes: the publisher's PDF of the
+version of record, extracted whole
+with pdftotext -layout), the citing
+chapter's held text, Paper 083's held
+text, and the queue: 41 harness
+declarations and 38 hand checks, all
+passing.
+
+What closes entire. The identity: the
+text stamps its own form on its first
+page — 'Publ. RIMS Kyoto Univ. 48
+(2012), 419-473', with its DOI
+10.2977/PRIMS/75 — and the author
+stands with his affiliation and email
+as Chapter 104's head records them;
+the MSC line stands as printed
+(Primary 22E46, Secondary 11F70); the
+communicated-by and received lines
+stand as printed (M. Kashiwara;
+received April 10, 2010); the support
+line stands as printed (Japan Society
+for the Promotion of Science). The
+version closes: there is no other
+version — the author's own
+publication list carries the work as
+a journal article only, no arXiv form
+exists, and the journal text held is
+the form both citing records cite.
+The citations close in the record:
+Chapter 54's bibliography carries the
+work as '[Abe12] N. Abe, Generalized
+Jacquet modules of parabolically
+induced representations, Publ. Res.
+Inst. Math. Sci. 48 (2012), no. 2,
+419-473' — the held text's own
+journal form, field for field; and
+Paper 083's text spends it as its
+reference [1] — 'Abe used the Bruhat
+filtration to study generalized
+Jacquet modules of parabolically
+induced representations [1], i.e.,
+the case Q is minimal. ... The
+analytic input in [1, Proposition
+4.4] includes the meromorphic
+continuation of Knapp-Stein
+intertwining operators. Deformation
+and pole removal then give the
+required extensions [1, Lemmas
+4.5-4.6]' — and Proposition 4.4 and
+Lemmas 4.5 and 4.6 stand in the held
+text at exactly those numbers, doing
+exactly that work (1.2.965, 1.2.966).
+The structure: the section map reads
+back entire — eight numbered sections
+(Introduction; Parabolic induction
+and the Bruhat filtration; Vanishing
+lemma; Analytic continuation;
+Twisting functors; The module
+I_i/I_{i-1}; The module
+J^eta_*(I(sigma, lambda)); Whittaker
+vectors) and the appendix in three
+parts, each head standing exactly
+once. The bibliography closes by the
+named hand fallback — the refs leg
+returned 0 on the alpha-keyed
+bibliography (the moat-prep backlog's
+first dialect), so the twenty entries
+were read entire from the held text
+and the frontier hand-verified entire
+against the queue: 4 already queued,
+none already filed, 16 new —
+4 + 0 + 16 = 20 (104.3.1). The queue
+stands preserved at 624 records, rank
+56 still queued at the check, cited
+by Chapter 54 alone.
+
+One designed item — the held text's
+own slip, quoted byte-exact and
+filed, not resolved. In Section 8's
+proof machinery for Theorem 8.16,
+the text writes 'Let L_0 be a Levi
+sugbgoup of a parabolic subgroup' —
+'sugbgoup' for subgroup, standing
+once, while the work spells
+'subgroup' right fourteen times
+elsewhere. It touches no filed claim:
+the sentence's target is fixed by its
+context, and the theorem it serves is
+filed from its own statement
+(1.2.971). One artifact of the held
+form stands beside it: the extraction
+linearizes the work's displays, and
+Definition 1.1's set-builder display
+carries control glyphs where the
+PDF's notation sits — an artifact of
+the pdftotext form, noted as such;
+the definition is filed from the
+prose statement of Definition 2.1,
+which the extraction carries clean.
+
+Attributed, not verified: the proofs
+themselves. This is a
+pure-mathematics filing: the house
+check verifies the record of the
+work's claims — identity, version,
+structure, internal cross-reference,
+the bibliography, and the citation
+chain that brought the walk here —
+and no computation in the work is of
+the kind the harness re-runs. The
+mathematics stands as its author
+states it, on the standing basis for
+the stratum."""),
+    ("scroll", """# 104.1.4 — Caveats
+
+A journal article, no preprint. The
+version of record is the published
+journal version itself, and the
+walk's usual version apparatus has
+nothing to grip: there is no arXiv
+stamp, no v1/v2 distinction, no
+comment field. The work was received
+in April 2010 and revised twice
+before its 2012 publication; what any
+pre-publication form asserted, the
+held record does not say, and no
+citer in the cluster cites anything
+but the journal form — Chapter 54's
+bibliography and Paper 083's
+reference [1] both print it. The
+identification of the held text as
+the version of record therefore rests
+on the journal text's own first page
+and the author's own publication
+list, both verified at 104.1.3, and
+on nothing else; the filing records
+that basis plainly rather than
+borrowing the preprint machinery's
+confidence.
+
+The held form. The text is held as a
+PDF extraction (pdftotext -layout):
+prose and statements entire, but
+displays are linearized and some of
+the work's argument lives in them —
+the pairing integral's domain, for
+instance, is read from the prose
+around its display, and Definition
+1.1's displayed set-builder carries
+control glyphs in the extraction
+(104.1.3). The publisher's PDF is
+held whole beside the extraction;
+nothing filed rests on a display the
+extraction could have mangled — the
+concepts are filed from the
+statements and the prose — and the
+paragraph rule re-verified every
+anchored claim against the built
+tracker after integration.
+
+The announced theorem. One of the
+work's five headline results is not
+presented as its own: Theorem 1.5
+(Theorem 8.20, filed as 1.2.972) is
+stated as 'the following theorem
+announced by T. Oshima', from a talk
+of January 11, 2006, and proved in
+Section 8 as a corollary of the
+work's Theorems 8.8 and 8.16. The
+filing credits the statement exactly
+as the work does — announced by
+Oshima, proved here — and does not
+settle what Oshima's announcement
+itself contained; whether a printed
+account of it stands anywhere the
+tracker can reach is Q385.
+
+The generality seam. The theory is
+built at a minimal parabolic for a
+connected semisimple linear Lie
+group; the cluster's other papers
+work at their own generality —
+Chapter 54's functor at a general
+parabolic, Paper 083's distributions
+on a flag variety. The transport to
+a general character inside this work
+runs through the parabolic P_eta of
+its support, inside the proofs, not
+through a stated general-parabolic
+theorem. The concepts are filed at
+the work's own generality; nothing in
+the filing extends its theorems to
+the cluster's wider settings, and
+nothing narrows the cluster's
+theorems to this work's."""),
+    ("scroll", """# 104.1.5 — Open questions from this paper
+
+Q384 — THE COMPACTIFICATION'S
+CHOICE. Remark A.1 of the work: the
+author does not know whether the
+space of tempered L-distributions
+T(M, L) depends on the choice of the
+compactification X — and so specifies
+X whenever the notion is used, taking
+X = G/P for the cells. The orbitwise
+model (1.2.964) is built from those
+tempered distributions. Does the
+model, and with it Theorem 4.7's
+identification of the quotient with
+the model, depend on that choice —
+or is there a compactification-free
+definition of the tempered
+distributions on a Bruhat cell giving
+the same spaces? Decisive evidence:
+a proof of independence, or two
+compactifications of one cell giving
+different tempered spaces. Filed as
+the standing gap of the filtration
+machine (104.1.2, M1).
+
+Q385 — THE ANNOUNCED THEOREM IN
+PRINT. Theorem 1.5 (Theorem 8.20,
+1.2.972) is stated as 'announced by
+T. Oshima', from a talk of January
+11, 2006, and proved in the work as a
+corollary of Theorems 8.8 and 8.16.
+Does any printed account of Oshima's
+announcement — the statement, or a
+proof — stand in the literature the
+tracker can reach, and does it agree
+with the form proved here, in
+particular the second count's extra
+factor #W_{supp eta}? Decisive
+evidence: a located text of Oshima's
+carrying the formula, compared line
+by line against Theorem 8.20.
+
+Q386 — THE TWO DESCRIPTIONS AT ETA
+ZERO. At eta = 0, the
+successive-quotient theorem (1.2.969)
+describes the Bruhat quotients of
+I(sigma, lambda) as Arkhipov twists
+of induced Jacquet modules.
+Casselman-Hecht-Milicic's 'Bruhat
+filtrations and Whittaker vectors for
+real groups' — this work's [CHM00],
+queue rank 59, unfiled — describes
+the same filtration's graded pieces
+from the Whittaker side. Do the two
+descriptions agree where both apply:
+is the eta = 0 specialization of
+Theorem 6.1 the isomorphism [CHM00]
+constructs? Decisive evidence: the
+two texts compared at one quotient,
+or a cell where they differ. Filed
+against the frontier: [CHM00] stands
+queued, and the comparison cannot be
+run until it is filed.
+
+Q387 — HOLOMORPHICITY WITHOUT
+UNITARITY. Proposition 4.4 makes the
+pairing integral holomorphic at the
+top cell when supp eta = Pi, with no
+unitarity hypothesis; Theorem 4.7
+makes every quotient vanish when eta
+is not unitary. Between the two
+statements, at intermediate cells for
+a full-support non-unitary eta: is
+the pairing's holomorphicity there
+vacuous — the elements it continues
+being zero in the quotient — or does
+some quotient survive that the
+criterion's proof does not reach? The
+work does not draw the two hypotheses'
+relation. Decisive evidence: a
+computation at one intermediate cell
+for non-unitary full-support eta, or
+an argument closing the gap.
+
+Q388 — THE TWO COUNTS ON THE
+OVERLAP. Theorem 8.8 counts
+Wh_eta(I(sigma, lambda)') under
+exponent avoidance and separation;
+Theorem 8.16 counts Wh_eta((I(sigma,
+lambda)_{K-finite})*) under
+separation alone, over a differently
+indexed sum (1.2.971). On the overlap
+of the hypotheses, do the counts
+always agree — is every
+moderate-growth Whittaker vector
+already counted by the K-finite dual
+under separation — or is there a
+case where the Frechet count exceeds
+the algebraic one? Decisive evidence:
+a worked example separating the two
+counts, or a comparison argument
+identifying the two Whittaker spaces
+under the standing hypotheses. Filed
+as the standing gap of the counting
+machine (104.1.2, M6).
+
+Novelty increments for this filing
+(charter rule 9): Noriyuki Abe —
+True +1, Unknown +17 (twelve
+concepts, five questions)."""),
+    ("scroll", """# 104.1.6 — Author check #94: Noriyuki Abe (charter rule 11)
+
+NO EVIDENCE. The check ran in its
+four standing legs. Leg one, the
+held text entire: it holds none of
+the house's terms — no phext,
+phextura, exocortex, mirrorborn,
+cyoa, sbor, bickford, or scroll —
+a work of pure representation theory,
+published in 2012, years before the
+house's names existed in print. The
+word 'coordinate' stands exactly
+once, in its ordinary mathematical
+sense — 'introduce a coordinate
+(x_1, ..., x_n) of N' in Appendix
+A.3's proof — not the house's term;
+the leg's value here is that it ran,
+and its result is recorded. Leg two,
+the tracker: the name 'Noriyuki Abe'
+stands nowhere in the built tracker
+before this filing — zero
+occurrences; the author is new to
+the book by full name, and this
+filing is his first entry into it.
+The bare surname 'Abe' stands
+thirteen times before this filing,
+every one of them inside this work's
+own citations: Paper 083's concept
+scrolls and chapter records (its
+reference [1] and the lemmas its
+pole removal follows), Paper 084's
+concept scrolls, questions and
+references, and Chapter 100's
+frontier record. The work itself already
+stood in the book before it was
+filed — as queue rank 56 out of
+Chapter 54's bibliography, and as
+the analytic source inside Paper
+083's chapter. Leg three, Will's own
+Twitter archive entire — 21 files,
+168,563,526 characters: no Noriyuki
+Abe, no Jacquet module, no abenori,
+no Publ. Res. Inst. Math. Sci. —
+nothing. Leg four, the web: an
+exact-title search returned the
+work's EMS journal record and the
+author's own publication list at the
+University of Tokyo, and a search on
+the author's name with the house's
+terms returned namesakes entire — an
+anime director of the same name
+among them — and nothing connecting
+the mathematician to the house's
+names. No leg returns evidence that
+the author has encountered phext,
+the exocortex, or this house in any
+form. The verdict stands as the
+check's standard form: NO EVIDENCE —
+recorded as the state of the record,
+not as a fact about the author."""),
+    ("section", """# 104.2.1 — Synthesis: the orbitwise anatomy, held at its source, filed [synthesis]
+
+[synthesis] Six filings in, the
+cluster's shape is a descent: every
+paper the walk has filed in this
+ground was a premise of the paper
+before it. This filing is the
+descent's next step down. Paper 083's
+chapter spends its first reference
+for two things — a study ('Abe used
+the Bruhat filtration to study
+generalized Jacquet modules') and a
+method ('Deformation and pole removal
+then give the required extensions
+[1, Lemmas 4.5-4.6]') — and both are
+this work's whole content: the study
+is its title, and the method is its
+Section 4. The pole-removal machine
+the cluster runs (104.1.2, M3) was
+built here, in 2012, for a different
+theorem; Xiao's manuscript reached
+for it across fourteen years because
+the shape — extend across a cell,
+price the poles, remove them one
+filtration step down — is the
+cluster's shared engine, and this
+paper is where the engine was first
+assembled.
+
+Two testimonies the filing records.
+First, the inversion of citation
+weight and textual weight, again:
+Chapter 54 spends this work in one
+bibliography line, Paper 083 in two
+lemmas — and the work itself is
+fifty-five pages that found the
+orbitwise description the cluster's
+entire filtration language
+presupposes. 'Bruhat filtration'
+enters the tracker as Paper 036's
+object (1.2.505); its anatomy — what
+a cell contains, why a quotient is a
+twisted induction, when a piece
+vanishes — stands in this work and
+nowhere earlier in the book. Second,
+the theory's self-similarity: a
+cell's content is the Levi side's
+generalized Jacquet module at a
+twisted character (1.2.964), the
+criterion's third clause is that
+module's nonvanishing (1.2.967), and
+the Whittaker counts recurse the same
+way (1.2.971). The description of
+J^eta_0 of an induced representation
+is written in terms of J^eta_0
+itself, one rank down — the work's
+deepest structural fact, and the
+reason its fifty-five pages can hold
+a whole theory: the recursion does
+the carrying.
+
+The filing does not cross the book's
+restructure line: 973 canonical
+concepts against the 980 set by Pass
+#45. The walk files and continues,
+as it did at each prior approach;
+the restructure stands for its own
+pass when the line is crossed."""),
+    ("scroll", """# 104.2.2 — Cluster placement: AR extended; J weighed a thirty-third time, not joined; no revision
+
+Cluster AR — the representation
+theory of real reductive groups,
+founded at Chapter 54 (Paper 036,
+Xiao and Yu) — is EXTENDED, its
+sixth paper. The placement is weighed
+on two grounds, both from the work's
+own facts. Consumption: the founding
+chapter's bibliography carries the
+work as [Abe12], and Paper 083's text
+spends it as its reference [1] — for
+the Bruhat-filtration study of
+generalized Jacquet modules and for
+the analytic input (Proposition 4.4,
+Lemmas 4.5-4.6) its pole removal
+follows; the cluster's third paper
+already runs on this work's
+machinery, and this filing is the
+source both citations point to.
+Ground: the work's objects are the
+cluster's substrate — Jacquet modules
+and their generalizations, the
+Bruhat filtration, Whittaker vectors,
+tempered distributions on the flag
+variety — on the same real-group
+Frechet ground as Chapters 54 and
+100-103, at the minimal parabolic
+where the cluster's general-parabolic
+statements are anchored.
+
+Cluster J is weighed a thirty-third
+time and not joined. The work's
+devices transform and decompose their
+object: filtrations by support,
+localizations at shifted root
+vectors, dual transports, dimension
+counts read off a decomposition. The
+pairing integral (1.2.965) comes
+nearest in shape — a quantity
+computed against the induced
+representation's sections — but it is
+an analytic device for reaching
+elements of the judged object itself,
+not a verdict consulted from a
+reference distinct from it, and
+nothing in the work spends a verdict
+inside a judged computation; the
+locus and reference clauses of the
+standing test both fail, Q288 as
+narrowed at Chapter 84 is untouched,
+and Q323's named shape is unmet.
+1.2.716 remains J's only resident.
+The infrastructure-founding
+alternative is declined a seventeenth
+time under Chapter 84's restated
+condition: the work founds a theory
+the cluster consumes, stated and
+consumed as mathematics, not as
+apparatus the field files its results
+through.
+
+No revision in place. Three held
+concepts were weighed entire:
+1.2.505 (the smooth Bruhat
+filtration) states Paper 036's
+filtration truly — smooth sections
+flat along closed orbit unions, with
+its closedness package; this work's
+filtration is its distribution-valued
+sibling on the induced
+representation, a different
+construction sharing the Bruhat
+order, filed as 1.2.963 rather than
+restated over the citing scroll.
+1.2.945 (pole removal along the orbit
+filtration) states Paper 083's move
+truly — and its scroll already names
+this work's Lemmas 4.5-4.6 as the
+input it follows: a citation standing
+in the held scroll, not a restatement
+of this work's construction as its
+own, so the Paper 080 ground is
+absent and the source is filed at
+1.2.966. 1.2.941 (polynomial densities
+on the fibre) states Paper 083's
+densities, on the fibres of the flag
+variety's projections; this work's
+densities live on Bruhat cells of
+G/P (1.2.964), standing on the same
+local characterization (1.2.973) in a
+different geometry — sibling, not
+same, and held apart."""),
+    ("section", """# 104.3.1 — References (20) and the frontier
+
+[1] N. Abe, Jacquet modules of
+principal series generated by the
+trivial K-type, Publ. RIMS Kyoto
+Univ. 44 (2008), 1169-1197 [Abe08].
+[2] H. H. Andersen and N. Lauritzen,
+Twisted Verma modules (2003) [AL03].
+[3] S. Arkhipov, Algebraic
+construction of contragradient
+quasi-Verma modules in positive
+characteristic (2004) [Ark04].
+[4] W. Casselman, Jacquet modules
+for real reductive groups (1980)
+[Cas80].
+[5] W. Casselman, Canonical
+extensions of Harish-Chandra modules
+to representations of G, Canad. J.
+Math. 41 (1989) — in-queue at rank
+63 [Cas89].
+[6] W. Casselman, H. Hecht and
+D. Milicic, Bruhat filtrations and
+Whittaker vectors for real groups
+(2000) — in-queue at rank 59 [CHM00].
+[7] L. J. Corwin and F. P. Greenleaf,
+Representations of nilpotent Lie
+groups and their applications,
+Part I (1990) — in-queue at rank 62
+[CG90].
+[8] R. W. Goodman, Nilpotent Lie
+groups: structure and applications
+to analysis (1976) [Goo76].
+[9] H. Jacquet, Fonctions de
+Whittaker associees aux groupes de
+Chevalley (1967) [Jac67].
+[10] A. W. Knapp, Representation
+theory of semisimple groups (2001)
+[Kna01].
+[11] A. W. Knapp and E. M. Stein,
+Intertwining operators for
+semisimple groups. II (1980) [KS80].
+[12] J. A. C. Kolk and
+V. S. Varadarajan, On the transverse
+symbol of vectorial distributions
+and some applications to harmonic
+analysis (1996) [KV96].
+[13] B. Kostant, Lie algebra
+cohomology and the generalized
+Borel-Weil theorem (1961) [Kos61].
+[14] B. Kostant, On Whittaker
+vectors and representation theory
+(1978) [Kos78].
+[15] T. E. Lynch, Generalized
+Whittaker vectors and representation
+theory, Ph.D. thesis, MIT (1979)
+[Lyn79].
+[16] H. Matumoto, Whittaker modules
+associated with highest weight
+modules (1990) [Mat90].
+[17] L. Schwartz, Theorie des
+distributions, Hermann, Paris (1966)
+[Sch66].
+[18] N. R. Wallach, Asymptotic
+expansions of generalized matrix
+entries of representations of real
+reductive groups (1983) [Wal83].
+[19] N. R. Wallach, Real reductive
+groups. I (1988) — in-queue at rank
+64 [Wal88].
+[20] H. Yamashita, On Whittaker
+vectors for generalized Gel'fand-
+Graev representations of semisimple
+Lie groups (1986) [Yam86].
+
+FRONTIER. This chapter's bibliography
+holds 20 works, cited under
+alpha-keys [Abe08]-[Yam86] — the
+refs leg returned 0 on the keyed
+bibliography, so the entries were
+read entire from the held text and
+every one probed by hand against the
+queue, by title and by author-and-
+year. Four stand queued already:
+[5] at rank 63 — Casselman's
+canonical extensions, queued from
+Paper 083's frontier beside this
+work since Chapter 101; [6] at rank
+59 — the Bruhat filtrations paper,
+the third member of Chapter 54's own
+spend, against which Q386 is filed;
+[7] at rank 62 — Corwin and
+Greenleaf's nilpotent Lie groups;
+and [19] at rank 64 — Wallach's Real
+reductive groups I, the automatic
+continuity theorem's home (its
+Theorem 4.8 is what identifies
+J^0_0(V) with J*(V) at 1.2.962).
+None of the 20 stands filed already.
+The remaining 16 stand at would-be
+ranks 653-668, in bibliography order:
+Abe's Jacquet modules of principal
+series (653), Andersen and
+Lauritzen's Twisted Verma modules
+(654), Arkhipov's contragradient
+quasi-Verma modules (655),
+Casselman's Jacquet modules for real
+reductive groups (656), Goodman's
+Nilpotent Lie groups (657),
+Jacquet's Fonctions de Whittaker
+(658), Knapp's Representation theory
+of semisimple groups (659),
+Knapp-Stein's Intertwining operators
+II (660), Kolk-Varadarajan's
+transverse symbol (661), Kostant's
+Lie algebra cohomology and the
+generalized Borel-Weil theorem
+(662), Kostant's Whittaker vectors
+(663), Lynch's Generalized Whittaker
+vectors thesis (664), Matumoto's
+Whittaker modules (665), Schwartz's
+Theorie des distributions (666),
+Wallach's asymptotic expansions
+(667), and Yamashita's Whittaker
+vectors for generalized Gel'fand-
+Graev representations (668). The
+near-misses, set aside on the
+record: [17] Schwartz's treatise —
+the queue's Schwartz record (rank
+307) is Theorie des distributions,
+t.1, keyed 1957 out of Chapter 51's
+ground; a tome of an earlier edition
+is not the 1966 treatise this work
+cites, and the citation stands new
+at 666 with the kinship recorded.
+[18] Wallach's asymptotic expansions
+is Paper 085's reference [32],
+standing there at would-be rank 652
+— a would-be rank is not a queue
+record, and the work stands new here
+at 667 on its own citation. [1] is
+this work's author's own earlier
+paper — the 2008 study of the
+trivial K-type case, already met as
+a would-be new at Paper 082's
+frontier — and [4] Casselman's ICM
+account is the founding description
+of the Jacquet module this work
+generalizes, the oldest unfiled
+ancestor the cluster's ground has
+yet produced. The frontier tool
+classified nothing at all — its refs
+leg never ran on this dialect — so
+there is no tool classification to
+correct: the frontier stands
+hand-built entire, 4 in-queue, 0
+already filed, 16 new.
+
+NEXT. The path continues at rank 57
+— Aizenbud and Gourevitch's
+'Schwartz functions on Nash
+manifolds' (2008), Chapter 54's
+[AG08], the companion citation
+inside the founding chapter's own
+spend, queued beside this work since
+Chapter 54 was filed. The next
+restructuring pass falls due at
+Paper 105 or 980 canonical concepts;
+the concept ledger stands at 973."""),
 ]
 
 def main():
