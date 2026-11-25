@@ -10767,11 +10767,13 @@ people, kept apart). Will's Twitter
 archive (2026-11-21 export) holds none
 of the five names, none of their
 handles and not the institution; the
-string 'ALW' occurs once in the tweets
-and once in the likes, inside the word
-'ALWAYS' both times — Will's own
-capital letters and a third party's,
-the method's name nowhere. The web
+string 'ALW' stands there zero times
+on its own — as a substring it occurs
+six times in the tweets and ten in
+the likes, every one inside another
+word or a link code ('ALWAYS' the
+commonest), the method's name
+nowhere. The web
 was searched twice — the authors and
 Soochow with phext, and the work's
 title with phext — and no tie
@@ -80216,11 +80218,14 @@ archive searched — the 2026-11-21
 export: 'Yuechi', 'Chuyue', 'Juntao',
 'yczhou' and 'Soochow' occur zero
 times in the tweets and the likes;
-the string 'ALW' occurs once in each,
-inside other words ('ALWAYS') in
-Will's own text and in third
-parties' — the method's name is not
-in the archive. (4) The web searched
+as a standalone string
+'ALW' occurs zero times in either;
+as a substring it occurs six times in
+the tweets and ten in the likes,
+every one inside another word or a
+link code ('ALWAYS' the commonest) —
+the method's name is not in the
+archive. (4) The web searched
 twice — the authors and their
 institution with phext, and the
 work's title with phext: no tie in
