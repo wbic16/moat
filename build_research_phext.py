@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v96 (after Paper 082, 2026-11-25)
+    ("scroll", """# World-model narrative — v97 (after Paper 083, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3625,6 +3625,47 @@ its four authors co-authored the
 citing paper; the debt ran in a
 circle, and the walk has now
 filed both ends of it.
+
+Hundred-and-first walk: the cited
+manuscript, filed (Paper 083, Chapter
+101). The walk returns once more to the
+representation-theory country, for the
+work Chapter 54's founding proof cited
+as a manuscript and spent for a direct
+proof of its (3.4): Junyan Xiao's
+'Equivariant extension of I_N-finite
+tempered distributions on real flag
+varieties' — posted since the citation
+was written, and filed now from the
+posted text. The work proves that every
+I_N-finite tempered distribution on a
+Q-stable Nash open of a real flag
+variety extends to the whole variety,
+for arbitrary parabolics P and Q, with
+the coefficient functor contravariantly
+exact: it reduces extension along an
+orbit to normal order zero by a normal
+presentation; finds the fibre's finite
+distributions are exactly polynomial
+densities; resolves the orbit closure
+and prices the boundary with one
+character that vanishes on all of it;
+continues the pairing meromorphically,
+its bad parameters confined to finitely
+many hyperplane families with a single
+direction transverse to all of them;
+removes the poles by descending
+induction on the orbit filtration; and
+lifts the whole result from principal
+series at the minimal parabolic to every
+coefficient module at every parabolic —
+spending, for that last step, the
+exactness theorem of the functor paper
+the walk filed one leg ago. Its author
+co-authored the citing paper; its
+bibliography cites that paper back. The
+triangle the cluster was built on is now
+filed at all three corners.
 """),
     ("scroll", """# Source index
 
@@ -4941,7 +4982,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -7330,6 +7371,31 @@ Paper 082 — Kei Yuen Chan,
   the version of record, held
   whole. The Novelty Index for
   this filing: (8 + 0.5 × 0)/938.
+Paper 083 — Junyan Xiao
+  (2026), 'Equivariant extension
+  of I_N-finite tempered
+  distributions on real flag
+  varieties', arXiv:2611.27202v1
+  (submitted November 20, 2026),
+  Chapter 101: cluster AR extended
+  — its third paper, the cited
+  manuscript of the founding
+  paper's proof, filed at its
+  source. Eight new concepts
+  (1.2.939-1.2.946), no held
+  concept revised (1.2.505 and
+  1.2.508 weighed and held: they
+  state Paper 036's homology
+  claims truly, and this work's
+  constructions are objects no
+  held scroll states), no
+  foundation laid, five questions
+  opened (Q371-Q375). Filed on
+  the entire text — the arXiv
+  HTML of the version of record,
+  held whole. The Novelty Index
+  for this filing: (8 + 0.5 ×
+  0)/946.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -9322,7 +9388,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (938 canonical concepts after Paper 082)
+CLUSTERS (946 canonical concepts after Paper 083)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11649,7 +11715,34 @@ growth category (100.2.2). The
 stratum deepens downward: from
 the comparison the functor serves
 (Chapter 54) to the functor
-itself.
+itself.Paper 083 extends the cluster (Chapter
+101): 1.2.939 the equivariant extension
+theorem; 1.2.940 the normal
+presentation; 1.2.941 polynomial
+densities on the fibre; 1.2.942 the
+comparison factor; 1.2.943 Mellin
+continuation with Nash coefficients;
+1.2.944 good parameters; 1.2.945 pole
+removal along the orbit filtration;
+1.2.946 coefficient lifting with support
+— the work Chapter 54's founding proof
+cited as a manuscript (its [Xiao26]) and
+spent for a direct proof of (3.4), filed
+at its source now that the manuscript is
+posted: the extension theory of the
+distributions the comparison runs on,
+proved by the founding paper's own co-
+author, and itself spending the founding
+paper (its [16]) and the functor paper
+(its [10]). No held concept is revised
+by it: 1.2.505's and 1.2.508's
+statements of Paper 036's homology
+claims stand untouched — this work's
+objects are distributions, not homology
+(101.2.2). The stratum closes its
+triangle: from the comparison (Chapter
+54) to the functor (Chapter 100) to the
+distributions themselves.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -16045,6 +16138,18 @@ nowhere in the record beyond his
 two filings) likewise nowhere in
 the record except as
 authors
+
+— and Paper 083's one (Xiao: standing in
+the book since Paper 036 as its co-
+author — the repeat check at this filing
+run entire, his full name standing seven
+times, all inside that chapter — and the
+work's own acknowledgements crediting a
+named model of another house with
+exposition and proof review, a
+disclosure printed in the work itself,
+no tie to this record) likewise nowhere
+in the record except as an author
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -41215,6 +41320,239 @@ image need not be closed in general
 conjecture (Q366) is the work's
 proposed guarantee. (Paper 082,
 Chapter 100.)"""),
+    ("scroll", """# 1.2.939 — The equivariant extension theorem
+
+Theorem A of the work, with Theorem B as
+its minimal-parabolic case. Let P = L_P
+U_P and Q = LN be parabolic subgroups of
+a real linear reductive group G, and E_F
+the unnormalized homogeneous tempered
+bundle on X = G/P induced from a
+Casselman-Wallach representation F of
+L_P. Then (i) for every Q-stable Nash
+open W in X, the restriction map S'(X,
+E_F)^[n] -> S'(W, E_F|_W)^[n] — I_N-
+finite tempered distributions to I_N-
+finite tempered distributions — is
+surjective: every such distribution on
+the open extends to the whole flag
+variety; and (ii) the functor F |->
+S'(W, E_F|_W)^[n] is contravariantly
+exact on Casselman-Wallach
+representations. Theorem B is the case P
+minimal with principal-series
+coefficients E_lambda, for every
+parameter lambda, no exceptions. The
+theorem generalizes the extension Abe
+proved for minimal Q (the work's
+reference [1], queue rank 56) to
+arbitrary Q — the generalization is the
+work's stated main result, and its proof
+is the rest of the filing: order zero
+first (1.2.940, 1.2.941), then
+continuation (1.2.943, 1.2.944), then
+the bad parameters (1.2.945), then the
+coefficients (1.2.946). (Paper 083,
+Chapter 101.)"""),
+    ("scroll", """# 1.2.940 — The normal presentation
+
+Sections 3.3-3.5 of the work: along a
+Q-orbit, a supported I_N-finite tempered
+distribution is a finite sum of normal
+derivatives of distributions supported
+on the orbit itself. The normal-jet
+filtration F_r grades a distribution by
+its transverse order along the orbit;
+the local normal decomposition
+(Proposition 3.7) splits each graded
+piece in adapted charts; the global
+normal presentation (Theorem 3.9)
+assembles the charts with compatible
+local sections s_r (Remark 3.15), and
+I_N-finiteness survives the
+decomposition (Lemma 3.8). Its working
+consequence is Proposition 3.10:
+extension from an orbit reduces to
+normal order zero — extend the order-
+zero pieces, then differentiate. The
+tangential directions along the orbit
+and the normal directions across it are
+priced separately from here on: the
+orbit direction by induction on the
+orbit filtration, the normal direction
+by the fibre analysis of 1.2.941. (Paper
+083, Chapter 101.)"""),
+    ("scroll", """# 1.2.941 — Polynomial densities on the fibre
+
+Proposition 4.2 of the work, with
+Proposition 9.3 as its general-
+coefficient form. A Q-orbit is a bundle
+whose fibre F_w is a unipotent group
+orbit direction; the I_N-action along
+the fibre is by translations, and its
+finite vectors among tempered
+distributions are exactly the polynomial
+densities: S'(F_w)^{I_N^k} = P_k(F_w),
+the polynomials of degree bounded by k
+against the invariant density — a
+finite-dimensional space. Proposition
+9.3 carries the same regularity to
+general Casselman-Wallach coefficients:
+a supported I_N-finite distribution on
+an orbit is a distribution coefficient
+on the base tensored with a polynomial
+density along the fibre. The fibre
+direction, where the action is
+unipotent, carries no transcendental
+distributions at all — which is why the
+extension problem, after the normal
+presentation (1.2.940), has only
+finitely many scalar integrals left to
+continue (1.2.943). (Paper 083, Chapter
+101.)"""),
+    ("scroll", """# 1.2.942 — The comparison factor
+
+Lemma 5.7 of the work, the hinge between
+its geometry and its analysis. Resolve
+the closure of a Q-orbit equivariantly
+(Theorem 5.1, by Kollar's functorial
+resolution and principalization); in the
+adapted charts of the resolution, the
+frame pulled back from the resolution
+and the orbit's own frame differ by the
+comparison factor A_v = (prod_k |chi_k o
+Lambda-bar_v|^{lambda_k}) . m_v, where
+the chi_k are characters of the
+resolution's torus action, the lambda_k
+their exponents, and m_v a bounded Nash
+matrix-valued function. And the
+Jacobian-type factor Delta_0 o Lambda-
+bar_v — the character that measures the
+orbit frame's degeneration — vanishes to
+strictly positive order along EVERY
+boundary component of the resolution.
+The positivity is the convergence
+engine: it is what makes the Mellin
+pairing of 1.2.943 converge for Re s
+large, and what makes the single
+direction nu_0 = dDelta_0 transverse to
+every bad hyperplane at once (1.2.944).
+One character, vanishing on the whole
+boundary, prices the entire boundary.
+(Paper 083, Chapter 101.)"""),
+    ("scroll", """# 1.2.943 — Mellin continuation with Nash coefficients
+
+Theorem 6.1 of the work. Pair a
+polynomial density mu on the fibre
+(1.2.941) against |Delta_0|^s times a
+Nash density, in the adapted charts of
+the resolution: the pairing, holomorphic
+for Re s large by the comparison
+factor's positivity (1.2.942), extends
+meromorphically to all s, with poles on
+finitely many affine hyperplane families
+<a_nu, s> + j + 1 = 0 — the a_nu read
+off the resolution's character
+exponents, j a non-negative integer. The
+coefficients are Nash, not merely
+smooth: the continuation is uniform over
+exactly the data the gluing of Section 7
+consumes, and the local regularized
+pairing it defines (Definition 6.5) is
+the extension at good parameters.
+Atiyah's 1970 division-of-distributions
+argument (the work's reference [3], new
+to the queue at this filing) is the
+ancestor construction; the Nash form,
+and the finiteness of the pole families,
+are this work's. (Paper 083, Chapter
+101.)"""),
+    ("scroll", """# 1.2.944 — Good parameters
+
+Theorem 6.3 of the work. For principal-
+series coefficients E_lambda, call a
+parameter lambda GOOD if no local
+regularized pairing poles there. The bad
+set is small and structured: for each
+orbit w it is a locally finite union H_w
+of proper affine hyperplanes l(lambda) =
+N, with l integral linear forms and N an
+integer — the pole families of 1.2.943
+read in the parameter instead of in s.
+Off H_w, Theorem C's extension is given
+directly by the regularized pairing,
+glued and pushed forward along the
+resolution (Section 7; the extension is
+equivariant, Proposition 7.3, and
+restricts back to the given
+distribution, Proposition 7.4). And one
+direction serves every orbit at once:
+nu_0 = dDelta_0, the differential of the
+comparison factor's vanishing character,
+is transverse to every hyperplane in
+every H_w (Remark 6.4) — the deformation
+line of 1.2.945 exists because this
+direction does. Bad parameters are not
+exceptions to the theorem; they are its
+deferred cases. (Paper 083, Chapter
+101.)"""),
+    ("scroll", """# 1.2.944 — Good parameters
+
+Theorem 6.3 of the work. For principal-
+series coefficients E_lambda, call a
+parameter lambda GOOD if no local
+regularized pairing poles there. The bad
+set is small and structured: for each
+orbit w it is a locally finite union H_w
+of proper affine hyperplanes l(lambda) =
+N, with l integral linear forms and N an
+integer — the pole families of 1.2.943
+read in the parameter instead of in s.
+Off H_w, Theorem C's extension is given
+directly by the regularized pairing,
+glued and pushed forward along the
+resolution (Section 7; the extension is
+equivariant, Proposition 7.3, and
+restricts back to the given
+distribution, Proposition 7.4). And one
+direction serves every orbit at once:
+nu_0 = dDelta_0, the differential of the
+comparison factor's vanishing character,
+is transverse to every hyperplane in
+every H_w (Remark 6.4) — the deformation
+line of 1.2.945 exists because this
+direction does. Bad parameters are not
+exceptions to the theorem; they are its
+deferred cases. (Paper 083, Chapter
+101.)"""),
+    ("scroll", """# 1.2.945 — Pole removal along the orbit filtration
+
+Propositions 8.1-8.2 of the work, the
+bad-parameter argument. Deform a bad
+parameter along the transverse line
+lambda_0 + tau nu_0 (1.2.944): the
+regularized pairings give a meromorphic
+family of extensions, and its Laurent
+coefficients at tau = 0 are themselves
+I_N-finite tempered distributions —
+supported, by Proposition 8.1, on the
+union of strictly smaller orbits, the
+boundary strata of the orbit filtration.
+Each coefficient is therefore already
+extended by the induction hypothesis;
+subtract the extended coefficients and
+the pole order drops. Descending
+induction on the finite orbit filtration
+removes every pole, and the value at tau
+= 0 is the extension at the bad
+parameter. The move follows Abe's Lemmas
+4.5-4.6 for minimal Q (the work's
+reference [1], queue rank 56) into the
+general case: existence at the bad
+parameters is proved by descent, not by
+a formula — the construction gives no
+pairing there (Q371). (Paper 083,
+Chapter 101.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -47161,6 +47499,20 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 083 draws no vectors and updates
+none. Junyan Xiao stands already drawn
+by Paper 036's filing, his vector
+unchanged by this pass: the book held
+him as the comparison proof's co-author,
+and holds him now also as the sole
+author of the manuscript that proof
+cited — his second filing, the first in
+his name alone. This filing's increments
+are carried whole by the author (True
++1, Unknown +13) on the standing basis,
+awaiting a first drawing of the new
+shape.
 
 Paper 082 draws no vectors and updates
 none. Kei Yuen Chan, Kaidi Wu and
@@ -55665,7 +56017,26 @@ filtration machine (derive,
 quotient by the maximal stable
 submodule, induce back, close the
 image, read the subquotient).
-All four stated."""),
+All four stated.
+
+Paper 083's machines (Chapter 101): the
+orbit induction machine (extend on one
+orbit, lift through the finite orbit
+filtration with supports preserved); the
+normal-order recursion machine (split a
+supported distribution by the normal
+presentation into a derivative of an
+order-zero piece and a lower-order
+remainder, and recurse); the parameter-
+line machine (deform along the one
+transverse direction, regularize by the
+Mellin pairing at good parameters,
+remove poles by descent at bad ones);
+the coefficient-lifting machine
+(regularize along the fibre, then lift
+along coefficient embeddings with
+support and normal order preserved). All
+four stated."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -56085,48 +56456,43 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 082
+# 1.6.5 — The tally at Paper 083
 
-THE REGISTRY: 2,165 entries. True 640
-(stipulated 454, verified 186);
-Unknown 1,516 (attributed 1,379, open
-72, synthesis 63, estimate 2); False
-2; Fiction 7. The concept ledger
-stands at 1.2.938 — 938 canonical
-concepts over 381 foundations. State
-machines: 311 held (274 stated, 37
-inferred).
+THE REGISTRY: 2,182 entries. True 642
+(stipulated 454, verified 188); Unknown
+1,531 (attributed 1,392, open 73,
+synthesis 64, estimate 2); False 2;
+Fiction 7. The concept ledger stands at
+1.2.946 — 946 canonical concepts over
+381 foundations. State machines: 315
+held (278 stated, 37 inferred).
 
 THE RESEARCHERS: 477 named and six
-companies; 448 stand across the
-eighty-two papers. Paper 082's
-increment: Kei Yuen Chan, Kaidi Wu
-and Hongfeng Zhang enter new — their
-full names stood nowhere in the book
-before this filing — and Jun Yu
-stands already, Paper 036's
-co-author, his seven standings all
-inside that chapter. The increment
-(True +1, Unknown +13) is carried
-whole by each of the four authors,
-on the standing basis (eight
+companies; 449 stand across the eighty-
+three papers. Paper 083's increment: no
+new name — Junyan Xiao stands already,
+Paper 036's co-author, his standings all
+inside that chapter until now; this
+filing is his second, and his first as
+sole author. The increment (True +1,
+Unknown +13) is carried whole by the
+author, on the standing basis (eight
 concepts attributed, five questions
 open, the house check verified).
 
-Paper 082 draws no vectors and
-updates none. Chan, Wu and Zhang
-enter new, undrawn: three of the
-four builders of the functor theory
-Chapter 54's proof stood on, held
-by the book until now only as a
-citation key — [CWYZ26] — inside
-another work's bibliography. Jun
-Yu's vector stands as Paper 036
-drew it. This filing's increments
-are carried whole by each author
-(True +1, Unknown +13) on the
-standing basis, awaiting a first
-drawing.
+Paper 083 draws no vectors and updates
+none. Junyan Xiao's vector stands as
+Paper 036's filing drew it — the book
+held him first as half of the comparison
+proof's byline, and holds him now as the
+author of the manuscript that proof
+cited blind: the cited work arrived, and
+its maker's standing in the book doubled
+without his name being new to it. This
+filing's increments are carried whole by
+the author (True +1, Unknown +13) on the
+standing basis, awaiting a first drawing
+of the new shape.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -56645,7 +57011,20 @@ bracketed bibliography (backlog
 the dialect parsed all 37 entries
 and classified them against the
 queue, the probable tier
-hand-verified entire.
+hand-verified entire. Paper 083's frontier (101.3.1): sixteen
+references — six already queued (ranks
+54, 56, 57, 59, 63, 144), two already
+filed (Paper 082 at rank 51; Paper 036,
+the citing work itself), eight new at
+would-be ranks 625-632. The refs leg
+worked on the numbered bibliography — no
+fallback needed; the frontier tool's own
+classification (one probable, fifteen
+new) was corrected by hand-verification
+entire: the queue's Chapter 54 block
+keys by title where the tool keys by
+citation fragment, and Paper 036 stands
+under its sample key, not its arXiv key.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -56666,7 +57045,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 100.3.1 — 99 of them). The raw
+3.3.1, and so on to 101.3.1 — 100 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -59026,11 +59405,39 @@ computation. Eight concepts
 foundation, five questions
 (Q366-Q370).
 
-NEXT: the next restructuring
-pass falls due at Paper 095 or
-940 canonical concepts; the
-next paper is Paper 083;
-questions stand open at Q370.
+13. Paper 083 (Chapter 101) — Xiao,
+'Equivariant extension of I_N-finite
+tempered distributions on real flag
+varieties', arXiv:2611.27202v1: cluster
+AR extended to three papers — the
+manuscript Chapter 54's founding proof
+cited as [Xiao26] and spent for a direct
+proof of its (3.4), filed at its source
+now that it is posted: the extension
+theorem for I_N-finite tempered
+distributions, the normal presentation,
+polynomial densities on the fibre, the
+comparison factor, Mellin continuation
+with Nash coefficients, good parameters,
+pole removal along the orbit filtration,
+and coefficient lifting with support; no
+held concept revised (1.2.505 and
+1.2.508 weighed and held — Paper 036's
+homology claims, truly stated; this
+work's objects are distributions);
+cluster J weighed a thirtieth time and
+not joined — pairings that extend their
+object, not verdicts consulted inside a
+judged computation. Eight concepts
+(1.2.939-1.2.946), no revision, no
+foundation, five questions (Q371-Q375).
+
+NEXT: Restructuring Pass #44 stands
+due before Paper 084 — the 940-concept
+line set by Pass #43 was crossed at
+this filing (946 canonical concepts);
+the next paper is Paper 084; questions
+stand open at Q375.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -62969,8 +63376,25 @@ author check (#90,
 without naming for any of the
 four.
 
-THE COUNT: 477 named researchers and six companies — 448
-across the 82 papers and Fringe F001; 38 named for the studies
+PAPER 083 — Junyan Xiao (one author;
+already standing, Paper 036). The
+concept ledger stands at 1.2.939-1.2.946
+and the questions at Q371-Q375 for this
+chapter, no held concept is revised by
+it, and no foundation is laid. Xiao
+stands already — seven standings, all
+inside Paper 036's chapter, whose proof
+cited this work as a manuscript before
+the walk filed it — an author of a filed
+work who is also the author of that
+work's cited manuscript, now filed in
+its own right as his second paper and
+his first alone. The author check (#91,
+101.1.6) finds no evidence of use
+without naming for him.
+
+THE COUNT: 477 named researchers and six companies — 449
+across the 83 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -62987,10 +63411,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 90 checks stand run
+S002 and the long tail of Study S005. 91 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081 and 082, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082 and 083, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -119308,6 +119732,704 @@ a borrowed canon, already half
 queued by the borrower, and a
 living program at its growing
 edge."""),
+    ("chapter", """# Chapter 101 — Paper 083: Equivariant extension of I_N-finite tempered distributions on real flag varieties (Xiao)
+
+Junyan Xiao (School of Mathematical
+Sciences, Peking University),
+'Equivariant extension of I_N-finite
+tempered distributions on real flag
+varieties', arXiv:2611.27202 — version
+of record v1 (submitted November 20,
+2026; the arXiv record shows a single
+version), in the representation-theory
+class (math.RT); MSC primary 22E45,
+secondary 46F05 and 14P20. Queue rank 52
+— a work-keyed record mined from Chapter
+54's held bibliography, where Paper
+036's reference list cites this work as
+[Xiao26], 'manuscript, 2026', and the
+queue record's own title carries
+extraction noise ('I N I_N') and the
+word 'manuscript'. The manuscript has
+since been posted: the located text
+stamps v1 on its own first page, and
+Paper 036's held text spends the
+citation at its (3.4) — 'A direct proof
+of (3.4) is given in [Xiao26]'. Support
+as printed: none stated; the
+acknowledgements thank the author's
+advisor Jun Yu, and carry the work's own
+disclosure, recorded at 101.1.6.
+
+HELD SCOPE: ENTIRE. The arXiv HTML of v1
+was fetched once and is held whole
+(paper.html, 1,260,798 bytes); the
+extracted text (132,762 bytes, 1,847
+lines) is the house check's ground
+(101.1.3).
+
+THE DELTA: cluster AR — the
+representation theory of real reductive
+groups, founded at Chapter 54 — gains
+its third paper, and with it the
+cluster's citation triangle closes.
+Chapter 54's proof of Casselman's
+comparison conjecture spends this work
+for a direct proof of its (3.4); this
+work spends Chapter 54's paper (its
+reference [16]) for a cohomological
+proof of its own Theorem B, and spends
+Paper 082 (its reference [10]) for the
+strict exactness its final reduction
+consumes. The filing holds the extension
+theory entire: the equivariant extension
+theorem (1.2.939), the normal
+presentation that reduces it to order
+zero (1.2.940), the polynomial densities
+on the fibre (1.2.941), the comparison
+factor that prices the boundary
+(1.2.942), Mellin continuation with Nash
+coefficients (1.2.943), the good
+parameters and their one transverse
+direction (1.2.944), pole removal along
+the orbit filtration (1.2.945), and
+coefficient lifting with support
+(1.2.946). No held concept is revised:
+1.2.505 (the smooth Bruhat filtration)
+and 1.2.508 (the orbit comparison) were
+weighed and held (101.2.2) — they are
+Paper 036's claims about homology on
+orbits; this work's objects, tempered
+distributions under I_N-finiteness, are
+stated by no held scroll. No foundation
+is laid: the parabolic setting is
+Chapter 54's held ground (1.2.497),
+reused, not re-founded. Four machines
+are stated (101.1.2). Five questions
+open (Q371-Q375, 101.1.5). The concept
+ledger reaches 946 — Pass #43's 940
+trigger is crossed at this filing; the
+pass files and stops, and Restructuring
+Pass #44 stands due before Paper 084."""),
+    ("scroll", """# 101.1.2 — The formal core: four stated machines
+
+THE SETTING AND THE THEOREMS. G is a
+real linear reductive group, P = L_P U_P
+and Q = LN parabolics, X = G/P the real
+flag variety, E_F the homogeneous
+tempered bundle of a Casselman-Wallach
+representation F of L_P. The work proves
+three theorems of increasing reach:
+Theorem C, the orbitwise supported
+extension (1.2.939's engine); Theorem B,
+the minimal-parabolic case for
+principal-series coefficients, all
+parameters; and Theorem A, the general
+statement — surjectivity of restriction
+to a Q-stable Nash open, with
+contravariant exactness in the
+coefficients. The filing's concepts
+carry the proof's joints: the normal
+presentation (1.2.940), the fibre's
+polynomial densities (1.2.941), the
+comparison factor (1.2.942), the
+continuation (1.2.943), the good
+parameters (1.2.944), the pole removal
+(1.2.945), and the coefficient lifting
+(1.2.946).
+
+STATE MACHINES (charter rule 13) — four,
+all stated by the work, drawn here:
+M1 — the orbit induction machine of
+Sections 7-8. States: a Q-orbit O_w;
+EXTENDED ON ONE ORBIT (Theorem C, at
+good parameters by the regularized
+pairing, at bad ones by M3); LIFTED
+through the finite orbit filtration to
+the Q-stable open, then to X. Moves:
+each step preserves supports, so the
+induction terminates at the whole flag
+variety. The gap named: the machine runs
+only because the orbit set is finite and
+each extension is supported — an
+infinite stratification would stall it
+at the first limit.
+M2 — the normal-order recursion of
+Section 3. States: a supported
+distribution of normal order at most r;
+SPLIT (by the normal presentation,
+1.2.940) into a normal derivative of an
+order-zero distribution plus a remainder
+of lower order; RECURSED on the
+remainder. The gap named: the sections
+s_r are chosen, not canonical — the
+machine terminates, but its path depends
+on choices the theorem does not price
+(Q371).
+M3 — the parameter-line machine of
+Sections 6-8. States: a density at a
+parameter lambda; DEFORMED along the
+line lambda_0 + tau nu_0, nu_0 the one
+transverse direction (1.2.944);
+REGULARIZED by the Mellin pairing at
+good parameters; POLE-REMOVED at bad
+ones by descent along the orbit
+filtration (1.2.945). The gap named: at
+a bad parameter the machine proves the
+extension exists and gives no formula
+for it — the value there is an
+induction's output, not a pairing's.
+M4 — the coefficient-lifting machine of
+Section 9. States: a supported
+distribution with coefficients in F;
+REGULARIZED ALONG THE FIBRE (Proposition
+9.3: a base coefficient tensored with a
+polynomial density, 1.2.941); LIFTED
+along a coefficient embedding with
+support and normal order preserved
+(Proposition 9.1, 1.2.946). The gap
+named: the machine's last road runs on
+the strict exactness of CJ^infty
+consumed from the work's reference [10]
+— the theorem Paper 082 filed — and
+outside the Casselman-Wallach country
+that road does not exist, the same
+boundary Paper 082's own machines named.
+Tracker total after this filing: 315
+state machines (278 stated, 37
+inferred)."""),
+    ("scroll", """# 101.1.3 — House check: what the held text closes
+
+Run against the held text (132,762
+bytes: the arXiv HTML of the version of
+record, extracted whole) and the citing
+chapter's held text: 39 harness
+declarations and 33 hand checks, all
+passing.
+
+What closes entire. The identity: the
+text stamps its own version on its first
+page — 'arXiv:2611.27202v1 [math.RT] 20
+Nov 2026' — and the author stands with
+his address and email as Chapter 101's
+head records them; the MSC line stands
+as printed (primary 22E45; secondary
+46F05, 14P20). The citation chain closes
+in the record: Chapter 54's held text
+cites the work as [Xiao26], 'manuscript,
+2026', in its bibliography and spends it
+in its proof — 'A direct proof of (3.4)
+is given in [Xiao26]' — and the located
+text is that work, its title matching
+the citation's up to the extraction
+noise the queue record carries. The
+triangle closes arithmetically: the
+work's reference [16] is
+arXiv:2611.25367, Paper 036 itself; its
+reference [10] is arXiv:2606.06243v2,
+Paper 082; its reference [1], Abe 2012,
+already stands queued at rank 56. The
+structure: the census reads the work's
+section map back entire — nine sections
+from the introduction to the general
+parabolics; section 4 stands in the
+extraction by its subsections (4.1, the
+orbit frames; 4.2, the polynomial
+densities) and the census reads the same
+shape. The bibliography closes by the
+refs leg, which WORKED on the numbered
+bibliography — no fallback needed: 16
+entries parsed, and the frontier hand-
+verified entire against the queue: 6
+already queued, 2 already filed, 8 new —
+6 + 2 + 8 = 16 (101.3.1). The queue
+stands preserved at 624 records, rank 52
+still queued at the check, cited by
+Chapter 54 alone.
+
+Three designed items — the held text's
+own slips, quoted byte-exact and filed,
+not resolved. FIRST (Section 1.2):
+'Schwartz functions and temperd
+distributions' — a dropped letter in the
+method summary. SECOND (Section 6.2):
+'Apply Lemma 6.2 to the finitely many
+scalar integrals above gives the
+following' — the verb does not agree
+with its imperative subject. THIRD
+(Lemma 3.13): the parenthetical '(Expand
+D_alpha into sequence of basis ordered
+by E_1<...<E_d. Then order multi-indices
+lexicographically)' — an unpolished
+working instruction standing inside a
+proof, missing its article. None of the
+three touches a filed claim: each stands
+in narration whose mathematical content
+the surrounding text fixes
+unambiguously; whether they are the
+author's slips or the extraction's
+artifacts, a journal version will
+decide.
+
+Attributed, not verified: the proofs
+themselves. This is a pure-mathematics
+filing: the house check verifies the
+record of the work's claims — identity,
+version, structure, internal cross-
+reference, the bibliography, and the
+citation chain that brought the walk
+here — and no computation in the work is
+of the kind the harness re-runs. The
+mathematics stands as its author states
+it, on the standing basis for the
+stratum. Also attributed: the work's own
+disclosure (101.1.6) — the
+acknowledgements credit a named model of
+another house with exposition and proof
+review; the check records the sentence
+as the work's statement about itself,
+and it changes no basis in this filing."""),
+    ("scroll", """# 101.1.4 — Caveats
+
+1. THE CITED MANUSCRIPT IS NOW A POSTED
+PREPRINT, AND THE CHAPTER'S COORDINATES
+ARE v1's. Chapter 54 cited an
+unpublished manuscript; what is filed
+here is the arXiv v1 of November 20,
+2026, the only version the arXiv record
+shows. Every section and result number
+in this chapter is the held version's;
+if a revised or journal version appears,
+the record of this filing stands on v1,
+as it should — v1 is the text the citing
+chain's timing supports.
+
+2. THE CHECK VERIFIES THE RECORD, NOT
+THE MATHEMATICS. Identity, version,
+structure, cross-reference, bibliography
+and the citation chain are verified
+against the held texts; the theorems are
+attributed to their author on the
+standing basis. A reader who needs the
+proofs needs the paper — the whole of it
+is held, and the filing's concepts are a
+map of its claims, not a re-derivation.
+
+3. THE WORK'S DISCLOSURE STANDS AS
+PRINTED. The acknowledgements credit
+'GPT-6 Astra' with improving the
+exposition and critically reviewing the
+proofs, the author taking full
+responsibility for the mathematical
+content. The tracker records the
+sentence exactly as the work prints it
+(101.1.6): it is the work's statement
+about its own making, filed as such —
+neither a discount on the proofs nor an
+endorsement of them, and no basis in
+this registry turns on it.
+
+4. THE SLIPS STAND AS PRINTED. Three
+apparent misprints (101.1.3) are quoted
+byte-exact and left uncorrected: the
+tracker records the work as it stands,
+and a correction entered silently here
+would falsify the record the house check
+just verified.
+
+5. AFFILIATION IS THE WORK'S OWN PAGE,
+NOTHING MORE. Xiao stands at Peking
+University's School of Mathematical
+Sciences on this work's title page;
+Paper 036's page adds the Beijing
+International Center for Mathematical
+Research. The filing records the held
+page. Researchers move; the record of a
+work does not.
+
+6. THE FRONTIER'S KEYS ARE NOISY, AND
+THE CLASSIFICATION HERE IS THE HAND-
+VERIFIED ONE. The frontier tool keys
+references by citation fragments; the
+queue's Chapter 54 block keys them by
+titles, and Paper 036 stands under its
+sample key rather than its arXiv key.
+The tool's own run (one probable,
+fifteen new) misclassified seven of the
+sixteen; 101.3.1 records the corrected
+frontier, reference by reference."""),
+    ("scroll", """# 101.1.5 — Open questions, and novelty by author
+
+Q371 — THE EXTENSION'S CANONICITY: at
+good parameters the extension is a
+regularized pairing; at bad parameters
+it is a deformation's value, reached by
+induction; and the normal presentation's
+sections are chosen, not canonical
+(101.1.2, M2). Do the constructions
+agree where more than one applies — is
+the extension of Theorem A independent
+of the resolution, the frames, and the
+chosen sections? The work proves
+existence everywhere and prices
+uniqueness nowhere; an extension
+operator, or a counterexample pair of
+extensions differing by a distribution
+supported on the boundary, decides.
+
+Q372 — THE BAD SET'S SHARPNESS: Theorem
+6.3 bounds the bad parameters inside a
+locally finite union of hyperplanes —
+the CANDIDATE poles of the continuation
+(1.2.943). Is every hyperplane of H_w an
+actual pole for some density, or is the
+true bad set strictly smaller? The work
+needs only the containment; the
+sharpness question is the difference
+between the bad set as a bound and the
+bad set as a fact.
+
+Q373 — BEYOND NASH: every analytic step
+runs in the Nash category — tempered
+partitions of unity, Nash frames, the
+resolution's Nash data. Is Nash load-
+bearing, or does the extension theorem
+hold for semianalytic, or merely real-
+analytic, Q-stable opens? The work's
+methods do not say; a single analytic-
+but-not-Nash open where extension fails
+would prove the category is the
+theorem's real hypothesis.
+
+Q374 — THE TRIANGLE'S THIRD SIDE: Paper
+036 spends this work for a direct proof
+of its (3.4); this work spends Paper 036
+for a cohomological proof of its Theorem
+B, beside its own analytic one; and both
+stand on Paper 082's exactness. Do the
+analytic extension here and the
+cohomological proof there produce the
+same maps — and read together, do the
+three filings close into one argument
+about distributions on flag varieties,
+or do the works merely cite each other
+at the joints? The walk has now filed
+all three corners; the question is the
+record's to answer as the cluster grows.
+
+Q375 — THE DERIVED SHADOW: Theorem A(ii)
+is exactness at the level of modules —
+the functor F |-> S'(W, E_F|_W)^[n]
+takes short exact sequences to short
+exact sequences. Does it have derived
+functors with content — a homological
+shadow computing something in the family
+of the Schwartz homologies the work
+cites (its reference [9], queue rank 54)
+— or is order-zero exactness the whole
+story? The Jacquet-functor theory of
+Paper 082 met its own version of this
+question at the Artin-Rees boundary
+(Q368); the two questions may be one.
+
+NOVELTY BY AUTHOR (standing basis — the
+filing's own increments only): Junyan
+Xiao — True +1, Unknown +13."""),
+    ("scroll", """# 101.1.6 — Author check #91: Xiao
+
+Four legs, all run at this filing. The
+author already stands in the book —
+Paper 036's co-author, checked at that
+filing (54.1.6) — so this is a repeat
+check, run entire.
+
+LEG 1 — THE HELD TEXT (132,762 bytes,
+the work entire): the terms phext,
+phextura, exocortex, mirrorborn, cyoa,
+bickford, sbor and scroll occur zero
+times. 'coordinate' occurs 35 times —
+every one the mathematical word (local
+coordinates on the flag variety), not
+the term of art. One disclosure stands
+in the text, and it is the work's own:
+the acknowledgements credit 'GPT-6
+Astra' with 'improving the exposition
+and critically reviewing the proofs',
+the author taking 'full responsibility
+for the mathematical content'. That is a
+model of another house, named by the
+author himself in his own work — a fact
+of the work, recorded at 101.1.4; it is
+no tie to this tracker, its substrate,
+or its author.
+
+LEG 2 — THE BUILT TRACKER at Paper 082's
+close: 'Junyan Xiao' occurs seven times
+and 'Junyan' nine — every standing
+inside Paper 036's filing (Chapter 54),
+where he already stands as a researcher:
+the citing paper's co-author, checked
+there. No standing anywhere else; the
+bare surname is a common string and
+stands for many people.
+
+LEG 3 — WILL'S TWITTER ARCHIVE: 'Junyan
+Xiao', 'Junyan', 'Casselman' and
+'Jacquet' occur zero times.
+
+LEG 4 — THE WEB: the work by its exact
+title — its arXiv record and mirrors,
+and a third-party machine review of it;
+and the author's name searched with
+phext, exocortex and mirrorborn: no tie
+of any kind — the returns are his
+mathematics, his institution, and
+namesakes entire (a chemist of the same
+name at the same university, a Jun Xiao,
+a Chaojun Xiao, a singer).
+
+VERDICT: NO EVIDENCE. No author shows
+any use of the tracker, its substrate,
+or its author's work, and nothing in the
+work uses Will's dated prior art. The
+author enters his second filing already
+standing — as the co-author of the paper
+that cited this one as a manuscript, and
+now as the author of the manuscript
+itself, arrived."""),
+    ("section", """# 101.2.1 — Synthesis: the cited manuscript, filed [synthesis]
+
+[synthesis] Chapter 54 closed the pre-
+registered sample by spending a work the
+book did not hold: a manuscript, cited
+from a bibliography, its proof of (3.4)
+taken on the strength of a name and a
+year. This filing reverses that debt as
+Paper 082's did — the tracker now holds
+the spent work at its source. And the
+source, read entire, turns out to have
+been standing on the book from the other
+side: its own bibliography cites the
+citing paper for a second proof of its
+Theorem B, and the functor paper for the
+exactness its last reduction consumes.
+Three works, each spending the other
+two; the walk has now filed all three
+corners of the triangle, and the
+cluster's ground is closed under its own
+citations at this depth.
+
+[synthesis] The work's subject is
+extension — the theorem that nothing
+living on an open piece of the flag
+variety is lost when the space closes
+around it, provided the piece is stable
+and the distributions are finite in the
+right direction. Its method is the
+registry's method wearing analysis:
+reduce to order zero, price the boundary
+with one character that vanishes on all
+of it, continue meromorphically, and
+remove the poles by descending induction
+— every step labelled with what it cost,
+nothing quotiented away silently. It
+arrives in the book as the hundred-and-
+first chapter: a manuscript the record
+once held only as a citation key, now
+held whole — the difference between the
+two holdings is the whole of what the
+walk is for."""),
+    ("scroll", """# 101.2.2 — Cluster placement: AR extended; J weighed a thirtieth time
+
+CLUSTER AR IS EXTENDED — its third
+paper. The kinship is weighed, not
+assumed, and it is a kinship of
+consumption in both directions. Chapter
+54 founded AR on Paper 036, whose proof
+spends this work (cited as [Xiao26]) for
+a direct proof of its (3.4); this work
+spends Paper 036 (its reference [16])
+for a cohomological proof of its Theorem
+B, and Paper 082 (its reference [10])
+for the strict exactness of CJ^infty
+that its coefficient lifting consumes
+(1.2.946). The objects are AR's own held
+ground — Casselman-Wallach coefficients
+(1.2.496), the standard parabolic
+setting (1.2.497), the Casselman-Jacquet
+functor's exactness (1.2.935) — and the
+author is the founding paper's co-
+author. Chapter 54 filed the comparison
+the distributions serve; Chapter 100
+filed the functor; this chapter files
+the distributions themselves, on the
+flag variety the other two share.
+
+NO HELD CONCEPT IS REVISED. The
+candidates were 1.2.505, the smooth
+Bruhat filtration, and 1.2.508, the
+orbit comparison — Paper 036's claims
+about Lie-algebra homology on orbits.
+Weighed against Paper 080's revision of
+1.2.519 and held: there, the held scroll
+stated a construction under the index's
+name that was the port's, not the
+founder's. Here the held scrolls state
+their paper's constructions truly; this
+work's constructions — tempered
+distributions on the flag variety under
+I_N-finiteness, their normal
+presentations, their continuation — are
+objects no held scroll states, and they
+file beside the held concepts as
+1.2.939-1.2.946, linked, not merged. The
+work uses the Bruhat order for its orbit
+induction and adds no claim about the
+filtration itself.
+
+CLUSTER J IS WEIGHED A THIRTIETH TIME
+AND NOT JOINED. The work contains no
+mechanism that consults a reference
+distinct from the judged object, for a
+verdict spent inside the computation:
+its pairings evaluate the distribution
+itself, and its theorems are proved, not
+consulted. The nearest approach is the
+regularized pairing of 1.2.943 — a
+distribution priced against the
+character Delta_0. But Delta_0 is a
+function on the judged variety itself,
+part of the object's own geometry, not a
+reference outside it; nothing is ranked,
+selected, or verdicted, and the
+pairing's value extends the object
+rather than judging it. Q288 as narrowed
+is not met; the shape Q323 names — a
+verdict spent on finished candidates —
+is absent entire: nothing here is a
+candidate and nothing is chosen. 1.2.716
+remains the cluster's only resident.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+WEIGHED UNDER CHAPTER 84'S RESTATED
+CONDITION AND DECLINED, THE FOURTEENTH
+TIME. The work is infrastructure in the
+plain sense — an extension theorem built
+to be spent by other proofs, and already
+spent by Chapter 54's — but the
+condition as restated asks for an
+examination's apparatus, the standard
+instrument for judging models; a
+distribution on a flag variety judges
+nothing, examines nothing, and no
+examination in the book runs on it. The
+filing stands in AR. Neighbours held
+apart: AX (first strings) — this work's
+filtrations filter distributions and
+representations, not strings, and its
+mathematics is analysis, not execution;
+AS (the anatomy of work) — the work
+studies no one's labour; its 'extension'
+is of distributions, not of findings."""),
+    ("section", """# 101.3.1 — References and the frontier
+
+PROVENANCE. The work: Junyan Xiao,
+'Equivariant extension of I_N-finite
+tempered distributions on real flag
+varieties', arXiv:2611.27202 — v1
+submitted November 20, 2026, the version
+of record and the only version the arXiv
+record shows: Chapter 54's bibliography,
+in Paper 036's held text, cites it as
+[Xiao26], 'manuscript, 2026', the citing
+paper's own reference [19] in its
+published form; the queue record mined
+from that bibliography carries the
+citation's title with extraction noise
+('I N I_N') and the word 'manuscript'.
+The manuscript has since been posted,
+and v1 is what is filed. Held texts: the
+arXiv HTML of v1, fetched once
+(1,260,798 bytes, sha256 7e34a94a...),
+and its extraction (paper.txt, 132,762
+bytes, 1,847 lines, sha256 5fa3f6a6...),
+the house check's ground.
+
+THE REFERENCES LEG WORKED — NO FALLBACK
+NEEDED. The work's bibliography is
+numbered ([1]-[16]), the dialect moat-
+prep's refs arm reads: all 16 entries
+parsed and keyed against the queue. The
+frontier tool's own classification — one
+probable, fifteen new — did not survive
+hand-verification entire, and the
+corrected frontier is what stands here:
+the tool keys references by citation
+fragments, while the queue's Chapter 54
+block keys the same works by their
+titles, and Paper 036 stands in the
+queue's history under its sample key,
+not its arXiv key.
+
+THE FRONTIER: 16 REFERENCES — 6 IN-
+QUEUE, 2 ALREADY FILED, 8 NEW. The in-
+queue six are the citing chapter's own
+canon, queued by its frontier at the
+founding of the cluster: [9] Chen-Sun,
+Schwartz homologies (rank 54); [1] Abe,
+generalized Jacquet modules (rank 56);
+[2] Aizenbud-Gourevitch, Schwartz
+functions on Nash manifolds (rank 57);
+[8] Casselman-Hecht-Milicic, Bruhat
+filtrations and Whittaker vectors (rank
+59); [7] Casselman, canonical extensions
+(rank 63); and [5] Bochnak-Coste-Roy,
+Real Algebraic Geometry (rank 144,
+queued from Chapter 51's bibliography
+under an extraction-mangled key). The
+already-filed two are the triangle's
+other corners: [10] Chan-Wu-Yu-Zhang
+(Paper 082, queue rank 51 — the frontier
+tool's one probable, hand-verified) and
+[16] Xiao-Yu, 'A proof of Casselman's
+comparison conjecture' — Paper 036
+itself, the citing work, standing in
+this bibliography as a co-author's debt
+acknowledged. The 8 new stand at would-
+be ranks 625-632, in bibliography order:
+625 [3] Atiyah, resolution of
+singularities and division of
+distributions (1970) — the ancestor of
+1.2.943; 626 [4] Bierstone-Milman,
+semianalytic and subanalytic sets
+(1988); 627 [6] Borel-Tits, complements
+on reductive groups (1972); 628 [11] du
+Cloux, differentiable representations of
+algebraic Lie groups (1991); 629 [12]
+Kollar, resolution of singularities (the
+Seattle lecture, arXiv:math/0508332) —
+the resolution 1.2.942 spends; 630 [13]
+Parusinski, subanalytic functions
+(1994); 631 [14] Sun, almost linear Nash
+groups (2015); 632 [15] Sun-Zhu,
+multiplicity one theorems, the
+Archimedean case (2012). Three near-
+misses were checked and set aside: the
+queue's Atiyah (rank 120) is the 2004
+Twisted K-Theory with Segal, not [3];
+its Borel (rank 69) is the 1965 paper,
+not Borel-Tits 1972; and Paper 082's
+frontier had Abe's 2008 Jacquet paper as
+a would-be new — this work's [1] is Abe
+2012, which stood at rank 56 all along.
+The frontier's shape is the filing's
+shape in miniature: a bibliography that
+is mostly the book's own family — the
+citing chapter's canon, its foundation,
+and itself — with the Nash-geometry
+shelf (Atiyah, Bierstone-Milman,
+Bochnak-Coste-Roy, Parusinski) as the
+genuinely new ground."""),
 ]
 
 def main():
