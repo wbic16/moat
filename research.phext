@@ -41547,6 +41547,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.377 — 1.3.377 — pointwise mutual information [stipulation]
 - 1.1.1/1.1.1/1.3.378 — 1.3.378 — Bayes' rule [stipulation]
 - 1.1.1/1.1.1/1.3.379 — 1.3.379 — set cover [stipulation]
+- 1.1.1/1.1.1/1.3.380 — 1.3.380 — the score [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -41759,6 +41760,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/84.1.6 — Paper 066 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all four authors new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/85.1.3 — Paper 067 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (seventeen declarations through the house pre-processor, seventeen pass -- the four headline ratios recomputed as means of the second table's per-row ratios at the printed precision, the tables' shapes and named cells standing; and ten hand checks -- the diversity identity over fifty-seven rows, the cross-table agreements, appendix C's identity exact, the wage verified as a negative), no model run from this desk, the generation scores attributed [verified]
 - 1.1.1/1.1.1/85.1.6 — Paper 067 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; six authors new to the book, entered fresh at 1.5.6; Zettlemoyer and Lewis returning, their vectors updated not redrawn [verified]
+- 1.1.1/1.1.1/86.1.3 — Paper 068 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (six declarations through the house pre-processor, six pass -- the two results tables' shapes and named cells standing; and thirty-six hand checks -- Inception score monotone in all six columns, the FID minima located, the appendix captions identical to the cells, the section 3.1 identity exact, the p_uncond frontier dominated entire -- with seven lines the check working as designed against the work's prose: the FID summary sentence failing in all six columns and the ADM-G comparison failing at the speed-fair step count), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/86.1.6 — Paper 068 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -42606,6 +42609,11 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.841 — 1.2.841 — the scale-gap law [attributed]
 - 1.1.1/1.1.1/1.2.842 — 1.2.842 — the less-informed listener [attributed]
 - 1.1.1/1.1.1/1.2.843 — 1.2.843 — the likelihood trap [attributed]
+- 1.1.1/1.1.1/1.2.844 — 1.2.844 — conditioning dropout [attributed]
+- 1.1.1/1.1.1/1.2.845 — 1.2.845 — the missing potential [attributed]
+- 1.1.1/1.1.1/1.2.846 — 1.2.846 — the negative term [attributed]
+- 1.1.1/1.1.1/1.2.847 — 1.2.847 — the guidance tradeoff [attributed]
+- 1.1.1/1.1.1/1.2.848 — 1.2.848 — the small slice [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -43090,6 +43098,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/85.2.1 — 85.2.1 — Synthesis: the ancestor corrects its descendants [attributed]
 - 1.1.1/1.1.1/85.2.2 — 85.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/85.3.1 — 85.3.1 — References [attributed]
+- 1.1.1/1.1.1/86.1.1 — Paper 068 delta: classifier-free guidance in its founding diffusion construction (Ho & Salimans) -- one network trained as conditional and unconditional together by conditioning dropout, sampled by combining the two score estimates with the unconditional subtracted -- five concepts (1.2.844-1.2.848), one foundation laid (1.3.380, the score), two held concepts revised (1.2.800, the device restated in its founding construction with the language-model construction as its port and the strength's shifted zero recorded; 1.2.801, the implicit classifier's identity qualified to exact scores under the founding paper's missing-potential warning; both dated and sourced at the scrolls), no word coined, cluster AV extended (its third paper; the founding text of the device its second resident spends), AT kinship recorded at 86.2.2 as the mirror of Chapter 80's filing, cluster J weighed and not joined (the reference is the judged object itself under its null conditioning, and the combination steers the trajectory rather than rendering a verdict -- on the founding paper's own testimony no classifier's verdict at all; the weighing testifies on Q288 as narrowed at Chapters 84 and 85; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 075 or 860 concepts), two claims by receipt (the house check at 86.1.3 -- six declarations, six pass, and thirty-six hand checks; the author check at 86.1.6), queue rank 32 of the reference frontier, leg 29 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/86.1.2 — 86.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/86.1.4 — 86.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/86.1.5 — 86.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/86.2.1 — 86.2.1 — Synthesis: the root corrects the portrait [attributed]
+- 1.1.1/1.1.1/86.2.2 — 86.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/86.3.1 — 86.3.1 — References [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
