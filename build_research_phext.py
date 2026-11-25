@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v89 (after Paper 075, 2026-11-25)
+    ("scroll", """# World-model narrative — v90 (after Paper 076, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3322,6 +3322,67 @@ borrowed dataset's split that
 does not sum. Two authors return
 from Paper 074; two are new to
 the book.
+
+Paper 076 — Dehghani et al.,
+'Universal Transformers'
+(arXiv:1807.03819v3), filed as
+Chapter 94. The loop country
+gains its founding ancestor: the
+construction the head concept
+(1.2.523) has named as its
+lineage head since Paper 038 —
+one Transformer block, its
+attention and transition weights
+tied across every depth step,
+revising all positions in
+parallel — filed in its own
+right at last, and that scroll
+revised in place to stand on its
+source. The ancestor brings the
+devices the descendants spend:
+halting per position, so depth
+becomes a field over the
+sequence; the ponder time, spent
+depth read back as difficulty;
+the coordinate that tells the
+shared block which revision it
+is computing; and the
+remainder-weighted state a
+halted position contributes.
+Over it stands the country's
+largest claim, that depth which
+scales with the input buys
+computational universality. Its
+small tasks are near-perfect,
+its translation beats the
+Transformer it generalizes, and
+its appendix prints the seed
+averages its headlines are
+chosen against. Six concepts
+(1.2.896-1.2.901) and one held
+concept revised; cluster AT
+extended to twenty papers;
+cluster J weighed a
+twenty-third time and not
+joined — the halting decision is
+read off the run's own state and
+spent on the run's length, and
+no reference is consulted for
+any verdict. The house check
+recomputed the work's internal
+arithmetic: forty-four
+declarations, all pass, and
+seventeen hand checks, all
+pass, with one designed tension
+— the agreement table's delta
+row misprints one difference —
+and one designed negative, a
+summary sentence that sends its
+two tables to their tasks the
+wrong way round. Four authors
+are new to the book; one
+returns from Papers 070 and
+072.
 """),
     ("scroll", """# Source index
 
@@ -4621,6 +4682,9 @@ arXiv:1911.11641v1 — Chapter 92.
 Paper 075 — Sakaguchi et al., 'WinoGrande:
 An Adversarial Winograd Schema Challenge at Scale',
 arXiv:1907.10641v2 — Chapter 93.
+
+Paper 076 — Dehghani et al., 'Universal
+Transformers', arXiv:1807.03819v3 — Chapter 94.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6803,6 +6867,45 @@ falls due: the count stands at
 895 canonical concepts, and Pass
 #41 set the next trigger at Paper
 085 or 900 concepts.
+
+Paper 076 (Dehghani et al.,
+Universal Transformers) entered
+six concepts (1.2.896-1.2.901)
+and four questions (Q340-Q343),
+laid no foundation, and revised
+one held concept (1.2.523, the
+looped Transformer — the lineage
+head it has named since Paper
+038 now filed as this chapter,
+the founding form standing in
+the scroll); its house check
+recomputed the work's internal
+arithmetic — forty-four
+declarations, all pass, and
+seventeen hand checks, all pass,
+with one designed tension (the
+agreement table's one-attractor
+delta, printed -0.008 against
+the derived -0.010) and one
+designed negative (the
+learning-to-execute sentence's
+respectively, inverted against
+its tables' captions), the check
+working as designed against the
+work's own pages — and its
+author check found no evidence
+of use without naming; four
+authors are new to the book,
+and one returns from Papers 070
+and 072, his vector drawn in
+this chapter's entry. Per
+author: True +1, Unknown +10. A
+restructuring falls due: the
+count stands at 901 canonical
+concepts, across the 900 line
+Pass #41 set, and the
+restructure runs as its own pass
+before Paper 077.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8294,7 +8397,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (895 canonical concepts after Paper 075)
+CLUSTERS (901 canonical concepts after Paper 076)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11224,6 +11327,46 @@ candidates rather than a verdict
 of it — and states the premise at
 1.2.838 and the boundary at
 1.2.841.
+
+Paper 076 extends the cluster
+(Chapter 94): 1.2.896
+per-position halting; 1.2.897
+the ponder time; 1.2.898 the
+two-dimensional coordinate
+embedding; 1.2.899 the
+remainder-weighted state;
+1.2.900 universality by scalable
+depth; 1.2.901 the sharpening
+trajectory. The cluster's
+twentieth paper, and its
+founding ancestor: the
+construction the head concept
+(1.2.523) has named since Paper
+038 — one block tied across
+depth steps, revising every
+position in parallel — filed in
+its own right at last, and
+1.2.523 revised by it to stand
+on its source (both the
+attention and the transition
+weights tied; at one step a
+Transformer, at fixed count a
+weight-tied stack). Standoff
+map for the extension
+(1.2.896-1.2.901): no new
+foundation; the extension stands
+on the revised 1.2.523 and the
+line's members filed at Chapters
+56-93, weighs cluster J at
+94.2.2 — not joined, the halting
+decision read off the run's own
+state and spent on the run's
+length rather than on any
+verdict of its content — and
+states the ancestor's devices at
+1.2.896-1.2.899, its measure at
+1.2.897, and its claim at
+1.2.900.
 
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
@@ -14561,6 +14704,25 @@ not at all, the Twitter archive
 holds none of the four and not
 the work's name, and the open web
 ties no author to phext.
+
+Paper 076 (Dehghani et al.,
+Universal Transformers): no
+evidence found of use without
+naming — the held paper text is
+clean on the house's terms (the
+word 'coordinate' once, in the
+work's own phrase 'coordinate
+embeddings'), the built tracker
+holds one author's name only as
+Papers 070 and 072's standings,
+a second's surname only as this
+work's citations, and the other
+three names not at all, the
+Twitter archive holds no
+author's name (its six 'Kaiser'
+standings are other men) and not
+the work's name, and the open
+web ties no author to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -27786,7 +27948,42 @@ as the paper gives it: Dehghani et al.
 2019, and the latent-reasoning families of
 2025-2026 (Zhu et al.; Geiping et al.;
 Prairie et al.; Chen et al.). Source:
-Paper 038."""),
+Paper 038.
+
+REVISED at Paper 076 (Chapter
+94), 2026-11-25: the lineage head
+this scroll names — Dehghani et
+al. 2019 — is now filed in its
+own right (Chapter 94), and the
+founding form stands here from
+its source. The Universal
+Transformer (Dehghani, Gouws,
+Vinyals, Uszkoreit & Kaiser,
+arXiv:1807.03819v3) is one
+Transformer block — multi-head
+self-attention followed by a
+transition, a separable
+convolution or a position-wise
+feed-forward layer — applied
+recurrently over depth: both the
+attention weights and the
+transition weights are tied
+across steps (the work's own
+footnote against the Recursive
+Transformer, which ties its
+attention layers only). At one
+step the construction is a
+Transformer; at a fixed step
+count, a multi-layer Transformer
+with tied parameters; with its
+per-position halting (1.2.896)
+the count is chosen inside the
+run. The families this scroll
+lists descend from this
+construction by citation, and
+the scroll's general form stands
+unchanged; its ground now stands
+in the book beside its uses."""),
     ("scroll", """Concept: the recurrent trajectory. For one
 input prefix, the states h_0, h_1, ..., h_R
 a looped Transformer (1.2.523) passes
@@ -38080,6 +38277,229 @@ Q333's kin: an artifact class
 exists for every instrument
 that cannot express it.
 (Paper 075, Chapter 93.)"""),
+       ("scroll", """# 1.2.896 — per-position halting
+
+The founding form of the adaptive
+count, spent per position rather
+than per input. Graves's adaptive
+computation time (2016), carried
+into the looped Transformer (Paper
+076, its Section 2.2 and Appendix
+C): at each depth step, every
+position's block predicts a scalar
+halting probability from its own
+state; the probabilities accumulate
+per position, and when a position's
+sum crosses a threshold it halts —
+the mass still missing is its
+remainder, and its state is carried
+forward unchanged while the other
+positions continue. Positions
+therefore finish at different
+depths inside one synchronous run:
+the machine's depth is a field over
+the sequence, not a number over the
+input. Held apart from the adaptive
+loop count (1.2.676), which is one
+count per input, set by a task's law
+or a run-level rule; from the
+convergence exit (1.2.653), which
+halts a whole run on its states'
+stability rather than on an
+accumulated probability per
+position; and from exit-probability
+weighting (1.2.640), which spends a
+halting distribution at training
+time. What the mechanism decides is
+how long each position computes —
+a decision about compute, taken
+from the run's own state, spent
+inside the run. (Paper 076,
+Chapter 94.)"""),
+    ("scroll", """# 1.2.897 — the ponder time
+
+Adaptive computation time's own
+name for what per-position halting
+(1.2.896) spends: the number of
+depth steps a single position
+consumes before it halts — its
+ponder time. Paper 076 makes the
+quantity do analytic work. On the
+bAbI stories, the mean ponder time
+over positions grows with the
+reasoning the story demands: 2.3
+steps (plus or minus 0.8) for
+questions needing one supporting
+fact, 3.1 (plus or minus 1.1) for
+two, 3.8 (plus or minus 2.2) for
+three — the model's spent depth
+reading the task's depth back to
+the examiner. On LAMBADA the
+halting model's mean ponder time
+is 8.2 steps (plus or minus 2.1),
+against which the work prices its
+fixed-step controls at six, eight
+and nine steps. The ponder time is
+thus the first per-symbol
+difficulty reading in this line:
+a depth assigned by the run
+itself, position by position,
+which an examiner can average,
+histogram, and compare against
+the task's own structure. Whether
+it reads difficulty or merely
+length and distraction is Q342.
+(Paper 076, Chapter 94.)"""),
+    ("scroll", """# 1.2.898 — the two-dimensional coordinate embedding
+
+How a block shared across depth
+steps knows which step it is
+computing. Paper 076 (its
+Equations 6 and 7) gives every
+state a coordinate in two
+dimensions at once: the sinusoidal
+position embedding of the symbol's
+place in the sequence and the
+sinusoidal embedding of the
+recurrent step, computed
+separately for each dimension and
+summed into one vector, added to
+the state before each application
+of the block. A block whose
+parameters are tied across steps
+would otherwise face each revision
+with no mark of the revision's
+number — the same computation,
+distinguishable only by the state
+it is handed. The summed coordinate
+makes depth addressable: the block
+can count its own revisions, spend
+early steps on gathering and later
+steps on settling, and the halting
+mechanism (1.2.896) inherits a
+clock. The device is small and
+load-bearing: every later member
+of the loop line that varies its
+behaviour by step stands on some
+form of it. (Paper 076, Chapter
+94.)"""),
+    ("scroll", """# 1.2.899 — the remainder-weighted state
+
+What a position's output is, when
+positions halt at different steps
+(1.2.896). Not the last state the
+block computed, and not the state
+at a single chosen step: a blend,
+accumulated step by step under the
+halting distribution (Paper 076,
+Appendix C, its second listing).
+At each step the transformed state
+enters the position's output with
+a weight — the step's halting
+probability while the position is
+still running, or the remainder
+(the mass still missing from one)
+at the step where it halts — and
+the state already held keeps the
+complementary weight. The output
+is therefore the trajectory's
+states mixed in the proportions
+the halting rule itself assigned,
+and the mixture is what the next
+layer, or the output head, reads.
+The device is the bridge that
+makes per-position halting
+well-defined inside a synchronous
+machine: no position's answer is
+a hard cut at an arbitrary step,
+and a position that halts early
+still contributes its early states
+at their priced weight rather
+than being copied forward as a
+frozen equal. A descendant spends
+the same shape at training time,
+weighting exits by their
+probabilities (1.2.640). (Paper
+076, Chapter 94.)"""),
+    ("scroll", """# 1.2.900 — universality by scalable depth
+
+The founding paper's theoretical
+claim for the looped form (Paper
+076, its Section 4 and Appendix
+B). At finite precision, a
+standard Transformer's number of
+sequential operations is a
+constant — its layer count —
+independent of the input's size,
+and so it cannot be computationally
+universal. A looped model escapes
+the bound when its step count is
+allowed to be a non-constant
+function of the input length: the
+work shows the escape by reduction,
+parameterizing the Universal
+Transformer's self-attention (with
+its residual) to the identity and
+its transition to a convolution,
+and setting the step count equal
+to the input length, which yields
+exactly a Neural GPU — a known
+universal machine — and argues the
+same reach toward the Neural
+Turing Machine. The universality
+therefore lives in the family's
+freedom to spend steps as the
+input grows, bought by the weight
+tying that lets a step count be
+chosen after the architecture is
+drawn; it is not a property any
+single fixed-depth run exercises.
+The claim is filed as the work
+states it — under its own
+assumptions (sufficient memory; a
+step count that may scale), by a
+reduction sketch rather than a
+theorem with hypotheses — and
+what would exercise it in a
+trained model is Q341. (Paper
+076, Chapter 94.)"""),
+    ("scroll", """# 1.2.901 — the sharpening trajectory
+
+An observed property of Paper
+076's trained loops, reported in
+its Section 3.1 and exhibited in
+its Appendix F: across the depth
+steps, the self-attention
+distributions begin near-uniform
+over the story's facts and grow
+progressively sharper around the
+facts the question actually needs,
+step by step, until the answer is
+read off. The work reads the
+chain as reasoning: because each
+step's attention is conditioned
+on the states the previous steps
+produced, the revisions form an
+iterative attention process whose
+steps can be viewed as the hops
+of a multi-hop inference — the
+trajectory (1.2.524) made legible
+as a search narrowing on its
+evidence. Held apart from
+emergent convergence (1.2.679),
+where a loop's decoded output
+stabilizes after its solving
+step: there the output settles;
+here the attention concentrates,
+and it concentrates on the
+supporting facts specifically,
+not merely on fewer positions.
+The exhibits are the work's own
+visualizations of a handful of
+stories; no statistic over the
+test set prices the sharpening,
+which is part of Q342's ground.
+(Paper 076, Chapter 94.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -44026,6 +44446,52 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 076 — the ancestor at the
+head of the line. Years before
+the loop country had a name, a
+small team asked what the
+Transformer had traded away when
+it exchanged recurrence for
+parallelism, and built the
+machine that refuses the trade:
+one block of attention and
+transition, used not once but
+again and again, each pass
+revising every word's meaning in
+the light of all the others,
+until the representation stands
+still enough to read. They gave
+the block a clock — a coordinate
+that counts its own revisions —
+and a conscience of sorts: each
+word may stop early when its
+meaning has settled, and the
+machine records how long each
+word pondered, so that its spent
+depth can be read back as a map
+of the task's difficulty. Fed
+stories, it learned to find the
+facts that matter, its attention
+sharpening pass by pass like a
+reader's eye returning to the
+page. Fed strings of digits
+forty long, it answered strings
+four hundred long. And on paper
+it could become any computer at
+all, if only it were allowed
+enough passes — a promise its
+own appendix states carefully,
+as a sketch under assumptions,
+the way honest ancestors file
+their claims. The descendants
+came for a decade to spend its
+devices; the book files it last
+among them, at the head of the
+line where it stood all along.
+Six concepts (1.2.896-1.2.901),
+and one held concept revised
+(1.2.523); Chapter 94.
 
 Paper 075 — the factory of twins.
 A challenge had stood for years
@@ -52093,7 +52559,61 @@ teaching commonsense from
 teaching the target's artifacts.
 Home: 93.1.2; concepts 1.2.884,
 1.2.889, 1.2.891, 1.2.894.
-[stated]"""),
+[stated]
+
+Paper 076's machines (Chapter 94):
+the universal recurrence machine
+[stated] — INITIALIZE the state
+with the symbols' embeddings;
+STEP: add the two-dimensional
+coordinate embedding, ATTEND
+across all positions, TRANSITION
+by one shared position-wise
+function, with residuals and
+layer normalization; REPEAT T
+times; READ the final state; the
+decoder runs the same machine
+over the output positions,
+attending also to the encoder's
+final state, generating
+autoregressively. Its named
+gaps: the step count arrives
+from outside, and the block
+tells its steps apart only
+through the coordinate
+embedding. The dynamic halting
+machine [stated] — per position
+still running: PREDICT a halting
+probability from the state,
+ACCUMULATE it, HALT at the
+threshold with the remainder
+completing the mass, BLEND the
+output state by the
+remainder-weighted rule, COPY
+halted states forward; STOP when
+all have halted or the maximum
+is reached. Its named gaps: the
+threshold is a hyperparameter
+set outside the run; halted
+positions still occupy their
+steps in the synchronous form;
+and the work's own translation
+headline runs without it. The
+universality reduction [stated]
+— SET the self-attention with
+its residual to the identity,
+the transition to a convolution,
+and the step count to the
+input's length, yielding a
+Neural GPU. Its named gap: the
+reduction runs over
+parameterizations, not over any
+trained instance, and the
+length-scaling count it needs is
+supplied by no experiment.
+Home: 94.1.2; concepts 1.2.523,
+1.2.896, 1.2.897, 1.2.898,
+1.2.899, 1.2.900."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -52513,8 +53033,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 075: 282 state machines
-are held (245 stated, 37 inferred).
+After Paper 076: 285 state machines
+are held (248 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -52983,7 +53503,9 @@ Chapter 92. Sakaguchi, Le Bras, Bhagavatula &
 Choi, 'WinoGrande: An Adversarial
 Winograd Schema Challenge at
 Scale', arXiv:1907.10641v2 —
-Chapter 93.
+Chapter 93. Dehghani, Gouws, Vinyals, Uszkoreit &
+Kaiser, 'Universal Transformers',
+arXiv:1807.03819v3 — Chapter 94.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -53004,7 +53526,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 93.3.1 — 92 of them). The raw
+3.3.1, and so on to 94.3.1 — 93 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -55123,10 +55645,40 @@ held concept revised, no
 foundation, five questions
 (Q335-Q339).
 
-NEXT: the next restructuring
-pass falls due at Paper 085 or
-900 canonical concepts; questions
-stand open at Q339.
+
+
+Paper 076 — Universal
+Transformers (Dehghani et al.),
+filed as Chapter 94: cluster AT
+extended to twenty papers — the
+cluster's founding ancestor, one
+block tied across depth steps
+with per-position halting, its
+head concept (1.2.523) revised
+to stand on its source; cluster
+J weighed a twenty-third time
+and not joined, the weighing
+testifying on Q288 as narrowed
+at Chapter 84 — the boundary
+holds at the locus: the halting
+decision is read off the run's
+own state and spent on the run's
+length, and no reference
+distinct from the judged object
+is consulted for any verdict.
+Six concepts (1.2.896-1.2.901),
+one held concept revised, no
+foundation, four questions
+(Q340-Q343).
+
+NEXT: the
+restructuring pass falls due —
+901 canonical concepts cross the
+900 line set by Pass #41, and
+the restructure runs as its own
+pass; the next paper trigger
+stands at Paper 085; questions
+stand open at Q343.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -58828,8 +59380,58 @@ check (#83, 93.1.6) finds no
 evidence of use without naming
 for any of the four.
 
-THE COUNT: 455 named researchers and six companies — 425
-across the 75 papers and Fringe F001; 38 named for the studies
+PAPER 076 — Mostafa Dehghani,
+Stephan Gouws, Oriol Vinyals,
+Jakob Uszkoreit, Łukasz Kaiser
+(five authors; four new to the
+book, one returning). The
+concept ledger stands at
+1.2.896-1.2.901 and the
+questions at Q340-Q343 for this
+chapter, no foundation is laid,
+and one held concept is revised
+by it (1.2.523, the looped
+Transformer, standing on its
+source). The four new —
+Dehghani, Gouws, Vinyals,
+Uszkoreit — stand at 1.5.6, new:
+no full name of any of them
+stood in the book before this
+filing; Dehghani's surname
+stands nine times, every
+standing a citation of this
+work as the lineage head, none
+a filing of his own. The one
+returning — Kaiser — stands
+before at Papers 070 and 072
+(Chapters 88 and 90), as a
+co-author inside both bylines;
+his vector stands drawn at
+Paper 072's filing and this
+filing's increments are carried
+whole on the standing basis:
+NOVELTY SCORE (first drawing
+2026-11-14; last updated
+2026-11-25): True 2, False 0,
+Unknown 32, Fiction 0 — the
+Paper 072 drawing (True 1,
+Unknown 22: Paper 070's drawn
+Unknown 11 carried forward, plus
+Paper 072's increments) carried
+forward whole, plus this
+filing's increments carried
+whole: True +1 — the verified
+internal arithmetic (94.1.3);
+Unknown +10 — the six new
+concepts standing attributed
+(1.2.896-1.2.901) and the four
+questions (Q340-Q343). The
+author check (#84, 94.1.6) finds
+no evidence of use without
+naming for any of the five.
+
+THE COUNT: 459 named researchers and six companies — 429
+across the 76 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -58846,10 +59448,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 83 checks stand run
+S002 and the long tail of Study S005. 84 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074 and 075, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075 and 076, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -110058,6 +110660,811 @@ bibliography's 'Computing
 Machinery and Intelligence'. The
 walk's connection to this work
 remains inbound, from Chapter 56."""),
+    ("chapter", """# Chapter 94 — Paper 076: Universal Transformers (Dehghani et al.)
+
+THE DELTA. Six concepts
+(1.2.896-1.2.901), one held
+concept revised (1.2.523), no
+foundation laid, no word coined:
+CLUSTER AT EXTENDED — its
+twentieth paper, and the
+cluster's founding ancestor
+arriving after its descendants,
+as contrastive decoding's
+founding arrived at Chapter 85
+and the HumanEval table's at
+Chapter 88. The work takes the
+Transformer — a fixed stack of
+distinct layers — and makes it
+recurrent over depth instead of
+over positions: one block,
+self-attention and transition
+together, its weights tied
+across every step, revising all
+positions' representations in
+parallel, step after step. It is
+the construction the looped
+Transformer (1.2.523) has named
+as its lineage head since Paper
+038; that scroll is revised in
+place at this filing to stand on
+its source. What the ancestor
+adds in its own pages: halting
+spent per position (1.2.896),
+so the run's depth becomes a
+field over the sequence; the
+ponder time (1.2.897), the spent
+depth read back as a difficulty
+measure; the coordinate that
+tells the shared block which
+revision it is computing
+(1.2.898); the remainder-weighted
+state (1.2.899) that a halted
+position contributes; the claim
+that scalable depth buys
+computational universality
+(1.2.900); and the sharpening of
+attention across steps onto the
+facts a question needs
+(1.2.901). Its results run from
+the small to the large: on bAbI
+its error is near zero where
+the Transformer's is a fifth of
+the table; on LAMBADA it takes
+the state of the art; on the
+algorithmic tasks it trains at
+length forty and answers at
+four hundred; and on WMT14
+English-German it beats the
+Transformer by 0.9 BLEU — in a
+configuration without the
+halting that headlines its
+smaller tasks (94.1.4). Cluster
+J weighed a twenty-third time
+and not joined (94.2.2). Four
+authors are new to the book;
+one, Kaiser, returns from
+Papers 070 and 072. The filing
+carries the count to 901
+canonical concepts, across the
+900 line Pass #41 set — a
+restructuring falls due, and
+runs as its own pass."""),
+    ("scroll", """# 94.1.2 — State machines
+
+M1, the universal recurrence
+machine: the work's Section 2.1.
+INITIALIZE the state with the
+symbols' embeddings, H^0; at
+each step ADD the two-dimensional
+coordinate embedding (1.2.898);
+ATTEND — every position reads
+every position's previous state
+by multi-head self-attention;
+TRANSITION — one shared
+position-wise function, a
+separable convolution or a
+two-layer feed-forward network,
+applied to each position
+independently; wrap both
+sub-steps in residual connections
+and layer normalization; REPEAT
+for T steps; READ the final
+state H^T. The decoder runs the
+same machine over the output
+positions, additionally attending
+to the encoder's final state,
+and generates autoregressively
+under a leftward mask. NAMED
+GAPS: the step count T arrives
+from outside the machine — fixed
+when the run is configured, or
+delegated to M2 — and the block
+can tell its steps apart only
+through the coordinate embedding,
+the state itself carrying no
+step mark.
+M2, the dynamic halting machine:
+the work's Section 2.2 and its
+Appendix C, the founding of
+per-position halting (1.2.896).
+At each step, for every position
+still running: PREDICT a halting
+probability from the position's
+state (a sigmoid over one learned
+projection); ACCUMULATE it; where
+the accumulated sum crosses the
+threshold, HALT the position —
+complete its probability mass
+with the remainder, and BLEND
+its output state by the
+remainder-weighted rule
+(1.2.899); COPY halted positions'
+states forward unchanged; STOP
+when every position has halted
+or the maximum step count is
+reached. NAMED GAPS: the
+threshold is a hyperparameter,
+set outside the run and nowhere
+derived; in this synchronous
+form a halted position still
+occupies its step — the saving
+is representational, in what the
+later steps must carry, not in
+steps skipped; and the machine
+is optional in its own paper —
+the translation headline runs
+without it (94.1.4).
+M3, the universality reduction:
+the work's Section 4 and
+Appendix B. PARAMETERIZE the
+self-attention, with its
+residual connection, to the
+identity function; SET the
+transition to a convolution; SET
+the step count T equal to the
+input's length — the result is
+exactly a Neural GPU, a machine
+already known universal; the
+work argues the same reach
+toward the Neural Turing
+Machine, whose single read and
+write operations its global
+parallel revisions can express.
+NAMED GAP: the reduction runs
+over parameterizations, not over
+any trained instance — the step
+count that carries the argument
+must be supplied as a function
+of the input's length, and no
+experiment in the work supplies
+it so (Q341)."""),
+    ("scroll", """# 94.1.3 — The house check
+
+Forty-four declarations ran
+under the harness and all
+forty-four pass; seventeen
+further checks were worked by
+hand (verify_tables.py), and
+all seventeen pass — one of
+them a designed tension and one
+a designed negative, the check
+working as designed against the
+work's own pages, carried at
+94.1.4: the agreement table's
+delta row misprints one of its
+six differences by two
+thousandths, and the
+learning-to-execute section's
+summary sentence sends its two
+tables to their tasks the wrong
+way round.
+
+The counting closes where the
+work prints exact figures.
+Appendix E's best-seed table
+recomputes entire: its twenty
+task rows average to the printed
+averages at rounding grain —
+0.21, 0.285 against the printed
+0.29, 4.55, 7.785 against the
+printed 7.78 — and its failed
+counts, no task above five
+percent at ten thousand
+examples and three and five at
+one thousand, match both its
+own printed row and the first
+table's halting row. The
+appendix's second table, the
+seed averages, recomputes from
+the held text: 0.73, 1.12, 6.34
+and 11.21, its printed average
+row. The translation gaps are
+exact: 28.9 less 28.0 is the
+abstract's 0.9 BLEU, and 28.9
+less 28.4 the 0.5 over the
+weighted Transformer. The
+agreement table's delta row
+recomputes in five of its six
+cells — nothing, 0.002, 0.009,
+0.016 and 0.027 — and its two
+Universal Transformer rows tie
+the best previous total, 0.992.
+On the algorithmic table the
+Universal Transformer stands
+above both trained baselines in
+all six cells; on the two
+learning-to-execute tables it
+stands at or above both
+baselines in every cell, with
+two ties at perfection. On
+LAMBADA its halting row's
+reading-comprehension test
+score, 0.5625, stands above the
+previous best 0.5569 its table
+prints.
+
+The tables close with the
+extraction's gaps named. The
+tables arm dropped the first
+table's halting row entire, the
+third table (LAMBADA) without
+surviving extraction, the
+Universal Transformer rows of
+the fifth and sixth tables, and
+the translation table's 28.9;
+the appendix's second table
+arrived with its mean-and-
+variance pairs mangled. Every
+dropped cell is read against
+the held text, where the rows
+stand in order entire, and the
+hand check carries them there.
+
+The designed tension stands as
+the check's sharpest finding.
+The agreement table's delta row
+prints the one-attractor gap as
+-0.008; its own cells derive
+-0.010 — the halting model's
+0.969 against the best previous
+0.979. The designed negative:
+the learning-to-execute section
+states that its Tables 5 and 6
+present the program evaluation
+and memorization tasks
+'respectively'; the tables' own
+captions stand the other way —
+the fifth is memorization, the
+sixth program evaluation."""),
+    ("scroll", """# 94.1.4 — Caveats
+
+One printed difference does not
+recompute. The agreement
+table's delta row gives the
+one-attractor gap as -0.008;
+the row's own cells — the
+halting model's 0.969 against
+the best previous result's
+0.979 — derive -0.010 (94.1.3).
+The other five deltas are
+exact. Whether the two
+thousandths are a rounding of
+unprinted precision or a
+misprint, the work does not
+say; the filed figures are the
+derivable ones.
+
+A summary sentence swaps its
+tables. The learning-to-execute
+section sends Tables 5 and 6 to
+the program evaluation and
+memorization tasks
+'respectively'; the captions
+stand the other way (94.1.3).
+The results themselves are
+unaffected — the Universal
+Transformer is perfect on the
+memorization table and ahead on
+the program table under either
+reading — but a reader who
+trusts the sentence over the
+captions misfiles both.
+
+The translation headline is a
+different configuration. The
+0.9 BLEU improvement is earned
+by a Universal Transformer with
+a fully-connected transition
+and without adaptive computation
+time; the introduction records
+that halting 'marginally
+degraded results on MT'. The
+paper thus fields two models
+under one name — the halting
+model of the small structured
+tasks, and the fixed-depth model
+of the large one — and no table
+prices them against each other
+on the same task (Q340).
+
+The headline rows are the best
+of ten runs. The bAbI protocol
+conducts ten runs with
+different initializations and
+picks the best model on the
+validation set; the first
+table's rows, and Appendix E's
+best-seed table behind them,
+are that best seed's. The same
+appendix prints the seed
+averages — 0.73, 1.12, 6.34,
+11.21 — which stand far from
+the headline row (the joint
+one-thousand average, 11.21,
+against the best seed's 7.78).
+Both are filed; the
+headline is the best seed's,
+and the work states the
+selection openly.
+
+The universality is a sketch
+under assumptions. Section 4
+and Appendix B argue by
+reduction and by the contrast
+of sequential step counts; no
+theorem with stated hypotheses
+is proved, the step count that
+carries the argument is
+supplied by the examiner as a
+function of input length, and
+no trained run in the work
+exercises it (1.2.900, Q341).
+The claim is filed as the work
+states it — 'under certain
+assumptions' are its own words.
+
+The reported scores are the
+work's, as printed, and cannot
+be re-run from this desk; the
+previous-best rows of its
+tables are other works' numbers
+as this work reports them, and
+the agreement table's text
+carries a best-LSTM figure of
+99.18 percent against its own
+table's 0.991 — the text's
+number is the cited paper's,
+the table's the rounded one."""),
+    ("scroll", """# 94.1.5 — Open questions, novelty
+
+Q340, THE HALTING SIGN. Dynamic
+halting improves the work's
+bAbI, agreement and LAMBADA
+results, and marginally degrades
+its machine translation, whose
+headline model is run without
+it (94.1.4). What property of a
+task decides the sign? And on
+LAMBADA, is the gain the
+allocation — more steps spent
+where the symbol is ambiguous —
+or the regularization the work
+itself proposes, the pressure
+toward fewer steps somewhere
+acting as a prior? The work's
+fixed-step controls price the
+step counts but not the
+allocation apart from the
+pressure; no experiment in it
+holds one constant and varies
+the other.
+
+Q341, THE SUPPLIED COUNT. The
+universality argument (1.2.900)
+needs the step count to grow
+with the input's length; every
+run in the work takes its count
+fixed at configuration, from
+halting under a maximum, or —
+in the descendant line — from a
+task's own law (1.2.677). Does
+any trained looped model choose
+a length-growing count from the
+input itself, from something the
+run computes? Or is universality
+a property of the family alone,
+true of the class and exercised
+by no member?
+
+Q342, THE PONDER CONFOUND. The
+ponder time (1.2.897) grows with
+the supporting facts a question
+needs — 2.3, 3.1, 3.8 steps for
+one, two, three facts — and the
+work itself notes that the
+three-fact stories are longer,
+with more irrelevant facts for
+the model to ignore. Is the
+per-symbol step count reading
+the reasoning's depth, or
+reading length and distraction?
+The two accounts predict the
+same averages on this data; the
+work prints both observations
+and does not separate them, and
+its sharpening exhibits
+(1.2.901) are a handful of
+stories, not a statistic.
+
+Q343, THE TENFOLD GAP. The
+algorithmic tasks train at
+length forty and test at length
+four hundred. Character accuracy
+holds — 0.91 on copy, 0.96 on
+reverse — while sequence
+accuracy falls to 0.35 and 0.46,
+and on addition to 0.02. What
+fails at tenfold length: the
+step count, which the work
+leaves fixed; the positions,
+which it randomizes at training
+to teach relative
+transformations; or the carried
+state itself? The work prints
+the two accuracies side by side
+and does not localize the
+failure.
+
+NOVELTY BY AUTHOR — Mostafa
+Dehghani: True +1 (the house
+check, 94.1.3), False +0,
+Unknown +10 (the six concepts
+1.2.896-1.2.901, and Q340-Q343),
+Fiction +0.
+NOVELTY BY AUTHOR — Stephan
+Gouws: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Oriol
+Vinyals: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Jakob
+Uszkoreit: True +1, False +0,
+Unknown +10, Fiction +0.
+NOVELTY BY AUTHOR — Łukasz
+Kaiser: True +1, False +0,
+Unknown +10, Fiction +0.
+One held concept is revised by
+this filing (1.2.523, the
+looped Transformer, standing on
+its source); the revision is
+counted in the Novelty Index at
+half weight and adds no author's
+Unknown, the concept already
+standing. Dehghani, Gouws,
+Vinyals and Uszkoreit are new
+to the book; Kaiser returns
+from Papers 070 and 072, and
+his vector is drawn in this
+chapter's researchers entry
+(94.1.6)."""),
+    ("scroll", """# 94.1.6 — Author check #84
+
+Four legs, all run first-hand;
+no evidence on any of them. (1)
+The held paper text was scanned
+entire — 61,977 characters: no
+occurrence of phext, phextura,
+exocortex, mirrorborn, cyoa,
+sbor or bickford, and 'scroll'
+zero times; 'coordinate' occurs
+once, in the work's own phrase
+'coordinate embeddings' — its
+two-dimensional position-and-
+step embeddings (1.2.898), the
+ordinary mathematical word, not
+this house's addressing. (2)
+The built tracker was scanned
+for all five names: Gouws,
+Vinyals and Uszkoreit occur
+zero times in any form — no
+standing of any of the three
+stood in the book before this
+chapter. Dehghani stands nine
+times, every standing a citation
+of this work — the lineage line
+of 1.2.523, the author-check
+scrolls of Chapters 56, 58 and
+60, and the reference scrolls
+of Chapters 68, 78, 82 (twice
+over) and 88 — never a full
+name, and never as an author of
+an ingested work. Kaiser stands
+twelve times by surname, eight
+of them as 'Lukasz Kaiser', and
+every standing is Papers 070's
+and 072's filings entire —
+their bylines, novelty lines,
+researchers entries and Chapter
+88's author check; he returns
+as those works' co-author. (3)
+The Twitter archive (export of
+2026-11-21) was searched
+entire, as data: no author's
+full name occurs, and neither
+does 'universal transformer' in
+either case; the surname
+'Kaiser' occurs six times, all
+of them other men — a James
+Kaiser and a Brian Kaiser, in
+mentions and a 2015 retweet.
+(4) The open web was searched
+twice — the authors with the
+work, and the authors with
+phext, exocortex and
+mirrorborn: the first surfaces
+the paper, its arXiv record,
+its ICLR 2019 proceedings form,
+its OpenReview page, and a
+Google patent naming the five
+as inventors; the second ties
+no author to phext — its hits
+are a conference photograph
+naming Uszkoreit and Kaiser on
+a Google stage, a startup
+profile of Uszkoreit, and
+unrelated fields entire. No tie
+to phext or to Will found for
+any of the five; no use of
+Will's work without naming
+found."""),
+    ("section", """# 94.2.1 — Synthesis: the ancestor at the head of the line
+
+[synthesis] The book has filed
+nineteen papers of the loop
+country before this one —
+decoders that contrast a model's
+depths against each other,
+looped coders, latent reasoners,
+surveys of the whole terrain —
+and every one of them cites this
+work or descends from its line.
+The head of the line arrives at
+Chapter 94 and turns out to be
+exact in shape and modest in
+machinery: one block, tied
+weights, a coordinate that tells
+the block which revision it is
+computing, and a halting rule
+borrowed whole from Graves. The
+country's founding gap closes
+here. Since Paper 038 the head
+concept (1.2.523) has named
+Dehghani et al. as the lineage
+head on the citing papers'
+authority; the head now stands
+in the book with its own
+construction open, and the
+concept is revised to stand on
+it — the same courtesy the book
+paid input injection when its
+source arrived at Chapter 78.
+
+Read forward, the chapter is a
+parts catalogue for its own
+descendants. The adaptive count
+the later line spends per input
+(1.2.676) is here per position
+first (1.2.896); the exit
+weightings the trainers of 2025
+spend (1.2.640) are here the
+output's own mixture (1.2.899);
+the convergence exits (1.2.653)
+are here an accumulated
+probability with a threshold.
+And the work's cautions travel
+with its devices: its
+universality is a sketch its
+own appendix hedges, its
+translation headline quietly
+changes configuration, and its
+appendix prints the seed
+averages its headline rows are
+selected against. An ancestor
+that files its own caveats is
+the country's good fortune; the
+descendants have not always
+kept the habit.
+
+Its loose threads are filed
+with it: the halting sign
+undecided across its own tasks
+(Q340), a universality no run
+exercises (Q341), a ponder time
+that may be reading length
+instead of depth (Q342), and a
+tenfold length gap it prints
+without localizing (Q343)."""),
+    ("scroll", """# 94.2.2 — Cluster placement
+
+AT EXTENDED — the cluster's
+twentieth paper. The extension
+is made on the country's own
+definition, as the nineteen
+before it were: a computation
+that is a trajectory of states
+under one shared block, the
+later states read against the
+earlier ones. This work is the
+definition's source. The
+residents before it were the
+contrast line's two-state and
+two-depth comparisons, the
+looped learners and coders, the
+recurrent-depth families, the
+survey of the terrain — every
+one a variation on a
+construction none of them
+founded. What the twentieth
+resident adds is the founding
+devices themselves: per-position
+halting (1.2.896), the ponder
+time (1.2.897), the
+two-dimensional coordinate
+embedding (1.2.898), the
+remainder-weighted state
+(1.2.899), universality by
+scalable depth (1.2.900) and
+the sharpening trajectory
+(1.2.901); and it revises the
+cluster's head concept (1.2.523)
+in place, that scroll now
+standing on the source it has
+named since Paper 038. No new
+country is founded: an ancestor
+does not found the country it
+arrives in — it completes it.
+
+Cluster J was weighed a
+twenty-third time, at length,
+and not joined. The work holds
+one candidate spending that
+comes nearer the standing
+condition — a mechanism consults
+a reference distinct from the
+judged object, for a verdict
+whose evidence lies beyond it,
+spent inside the computation
+(62.2.2, 68.2.2) — than any the
+country has filed since the
+crossing, and it misses at the
+condition's first clause. The
+halting mechanism decides,
+inside the run, at every step
+and for every position, whether
+that position's computation
+continues; the decision is real,
+it is spent inside the judged
+computation, and its shape is a
+verdict's. But it consults no
+reference distinct from the
+judged object: the halting
+probability is read off the
+run's own state, by a projection
+the run itself carries, and what
+it decides is the run's length,
+not anything about the run's
+content. It is a stopping rule —
+kin to the oracle step count
+(1.2.677), which takes the count
+from the task, and to the
+convergence exit (1.2.653),
+which takes it from the states'
+stability — and on the steering
+side of the line drawn at
+77.2.2: it steers how long the
+computation runs, and grades
+nothing. The weighing testifies
+on Q288 as narrowed at Chapter
+84 — the boundary holds at the
+locus even for a decision made
+inside the run, when the
+decision's evidence never leaves
+the run — and Q323's shape, a
+verdict on the run's own content
+spent inside it, is untouched by
+anything here. The work's other
+candidates miss further: the
+decoder's cross-attention
+consults a distinct object, the
+encoder's final states, but as
+conditioning — input to the
+computation, not a verdict on
+it; and the agreement task's
+ranking compares the examined's
+own two scores at grading,
+after the run. 1.2.716 remains
+cluster J's only resident.
+
+The rest of the map, briefly.
+AY, the examination country:
+the work is examined on its
+tables — bAbI, LAMBADA — but
+ships no table of its own; it
+is a resident of the country
+that sits the examinations, not
+of the examinations. AV: nothing
+is guided; halting allocates
+steps inside one model's own
+computation and steers no
+sampling toward any reference.
+AX: no mathematics is presented
+as strings; the universality
+argument is prose about
+machines. AZ: no family reports
+itself; this work predates the
+families that would chronicle
+it. O, the pricing of judges:
+no judge is priced; the halting
+probability is a cost the model
+pays itself, not a price set on
+any judge."""),
+    ("section", """# 94.3.1 — References
+
+Mostafa Dehghani, Stephan Gouws,
+Oriol Vinyals, Jakob Uszkoreit
+& Łukasz Kaiser, 'Universal
+Transformers', arXiv:1807.03819v3
+(submitted 2018-07-10 as v1; v2
+of 2019-02-23; v3 of 2019-03-05)
+— the version of record;
+published at ICLR 2019, the
+Seventh International Conference
+on Learning Representations —
+read entire: the arXiv HTML
+(308,404 bytes, sha256
+a500ee586222bbe386c97923bc5dda
+b69f146b7be3845f1630cfd35ed2f77
+806), its extracted text the
+held paper text (61,977
+characters, sha256
+f641e08ebe5fcc1537377c320b6b4bd
+9204448344b6b50e0d836b59606dba4
+31), its tables extracted by
+the pre-processor's own tables
+arm — the first, second and
+fourth tables and the appendix's
+best-seed table kept in part,
+the third table, the halting
+and Universal Transformer rows
+of the fifth and sixth, and the
+translation table's best cell
+dropped or emptied by the
+extraction and read against the
+held text where their cells are
+spent (94.1.3). The queue
+record: rank 40 of the
+reference frontier, cited by
+Chapter 56's paper (LoopCD) in
+its bibliography — the citation
+that carried the work into the
+walk's queue at leg 1; the
+record's fields carried the
+title, the byline and the year,
+with its arXiv ID null, before
+this pass, and stand completed
+at the marking with the
+identified version. Imports:
+the construction's two parents
+are Graves 2016 (adaptive
+computation time) and Vaswani
+et al. 2017 (the Transformer
+itself), neither filed here as
+a work; Kaiser is a co-author
+of the Neural GPU the
+discussion reduces the
+construction from. The filing's
+frontier: the work's
+thirty-five references
+classified entire by hand — the
+pre-processor's references leg
+returns nothing on an unnumbered
+author-year list — none
+in-queue, none probable, and
+thirty-five new, would-be ranks
+625 and onward; hand-verified
+at the surname collisions: the
+two Kaiser references match
+this work's own queue record by
+author and are other works —
+the Neural GPU paper, and the
+depthwise separable
+convolutions paper — and Grave
+et al.'s cache paper collides
+with rank 35 only on the words
+'language models'. The walk's
+connection to this work remains
+inbound, from Chapter 56."""),
 ]
 
 def main():
