@@ -6155,6 +6155,143 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #39 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 843 canonical concepts
+crossed the 840 line set at Pass
+#38, reached at Paper 067's
+filing): merges weighed, five, and
+held apart, each on its record.
+(i) 1.2.839, distinguishability,
+into 1.2.793, the context–token
+PMI: both spend the family's PMI
+identity (1.3.377), and spend it
+differently — the held concept is
+a signal, the nats a context adds
+to a token, spent inside
+context-aware decoding's adjusted
+distribution as a product of
+experts; the newer one is an
+identity about an objective: the
+founding contrast's argmax over
+continuations is the continuation
+of maximum PMI between the text
+and the expert-authorship
+indicator, from which the older
+decodings fall out as special
+cases. Different pairs — context
+and token against text and
+authorship; an ingredient against
+a reading. And the newer concept's
+consequences — quality entering
+only while provenance is worth
+having, the parting filed at Q305
+— have no counterpart in the held
+scroll. Both scrolls name the
+kinship; the book's practice in
+the family is kin named, concepts
+separate. (ii) 1.2.840, the
+trained amateur, into 1.2.837, the
+amateur: the held concept is the
+weak pole borrowed — the family's
+smallest, weakened along scale,
+temperature and context; the newer
+one is the weak pole manufactured
+— prefix-tuned on the expert's own
+beam-search degeneration, its
+failures rhyming by construction
+rather than by family resemblance.
+The revised founding scroll
+(1.2.525) lists the two as distinct
+ways of getting a reference, and
+the manufactured pole is the
+bridge the one-model shapes
+descend from; filing it inside the
+borrowed pole would hide the
+line's migration from two models
+to one inside its starting point.
+(iii) 1.2.828, the differential
+oracle, into 1.2.716, the
+reference-answer judge — J's only
+resident: the judge is a model
+reading a reference answer and
+scoring a response, a judgement
+consumed inside the training loop
+as reward, which is the crossing
+itself; the oracle is no model and
+makes no judgement — it runs the
+reference program and compares
+outputs exactly, at grading, after
+the judged computation ends, the
+shape Chapter 84's weighing placed
+on the grading side of the seam
+Q288 names. A mechanical
+comparison filed inside a model's
+reading would dissolve the locus
+distinction the last two weighings
+bought. (iv) 1.2.841, the
+scale-gap law, into 1.2.811, the
+expert–amateur gap — the nearest
+pair this pass has weighed: the
+newer scroll itself calls the held
+one the same law for reasoning.
+Held apart: the held concept
+states the condition — the gap as
+the device's fuel, its zeros
+exhibited, both models at the
+floor and the chains removed, and
+no measure that predicts a task's
+gain before the runs are spent
+(Q287); the newer one states the
+curve over a family sweep —
+quality rising as the amateur
+shrinks — with three edges the
+held scroll nowhere carries: the
+diagonal's degeneracy, the
+inversion worse than either pole,
+and the floor set by rhyme rather
+than size, the trigram weakest and
+worst. A condition and the curve
+it takes stand apart, as the
+general scroll stands beside the
+construction (Pass #37, (i));
+merging would demote one paper's
+claim inside the other's.
+(v) 1.2.831, the input contract,
+into 1.2.759, the five-type answer
+contract — 1.2.698 in view: the
+word is shared and the acts face
+opposite ways across the same
+function, as the newer scroll
+itself states. The held contracts
+bind the output's form, so a
+verdict can be mechanical or
+typed; the newer one binds the
+input's admissibility — a filter
+discarding manufactured failures
+before grading, and a
+clarification riding with the
+prompt. A precondition written in
+code is not an answer discipline.
+Splits: none — no concept of the
+sixteen (1.2.828-1.2.843) carries
+two claims that pull apart; the
+compound ones hold one claim each
+— 1.2.832's three currencies are
+one pricing, 1.2.837's three
+weakenings one design, and
+1.2.828's price and limit already
+stand as their own scrolls
+(1.2.834, 1.2.835). Retired: none.
+The standoff companions at 1.5.4
+stand at 84. State machines stand
+at 259 (222 stated, 37 inferred),
+unchanged — no taking-in. Registry
+entries 1,933 before and after;
+the pass's trace is this record
+and the path entry at 1.5.5. Next
+restructuring pass due at Paper
+075 or 860 canonical concepts.
 - Pass #38 (2026-11-25; Paper 065
 filing; concept-count trigger — 820
 canonical concepts reached at Paper
@@ -49695,14 +49832,35 @@ concepts (1.2.836-1.2.843), no
 foundation, four questions
 (Q303-Q306).
 
-NEXT: the
-restructuring pass falls due —
-843 canonical concepts cross the
-840 line set by Pass #38, and the
-restructure runs as its own pass;
-the next paper trigger stands at
-Paper 070; questions stand open
-at Q306.
+
+
+Restructuring Pass #39 — run as
+its own pass, no taking-in, on
+the concept-count trigger: 843
+canonical concepts crossed the
+840 line set by Pass #38 at Paper
+067's filing. Five merges weighed
+and held apart, each on its
+record at 1.1.5: distinguishability
+against the context–token PMI;
+the trained amateur against the
+amateur; the differential oracle
+against the reference-answer
+judge; the scale-gap law against
+the expert–amateur gap — the
+nearest pair the pass weighed;
+the input contract against the
+five-type answer contract.
+Splits: none. Retired: none. The
+registry stands at 1,933 entries
+and 843 concepts, unchanged in
+standing; the pass's trace is its
+record and this entry.
+
+NEXT: the next restructuring
+pass falls due at Paper 075 or
+860 canonical concepts; questions
+stand open at Q306.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
