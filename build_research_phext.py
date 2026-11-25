@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v78 (after Paper 064, 2026-11-25)
+    ("scroll", """# World-model narrative — v79 (after Paper 065, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2804,6 +2804,44 @@ pass — and its blanket 'across all
 tested configurations' fails
 against its own Table 1 in six
 cells, carried as caveats.
+
+Paper 065 — Gao, Tow, Abbasi,
+Biderman, Black, DiPofi, Foster,
+Golding, Hsu, Le Noac'h, Li,
+McDonell, Muennighoff, Ociepa,
+Phang, Reynolds, Schoelkopf,
+Skowron, Sutawika, Tang, Thite,
+Wang, Wang & Zou, 'A framework for
+few-shot language model evaluation'
+(Zenodo deposit v0.4.0), filed as
+Chapter 83. The instrument the
+book is measured with, filed in
+itself: a benchmark as a
+declaration, a model as three
+requests, the few-shot draw seeded
+in the code, the ranking corrected
+per character, and every score
+carrying its bootstrap error bar.
+Seven concepts (1.2.821-1.2.827),
+no foundation; cluster AY extended
+to four papers — its first
+resident that is not a table, the
+grader detached from every table
+and made general; cluster J
+weighed and not joined — the key
+is consulted by the harness after
+the judged computation ends, never
+by the judged. The house check ran
+against the held deposit itself:
+twenty-nine declarations,
+twenty-nine pass — and the
+deposit's three citation forms
+name three different works,
+carried as caveats. Restructuring
+Pass #38 ran with the filing: five
+merges weighed and held apart, the
+next trigger at Paper 070 or 840
+canonical concepts.
 """),
     ("scroll", """# Source index
 
@@ -4040,6 +4078,12 @@ Paper 064 — Zhu et al., 'Beyond
 Parameters: Exploring Virtual
 Logic Depth for Scaling Laws',
 arXiv:2506.18233v3 — Chapter 82.
+
+Paper 065 — Gao et al., 'A
+framework for few-shot language
+model evaluation', Zenodo deposit
+v0.4.0 (DOI 10.5281/zenodo.10256836)
+— Chapter 83.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -5934,6 +5978,29 @@ no evidence of use without naming;
 all nine authors are new to the
 book. Per author: True +1,
 Unknown +8.
+
+Paper 065 (Gao et al., the
+evaluation harness) entered seven
+concepts (1.2.821-1.2.827), no
+foundation and four questions
+(Q295-Q298); its house check
+recomputed the work's claims
+against the held deposit itself —
+twenty-nine declarations,
+twenty-nine pass — and its author
+check found no evidence of use
+without naming; twenty-three of
+its twenty-four authors are new
+to the book, Stella Biderman
+returning from Paper 062. Per
+author: True +1, Unknown +11.
+Restructuring Pass #38 ran with
+the filing (the 820-concept
+trigger reached at Paper 064):
+five merges weighed and held
+apart, no splits, none retired;
+the next trigger stands at Paper
+070 or 840 canonical concepts.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -6831,7 +6898,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (820 canonical concepts after Paper 064)
+CLUSTERS (827 canonical concepts after Paper 065)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9892,6 +9959,50 @@ furniture, not a field's account. AX:
 the table's strings are compared and
 read, not run.
 
+Standoff map for the extension of
+cluster AY — THE ANSWER KEY: THE
+MEASURE AS A FIXED TABLE (Paper 065,
+Chapter 83; its fourth paper). The
+extension is made on the country's
+own definition, past the founding's
+test: the founding held tables; the
+second resident brought its grader;
+this one is the grader alone — the
+apparatus detached from every table
+and made general, 1,459 examinations
+in its library of record, GSM8K
+among them, the code and olympiad
+examinations absent from this
+version entire. What the fourth
+resident adds is the instrument's
+own anatomy, filed as concepts: the
+harness (1.2.821), the task as
+configuration (1.2.822), the three
+requests (1.2.823), the
+length-normalized choice (1.2.824),
+the seeded few-shot draw (1.2.825),
+the decontamination pass (1.2.826)
+and the bootstrap error bar
+(1.2.827). AT: the citing Chapter
+56's papers run no trajectory here;
+the model is a black box behind an
+interface. J weighed again and not
+joined: the harness consults the
+key, but after the judged
+computation ends and never inside
+it — the country's own pattern; the
+crossing remains a mechanism's, and
+1.2.716 remains its only resident
+(83.2.2). O: the pricing of judges;
+this is the judge's frame, the
+thing priced everywhere else. AZ:
+no family reports itself; an
+instrument is described, not a
+substrate. AX: its strings run as a
+vehicle's implementation, not as
+the work's substance. AV: nothing
+denoised.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -12172,6 +12283,28 @@ phrase 'virtual logic depth', and
 the open web ties no author to
 phext. All nine authors are new to
 the book.
+
+Paper 065 (Gao, Tow, Abbasi,
+Biderman, Black, DiPofi, Foster,
+Golding, Hsu, Le Noac'h, Li,
+McDonell, Muennighoff, Ociepa,
+Phang, Reynolds, Schoelkopf,
+Skowron, Sutawika, Tang, Thite,
+Wang, Wang & Zou, the evaluation
+harness): no evidence found of use
+without naming — the held deposit
+is clean on all seven terms, its
+'scroll' hits the SCROLLS
+benchmark's name and its
+'coordinate' hits linguistics and
+geometry entire, the built tracker
+holds none of the twenty-four full
+names before this chapter but
+Stella Biderman's own (Paper 062,
+returning), the Twitter archive
+holds none of the names nor the
+title, and the open web ties no
+author to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -32446,6 +32579,282 @@ asked to. Its reading in this
 filing is the flat half of the
 capacity–reasoning split (1.2.819).
 (Paper 064, Chapter 82.)"""),
+       ("scroll", """# 1.2.821 — the evaluation harness
+
+The framework itself (Gao et al.,
+Paper 065): a single apparatus that
+stands between every benchmark and
+every model, so that a score is a
+property of the pair (task, model)
+and not of the laboratory that ran
+it. Its one construction is an
+interface with two sides. On the
+model side, three requests and no
+more (1.2.823): any model that can
+answer them can be measured. On the
+task side, a configuration and no
+code (1.2.822): any benchmark that
+can be stated as data can be run.
+Between the sides, the harness
+builds the prompts (1.2.825),
+collects the answers, scores them
+by the task's own rule, and reports
+each score with its error bar
+(1.2.827). What the construction
+buys is comparability: two scores
+from two groups differ, when they
+differ, in the model or the task —
+the procedure between them is the
+same procedure, held in one
+codebase, versioned as one deposit.
+What it costs is filed at 83.1.4:
+the procedure's choices — template,
+normalization, seed — become part
+of every number it issues, and the
+deposit's own citation apparatus
+cannot agree on which version of
+the procedure a citation names.
+The book's examinations (cluster
+AY) are this instrument's heaviest
+material; the filing extends that
+cluster, on the ground stated at
+83.2.2. (Paper 065, Chapter 83.)"""),
+    ("scroll", """# 1.2.822 — the task as configuration
+
+What a benchmark is, inside the
+harness (Gao et al., Paper 065): not
+a program but a declaration. A task
+config names a dataset and its
+splits; states how a document
+becomes a question (doc_to_text),
+what counts as its answer
+(doc_to_target), and, for multiple
+choice, the candidate answers
+(doc_to_choice); chooses one of
+four output types — loglikelihood,
+multiple_choice, loglikelihood_
+rolling, generate_until — and the
+metrics its results are scored and
+aggregated by. The v0.4.0 rewrite
+of the harness is this concept's
+arrival as the framework's center:
+tasks that were Python classes
+became YAML files, and a new
+benchmark enters the library by
+being written down, not written
+up. The deposit holds 1,501 such
+files, naming 1,459 tasks in 65
+groups (83.1.3). The declaration
+has a price, also filed there:
+sixty-nine of the files carry
+Jinja templates no plain YAML
+reader can load — a task is data,
+but data only the harness's own
+renderer can read entire. The
+claim the concept carries: an
+examination is fully specified by
+its configuration — the same file,
+run anywhere, is the same
+examination. What the file cannot
+state — whether its procedure is
+the benchmark's official one — is
+the harness's named gap (83.1.2).
+(Paper 065, Chapter 83.)"""),
+    ("scroll", """# 1.2.823 — the three requests
+
+The whole of what a model may be
+asked, inside the harness (Gao et
+al., Paper 065): three abstract
+methods, and every measurement the
+library contains is composed from
+them. loglikelihood: given a
+context and a continuation, return
+the continuation's log-probability
+— the primitive of ranking, on
+which multiple choice is built.
+loglikelihood_rolling: the same
+question put to a whole string,
+windowed so each token is predicted
+exactly once — the primitive of
+perplexity. generate_until: produce
+text until a stopping string — the
+primitive of generation. A model
+backend is an implementation of
+these three and nothing else; the
+deposit holds seven (83.1.3). The
+concept's force is the closure: a
+task can want nothing the three
+cannot ask, so whatever a benchmark
+measures must be expressible as
+ranking, perplexity, or generation
+under a stop rule. What cannot be
+so expressed — a judgment, a
+preference, an open-ended quality —
+stands outside the instrument's
+reach by construction, not by
+oversight; the field's later
+judge-based measures are built
+elsewhere, or bolted on as filters
+after the requests return. The
+three requests are the model's
+side of the harness's interface
+(1.2.821); the task's side is
+1.2.822. (Paper 065, Chapter 83.)"""),
+    ("scroll", """# 1.2.824 — the length-normalized choice
+
+The harness's correction to the
+ranking its own primitive invites
+(Gao et al., Paper 065; the device
+is Gao's 2021 note, mechanized in
+the multiple-choice task): rank the
+candidate continuations not by
+their raw log-probability but by
+log-probability divided by the
+choice's length in characters —
+acc_norm, reported beside the raw
+ranking's acc. The ground is a
+bias in the raw rule: a longer
+continuation multiplies more
+probabilities below one, so raw
+likelihood prefers the short
+answer whatever the model believes;
+dividing by length prices each
+choice per character, and the
+ranking can change. Two properties
+are the concept's own. The unit is
+characters, not tokens: the
+normalization is deliberately
+tokenizer-free, so two models with
+different tokenizers face the same
+correction — and pay for it by
+having length priced in a unit
+neither of them computes in. And
+the correction is a second verdict
+beside the first, not a repair of
+it: the harness reports both
+numbers and does not say which is
+the measurement — the question
+Q296 keeps open. The device stands
+inside scoring, but it grades no
+generation: it decides what a model
+is taken to have chosen among
+continuations it never produced.
+(Paper 065, Chapter 83.)"""),
+    ("scroll", """# 1.2.825 — the seeded few-shot draw
+
+How the examples before the
+question are chosen (Gao et al.,
+Paper 065): a task's few-shot
+context is drawn from its fewshot
+split by a sampler whose randomness
+is a constant of the code —
+random.Random(1234) in the task's
+context builder, and the evaluator
+seeding its generators (0, 1234,
+1234) before any run. The draw is
+therefore not a property of the
+run but of the task: the same
+task, the same number of shots,
+the same examples, in the same
+order, for every model and every
+laboratory. The concept's claim is
+that a few-shot score names a
+(model, task, draw) triple, and
+the harness makes the third member
+a fixed one so the first two can
+be compared. Its limit is the
+same fact read from the other
+side: one draw, however fairly
+fixed, is still one draw — the
+machine carries no state that
+prices how much of a score is the
+draw's luck, and a task whose
+examples happen to flatter or
+mislead will do so identically
+for everyone, invisibly. The
+book's examinations fix their
+tables entire (cluster AY); this
+device is the prompt-side form of
+the same discipline — the context
+fixed as the table is fixed, so
+that what varies is only the
+candidate. (Paper 065, Chapter 83.)"""),
+    ("scroll", """# 1.2.826 — the decontamination pass
+
+The harness's guard at the seam
+between the textbook and the
+examination (Gao et al., Paper
+065): the janitor. Build the word
+13-grams of a training corpus;
+match them against the test
+documents a task will ask about;
+where a test 13-gram stands in the
+training text, cut a window of
+two hundred characters around the
+hit — and where a document's hits
+pass the dirtiness cutoff of ten,
+treat the document itself as
+dirty. What survives is a corpus
+with its measured overlaps
+removed: contamination, defined
+operationally as a shared run of
+thirteen words. The device is the
+mirror image of the book's other
+anti-contamination concept
+(1.2.764): that one guards a table
+from the corpus, by the form of
+the table's publication; this one
+guards the corpus against a named
+table, by excision, and its claim
+is mechanical where the other's is
+probabilistic. Its limits are its
+definition's: a paraphrase, a
+translation, or a re-typeset
+problem shares no thirteen-word
+run with its source and passes
+entire (Q297). And the pass stands
+outside the evaluation machine
+(83.1.2): nothing in a run checks
+that it was ever run. (Paper 065,
+Chapter 83.)"""),
+    ("scroll", """# 1.2.827 — the bootstrap error bar
+
+What a score is, when the harness
+reports it (Gao et al., Paper 065):
+not a point but an estimate with a
+spread. The evaluator aggregates a
+task's per-document results and
+attaches a standard error computed
+by bootstrap resampling — one
+hundred thousand iterations by
+default — so every number the
+framework issues carries the width
+of its own evidence. The concept
+is small and load-bearing: it is
+the one place the instrument
+states, in its own output, that a
+benchmark of thirty documents and
+a benchmark of thirty thousand do
+not speak with the same voice,
+however identical their formats.
+The book's filings have needed the
+distinction at every small table —
+one problem of thirty becoming two
+is a doubling with an error bar
+wider than the gain (82.1.4) — and
+this work is where the instrument
+that prices the field's tables
+builds the pricing of uncertainty
+into the table itself. Its limit:
+the bar prices sampling luck only.
+The larger errors of an evaluation
+— the wrong template, the lucky
+draw (1.2.825), the unnormalized
+ranking (1.2.824) — move the point
+itself and leave the bar narrow,
+so a precise score can be
+precisely wrong. (Paper 065,
+Chapter 83.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -38293,6 +38702,34 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 065 — the examination hall.
+Before the hall, every school set
+its own papers in its own rooms
+and marked them by its own hand,
+and a score from one town meant
+nothing in the next. Then a hall
+was built with one book of
+questions, one way of putting
+them, one mark scheme, and the
+same invigilator's clock on every
+wall — and for the first time a
+score could travel. The book of
+questions grows to a thousand
+leaves and more, and the hall's
+keepers argue, as keepers do,
+about whose names stand on its
+title page: the first seventeen,
+the twenty-four, the thirty. But
+the candidates sit the same
+papers either way, and what the
+hall truly decides is quieter
+than any score: whatever cannot
+be asked in its three ways of
+asking is not examined at all,
+and slowly the schools teach to
+the hall. Seven concepts
+(1.2.821-1.2.827); Chapter 83.
 
 Paper 064 — the page read twice. A
 reader goes through the same page
@@ -45279,7 +45716,45 @@ the run, and the census reads
 final answers only.
 Home: 82.1.2; concepts 1.2.817,
 1.2.818, 1.2.819, 1.2.820.
-[stated]"""),
+[stated]
+
+Paper 065's machines (Chapter 83):
+the evaluation machine [stated] —
+ENUMERATE tasks against a model,
+BUILD each document's context,
+CONSTRUCT requests of the task's
+output type, DISPATCH to the
+model's three methods, SCORE by
+process_results, AGGREGATE, REPORT
+with bootstrap standard error. Its
+named gaps: no state verifies a
+config against the benchmark's
+official procedure, no state runs
+decontamination, and the machine
+believes the model's returns
+entire. The few-shot assembly
+machine [stated] — DRAW examples
+from the fewshot split by the
+seeded sampler, FORMAT by
+doc_to_text, JOIN ahead of the
+target document. Its named gaps:
+the seed is one constant for every
+task, and no state prices the
+draw. The decontamination machine
+[stated] — BUILD the test
+documents' word 13-grams, INDEX
+the training corpus against them,
+CUT a 200-character window around
+each hit, DROP documents past the
+dirtiness cutoff of ten, EMIT the
+cleaned corpus. Its named gaps: it
+sees only exact thirteen-word
+runs, its index is built outside
+it, and no run records whether it
+was ever run.
+Home: 83.1.2; concepts 1.2.821,
+1.2.822, 1.2.823, 1.2.825, 1.2.826,
+1.2.827. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -45699,8 +46174,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 064: 250 state machines
-are held (213 stated, 37 inferred).
+After Paper 065: 253 state machines
+are held (216 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -46105,7 +46580,16 @@ arXiv:2309.09117v2 — Chapter 81. Zhu, Zhang, Li, Shi, Duan, Wang,
 Zhou, Banerjee & Qin, 'Beyond
 Parameters: Exploring Virtual
 Logic Depth for Scaling Laws',
-arXiv:2506.18233v3 — Chapter 82.
+arXiv:2506.18233v3 — Chapter 82. Gao, Tow, Abbasi, Biderman, Black,
+DiPofi, Foster, Golding, Hsu, Le
+Noac'h, Li, McDonell, Muennighoff,
+Ociepa, Phang, Reynolds,
+Schoelkopf, Skowron, Sutawika,
+Tang, Thite, Wang, Wang & Zou, 'A
+framework for few-shot language
+model evaluation', Zenodo deposit
+v0.4.0 (DOI 10.5281/zenodo.10256836)
+— Chapter 83.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -46126,7 +46610,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 82.3.1 — 81 of them). The raw
+3.3.1, and so on to 83.3.1 — 82 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -47879,13 +48363,40 @@ spent at grading. Four concepts
 (1.2.817-1.2.820), no foundation,
 four questions (Q291-Q294).
 
+
+
+Paper 065 — A Framework for
+Few-Shot Language Model Evaluation
+(Gao, Tow, Abbasi, Biderman,
+Black, DiPofi, Foster, Golding,
+Hsu, Le Noac'h, Li, McDonell,
+Muennighoff, Ociepa, Phang,
+Reynolds, Schoelkopf, Skowron,
+Sutawika, Tang, Thite, Wang, Wang
+& Zou), filed as Chapter 83:
+cluster AY extended to four
+papers — the examination's
+apparatus filed in itself, the
+grader detached from every table;
+cluster J weighed and not joined,
+the key consulted at grading by
+the harness, never by the judged.
+Seven concepts (1.2.821-1.2.827),
+no foundation, four questions
+(Q295-Q298). Restructuring Pass
+#38 fell due at the filing — the
+concept trigger of 820 canonical
+concepts reached at Paper 064 —
+and was run in-pass: five merges
+weighed and held apart, no
+splits, none retired.
+
 NEXT: the
 next restructuring pass falls due
-at Paper 065 — the concept trigger
-of 820 canonical concepts stands
-reached by this filing, at 820
-exactly; questions stand open at
-Q294.
+at Paper 070 or 840 canonical
+concepts — the lines set by Pass
+#38, run with this filing;
+questions stand open at Q298.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -51188,8 +51699,46 @@ check (#72, 82.1.6) finds no
 evidence of use without naming for
 any of the nine.
 
-THE COUNT: 332 named researchers and six companies — 293
-across the 64 papers and Fringe F001; 38 named for the studies
+PAPER 065 — Leo Gao, Jonathan Tow,
+Baber Abbasi, Stella Biderman, Sid
+Black, Anthony DiPofi, Charles
+Foster, Laurence Golding, Jeffrey
+Hsu, Alain Le Noac'h, Haonan Li,
+Kyle McDonell, Niklas Muennighoff,
+Chris Ociepa, Jason Phang, Laria
+Reynolds, Hailey Schoelkopf, Aviya
+Skowron, Lintang Sutawika, Eric
+Tang, Anish Thite, Ben Wang, Kevin
+Wang, Andy Zou (twenty-four
+authors; twenty-three new to the
+book, one returning). The concept
+ledger stands at 1.2.821-1.2.827
+and the questions at Q295-Q298 for
+this chapter. Stella Biderman
+stands at 1.5.6, updated, not
+redrawn: this is her second filing
+(Paper 062 before it, where the
+harness already stood named among
+her group's instruments), and the
+author check (#73, 83.1.6) finds
+her record unchanged — no evidence
+of use without naming anywhere.
+The other twenty-three stand at
+1.5.6, new: no full name of any of
+them stood in the book before this
+filing — the book's Gao is Weihao
+Gao of Paper 039, its Zous and its
+Lis are other people and
+bibliography bylines entire, and
+Muennighoff, Sutawika, Schoelkopf
+and Phang occur nowhere in it at
+all, not even as surnames. The
+author check (#73, 83.1.6) finds
+no evidence of use without naming
+for any of the twenty-four.
+
+THE COUNT: 355 named researchers and six companies — 316
+across the 65 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -51206,10 +51755,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 72 checks stand run
+S002 and the long tail of Study S005. 73 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063 and 064, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064 and 065, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -93464,6 +94013,913 @@ et al. 2025; Shen et al. 2024). No
 queue record is touched by them;
 the walk's connection to this work
 is inbound, from Chapter 56."""),
+    ("chapter", """# Chapter 83 — Paper 065: A Framework for Few-Shot Language Model Evaluation (Gao et al.)
+
+THE DELTA. Seven concepts
+(1.2.821-1.2.827), no foundation
+laid, no held concept revised, no
+word coined: CLUSTER AY EXTENDED —
+its fourth paper, and the first
+that is not a table. The work is
+the Language Model Evaluation
+Harness: the apparatus that stands
+between benchmarks and models so a
+score belongs to the pair and not
+to the laboratory (1.2.821). Its
+benchmarks are declarations, not
+programs (1.2.822); its models are
+asked three questions and no more
+(1.2.823); its multiple-choice
+rankings are corrected per
+character (1.2.824); its few-shot
+examples are drawn by a seed fixed
+in the code (1.2.825); it ships a
+guard for the seam between corpus
+and test set (1.2.826); and it
+reports every score with a
+bootstrap error bar (1.2.827).
+
+The book has filed the country's
+tables one by one — an answer key
+of thirty integers (Chapter 70), a
+table with its own grader (Chapter
+75), the key's second year
+(Chapter 76). This filing is the
+grader detached from every table
+and made general: the instrument
+the rest of the book is measured
+with, filed at last in itself.
+Cluster placement is weighed at
+83.2.2: AY extended — the country
+is the examination and its judging,
+and this work is the judging
+become infrastructure; AT held
+apart, its founding object nowhere
+in the work; cluster J weighed and
+not joined, the work's verdicts
+spent at grading, after the judged
+computation ends, by the harness
+and not by the judged. The house
+check ran against the held deposit
+itself (83.1.3): twenty-nine
+declarations, twenty-nine pass —
+and the deposit's citation
+apparatus disagrees with itself in
+three places, carried at 83.1.4.
+
+Its provenance: rank 29 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in its
+bibliography, reference [14] —
+taken in as leg 26. The queue
+record carried the title and the
+twenty-four-name byline entire and
+no arXiv ID; the work is not an
+arXiv paper. It is identified from
+the record and the web as Leo Gao,
+Jonathan Tow, Baber Abbasi, Stella
+Biderman, Sid Black, Anthony
+DiPofi, Charles Foster, Laurence
+Golding, Jeffrey Hsu, Alain Le
+Noac'h, Haonan Li, Kyle McDonell,
+Niklas Muennighoff, Chris Ociepa,
+Jason Phang, Laria Reynolds,
+Hailey Schoelkopf, Aviya Skowron,
+Lintang Sutawika, Eric Tang, Anish
+Thite, Ben Wang, Kevin Wang and
+Andy Zou, 'A framework for
+few-shot language model
+evaluation', the LM Evaluation
+Harness, Zenodo deposit v0.4.0
+(DOI 10.5281/zenodo.10256836,
+deposited 2023-12-04) — the
+version whose README citation
+block carries the queue's exact
+byline, and the record's year
+(2023) stands correct against it.
+The work is a network taking-in
+outside the pre-registered sample
+(closed at Paper 036); no seal, no
+score.
+
+Axis judgment: no axis event. The
+examination is the country's held
+ground since Chapter 70; this
+filing generalizes its apparatus —
+it opens no dimension the book did
+not already hold.
+
+NOVELTY INDEX. 7/827 = 0.0085, by
+the house method — seven new
+concepts and no revisions, over
+the 827 canonical concepts the
+filing leaves.
+
+STATE MACHINES. Three stated
+machines are taken from the work
+(83.1.2): the evaluation machine,
+the few-shot assembly machine, and
+the decontamination machine. The
+held count rises to 253 (216
+stated, 37 inferred).
+
+RESTRUCTURING. Restructuring Pass
+#38 falls due at this taking-in —
+Pass #37 set it at Paper 065 or
+820 canonical concepts, and Paper
+064's filing reached the count at
+820 exactly — and is run in-pass;
+its log stands at 1.1.5. Five
+candidate merges weighed, all held
+apart, including the family head
+(1.2.800 into 1.2.525) and the
+nearest pair the walk has weighed
+(1.2.826 into 1.2.764, the two
+anti-contamination devices facing
+opposite ways across the same
+seam). No splits, nothing retired.
+The next trigger stands at Paper
+070 or 840 canonical concepts.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry — once across
+the filing, and again across the
+restructure — their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation against the held
+deposit (83.1.3), and the author
+check (83.1.6)."""),
+    ("scroll", """# 83.1.2 — State machines
+
+M1, the evaluation machine: the
+framework's run (lm_eval/evaluator
+and api). ENUMERATE the named
+tasks against the named model;
+for each document BUILD its
+context (M2), CONSTRUCT the
+task's requests of its output
+type, DISPATCH them to the model's
+three methods (1.2.823), SCORE
+the returns by the task's
+process_results, AGGREGATE by the
+task's aggregation, and REPORT
+each metric with its bootstrap
+standard error (1.2.827). NAMED
+GAPS: no state verifies a task's
+configuration against the
+benchmark's official procedure —
+the README's priority list
+(agreement among trainers, then
+the official implementation, then
+agreement among evaluators) is a
+rule for the humans who write
+configs, not a state of the
+machine; no state runs the
+decontamination pass (M3) — it
+stands outside the machine,
+invoked by hand on corpora
+prepared beforehand, so a run can
+be scored against a contaminated
+table with nothing objecting; and
+the machine believes the model's
+returns entire — a backend that
+misreports its loglikelihoods is
+scored as truth, the interface
+carrying no state that audits the
+answering side. Home: 83.1.2;
+concepts 1.2.821, 1.2.822,
+1.2.823, 1.2.827. [stated]
+
+M2, the few-shot assembly machine:
+the context builder of the task
+API. DRAW the requested number of
+examples from the task's fewshot
+split by the seeded sampler
+(1.2.825), FORMAT each by the
+task's doc_to_text, JOIN them
+ahead of the target document's
+own text under the task's
+template, and HAND the built
+string to M1 as the request's
+context. NAMED GAPS: the seed is
+one constant for every task and
+every document — no state chooses
+it, and no state prices the draw:
+a score's dependence on which
+examples the constant happens to
+pick is nowhere measured inside
+the machine; and the sampler's
+own header comments leave the
+order of the drawn examples an
+open question the code settles by
+default, not by decision. Home:
+83.1.2; concepts 1.2.822, 1.2.825.
+[stated]
+
+M3, the decontamination machine:
+the janitor's pass over a corpus
+(lm_eval/decontamination). BUILD
+the word 13-grams of the test
+documents a task will ask about;
+INDEX the training corpus's
+13-grams against them; CUT a
+window of two hundred characters
+around every hit in the training
+text, and DROP a document whose
+hits pass the dirtiness cutoff of
+ten; EMIT the cleaned corpus.
+NAMED GAPS: the machine sees only
+exact runs of thirteen words — a
+paraphrase, a translation, or a
+re-typeset problem passes entire,
+so the pass certifies the absence
+of a shape, not of the material
+(Q297); its n-gram index must be
+built outside it, beforehand, per
+corpus; and it is invoked by
+hand, outside M1 — no state of a
+run records whether the corpus it
+was trained on ever passed
+through it. Home: 83.1.2; concept
+1.2.826. [stated]"""),
+    ("scroll", """# 83.1.3 — The house check
+
+THE HOUSE CHECK — the work's own
+claims about itself, recomputed
+against the held deposit:
+twenty-nine declarations through
+the pre-processor's harness
+(p065.check), twenty-nine PASS, no
+tension, no failure. The work is a
+software deposit, and its printed
+numbers are its README's claims
+and its library's contents; the
+declarations therefore run on the
+artifact itself — the deposit's
+zip verified byte-for-byte against
+the Zenodo record's own checksum
+(md5 1edd09dc16ff3deda2f77b9efdd
+d670; 1,805,987 bytes) before any
+count was taken. The harness's
+arith grammar evaluates each
+declaration's expression entire
+(the amendment of EE 629); the
+declarations are written clean and
+explicit regardless.
+
+The deposit's identity closes.
+The Zenodo record states version
+v0.4.0 and publication date
+2023-12-04, and the README's
+citation block carries the concept
+DOI, 10.5281/zenodo.5371628. The
+README's two size claims recompute
+against the library: 'over 60
+standard academic benchmarks' —
+sixty-seven task directories stand
+in lm_eval/tasks, seven past the
+printed floor; 'hundreds of
+subtasks and variants' — 1,459
+distinct task names and 65 group
+names across 1,501 task YAML
+files, 21.78 tasks to a directory.
+The tree census closes entire:
+2,442 files, of which the six
+largest kinds (1,503 YAML, 342
+JSON, 115 Python, 72 Markdown, 23
+pickle, 3 YML) sum to 2,058,
+leaving 384 of every other kind;
+two of the 1,503 YAML files live
+outside the task library; 1,432 of
+the task files parse under a plain
+YAML reader, the remaining
+sixty-nine carrying the Jinja
+templates of 83.1.4. Seven model
+backends stand in lm_eval/models.
+
+The interface closes in the code,
+read from copies held by their
+hashes: the model API defines
+loglikelihood twice over — the
+method and its rolling variant —
+and generate_until once; the
+multiple-choice scoring divides by
+the choice's character length at
+exactly one place, the acc_norm
+line of 1.2.824; the janitor's
+n-gram width stands at thirteen,
+as filed at 1.2.826. The library
+against the book's queue closes:
+GSM8K — rank 36, Cobbe et al. —
+stands in the library (three
+files, six occurrences of its name
+in the index); AIME, HumanEval,
+MBPP and OlympiadBench occur zero
+times among the 1,501 — the
+absences carried at 83.1.4. The
+citation forms close as
+differences: the README block's
+twenty-four authors stand seven
+past CITATION.bib's seventeen, and
+the Zenodo record's thirty
+contributors six past the block.
+
+One piece of work was made by hand
+over the held deposit, outside the
+harness, and is recorded as hand
+work: the artifact census
+(p065/census_artifact.py) — the
+tree and library counts the
+declarations read, computed by
+walking the deposit and parsing
+its YAML entire (the census's
+first pass counted task names by
+their inline form and got 841; the
+parsed count, 1,459, is the filed
+one, and the difference — names
+carried in block lists — is
+recorded in the script). The
+pre-processor's references and
+frontier legs returned 0 on the
+README, its standing shape for a
+text with no numbered bibliography;
+the work's references are its
+library, classified by hand at
+83.3.1. No model was run from this
+desk: the scores the harness
+exists to produce stand attributed
+wherever the filing touches them."""),
+    ("scroll", """# 83.1.4 — Caveats
+
+The deposit's citation apparatus
+disagrees with itself in three
+places. CITATION.bib — the file a
+citation manager reads — still
+carries the v0.0.1 record entire:
+seventeen authors, September 2021,
+the concept DOI. The README's
+'Cite as' block carries the
+twenty-four-name byline the queue
+record and Chapter 56's
+bibliography follow — and beneath
+it the same stale fields: month
+sep, year 2021, version v0.0.1.
+The Zenodo record itself lists
+thirty creators, the repository's
+contributors, handles and all
+('ben fattori', 'Fazz', 'Aflah').
+Three forms, three bylines, two
+years, two versions; the work a
+citation names depends on which
+form the citer's tool happened to
+read. This filing follows the
+README block's byline and the
+record's date, and says so at
+83.1.1; a reader following
+CITATION.bib cites a different —
+smaller, earlier — work under the
+same title. Q295 takes up the
+general question.
+
+The version of record's library
+does not hold the examinations the
+book knows best. GSM8K stands in
+it; HumanEval and MBPP — queue
+ranks 34 and 35, the code
+examinations — occur nowhere among
+its 1,501 files, and neither do
+the AIME and OlympiadBench
+examinations this book filed as
+Chapters 70, 75 and 76, which
+entered the library only in later
+versions. 'The harness' without a
+version is a moving library: the
+same citation, followed in 2023
+and in 2026, lands on different
+instruments holding different
+examinations (Q298).
+
+Smaller print, recorded: the
+package's own version field
+(pyproject.toml) reads 1.0.0, a
+placeholder — the deposit's true
+version lives in the Zenodo record
+and the repository's tag
+(c9bbec6), nowhere in the code a
+user installs. Sixty-nine task
+files carry Jinja templates a
+plain YAML reader cannot parse:
+the task as configuration
+(1.2.822) is data, but data only
+its own renderer reads entire.
+The normalization of 1.2.824
+prices length in characters — a
+unit no model computes in — so
+the correction of the raw
+ranking's bias is itself a
+convention, priced by agreement
+rather than derived (Q296). And
+the README's roll of users —
+hundreds of papers, dozens of
+companies, the Open LLM
+Leaderboard's backend — stands as
+the work's own account, attributed:
+this desk verified the instrument,
+not its adoption."""),
+    ("scroll", """# 83.1.5 — Open questions, novelty
+
+Q295, THE CITATION QUESTION. The
+deposit's three citation forms
+name three different works — a
+seventeen-author v0.0.1 in
+CITATION.bib, a twenty-four-author
+block with v0.0.1's fields in the
+README, thirty contributors in the
+Zenodo record (83.1.4) — and the
+scores the harness produces are
+cited the same way, as 'the
+harness's number', without the
+version that produced them. When
+an instrument is shared, its
+version is part of every result
+it issues: can a result be cited
+apart from the version of the
+procedure that produced it, and
+if the field will not carry the
+version, is the result a
+measurement or a rumor with a
+decimal point? The question is
+decidable in principle — a
+bibliography that pins versions
+can be checked — and undecided
+in practice, since the pinning
+is nobody's state (83.1.2, M1's
+first gap).
+
+Q296, THE NORMALIZATION QUESTION.
+The harness reports two rankings
+of the same choices — acc, by raw
+likelihood, and acc_norm, by
+likelihood per character
+(1.2.824) — and the two disagree
+on some model pairs. One of them
+prices length in a unit no model
+computes in; the other is biased
+toward the short answer by
+construction. Is there a fact of
+the matter a normalization
+answers to — what the model
+believes, independent of the
+asking — or is 'which model chose
+better' a property of the pair
+(model, convention), so that the
+field's agreement on a convention
+is not a convenience but the
+whole of the measurement? The
+README's own priority list puts
+agreement first, official
+procedure second: the filing
+reads that order as the field's
+answer, given before the
+question was asked.
+
+Q297, THE CONTAMINATION QUESTION.
+The decontamination pass
+(1.2.826) certifies a corpus free
+of thirteen-word runs shared
+with a named test set. Everything
+below that grain — a paraphrase,
+a translation, a worked solution
+with its numbers changed — passes
+entire, and the machine's own
+design concedes it: the cutoff
+and window are tuned to a shape
+of copying, not to copying. Is
+decontamination a property a
+corpus can have, or only a
+procedure it can have undergone?
+If the second, then every result
+priced on a 'decontaminated'
+corpus is priced on a procedure's
+say-so, and the country this
+filing extends — whose founding
+device (1.2.764) makes the mirror
+concession for its tables — is
+built on both sides of the seam
+from procedures all the way
+down. A paraphrase-robust
+overlap measure, run against the
+janitor's own corpora, decides
+how much material the concession
+covers.
+
+Q298, THE VERSION QUESTION. The
+library of the version of record
+holds GSM8K and lacks the code
+examinations and the olympiad
+examinations the book filed from
+its later life (83.1.4): the
+framework a bibliography cites is
+a different library at every
+version, and the walk reached
+this work through a 2023 citation
+to a deposit whose current form
+names thirty creators and a
+thousand more tasks. When
+Chapter 56's citation is
+followed, which version's library
+is 'the' framework — the one the
+citing paper's authors ran, the
+one its readers can fetch, or
+the newest? The book files the
+deposit of record and dates it;
+the question is whether a
+software work's identity survives
+its own maintenance, and it is
+the filing's, left open for the
+next software work the walk
+takes in.
+
+NOVELTY BY AUTHOR — Leo Gao:
+True +1 (the house check, 83.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.821-1.2.827, and
+Q295-Q298), Fiction +0.
+NOVELTY BY AUTHOR — Jonathan Tow:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Baber Abbasi:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Stella
+Biderman: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Sid Black:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Anthony
+DiPofi: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Charles
+Foster: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Laurence
+Golding: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Jeffrey Hsu:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Alain Le
+Noac'h: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Haonan Li:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Kyle
+McDonell: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Niklas
+Muennighoff: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Chris Ociepa:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Jason Phang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Laria
+Reynolds: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Hailey
+Schoelkopf: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Aviya
+Skowron: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Lintang
+Sutawika: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Eric Tang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Anish Thite:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Ben Wang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Kevin Wang:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Andy Zou:
+True +1, False +0, Unknown +11,
+Fiction +0.
+Twenty-three of the twenty-four
+are new to the book and their
+vectors are drawn fresh at 1.5.6;
+Stella Biderman returns from
+Paper 062 and her vector is
+updated there, not redrawn
+(83.1.6)."""),
+    ("scroll", """# 83.1.6 — Author check #73
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held deposit was scanned entire —
+2,442 files: no occurrence of
+phext, phextura, Exocortex,
+Mirrorborn, CYOA, SBOR or
+Bickford. Two of the check's
+terms do occur, and both are the
+ordinary words of the field:
+'scroll' thirty-six times, every
+one inside the SCROLLS benchmark
+the library ships — the dataset's
+name, not Will's term; and
+'coordinate' thirty-nine times —
+BLiMP's coordinate-structure
+constraint, BBH's geometric
+shapes, and the model-written
+evaluations' 'coordinate-itself'
+prompts — linguistics and
+geometry, none of it addressing.
+(2) The built tracker was scanned
+for all twenty-four names:
+twenty-three occur zero times.
+Stella Biderman occurs — she is
+an author of Paper 062, standing
+in the book since Chapter 80,
+with the harness itself already
+named in that chapter's
+bibliography among her group's
+instruments. The surnames' other
+hits are other people — the
+book's Gao is Weihao Gao (Paper
+039), its Zous the bylines of
+other works, its Lis a crowd —
+and Muennighoff, Sutawika,
+Schoelkopf and Phang do not occur
+even as surnames. (3) The Twitter
+archive (export of 2026-11-21)
+was searched entire, as data —
+77,512 texts, 29,539 tweets and
+47,973 likes: all twenty-four
+names and the work's title occur
+zero times; 'EleutherAI' itself
+occurs four times, in tweets
+about the collective's models,
+naming none of the twenty-four
+and no term of Will's. (4) The
+open web was searched twice — the
+authors with the work, and the
+authors with phext, Bickford and
+Exocortex: the first surfaces the
+deposit, its documentation and
+independent walkthroughs of the
+framework; the second nothing
+that ties any author to phext —
+its hits are the collective's
+public record entire. No evidence
+of use without naming for any of
+the twenty-four. Twenty-three
+are new to the book; Biderman's
+standing is updated from Paper
+062, not redrawn."""),
+    ("section", """# 83.2.1 — Synthesis: the instrument steps into the book
+
+[synthesis] The book has spent
+eighty-two chapters being measured
+by this work without filing it.
+Chapter 56's papers report its
+scores; Chapter 70's key, Chapter
+75's table and Chapter 76's second
+year are examinations of the kind
+its library administers; Chapter
+71's family report is, in its own
+words, a consumer of such tables.
+The instrument was the water the
+whole country swims in, and a
+water is filed last, if at all —
+the same lateness the book has
+met before, when a territory's
+frame arrives after the territory
+(66.2.1, 82.2.1). What the filing
+changes is the standing of every
+score already in the book: each
+was produced by a procedure, and
+the procedure now has a chapter —
+its template fixed, its draw
+seeded, its ranking normalized,
+its error bar attached. Read back
+with Chapter 83 in hand, the
+country's second law (75.2.1) —
+every increase in what a measure
+can judge is paid for in ways it
+can be wrong — stops being a
+remark about benchmarks and
+becomes a biography of this one
+apparatus: it learned to judge
+everything, and its ways of being
+wrong are the field's common
+property now, inherited by every
+score it issues. The deepest of
+them is the quietest: the harness
+does not merely run examinations,
+it decides what an examination
+is — a configuration, three
+requests, a metric (1.2.822,
+1.2.823) — and whatever cannot be
+stated in that form is not failed
+by the instrument but invisible
+to it. The field's examinations
+were already migrating into the
+form before the form was filed;
+the filing's wager is that naming
+the form is worth more than
+another table measured through
+it."""),
+    ("scroll", """# 83.2.2 — Cluster placement
+
+AY EXTENDED — its fourth paper,
+and the first that is not a table.
+The founding's test (70.2.2) was
+written for tables: a fixed set of
+problems and verdicts, published
+as data. The second resident
+already bent it — OlympiadBench
+arrived carrying its own grader,
+and the filing filed the apparatus
+as concepts of the country, not as
+a new country (75.2.2). This work
+is that apparatus with the table
+removed: the grader generalized
+until it grades anything statable
+as a configuration (1.2.822),
+asking anything implementing
+three requests (1.2.823). The
+extension is made on the country's
+own definition as the map states
+it — benchmark artifacts, the
+instruments the rest of the book
+is measured with, filed at the
+level of the artifact itself —
+and the harness is the instrument
+in chief: 1,459 examinations in
+its library of record, GSM8K among
+them (83.1.3), and the country's
+three residents all of the kind it
+administers. The alternative — a
+new cluster for evaluation
+infrastructure — was weighed and
+declined: the book files by
+territory (77.2.2), and a country
+of one instrument, split from the
+examinations it exists to
+administer, would orphan both; if
+a second infrastructure work
+arrives, the founding can be made
+then, with this filing reweighed
+on its record.
+
+AT HELD APART: the country's
+founding object — the looped
+transformer, its trajectories and
+contrasts — appears nowhere; the
+model in this work is a black box
+behind an interface, run once per
+request, its states never read.
+AZ HELD APART: no family reports
+itself here; the work describes an
+instrument, not a substrate. AX
+WEIGHED: the deposit's strings
+run — but as the vehicle's
+implementation, the ordinary
+vehicle of a software work; the
+filing's claims are about the
+interface the strings serve, not
+about strings as the work's
+substance. AV HELD APART: nothing
+is denoised, no trajectory
+travelled.
+
+J WEIGHED AND NOT JOINED — the
+walk's twelfth weighing since the
+crossing at Chapter 71. The
+harness renders verdicts for a
+living — scores, rankings, error
+bars — and its reference is the
+answer key, the very reference the
+crossing condition names. But the
+condition governs mechanisms
+inside a computation: here the
+judged model never meets the key.
+The harness consults it after the
+judged computation ends, to grade
+what the model produced — which
+is the shape Paper 057's filing
+already held apart, the country's
+own pattern: verdicts spent at
+grading, after computation ends,
+cross nothing. The consultation
+is real, the spending is real,
+and both stand on the far side of
+the line the condition draws.
+Q288's ranking mode remains the
+line's nearest approach, and
+1.2.716 remains J's only
+resident."""),
+    ("section", """# 83.3.1 — References
+
+Leo Gao, Jonathan Tow, Baber
+Abbasi, Stella Biderman, Sid
+Black, Anthony DiPofi, Charles
+Foster, Laurence Golding, Jeffrey
+Hsu, Alain Le Noac'h, Haonan Li,
+Kyle McDonell, Niklas
+Muennighoff, Chris Ociepa, Jason
+Phang, Laria Reynolds, Hailey
+Schoelkopf, Aviya Skowron,
+Lintang Sutawika, Eric Tang,
+Anish Thite, Ben Wang, Kevin Wang
+& Andy Zou, 'A framework for
+few-shot language model
+evaluation' — the Language Model
+Evaluation Harness, Zenodo
+deposit v0.4.0, DOI
+10.5281/zenodo.10256836
+(deposited 2023-12-04) — the held
+artifact, read entire: the
+deposit's zip (1,805,987 bytes,
+md5 1edd09dc16ff3deda2f77b9efdd
+d670, the checksum the Zenodo
+record itself states; sha256
+a0cbd6cd184b8c3f1b2b8c8a69c04518
+c0aef6e4524488874d255ad038d07f14),
+extracted to 2,442 files; its
+text of record the README
+(17,711 bytes, sha256
+76c67c941633d69dbeebf9b4b3dbb91
+0ff4c0f23d27f5a880ba50af2b4a923ec),
+read entire, with the interface
+and task documentation and the
+core code — the model API, the
+task API, the evaluator, the
+janitor — read at the places
+83.1.2 and 83.1.3 name. The
+byline is the README's citation
+block's; the deposit's other two
+forms disagree with it and with
+each other (83.1.4). The queue
+record: rank 29 of the reference
+frontier, cited by Chapter 56's
+paper (LoopCD) in its bibliography
+as reference [14] — the citation
+that carried the work into the
+walk's queue at leg 1; the
+record's fields stand completed
+at the marking with the deposit's
+DOI. Imports: GSM8K (Cobbe et
+al. 2021; queue rank 36), present
+in the library as a task;
+'Language Models are Few-Shot
+Learners' (Brown et al. 2020),
+the procedure the README's
+priority list holds first among
+equals; the Pile (Gao et al.
+2020), the byline's sibling work,
+whose corpus the deposit's
+decontamination examples were
+built against; and the Open LLM
+Leaderboard, the instrument's
+heaviest consumer, named in its
+README. The filing's frontier:
+the pre-processor's references
+leg returned 0 — the README
+carries no numbered bibliography
+— and the work's references are
+its library, classified by hand:
+of the queue's three adjacencies,
+GSM8K (rank 36) stands
+implemented, HumanEval (rank 34)
+and MBPP (rank 35) stand absent
+from this version entire
+(83.1.3); the library's remaining
+1,456 task names are examinations
+whose source papers are frontier
+nodes in bulk, unenumerated by
+this filing — the deposit is a
+library, and the walk's
+connection to it is inbound, from
+Chapter 56."""),
 ]
 
 def main():
