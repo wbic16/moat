@@ -35386,6 +35386,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/69.1.6 — Paper 051 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the surname's one occurrence in Will's Twitter archive is a label inside another account's liked list of level-scales -- not contact, not uptake; the author is new to the book [verified]
 - 1.1.1/1.1.1/70.1.3 — Paper 052 house check: the artifact's key re-derived from its problem statements by Emise on 2026-11-24 (twenty-nine scripted checks, twenty-nine exact: the artifact's structure -- fifteen rows per sitting, row keys exactly question and answer, thirty distinct questions, twenty-nine bare-integer answers in [0, 999], the repo inventory and the card's configs and MIT licence; Chapter 57's case-study answer 821 found standing in the key; twenty-two of the thirty answers recomputed from their problem statements -- twelve of sitting I, ten of sitting II; the script's first run failed four checks, every failure its own misstated expectation, corrected against the problem statements before filing) [verified]
 - 1.1.1/1.1.1/70.1.6 — Paper 052 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'OpenCompass' occurs nowhere in the built tracker before this chapter and not at all in Will's Twitter archive; the web's one Bickford in the organization's company is Freddie Bickford Smith, a different person, kept apart; the company is new to the book, entered as its fourth [verified]
+- 1.1.1/1.1.1/71.1.3 — Paper 053 house check: the report's printed arithmetic recomputed from the held text by Emise on 2026-11-24 (twenty-five scripted checks, twenty-five exact as recomputed: every prose win-count claim counted from its table -- 14 and 15 of 15 in Table 3, 10 of 15 in Table 4, 15 of 15 three times in Table 5, 17, 18 and 17 of 23 in Tables 11-13; the RULER averages on sixteen rows; Table 22's delta annotations, twenty-nine of thirty exact; 252 per-language averages, 243 exact and nine at the 0.1 rounding grain; Table 10's and Table 36's language counts and totals; the printed ratios; Table 21's pass@64 directions; the script's first run passed thirteen of twenty-three, every failure its own or a verified tension of the report's, corrected against the held text before filing) [verified]
+- 1.1.1/1.1.1/71.1.6 — Paper 053 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'Qwen Team' occurs nowhere in the built tracker as an author before this chapter, the family's models standing throughout as substrates; Will's Twitter archive holds the models in his own hand (his benchmarks run them) and no member of the team; the company is new to the book as an author, entered as its fifth [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -36100,6 +36102,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.706 — 1.2.706 — the bare row [attributed]
 - 1.1.1/1.1.1/1.2.707 — 1.2.707 — the sitting order [attributed]
 - 1.1.1/1.1.1/1.2.708 — 1.2.708 — the key's borrowed authority [attributed]
+- 1.1.1/1.1.1/1.2.709 — 1.2.709 — the hybrid thinking model [attributed]
+- 1.1.1/1.1.1/1.2.710 — 1.2.710 — thinking mode fusion [attributed]
+- 1.1.1/1.1.1/1.2.711 — 1.2.711 — the thinking budget [attributed]
+- 1.1.1/1.1.1/1.2.712 — 1.2.712 — the long-CoT cold start [attributed]
+- 1.1.1/1.1.1/1.2.713 — 1.2.713 — the query–verifier pair [attributed]
+- 1.1.1/1.1.1/1.2.714 — 1.2.714 — strong-to-weak distillation [attributed]
+- 1.1.1/1.1.1/1.2.715 — 1.2.715 — on-policy distillation [attributed]
+- 1.1.1/1.1.1/1.2.716 — 1.2.716 — the reference-answer judge [attributed]
+- 1.1.1/1.1.1/1.2.717 — 1.2.717 — the threefold reward [attributed]
+- 1.1.1/1.1.1/1.2.718 — 1.2.718 — the instance-level mixture [attributed]
+- 1.1.1/1.1.1/1.2.719 — 1.2.719 — the three-stage pre-training curriculum [attributed]
+- 1.1.1/1.1.1/1.2.720 — 1.2.720 — the fine-grained MoE without shared experts [attributed]
+- 1.1.1/1.1.1/1.2.721 — 1.2.721 — the template mode switch [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -36479,6 +36494,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/70.2.1 — 70.2.1 — The instrument filed [attributed]
 - 1.1.1/1.1.1/70.2.2 — 70.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/70.3.1 — 70.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/71.1.1 — Paper 053 delta: Qwen3 Technical Report (Qwen Team) -- the flagship family report: six dense and two MoE models, some thirty-six trillion tokens of pre-training in three stages, a four-stage post-training pipeline for the flagships and strong-to-weak distillation for the small models -- thirteen concepts (1.2.709-1.2.721), no revision of held concepts, no foundation laid, no word coined, cluster AZ founded (its first paper: the family report, the substrate describing itself), cluster J CROSSED for the first time in the walk (the report's general RL consults a second model handed a reference answer, the verdict consumed as reward inside the loop; the reference-answer judge, 1.2.716, is J's first resident mechanism; the crossing filed by the mechanism's own chapter, Chapter 70's placement unchanged), Restructuring Pass #33 falling due in this taking-in (721 canonical concepts crossing the 720 line set at Pass #32; five merges weighed and held apart, no splits, none retired; next due Paper 057 or 740), two claims by receipt (the recomputed arithmetic at 71.1.3; the author check at 71.1.6), queue rank 17 of the reference frontier, leg 14 of the network walk, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/71.1.2 — 71.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/71.1.4 — 71.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/71.1.5 — 71.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/71.2.1 — 71.2.1 — The substrate describing itself [attributed]
+- 1.1.1/1.1.1/71.2.2 — 71.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/71.3.1 — 71.3.1 — References and imports [attributed]
 """),
     ("scroll", """# Registry: Fiction
 

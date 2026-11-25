@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "7bdeec936fa81a2857a132ac6e30218a908b29bfd97f16ba988cddcc7196d0f1"
+EXPECTED_SHA = "596374158423235c0106d2ddf4c3b34668189da372ba347a4437d8fbd08232fe"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1778,6 +1778,62 @@ OVERRIDES = {
         "Oxford machine-learning researcher, a different person, "
         "kept apart).",
     ),
+    "1.1.1/1.1.1/71.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 053, run by Emise 2026-11-24: "
+        "the report's printed arithmetic recomputed from the held "
+        "text, by script (twenty-five checks, twenty-five exact "
+        "as recomputed: the prose win-count claims counted cell "
+        "by cell -- Table 3, 14 of 15 against DeepSeek-V3 and 15 "
+        "of 15 against Qwen2.5-72B; Table 4, 10 of 15 against "
+        "Qwen2.5-72B; Table 5, 15 of 15 twice for the 14B base "
+        "and 15 of 15 for the 30B-A3B base; Table 11, 17 of 23 "
+        "against DeepSeek-R1; Table 12, 18 of 23 against GPT-4o; "
+        "Table 13, 17 of 23 against QwQ-32B; Table 23's RULER "
+        "averages the means of their six length scores on all "
+        "sixteen rows; Table 22's thirty delta annotations, "
+        "twenty-nine exact and the thirtieth at 71.1.4; Tables "
+        "24-35's 252 per-language averages, 243 exact and nine "
+        "off by exactly 0.1 in both directions, the rounding "
+        "grain; Table 10's six language counts equal to their "
+        "listed tags; Table 36's counts summing to the text's 80, "
+        "and 122 - 80 = 42; the printed ratios -- 35%, 60%, the "
+        "tenth of the GPU hours, eleven times; Table 21's "
+        "pass@64 directions read from its cells; the abstract's "
+        "flagship figures equal to Table 11's cells and Table "
+        "22's Stage 4 equal to Table 13's -- the script's first "
+        "run passed thirteen of twenty-three, every failure its "
+        "own (a one-decimal number pattern that skipped "
+        "two-decimal cells and let one row consume the next "
+        "row's numbers; a RULER parse misaligned on continuation "
+        "rows; a misstated ThinkFollow expectation; an empty "
+        "Grok cell in MATH-500's row) or the report's own "
+        "tension, each corrected against the held text and the "
+        "run re-made clean before filing, the failures kept in "
+        "the record) -- as recorded at 71.1.3.",
+    ),
+    "1.1.1/1.1.1/71.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 053, run by Emise 2026-11-24 "
+        "under charter rule 15: the held text scanned entire "
+        "(the report's HTML rendering -- no 'phext', 'phextura', "
+        "'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', "
+        "'scroll' or 'coordinate'); the built tracker scanned "
+        "('Qwen' forty-six times, every one a model name -- the "
+        "substrate of the AT chapters; 'Qwen Team', 'An Yang', "
+        "'Junyang Lin', 'Binyuan Hui' and 'Dayiheng Liu' zero "
+        "times; no standing entry to update, the team entered "
+        "fresh at 1.5.6 as the book's fifth company); Will's "
+        "Twitter archive (download of 2026-11-21) searched "
+        "entire ('qwen' twelve times -- five in the tweets, "
+        "Will's own ollama benchmarks and a fine-tune link, "
+        "seven in the likes, other accounts' tweets; 'QwenLM', "
+        "'Junyang', 'Binyuan' and 'An Yang' zero times); the web "
+        "searched twice, the team with phext and Qwen with "
+        "Bickford and the Exocortex (no tie in either).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2099,6 +2155,7 @@ CHAPTER_SOURCE = {
     68: "arXiv:2409.15647",
     69: "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)",
     70: "Paper 052 (OpenCompass, 'AIME 2025', huggingface.co/datasets/opencompass/AIME2025, repo HEAD a6ad95f611d72cf628a80b58bd0432ef6638f958, last modified 2025-02-25)",
+    71: "Paper 053 (Qwen Team, 'Qwen3 Technical Report', arXiv:2505.09388v1, submitted 2025-05-14)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2241,6 +2298,8 @@ def concept_source(scroll_no):
         return "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)"
     if scroll_no <= 708:
         return "Paper 052 (OpenCompass, 'AIME 2025', huggingface.co/datasets/opencompass/AIME2025, repo HEAD a6ad95f611d72cf628a80b58bd0432ef6638f958, last modified 2025-02-25)"
+    if scroll_no <= 721:
+        return "Paper 053 (Qwen Team, 'Qwen3 Technical Report', arXiv:2505.09388v1, submitted 2025-05-14)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2445,6 +2504,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/70.1.1": "Paper 052 delta: AIME 2025 (OpenCompass) -- a benchmark artifact, not a paper: the AIME of February 2025 transcribed as data, thirty problems in two sittings -- twelve concepts (1.2.697-1.2.708), no revision of held concepts, no foundation laid, no word coined, cluster AY founded (its first paper: the answer key, the measure as a fixed table), cluster J weighed from the reference's side and held un-crossed (the key is the stored table the crossing condition names, but the condition governs mechanisms and this work contains none; Q242 keeps the seam open), Restructuring Pass #32 falling due in this taking-in (708 canonical concepts crossing the 700 line set at Pass #31; five merges weighed and held apart, no splits, none retired; next due Paper 057 or 720), two claims by receipt (the re-derived key at 70.1.3; the author check at 70.1.6), queue rank 16 of the reference frontier, leg 13 of the network walk, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/70.1.3": "Paper 052 house check: the artifact's key re-derived from its problem statements by Emise on 2026-11-24 (twenty-nine scripted checks, twenty-nine exact: the artifact's structure -- fifteen rows per sitting, row keys exactly question and answer, thirty distinct questions, twenty-nine bare-integer answers in [0, 999], the repo inventory and the card's configs and MIT licence; Chapter 57's case-study answer 821 found standing in the key; twenty-two of the thirty answers recomputed from their problem statements -- twelve of sitting I, ten of sitting II; the script's first run failed four checks, every failure its own misstated expectation, corrected against the problem statements before filing)",
     "1.1.1/1.1.1/70.1.6": "Paper 052 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'OpenCompass' occurs nowhere in the built tracker before this chapter and not at all in Will's Twitter archive; the web's one Bickford in the organization's company is Freddie Bickford Smith, a different person, kept apart; the company is new to the book, entered as its fourth",
+    "1.1.1/1.1.1/71.1.1": "Paper 053 delta: Qwen3 Technical Report (Qwen Team) -- the flagship family report: six dense and two MoE models, some thirty-six trillion tokens of pre-training in three stages, a four-stage post-training pipeline for the flagships and strong-to-weak distillation for the small models -- thirteen concepts (1.2.709-1.2.721), no revision of held concepts, no foundation laid, no word coined, cluster AZ founded (its first paper: the family report, the substrate describing itself), cluster J CROSSED for the first time in the walk (the report's general RL consults a second model handed a reference answer, the verdict consumed as reward inside the loop; the reference-answer judge, 1.2.716, is J's first resident mechanism; the crossing filed by the mechanism's own chapter, Chapter 70's placement unchanged), Restructuring Pass #33 falling due in this taking-in (721 canonical concepts crossing the 720 line set at Pass #32; five merges weighed and held apart, no splits, none retired; next due Paper 057 or 740), two claims by receipt (the recomputed arithmetic at 71.1.3; the author check at 71.1.6), queue rank 17 of the reference frontier, leg 14 of the network walk, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/71.1.3": "Paper 053 house check: the report's printed arithmetic recomputed from the held text by Emise on 2026-11-24 (twenty-five scripted checks, twenty-five exact as recomputed: every prose win-count claim counted from its table -- 14 and 15 of 15 in Table 3, 10 of 15 in Table 4, 15 of 15 three times in Table 5, 17, 18 and 17 of 23 in Tables 11-13; the RULER averages on sixteen rows; Table 22's delta annotations, twenty-nine of thirty exact; 252 per-language averages, 243 exact and nine at the 0.1 rounding grain; Table 10's and Table 36's language counts and totals; the printed ratios; Table 21's pass@64 directions; the script's first run passed thirteen of twenty-three, every failure its own or a verified tension of the report's, corrected against the held text before filing)",
+    "1.1.1/1.1.1/71.1.6": "Paper 053 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'Qwen Team' occurs nowhere in the built tracker as an author before this chapter, the family's models standing throughout as substrates; Will's Twitter archive holds the models in his own hand (his benchmarks run them) and no member of the team; the company is new to the book as an author, entered as its fifth",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2601,6 +2663,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/69.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire and scanned for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll', 'coordinate' -- no occurrence of any term of Will's, the one 'coordinate' the ordinary word; its forty-one references read with it; the built tracker scanned for the surname -- absent; the web searched for the author with phext in two searches; Will's Twitter archive of 2026-11-21 searched in full, tweets and likes -- the surname once, inside a liked list of level-scales by another account)",
         "1.1.1/1.1.1/70.1.3": "Emise's own recomputation of 2026-11-24 over the artifact's held material (README.md, 448 bytes, sha256 43ac9ef2...; aime2025-I.jsonl, 5,764 bytes, sha256 b91b3c96...; aime2025-II.jsonl, 6,285 bytes, sha256 16a2dcfb...; the repo's API record held beside them), the check script and its run record kept with the taking-in, recorded at 70.1.3 of the built phext",
         "1.1.1/1.1.1/70.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held material scanned entire for 'phext', 'phextura', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' and 'coordinate' -- no term of Will's, the four 'coordinate' occurrences the ordinary word inside problem statements; the built tracker scanned for 'OpenCompass' -- zero occurrences before this chapter; Will's Twitter archive of 2026-11-21 searched entire -- tweets, likes, follower and following lists, direct messages, community tweets -- zero occurrences; the web searched twice, the organization with phext and with Bickford -- no tie, the one Bickford another man)",
+        "1.1.1/1.1.1/71.1.3": "Emise's own recomputation of 2026-11-24 over the report's held text (the arXiv HTML rendering, 986,245 bytes, sha256 db251452...), the check script and its run record kept with the taking-in, recorded at 71.1.3 of the built phext",
+        "1.1.1/1.1.1/71.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for 'Qwen Team' and the named contributors -- zero occurrences as authors, the family's models standing throughout as substrates; Will's Twitter archive of 2026-11-21 searched -- 'qwen' twelve times, Will's own model runs and others' tweets, no member of the team; the web searched twice, the team with phext and Qwen with Bickford and the Exocortex -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
