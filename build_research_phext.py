@@ -8003,6 +8003,326 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #50 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 1,064 canonical concepts
+cross the 1060 line set by Pass #49,
+crossed at Paper 095's filing):
+merges weighed, five, and held apart,
+each on its record; and one area
+repair, recorded below.
+(i) 1.2.1059, the [n]-part of the
+dual, into 1.2.949, the
+Casselman-Jacquet module as the
+locally nilpotent part — the nearest
+pair this pass has weighed: one
+construction standing in two
+standings, the newer scroll itself
+naming the held one as a dress its
+ancestor wears. Held apart. The
+newer scroll files Paper 095's
+construction (its (2.33)-(2.35),
+Lemmas 2.36-2.37): for a finitely
+generated U(n_m)-module V, the
+[n]-part V^[n] is the locally
+n-finite part of the algebraic dual
+V* — the vectors each annihilated
+by some power of n acting through
+the dual — a contravariant duality
+functor, exact on finitely
+generated U(n_m)-modules by the
+Artin-Rees lemma for U(n) (Lemma
+2.36), and computing the dual's
+whole n-cohomology: the inclusion
+V^[n] into V* induces isomorphisms
+H^p(n, V^[n]) = H^p(n, V*) in every
+degree (Lemma 2.37), the lemma
+Paper 084 spends in its
+introduction as 'a theorem of
+Hecht-Schmid'. The held scroll is
+Paper 084's construction, following
+Abe: the locally nilpotent part
+U^[n'] of a U(n')-module U itself —
+not of a dual — with Lemma 3.1's
+equivalent form (annihilation by a
+power of the augmentation kernel)
+and Lemma 3.2's tensor behaviour,
+and with the functor's standing
+reversed: left exact, and not
+right exact in general, its
+exactness on the Bruhat sequences
+a theorem the work proves by
+computing at the graded pieces
+(1.2.950). It is the object Paper
+036's orbit comparison (1.2.508)
+spends under the notation D^[u]
+without pausing to define. Filing
+the ancestor inside the descendant
+would lose Lemma 2.36's exactness
+and Lemma 2.37's computation, and
+the maximal-nilpotent duality
+setting they stand in; filing the
+descendant inside the ancestor
+would lose the tensor behaviour,
+the augmentation-kernel form and
+the D^[u] spend — and would file
+an inexact functor under an exact
+one's name.
+(ii) 1.2.1059, the [n]-part of the
+dual, into 1.2.1037, the n-adic
+completion and its dual — the
+second descendant dress the newer
+scroll names. Held apart. The held
+scroll is Paper 093's algebraic
+engine (its Section 5): the
+completion V[n], the projective
+limit of the quotients V/n^k V,
+equivalently V tensored with the
+completion of U(n) at its
+augmentation ideal — with its
+n-adic dual, the union of the
+subspaces annihilated by some
+n^k: definitionally the newer
+scroll's subspace, standing here
+only as the completion's partner.
+The pair's claims are the engine's:
+both functors exact by the
+Artin-Rees lemma (Proposition
+5.5); the canonical map from a
+non-trivial V into V[n] an
+injection (Proposition 5.6,
+credited to Beilinson and
+Bernstein); for large k the
+projection to V/n^k V embedding V
+in the representation induced from
+it (Corollary 5.7), the embedding
+every extension of Sections 7-8 is
+built on; and every Harish-Chandra
+module of finite length, proved
+through the completion's duality
+(Corollary 5.8). The newer scroll's
+functor stands alone, on
+U(n_m)-modules, with no completion
+beside it, and holds what the
+engine nowhere holds: Lemma 2.37,
+the [n]-part computing the dual's
+whole n-cohomology. Filing the
+[n]-part inside the engine would
+lose that lemma and the
+duality-functor form; filing the
+engine's dual inside the [n]-part
+would tear the dual from the
+completion it is the dual of, and
+lose the injection and the
+embedding with it.
+(iii) 1.2.1047, the Jacquet module
+of an admissible (g,K)-module,
+into 1.2.962, the generalized
+Jacquet modules: the plain functor
+against its twisted generalization.
+Held apart. The newer scroll files
+the first volume's Chapter 4
+engine: for a parabolic with
+nilradical n, the module's Jacquet
+module is its coinvariants under
+n — the quotient by the closure of
+n's action — the construction that
+passes from a representation of G
+to a representation of the Levi
+factor, along which asymptotics
+are read; section 4.2's three
+applications stand on it, among
+them the embedding coresolution
+(1.2.1048), and the asymptotic arc
+of the book's fourth chapter
+(1.2.1049) runs off it. The held
+scroll is Abe's Definition 2.1:
+the generalized Jacquet modules
+are two spaces of generalized
+eta-eigenvectors for n_0, inside
+the continuous dual V' and inside
+the algebraic dual of the K-finite
+part — one condition, annihilation
+by some power of the ideal Ker eta
+in U(n_0) — and at eta = 0 the
+construction is conservative at
+its origin: J^0_0(V) is
+Casselman's Jacquet module J*(V)
+itself, by Wallach's automatic
+continuity theorem. The two
+constructions stand on opposite
+sides of duality: the newer
+divides out, the held selects
+within; and what the generalization
+recovers at zero is the dual-side
+Jacquet module, not the coinvariant
+quotient the book's chapter
+builds. Filing the quotient inside
+the generalization would lose the
+coinvariant construction and the
+asymptotics it engines; filing the
+generalization inside the quotient
+would lose the character eta, the
+two dual variants and the
+one-condition form.
+(iv) 1.2.1064, leading exponents
+coincide, and the temperedness
+criterion, into 1.2.1024, the
+theory of the leading term: the
+leading-exponent complex in two
+books. Held apart. The newer
+scroll files Paper 095's Theorem
+8.1 and Corollary 8.10: the set of
+leading character exponents of V
+along P coincides with the set of
+leading homology exponents — the
+labels of the n-homology's
+a-eigenspaces (1.2.1056) — and at
+a leading exponent the character's
+leading term is the zeroth
+homology's; with Corollary 8.3,
+the matrix-coefficient exponents
+agree as well (on Milicic's
+characterization), Corollary 8.4,
+semisimplification changes nothing,
+and Corollary 8.10: V is tempered
+if and only if its character has
+order of growth zero, and its
+matrix coefficients lie in L^p(G)
+if and only if the character's
+order of growth is less than
+1 - 2/p — Harish-Chandra's and
+Trombi's tempered estimates,
+recovered as corollaries of the
+identity the paper proves. The
+held scroll is the second volume's
+Chapter 12, filed at contents
+level from the printed contents
+and the citing record: matrix
+coefficients expand along a
+parabolic's split torus in
+exponents with polynomial
+coefficients, and the leading
+term, the term of slowest decay,
+carries the representation's
+position in the spectrum — 'no
+statement of its theorems is
+filed', by the scroll's own terms.
+Filing the identification inside
+the chapter would lose the theorem
+and the temperedness criterion;
+filing the chapter inside the
+identification would put theorem
+statements into a scroll whose
+filing is contents-level by its
+own terms.
+(v) 1.2.1057, the homology groups
+are Harish-Chandra modules for the
+Levi, into 1.2.1014, the u-homology
+as a finite-dimensional module:
+the homology's category standing
+in two forms. Held apart. The
+newer scroll files Proposition
+2.24: at a general parabolic, the
+n-homology and n-cohomology
+groups of V become Harish-Chandra
+modules for MA — proved by
+resolving V by free U(p)-modules
+of finite rank, possible by the
+finite generation of 1.2.1058,
+identifying H_p(n, V) with the
+homology of the coinvariant
+complex (2.26), and checking the
+four Harish-Chandra conditions on
+the complex's terms, the
+center-finiteness carried across
+by Lemma 2.21's annihilation
+transport. It is the result
+Chapter 54 spends, twice, for its
+H_i(u, V) standing in HC(l, K_L).
+The held scroll is the remark's
+setup (Paper 090): at a minimal
+parabolic, the u-homology groups
+are finite-dimensional modules
+for the Levi factor — 'evident',
+the paper says, from the Koszul
+complex — the finiteness that
+makes Casselman's theorem a claim
+about maps between
+finite-dimensional modules. The
+two claims differ in conclusion
+and in generality: finite
+dimensionality at the minimal
+parabolic is stronger where it
+holds and silent at a general
+parabolic; the Harish-Chandra
+property at every parabolic is
+the working form the cluster
+spends, and yields no finite
+dimensionality anywhere. Filing
+the proposition inside the setup
+would lose the general-parabolic
+theorem and its resolution proof;
+filing the setup inside the
+proposition would lose the
+finite-dimensionality the
+remark's whole argument runs on.
+Splits: none — no concept of the
+twenty filed by Papers 094 and 095
+is one claim in two seats:
+1.2.1056's vanishing theorem and
+1.2.1061's descent are a theorem
+and the weak form it is deduced
+through, stated and used apart by
+their paper; 1.2.1055's character
+identity and 1.2.1063's Cartan form
+are one identity priced on two
+subgroups, as two theorems (3.6
+and 7.22) of one proof; 1.2.1059's
+[n]-part is one functor, its
+exactness and its cohomology
+computation two lemmas of a single
+construction. The split of
+1.2.884, declined at Passes #43,
+#44, #45, #46, #47, #48 and #49,
+was re-weighed and stands
+declined: the filter's text has
+not changed since Paper 077 and
+nothing in Papers 094 or 095
+touches it — no new evidence
+reopens it.
+Area repair, on the rule 16 audit:
+Paper 093's entry in the path
+(1.5.5) stood as a bare tail block
+— '(1.2.1034-1.2.1044), no
+revision, ...' — with no numbered
+head, where every neighbouring
+entry carries its full numbered
+form; the entries ran 22, then 24.
+The loss was observed at Paper
+094's filing and is verified on
+this pass's bytes. The entry's head and
+body are restored in this pass,
+from Chapter 111's own scrolls, in
+the neighbours' standing form,
+ahead of the surviving tail, whose
+bytes are untouched. The path is
+an index: the repair restores the
+index's pointer for a taking-in
+already filed entire at its
+chapter; no claim's standing
+changes by it.
+Retired: none. The standoff
+companions at 1.5.4 stand at 112.
+State machines stand at 362 (325
+stated, 37 inferred), unchanged —
+no taking-in. Registry entries
+2,408 before and after; the pass's
+trace is this record, the path
+entry at 1.5.5, and the repair
+there. Next
+restructuring pass due at Paper 130
+or 1080 canonical concepts.
 - Pass #49 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 1,044 canonical concepts
@@ -67531,6 +67851,60 @@ the concept ledger reaches 1,033
 Restructuring Pass #48 is NOT
 crossed.
 
+23. Paper 093 (Chapter 111) —
+W. Casselman, 'Canonical
+extensions of Harish-Chandra
+modules to representations of
+G', Canadian Journal of
+Mathematics 41 (1989), no. 3,
+385-438: cluster AR extended to
+thirteen papers — the paper that
+proves the Casselman-Wallach
+globalization theorem, which
+Chapter 54's bibliography
+carries as [Cas89] and its body
+spends once, jointly with
+[Wal92, Chapter 11], for the
+theorem's existence and
+uniqueness, and Paper 086
+spends three times, for the
+very class its generalized
+Jacquet modules are defined on
+(its p. 391) and for the
+principal series' natural
+structure of that kind, filed
+at its source on the full text
+held entire (the published
+paper entire, from the
+publisher's own service):
+moderate growth, the paper's
+form; the Harish-Chandra
+representation of G;
+readability; the n-adic
+completion and its dual; the
+large G-extension; the small
+G-extension and the canonical
+injection; Frobenius
+extensions; regularity; the
+main theorem — every
+Harish-Chandra module is
+regular; the matrix-coefficient
+extensions; and the asymptotic
+expansion of matrix
+coefficients; no held concept
+revised (1.2.500, 1.2.1021 and
+1.2.1022 weighed and held —
+each states its own paper's
+form truly; this paper's
+constructions file beside
+them); cluster J weighed a
+fortieth time and not joined —
+the paper's functors construct
+and compare extensions of the
+judged module itself, no
+verdict consulted inside a
+judged computation. Eleven
+concepts
 (1.2.1034-1.2.1044), no revision,
 no foundation, five questions
 (Q418-Q422). The version of
@@ -67716,12 +68090,67 @@ the 1,060 line set by
 Restructuring Pass #49 IS
 crossed, at the sixth concept.
 
-NEXT: Restructuring Pass #50
-falls due before Paper 096 —
-the 1,060 canonical-concept line
-is crossed at this filing; the
-next paper is Paper 096;
-questions stand open at Q432.
+Restructuring Pass #50 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 1,064
+canonical concepts cross the 1060
+line set by Pass #49, at Paper 095's
+filing. Five merges weighed and held
+apart, each on its record at 1.1.5:
+the [n]-part of the dual against the
+Casselman-Jacquet module as the
+locally nilpotent part — the nearest
+pair the pass weighed, one
+construction standing in two
+standings, kept apart by exactness
+itself (the ancestor's functor is
+exact and computes the dual's whole
+n-cohomology; the descendant's is
+inexact in general, its exactness a
+theorem proved on the Bruhat
+sequences); the [n]-part of the dual
+against the n-adic completion and
+its dual — the same subspace in two
+partnerships, kept apart by the
+completion and its embedding on one
+side and Lemma 2.37 on the other;
+the Jacquet module of an admissible
+(g,K)-module against the generalized
+Jacquet modules — quotient against
+subspace, kept apart by the side of
+duality each construction stands on;
+leading exponents coincide, with the
+temperedness criterion, against the
+theory of the leading term — an
+identification theorem proved from
+Osborne's identity against a chapter
+filed at contents level, kept apart
+by what each filing holds; the
+homology groups as Harish-Chandra
+modules for the Levi against the
+u-homology as a finite-dimensional
+module — kept apart by generality
+itself, the working form at every
+parabolic against the stronger
+finiteness at the minimal one.
+Splits: none. Retired: none. The
+pass also repairs this path: Paper
+093's entry, which stood as a bare
+tail block with no numbered head, is
+restored to its full numbered form
+from Chapter 111's own scrolls, its
+surviving tail untouched. The
+registry stands at 2,408 entries
+and 1,064 concepts, unchanged in
+standing; the pass's trace is its
+record, this entry, and the repair.
+
+NEXT: the next restructuring
+pass (Pass #51) falls due at
+Paper 130 or 1,080 canonical
+concepts; the next paper is
+Paper 096; questions stand
+open at Q432.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
