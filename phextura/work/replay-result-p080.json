@@ -1,0 +1,94 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 2,
+  "removed": 0,
+  "changed_coords": [
+   "1.1.1/1.1.1/1.1.5",
+   "1.1.1/1.1.1/1.5.5"
+  ]
+ },
+ "pre_body": 2120,
+ "post_body": 2135,
+ "inserts": 15,
+ "replaces": 14,
+ "removes": 0,
+ "tx_by_class": {
+  "concept": {
+   "insert": 6,
+   "replace": 1,
+   "remove": 0
+  },
+  "chapter-record": {
+   "insert": 5,
+   "replace": 0,
+   "remove": 0
+  },
+  "author-check": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "synthesis": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "questions": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "standoff": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "narrative": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "source-index": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "oracle-ledger": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "detection-list": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "registry": {
+   "insert": 0,
+   "replace": 3,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 5,
+   "remove": 0
+  }
+ },
+ "compared_same": 2239,
+ "compared_diff": [],
+ "replay_scrolls": 2241,
+ "post_scrolls": 2241,
+ "replay_checksum": "d468562cbdcc4e2b9056393f5a30934e",
+ "post_checksum": "c1a44fcdd5fa0a8718cb4c95c08f4f0b",
+ "new_keys_minted": 9,
+ "bib_inserts": 1,
+ "concepts_after_from_log": 926,
+ "ni_from_log": 0.007019438444924406,
+ "ni_canonical_p080": 0.007019438444924406
+}
