@@ -13,7 +13,7 @@ absorbed as a NATIVE transaction, not by re-conversion:
 the transaction is derived by diffing Body (Collection 1)
 scrolls of the live shadow and the converted post-091
 corpus -- the post-091 corpus here being the FINAL
-post-regen build (research.phext, sha256 bf9cc9e5...) --
+post-regen build (research.phext, sha256 11beda41...) --
 applied as insert/replace operations at coordinates, and
 the derived collections are regenerated the way an
 ingestion must (bibliography inserts, registry

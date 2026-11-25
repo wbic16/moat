@@ -1,6 +1,6 @@
 {
  "source": "/home/hatch/workspace/thirst-quest/p093/after.phext",
- "source_sha256": "bf9cc9e535b9d00a610007b8d15aae088b93c11b8738e66bd50aa11caa326917",
+ "source_sha256": "11beda41b4a75d26e2689629ffc97a82db87cd0f988f1214e57945e999e3b1b6",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -13978,7 +13978,7 @@
   },
   "1.1.1/1.1.1/109.1.6": {
    "cls": "author-check",
-   "src_chars": 1958,
+   "src_chars": 1938,
    "rewrites": 0,
    "key": null
   },
@@ -14009,13 +14009,13 @@
  },
  "rewrites": 21935,
  "out": "work/research-post091.phextura",
- "out_sha256": "c8beaf69caa7ceffec2aaf0ccfaeec5c8d6b71d1b73209521050946620efc611",
- "out_bytes": 7129414,
+ "out_sha256": "53fb2630d23cdf7302c5b980d7cf134d0c009e8cd218a5a5bbf2f9b9b92be06e",
+ "out_bytes": 7129394,
  "out_scrolls": 2450,
  "body_scrolls": 2333,
  "bibentries": 108,
  "keyed_objects": 1736,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 3.48
+ "seconds": 2.33
 }

@@ -325,7 +325,7 @@ it.
 key: section:narrative
 warrant: citation 1.1.1/1.1.1/1.1.2 asserted-by emise basis mvo:synthesis
 tracker-class: narrative
-# World-model narrative — v104 (after Paper 090, 2026-11-25)
+# World-model narrative — v105 (after Paper 091, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3917,6 +3917,45 @@ its citing papers — its body beyond
 p. 140 not being publicly readable.
 The concept ledger reaches 1,016.
 Cluster AR stands at ten papers.
+
+Hundred-and-ninth walk: the theorem
+at its source (Paper 091, Chapter
+109). The queue's rank 61 was a book
+record mined from Chapter 54's
+bibliography — 'N. R. Wallach', a
+title carrying the series tail, its
+form standing in the citing chapter's
+own list as [Wal92] and spent by the
+founding chapter for the theorem its
+objects are defined by. The held
+records named it: Wallach's Real
+Reductive Groups II, Pure and Applied
+Mathematics 132-II (Academic Press,
+1992) — the volume whose eleventh
+chapter proves the Casselman-Wallach
+theorem the comparison country was
+founded spending. The filing holds
+the theorem at its source: the
+equivalence of categories, the
+maximal and minimal globalizations
+in the book's own forms, goodness,
+the automatic continuity theorem,
+moderate growth, the theorem's
+nonlinear generality, and its
+Plancherel chapter with the error
+its author repaired himself. The
+theory files as nine concepts
+(1.2.1017-1.2.1025); no held concept
+is revised. The filing is made on a
+partial text — the author's own
+exposition of the book's central
+chapter, the book's printed record,
+and its citing papers — the book's
+body not being publicly readable.
+The concept ledger reaches 1,025,
+crossing the 1,020 line at the
+filing's fourth concept. Cluster AR
+stands at eleven papers.
 @index
 key: section:source-index
 warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:verified
@@ -5236,7 +5275,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.
 @ledger
 key: section:oracle-ledger
 warrant: measurement 1.1.1/1.1.1/1.1.4 1.1.1/1.1.1/1.1.1 asserted-by emise basis mvo:estimate
@@ -7807,6 +7846,32 @@ revision, no foundation, five
 questions (Q403-Q407), three
 machines. The concept ledger reaches
 1,016.
+Paper 091 — Nolan R. Wallach (1992),
+'Real Reductive Groups II', Pure and
+Applied Mathematics, vol. 132-II,
+Academic Press, Boston, MA —
+identified from the queue's rank-61
+work record (w:wallach|1992), the
+form Chapter 54's bibliography cites
+as [Wal92], its body spending it for
+the Casselman-Wallach globalization
+theorem of its Chapter 11, and Paper
+082's text citing it as [Wa92] five
+times by section; filed as Chapter
+109, cluster AR's eleventh paper, on
+a partial text (the author's own
+exposition of the book's Chapter 11,
+arXiv:1403.3658v2; the book's printed
+contents and catalogue record; the
+repair record, arXiv:1705.06787; and
+the citing records). Nine concepts
+(1.2.1017-1.2.1025), no revision, no
+foundation, five questions
+(Q408-Q412), two machines. The
+concept ledger reaches 1,025 — the
+1,020 line is crossed at the filing's
+fourth concept, and Restructuring
+Pass #48 stands due before Paper 092.
 @index
 key: section:concept-map
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -10773,7 +10838,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1016 canonical concepts after Paper 090)
+CLUSTERS (1025 canonical concepts after Paper 091)
 A. Organization & markets (Paper 001) — 1.1.1/1.1.1/1.2.1-1.1.1/1.1.1/1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -13331,7 +13396,36 @@ descent reaches the relay itself:
 beneath the filtration (Chapter 107)
 stands the transport between the two
 completions that every comparison in
-the country quietly assumes.
+the country quietly assumes.Paper 091 extends the cluster (Chapter
+109): 1.2.1017 the Casselman-Wallach
+theorem as proved in the book;
+1.2.1018 the maximal globalization,
+the book's form; 1.2.1019 the minimal
+globalization, the book's form;
+1.2.1020 goodness; 1.2.1021 the
+automatic continuity theorem;
+1.2.1022 moderate growth and
+HF^mod(G); 1.2.1023 the theorem's
+nonlinear generality; 1.2.1024 the
+theory of the leading term; 1.2.1025
+the Plancherel chapter and its
+recorded error — the theorem the
+cluster was founded spending, filed
+at its source: the book Chapter 54's
+bibliography carries as [Wal92] and
+its body spends for the globalization
+guarantee its founding objects are
+defined by (1.1.1/1.1.1/1.2.496, 1.1.1/1.1.1/1.2.500), Paper
+082 spends five times by section
+(Lemma 11.5.2, Section 11.8, Theorem
+11.6.7), and Paper 090's frame names
+for the smooth globalization's study
+(1.2.1009). The cluster's descent
+reaches the ground: beneath the relay
+(Chapter 108) stands the theorem that
+makes the two completions one, proved
+for the nonlinear groups no other
+proof of the era reaches.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -17848,6 +17942,23 @@ Proposition 3 the founding chapter
 spends). Check #98: NO EVIDENCE for
 Taylor; Hecht's standing recorded,
 none added (108.1.6).
+
+— and Paper 091's case (Nolan R.
+Wallach: the inverse of the usual
+shape — the surname standing 127
+times in the book before his own
+filing, on the theorem that bears
+it, on two queued volumes and on the
+would-be frontier, while the full
+name stood nowhere at all, the
+bibliographies knowing only 'N. R.
+Wallach'; the work itself stood in
+the book as queue rank 61 out of
+Chapter 54's bibliography and as the
+guarantee inside the founding
+chapter's definitions). Check #99:
+NO EVIDENCE; the standing recorded,
+none added (109.1.6).
 @definition
 key: concept:intelligence-economic-definition
 warrant: citation px2:corpus:research#bibentry:arxiv-2611-05417 asserted-by emise basis mvo:attributed
@@ -49773,6 +49884,313 @@ the remark documents, before the
 later filings (Papers 084 and 036)
 re-proved its pieces their own way.
 Source: Paper 090. NEW in Paper 090.
+@definition
+key: concept:the-casselman-wallach
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the Casselman-Wallach
+theorem as proved in the book — the
+main theorem of Paper 091 (its
+Chapter 11, 'the proof of the main
+theorem' at its section 11.7). For a
+real reductive group G in the
+Borel-Wallach class, the functor
+V → V_K from the category HF^mod(G)
+of smooth Frechet representations of
+moderate growth (1.2.1022) to the
+category of admissible finitely
+generated (g,K)-modules is an
+equivalence of categories: every
+such module has a completion in
+HF^mod(G), unique up to isomorphism,
+and every morphism between
+completions comes from a morphism of
+modules, extending continuously with
+closed image a direct summand. The
+book's proof builds the completion
+twice — maximally (1.2.1018) and
+minimally (1.2.1019) — and shows the
+two agree on every module (1.2.1020).
+The theorem is the guarantee the
+founding chapter spends (1.1.1/1.1.1/1.2.496,
+1.1.1/1.1.1/1.2.500) and the unique reference for
+the general, nonlinear case
+(1.2.1023). Filed from the author's
+own exposition of the book's proof;
+the statement as the book's own is
+attributed to that account.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-maximal-globalization
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the maximal globalization,
+the book's form — the left exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.6). For an admissible
+(g,K)-module V and a maximal
+parabolic P with Levi decomposition,
+form the algebraic globalization
+Ind_P(V/n^k V) for large k; the
+maximal globalization V^max is the
+closure of the image of T_{k0}(V) —
+the K-finite vectors, embedded by
+the canonical map — in that induced
+globalization, with the induced
+Frechet topology. Its existence as an
+object of HF^mod(G) with V^max_K = V
+rests on the automatic continuity
+theorem (1.2.1021): every
+(g,K)-homomorphism into V from a
+module with its canonical topology is
+continuous for it. Left exactness is
+its character: submodules complete
+to subrepresentations. One of the
+book's two completions whose
+agreement is the theorem (1.2.1017);
+filed beside the frame of 1.2.1009,
+from the author's exposition of the
+book's construction.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-minimal-globalization-2
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the minimal globalization,
+the book's form — the right exact
+functor of Paper 091 (its Chapter 11,
+sections 11.5-11.7). For an admissible
+(g,K)-module V, let V*_mod be the
+continuous linear functionals on a
+completion satisfying the moderate-
+growth bound (the exposition's
+Theorem 2 condition), and let V^,
+the conjugate dual module, be the
+(g,K)-module built from them; the
+minimal globalization V^min is the
+completion whose conjugate dual
+recovers V — V^min_K is isomorphic
+to the double conjugate dual of V.
+Right exactness is its character:
+quotients of V complete to quotients.
+The book's argument for it is the
+one its author later called 'rather
+convoluted', with 'misprints in
+unfortunate places' (Q409); the
+exposition rebuilds it through the
+conjugate-dual construction and an
+elementary proof of its key lemma,
+which it locates at the book's
+pp. 91-93. One of the book's two
+completions whose agreement is the
+theorem (1.2.1017); filed beside the
+frame of 1.2.1009, from the author's
+exposition.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:goodness-the-property-of
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: goodness — the property of
+Paper 091 on which its main theorem
+turns (its Chapter 11, section 11.7).
+An admissible (g,K)-module V is good
+if its maximal and minimal
+globalizations (1.2.1018, 1.2.1019)
+are isomorphic in HF^mod(G) — the two
+completions, built from opposite
+ends, agree. Goodness is functorial:
+the conjugate dual of a good module
+is good, summands and subquotients
+of good modules are good (the book's
+11.7.2), modules parabolically
+induced from good Levi modules are
+good (11.7.3), and square-integrable
+modules are good (11.7.4), hence the
+tempered spectrum is good. The
+proof's third step — every V is good
+— closes by induction on the
+module's length through the Langlands
+quotient theorem and Casselman's
+deformation argument, the endgame
+the exposition defers to Casselman's
+cleaner version. With goodness
+universal, the common completion is
+the Casselman-Wallach globalization
+and the theorem (1.2.1017) is proved.
+Filed from the author's exposition
+of the book's section 11.7.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-automatic-continuity
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the automatic continuity
+theorem — the keystone lemma of
+Paper 091 (its Chapter 11, section
+11.4; the book's Theorem 11.4.1). If
+V is an admissible (g,K)-module and
+(π, H) a smooth Frechet representation
+of moderate growth, then every
+(g,K)-homomorphism from V to the
+K-finite vectors of H is automatically
+continuous when V carries its
+canonical topology — continuity is
+not a hypothesis to check but a
+consequence of admissibility. Its
+proof runs through representations
+with small K-types and prescribed
+central character (the book's 11.8.2
+result) and a lemma of Kostant (the
+book's Lemma 11.4.5). The exposition
+credits the argument to Casselman,
+unpublished. In the book's proof it
+is what makes the maximal
+globalization exist (1.2.1018): the
+canonical map from a module into its
+induced globalization is continuous
+because every such map is. Filed
+from the author's exposition, which
+states it as the book's theorem.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:moderate-growth-and-the
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: moderate growth and the
+category HF^mod(G) — the analytic
+side of Paper 091's equivalence
+(1.2.1017). A smooth Frechet
+representation (π, H) of a real
+reductive group G is of moderate
+growth if there is an exponent d and
+for each x in U(g) a constant with
+the seminorm estimate ||π(g)xv||
+bounded by C||g||^d|v| across G —
+polynomial growth of the action
+against the group's own norm.
+HF^mod(G) is the category of such
+representations whose K-finite
+vectors are admissible and finitely
+generated, with continuous
+G-morphisms; it is the smallest
+analytic category in which the
+Harish-Chandra modules can be
+completed, and the growth condition
+is what the completion's uniqueness
+runs on. The condition is the one
+the citing chapters spend (Paper 082
+cites this book for the seminorms
+'fundamental to the theory of
+representations of moderate growth').
+Filed from the author's exposition
+of the book's framework.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-theorems-nonlinear
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the theorem's nonlinear
+generality — Paper 091's own
+contribution beyond its sources. The
+Casselman-Wallach theorem (1.2.1017)
+was proved three times in the era:
+by Casselman (1989, queue rank 63),
+by Bernstein and Krotz (would-be
+679), and in this book. The first two
+proofs, in the exposition's words,
+'only apply to linear groups'. The
+book's proof covers the full
+Borel-Wallach class of real reductive
+groups, including the nonlinear
+covering groups — the metaplectic
+and metalinear groups are its named
+examples — whose representation
+theory the linear proofs cannot
+reach. The exposition's verdict
+stands as the concept's second half:
+the book, out of print, remains 'the
+unique reference for the general
+result'. The generality is why the
+citing chapters cite the book rather
+than the article: Paper 036's groups
+are linear, but the guarantee it
+quotes is stated here without that
+restriction. Filed from the author's
+exposition; the claim of uniqueness
+is the author's, attributed.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-theory-of-the-leading
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the theory of the leading
+term — Paper 091's Chapter 12, filed
+at contents level. The chapter
+develops the asymptotic theory of
+matrix coefficients of admissible
+representations: along a parabolic's
+split torus, a matrix coefficient
+expands in exponents with polynomial
+coefficients, and its leading term —
+the term of slowest decay — carries
+the representation's position in the
+spectrum (the theory the author's
+1983 paper, at would-be rank 667,
+began, and the one the founding
+chapter's leading exponents,
+Casselman criteria and Jacquet-module
+machinery all descend from). It is
+the middle panel of the book's
+second half: the completions of
+Chapter 11 make the representations,
+the leading term reads their
+behaviour at infinity, and the
+Plancherel theorem of Chapter 13
+(1.2.1025) integrates them. Filed
+from the book's printed contents and
+the citing record only; the
+chapter's text is unheld, and no
+statement of its theorems is filed.
+Source: Paper 091. NEW in Paper 091.
+@definition
+key: concept:the-plancherel-chapter-and
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
+tracker-class: concept
+Concept: the Plancherel chapter and
+its recorded error — Paper 091's
+Chapter 13, 'The Harish-Chandra
+Plancherel Theorem', filed at
+contents level with its defect. The
+chapter gives the book's independent
+treatment of Harish-Chandra's
+Plancherel decomposition, closing
+with the Plancherel theorem for
+L2(G/K) at its section 13.8. Its
+Whittaker side carries an error the
+author himself records: his 2017
+paper 'On the Whittaker Plancherel
+theorem for real reductive groups'
+(arXiv:1705.06787) states that its
+proof 'follows the basic ideas in
+the author's original attempt in his
+second volume on real reductive
+groups' and that 'an error in the
+calculation of the Whittaker
+transform of a Harish-Chandra wave
+packet is fixed using a result of
+Raphael Beuzart-Plessis'; van den
+Ban's recorded talks name the same
+defect ('relies on erroneous
+estimate') and the same repair. The
+concept files the chapter and the
+repair as one object: the theorem
+stands, one calculation inside its
+original proof does not, and the
+fix is the author's own. Q411 keeps
+the error's reach under standing
+check.
+Source: Paper 091. NEW in Paper 091.
 @index
 key: section:foundations-layer
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -57123,6 +57541,28 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 091 draws no vectors and updates
+none. Nolan R. Wallach enters no new
+drawing — he stands in the book
+already, deeper than any name the
+walk has filed on: the theorem's
+second name, two volumes in the
+queue, the frontier's neighbour at
+every third placing, his full name
+absent only because the field cites
+him by initials and by the compound
+his theorem made. The book holds
+Wallach first as the ground the
+comparison country stands on — the
+guarantee inside its founding
+definitions, filed fifty-five
+chapters after the chapter that
+spends it. This filing's increments
+are carried whole by the chapter
+(True +2, Unknown +16) on the
+standing basis, awaiting a first
+drawing of the new shape.
+
 Paper 090 draws no vectors and updates
 none. Joseph L. Taylor enters undrawn,
 awaiting a first drawing of his own;
@@ -59508,6 +59948,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/107.1.6 — Paper 089 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the authors new to the book as researchers by full name (William Casselman, Henryk Hecht and Dragan Milicic, their full names standing nowhere in the built tracker before this filing, the surnames standing 250, 32 and 15 times inside the cluster's citations and concept names), entered fresh at 1.1.1/1.1.1/1.5.6, not drawn; the work itself already standing in the book as queue rank 59 out of the founding chapter's bibliography, as Paper 083's reference [8] and as the third member of the founding chapter's Borel-lemma trio -- the cluster spending this filing's construction for fifty-three chapters before the walk reached it [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/108.1.3 — Paper 090 house check: the held text recomputed by Emise on 2026-11-25 (thirty-five declarations through the house pre-processor, thirty-five pass -- the identity self-stamped in the held pages (the title, the two authors' full names, the volume's footer and imprint year), the version closing against the publisher's chapter record (its DOI, the editors, the citation form, the eight references) and the citing records (Chapter 54's [HT98] in the proceedings form entire and its body's two spends standing; Paper 084's [12] and its recall of the proof entire; Paper 085 not citing the work), the three numbered results standing once each with the reduction between them, the bibliography's eight closing as one in-queue, five already standing at the would-be frontier and two new, the frontier hand-verified entire after the tool's 0/0/0, the queue preserved with rank 60 queued and cited by Chapter 54; and the hand checks -- the census cross-check, the publisher's record, the citing chain, the frontier standings re-verified, the author's standings) -- with the check working as designed against the held record: the extraction's degraded glyphs and the text's generalized/generalised split standing in it, filed at 108.1.4, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/108.1.6 — Paper 090 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the check splits -- Henryk Hecht already standing in the book as a researcher (a co-author of Paper 089, his full name standing six times before this filing), Joseph L. Taylor new to the book by full name (standing nowhere in the built tracker before this filing, the surname's thirty-one standings other men's and the calculus's, his own initials once inside Paper 085's bibliography for his notes), entered fresh at 1.1.1/1.1.1/1.5.6, not drawn; the work itself already standing in the book as queue rank 60 out of the founding chapter's bibliography, as Paper 084's reference [12], and as the deduction and the Proposition 3 the founding chapter spends [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.3 — Paper 091 house check: the held record recomputed by Emise on 2026-11-25 (forty-eight declarations through the house pre-processor, forty-eight pass -- the identity closing field for field across the citing bibliographies and the author's collected reference, the catalogue data standing, the exposition's section citations closing against the book's printed contents and the citing records' spends, the theorem and its third step closing as the exposition's Theorems 1 and 19, the repair record closing in the author's own words with van den Ban's independent testimony, the bibliography's fifteen closing as two already standing, one in-queue, the work itself with its first volume and eleven new, the frontier hand-verified entire after the tool's 0/0/0, the queue preserved with rank 61 queued and cited by Chapter 54; and the hand checks -- the held-record hashes, the queue record's fields, the frontier standings re-verified, the author's standings, the filing arithmetic) -- with the check working as designed against the held record: the exposition's misprints of its dedicatee and its terms, the contents' Sterling for Stirling, the page-range split on Casselman's paper, and the author's own verdict on the book standing in it, filed at 109.1.4, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.6 — Paper 091 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the check records a standing and adds none -- Nolan R. Wallach already standing in the book as a cited author 127 times by surname before this filing (the theorem's name, the queued volumes at ranks 61 and 64, the would-be frontier), his full name standing nowhere before this filing (the initials form four times, in bibliographies), no new researcher entered at 1.1.1/1.1.1/1.5.6 and none drawn; the work itself already standing in the book as queue rank 61 out of the founding chapter's bibliography, as Paper 082's [Wa92] spent five times by section, and as the guarantee inside the founding chapter's definitions [verified]
 @registry
 key: section:registry-false
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -60536,6 +60978,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1014 — Concept: the u-homology as a [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1015 — Concept: the remark's scope — what [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1016 — Concept: the unpublished theorem's [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1017 — Concept: the Casselman-Wallach [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1018 — Concept: the maximal globalization, [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1019 — Concept: the minimal globalization, [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1020 — Concept: goodness — the property of [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1021 — Concept: the automatic continuity [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1022 — Concept: moderate growth and the [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1023 — Concept: the theorem's nonlinear [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1024 — Concept: the theory of the leading [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.1025 — Concept: the Plancherel chapter and [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -61181,6 +61632,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/108.2.1 — 108.2.1 — Synthesis: the deduction at its source [synthesis] [synthesis]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/108.2.2 — 108.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/108.3.1 — 108.3.1 — References (8) and the frontier [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.1 — Paper 091 delta: the Real Reductive Groups II book (Wallach) -- the work the queue carried as a work record (rank 61, w:wallach|1992, its title carrying the series tail and its author standing as initials, cited by Chapter 54), identified as Chapter 54's bibliography entry [Wal92] (Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992), spent by that chapter's body for the Casselman-Wallach globalization theorem of its Chapter 11 -- the guarantee its founding objects (1.1.1/1.1.1/1.2.496, 1.1.1/1.1.1/1.2.500) are defined by -- and carried by Paper 082 as [Wa92], spent five times in its body by section (Lemma 11.5.2, Section 11.8, Theorem 11.6.7), and by Paper 084 as its reference [21] -- and filed at its source: the Casselman-Wallach theorem as an equivalence of categories, the maximal and minimal globalizations in the book's forms, goodness, the automatic continuity theorem, moderate growth and HF^mod(G), the theorem's nonlinear generality, the theory of the leading term at contents level, and the Plancherel chapter with its recorded error -- nine concepts (1.2.1017-1.2.1025), no held concept revised (1.1.1/1.1.1/1.2.496, 1.1.1/1.1.1/1.2.500 and 1.2.1009 weighed and held: each states its own paper's construction truly and names this book only as the guarantee it points to; the book's constructions are filed here, not read back into the descendants), no foundation laid, cluster AR extended (its eleventh paper; the theorem the cluster's founding chapter spends, the founding chapter citing this book for its guarantee), cluster J weighed a thirty-eighth time and not joined (the book's two completions are built from the module itself -- its induced globalization, its conjugate dual -- and their agreement is a property proved of the object; no mechanism consults a reference distinct from the judged object for a verdict spent inside the computation; no testimony on Q288, Q323 untouched; 1.1.1/1.1.1/1.2.716 remains J's only resident), the infrastructure alternative declined a twenty-second time under Chapter 84's restated condition, two claims by receipt (the house check at 109.1.3 -- forty-eight declarations, forty-eight pass, and twenty-seven hand checks beside them; the author check at 109.1.6), queue rank 61 of the reference frontier, leg 55 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON A PARTIAL TEXT: the author's own exposition of the book's Chapter 11 entire (arXiv:1403.3658v2), the book's printed contents and catalogue record, the repair record (arXiv:1705.06787), and the two citing records entire, the book's body not publicly readable in any reachable sanctioned form, the held scope stated at 109.1.1 -- the concept ledger reaching 1,025 canonical concepts, the 1,020 line set by Restructuring Pass #47 CROSSED at this filing's fourth concept (1.2.1020, goodness), Restructuring Pass #48 standing due before Paper 092 [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.2 — 109.1.2 — The formal core: one theorem, two completions [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.4 — 109.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.1.5 — 109.1.5 — Open questions left by Paper 091 [open]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.2.1 — 109.2.1 — Synthesis: the theorem at its source [synthesis] [synthesis]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.2.2 — 109.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/109.3.1 — 109.3.1 — References (15) and the frontier [attributed]
 @registry
 key: section:registry-fiction
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -66083,6 +66541,24 @@ complex — finite-dimensional
 Levi-modules on both completions,
 the maps between them the comparison
 theorem's whole content).
+
+Paper 091's machines (Chapter 109):
+the maximal globalization functor
+(any admissible (g,K)-module to the
+closure of its K-finite vectors in
+the induced globalization from a
+maximal parabolic — left exact, its
+existence resting on the automatic
+continuity theorem, and the
+theorem's source side); the minimal
+globalization functor (any admissible
+(g,K)-module to the completion its
+conjugate dual determines — right
+exact, built from the moderate-growth
+functionals, and the theorem's target
+side; the pair's agreement on every
+module is the Casselman-Wallach
+theorem itself).
 @area
 key: section:area-statements
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -66506,43 +66982,44 @@ its home), the refinement loop (1.1.1/1.1.1/48.1.2,
 stated in the literature), and the two-model
 reader (1.1.1/1.1.1/48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 090
+# 1.6.5 — The tally at Paper 091
 
-THE REGISTRY: 2,315 entries. True 656
-(stipulated 454, verified 202);
-Unknown 1,650 (attributed 1,497, open
-80, synthesis 71, estimate 2); False
+THE REGISTRY: 2,333 entries. True 658
+(stipulated 454, verified 204);
+Unknown 1,666 (attributed 1,508, open
+81, synthesis 75, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.1016 — 1,016 canonical
+stands at 1.2.1025 — 1,025 canonical
 concepts over 381 foundations. State
-machines: 349 held (312 stated, 37
+machines: 351 held (314 stated, 37
 inferred).
 
 THE RESEARCHERS: 489 named and six
 companies; 461 stand across the
-ninety papers. Paper 090's increment:
-one new name — Joseph L. Taylor
-enters with this filing, the second
-author of the remark the comparison
-cluster was founded spending, his
-full name standing nowhere in the
-book before it while his deduction
-ran inside the founding chapter's
-proof; his co-author Henryk Hecht
-already stands, entered at Paper
-089. The increments (True +1,
-Unknown +14) are carried whole by
-the new author, on the standing basis
-(nine concepts attributed, five
-questions open, the house check
-verified).
+ninety-one papers. Paper 091's
+increment: no new name — the filing's
+author already stands in the book
+127 times over (the surname carried
+by the theorem, two queued volumes,
+and the would-be frontier), his full
+name standing 0 times before this
+filing and entering its prose only
+here, from his own later paper's
+title page; his check is clean and
+adds no standing. The increments
+(True +2, Unknown +16) are carried by
+the chapter itself, on the standing
+basis (nine concepts attributed, five
+questions open, the house check and
+the author check verified).
 
-Paper 090 draws no vectors and updates
-none. Taylor enters undrawn, awaiting
-a first drawing of his own. This
+Paper 091 draws no vectors and updates
+none. No author enters with this
+filing; the ledger's growth is the
+theorem's, not a roster's. This
 filing's increments are carried whole
-by the new author (True +1, Unknown
-+14) on the standing basis, awaiting a
+by the chapter (True +2, Unknown +16)
+on the standing basis, awaiting a
 first drawing of the new shape.
 @area
 key: section:area-reference
@@ -67289,7 +67766,46 @@ held in its chapter record — and the
 frontier tool returned 0 in-queue /
 0 probable / 0 new, corrected entire
 by hand against the queue and the
-would-be pool.
+would-be pool. Paper 091's frontier (109.3.1):
+fifteen references — the bibliography
+of the author's exposition of the
+book's central chapter, the book's
+own bibliography not being held —
+two already standing at the walk's
+would-be frontier from Paper 086's
+chapter (Bernstein-Krotz's smooth
+Frechet globalizations at 679;
+Borel-Wallach's Continuous cohomology
+at 681, in its second edition), one
+already queued (rank 63 — Casselman's
+Canonical extensions, the list's
+[C]), the list's joint entry being
+the work itself with its first volume
+(this volume at rank 61, the first
+in-queue at rank 64), and eleven new
+at would-be ranks 724-734, continuing
+the cluster's frontier sequence from
+Paper 090's 722-723 (Folland's
+abstract harmonic analysis at 724 —
+not the queue's two other Folland
+books at ranks 139 and 162; Kostant
+1969 at 725; Langlands' functional
+equations at 726; Lee's small K-types
+thesis at 727; Oshima-Sekiguchi at
+728; Schiffmann at 729; Schwartz's
+vector-valued functions at 730;
+Treves 1967 at 731; Vogan-Wallach's
+intertwining operators at 732; van
+der Noort's thesis at 733; the
+author's own announced geometric
+invariant theory at 734). The refs
+leg yielded 0 on the held text — the
+list is keyed by bracketed initials,
+not numbered — and the frontier tool
+returned 0 in-queue / 0 probable /
+0 new, corrected entire by hand
+against the queue and the would-be
+pool.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.1.1/1.1.1/1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -67310,7 +67826,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.1.1/1.1.1/1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 1.1.1/1.1.1/2.3.1,
-1.1.1/1.1.1/3.3.1, and so on to 108.3.1 — 107 of them). The raw
+1.1.1/1.1.1/3.3.1, and so on to 109.3.1 — 108 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -70115,11 +70631,58 @@ concept ledger reaches 1,016 — the
 1,020 line set by Restructuring
 Pass #47 is not crossed, four short.
 
-NEXT: the next paper is Paper 091;
-the next restructuring pass falls
-due at Paper 115 or 1,020 canonical
-concepts, whichever a filing reaches
-first; questions stand open at Q407.
+21. Paper 091 (Chapter 109) — Nolan
+R. Wallach, 'Real Reductive Groups
+II', Pure and Applied Mathematics
+132-II (Academic Press, 1992):
+cluster AR extended to eleven papers
+— the book Chapter 54's bibliography
+carries as [Wal92] and its body
+spends for the Casselman-Wallach
+globalization theorem, and Paper 082
+carries as [Wa92] and spends five
+times by section, filed at its
+source on a partial text (the
+author's own exposition of its
+Chapter 11, the book's printed
+record, and the citing records; the
+book's body is not publicly
+readable): the theorem as an
+equivalence of categories, the
+maximal and minimal globalizations
+in the book's forms, goodness, the
+automatic continuity theorem,
+moderate growth, the theorem's
+nonlinear generality, the leading
+term at contents level, and the
+Plancherel chapter with its recorded
+error; no held concept revised
+(1.1.1/1.1.1/1.2.496, 1.1.1/1.1.1/1.2.500 and 1.2.1009 weighed
+and held — each states its own
+paper's construction truly and names
+this book only as the guarantee it
+points to; the book's constructions
+file beside them, not read back into
+them); cluster J weighed a
+thirty-eighth time and not joined —
+two completions built from the module
+itself, no verdict consulted inside
+a judged computation. Nine concepts
+(1.2.1017-1.2.1025), no revision, no
+foundation, five questions
+(Q408-Q412). The version of record
+is the published book itself (ISBN
+0-12-732961-7), and the concept
+ledger reaches 1,025 — the 1,020
+line set by Restructuring Pass #47
+is CROSSED at this filing's fourth
+concept (1.2.1020, goodness).
+
+NEXT: the next paper is Paper 092;
+Restructuring Pass #48 stands due
+before it, the 1,020-concept line
+having been crossed at Paper 091;
+questions stand open at Q412.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -74099,8 +74662,10 @@ PAPER 089 — William Casselman, Henryk Hecht and Dragan Milicic (three authors;
 
 PAPER 090 — Henryk Hecht and Joseph L. Taylor (two authors; the check splits — Hecht already stands in the book as a co-author of Paper 089, entered at its check, his full name standing 6 times before this filing and his surname 58; Taylor new to the book by full name — 'Joseph Taylor' and 'Joseph L. Taylor' stood 0 times, the initials form once, inside Paper 085's bibliography for his own notes on locally convex spaces, and the surname's 31 standings otherwise other men's and the calculus's). The new author, carried whole: True +1, Unknown +14 (nine concepts, five questions).
 
+PAPER 091 — Nolan R. Wallach (one author; the check records a standing, not an entry — the surname stood 127 times before this filing, carried by the Casselman-Wallach theorem's name, by the two queued volumes at ranks 61 and 64, and by the would-be frontier; the full name 'Nolan Wallach' and 'Nolan R. Wallach' stood 0 times, the initials form 'N. R. Wallach' 4 times, in bibliographies; no tie to phext found). No new author is carried: the filing's increments (True +2, Unknown +16) stand on the chapter's own basis (nine concepts attributed, five questions open, house check and author check verified).
+
 THE COUNT: 489 named researchers and six companies — 459
-across the 90 papers and Fringe F001; 38 named for the studies
+across the 91 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -74117,10 +74682,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 98 checks stand run
+S002 and the long tail of Study S005. 99 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089 and 090, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090 and 091, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 @prose
@@ -139661,6 +140226,726 @@ Restructuring Pass #47 set beside
 Paper 115: whichever the walk's order
 reaches first, the pass stands due
 when a filing crosses it.
+@delta
+key: section:chapter-109
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+# Chapter 109 — Paper 091: Real Reductive Groups II (Wallach)
+
+Paper 091 is Nolan R. Wallach, Real
+Reductive Groups II, Pure and Applied
+Mathematics, vol. 132-II, Academic
+Press, Boston, MA, 1992 (ISBN
+0-12-732961-7) — the second volume of
+the author's two-volume treatise, its
+chapters numbered on from the first
+volume's: Chapter 10, Intertwining
+Operators; Chapter 11, Completions of
+Admissible (g,K)-Modules; Chapter 12,
+The Theory of the Leading Term;
+Chapter 13, The Harish-Chandra
+Plancherel Theorem; Chapter 14,
+Abstract Representation Theory. The
+work the queue carried as a work
+record (rank 61, key w:wallach|1992,
+its title carrying the series tail
+and its author standing as initials,
+cited by Chapter 54), identified on
+held records entire: Chapter 54's
+bibliography carries it as [Wal92],
+and its body spends it for the
+theorem the founding chapter's
+objects are defined by — 'write W^∞
+for its Casselman-Wallach
+globalization, whose existence and
+uniqueness are guaranteed by the
+Casselman-Wallach globalization
+theorem [Cas89] and [Wal92, Chapter
+11]'. Paper 082's text carries it as
+[Wa92] and spends it five times in
+its body, by section: Lemma 11.5.2,
+Section 11.8, Theorem 11.6.7 — all
+inside the completions chapter.
+Paper 084's frontier carries it as
+its reference [21].
+FILED ON A PARTIAL TEXT, under the
+partial-text clause on the Papers 081
+and 090 precedents: the book's body
+is not publicly readable in any
+reachable sanctioned form (no arXiv
+form of a 1992 book; the one archive
+copy lending-restricted; the only
+full-text mirror an unsanctioned scan,
+not used — the location trail stands
+in the pass's record). Held entire:
+the author's own later exposition of
+the book's central chapter — 'Frechet
+completions of moderate growth'
+(arXiv:1403.3658v2, 2014), written, in
+its abstract's words, 'to give a
+guide to the proof of the (so-called)
+Casselman-Wallach theorem as it
+appears in Real Reductive Groups II',
+sketching Chapter 11's proof entire
+and citing the book by section
+throughout; the book's record — its
+bibliographic form in three
+witnesses, its catalogue data, its
+printed contents (chapter level
+entire, Chapter 11 at section level),
+its introduction's legible fragments
+on Chapter 11; the author's own
+repair record for Chapter 13
+(arXiv:1705.06787); and the two
+citing records entire. The unheld
+remainder (the book's Chapters 10 and
+12 entire; Chapter 13 beyond its
+repair record; Chapter 14 beyond its
+title and the literature's use of it)
+is named as unheld at 109.1.4; nothing
+in this chapter rests on it.
+@delta
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+# 109.1.2 — The formal core: one theorem, two completions
+
+Concepts and questions introduced by
+Paper 091 are listed at the chapter's
+formal core (this section). Concepts:
+1.2.1017 the Casselman-Wallach
+theorem as proved in the book;
+1.2.1018 the maximal globalization,
+the book's form; 1.2.1019 the minimal
+globalization, the book's form;
+1.2.1020 goodness; 1.2.1021 the
+automatic continuity theorem;
+1.2.1022 moderate growth and the
+category HF^mod(G); 1.2.1023 the
+theorem's nonlinear generality;
+1.2.1024 the theory of the leading
+term; 1.2.1025 the Plancherel chapter
+and its recorded error. Two state
+machines are stated, as the
+exposition presents the book's
+Chapter 11 constructions (the maximal
+globalization functor; the minimal
+globalization functor). The tracker
+now holds 351 (314 stated, 37
+inferred). Questions: Q408-Q412.
+@delta
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:verified
+tracker-class: chapter-record
+# 109.1.3 — House check: what the held record closes
+
+Run against the held record (the
+author's exposition, 69,088 bytes,
+extracted with pdftotext -layout from
+the arXiv PDF; the book's record; the
+repair record; the two citing
+chapters' held texts; and the queue):
+48 harness declarations and 27 hand
+checks, all passing.
+
+What closes entire. The identity:
+three bibliographic witnesses agree
+field for field — Chapter 54's
+[Wal92], Paper 082's [Wa92], and the
+author's own collected reference
+('[RRGI,II] ... Academic Press, San
+Diego, 1988,1992') print the same
+title, series, volume, publisher and
+year; the book's catalogue data (ISBN
+0-12-732961-7, LC 86-32199) stand in
+its front matter as publicly
+surfaced, and the queue's rank-61
+record is the same work (its key,
+its year, its citing chapter). The
+exposition's self-description closes:
+it names itself a guide to the proof
+of the Casselman-Wallach theorem 'as
+it appears in Real Reductive Groups
+II' and cites the book by section
+throughout — Theorem 11.4.1, Lemma
+11.4.5, 11.7.2, 11.7.3, 11.7.4,
+11.8.2, Theorem 11.9.2, and pp. 91-93
+for its Lemma 14's elementary proof —
+every section number inside the
+Chapter 11 the printed contents
+carry, whose own section list (11.1
+Weyl group invariants through 11.10
+Notes, with its four appendices)
+matches each spend: the citing
+records' Lemma 11.5.2 stands in
+section 11.5, Completions of
+(g,K)-modules; their Section 11.8 is
+the contents' action of z(g); their
+Theorem 11.6.7 in 11.6, Analysis of
+completions. The theorem closes: the
+exposition's Theorem 1 states the
+equivalence of categories the citing
+records spend, and its Theorem 19
+closes its own third step ('every V
+is good'). The repair record closes:
+the author's 2017 abstract states the
+error and its fix in his own words,
+and van den Ban's recorded talks
+independently name the same repair.
+The exposition's bibliography closes
+at fifteen entries, each
+hand-classified at 109.3.1.
+
+Designed items, filed as they stand.
+The exposition misprints its own
+dedicatee once: the dedication prints
+'David Vogan' correctly, and its
+first section credits the intertwining
+operators to 'Vogen and me'. Its
+abstract prints 'Berstein' where its
+body and references print Bernstein;
+it prints 'continulation' for
+continuation and 'scaler' for scalar.
+The book's printed contents name
+Appendix 10.A.2 'Some results related
+to Sterling's formula' — Stirling's
+name misprinted in the volume's own
+front matter, as publicly surfaced.
+The exposition prints Casselman's
+1989 pages as 286-320; the
+publisher's record held at Paper 090
+prints 385-438; the queue's rank-63
+record is the same work either way,
+and no filed claim rests on the
+range. Above all, the author's own
+verdict on the book stands in the
+exposition entire: its minimal-
+completion argument 'was rather
+convoluted and had some misprints in
+unfortunate places', and 'Casselman's
+article is more carefully written
+than my development (however, his
+version also has typos)' — the
+defects are the author's testimony,
+filed as such at 109.1.4, not the
+house's inference.
+@delta
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:attributed
+tracker-class: chapter-record
+# 109.1.4 — Caveats
+
+The partial text governs first. This
+filing rests on the author's own
+exposition of the book's Chapter 11,
+the book's printed contents and
+catalogue record, its repair record,
+and the citing papers — the book's
+body is not held, and no concept
+filed here quotes it: every concept
+is filed attributed, on the
+exposition and the record, and the
+two contents-level concepts (1.2.1024,
+1.2.1025) state no more than the
+contents and the repair record carry.
+Chapters 10 and 12 are unheld entire;
+Chapter 13 is held only through its
+repair record; Chapter 14 only
+through its title and the citing
+literature's use of it. Should a
+sanctioned full text surface, the
+chapter stands to be re-read entire
+and this caveat discharged or the
+filing corrected.
+
+The version of record is the
+published book itself, and it rests
+on agreeing witnesses, not on a held
+imprint page: the two citing
+bibliographies, the author's own
+collected reference, and the
+catalogue data in the front matter
+as publicly surfaced (ISBN
+0-12-732961-7, LC 86-32199, the
+series line). The book is out of
+print — the exposition's own words:
+'the unique reference for the general
+result is in a book that is out of
+print' — and the one archive copy is
+lending-restricted. An unsanctioned
+scan mirror exists and was not used:
+the house takes its texts from
+author- or publisher-sanctioned
+sources, and every fact this filing
+needs stands on one.
+
+The book's defects stand on the
+author's testimony, and the filing
+keeps them at that weight: the
+minimal-completion argument 'rather
+convoluted', with 'misprints in
+unfortunate places' (the misprints
+themselves unenumerated — Q409), and
+Chapter 13's Whittaker-transform
+calculation in error, repaired by
+the author himself in 2017 using a
+result of Beuzart-Plessis
+(arXiv:1705.06787), with van den
+Ban's talks recording the same
+estimate as erroneous. No filed claim
+of the tracker rests on the
+unrepaired calculation (Q411 keeps
+the check on the record).
+
+The exposition is a guide, not the
+book: where it compresses (its
+Theorem 6 is the book's 11.8.2
+result; its endgame defers to
+Casselman's cleaner version), the
+filing files the book's shape as the
+exposition reports it and says so.
+Its notation is normalized in the
+filing (the extraction renders the
+two completions' symbols as doubled
+and barred letters; no quotation
+here reproduces an extraction glyph
+as if it were the text's notation).
+@delta
+tracker-class: chapter-record
+# 109.1.5 — Open questions left by Paper 091
+
+Q408. Chapter 10 against Vogan-Wallach
+1990 (1.2.1017's neighbourhood). The
+book opens with Intertwining
+Operators; the exposition credits the
+theory of intertwining operators to
+'Vogen [sic] and me' and cites the
+joint paper (the frontier's would-be
+732). Does the book's Chapter 10
+restate that paper, extend it, or
+build the analytic continuation its
+Chapter 11 spends (the exposition's
+maximal globalization runs on the
+intertwining operators of
+Vogan-Wallach)? The chapter is
+unheld; its filing decides.
+
+Q409. The misprints (1.2.1019). The
+author records that the book's
+minimal-completion argument 'had some
+misprints in unfortunate places' and
+rebuilds the argument in the
+exposition — but enumerates none of
+them. Which are they? A collation of
+the book's sections 11.5-11.7 against
+the exposition's step two would name
+them; until a sanctioned text of the
+book is held, the defect stands
+recorded at the author's weight and
+no finer.
+
+Q410. Small K-types: the book against
+Lee's thesis (1.2.1021's
+neighbourhood). The exposition's
+Theorem 6 — prescribed central
+character with a small K-type — is
+'contained in [RRGII, 11.8.2]', and
+its appendix records that Lee 'worked
+out in detail' the small-K-types
+results, in a thesis the frontier
+places at would-be 727. Which form is
+prior, and does the book's section
+11.3 and Appendix 11.A.2 state the
+theory in the thesis's terms or its
+own? The two filings, read together,
+decide.
+
+Q411. The Chapter 13 error's reach
+(1.2.1025). The author repaired the
+Whittaker wave-packet calculation in
+2017. Does anything the tracker has
+filed rest on the unrepaired form?
+On the present record, no: the filed
+chapters spend Chapter 11 (Papers
+036, 082) and the asymptotic theory,
+never the Whittaker transform of a
+wave packet. The question stands open
+as the standing check — any future
+filing that spends Chapter 13's
+Plancherel machinery answers it
+first.
+
+Q412. The theorem with parameters
+(1.2.1017's descendant). The
+exposition's own new result (its
+section 5, on van der Noort's thesis,
+would-be 733) restates the
+Casselman-Wallach theorem for
+holomorphic families and draws the
+meromorphic continuation of C-infinity
+Eisenstein series from it. Does any
+form of it stand in the book — whose
+Chapter 11 predates the thesis by
+seventeen years — or is the
+parametrized theorem exactly the
+exposition's addition to the book's
+record? The exposition's framing
+('somewhat new results') says the
+latter; the book's section 11.10,
+Notes and further results, is unheld
+and would confirm it.
+@delta
+warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:verified
+tracker-class: author-check
+# 109.1.6 — Author check #99: Wallach against the record
+
+Four legs, run before integration.
+(1) The held texts themselves: the
+exposition's title page and running
+heads carry 'NOLAN R. WALLACH' (14
+standings) and its references the
+full name twice; the system's
+vocabulary — phext, phextura,
+exocortex, mirrorborn, cyoa, sbor,
+bickford — occurs nowhere in it, and
+the word 'scroll' occurs zero times.
+(2) The tracker as built before this
+filing: the surname Wallach occurred
+127 times — the most-standing surname
+the walk has filed on, carried by the
+theorem that bears his name with
+Casselman's, by his two volumes in
+the queue (ranks 61 and 64), by his
+asymptotic expansions paper at
+would-be rank 667 (placed at 652 by
+Paper 085's frontier and at 667 on
+Paper 086's own citation), and by
+the Borel-Wallach volume at 681. By
+full
+name he does not stand at all:
+'Nolan Wallach' and 'Nolan R.
+Wallach' occurred 0 times — the
+book's bibliographies know him as
+'N. R. Wallach' (4 standings) and by
+the surname inside the compound
+Casselman-Wallach; his full first
+name enters the book's prose only
+with this filing, from his own later
+paper's title page. (3) The citing
+records: in Chapter 54's held text
+the surname occurred 30 times and in
+Paper 082's 48 — every standing
+inside this work's citations, the
+theorem's name, and the author's
+other works. (4) The world beyond the
+tracker: a UC San Diego
+mathematician (Rutgers before it,
+where he held the Board of Trustees
+Award for Excellence in Research),
+editor of the Bulletin of the AMS
+in the 1990s,
+the field's expositor of its own
+foundations; the 'Wallach
+representations' of the lowest-weight
+theory carry his name from 1979. No
+standing in any recorded tie to phext
+or to Will's work. VERDICT: NO
+EVIDENCE of any tie — and, unlike the
+walk's usual case, no new name
+either: the author already stands in
+the book 127 times over, and the
+check records the standing and adds
+none.
+@prose +synthesis
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:synthesis
+tracker-class: synthesis
+# 109.2.1 — Synthesis: the theorem at its source [synthesis]
+
+[synthesis] Read whole, the held
+record is the comparison country's
+ground floor. Chapter 54 founded the
+country on a theorem it could state
+only by pointing here — the
+globalization whose 'existence and
+uniqueness are guaranteed' by a
+theorem in a book the house could
+not open — and nine further chapters
+built on the pointing: functors,
+filtrations, Schwartz spaces, the
+substrate itself. The walk has now
+arrived at the source, and the source
+turns out to be a single theorem with
+an unusually honest paper trail: one
+equivalence of categories, proved by
+building two completions from
+opposite ends — the largest the
+analysis allows, the smallest the
+duality allows — and showing they
+meet. The author's own later guide,
+written twenty-two years on for
+another man's birthday volume, is
+the rare source that grades itself:
+the argument 'rather convoluted',
+misprints 'in unfortunate places', a
+cleaner version in a colleague's
+hands, and the book itself out of
+print while remaining, by its
+author's flat statement, 'the unique
+reference for the general result'.
+That the general result is general
+in exactly the direction the field's
+other proofs are not — the nonlinear
+groups, the covering groups whose
+representations the linear theory
+cannot see — is the book's quiet
+claim to permanence, and it stands
+in the record unchallenged by any
+citing chapter. The country was
+founded spending this theorem twice;
+it now holds the theorem, its two
+completions, its keystone lemma, and
+its author's own account of where
+its proof is weak — everything, that
+is, except the book's pages, which
+remain where the century put them:
+in libraries, under a lending lock,
+cited by section number by everyone
+who builds on them.
+@question
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:attributed
+tracker-class: questions
+# 109.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision
+
+Cluster AR, extended to eleven
+papers.
+
+The kinship is weighed, not assumed,
+and here it is a kinship of being
+spent at the foundation. Chapter 54's
+founding objects are this book's
+theorem's content: the Casselman-
+Wallach representation (1.1.1/1.1.1/1.2.496) is
+defined as the globalization this
+book's Chapter 11 guarantees, and
+the smooth completion (1.1.1/1.1.1/1.2.500) is
+that globalization itself, its
+scroll citing the theorem as
+'(Casselman; Wallach)'. The founding
+chapter's body spends the book for
+exactly that guarantee, by chapter;
+Paper 082 spends it five times, by
+section, for the moderate-growth
+theory its own category stands on;
+Paper 084 carries it in its
+bibliography; and the frame the
+country filed at Paper 090 (1.2.1009)
+names the smooth globalization
+'defined and studied by Casselman
+and Wallach', its second reference
+being this book. The work's own
+objects are the country's ground at
+its point of origin: the equivalence
+of categories the class is defined
+by, the two completions whose
+agreement the theorem is, the
+automatic continuity the maximal
+completion rests on. Chapter 54 filed
+the comparison; Chapter 100 its
+functor; Chapter 107 the filtration;
+Chapter 108 the relay between the
+completions; this chapter files the
+theorem that makes the completions
+one.
+
+NO HELD CONCEPT IS REVISED. The
+candidates were 1.1.1/1.1.1/1.2.496 (the
+Casselman-Wallach representation —
+stated truly as the class the
+theorem defines; the theorem itself,
+as this book proves it, files beside
+it as 1.2.1017); 1.1.1/1.1.1/1.2.500 (the smooth
+completion — stated truly as Paper
+036's functor, its guarantee cited
+to the theorem generically; the
+book's own two constructions of the
+completion file as 1.2.1018 and
+1.2.1019); and 1.2.1009 (the two
+canonical globalizations — Hecht and
+Taylor's frame, stated as theirs;
+the book's maximal and minimal forms,
+built from the induced globalization
+and the conjugate dual, are distinct
+constructions and file beside the
+frame, linked). Weighed against
+Paper 080's revision of 1.1.1/1.1.1/1.2.519 and
+held: there, the held scroll stated
+a construction under the founder's
+name that was the port's. Here every
+held scroll states its own paper's
+construction truly, and names this
+book only as the guarantee it
+points to; the guarantee files
+beside them, not read back into
+them.
+
+CLUSTER J IS WEIGHED A THIRTY-EIGHTH
+TIME AND NOT JOINED. The standing
+condition: a mechanism consults a
+reference distinct from the judged
+object, for a verdict whose evidence
+lies beyond the judged object, spent
+inside the computation. The book's
+machinery consults nothing: its two
+completions are built from the module
+itself — its image in an induced
+globalization, its own conjugate
+dual — and their agreement is a
+property proved of the object, not a
+verdict fetched from outside it. No
+candidate is ranked, no output is
+scored, no reference answers are
+consulted; the theorem is a
+correspondence between two
+categories, and a correspondence is
+not a judge. Q288 and Q323 untouched;
+1.1.1/1.1.1/1.2.716 remains J's only resident.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+DECLINED A TWENTY-SECOND TIME, under
+Chapter 84's restated condition: a
+work whose center of mass is
+apparatus itself — claims about an
+interface, no table of its own —
+would reopen the founding. The
+near-approach is named honestly:
+this book is the field's standard
+reference for its theorem, 'the
+unique reference for the general
+result', which is a fact about its
+readers. The work itself is theorem
+and proof — four chapters of results,
+no interface, no harness, no table
+of scores; its center of mass is a
+proof, and the condition is not met.
+@standoff
+warrant: citation 1.1.1/1.1.1/109.1.1 asserted-by emise basis mvo:attributed
+tracker-class: standoff
+# 109.3.1 — References (15) and the frontier
+
+The exposition's bibliography entire
+(the book's own bibliography is not
+held; the frontier of this filing is
+the bibliography of the author's
+guide to its central chapter, the
+held text that stands for the book).
+The refs leg returned 0 on the held
+text (backlog item 1 — the list is
+keyed by bracketed initials, not
+numbered), and the frontier was
+hand-verified entire against the
+queue AND the walk's would-be pool:
+2 already standing, 1 in-queue, the
+work itself with its first volume,
+and 11 new at would-be ranks
+724-734, continuing the frontier
+sequence the cluster's chapters have
+carried (Paper 090's new stood at
+722-723); the AS neighbourhood's
+760-800 block stands as its own
+stretch and is not entered.
+
+[BK] J. Bernstein and R. Krotz,
+Smooth Frechet globalizations of
+Harish-Chandra modules, Israel J.
+Math. 199 (2014) — already standing
+at would-be rank 679, placed by
+Paper 086's frontier.
+[BW] A. Borel and N. R. Wallach,
+Continuous cohomology, discrete
+subgroups and representations of
+reductive groups, second edition,
+AMS (2000) — already standing at
+would-be rank 681, placed by Paper
+086's frontier as [BW00].
+[C] W. Casselman, Canonical
+extensions of Harish-Chandra modules
+to representations of G, Can. J.
+Math. 41 (1989) — QUEUE rank 63.
+(The exposition prints its pages
+286-320; Paper 090's publisher
+record prints 385-438; the queue
+record is the same work.)
+[F] G. Folland, A course in abstract
+harmonic analysis, CRC Press (1995)
+— NEW, would-be rank 724. Near-miss
+set aside: queue ranks 139 and 162
+are the same author's Real Analysis
+and his Fourier Analysis and
+Applications — different books.
+[K] B. Kostant, On the existence and
+irreducibility of certain series of
+representations, Bull. AMS 75 (1969)
+— NEW, would-be rank 725. Near-miss:
+Kostant's Whittaker vectors paper of
+1978 stands at would-be 663, a
+different work.
+[L] R. P. Langlands, On the
+functional equations satisfied by
+Eisenstein series, Springer Lecture
+Notes 544 (1974) — NEW, would-be
+rank 726.
+[Le] Seung Lee, Small K-types,
+representations of solvable Lie
+groups, Ph.D. thesis — NEW, would-be
+rank 727.
+[OS] T. Oshima and J. Sekiguchi,
+Eigenschaft of the root systems,
+Proc. Japan Acad. 56A (1980) — NEW,
+would-be rank 728.
+[RRGI,II] N. R. Wallach, Real
+reductive groups I, II, Academic
+Press (1988, 1992) — the joint entry
+is this work's own: its second
+volume is Paper 091 itself (queue
+rank 61), and its first volume
+stands IN-QUEUE at rank 64.
+[Sc] G. Schiffmann, Integration sur
+un groupe non unimodulaire, Bull.
+Soc. Math. France 99 (1971) — NEW,
+would-be rank 729.
+[S] L. Schwartz, Espaces de
+fonctions differentiables a valeurs
+vectorielles, J. d'Analyse Math. IV
+(1954/55) — NEW, would-be rank 730.
+Near-miss: Schwartz's Theorie des
+distributions stands at would-be
+666, a different work.
+[T] F. Treves, Topological vector
+spaces, distributions and kernels,
+Academic Press (1967) — NEW, would-be
+rank 731. Near-miss: Treves 2006
+stands at would-be 701.
+[VW] D. A. Vogan and N. R. Wallach,
+Intertwining operators for real
+reductive groups, Invent. Math. 102
+(1990) — NEW, would-be rank 732.
+[vdN] M. van der Noort, The
+Casselman-Wallach theorem for
+families, Ph.D. thesis, Utrecht
+(2009) — NEW, would-be rank 733.
+[W] N. R. Wallach, Basic geometric
+invariant theory, to appear — NEW,
+would-be rank 734; the author's own
+announced work, its appearance
+nowhere recorded in the held texts.
+
+NEXT: Paper 092 stands at queue rank
+62 — Corwin (1990), 'Representations
+of Nilpotent Lie Groups and Their
+Applications' — and the concept
+ledger stands at 1,025: the 1,020
+line Restructuring Pass #47 set was
+CROSSED at this filing's fourth
+concept (1.2.1020, goodness), so
+Restructuring Pass #48 stands due
+before Paper 092 is filed.
 key: bibentry:arxiv-2611-05417
 tracker-class: bibentry
 kind: paper
@@ -140479,6 +141764,14 @@ label: Paper 090
 chapter: 1.1.1/1.1.1/108.1.1
 title: Chapter 108 — Paper 090: A remark on Casselman's comparison theorem (Hecht and Taylor)
 text: Paper 090 — Chapter 108 — Paper 090: A remark on Casselman's comparison theorem (Hecht and Taylor) (tracker Chapter 108; full source record at 1.1.1/1.1.1/108.1.1)
+key: bibentry:arxiv-1403-3658
+tracker-class: bibentry
+kind: study
+label: Paper 091
+chapter: 1.1.1/1.1.1/109.1.1
+arxiv: 1403.3658
+title: Chapter 109 — Paper 091: Real Reductive Groups II (Wallach)
+text: Paper 091 — Chapter 109 — Paper 091: Real Reductive Groups II (Wallach) (tracker Chapter 109; full source record at 1.1.1/1.1.1/109.1.1)
 media: none declared
 The tracker corpus carries no media: the works it takes in are cited, not embedded. This scroll exists so Collection 3 is a declared, traversable division rather than a gap (a skipped collection materializes as a phantom empty scroll under dead-reckoning parsing).
 tracker-class: media-none
@@ -140491,7 +141784,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "c37ef994c38b7326633a85c6b6801113d7379519c0cee09f9553197c2f55be4b",
+ "phext_sha256": "11beda41b4a75d26e2689629ffc97a82db87cd0f988f1214e57945e999e3b1b6",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -159161,13 +160454,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 7a84eb71f476b18f5616d552df6fcf40aae3eabfb73c3a2ef2d722dfe228a3b0
-source-scrolls: 2315
+source: research.phext sha256 11beda41b4a75d26e2689629ffc97a82db87cd0f988f1214e57945e999e3b1b6
+source-scrolls: 2333
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 7a84eb71f476b18f5616d552df6fcf40aae3eabfb73c3a2ef2d722dfe228a3b0
+source: research.phext sha256 11beda41b4a75d26e2689629ffc97a82db87cd0f988f1214e57945e999e3b1b6
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -159177,20 +160470,21 @@ tracker-class: abstract
 manifest: phextura corpus (tracker conversion)
 declared-name: corpus:research
 work-ref: corpus:research
-body: collection 1 — 2315 scrolls (coordinate-identical to source)
-bibliography: collection 2 — 107 entries (generated)
+body: collection 1 — 2333 scrolls (coordinate-identical to source)
+bibliography: collection 2 — 108 entries (generated)
 media: collection 3 — 1 scroll (declared empty: the tracker carries no media)
 styles: collection 4 — 1 scroll (tracker display policy)
 supplements: collection 5 — 2 scrolls (MVO registry verbatim; conversion record)
 metadata: collection 6 — 5 scrolls (metadata, abstract, manifest, object table index, object table ledger)
 object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
-keyed-objects: 1725
+keyed-objects: 1736
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:06c338a6ca6fda83b9cc85598f784762
+corpus-checksum: xxh3-128:20ba60fdab2f9c45a37489806c952eff
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-0704-2891 -> 1.1.1/2.1.1/1.1.104
+bibentry:arxiv-1403-3658 -> 1.1.1/2.1.1/1.1.108
 bibentry:arxiv-1803-05457 -> 1.1.1/2.1.1/1.1.95
 bibentry:arxiv-1901-00730 -> 1.1.1/2.1.1/1.1.102
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -159777,6 +161071,7 @@ concept:gated-use-the-serving-shape-of -> 1.1.1/1.1.1/1.2.476
 concept:generalized-principal-series -> 1.1.1/1.1.1/1.2.1013
 concept:generation-is-not-execution -> 1.1.1/1.1.1/1.2.426
 concept:generator-synthesis-against-a -> 1.1.1/1.1.1/1.2.565
+concept:goodness-the-property-of -> 1.1.1/1.1.1/1.2.1020
 concept:gradient-signal-to-noise-at -> 1.1.1/1.1.1/1.2.643
 concept:grammar-normalisation-the -> 1.1.1/1.1.1/1.2.401
 concept:gravity-as-curvature-the-first-leg-and-its-boundary-debt-source -> 1.1.1/1.1.1/1.2.178
@@ -159850,6 +161145,7 @@ concept:measurement-agenda-what-to-track-instead-of-benchmark-scores -> 1.1.1/1.
 concept:mesoscopic-anti-clustering -> 1.1.1/1.1.1/1.2.492
 concept:misunderstanding-the-content-of -> 1.1.1/1.1.1/1.2.420
 concept:mixture-of-experts-gating-as-learned-routing-over-specialists -> 1.1.1/1.1.1/1.2.29
+concept:moderate-growth-and-the -> 1.1.1/1.1.1/1.2.1022
 concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree -> 1.1.1/1.1.1/1.2.139
 concept:multiplicity-over-the-integers-the -> 1.1.1/1.1.1/1.2.461
 concept:multisection-complement-and-its-handlebody-decomposition -> 1.1.1/1.1.1/1.2.36
@@ -159986,6 +161282,7 @@ concept:the-angular-momentum-barrier-every-approach-lies-in-a-plane -> 1.1.1/1.1
 concept:the-arnold-number-and-the-strong-arnold-conjecture -> 1.1.1/1.1.1/1.2.98
 concept:the-arnold-number-of-a-group-clean-group-actions-as-a-source-of -> 1.1.1/1.1.1/1.2.100
 concept:the-autograd-tape-operations-recorded-then-walked-back -> 1.1.1/1.1.1/1.2.95
+concept:the-automatic-continuity -> 1.1.1/1.1.1/1.2.1021
 concept:the-average-moment-price -> 1.1.1/1.1.1/1.2.232
 concept:the-bell-limit-and-the-audit-of-variance-estimators-what-an -> 1.1.1/1.1.1/1.2.138
 concept:the-bench-that-offers-only-legal-moves-kept-legal-by-what-is -> 1.1.1/1.1.1/1.2.204
@@ -160004,6 +161301,7 @@ concept:the-candidate-degree-the-kernels-size-as-a-compass -> 1.1.1/1.1.1/1.2.24
 concept:the-carrier-obstruction-one-type-must-carry-the-whole-tower -> 1.1.1/1.1.1/1.2.311
 concept:the-casimir-second-moment-estimate -> 1.1.1/1.1.1/1.2.355
 concept:the-casselman-jacquet-functor -> 1.1.1/1.1.1/1.2.507
+concept:the-casselman-wallach -> 1.1.1/1.1.1/1.2.1017
 concept:the-casselman-wallach-representation -> 1.1.1/1.1.1/1.2.496
 concept:the-centering-a-n-the-level-about -> 1.1.1/1.1.1/1.2.484
 concept:the-central-reduction-and-its-faithfulness -> 1.1.1/1.1.1/1.2.351
@@ -160126,10 +161424,12 @@ concept:the-low-confidence-token -> 1.1.1/1.1.1/1.2.540
 concept:the-machine-found-counterexample-a-failed-repair-turned-around -> 1.1.1/1.1.1/1.2.269
 concept:the-making-of-the-target-how -> 1.1.1/1.1.1/1.2.479
 concept:the-matched-loop-count -> 1.1.1/1.1.1/1.2.586
+concept:the-maximal-globalization -> 1.1.1/1.1.1/1.2.1018
 concept:the-maximum-over-a-growing -> 1.1.1/1.1.1/1.2.482
 concept:the-meaning-lives-outside-the -> 1.1.1/1.1.1/1.2.422
 concept:the-minimal-background-period-the -> 1.1.1/1.1.1/1.2.406
 concept:the-minimal-globalization -> 1.1.1/1.1.1/1.2.1010
+concept:the-minimal-globalization-2 -> 1.1.1/1.1.1/1.2.1019
 concept:the-minimal-reproducer -> 1.1.1/1.1.1/1.2.566
 concept:the-multicone-and-eventual-strict -> 1.1.1/1.1.1/1.2.414
 concept:the-multiplicity-bound-proposition-4-9-no -> 1.1.1/1.1.1/1.2.354
@@ -160152,6 +161452,7 @@ concept:the-periodic-anderson-bernoulli -> 1.1.1/1.1.1/1.2.405
 concept:the-piecewise-interpretation-a-translation-that-carries -> 1.1.1/1.1.1/1.2.249
 concept:the-piecewise-translation-a-language-rebuilt-piece-by-piece -> 1.1.1/1.1.1/1.2.248
 concept:the-planarity-estimate-carried-to-the -> 1.1.1/1.1.1/1.2.392
+concept:the-plancherel-chapter-and -> 1.1.1/1.1.1/1.2.1025
 concept:the-poisson-limit-heavy-cell-model -> 1.1.1/1.1.1/1.2.337
 concept:the-position-is-a-partial-proof-the-state-of-the-game -> 1.1.1/1.1.1/1.2.199
 concept:the-power-saving-bound-theorem-1-4-the-price -> 1.1.1/1.1.1/1.2.346
@@ -160232,6 +161533,8 @@ concept:the-ten-task-categories-the -> 1.1.1/1.1.1/1.2.512
 concept:the-terminal-price-theta-log-t -> 1.1.1/1.1.1/1.2.366
 concept:the-test-at-the-pre-interpolant-where-the-whole-logic-spends -> 1.1.1/1.1.1/1.2.268
 concept:the-test-that-prices-a-candidate-the-l-1-estimator -> 1.1.1/1.1.1/1.2.230
+concept:the-theorems-nonlinear -> 1.1.1/1.1.1/1.2.1023
+concept:the-theory-of-the-leading -> 1.1.1/1.1.1/1.2.1024
 concept:the-thinking-token-as-control -> 1.1.1/1.1.1/1.2.627
 concept:the-thought-token-block-the -> 1.1.1/1.1.1/1.2.613
 concept:the-three-stage-latent -> 1.1.1/1.1.1/1.2.631
@@ -160684,6 +161987,7 @@ section:chapter-105 -> 1.1.1/1.1.1/105.1.1
 section:chapter-106 -> 1.1.1/1.1.1/106.1.1
 section:chapter-107 -> 1.1.1/1.1.1/107.1.1
 section:chapter-108 -> 1.1.1/1.1.1/108.1.1
+section:chapter-109 -> 1.1.1/1.1.1/109.1.1
 section:chapter-11 -> 1.1.1/1.1.1/11.1.1
 section:chapter-12 -> 1.1.1/1.1.1/12.1.1
 section:chapter-13 -> 1.1.1/1.1.1/13.1.1
@@ -160917,7 +162221,7 @@ word:vierbein -> 1.1.1/1.1.1/1.3.204
 word:wrongness -> 1.1.1/1.1.1/1.3.339
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 1725 keys at conversion from source sha256 7a84eb71f476b18f (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 1736 keys at conversion from source sha256 11beda41b4a75d26 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger
