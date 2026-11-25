@@ -1,6 +1,6 @@
 {
  "source": "/home/hatch/workspace/research-tracker/research.phext",
- "source_sha256": "bd3311455034cb2c41d193b006adc6aa7f08f344dd02389d2bb66b48c6fb8e80",
+ "source_sha256": "a914a26fe92b01038df5471fefcb8fdf5cc3f60e18c94ca1bd9cd2d2b5a7e647",
  "per_scroll": {
   "1.1.1/1.1.1/1.1.1": {
    "cls": "charter",
@@ -3148,9 +3148,9 @@
   },
   "1.1.1/1.1.1/1.2.519": {
    "cls": "concept",
-   "src_chars": 2043,
-   "rewrites": 6,
-   "key": "concept:1-2-519-the-rl-feasibility-index"
+   "src_chars": 2180,
+   "rewrites": 5,
+   "key": "concept:the-rl-feasibility-index-one"
   },
   "1.1.1/1.1.1/1.2.520": {
    "cls": "concept",
@@ -7900,8 +7900,8 @@
   },
   "1.1.1/1.1.1/1.4.4": {
    "cls": "registry",
-   "src_chars": 182993,
-   "rewrites": 5230,
+   "src_chars": 182998,
+   "rewrites": 5229,
    "key": "section:registry-unknown"
   },
   "1.1.1/1.1.1/1.4.5": {
@@ -12819,15 +12819,15 @@
   "measurement": 2,
   "fiction-device": 7
  },
- "rewrites": 20443,
+ "rewrites": 20441,
  "out": "work/research-post080.phextura",
- "out_sha256": "2c9b2f1564aef2a0288175242bb93f08f9622eae77dc6360c8b160b18a22423b",
- "out_bytes": 6366328,
+ "out_sha256": "e1c8a9b0f66975468504bed713a74301c03f12263f613c5e388e62ab74d1eda2",
+ "out_bytes": 6366447,
  "out_scrolls": 2241,
  "body_scrolls": 2135,
  "bibentries": 97,
  "keyed_objects": 1615,
  "questions_keyed": 94,
  "questions_missing": [],
- "seconds": 1.7
+ "seconds": 1.48
 }

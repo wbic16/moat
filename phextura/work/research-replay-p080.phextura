@@ -30925,25 +30925,23 @@ restriction). The RL feasibility index
 separate instruments. Source: Paper 037
 (TASK_DIMENSIONS.md).
 @definition
-key: concept:1-2-519-the-rl-feasibility-index
+key: concept:the-rl-feasibility-index-one
 warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
 tracker-class: concept
-# 1.1.1/1.1.1/1.2.519 — the RL feasibility index
-
-One number per task for how practical
-it would be to train an AI system on
-that task by reinforcement learning,
-founded by Moreira Tomei and Klein
-Teeselink (Paper 080, Chapter 98) over
-the whole of O*NET: 17,951
-occupation–task pairs across 894
-occupations. The founding construction
-runs in three stages: a binary
-physical feasibility gate (1.1.1/1.1.1/1.2.922)
-sets every task that irreducibly
-requires a body to zero, unscored;
-structured task reasoning (1.1.1/1.1.1/1.2.923)
-precedes the scores; and the
+Concept: the RL feasibility index — one
+number per task for how practical it
+would be to train an AI system on that
+task by reinforcement learning, founded
+by Moreira Tomei and Klein Teeselink
+(Paper 080, Chapter 98) over the whole
+of O*NET: 17,951 occupation–task pairs
+across 894 occupations. The founding
+construction runs in three stages: a
+binary physical feasibility gate
+(1.1.1/1.1.1/1.2.922) sets every task that
+irreducibly requires a body to zero,
+unscored; structured task reasoning
+(1.1.1/1.1.1/1.2.923) precedes the scores; and the
 eight-dimension rubric (1.1.1/1.1.1/1.2.921) —
 verification, simulability, state
 observability, task variability,
@@ -30989,7 +30987,11 @@ Chapter 98: before this filing the
 scroll stated the port's construction
 under the index's name; the founding
 construction now stands first, the
-port as its descendant form.
+port as its descendant form. The
+scroll's head — and with it the claim
+the registry carries — stands as
+filed at Paper 037; the restatement
+is in the body, dated here.
 @definition
 key: concept:the-ai-completion-elo-every
 warrant: citation 1.1.1/1.1.1/1.1.3 asserted-by emise basis mvo:attributed
@@ -54267,7 +54269,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.516 — Concept: paper prevalence — the share of a [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.517 — Concept: the paper-expansion pipeline — [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.518 — Concept: the task dimensions — every [attributed]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.519 — 1.1.1/1.1.1/1.2.519 — the RL feasibility index [attributed]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.519 — Concept: the RL feasibility index — one [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.520 — Concept: the AI-completion Elo — every [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.521 — Concept: the work activity — SciNet's [attributed]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.2.522 — Concept: the researcher census — SciNet's [attributed]
@@ -125328,7 +125330,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "bd3311455034cb2c41d193b006adc6aa7f08f344dd02389d2bb66b48c6fb8e80",
+ "phext_sha256": "a914a26fe92b01038df5471fefcb8fdf5cc3f60e18c94ca1bd9cd2d2b5a7e647",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -129526,7 +129528,7 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
   {
    "id": 525,
    "coordinate": "1.1.1/1.1.1/1.2.519",
-   "claim": "1.2.519 — the RL feasibility index",
+   "claim": "Concept: the RL feasibility index — one",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "SciNet dataset (Alamos & Althoff 2026, github.com/lukasalthoff/scinet)"
@@ -142418,7 +142420,7 @@ source: phextura absorption of Paper 080 (Moreira Tomei & Klein Teeselink, 'What
 transaction: 15 inserts, 14 replaces, 0 removes (Body) + bibliography insert + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 bd3311455034cb2c41d193b006adc6aa7f08f344dd02389d2bb66b48c6fb8e80
+source: research.phext sha256 a914a26fe92b01038df5471fefcb8fdf5cc3f60e18c94ca1bd9cd2d2b5a7e647
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -142438,7 +142440,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1615
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:d468562cbdcc4e2b9056393f5a30934e
+corpus-checksum: xxh3-128:ca26f270d7ef100c4ca5f0cfd7be89f3
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1803-05457 -> 1.1.1/2.1.1/1.1.95
@@ -142538,7 +142540,6 @@ bibentry:study-s011 -> 1.1.1/2.1.1/1.1.33
 bibentry:study-s012 -> 1.1.1/2.1.1/1.1.34
 bibentry:study-s013 -> 1.1.1/2.1.1/1.1.35
 bibentry:study-s014 -> 1.1.1/2.1.1/1.1.37
-concept:1-2-519-the-rl-feasibility-index -> 1.1.1/1.1.1/1.2.519
 concept:1-2-671-length-generalization -> 1.1.1/1.1.1/1.2.671
 concept:1-2-672-n-rasp-l -> 1.1.1/1.1.1/1.2.672
 concept:1-2-673-full-answer-prediction -> 1.1.1/1.1.1/1.2.673
@@ -143346,6 +143347,7 @@ concept:the-reward-error-bound-on -> 1.1.1/1.1.1/1.2.605
 concept:the-reward-tilted-latent -> 1.1.1/1.1.1/1.2.603
 concept:the-riemann-hypothesis-proved-in -> 1.1.1/1.1.1/1.2.460
 concept:the-riemann-hypothesis-the -> 1.1.1/1.1.1/1.2.458
+concept:the-rl-feasibility-index-one -> 1.1.1/1.1.1/1.2.519
 concept:the-room-an-assumption-opens-work-inside-seal-at-the-door -> 1.1.1/1.1.1/1.2.202
 concept:the-round-contract-carried-state-may-change-only-as-a-round-ends -> 1.1.1/1.1.1/1.2.190
 concept:the-rule-of-thumb-the-price-practice-actually-sees-unproved -> 1.1.1/1.1.1/1.2.343
@@ -144311,6 +144313,6 @@ tombstones: none
 minted: 0 keys at Restructuring Pass #43 (standalone restructure; no paper absorbed; the pass record and the path entry carried as Body replaces)
 aliases: none
 tombstones: none
-minted: 9 keys at Paper 080 absorption (bibentry:paper-080, concept:1-2-519-the-rl-feasibility-index, concept:1-2-921-the-eight-dimension-rubric, concept:1-2-922-the-physical-feasibility-gate, concept:1-2-923-structured-task-reasoning, concept:1-2-924-learnability-exposure, ...)
+minted: 8 keys at Paper 080 absorption (bibentry:paper-080, concept:1-2-921-the-eight-dimension-rubric, concept:1-2-922-the-physical-feasibility-gate, concept:1-2-923-structured-task-reasoning, concept:1-2-924-learnability-exposure, concept:1-2-925-the-gate-conditioned-correlation-collapse, ...)
 aliases: none
 tombstones: none
