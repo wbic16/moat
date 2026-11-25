@@ -33166,7 +33166,7 @@ of its own making.
 After Paper 051 (2026-11-24), the book
 holds 1,638 entries — True 572 (448 by
 stipulation, 124 by verification),
-Unknown 1,057 (952 attributed, 62 by
+Unknown 1,057 (954 attributed, 60 by
 synthesis, 41 open, 2 by estimate),
 False 2, Fiction 7 — with 696 canonical
 concepts (1.2.1-1.2.696), 374

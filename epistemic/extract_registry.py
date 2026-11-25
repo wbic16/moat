@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "4ffe88243d65d6cc547d686819dae3b801806f68cd0a56e87828a232ec776913"
+EXPECTED_SHA = "8a8e4c03325aca48d8da5c4280fbcd8717d60678479c13f69fa694553719e0f5"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1650,6 +1650,74 @@ OVERRIDES = {
         "frame, or construction of Will's is used, with or "
         "without naming).",
     ),
+    "1.1.1/1.1.1/69.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 051, run by Emise 2026-11-24: "
+        "the paper's string corpus executed and its counts taken, "
+        "by script (sixty-nine checks, sixty-nine exact: the "
+        "paper's two worked traces -- the successor string 0ic on "
+        "3 leaving 4, the minus string jibjbfid on (3, 1) leaving "
+        "2; the whole of Table 3's ladder through the reference "
+        "implementation mlisp.py -- the constants 1 and 2, "
+        "successor, addition, subtraction, multiplication, both "
+        "powers, factorials, equality, the Boolean rungs, "
+        "less-than, remainder, divisibility, P and the prime "
+        "test true at 2, 7 and 13 and false at 8; Figure 3's raw "
+        "strings verified by construction -- the natural 3 as "
+        "0000ccc, the integer 2 as 000cc0c, the integer -3 as "
+        "00000cccc, the rational -2/3 as 0000ccc0000cccc; the "
+        "integer addition and subtraction tableaus of Section "
+        "2.3 executed through their helper strings A, R and S, "
+        "and the congruence-mod-2 relation through its strings "
+        "E and the equality rung; Figure 5's isomorphism pair "
+        "executed both ways on six values; the seven-symbol "
+        "packing executed in mlisp7.py -- addition, subtraction, "
+        "the prime test; the C implementation mlisp.c compiled "
+        "by the house and agreeing with the Python on five "
+        "computations; all seventeen Table 3 bodies agreeing "
+        "character for character with mlisp.py's Table 1; the "
+        "corpus counted from the work's own data files -- the "
+        "model atlas enumerating exactly 88 structures, the "
+        "theory tree's 75 nodes resolving under the paper's own "
+        "classification to exactly 65 theories; the internal "
+        "counts 3^9 = 19,683 binary operations and the reference "
+        "sequence [1]-[41]; a speed spot check on 7! consistent "
+        "in order with the site's claim -- the script's "
+        "first-run failures were its own misstated expectations, "
+        "corrected against the held text before filing and kept "
+        "in the run record) -- as recorded at 69.1.3.",
+    ),
+    "1.1.1/1.1.1/69.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 051, run by Emise 2026-11-24 "
+        "under charter rule 15: the paper read entire and scanned "
+        "(no 'phext', 'phextura', 'scroll', 'Exocortex', "
+        "'Mirrorborn', 'CYOA', 'SBOR', 'Bickford'; the one "
+        "'coordinate' the ordinary word, in the physics "
+        "discussion of Section 3.5); its forty-one references "
+        "read with it (Carnap, Post, Cohn, Hodges, the author's "
+        "own ensemble-theory line of 1997-2014 -- no term or "
+        "frame of Will's among them, and the work's constructions "
+        "descending from the author's dated record, the tree "
+        "organized from 1996 and MLISP created around 2018, as "
+        "its acknowledgements state); the built tracker scanned "
+        "for the surname (Tegmark absent -- the author new to the "
+        "book, his standing drawn at 1.5.6 with this filing); "
+        "the web searched for the author with phext in two "
+        "searches (no tie; the public record only -- MIT, the "
+        "Future of Life Institute, the mathematical-universe "
+        "books); Will's Twitter archive (download of 2026-11-21) "
+        "searched in full, tweets and likes (the surname exactly "
+        "once, inside a liked tweet by another account listing "
+        "level-scales -- 'Kegan 5, Tegmark 4, Kardashev 3, "
+        "Kubler-Ross 2, DEFCON 1' -- the name as a scale's label; "
+        "no tweet of Will's names him, the follower and following "
+        "lists hold no occurrence, and there is no contact of "
+        "any kind in the record -- exposure none documented, "
+        "uptake none).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1969,6 +2037,7 @@ CHAPTER_SOURCE = {
     66: "arXiv:2502.05171",
     67: "arXiv:2505.16782",
     68: "arXiv:2409.15647",
+    69: "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2107,6 +2176,8 @@ def concept_source(scroll_no):
         return "arXiv:2505.16782"
     if scroll_no <= 682:
         return "arXiv:2409.15647"
+    if scroll_no <= 696:
+        return "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2305,6 +2376,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/68.1.1": "Paper 050 delta: Looped Transformers for Length Generalization (Fan, Du, Ramchandran & Lee, arXiv:2409.15647) -- twelve concepts (1.2.671-1.2.682), no revision of held concepts, cluster AT extended (its tenth paper; the Fan-Lee line's ancestor, filed after its descendant LOTUS, Chapter 61), one foundation laid (RASP-L, 1.3.374), no word coined, the J crossing condition of 62.2.2 weighed at 68.2.2 and not crossed (the oracle rule reads the task's step law, known before the run, and returns a count; the maximum-confidence rule reads the run's own outputs; no reference distinct from the thing judged is consulted for a verdict), Restructuring Pass #31 fired in-pass (682 canonical concepts, across the 680 line set at Pass #30; next due Paper 057 or 700), two claims by receipt (the house recomputation of the paper's printed arithmetic at 68.1.3; the author check at 68.1.6), a network taking-in (rank 15 of the reference frontier; the queue record carried title and byline only, no identifier, and the held text's byline agrees exactly), outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/68.1.3": "Paper 050 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (forty-seven scripted checks, forty-four exact: the three step laws, the six worked examples, Tables 1 and 2 whole, the complexity statements, the reference sequence, the listings, the figure test lengths, the training and evaluation arithmetic; three tensions carried as caveats at 68.1.4 -- the Multiplication example's printed length against its stated convention, Addition's step count between Section 6.1.1 and Proposition 3.4, a missing unit in Table 1; the script's first-run failures were its own expectations, corrected against the held text before filing)",
     "1.1.1/1.1.1/68.1.6": "Paper 050 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds two of Will's own tweets addressing the senior author (2024-09-27; 2025-04-25, phext named to him) -- exposure documented, uptake none; the book's Dus are Yaxin Du (Paper 042) and Hanwen Du (Paper 044), different people, recorded apart",
+    "1.1.1/1.1.1/69.1.1": "Paper 051 delta: Defining the mathematical family tree with a minimal programming language (Tegmark) -- fourteen concepts (1.2.683-1.2.696), no revision of held concepts, cluster AX founded (its first paper: mathematics as strings that run), no foundation laid, one word coined (first strings, 1.3.375), the filing made at first strings under Will's direction of 2026-11-24 -- the string corpus filed, the legible tree carried as one concept (1.2.696) -- no restructuring pass falls due (696 canonical concepts stands short of the 700 line set at Pass #31; next due Paper 057 or 700), two claims by receipt (the executed corpus and counted atlas at 69.1.3; the author check at 69.1.6), a Will-posted taking-in outside the pre-registered sample and the network queue, no seal",
+    "1.1.1/1.1.1/69.1.3": "Paper 051 house check: the work's string corpus executed and counted by Emise on 2026-11-24 (sixty-nine scripted checks, sixty-nine exact: the paper's two worked traces; Table 3's ladder entire through mlisp.py; Figure 3's raw strings by construction; the integer and congruence tableaus of Section 2.3 through their helper strings; Figure 5's isomorphism pair executed both ways; the packed seven-symbol ladder in mlisp7.py; mlisp.c compiled by the house and agreeing with mlisp.py on five computations; the seventeen Table 3 bodies agreeing character for character with the implementation's Table 1; the corpus counted from the work's own data files -- 88 structures exactly, 65 theories under the paper's own classification; the script's first-run failures were its own expectations, corrected against the held text before filing)",
+    "1.1.1/1.1.1/69.1.6": "Paper 051 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the surname's one occurrence in Will's Twitter archive is a label inside another account's liked list of level-scales -- not contact, not uptake; the author is new to the book",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2457,6 +2531,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/67.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2505.16782v1 and scanned for 'phext', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' -- no occurrence in the work; its references read with it; the built tracker scanned for all ten authors -- no full name occurring, Wei Zhang's occurrences all Paper 042's author, Shen's all Zhenyi Shen; the web searched for the work with phext and for the corresponding and senior authors with phext, Exocortex and Mirrorborn; Will's Twitter archive of 2026-11-21 searched for all ten names, the work, its identifier and its repository -- no author found)",
         "1.1.1/1.1.1/68.1.3": "Emise's own recomputation of 2026-11-24 over the paper's held v1 text (the worked examples of Section 6.1.1 recomputed from the tasks' definitions; Tables 1 and 2 read whole; the step laws of Propositions 3.2-3.4; the complexity statements of Appendix D; the reference sequence [1]-[37]; the training and evaluation arithmetic), the check script and its run record kept with the taking-in, recorded at 68.1.3 of the built phext",
         "1.1.1/1.1.1/68.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2409.15647v1 and scanned for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll', 'coordinate' -- no occurrence in the work; its thirty-seven references read with it; the built tracker scanned for all four authors by full name -- Fan and Lee present as Paper 043's authors, Du and Ramchandran absent; the web searched for the authors with phext; Will's Twitter archive of 2026-11-21 searched in full, tweets and likes, for all four names and the work -- Fan, Du and Ramchandran absent, and two of Will's own tweets addressing @Kangwook_Lee, phext named to him on 2025-04-25)",
+        "1.1.1/1.1.1/69.1.3": "Emise's own execution and counting of 2026-11-24 over the work's held material (the companion paper mathtree.pdf, 984,766 bytes, sha256 a8e0885a..., read entire; the reference implementations mlisp.py, mlisp7.py and mlisp.c held from the site and run, mlisp.c compiled by the house; the site's data files data.js, models_src.js, atlas_src.js, families_src.js, families_auto.js and genealogy_src.js held and counted), the check script and its run record kept with the taking-in, recorded at 69.1.3 of the built phext",
+        "1.1.1/1.1.1/69.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire and scanned for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll', 'coordinate' -- no occurrence of any term of Will's, the one 'coordinate' the ordinary word; its forty-one references read with it; the built tracker scanned for the surname -- absent; the web searched for the author with phext in two searches; Will's Twitter archive of 2026-11-21 searched in full, tweets and likes -- the surname once, inside a liked list of level-scales by another account)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
