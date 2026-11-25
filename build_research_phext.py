@@ -39577,6 +39577,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/79.1.6 — Paper 061 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all six authors new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/80.1.3 — Paper 062 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (eighteen declarations, eighteen pass -- Section 4's covariance split exact against its table, five indistinguishable and four significant split two and two; the LAMBADA ratio 1.1046; Table 13's improvement column exact at 137%, 189%, 189%, 123%; the confusion accuracies 73 and 86 exact at the two lower strengths), the results themselves named at 80.1.4 as not rerunnable from this desk, the duplicated code column, the incomplete exception list, the short-summing matrices and the assistant study's census carried as caveats there, and the win census, bibliography count, table identity and prompt lists recorded as hand work [verified]
 - 1.1.1/1.1.1/80.1.6 — Paper 062 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all six authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/81.1.3 — Paper 063 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (forty-seven declarations, forty-seven pass -- the ranking table's beta = 0 row and the math table's averages exact; the clean deltas, error-census sums, sampled gain, FLOP ratio, FLAN-T5 gain and checkpoint-amateur harm recomputing as printed), the declarations written as two-term chains after this pass's probe found the harness's arith parser positional, the results themselves named at 81.1.1 as not rerunnable from this desk, the six disagreeing summary numbers carried as caveats at 81.1.4, and the full recomputation record and the bibliography's 36 references recorded as hand work [verified]
+- 1.1.1/1.1.1/81.1.6 — Paper 063 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; O'Brien new to the book, entered fresh at 1.5.6; Lewis returning from Paper 061, his vector updated not redrawn [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -40390,6 +40392,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.805 — 1.2.805 — the validity–quality split [attributed]
 - 1.1.1/1.1.1/1.2.806 — 1.2.806 — the zeroed tail [attributed]
 - 1.1.1/1.1.1/1.2.807 — 1.2.807 — entropy without instruction [attributed]
+- 1.1.1/1.1.1/1.2.808 — 1.2.808 — contrastive decoding for reasoning [attributed]
+- 1.1.1/1.1.1/1.2.809 — 1.2.809 — the logit-space reformulation [attributed]
+- 1.1.1/1.1.1/1.2.810 — 1.2.810 — the ratio form [attributed]
+- 1.1.1/1.1.1/1.2.811 — 1.2.811 — the expert–amateur gap [attributed]
+- 1.1.1/1.1.1/1.2.812 — 1.2.812 — the partially-trained amateur [attributed]
+- 1.1.1/1.1.1/1.2.813 — 1.2.813 — the amateur as a prompt state [attributed]
+- 1.1.1/1.1.1/1.2.814 — 1.2.814 — contrastive ranking [attributed]
+- 1.1.1/1.1.1/1.2.815 — 1.2.815 — the error trade [attributed]
+- 1.1.1/1.1.1/1.2.816 — 1.2.816 — the copying reduction [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -40839,6 +40850,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/80.2.1 — 80.2.1 — Synthesis: the ancestor, filed last [attributed]
 - 1.1.1/1.1.1/80.2.2 — 80.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/80.3.1 — 80.3.1 — References [attributed]
+- 1.1.1/1.1.1/81.1.1 — Paper 063 delta: contrastive decoding for reasoning (O'Brien & Lewis) -- Li et al.'s expert-amateur contrast carried from open-ended generation to chain-of-thought reasoning, in a logit-space reformulation ((1 + beta) x expert - beta x amateur on the alpha-masked set) whose probabilistic form is the expert's distribution perturbed by its ratio against the amateur -- nine concepts (1.2.808-1.2.816), no foundation laid, no held concept revised, no word coined, cluster AT extended through the contrast line (its seventeenth paper; the founding shape, two models, in its second filing, no new shape of reference), cluster J weighed and not joined (the generation mode steers; the ranking mode reads the signal out as a score but its evidence never leaves the model pair, where 1.2.716's judge consults a reference answer; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 065 or 820 concepts), two claims by receipt (the printed arithmetic recomputed at 81.1.3 -- forty-seven declarations, forty-seven pass; the author check at 81.1.6), queue rank 27 of the reference frontier, leg 24 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/81.1.2 — 81.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/81.1.4 — 81.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/81.1.5 — 81.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/81.2.1 — 81.2.1 — Synthesis: the gap is the device [attributed]
+- 1.1.1/1.1.1/81.2.2 — 81.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/81.3.1 — 81.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
