@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v103 (after Paper 089, 2026-11-25)
+# World-model narrative — v104 (after Paper 090, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3871,6 +3871,44 @@ reaches 1,007 — the 1,000 line is
 crossed, at the Bruhat filtration
 itself. Cluster AR stands at nine
 papers.
+
+Hundred-and-eighth walk: the
+deduction at its source (Paper 090,
+Chapter 108). The queue's rank 60 was
+a work record mined from Chapter 54's
+bibliography — 'H. Hecht, J. Taylor',
+a title carrying the proceedings
+tail, its form standing in the citing
+chapter's own list as [HT98] and
+spent by two filed chapters. The held
+records named it: Hecht and Taylor's
+'A remark on Casselman's comparison
+theorem', in Geometry and
+Representation Theory of Real and
+p-adic Groups, Progr. Math. 158
+(1998), pp. 139-146 — the work
+Chapter 54 spends for the
+minimal-parabolic case of its theorem
+and, inside its main proof, for the
+principal-series reduction itself,
+and Paper 084 recalls entire. The
+filing holds the cluster's relay at
+its source: Casselman's theorem at a
+minimal parabolic, the two canonical
+globalizations, the minimal
+comparison, the reduction between
+the completions, the principal-series
+reduction, and the unpublished
+theorem's proof state in 1998. The
+theory files as nine concepts
+(1.2.1008-1.2.1016); no held concept
+is revised. The filing is made on a
+partial text — the work's first two
+pages, its publisher's record, and
+its citing papers — its body beyond
+p. 140 not being publicly readable.
+The concept ledger reaches 1,016.
+Cluster AR stands at ten papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5186,7 +5224,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7728,6 +7766,31 @@ foundation, four questions
 (Q399-Q402), six machines. The
 concept ledger reaches 1,007 — the
 1,000 line crossed.
+Paper 090 — H. Hecht and J. L. Taylor
+(1998), 'A remark on Casselman's
+comparison theorem', in Geometry and
+Representation Theory of Real and
+p-adic Groups (Cordoba, 1995), Progr.
+Math., vol. 158, Birkhauser, Boston,
+MA, pp. 139-146 — identified from the
+queue's rank-60 work record
+(w:hecht|1998), the form Chapter 54's
+bibliography cites as [HT98], its
+body spending it for the
+minimal-parabolic deduction and for
+Proposition 3 inside its Theorem 5.1
+proof, and Paper 084's text citing
+it as [12] and recalling its proof
+of Proposition 3 entire; filed as
+Chapter 108, cluster AR's tenth
+paper, on a partial text (the work's
+pp. 139-140, the publisher's chapter
+record, and the citing records).
+Nine concepts (1.2.1008-1.2.1016), no
+revision, no foundation, five
+questions (Q403-Q407), three
+machines. The concept ledger reaches
+1,016.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -10690,7 +10753,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1007 canonical concepts after Paper 089)
+CLUSTERS (1016 canonical concepts after Paper 090)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -13221,7 +13284,34 @@ floor: beneath the completions
 (Chapter 105) stands the filtration
 itself, and the ledger's thousandth
 concept is the construction the
-whole cluster descends from.
+whole cluster descends from.Paper 090 extends the cluster (Chapter
+108): 1.2.1008 Casselman's comparison
+theorem at a minimal parabolic;
+1.2.1009 the two canonical
+globalizations; 1.2.1010 the
+minimal-globalization comparison;
+1.2.1011 the reduction between
+globalizations; 1.2.1012 the
+principal-series reduction; 1.2.1013
+generalized principal series;
+1.2.1014 the u-homology as a
+finite-dimensional module; 1.2.1015
+the remark's scope; 1.2.1016 the
+unpublished theorem's proof state in
+1998 — the deduction the cluster was
+founded spending, filed at its
+source: the work Chapter 54's
+bibliography carries as [HT98] and
+its body spends twice (the
+minimal-parabolic credit, and
+Proposition 3 inside its Theorem 5.1
+proof), and Paper 084 cites as [12]
+and recalls entire. The cluster's
+descent reaches the relay itself:
+beneath the filtration (Chapter 107)
+stands the transport between the two
+completions that every comparison in
+the country quietly assumes.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -17716,6 +17806,24 @@ Casselman-Wallach norms, Hecht-
 Schmid — while their full names
 stood nowhere at all). Check #97:
 NO EVIDENCE (107.1.6).
+
+— and Paper 090's split (Henryk
+Hecht and Joseph L. Taylor: the one
+already standing in the book as
+Paper 089's co-author, his check
+there clean; the other new in full —
+Joseph L. Taylor, whose name stood
+nowhere in the book before this
+filing beyond his own initials
+inside Paper 085's bibliography,
+while the work itself stood in the
+book twice over: as queue rank 60
+out of Chapter 54's bibliography,
+and as the deduction and the
+Proposition 3 the founding chapter
+spends). Check #98: NO EVIDENCE for
+Taylor; Hecht's standing recorded,
+none added (108.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -45345,6 +45453,241 @@ category M^infty(G) itself was born
 from, settled for the smooth category
 by a filtration. (Paper 089,
 Chapter 107.)
+Concept: Casselman's comparison theorem
+at a minimal parabolic — Theorem 1 of
+Paper 090, stated there as Casselman's,
+unpublished. For a Harish-Chandra
+module M (1.2.499) of an admissible
+representation of a connected
+semisimple real Lie group with finite
+center, u the nilradical of a minimal
+parabolic subgroup, and the smooth
+globalization of M (1.2.1009): for
+each p, the map on u-homology from M
+to its smooth globalization is an
+isomorphism. In particular the smooth
+side's homology groups are finite
+dimensional. The statement is the
+minimal-parabolic case of Casselman's
+general claim for arbitrary parabolic
+subgroups, which the paper expressly
+sets aside; Paper 036 (1.2.495) proves
+the theorem for real linear reductive
+groups. This scroll files the minimal
+case in the form the field held it
+first, and on the paper that carried
+it into print.
+Source: Paper 090. NEW in Paper 090.
+Concept: the two canonical
+globalizations — the frame of Paper
+090 (its first page). Among the many
+globalizations of a Harish-Chandra
+module M, two are canonical and
+functorial. The minimal globalization:
+the space of analytic vectors in any
+Banach space globalization of M,
+constructed and investigated by Schmid
+(the work's references [7] and [5]).
+The smooth globalization: the space of
+smooth vectors in any Banach
+globalization, defined and studied by
+Casselman and Wallach (references [2]
+and [8]). Both correspondences are
+exact functors from the category of
+Harish-Chandra modules to the
+appropriate categories of group
+modules. Paper 036's held pair (the
+smooth globalization, the minimal
+globalization) is stated there as its
+own constructions; the pair as one
+frame, with the exactness the
+reduction runs on, is filed here from
+the work that first set them side by
+side for the comparison.
+Source: Paper 090. NEW in Paper 090.
+Concept: the minimal-globalization
+comparison — Proposition 2 of Paper
+090. For each p, the map on u-homology
+from a Harish-Chandra module M to its
+minimal globalization (1.2.1009) is an
+isomorphism, at a minimal parabolic.
+The paper does not prove it here: the
+result 'can be easily deduced from
+the main result of [4]', the authors'
+own comparison theorem for n-homology
+of 1993. And it is not the strongest
+form standing: Proposition 2 is a
+special case of a much more general
+comparison theorem proved by Bratten
+(reference [1]), and was also recently
+obtained by Bunke and Olbrich by
+applying results of Schmid and
+Kashiwara (reference [5]). The minimal
+side of the comparison thus stood on
+three warrants when the remark was
+written; this scroll files the
+proposition in the remark's own
+numbering, as the premise its
+reduction consumes.
+Source: Paper 090. NEW in Paper 090.
+Concept: the reduction between
+globalizations — the move of Paper
+090, its equation (1). Given the
+comparison for the minimal
+globalization (1.2.1010), to prove
+Casselman's theorem (1.2.1008) it is
+enough to show that the natural
+embedding of the minimal globalization
+into the smooth globalization induces
+an isomorphism on u-homology, for each
+Harish-Chandra module M and each p.
+The smooth theorem is thereby deduced
+from the minimal theorem, not proved
+directly — the deduction Chapter 54's
+text names in one sentence ('deduced
+the smooth comparison theorem from
+the corresponding result for minimal
+globalization') and Paper 084's
+introduction repeats. The remark's
+whole labour is then relocated: from
+the theorem to the embedding between
+the two canonical completions
+(1.2.1009).
+Source: Paper 090. NEW in Paper 090.
+Concept: the principal-series
+reduction — Proposition 3 of Paper
+090. It is enough to prove the
+reduction's isomorphism (1.2.1011) in
+the case of a principal series
+representation. The proof, as far as
+the held text runs: each Harish-
+Chandra module M can be embedded into
+a generalized principal series module
+(1.2.1013); continuing, one gets a
+resolution of M by generalized
+principal series modules; by exactness
+of the minimal and smooth
+globalization functors (1.2.1009), the
+resolutions transport to both
+completions, and the isomorphism for
+M follows from the isomorphism for
+the resolution's terms. Paper 084
+recalls the proof entire and names
+its embedding step as Casselman's
+subrepresentation theorem; Chapter 54
+spends the proposition itself inside
+its proof of its Theorem 5.1. The
+held text stops inside this proof,
+at the resolutions sentence.
+Source: Paper 090. NEW in Paper 090.
+Concept: generalized principal series
+— the definition of Paper 090 (its
+second page). A generalized principal
+series representation is a
+representation of the group obtained
+by induction from a finite dimensional
+representation of the minimal
+parabolic subgroup. If the inducing
+representation is in addition
+irreducible, the induced
+representation is a principal series
+representation. The wider class is
+the reduction's working material:
+arbitrary Harish-Chandra modules
+resolve by generalized principal
+series modules (1.2.1012), while the
+isomorphism to be proved needs only
+the irreducible-induction case.
+Paper 036's principal series (its own
+construction, at its own parabolic)
+stands held separately; the
+generalized form, defined here as a
+class with the principal series
+inside it, is filed from this work.
+Source: Paper 090. NEW in Paper 090.
+Concept: the u-homology as a
+finite-dimensional module — the setup
+of Paper 090 (its first page). For a
+minimal parabolic with Langlands
+decomposition into its Levi part and
+its unipotent radical, the u-homology
+groups of a Harish-Chandra module M
+are finite dimensional modules for
+the Levi factor, and the smooth
+globalization's u-homology groups
+carry the same structure — evident,
+the paper says, from the Koszul
+complex that computes the homology.
+The natural embedding of M into its
+smooth globalization therefore induces
+Levi-invariant maps between finite
+dimensional modules, and Casselman's
+theorem (1.2.1008) is the claim that
+those maps are isomorphisms. The
+finite dimensionality is what makes
+the smooth side's homology a
+representation-theoretic object at
+all — the theorem's corollary the
+paper states first among its
+consequences.
+Source: Paper 090. NEW in Paper 090.
+Concept: the remark's scope — what
+Paper 090 expressly does not do (its
+pp. 139-140). The theorem it proves
+is, by the authors' own emphasis, 'a
+special case of a more general result
+of Casselman, which holds for
+arbitrary parabolic subgroups of the
+group, not necessarily minimal. In
+this paper, however, we are interested
+only in the special case described
+above.' The general claim thus stood
+in 1998 exactly where Casselman had
+left it — asserted, unpublished —
+while its minimal case received a
+proof 'based on a different circle of
+ideas'. And the paper's footnote
+records a second road not taken here:
+'W. Schmid informed us that
+Casselman's Theorem also follows from
+his joint work with Kashiwara.' The
+scope limit is the paper's own, stated
+before its proof begins; the filings
+that later closed the general case
+(Paper 036, for linear groups) cite
+this remark, not the claim's author,
+for the minimal case.
+Source: Paper 090. NEW in Paper 090.
+Concept: the unpublished theorem's
+proof state in 1998 — the record
+Paper 090 leaves of its field. The
+comparison theorem at the centre of
+the cluster stood, when the remark
+was written, as 'Casselman,
+unpublished': a claim the field used,
+with no proof in print. The remark's
+two pages distribute its warrants.
+For the minimal globalization, three
+independent proofs stood or were
+announced: the authors' own, inside
+their 1993 n-homology theorem;
+Bratten's, in a more general form;
+and Bunke and Olbrich's, through the
+Schmid-Kashiwara D-module machinery.
+For the smooth globalization at a
+minimal parabolic, the remark itself
+supplies the missing leg, by transport
+between the completions (1.2.1011).
+And a fourth road — Schmid and
+Kashiwara's joint work, said to yield
+the theorem entire — stood as a
+footnote's report, not a text. A
+theorem's proof state is part of its
+content; this scroll files the state
+the remark documents, before the
+later filings (Papers 084 and 036)
+re-proved its pieces their own way.
+Source: Paper 090. NEW in Paper 090.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -51166,6 +51509,25 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 090 draws no vectors and updates
+none. Joseph L. Taylor enters undrawn,
+awaiting a first drawing of his own;
+Henryk Hecht's standing from Paper 089
+is unchanged. The book holds Taylor
+first as the second name on the
+cluster's relay — the deduction the
+founding chapter spends twice, filed
+fifty-four chapters after the chapter
+that spends it, his full name standing
+nowhere in the book while his theorem
+ran inside its founding proof, and his
+own notes cited under initials by a
+neighbouring chapter. This filing's
+increments are carried whole by the
+new author (True +1, Unknown +14) on
+the standing basis, awaiting a first
+drawing of the new shape.
 
 Paper 089 draws no vectors and updates
 none. William Casselman, Henryk Hecht
@@ -60039,6 +60401,29 @@ in a principal series, the functor
 read off exact and finite, and
 multiplicity one for linear
 quasisplit groups).
+
+Paper 090's machines (Chapter 108):
+the minimal globalization functor
+(any Harish-Chandra module to its
+analytic vectors in any Banach
+globalization — Schmid's
+construction, exact on the category,
+and the reduction's source side); the
+smooth globalization functor (any
+Harish-Chandra module to its smooth
+vectors in any Banach globalization —
+Casselman and Wallach's construction,
+exact on the category, and the
+reduction's target side; the pair's
+exactness is what transports
+resolutions between the completions);
+the Koszul machine (a nilpotent Lie
+algebra and a module, returning the
+u-homology groups through the Koszul
+complex — finite-dimensional
+Levi-modules on both completions,
+the maps between them the comparison
+theorem's whole content).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -60458,47 +60843,44 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 089
+# 1.6.5 — The tally at Paper 090
 
-THE REGISTRY: 2,297 entries. True 654
-(stipulated 454, verified 200);
-Unknown 1,634 (attributed 1,483, open
-79, synthesis 70, estimate 2); False
+THE REGISTRY: 2,315 entries. True 656
+(stipulated 454, verified 202);
+Unknown 1,650 (attributed 1,497, open
+80, synthesis 71, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.1007 — 1,007 canonical
+stands at 1.2.1016 — 1,016 canonical
 concepts over 381 foundations. State
-machines: 346 held (309 stated, 37
+machines: 349 held (312 stated, 37
 inferred).
 
-THE RESEARCHERS: 488 named and six
-companies; 460 stand across the
-eighty-nine papers. Paper 089's
-increment: three new names — William
-Casselman, Henryk Hecht and Dragan
-Milicic enter with this filing, the
-authors of the Bruhat filtration the
-comparison cluster is built on, their
-work standing in the book before them
-as a queue record out of the founding
-chapter's bibliography, as the
-eighth reference inside Paper 083's
-chapter, and as the third member of
-the founding chapter's Borel-lemma
-trio. The increments (True +1,
-Unknown +15) are carried whole by
-each author, on the standing basis
-(eleven concepts attributed, four
+THE RESEARCHERS: 489 named and six
+companies; 461 stand across the
+ninety papers. Paper 090's increment:
+one new name — Joseph L. Taylor
+enters with this filing, the second
+author of the remark the comparison
+cluster was founded spending, his
+full name standing nowhere in the
+book before it while his deduction
+ran inside the founding chapter's
+proof; his co-author Henryk Hecht
+already stands, entered at Paper
+089. The increments (True +1,
+Unknown +14) are carried whole by
+the new author, on the standing basis
+(nine concepts attributed, five
 questions open, the house check
 verified).
 
-Paper 089 draws no vectors and updates
-none. Casselman, Hecht and Milicic
-enter undrawn, awaiting a first
-drawing of their own. This filing's
-increments are carried whole by each
-author (True +1, Unknown +15) on the
-standing basis, awaiting a first
-drawing of the new shape.
+Paper 090 draws no vectors and updates
+none. Taylor enters undrawn, awaiting
+a first drawing of his own. This
+filing's increments are carried whole
+by the new author (True +1, Unknown
++14) on the standing basis, awaiting a
+first drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -61207,7 +61589,40 @@ citation-fragment keys, and the
 frontier was hand-verified entire
 against the queue and against the
 would-be frontier the earlier
-chapters record.
+chapters record. Paper 090's frontier (108.3.1):
+eight references — one already queued
+(rank 63 — Casselman's Canonical
+extensions of Harish-Chandra modules,
+this bibliography's [2]), none
+already filed, five already standing
+at the walk's would-be frontier from
+Paper 084's chapter (Bratten's
+comparison theorem at 627, in its
+1998 form — this bibliography's [1]
+is its 1995 preprint; the authors'
+own 1993 n-homology theorem at 630,
+its [4]; Kashiwara-Schmid's
+D-modules at 631, its [5]; Schmid's
+boundary value problems at 634, its
+[7]) and from the cluster's earlier
+chapters (Wallach's asymptotic
+expansions at 667, its [8]), and two
+new at would-be ranks 722-723
+(Casselman-Osborne's n-homology of
+1975, its [3] — not the queue's
+rank-68 restriction paper of 1978 by
+the same pair; and Matsuki's orbits
+of affine symmetric spaces, its [6],
+the author's name nowhere in the
+tracker before). The refs leg yielded
+0 on the held text — the held pages
+carry no bibliography; the
+bibliography is the publisher's,
+held in its chapter record — and the
+frontier tool returned 0 in-queue /
+0 probable / 0 new, corrected entire
+by hand against the queue and the
+would-be pool.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -61228,7 +61643,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 107.3.1 — 106 of them). The raw
+3.3.1, and so on to 108.3.1 — 107 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -63979,11 +64394,61 @@ at 2,297 entries and 1,007 concepts,
 unchanged in standing; the pass's
 trace is its record and this entry.
 
-NEXT: the next restructuring pass
-falls due at Paper 115 or 1020
-canonical concepts; the next paper is
-Paper 090; questions stand open at
-Q402.
+20. Paper 090 (Chapter 108) — H. Hecht
+and J. L. Taylor, 'A remark on
+Casselman's comparison theorem', in
+Geometry and Representation Theory
+of Real and p-adic Groups (Cordoba,
+1995), Progr. Math. 158 (1998),
+pp. 139-146: cluster AR extended to
+ten papers — the work Chapter 54's
+bibliography carries as [HT98] and
+its body spends twice, for the
+minimal-parabolic deduction and for
+Proposition 3 inside its Theorem 5.1
+proof, and Paper 084 carries as [12]
+and recalls entire, filed at its
+source on a partial text (the work's
+pp. 139-140, the publisher's chapter
+record, and the citing records; the
+body beyond p. 140 is not publicly
+readable): Casselman's theorem at a
+minimal parabolic, the two canonical
+globalizations, the minimal
+comparison, the reduction between
+the completions, the principal-series
+reduction, generalized principal
+series, the u-homology as a
+finite-dimensional module, the
+remark's scope, and the unpublished
+theorem's proof state in 1998; no
+held concept revised (1.2.495, the
+founding chapter's globalization
+pair, its principal series and its
+homology weighed and held — each
+states its own paper's construction
+truly; the ancestors file beside
+them, not read back into them);
+cluster J weighed a thirty-seventh
+time and not joined — a transport
+along an embedding, no verdict
+consulted inside a judged
+computation. Nine concepts
+(1.2.1008-1.2.1016), no revision, no
+foundation, five questions
+(Q403-Q407). The version of record
+is the published proceedings chapter
+itself (DOI
+10.1007/978-1-4612-4162-1_7), and the
+concept ledger reaches 1,016 — the
+1,020 line set by Restructuring
+Pass #47 is not crossed, four short.
+
+NEXT: the next paper is Paper 091;
+the next restructuring pass falls
+due at Paper 115 or 1,020 canonical
+concepts, whichever a filing reaches
+first; questions stand open at Q407.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -67957,8 +68422,10 @@ questions).
 
 PAPER 089 — William Casselman, Henryk Hecht and Dragan Milicic (three authors; all new to the book by full name — the surnames stood in the book before this filing only inside the cluster's citations and concept names: Casselman 250 times, Hecht 32, the Milicic surname 15 across its two spellings). Each author, carried whole: True +1, Unknown +15 (eleven concepts, four questions).
 
-THE COUNT: 488 named researchers and six companies — 458
-across the 89 papers and Fringe F001; 38 named for the studies
+PAPER 090 — Henryk Hecht and Joseph L. Taylor (two authors; the check splits — Hecht already stands in the book as a co-author of Paper 089, entered at its check, his full name standing 6 times before this filing and his surname 58; Taylor new to the book by full name — 'Joseph Taylor' and 'Joseph L. Taylor' stood 0 times, the initials form once, inside Paper 085's bibliography for his own notes on locally convex spaces, and the surname's 31 standings otherwise other men's and the calculus's). The new author, carried whole: True +1, Unknown +14 (nine concepts, five questions).
+
+THE COUNT: 489 named researchers and six companies — 459
+across the 90 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -67975,10 +68442,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 97 checks stand run
+S002 and the long tail of Study S005. 98 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088 and 089, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089 and 090, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -130115,3 +130582,583 @@ neighbourhood in the cluster — but
 this filing crosses the 1,000-concept
 line, so Restructuring Pass #47
 stands due before it.
+# Chapter 108 — Paper 090: A remark on Casselman's comparison theorem (Hecht and Taylor)
+
+Paper 090 is H. Hecht and J. L. Taylor,
+'A remark on Casselman's comparison
+theorem', in Geometry and
+Representation Theory of Real and
+p-adic Groups (Cordoba, 1995), Progr.
+Math., vol. 158, Birkhauser, Boston,
+MA, 1998, pp. 139-146 — chapter 7 of
+the volume, DOI
+10.1007/978-1-4612-4162-1_7. The work
+the queue carried as a work record
+(rank 60, key w:hecht|1998, its title
+carrying the proceedings tail and its
+authors standing as initials, cited by
+Chapter 54), identified on held
+records entire: Chapter 54's
+bibliography carries it as [HT98] in
+the proceedings form, and its body
+spends it twice — at its front, where
+the minimal-parabolic case of its
+theorem is credited to 'Hecht-Taylor
+[HT98]', who 'deduced the smooth
+comparison theorem from the
+corresponding result for minimal
+globalization', and inside its proof
+of its Theorem 5.1, where the strict
+coresolution is cited to '[Wal88,
+Proposition 4.2.3] and [HT98,
+Proposition 3]'. Paper 084's text
+carries it as [12], names its result
+Casselman's comparison theorem in its
+abstract, and recalls its proof of
+Proposition 3 entire in its Section 5.
+FILED ON A PARTIAL TEXT, under the
+partial-text clause on the Paper 081
+precedent: the work's body beyond its
+second page is not publicly readable
+in any reachable form (no arXiv form;
+the publisher's chapter paywalled
+beyond its preview; the one archive
+copy of the volume lending-restricted;
+the location trail stands in the
+pass's record). Held entire: the
+publisher's preview, the work's own
+pp. 139-140 — its title page and
+opening, Theorem 1, Proposition 2, the
+reduction (1), Proposition 3 and the
+opening of its proof, and the Schmid
+footnote; the publisher's chapter
+record — the abstract's opening, the
+eight references, both authors' Utah
+affiliations, the editors, the DOI;
+and the two citing records entire.
+The unheld remainder (pp. 141-146:
+the principal-series case and the
+proof's end) is named as unheld at
+108.1.4; nothing in this chapter
+rests on it.
+# 108.1.2 — The formal core: two globalizations, one reduction
+
+Concepts and questions introduced by
+Paper 090 are listed at the chapter's
+formal core (this section). Concepts:
+1.2.1008 Casselman's comparison
+theorem at a minimal parabolic;
+1.2.1009 the two canonical
+globalizations; 1.2.1010 the
+minimal-globalization comparison;
+1.2.1011 the reduction between
+globalizations; 1.2.1012 the
+principal-series reduction; 1.2.1013
+generalized principal series; 1.2.1014
+the u-homology as a finite-dimensional
+module; 1.2.1015 the remark's scope;
+1.2.1016 the unpublished theorem's
+proof state in 1998. Three state
+machines are stated in the text (the
+minimal globalization functor; the
+smooth globalization functor; the
+Koszul complex computing the
+u-homology). The tracker now holds 349
+(312 stated, 37 inferred). Questions:
+Q403-Q407.
+# 108.1.3 — House check: what the held text closes
+
+Run against the held text (4,898
+bytes: the publisher's preview PDF,
+the work's pp. 139-140 entire,
+extracted with pdftotext -layout),
+the publisher's chapter record, the
+citing chapters' held texts, and the
+queue: 35 harness declarations and 24
+hand checks, all passing.
+
+What closes entire. The identity: the
+held pages stamp themselves — the
+title 'A REMARK ON CASSELMAN'S
+COMPARISON THEOREM' above the two
+authors' names in full, HENRYK HECHT
+AND JOSEPH L. TAYLOR, and the volume's
+footer on the first page (Tirao et
+al. (eds.), Geometry and
+Representation Theory of Real and
+p-adic groups, (c) Birkhauser Boston
+1998); the publisher's record carries
+the DOI, both ISBNs, the editors and
+the citation form, and the citing
+records agree with it field for field
+(Chapter 54's [HT98] and Paper 084's
+[12] print the same volume, publisher,
+year and pages, 139-146). The
+theorems: all three numbered results
+stand once each in the held text —
+Theorem 1 (Casselman, unpublished),
+Proposition 2, Proposition 3 — with
+the reduction (1) between them, and
+the census's section map is exactly
+those three. The citing chain closes:
+Chapter 54's two spends stand in its
+held text (the deduction sentence; the
+Proposition 3 citation inside its
+Theorem 5.1 proof); Paper 084's
+recall of the proof stands entire;
+Paper 085 does not cite the work (its
+one Hecht standing is the
+Casselman-Hecht-Milicic bibliography
+entry). The publisher's bibliography
+closes at eight references, each
+hand-classified at 108.3.1.
+
+Designed items, filed as they stand.
+The extraction renders the paper's
+displayed mathematics in degraded
+glyphs: the minimal globalization's
+symbol extracts as 'if', the smooth
+globalization's as 'MOO', an induced
+module's smooth completion as '100',
+and reference [4] once as '[4J' — all
+artifacts of the extraction of a
+two-page preview, not slips of the
+printed text, and no filed claim
+rests on a degraded glyph (the
+filing's notation is normalized and
+the normalization is named at
+108.1.4). One genuine split stands in
+the text as extracted: the definition
+spells 'generalized principal series'
+while the proof of Proposition 3
+spells 'generalised principal series
+Harish-Chandra module' — the
+paper's own two spellings, one page
+apart.
+# 108.1.4 — Caveats
+
+The partial text governs first. This
+filing rests on the work's first two
+pages, the publisher's chapter record,
+and the citing papers — pp. 141-146,
+which carry the principal-series case
+of the proof and its conclusion, are
+not held, and no concept filed here
+states their content: 1.2.1012 stops
+where the held text stops, inside the
+proof of Proposition 3, and the
+principal-series case itself is
+opened as Q403 rather than filed.
+Should a full text surface, the
+chapter stands to be re-read entire
+and this caveat discharged or the
+filing corrected.
+
+The version of record rests on three
+agreeing witnesses, not on the work's
+own full imprint: the publisher's
+chapter page (DOI, volume 158 of
+Progress in Mathematics, the citation
+form), the preview's own footer
+(Birkhauser Boston 1998, the editors'
+names), and the two citing
+bibliographies, which print the same
+form. The work has no arXiv form and
+no author-posted copy in any reachable
+place; its second author died in
+2016 and the first is retired, and
+their Utah pages refuse or are gone
+(the location trail stands in the
+pass's record).
+
+The publisher's displayed abstract
+ends at its second sentence ('Let us
+start with a precise statement of
+this theorem') and continues directly
+into the chapter's first page, which
+the preview holds; whether the
+display truncates a longer abstract
+is not determinable from the record,
+and nothing here rests on the
+abstract beyond its opening.
+
+The notation of the filing is
+normalized: the held extraction
+renders the minimal globalization's
+symbol as 'if' and the smooth one's
+as 'MOO', and no quotation in this
+chapter reproduces a degraded glyph
+as if it were the paper's notation.
+
+Two standings in the frontier
+(108.3.1) rest on citing sentences
+rather than held texts of the works
+themselves: Bratten's generality
+(1.2.1010) is the remark's one
+sentence about reference [1], and the
+Bunke-Olbrich route is one clause of
+the same paragraph; both are filed as
+the remark's claims, attributed, and
+their own filings (Q405, Q406) are
+the remedy.
+# 108.1.5 — Open questions left by Paper 090
+
+Q403. The principal-series case (the
+unheld remainder). The held text stops
+inside the proof of Proposition 3, at
+the resolutions; the case itself —
+the isomorphism (1) for principal
+series representations, on the
+chapter's unheld pp. 141-146 — is
+where the proof's remaining content
+lives. Its inputs, from the
+bibliography, would be Matsuki's
+orbits of affine symmetric spaces [6]
+and Wallach's asymptotic expansions
+[8]. A held text of the full chapter
+decides what actually carries it.
+
+Q404. The general parabolic, on the
+smooth side. Casselman's claim holds
+for arbitrary parabolics; the remark
+proves the minimal case; Paper 036
+proves the theorem for real linear
+reductive groups; Paper 084 proves
+its minimal case again, its own way.
+Is there a published proof of the
+smooth comparison at a general
+parabolic that is not routed through
+Paper 036's linear-group machinery —
+and does the remark's transport
+(the embedding of the minimal into
+the smooth globalization) extend
+beyond minimal parabolics at all?
+Testimony on Q180; Q180 stands open.
+
+Q405. Bratten's generality (1.2.1010).
+Proposition 2 'is a special case of a
+much more general comparison theorem
+proved by Bratten' — the theorem
+standing at would-be rank 627 (its
+1998 form, placed by Chapter 102's
+frontier; cited here as a 1995 FaMAF
+preprint). In its own terms: which
+globalizations, which parabolics,
+which homology? Its filing decides
+whether the minimal comparison's
+strongest warrant is wider than the
+remark's frame.
+
+Q406. The Bunke-Olbrich route
+(1.2.1010, 1.2.1016). The minimal
+comparison 'was also recently
+obtained by U. Bunke and M. Olbrich
+by applying results of W. Schmid and
+M. Kashiwara' — the work standing at
+would-be rank 628. A third proof of
+the minimal case, named in one
+sentence here and in Chapter 54's
+neighbourhood; its filing would
+complete the proof-state map of
+1.2.1016, and test whether its
+machinery also yields the smooth
+case the remark transports to.
+
+Q407. The footnote's claim (1.2.1015).
+'W. Schmid informed us that
+Casselman's Theorem also follows from
+his joint work with Kashiwara' — the
+RIMS-980 preprint standing at would-be
+rank 631. Does that text contain the
+comparison as a stated corollary, or
+is the deduction itself part of the
+era's unpublished record — a fourth
+unpublished proof-shaped claim around
+one theorem? The preprint's filing
+decides.
+# 108.1.6 — Author check #98: Hecht and Taylor against the record
+
+Four legs, run before integration.
+(1) The held text itself: the two
+surnames stand throughout the
+mathematics of the two held pages,
+and the system's vocabulary — phext,
+phextura, exocortex, mirrorborn,
+cyoa, sbor, bickford, scroll — occurs
+nowhere in it; the word 'coordinate'
+occurs zero times. (2) The tracker as
+built before this filing: the surname
+Hecht occurred 58 times and Taylor 31
+times. By full name the check splits.
+Henryk Hecht occurred 6 times — he
+already stands in the book, a
+co-author of Paper 089 (Chapter 107),
+entered at its author check; no new
+standing arises. Joseph Taylor
+occurred 0 times, and Joseph L.
+Taylor 0 times; the initials form
+'J. L. Taylor' occurred once, inside
+Paper 085's bibliography, for his
+Notes on locally convex topological
+vector spaces — his own work, cited
+under initials, by a paper of this
+cluster. The 31 Taylor standings are
+otherwise other people's and the
+calculus's: a researcher of Paper
+020, the Taylor of the series
+expansions, the Taylor coefficients
+of the analysis chapters. (3) The
+citing records: in Chapter 54's held
+text Hecht occurred 5 times and
+Taylor 2; in Paper 084's, 6 and 3 —
+every standing inside this work's
+citations and the proof-recalls.
+(4) The world beyond the tracker:
+both authors were University of Utah
+mathematicians (the affiliation the
+publisher's record prints); Joseph L.
+Taylor died in 2016 (his university's
+obituary), Henryk Hecht is emeritus;
+neither name stands in any recorded
+tie to phext or to Will's work.
+VERDICT, SPLIT: for Hecht, the author
+already stands — the check records
+the standing and adds none. For
+Taylor, NO EVIDENCE of any tie; he
+enters the researcher roster at this
+filing as its one new name.
+# 108.2.1 — Synthesis: the deduction at its source [synthesis]
+
+[synthesis] Read whole, the remark is
+the cluster's smallest complete
+machine: two pages of held text that
+contain a theorem, its premise, and
+the transport between them, with the
+proof's one hard case named and its
+resolution begun. The comparison
+country was founded on a chapter that
+spends this work twice — once as a
+credit line in its opening survey,
+once as a working step inside its
+main proof — and the walk has now
+arrived at the source both spends
+point to. What the remark adds to the
+country is not another comparison but
+the comparison's RELAY form: a
+theorem proved for the small
+completion, where the D-module
+machinery of its decade could reach,
+and then carried across an embedding
+to the large completion, where the
+field actually lived. Every later
+chapter of the country replays the
+shape at higher power — Paper 084
+re-proving the minimal case to feed
+its own closedness theorem, Paper 036
+closing the general case by filtrations
+built on this volume's other chapters —
+but the shape itself, theorem-to-
+theorem transport along a canonical
+embedding, stands first and plainest
+here, in eight pages of which the
+house holds two. That the held two
+are the two that carry the shape —
+statement, premise, reduction,
+resolution — and that the unheld six
+carry only its execution, is the
+filing's good fortune, recorded as
+fortune and not as method at 108.1.4.
+# 108.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision
+
+Cluster AR, extended to ten papers.
+
+The kinship is weighed, not assumed,
+and here it is a kinship of being
+spent, twice over, by the founding
+chapter itself. Chapter 54's concept
+scroll for the comparison theorem
+(1.2.495) names the minimal-parabolic
+case 'the prior held result of the
+field (Hecht-Taylor; Li-Liu-Yu)' —
+this work is the first of the two
+names. And the founding proof does
+not merely credit the work: inside
+its proof of its Theorem 5.1, the
+strict coresolution by generalized
+principal series is cited to this
+work's Proposition 3 — the remark's
+reduction, run as a working step of
+the general theorem's proof. Paper
+084, the country's fourth paper,
+carries the work as its reference
+[12], names its theorem in its
+abstract, and recalls its Proposition
+3 proof entire. The work's own
+objects are AR's held ground at its
+point of origin: the comparison
+theorem (1.2.495) in its minimal
+case, the two globalizations the
+country's globalizations descend
+from (1.2.1009 beside the founding
+chapter's pair), the principal series
+in its generalized form. One of its
+authors is the founding volume's
+neighbour twice over — a co-author
+of the work filed as Paper 089, from
+the same proceedings generation.
+Chapter 54 filed the general theorem;
+Chapter 100 its functor; Chapter 101
+the distributions; Chapter 102 the
+prior proof; this chapter files the
+deduction both of them spend.
+
+NO HELD CONCEPT IS REVISED. The
+candidates were 1.2.495 (the
+comparison theorem — Paper 036's own
+statement at general parabolics for
+linear groups, which names this work
+only in its closing clause, as a
+pointer, truly); the founding
+chapter's globalization pair (its
+smooth and minimal globalizations,
+stated as its own constructions on
+its own category; the remark's pair,
+with the exactness the reduction
+runs on, files beside them as
+1.2.1009); its principal series
+(stated for its own setting; the
+generalized form defined here files
+as 1.2.1013); and its Lie algebra
+homology (stated generally; the
+finite-dimensional Levi-module
+structure at a minimal parabolic
+files as 1.2.1014). Weighed against
+Paper 080's revision of 1.2.519 and
+held: there, the held scroll stated a
+construction under the index's name
+that was the port's, not the
+founder's. Here every held scroll
+states its own paper's construction
+truly; this work's constructions are
+the ancestors the held scrolls point
+to, and they file beside them as
+1.2.1008-1.2.1016, linked, not merged.
+
+CLUSTER J IS WEIGHED A THIRTY-SEVENTH
+TIME AND NOT JOINED. The standing
+condition: a mechanism consults a
+reference distinct from the judged
+object, for a verdict whose evidence
+lies beyond the judged object, spent
+inside the computation. The remark
+contains no mechanism and no verdict:
+it transports an isomorphism along an
+embedding between two completions of
+one module — the judged object is
+never measured against anything
+outside itself, and the proof's
+reductions are changes of the object
+(the resolution), not consultations
+about it. Q288 and Q323 untouched;
+1.2.716 remains J's only resident.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+DECLINED A TWENTY-FIRST TIME, under
+Chapter 84's restated condition: a
+work whose center of mass is
+apparatus itself — claims about an
+interface, no table of its own —
+would reopen the founding. This work
+is a proof, eight pages, with no
+apparatus, no interface and no table;
+the condition is not met.
+# 108.3.1 — References (8) and the frontier
+
+The work's bibliography entire, as
+the publisher's chapter record prints
+it (the held pages carry no
+bibliography; the record is held at
+the pass's springer-record.txt). The
+refs leg returned 0 on the held text
+(backlog item 1 — the bibliography
+lives in the publisher's record, not
+the preview), and the frontier was
+hand-verified entire against the
+queue AND the walk's would-be pool:
+1 in-queue, 5 already standing, 2 new.
+
+[1] T. Bratten, A Comparison Theorem
+for Lie Algebra Homology Groups,
+preprint, FaMAF UNC (1995) — already
+standing at would-be rank 627, placed
+by Chapter 102's frontier in its 1998
+form (the citing paper's reference
+[4]); the preprint cited here is that
+work's earlier form, not a second
+placement.
+[2] W. Casselman, Canonical
+extensions of Harish-Chandra modules
+to representations of G, Can. Jour.
+Math. (1989), 385-438 — QUEUE rank 63.
+[3] W. Casselman, M. S. Osborne, The
+n-homology of representations with
+infinitesimal character, Compositio
+Math. (1975), 219-227 — NEW, would-be
+rank 722. Near-miss set aside: queue
+rank 68 is the same pair's 1978
+restriction paper, a different work.
+[4] H. Hecht, J. L. Taylor, A
+comparison theorem for n-homology,
+Compositio Mathematica 86 (1993),
+189-207 — already standing at
+would-be rank 630, placed by Chapter
+102's frontier (the citing paper's
+reference [11]).
+[5] M. Kashiwara, W. Schmid,
+Quasi-Equivariant D-modules,
+Equivariant Derived Category, and
+Representations of Reductive Lie
+Groups, RIMS-980, RIMS (1994) —
+already standing at would-be rank
+631, placed by Chapter 102's frontier
+(the citing paper's reference [13]).
+[6] T. Matsuki, The orbits of affine
+symmetric spaces under the action of
+minimal parabolic subgroups, J. Math.
+Soc. Japan 31 (1979), 332-357 — NEW,
+would-be rank 723; the author's name
+stands nowhere in the tracker before
+this filing.
+[7] W. Schmid, Boundary value
+problems for group invariant
+differential equations, Asterisque,
+1985 (Proc. Cartan Symposium, Lyon,
+1984) — already standing at would-be
+rank 634, placed by Chapter 102's
+frontier (the citing paper's
+reference [16], verified there in
+the same form).
+[8] N. Wallach, Asymptotic expansion
+of generalized matrix entries of
+representations of real reductive
+groups, Lie group representations I
+(Proc. Univ. of Maryland 1982-1983),
+LNM 1024, Springer (1983) — already
+standing at would-be rank 667.
+Near-misses set aside: queue ranks 61
+and 64 are the same author's two
+Real Reductive Groups volumes, and
+rank 73's Casselman-Wallach name-node
+is the globalization pair, not this
+chapter.
+
+NEXT: Paper 091 stands at queue
+rank 61 — Wallach (1992), 'Real
+reductive groups II', this work's own
+neighbourhood in the cluster — and
+the concept ledger stands at 1,016,
+four short of the 1,020 line
+Restructuring Pass #47 set beside
+Paper 115: whichever the walk's order
+reaches first, the pass stands due
+when a filing crosses it.
