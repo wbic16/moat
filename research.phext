@@ -36615,6 +36615,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/72.1.6 — Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' never standing there on its own; the five authors are new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/73.1.3 — Paper 055 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (fifty-seven checks, fifty-seven exact, none at tension, none failing: the stage-token sums; the mixture tables; the ponder weights; the multi-hop count; Table 15's quoted improvements; the Capo count) [verified]
 - 1.1.1/1.1.1/73.1.6 — Paper 055 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; thirty-two of the thirty-three names occur nowhere in the built tracker before this chapter, the thirty-third standing there only as Paper 042's author and kept apart; in Will's Twitter archive the names are absent and 'Ouro' stands only inside 'Ouroboros'; the thirty-three authors are new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/74.1.3 — Paper 056 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (forty-four checks, forty-four exact, none at tension, none failing: the latency factors; the TruthfulQA, StrategyQA, GSM8K and FACTOR deltas; the exception cells; the bucket arithmetic; the MPT-7B transfer; the cross-table restatement counts), the reference count and the Appendix C win-counts standing as named hand fallbacks [verified]
+- 1.1.1/1.1.1/74.1.6 — Paper 056 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the six names occurs in the built tracker before this chapter, the surname standing there only for Chuang Tzu and the method's name only as this book's own citations of the work; in Will's Twitter archive the names and 'DoLa' are absent; the six authors are new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -37364,6 +37366,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.743 — 1.2.743 — cross-step revision [attributed]
 - 1.1.1/1.1.1/1.2.744 — 1.2.744 — layer-stack upcycling [attributed]
 - 1.1.1/1.1.1/1.2.745 — 1.2.745 — last-step KV reuse [attributed]
+- 1.1.1/1.1.1/1.2.746 — 1.2.746 — DoLa, decoding by contrasting layers [attributed]
+- 1.1.1/1.1.1/1.2.747 — 1.2.747 — the premature layer [attributed]
+- 1.1.1/1.1.1/1.2.748 — 1.2.748 — dynamic premature layer selection [attributed]
+- 1.1.1/1.1.1/1.2.749 — 1.2.749 — the layer bucket [attributed]
+- 1.1.1/1.1.1/1.2.750 — 1.2.750 — the late-injection pattern [attributed]
+- 1.1.1/1.1.1/1.2.751 — 1.2.751 — the early-settling pattern [attributed]
+- 1.1.1/1.1.1/1.2.752 — 1.2.752 — the plausibility set [attributed]
+- 1.1.1/1.1.1/1.2.753 — 1.2.753 — DoLa-static [attributed]
+- 1.1.1/1.1.1/1.2.754 — 1.2.754 — the random-layer control [attributed]
+- 1.1.1/1.1.1/1.2.755 — 1.2.755 — the repetition cost of contrast [attributed]
+- 1.1.1/1.1.1/1.2.756 — 1.2.756 — the internal-knowledge ceiling [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -37764,6 +37777,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/73.2.1 — 73.2.1 — The axis gets its instruments [attributed]
 - 1.1.1/1.1.1/73.2.2 — 73.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/73.3.1 — 73.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/74.1.1 — Paper 056 delta: DoLa (Chuang, Xie, Luo, Kim, Glass & He) -- decoding by contrasting the final layer's logits against a premature layer's, the premature layer chosen per token by Jensen-Shannon divergence within a bucket fixed per task by validation, gated by the plausibility set inherited from contrastive decoding and taxed by a repetition penalty -- eleven concepts (1.2.746-1.2.756), no revision of held concepts, no foundation laid, no word coined, cluster AT extended (its thirteenth paper: the contrast comes home -- two models, then two depths of one model, then one depth against itself), cluster J weighed and not joined (the references are the judged model's own earlier layers; the bucket's gold labels are spent before the judged run, under Chapter 72's precedent; 1.2.716 remains J's only resident mechanism), the ancestor filed third in its own line (ALW, its descendant, at Chapter 72 one leg earlier; LoopCD's line citing DoLa from Chapter 56), two claims by receipt (the recomputed arithmetic at 74.1.3; the author check at 74.1.6), queue rank 20 of the reference frontier, leg 17 of the network walk and its third pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/74.1.2 — 74.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/74.1.4 — 74.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/74.1.5 — 74.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/74.2.1 — 74.2.1 — The amateur, found inside [attributed]
+- 1.1.1/1.1.1/74.2.2 — 74.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/74.3.1 — 74.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
