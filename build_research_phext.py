@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v67 (after Paper 053, 2026-11-24)
+    ("scroll", """# World-model narrative — v68 (after Paper 054, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2428,6 +2428,72 @@ its fifth company, though its models
 stand throughout the walk as
 substrates; its vector True +1,
 Unknown +17. Q246-Q249 open.
+
+Leg fifteen of the network walk — the
+walk's first pre-processed pass —
+filed the contrast family's own
+ancestor: Paper 054 (Chapter 72), ALW
+of Zhou, Zhou, Zhang, Li & Zhang —
+rank 18 of the reference frontier, the
+layer-contrast method Chapter 56's
+LoopCD cites, taken in entire from
+its ACL 2025 Findings printing. Eleven
+concepts (1.2.722-1.2.732) file the
+work: self-contrast decoding across
+depth, layer noise, the optimal
+contrastive layer, the quantification
+strategy that labels it from gold
+answers, the prompt–layer database,
+the layer predictor, the no-contrast
+label, similarity layer selection,
+the hesitation point, the noisy half,
+and the right answer on a wrong path.
+No held concept revised, no
+foundation laid, no word coined.
+Cluster AT extended — its eleventh
+paper, and its first whose trajectory
+is a single forward pass: the
+recurrence replaced by depth, the
+contrast drawn between the final
+layer and an early layer of the same
+pass. Cluster J weighed at 72.2.2 and
+not joined: the contrast's reference
+is the judged network's own shallow
+readout — inside the judged object,
+the Chapter 62 shape — and the gold
+answers the quantification strategy
+consults are spent at labelling time,
+not inside the judged computation;
+1.2.716 remains J's only resident
+mechanism. The house check ran by
+declaration through the house
+pre-processor: forty checks, thirty-
+eight exact, two at the rounding
+grain, none failing — Table 1's
+eighteen row averages, the headline
+gains (48%, 28%, 9%, the exact 5.2
+points), the latency ratios (the
+method's own prose figure the one
+tension: 1.06 claimed, 1.068
+recomputed), three ablation tables'
+deltas, the transfer ratio, and the
+error-proportion sums; three caveats
+at 72.1.4, the scores standing
+attributed. Two state machines (one
+stated, one synthesis), bringing the
+held count to 226 (191 stated, 35
+inferred). No restructuring pass
+falls due (732 canonical concepts,
+short of the 740 line); the next
+falls due at Paper 057 or 740.
+Author check #62: no evidence found
+— the five names occur nowhere in
+the tracker before this chapter, in
+Will's Twitter archive not at all,
+and the web shows no tie; the five
+are entered fresh at 1.5.6, their
+vector True +2, Unknown +19.
+Q250-Q253 open.
 """),
     ("scroll", """# Source index
 
@@ -3581,6 +3647,22 @@ evaluated on twenty-three benchmarks
 in each of two regimes. Identified by
 title and authors from queue rank 17,
 which carried no identifier.
+
+Paper 054 — Zhou, Zhou, Zhang, Li &
+Zhang, 'ALW: Adaptive Layer-Wise
+contrastive decoding enhancing
+reasoning ability in Large Language
+Models', Findings of the Association
+for Computational Linguistics: ACL
+2025, pages 8506-8524
+(aclanthology.org/2025.findings-
+acl.447.pdf, 1,294,842 bytes, held
+entire): the proceedings PDF — main
+text, references and appendices A-K.
+No arXiv listing exists for the work.
+Identified by title and authors from
+queue rank 18, which carried no
+identifier.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -5268,6 +5350,45 @@ Author check #61, no evidence found
 is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
 68-82), bookkeeping, not evidence.
+
+Paper 054 (Chapter 72; Zhou, Zhou,
+Zhang, Li & Zhang, 'ALW' — a layer-
+wise contrastive decoding framework,
+the final layer's readout contrasted
+with an early layer's, the layer
+chosen per input by a learned
+predictor over labels a gold-scored
+search supplied): TRUE exercised and
+met (the house check at 72.1.3 —
+forty declared checks run through
+the house pre-processor, thirty-
+eight exact, two at the rounding
+grain, none failing: Table 1's
+eighteen row averages, the headline
+relative gains, the ablation deltas,
+the transfer ratio, the error sums);
+UNKNOWN exercised and met (the
+benchmark scores stand attributed —
+the house recomputed the arithmetic
+among printed numbers, not the
+evaluations; the random-layer 25%
+claim rests on bolding the held text
+does not preserve; the figure entropy
+readings stand as prose, as caveats
+at 72.1.4); FALSE not exercised (the
+three tensions — the latency prose
+figure, the case-study labels, the
+predictor-accuracy hedge — are
+summary prose against tables that
+print the true values beside them,
+filed as caveats; no claim of the
+work failed as stated at its own
+level); FICTION untouched. Author
+check #62, no evidence found
+(72.1.6). The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
+75% (range 68-82), bookkeeping, not
+evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -5873,7 +5994,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (721 canonical concepts after Paper 053)
+CLUSTERS (732 canonical concepts after Paper 054)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8518,6 +8639,43 @@ foundation laid in Section 3 — RASP-L
 extension otherwise stands on 1.2.523
 and 1.2.524.
 
+Paper 054 extends the cluster (Chapter
+72): 1.2.722 self-contrast decoding;
+1.2.723 layer noise; 1.2.724 the
+optimal contrastive layer; 1.2.725 the
+quantification strategy; 1.2.726 the
+prompt–layer database; 1.2.727 the
+layer predictor; 1.2.728 the
+no-contrast label; 1.2.729 similarity
+layer selection; 1.2.730 the
+hesitation point; 1.2.731 the noisy
+half; 1.2.732 the right answer on a
+wrong path. The cluster's eleventh
+paper, and its first whose trajectory
+is a single forward pass: where the
+founding papers read the trajectory,
+Paper 039 gated a contrast by its
+confidence, Paper 040 manufactured the
+recurrence, Paper 042 priced its
+loops, Paper 043 aligned its steps,
+Paper 044 priced its prefixes, Paper
+046 constructed its steps, Paper 047
+distributed an outcome reward along
+its whole length, Paper 048 pretrained
+the trajectory itself and Paper 050
+taught it an algorithm by its final
+answer, this one replaces the
+recurrence with depth — the contrast
+drawn between the final layer and an
+early layer of the same pass — and
+spends its novelty upstream of the
+subtraction, on a machine that chooses
+the contrasted layer per input from
+labels a gold-scored search supplied.
+Standoff map for the extension
+(1.2.722-1.2.732): no new foundation;
+the extension stands on 1.2.525.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -10601,6 +10759,52 @@ archive holds none; and the web's one
 Bickford in the organization's company
 is Freddie Bickford Smith, another man,
 kept apart.
+
+Paper 053 — Qwen Team (a company, the
+fifth entered): no evidence of use
+without naming and no evidence of
+contact (check #61, 71.1.6). The held
+text carries no term of Will's; the
+built tracker held the family's models
+everywhere and the team's name nowhere
+as an author; Will's Twitter archive
+holds the models in his own hand — his
+benchmarks run them — and no member of
+the team; and the web ties neither the
+team to phext nor Qwen to Bickford.
+
+Paper 054 — Yuechi Zhou, Chuyue Zhou,
+Jianxin Zhang, Juntao Li and Min Zhang
+(all of Soochow University, no
+institution entered before this
+paper). No evidence of use without
+naming, and no evidence of contact.
+The held text — the ACL 2025 Findings
+proceedings PDF, read entire — holds
+no term of Will's: no phext, no
+phextura, no Exocortex, no Mirrorborn,
+no CYOA, no SBOR, no Bickford, no
+scroll, no coordinate. The built
+tracker holds none of the five names
+before this chapter and the method's
+name nowhere; the book's Zhangs were
+checked by full name first (Jianxin
+Ma and Jianxin Yang stand in Paper
+053's contributor list — different
+people, kept apart). Will's Twitter
+archive (2026-11-21 export) holds none
+of the five names, none of their
+handles and not the institution; the
+string 'ALW' occurs once in the tweets
+and once in the likes, inside the word
+'ALWAYS' both times — Will's own
+capital letters and a third party's,
+the method's name nowhere. The web
+was searched twice — the authors and
+Soochow with phext, and the work's
+title with phext — and no tie
+appeared in either. The five are new
+to the book, entered fresh at 1.5.6.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -28348,6 +28552,262 @@ to flip — which makes the template
 part of the model's interface
 contract, as load-bearing as its
 tokenizer."""),
+       ("scroll", """# 1.2.722 — self-contrast decoding
+
+The final layer's readout contrasted
+with an earlier layer's readout of the
+same network, both taken through the
+one shared output head: in the paper,
+psi = log pM - log pe, the shallow
+distribution subtracted from the final
+at unit weight, so what depth added
+late is kept and what it carried up
+from the shallows is removed. It is
+contrastive decoding (1.2.525) with
+both poles inside one forward pass:
+the weak reference is not a second
+model, nor a damaged context, nor an
+earlier loop state, but an earlier
+depth of the very pass being decoded —
+the axis of the contrast is depth, and
+the reference costs one extra pass
+through the head. DoLa stands behind
+it in the lineage the paper states;
+the filing's own devices are the
+choice of the layer (1.2.724) and the
+machines that make the choice
+(1.2.725-1.2.729)."""),
+    ("scroll", """# 1.2.723 — layer noise
+
+Task-irrelevant interference carried
+upward through a network's depth:
+attention settled on tokens the task
+does not need, read at each layer as
+the entropy of that layer's readout —
+high in the shallows (about ten, in
+the paper's cases), low at the final
+layer (about one) — and accumulating
+as it propagates, so the final layer
+hesitates between candidates its own
+depth had already separated. The
+paper extends a head-level observation
+(noise suppressed by subtracting
+attention distributions across heads)
+to the vertical axis: the noise has an
+address in depth, which is what makes
+it subtractable (1.2.722). Noise here
+is a property of a layer's readout on
+an input, not of the layer alone: the
+same shallow layer is quiet on an easy
+input, which is why no fixed layer can
+be the contrast for all inputs
+(1.2.724)."""),
+    ("scroll", """# 1.2.724 — the optimal contrastive layer
+
+For one input, the early layer whose
+subtraction from the final layer most
+raises the probability of the correct
+continuation: a property of the pair
+(prompt, task), not of the model. It
+is found by search — every candidate
+layer in the first half of depth is
+tried against the reference answer,
+and the layer whose denoised score
+crowns the gold token (or, for a
+choice, the gold option) is the label.
+Two boundary facts give the concept
+its shape: the optimum moves with the
+input (a fixed layer loses to it
+everywhere it was measured), and on
+many inputs the optimum is that there
+be no contrast at all (1.2.728). The
+concept is the paper's unit of
+supervision: everything else in the
+filing exists to predict this layer
+without the reference answer in hand."""),
+    ("scroll", """# 1.2.725 — the quantification strategy
+
+The offline procedure that turns
+reference answers into layer labels:
+for each training prompt, each token
+of the gold answer (or the gold
+option) is scored under every
+candidate contrast in the first half
+of depth, and the layer that
+maximizes the gold continuation's
+denoised probability — subject, for a
+choice, to the gold option beating
+every rival — is recorded as that
+prompt's optimal layer (1.2.724);
+where the final layer already matches
+the best contrast, the label is the
+no-contrast label (1.2.728). One
+prompt yields many pairs in a
+generation task (one per answer token)
+and one pair in a choice task. The
+strategy is the filing's label
+factory: it spends the answer key at
+training time so that inference never
+needs it, and its cost is the paper's
+stated price of admission."""),
+    ("scroll", """# 1.2.726 — the prompt–layer database
+
+The stored product of the
+quantification strategy (1.2.725): a
+database of pairs, each a prompt and
+its optimal contrastive layer
+(1.2.724), kept per task domain. The
+database is the method's memory, and
+it works two jobs: it is the training
+set from which the layer predictor
+(1.2.727) learns the prompt-to-layer
+mapping, and it is the retrieval
+corpus against which the tuning-free
+selector (1.2.729) matches a new
+prompt. What it holds is not answers
+but addresses — where in depth each
+kind of prompt keeps its noise — and
+it is rebuilt per dataset while
+transferring, at a discount, within a
+domain."""),
+    ("scroll", """# 1.2.727 — the layer predictor
+
+A lightweight language model — a
+RoBERTa-base in the paper's best
+configuration — trained end to end as
+a classifier from a prompt to its
+optimal contrastive layer (1.2.724),
+over the classes the search can
+return: the first half of depth, plus
+the embedding layer, plus the
+no-contrast label (1.2.728) — eighteen
+classes for a thirty-two-layer model.
+Class frequencies are reweighted
+inversely, so rare layers are not
+swallowed by the common ones. The
+predictor reads the raw prompt only;
+it never sees the large model's
+states, and its forward pass runs
+beside the large model's, at a
+sixty-fourth of its size. Its measured
+accuracy — mostly above half, against
+eighteen classes — is the paper's
+evidence that the prompt-to-layer
+mapping is learnable at all; its
+errors are the method's ceiling in
+practice."""),
+    ("scroll", """# 1.2.728 — the no-contrast label
+
+The label the quantification strategy
+(1.2.725) assigns when the final layer
+already does what the best contrast
+would: the contrast is declined, and
+decoding proceeds from the final layer
+alone. It is a first-class class of
+the predictor (1.2.727), not an
+absence of one — the method's
+off-switch, learned like any other
+layer. In the paper's counts it is
+the commonest outcome by far: the
+largest single count in the optimal-
+layer statistics, and on an easy task
+the contrast fires in fewer than one
+case in ten. The label is what keeps
+a denoising method from taxing the
+inputs that were never noisy: the
+contrast is spent only where the
+search found noise worth removing."""),
+    ("scroll", """# 1.2.729 — similarity layer selection
+
+The tuning-free way to choose the
+contrastive layer: embed the incoming
+prompt, find the stored prompt in the
+prompt–layer database (1.2.726) whose
+embedding is nearest by cosine
+similarity, and take its layer. No
+classifier is trained; the database
+built for other prompts is spent
+directly. In the paper's measurements
+the device lands between plain
+decoding and the trained predictor
+(1.2.727) — better than doing nothing,
+weaker than learning the mapping —
+and its role in the filing is the
+floor it sets: whatever the learned
+predictor earns, it earns over a
+device that costs one retrieval. Some
+of its stored mass is pruned before
+use (part of the no-contrast pairs
+are discarded to balance the classes),
+a reminder that even the free version
+is fitted, lightly, by hand."""),
+    ("scroll", """# 1.2.730 — the hesitation point
+
+The place where a contrast can bite:
+a decoding step at which the final
+layer's top candidates stand close —
+the paper's case is a final answer
+token split between yes and no — so
+that subtracting the shallow
+distribution, which leans the other
+way, tips the choice and sharpens it.
+Away from the hesitation point the
+same subtraction does nothing the
+record can see: where the model is
+confident and right, the ranking
+survives; where it is confident and
+wrong — the paper's figure is a token
+favoured at ninety-five percent — no
+subtraction of a weaker distribution
+reorders it. The concept bounds the
+whole method: a contrast is a lever
+that acts only on near-ties, and a
+method built on it inherits the
+boundary — it corrects hesitation,
+not conviction."""),
+    ("scroll", """# 1.2.731 — the noisy half
+
+The filing's bound on where a contrast
+may look: candidate layers are
+restricted to the first half of depth,
+on the ground that the subtractable
+noise lives there — past the midpoint
+the readouts have largely separated
+signal from noise already, so a deep
+contrast subtracts signal and pays for
+it. The paper tests the bound rather
+than assuming it: searching the latter
+half instead collapses the gain (on
+its arithmetic task, to below plain
+decoding), and the predictor's own
+choices thin out as depth grows. The
+bound also halves the classifier's
+work (1.2.727): eighteen classes
+instead of thirty-four. A search bound
+stated as a claim about where noise
+lives, and kept because the
+measurement agreed."""),
+    ("scroll", """# 1.2.732 — the right answer on a wrong path
+
+The residue the paper names against
+itself: a generation whose final
+answer is correct while its reasoning
+path is not — in its worked case, two
+arithmetic errors that cancel (the
+small holes and the large holes each
+mispriced, the errors offsetting to
+the true total). Contrastive denoising
+reduces the class without closing it:
+it sharpens choices at hesitation
+points (1.2.730), and a path can be
+wrong at steps where the model never
+hesitated. The concept is the filing's
+honesty marker — the measured limit of
+what sharpening a distribution can
+certify. A score counts the answer;
+the path is where the reasoning was,
+and the two standings come apart
+exactly here."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -28607,6 +29067,17 @@ foundation of this book (1.3.365, laid
 at Paper 038). The filing's work is at
 the concept level (1.2.709-1.2.721):
 a family's practice, not new ground.
+Paper 054 lays no foundation and coins
+no word. Its ground terms are the
+field's own — layer, entropy, gold
+answer — and its machinery stands on
+a foundation already laid: contrastive
+decoding's rule (1.2.525, at Paper
+038), whose depth form this filing
+files as a concept (1.2.722). The
+filing's work is at the concept level
+(1.2.722-1.2.732): the choosing of a
+reference, not new ground.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -34079,6 +34550,37 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 054 — the contrast across depth,
+drawn. A dense stack of layers stands
+as a tower of readouts, each layer's
+distribution a faint outline of the
+answer taking shape: the shallow
+outlines are broad and smeared — the
+noise drawn as blur — and they narrow
+as the tower rises, until the final
+layer's outline stands nearly crisp,
+with one token at its top still split
+between two shapes, a hesitation
+drawn as a fork. A bracket joins the
+final layer to one early layer,
+chosen and marked; the early readout
+is lifted, inverted, and laid over
+the final as a negative, and where
+the two blurs coincide they cancel,
+leaving the fork settled on a single
+shape. Beside the tower stands the
+small chooser — a pocket classifier
+with the prompt going in and a layer
+number coming out — and behind it a
+drawer of labelled prompts, the
+database, one card still being
+written by a hand that holds a gold
+answer. At the tower's base, a switch
+labelled -1 rests open: for most
+prompts, the drawing shows, nothing
+is subtracted at all. Eleven concepts
+(1.2.722-1.2.732); Chapter 72.
 
 After Paper 053 (2026-11-24), the book
 holds 1,681 entries — True 576 (448 by
@@ -40283,7 +40785,35 @@ partial thought. Its named gaps: no
 resumption state, and the threshold
 invisible in the weights. Home:
 71.1.2; concepts 1.2.711, 1.2.710.
-[synthesis]"""),
+[synthesis]
+
+Paper 054's machines (Chapter 72): the
+quantification-and-decoding pipeline
+[stated] — SCORE a training prompt
+under every candidate contrast of the
+noisy half; LABEL it with the winning
+layer, or NO-CONTRAST; ACCUMULATE the
+pairs into the database; TRAIN the
+predictor; then, at inference,
+CLASSIFY each prompt, CONTRAST the
+two readouts under the plausibility
+gate, and DECODE from the difference.
+Its named gaps: no transition back
+from inference to labelling, and no
+state for the prompts the gate, not
+the contrast, decided. The hesitation
+machine [synthesis] — the final layer
+CONFIDENT or HESITANT over a token;
+HESITANT, the shallow lean tips it
+and the token SETTLES; CONFIDENT, the
+subtraction passes through without
+effect. Its named gaps: no state for
+a hesitation the contrast itself
+made, and no appeal for conviction.
+Home: 72.1.2; concepts 1.2.722,
+1.2.725, 1.2.726, 1.2.727, 1.2.728,
+1.2.730. [the first stated, the
+second synthesis]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -40703,7 +41233,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 053: 224 state machines are held (190 stated, 34 inferred).
+After Paper 054: 226 state machines are held (191 stated, 35 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -41067,7 +41597,12 @@ AIME2025, repo HEAD
 a6ad95f611d72cf628a80b58bd0432ef6638f958
 (last modified 2025-02-25) — Chapter 70. Qwen Team, 'Qwen3 Technical Report',
 arXiv:2505.09388v1 (submitted
-2025-05-14) — Chapter 71.
+2025-05-14) — Chapter 71. Zhou, Zhou, Zhang, Li & Zhang, 'ALW:
+Adaptive Layer-Wise contrastive
+decoding enhancing reasoning ability
+in Large Language Models', Findings
+of ACL 2025, pages 8506-8524 —
+Chapter 72.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -41088,7 +41623,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 71.3.1 — 70 of them). The raw
+3.3.1, and so on to 72.3.1 — 71 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -42657,11 +43192,25 @@ the house (twenty-five checks,
 71.1.3), cluster AZ founded on it, and
 cluster J crossed for the first time
 in the walk, by its general RL's
-reference-answer judge (71.2.2). NEXT:
-the next restructuring pass falls due
-at Paper 057 or 740 canonical
-concepts; questions stand open at
-Q249.
+reference-answer judge (71.2.2). 
+
+Paper 054 — ALW (Zhou, Zhou, Zhang, Li
+& Zhang): the contrast family's own
+ancestor — eleven concepts of the
+depth contrast and the machine that
+chooses its layer (1.2.722-1.2.732),
+cluster AT extended to its eleventh
+paper and its first single-pass
+member, cluster J weighed and not
+joined (the reference inside the
+judged object; the gold answers spent
+at labelling time), the house check
+run by declaration through the house
+pre-processor (forty checks, two at
+the rounding grain). NEXT: the next
+restructuring pass falls due at Paper
+057 or 740 canonical concepts;
+questions stand open at Q253.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -45581,8 +46130,35 @@ before this chapter, and the archive's
 Qwen occurrences are Will's own runs
 of their models.
 
-THE COUNT: 243 named researchers and five companies — 204
-across the 53 papers and Fringe F001; 38 named for the studies
+PAPER 054 — Yuechi Zhou, Chuyue Zhou,
+Jianxin Zhang, Juntao Li and Min
+Zhang (all of Soochow University;
+entered fresh, five names new to the
+book). Their standing is drawn from
+this one paper, taken in entire at
+the state the house held: the house
+check stands verified (72.1.3 — the
+paper's printed arithmetic recomputed
+by declaration through the house
+pre-processor, forty checks, thirty-
+eight exact, two at the rounding
+grain, none failing); the eleven
+concepts and four questions stand
+attributed and open; the benchmark
+scores, the random-layer count, the
+figure entropy readings, the latency
+prose figure, the case-study labels
+and the predictor-accuracy hedge
+stand as caveats at 72.1.4. The
+author check (#62, 72.1.6) finds no
+evidence of use without naming and no
+evidence of contact: the five names
+occur nowhere in the tracker before
+this chapter and not at all in Will's
+Twitter archive.
+
+THE COUNT: 248 named researchers and five companies — 209
+across the 54 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -45599,10 +46175,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 61 checks stand run
+S002 and the long tail of Study S005. 62 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052 and 053, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053 and 054, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -79524,6 +80100,728 @@ line's meter is held inside the run,
 this family's budget is held outside
 it, and the contrast is the concept's
 edge."""),
+    ("chapter", """# Chapter 72 — Paper 054: ALW: Adaptive Layer-Wise Contrastive Decoding (Zhou, Zhou, Zhang, Li & Zhang)
+
+THE DELTA. Eleven concepts
+(1.2.722-1.2.732), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+eleventh paper, and its first whose
+trajectory is a single forward pass.
+The founding papers contrast states of
+a recurrence; this one contrasts
+depths of a plain stack — the final
+layer's readout against an early
+layer's, both through the shared
+output head (1.2.722) — and spends its
+novelty on choosing the contrasted
+layer per input: labelled offline by
+a quantification strategy that scores
+gold answers under every candidate
+contrast (1.2.725), stored as a
+prompt–layer database (1.2.726), and
+predicted at inference by a
+lightweight classifier (1.2.727) or,
+tuning-free, by similarity to a
+stored prompt (1.2.729). Cluster J
+weighed at 72.2.2 and NOT joined: the
+contrast's reference is the judged
+network's own shallow readout — the
+reference lives inside the judged
+object, the ground on which the walk
+has held every candidate of this
+shape short since Chapter 62.
+
+The work: a decoding framework for
+reasoning, from the Soochow group.
+Its premise is layer noise (1.2.723):
+interference that accumulates across
+depth, read as the entropy of each
+layer's readout, high in the shallows
+and low at the top. Against it, the
+self-contrast (1.2.722), gated to the
+final layer's plausible set; the
+search for each input's optimal
+contrastive layer (1.2.724) bounded
+to the noisy half of depth (1.2.731),
+with the no-contrast label (1.2.728)
+for the inputs the final layer
+already handles. Measured on five
+LLaMA models across eight reasoning
+benchmarks against greedy decoding,
+DoLa and two-model contrastive
+decoding: the method's row leads its
+table at every scale, the gains
+shrinking as the models grow (a 48%
+relative rise on the smallest model's
+arithmetic against 9% on the
+largest). The house check recomputed
+the paper's printed arithmetic from
+the held text: forty checkfile
+declarations run through the
+pre-processor's harness — thirty-
+eight pass, two at the rounding
+grain, none failing (72.1.3); three
+tensions stand as caveats at 72.1.4,
+and every benchmark score stands
+attributed — the house cannot rerun
+the evaluations.
+
+Its provenance: rank 18 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD), whose own
+contrast ALW predates and parallels —
+taken in as leg 15, the walk's first
+pre-processed pass: the census, the
+registry arithmetic and the check
+harness ran through the house
+pre-processor (moat-prep) rather than
+by hand. The queue record carried
+title, authors and year but no
+identifier; identified by title and
+authors in two searches, to the
+Findings of ACL 2025 (pages
+8506-8524) — the work has no arXiv
+listing — and held entire: the
+proceedings PDF, 1,294,842 bytes,
+references and appendices included.
+The work is a network taking-in
+outside the pre-registered sample
+(closed at Paper 036); no seal, no
+score.
+
+Axis judgment: no axis event. The
+paper opens no dimension: it moves a
+known contrast along an axis the book
+already holds (depth in place of
+recurrence) and adds a choosing
+machine where the field used a fixed
+rule. The choosing, not the contrast,
+is the filing's news, and it is filed
+as concepts of the work, not as a
+dimension of the space."""),
+    ("scroll", """# 72.1.2 — State machines
+
+M1, the quantification-and-decoding
+pipeline [stated]: the method's two
+lives, joined at the database. In its
+offline life a training prompt is
+SCORED under every candidate contrast
+of the noisy half (1.2.731); the
+winning layer is LABELLED, or the
+prompt is labelled NO-CONTRAST where
+the final layer already suffices
+(1.2.728); the pairs ACCUMULATE into
+the prompt–layer database (1.2.726);
+a lightweight classifier is TRAINED
+on the pairs (1.2.727). In its
+inference life each new prompt is
+CLASSIFIED (or matched by similarity,
+1.2.729); the forward pass runs once;
+where the label is a layer, the two
+readouts are CONTRASTED under the
+plausibility gate and the token is
+DECODED from the difference; where
+the label is -1 the final layer
+decodes alone. NAMED GAPS: no
+transition from inference back to
+labelling — a prompt the predictor
+mislabels is never re-quantified, and
+the database does not grow from use;
+and no state records which prompts
+the gate, rather than the contrast,
+decided. Home: 72.1.2; concepts
+1.2.725, 1.2.726, 1.2.727, 1.2.728.
+[stated]
+
+M2, the hesitation machine
+[synthesis]: the life of one token
+inside the contrast. The final layer
+stands CONFIDENT or HESITANT (1.2.730)
+over its next token. HESITANT, the
+shallow readout's lean can tip it:
+the subtraction REMOVES the shallow
+candidate's support and the token
+SETTLES on the deep one. CONFIDENT,
+the subtraction passes through
+without effect — the ranking is
+unchanged whether the confidence is
+right or wrong. NAMED GAPS: no state
+for a token made hesitant by the
+contrast itself — the subtraction can
+create the near-tie it then settles,
+and the machine does not distinguish
+a found hesitation from a made one;
+and conviction has no appeal — a
+confident error exits the machine
+exactly as a confident truth does
+(1.2.732). Home: 72.1.2; concepts
+1.2.730, 1.2.722. [synthesis]"""),
+    ("scroll", """# 72.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from the held
+text, by declaration (p054.check, run
+through the moat-prep harness; run
+record check_run.txt): forty checks,
+thirty-eight PASS, two TENSION at the
+rounding grain, none FAIL. Table 1's
+averages first: the printed Average
+of every one of the table's eighteen
+rows — five models against greedy
+decoding, DoLa, two-model contrastive
+decoding and the method — recomputes
+as the mean of its eight benchmark
+cells, seventeen rows within the
+grain and one (the method's smallest-
+model row, 44.7 printed against
+44.775 from its rounded cells) at it.
+The headline gains: the arithmetic
+rise on the smallest model is 6.5
+points on 13.6, a ratio of 0.478 —
+the abstract's 48%; on the 30B model
+9.1 on 32.6, 0.279 — the text's 28%;
+on the 65B model 4.5 on 50.8, 0.089 —
+the text's 9%; and the 65B model's
+BBH rise is exactly the abstract's
+5.2 points (43.1 - 37.9). The latency
+ratios from Figure 4's printed
+milliseconds: the method at 1.068 of
+greedy, DoLa at 1.096, two-model
+contrast at 1.369 — the text's +10%
+and +37% for the baselines, and the
+method's own figure against its prose
+at 72.1.4. Table 9's error
+proportions sum to their printed
+totals on both sides of the contrast
+(86.4 before, 79.5 after). The
+ablation tables' delta annotations
+recompute exactly: Table 3's six
+(BERT-base and RoBERTa-large against
+the RoBERTa-base row the paper
+recommends), Table 6's five (the most
+frequent layer against the
+predictor), Table 8's four (a random
+layer against the predictor) — every
+printed difference equal to the
+difference of its cells. The transfer
+claim of Table 4: a predictor trained
+on MMLU alone scores 40.4 on BBH,
+0.969 of the in-domain 41.7 — the
+text's 96%. Appendix K's two prose
+averages verify from Table 14's
+cells: penguins_in_a_table at 82.6
+(+53.4) and snarks' rise at 13.1. The
+small counts: thirty-two layers plus
+the embedding are the text's
+thirty-three early exits; the
+classes [-1, 16] are eighteen; the
+proceedings run 8506-8524, nineteen
+pages; and RoBERTa-base's 110 million
+parameters stand at a sixty-fourth of
+the 7B model's, as the appendix
+claims. The predictor's own
+distribution (Table 11) sums to
+14,307 predictions, its no-contrast
+count the text's 5,621.
+
+Two of the harness's shapes could not
+be fed from this paper's text, and
+the fallbacks are recorded here as
+the instrument's backlog, not hidden:
+the reference list is author–year
+(ACL style), which the pre-processor's
+refs shape does not parse — the
+frontier classification (six of
+thirty-nine references already queue
+nodes: DoLa at rank 20, two-model
+contrastive decoding at rank 31, the
+GSM8K paper at rank 36, MMLU at rank
+37, PiQA at rank 38, ARC at rank 42)
+was classified by hand against the
+queue; and Table 1 reached the
+harness as a hand-built tables file,
+the paper having no HTML form for
+the extractor to read — its rows
+cross-verified between Table 1 and
+Table 7, which restates the greedy
+and method rows entire. What the
+check cannot reach stands attributed
+at 72.1.4: the check recomputes the
+paper's arithmetic, not its
+evaluations."""),
+    ("scroll", """# 72.1.4 — Caveats and the state of the text
+
+Three tensions, each verified in
+exact shape at 72.1.3. First, the
+latency claim: the text gives the
+method's decoding cost as 'only a 6%
+increase' over greedy decoding, and
+the appendix as '1.06 times' — but
+Figure 4's own printed milliseconds
+give 161.57 against 151.25, a ratio
+of 1.068, an increase of 6.8%, which
+rounds to 1.07, not 1.06. The
+baselines' printed ratios (+10%,
++37%) recompute fairly from the same
+figure; only the method's own is
+rounded in its favour, by eight
+tenths of a point. Second, the case
+study's labels: Table 5 marks its
+Case 2 with a cross, and the
+generation it shows ends in the wrong
+answer, while the prose of the same
+section attaches '(Case 2)' to the
+claim that suppressing noise
+consistently yields the correct
+answer. The table's own ALW row does
+show the correct answer, so the
+method's demonstration stands; the
+case labels and the prose's use of
+them do not agree, and a reader
+following the prose into the table
+will find the second case failing
+where the text says it succeeds.
+Third, a precision note on the
+predictor: the text says its accuracy
+is 'almost always greater than 50%'
+in all settings; Table 2's grid holds
+four cells of forty at or below half
+— 46.1 (30B, MathQA), 43.6 and 40.8
+(65B, MathQA and BBH), and one at
+exactly 50.0 (65B, ARC). The hedge
+'almost always' carries the sentence,
+and the exceptions cluster where the
+method's gains are smallest, at the
+largest scale; recorded so the
+sentence is read with its exceptions
+counted. All three are filed as
+caveats, not False filings: the
+registry's two False filings are
+load-bearing claims of a proof,
+refuted at the claim's own level;
+these are summary prose and labels
+against tables that print the true
+values beside them.
+
+Rounding grain: two of Table 1's and
+Table 14's printed averages differ
+from the mean of their printed cells
+by 0.07 and 0.06 — the expected noise
+of averages computed before their
+components were rounded for print,
+recorded as grain, not error.
+
+What stands attributed. Every
+benchmark score in the paper: the
+house recomputed the arithmetic among
+printed numbers; it did not and
+cannot rerun the evaluations, and the
+scores stand on the authors'
+harness. The claim that a random
+contrastive layer beats greedy
+decoding in only 25% of cases rests
+on the bolding of Table 8, which the
+held text does not preserve; the
+cells and their deltas verify
+(72.1.3), the count of bold cells
+does not. The entropy readings of the
+preliminary figures — about ten in
+the shallows, about one at depth —
+are figure readings, stated in prose
+and standing as such. The sub-task
+tables beyond the two rows verified
+at 72.1.3 stand as printed.
+
+The state of the text: a proceedings
+paper, Findings of the Association
+for Computational Linguistics: ACL
+2025, pages 8506-8524, held as the
+ACL Anthology PDF (1,294,842 bytes,
+sha256 9a53b507…); the work has no
+arXiv listing. The byline is five
+names of one institution, Soochow
+University; the code is public, at
+the repository the paper names. The
+scores other chapters of this book
+report on related methods were
+computed by those chapters' own
+harnesses, not read from this paper;
+this filing changes nothing in them."""),
+    ("scroll", """# 72.1.5 — Open questions, and novelty by author
+
+Q250. THE PREDICTOR'S CEILING
+QUESTION. The layer predictor
+(1.2.727) is right only somewhat more
+than half the time, against eighteen
+classes, yet the method gains almost
+everywhere it is applied. How much of
+the gain survives a wrong label — is
+the contrast forgiving of the layer,
+so that any shallow layer subtracts
+most of the noise, or do the
+predictor's errors fall on the inputs
+where the choice matters least? The
+paper's random-layer ablation bounds
+the question from below (a random
+layer loses), but the distance
+between random and perfect is
+unmeasured, and it is the distance
+the predictor is paid for.
+
+Q251. THE MADE-HESITATION QUESTION.
+The hesitation machine (72.1.2, M2)
+names a gap: the subtraction can
+create the near-tie it then settles.
+Does any measurable part of the
+method's gain come from manufactured
+hesitations — cases where the final
+layer was confident and right, the
+contrast made it hesitate, and the
+settling happened to land well? A
+count of sign flips at steps the
+final layer had already decided,
+split by whether the flip helped,
+would answer it; the paper's tables
+do not separate the two populations.
+
+Q252. THE DEPTH-AXIS QUESTION. This
+filing extends cluster AT along a new
+axis — depth inside one pass, where
+the founding papers contrast along
+recurrence. Is the axis a real
+boundary in the territory, or one
+country seen from two sides? The
+looped line's own record holds that a
+loop's inner layers are not exits and
+cannot serve as references (Paper
+038's filing), while a dense stack's
+layers can: the difference is whether
+the layers were trained as exits.
+What decides it is a contrast method
+that treats a looped model's
+completed iterations and a dense
+model's layers in one frame, and
+measures where each reference stops
+working.
+
+Q253. THE WRONG-PATH RESIDUE
+QUESTION. The right answer on a wrong
+path (1.2.732) survives denoising at
+a rate the paper shows but does not
+bound. Is the residue a fixed
+fraction of correct answers — a
+property of the answer distribution —
+or does it shrink as the contrast
+sharpens? The question matters beyond
+this paper: every chapter in cluster
+AT reports answer accuracy, and the
+residue is the part of every such
+number that the reasoning did not
+earn.
+
+NOVELTY BY AUTHOR — Yuechi Zhou: True
++1, False +0, Unknown +15, Fiction
++0. Chuyue Zhou: True +1, False +0,
+Unknown +15, Fiction +0. Jianxin
+Zhang: True +1, False +0, Unknown
++15, Fiction +0. Juntao Li: True +1,
+False +0, Unknown +15, Fiction +0.
+Min Zhang: True +1, False +0, Unknown
++15, Fiction +0. (Each author's
+increments in full, per the house
+rule: the house check at 72.1.3 for
+the True; the eleven concepts
+1.2.722-1.2.732 and Q250-Q253 for the
+Unknown.) All five are new to the
+book; their vectors are drawn fresh
+at 1.5.6. The near namesakes stand
+apart: Jianxin Zhang is not Jianxin
+Ma or Jianxin Yang of Paper 053's
+contributor list — the book's Zhangs
+are many, and none of them is merged
+on a surname."""),
+    ("scroll", """# 72.1.6 — Author check
+
+AUTHOR CHECK #62 — NO EVIDENCE FOUND.
+Legs: (1) the held text scanned
+entire — the proceedings PDF's text
+holds no occurrence of phext,
+phextura, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford; 'scroll' and
+'coordinate' occur zero times as
+well. (2) The built tracker scanned:
+'Yuechi Zhou', 'Chuyue Zhou',
+'Jianxin Zhang', 'Juntao Li' and 'Min
+Zhang' occur zero times, and the
+method's name nowhere; there is no
+standing entry to update, and all
+five authors are entered fresh at
+1.5.6. The book's Zhangs were checked
+by full name before that verdict:
+Jianxin Ma and Jianxin Yang stand in
+Paper 053's contributor list —
+different people from this paper's
+Jianxin Zhang, kept apart, as are
+the book's other Zhangs. (3) Will's Twitter
+archive searched — the 2026-11-21
+export: 'Yuechi', 'Chuyue', 'Juntao',
+'yczhou' and 'Soochow' occur zero
+times in the tweets and the likes;
+the string 'ALW' occurs once in each,
+inside other words ('ALWAYS') in
+Will's own text and in third
+parties' — the method's name is not
+in the archive. (4) The web searched
+twice — the authors and their
+institution with phext, and the
+work's title with phext: no tie in
+either. No evidence of use without
+naming, and no evidence of contact."""),
+    ("section", """# 72.2.1 — The axis rotates
+
+THE AXIS ROTATES. [synthesis] Cluster
+AT was founded on a loop: a trajectory
+that returns to its own block, read
+against itself. This chapter's paper
+has no loop. Its network runs once,
+top to bottom, and the contrast is
+drawn between two depths of that
+single pass. Filed inside AT, the
+paper quietly re-describes what the
+cluster's members share: not the
+recurrence, but the move — a final
+prediction corrected by an earlier
+prediction of the same token from the
+same network, the earlier one kept
+because it errs differently. The
+recurrence was the first place the
+book found the move; depth is the
+second. Whether the two are one
+country is Q252, and the book's own
+record leans both ways: Paper 038's
+filing insists a loop's inner layers
+are not exits and cannot serve as
+references, which would make depth
+and recurrence different in kind;
+this paper's layers serve, because a
+dense stack's layers were trained as
+exits all along.
+
+The paper also moves the cluster's
+centre of effort. The founding papers
+ask where a reference can be found;
+this one asks who chooses it. Its
+contrast is the field's known device,
+unweighted and plain; everything
+original in the work stands upstream
+of the subtraction — a search that
+labels prompts with their best layer
+by spending gold answers, a database
+of the labels, a small classifier
+that learns to guess the label from
+the prompt alone. The trajectory is
+no longer only read; the reading is
+scheduled, in advance, by a machine
+trained for the purpose. The book has
+met the choosing shape before, at the
+other end of the scale: Chapter 71's
+thinking budget is a meter held
+outside the model, and Chapter 68's
+adaptive loop count a meter held
+inside the run. This chapter's meter
+is a third kind — a choice made
+before the run begins, by a model
+that will not take part in it.
+
+And the filing is the walk's first
+pre-processed pass, which belongs in
+the synthesis because it changes what
+a filing is made of. The census, the
+frontier's arithmetic, the registry's
+counts and the house check's
+recomputation ran through the house
+pre-processor before the reading
+began; the skim started from a
+forty-line census instead of a
+hundred-thousand-character text, and
+the check was declared in forty lines
+rather than scripted in hundreds.
+What the instrument could not eat —
+an author–year reference list, a
+table locked in a PDF — is recorded
+at 72.1.3 as its backlog, in the
+open. The judgment in this chapter is
+the same weight as any other's; the
+carrying was mechanized, and the
+measurement of the difference is the
+pass's own report."""),
+    ("scroll", """# 72.2.2 — Cluster placement
+
+Cluster AT is EXTENDED — THE
+TRAJECTORY AS ITS OWN REFERENCE —
+its eleventh paper, and its first
+from outside the looped family: where
+the founding papers (Chapters 56-68)
+contrast states of a recurrent
+trajectory, this one contrasts depths
+of a single forward pass of a dense
+model. The border was weighed, not
+assumed. For the extension: the
+cluster's founding concept is the
+contrast itself (1.2.525), and the
+book has held the layer form inside
+that concept since Paper 038 — an
+intermediate layer of the same dense
+model named there as one of the known
+ways to obtain the weak reference —
+while the citing paper (Chapter 56)
+is AT's founding paper and ALW is its
+own cited kin, predating it. The
+method's act is the cluster's act: a
+final prediction steered by an
+earlier prediction of the same token
+from the same network (1.2.722).
+Against the extension: the cluster's
+name speaks of a trajectory, and a
+single pass has no trajectory to
+return to — the reference here is not
+an earlier state of a run but a
+shallower readout of the same state.
+Held: the name names the reference's
+owner (the run itself), not its axis;
+the axis — recurrence there, depth
+here — is the extension's recorded
+difference, and Q252 keeps the
+question of whether the axis is a
+boundary.
+
+Cluster AZ held apart. AZ is the
+family report — the substrate
+describing itself at the scale of a
+whole family's practice. This is a
+five-author method paper from one
+laboratory: it describes a device,
+not a family's making, and its models
+are another family's (LLaMA), used
+and not described.
+
+Cluster AY held apart. The work
+consumes answer keys in its
+quantification strategy (1.2.725) —
+gold answers are the search's
+scoring rule — but it holds no key
+of its own and files no table; the
+keys it spends are its training
+data's, consumed at labelling time
+and never published as an artifact.
+
+Cluster AV held apart, briefly: the
+paper's noise is a distribution's
+entropy, removed by subtraction at
+decoding; nothing is a latent sample
+being denoised into an output across
+steps — the word 'denoising' is the
+paper's metaphor for the subtraction,
+not AV's mechanism.
+
+Cluster J weighed — and NOT joined.
+The standing condition (62.2.2,
+restated 68.2.2): a mechanism consults
+a reference distinct from the thing
+judged, for a verdict whose evidence
+lies beyond the judged object. The
+walk's first crossing (71.2.2) met it
+with a second model handed a
+reference answer. This work's devices
+were weighed one by one. The
+self-contrast (1.2.722): the reference
+is the judged network's own shallow
+readout — distinct in depth, not in
+object; its evidence is the same
+forward pass the final layer
+completes. That is the shape the walk
+has held short since Chapter 62,
+where LTO's latent reward model was
+refused for reading only the
+trajectory it scored: a reference
+inside the judged object does not
+cross, however it is read. The
+quantification strategy (1.2.725)
+comes nearer and is the honest test:
+it consults reference answers — a
+stored table of correct answers, the
+very device the condition's
+falsifiable forms name — and its
+verdicts (the optimal layers) are
+consumed by the method. But they are
+consumed at labelling time, in the
+making of the predictor, not inside
+the judged computation: at inference
+no reference is consulted, and the
+decoding the verdicts shaped runs
+reference-free. The condition governs
+mechanisms inside a work's act; a
+reference spent in training the
+chooser stands where Chapter 70's
+key stood — on the seam's far side,
+a resident of the reference's country
+— and the crossing at 71.2.2 is not
+repeated here. 1.2.716 remains J's
+only resident mechanism; this chapter
+adds none, and files the weighing so
+the next candidate meets both
+precedents: Chapter 62's refusal and
+this one's."""),
+    ("section", """# 72.3.1 — References and imports
+
+Yuechi Zhou, Chuyue Zhou, Jianxin
+Zhang, Juntao Li and Min Zhang, 'ALW:
+Adaptive Layer-Wise contrastive
+decoding enhancing reasoning ability
+in Large Language Models', Findings
+of the Association for Computational
+Linguistics: ACL 2025, pages
+8506-8524 — the held text, read
+entire, references and appendices
+included: the ACL Anthology PDF
+(1,294,842 bytes, sha256 9a53b507…).
+The work has no arXiv listing; the
+authors are of Soochow University,
+and the code stands at the repository
+the paper names (github.com/
+yczhounlp/ALW). The queue record that
+sent the walk here: rank 18 of the
+reference frontier, cited by Chapter
+56's paper (LoopCD) — the contrast
+family's own kin, filed eleven
+chapters after its descendant.
+Imports the filing leans on:
+contrastive decoding (1.2.525), the
+general rule of which this work's
+self-contrast (1.2.722) is the depth
+form, laid at Paper 038; the J
+crossing condition (62.2.2, restated
+68.2.2) and Chapter 62's refusal of a
+reference inside the judged object,
+both met at 72.2.2; the answer key
+(Chapter 70, cluster AY), the kind of
+table the quantification strategy
+(1.2.725) spends at labelling time;
+and pass@k (1.3.365), the statistic
+the paper's benchmarks report, laid
+at Paper 038. The filing's frontier:
+of the work's thirty-nine references,
+six already stand as queue nodes —
+DoLa (rank 20), contrastive decoding
+(rank 31), the GSM8K paper (rank 36),
+MMLU (rank 37), PiQA (rank 38) and ARC
+(rank 42) — and thirty-three are new
+to the frontier, the layer-contrast
+line's own ancestry among them
+(Gera et al. 2023; Chuang et al.
+2023)."""),
 ]
 
 def main():
