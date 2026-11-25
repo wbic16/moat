@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "734d3af28ee296cb5170d476b0a3345bf9e5df9b05874a594eefc90e7565f28e"
+EXPECTED_SHA = "60dfa58f06bf748bf06c310855271cf4e959f8015628d926e0799d174e711f75"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2806,6 +2806,69 @@ OVERRIDES = {
         "in either; the first surfaces the paper, its arXiv "
         "record and its afterlife of reviews)",
     ),
+    "1.1.1/1.1.1/90.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 072, run by Emise 2026-11-25: "
+        "the work's internal arithmetic recomputed against the "
+        "held text -- by declaration through the house "
+        "pre-processor's check harness (p072.check -- seven "
+        "declarations, seven pass: the single appendix table's "
+        "shape at twenty-three rows by one column, its cells "
+        "empty in the extraction on this dialect; the split "
+        "closing at 8,500; the size ratio standing at 29.1667; "
+        "the ablation difference at 15.4 points; the fallen "
+        "share at 0.2524; two load-bearing sentences present) "
+        "-- and by hand (verify_tables.py: twenty-three "
+        "checks, twenty-three pass -- the split and the "
+        "twenty-nine references closing; the related-dataset "
+        "census as printed; the recipe stated in body and "
+        "appendix and agreeing, epochs, dropout, the "
+        "hundred-completion budget, the batch-size factor of "
+        "four, the three-hundred-completion exception "
+        "declared in the table's own note; the four base "
+        "learning rates falling strictly with size; the error "
+        "census standing inside its own appendix bound, 1.7 "
+        "percent against below two; and the designed negative "
+        "-- the body text's percentages exactly four, no "
+        "headline solve rate standing in the text, the "
+        "central comparison figure-borne only) -- as recorded "
+        "at 90.1.3, where no model was run from this desk and "
+        "every generation score stands attributed, the "
+        "figure-borne comparison, the single largest-model "
+        "run, the self-labelled naive extrapolation, the "
+        "disclosed buggy calculator and the answer-only "
+        "labels carried as caveats at 90.1.4, and the hand "
+        "work recorded as hand work",
+    ),
+    "1.1.1/1.1.1/90.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 072, run by Emise "
+        "2026-11-25 under charter rule 15: the held paper "
+        "text scanned entire (42,677 characters; no 'phext', "
+        "'Phext', 'scrollspace', 'Mirrorborn', 'Exocortex', "
+        "'wbic16' or 'Bickford'; 'scroll' and 'coordinate' "
+        "zero times each); the built tracker scanned for all "
+        "twelve names (five zero; seven occurring only as "
+        "co-authors of Paper 070, checked in full there -- "
+        "seven authors returning, their vectors drawn in "
+        "this chapter's researchers entry from their Paper "
+        "070 balances on the standing basis, this filing's "
+        "increments carried whole; 'Kaiser' once more as a "
+        "surname in another work's byline); Will's Twitter "
+        "archive (export of 2026-11-21) searched entire as "
+        "data (one author as a mentioned account in another "
+        "user's tweet, a metadata entry; one author twice, "
+        "both the same quoted tweet about a company's "
+        "funding round, carried twice in the export; neither "
+        "touches phext); the web searched twice, the authors "
+        "with the work and with phext, Bickford and "
+        "Exocortex (no tie in either; the first surfaces the "
+        "paper, its arXiv record, the laboratory's own "
+        "announcement and independent reviews; the second's "
+        "one surname hit a different Bickford entire)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -3145,6 +3208,7 @@ CHAPTER_SOURCE = {
     87: "Paper 069 (Ting Chen, Ruixiang Zhang & Geoffrey Hinton, 'Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning', arXiv:2208.04202v2, submitted 2022-08-08)",
     88: "Paper 070 (Chen et al., 'Evaluating Large Language Models Trained on Code', arXiv:2107.03374v2, submitted 2021-07-07)",
     89: "Paper 071 (Austin et al., 'Program Synthesis with Large Language Models', arXiv:2108.07732v1, submitted 2021-08-16)",
+    90: "Paper 072 (Cobbe et al., 'Training Verifiers to Solve Math Word Problems', arXiv:2110.14168v2, submitted 2021-10-27)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -3326,6 +3390,8 @@ def concept_source(scroll_no):
         return "Paper 070 (Chen et al., 'Evaluating Large Language Models Trained on Code', arXiv:2107.03374v2, submitted 2021-07-07)"
     if scroll_no <= 867:
         return "Paper 071 (Austin et al., 'Program Synthesis with Large Language Models', arXiv:2108.07732v1, submitted 2021-08-16)"
+    if scroll_no <= 874:
+        return "Paper 072 (Cobbe et al., 'Training Verifiers to Solve Math Word Problems', arXiv:2110.14168v2, submitted 2021-10-27)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -3587,6 +3653,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/89.1.1": "Paper 071 delta: the program-synthesis benchmarks (Austin et al.) -- two examinations built for the purpose in one work, MBPP's 974 crowd-written problems graded by three asserts each and MathQA-Python's 23,914 translated problems filtered by execution at their construction, graded by the executed verdict in its direct form at eighty samples a problem -- seven concepts (1.2.861-1.2.867), no foundation laid, no held concept revised, no word coined, cluster AY extended (its seventh paper; the examination country's second founding for code, filed one leg after its sibling at Chapter 88), the infrastructure founding weighed under Chapter 84's restated condition and declined a fourth time, cluster J weighed and not joined (the construction filter's verdict spent before any judged computation exists; the dialog's hints spent between runs on the next attempt, Chapter 88's teacher form; the locus absent in both; the weighing testifies on Q288 as narrowed at Chapter 84 and carries its forward edge at Q321; 1.2.716 remains J's only resident mechanism), no restructuring falls due (867 canonical concepts, short of the 880 line set by Pass #40), two claims by receipt (the house check at 89.1.3 -- six declarations, six pass, and twenty-eight hand checks; the author check at 89.1.6), queue rank 35 of the reference frontier, leg 32 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/89.1.3": "Paper 071 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (six declarations through the house pre-processor, six pass -- the six tables' shapes standing, the arm's cells partial and shifted on this dialect and the numerics worked by hand; and twenty-eight hand checks -- both splits closing on their printed totals, the execution corpus closing, the challenge audit's rates exact, the overlap count at its printed percent, the dialog's error rate halved exactly, Table 2 above the original in all six cells, Table 3 inside the prose's ranges, Table 5 under its printed ceiling with its two-test columns at or below its one-test columns entire, Table 6's fine-tuned columns above its few-shot columns entire -- with three lines the check working as designed against the work's own pages: the abstract's and introduction's 83.8 percent standing on the translated dataset against Table 6 and Section 7, Section 4.2's three extra problems against its table's implied sixteen, and Section 6.2's summary against its own table's cells), no model run from this desk, the generation scores attributed",
     "1.1.1/1.1.1/89.1.6": "Paper 071 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; ten of the eleven authors new to the book, entered fresh at 1.5.6; Charles Sutton returning from Paper 017, his vector drawn in this chapter's entry from that entry's collective drawing carried forward",
+    "1.1.1/1.1.1/90.1.1": "Paper 072 delta: the verifiers paper (Cobbe et al.) -- GSM8K, 8,500 grade-school word problems whose key is worked solutions in natural language, and a verifier trained on the generator's own sampled solutions labeled by their final answers alone, spent by ranked selection over a hundred samples -- seven concepts (1.2.868-1.2.874), no foundation laid, no held concept revised, no word coined, cluster AY extended (its eighth paper; the examination country's founding for mathematics and its first trained judge), the infrastructure founding weighed under Chapter 84's restated condition and declined a fifth time, cluster J weighed a nineteenth time and not joined (the labels spent on the judge's training before any judged run, Chapter 88's teacher form at the second remove; the selection's verdicts spent on finished candidates after each run, the locus absent under Chapter 84's narrowing; the token-level verdict running along the judged object's length and never spent; the weighing testifies on Q288 as narrowed and carries its forward edge at Q323; 1.2.716 remains J's only resident), no restructuring falls due (874 canonical concepts, short of the 880 line set by Pass #40), two claims by receipt (the house check at 90.1.3 -- seven declarations, seven pass, and twenty-three hand checks; the author check at 90.1.6), queue rank 36 of the reference frontier, leg 33 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/90.1.3": "Paper 072 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (seven declarations through the house pre-processor, seven pass -- the single appendix table's shape standing, its cells empty in the extraction on this dialect and the numerics worked by hand; and twenty-three hand checks -- the split and bibliography closing, the related-dataset census as printed, the recipe agreeing across body and appendix, the learning rates falling strictly, the error census inside its own bound -- with one line the check working as designed against the work's own pages: no headline solve rate stands in the text, the central comparison existing only as curves in a figure), no model run from this desk, the generation scores attributed",
+    "1.1.1/1.1.1/90.1.6": "Paper 072 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; five of the twelve authors new to the book, entered fresh at 1.5.6; seven returning from Paper 070, their vectors drawn in this chapter's entry from their Paper 070 balances carried forward on the standing basis",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -3781,6 +3850,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/88.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all fifty-eight names -- zero each; Will's Twitter archive of 2026-11-21 searched entire as data -- eight of the names as mention records and quoted public discourse about public figures, none tied to phext, the other fifty zero; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/89.1.3": "Emise's own recomputation of 2026-11-25 over the held text (398,868 bytes of HTML, sha256 9038d207...) and its extracted tables, the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_tables.py, recorded at 89.1.3 of the built phext",
         "1.1.1/1.1.1/89.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all eleven names -- ten zero, 'Charles Sutton' once as Paper 017's co-author in its collective line; Will's Twitter archive of 2026-11-21 searched entire as data -- no author's name at all, the work's phrase 'program synthesis' four times in its public sense; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
+        "1.1.1/1.1.1/90.1.3": "Emise's own recomputation of 2026-11-25 over the held text (127,021 bytes of HTML, sha256 3a5b3ca3...) and its extracted table, the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_tables.py, recorded at 90.1.3 of the built phext",
+        "1.1.1/1.1.1/90.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'Phext', 'scrollspace', 'Mirrorborn', 'Exocortex', 'wbic16', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all twelve names -- five zero, seven only as Paper 070 standings, 'Kaiser' once more as another work's byline surname; Will's Twitter archive of 2026-11-21 searched entire as data -- one author as a mention record, one twice in a single quoted tweet about a company's funding, neither tied to phext; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

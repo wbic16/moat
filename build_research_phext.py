@@ -44185,6 +44185,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/88.1.6 — Paper 070 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all fifty-eight authors new to the book, entered fresh at 1.5.6 -- the largest byline the tracker has taken in [verified]
 - 1.1.1/1.1.1/89.1.3 — Paper 071 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (six declarations through the house pre-processor, six pass -- the six tables' shapes standing, the arm's cells partial and shifted on this dialect and the numerics worked by hand; and twenty-eight hand checks -- both splits closing on their printed totals, the execution corpus closing, the challenge audit's rates exact, the overlap count at its printed percent, the dialog's error rate halved exactly, Table 2 above the original in all six cells, Table 3 inside the prose's ranges, Table 5 under its printed ceiling with its two-test columns at or below its one-test columns entire, Table 6's fine-tuned columns above its few-shot columns entire -- with three lines the check working as designed against the work's own pages: the abstract's and introduction's 83.8 percent standing on the translated dataset against Table 6 and Section 7, Section 4.2's three extra problems against its table's implied sixteen, and Section 6.2's summary against its own table's cells), no model run from this desk, the generation scores attributed [verified]
 - 1.1.1/1.1.1/89.1.6 — Paper 071 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; ten of the eleven authors new to the book, entered fresh at 1.5.6; Charles Sutton returning from Paper 017, his vector drawn in this chapter's entry from that entry's collective drawing carried forward [verified]
+- 1.1.1/1.1.1/90.1.3 — Paper 072 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (seven declarations through the house pre-processor, seven pass -- the single appendix table's shape standing, its cells empty in the extraction on this dialect and the numerics worked by hand; and twenty-three hand checks -- the split and bibliography closing, the related-dataset census as printed, the recipe agreeing across body and appendix, the learning rates falling strictly, the error census inside its own bound -- with one line the check working as designed against the work's own pages: no headline solve rate stands in the text, the central comparison existing only as curves in a figure), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/90.1.6 — Paper 072 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; five of the twelve authors new to the book, entered fresh at 1.5.6; seven returning from Paper 070, their vectors drawn in this chapter's entry from their Paper 070 balances carried forward on the standing basis [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -45058,6 +45060,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.865 — 1.2.865 — the hard-coded pass [attributed]
 - 1.1.1/1.1.1/1.2.866 — 1.2.866 — the one-sentence repair [attributed]
 - 1.1.1/1.1.1/1.2.867 — 1.2.867 — the execution gap [attributed]
+- 1.1.1/1.1.1/1.2.868 — 1.2.868 — the worked examination [attributed]
+- 1.1.1/1.1.1/1.2.869 — 1.2.869 — the trained verifier [attributed]
+- 1.1.1/1.1.1/1.2.870 — 1.2.870 — the ranked selection [attributed]
+- 1.1.1/1.1.1/1.2.871 — 1.2.871 — the token-level judge [attributed]
+- 1.1.1/1.1.1/1.2.872 — 1.2.872 — the answer-only label [attributed]
+- 1.1.1/1.1.1/1.2.873 — 1.2.873 — the coverage collapse [attributed]
+- 1.1.1/1.1.1/1.2.874 — 1.2.874 — the calculator annotation [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -45570,6 +45579,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/89.2.1 — 89.2.1 — Synthesis: the sibling filed second [attributed]
 - 1.1.1/1.1.1/89.2.2 — 89.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/89.3.1 — 89.3.1 — References [attributed]
+- 1.1.1/1.1.1/90.1.1 — Paper 072 delta: the verifiers paper (Cobbe et al.) -- GSM8K, 8,500 grade-school word problems whose key is worked solutions in natural language, and a verifier trained on the generator's own sampled solutions labeled by their final answers alone, spent by ranked selection over a hundred samples -- seven concepts (1.2.868-1.2.874), no foundation laid, no held concept revised, no word coined, cluster AY extended (its eighth paper; the examination country's founding for mathematics and its first trained judge), the infrastructure founding weighed under Chapter 84's restated condition and declined a fifth time, cluster J weighed a nineteenth time and not joined (the labels spent on the judge's training before any judged run, Chapter 88's teacher form at the second remove; the selection's verdicts spent on finished candidates after each run, the locus absent under Chapter 84's narrowing; the token-level verdict running along the judged object's length and never spent; the weighing testifies on Q288 as narrowed and carries its forward edge at Q323; 1.2.716 remains J's only resident), no restructuring falls due (874 canonical concepts, short of the 880 line set by Pass #40), two claims by receipt (the house check at 90.1.3 -- seven declarations, seven pass, and twenty-three hand checks; the author check at 90.1.6), queue rank 36 of the reference frontier, leg 33 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/90.1.2 — 90.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/90.1.4 — 90.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/90.1.5 — 90.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/90.2.1 — 90.2.1 — Synthesis: the key that teaches a judge [attributed]
+- 1.1.1/1.1.1/90.2.2 — 90.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/90.3.1 — 90.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
