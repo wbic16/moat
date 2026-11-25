@@ -46083,6 +46083,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/91.1.6 — Paper 073 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; six of the seven authors new to the book, entered fresh at 1.5.6; one returning from Paper 065, his vector drawn in this chapter's entry from his Paper 065 balance carried forward on the standing basis [verified]
 - 1.1.1/1.1.1/92.1.3 — Paper 074 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (twenty-three declarations through the house pre-processor, twenty-three pass -- the first table kept with its scores, the gain and gap arithmetic, the derivable token total against the claimed figure, the parameter ratio, the vocabulary sum, the majority margins, seven load-bearing sentences present; and twenty-four hand checks -- the table's eight rows cell-for-cell, the human row's empty test cell, BERT worst of three on both splits, the abstract's rounded figures, the pivot accuracies as printed, the splits as round numbers only -- with three lines the check working as designed against the work's own pages: the caption's gap of roughly twenty against the largest printable 17.8, the token claim at 4.59 times the derivable total, and 'twice the number of parameters' at 2.86 on the printed sizes), no model run from this desk, the accuracies attributed [verified]
 - 1.1.1/1.1.1/92.1.6 — Paper 074 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all five authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/93.1.3 — Paper 075 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (forty-eight declarations through the house pre-processor, forty-eight pass -- the two releases' split sums, the residue difference, the AfLite subset and pool arithmetic, the human gaps, the Winogender mean and its ten printed gaps, the tables' row counts and kept cells, fifteen load-bearing sentences present; and twenty-three hand checks -- the results tables read cell-for-cell where the extraction kept them and against the held text where it dropped cells, the transfer table's claim discipline, the round-grain closings -- with two lines the check working as designed against the work's own pages: the collected 77k questions against the 76k its own twin count derives, and the DPR split's parts at 1,322 against their stated 1,332), no model run from this desk, the accuracies attributed [verified]
+- 1.1.1/1.1.1/93.1.6 — Paper 075 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; two authors new to the book, entered fresh at 1.5.6; two returning from Paper 074, their vectors drawn in this chapter's entry from their Paper 074 balances carried forward on the standing basis [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -46977,6 +46979,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.886 — 1.2.886 — the matched surface [attributed]
 - 1.1.1/1.1.1/1.2.887 — 1.2.887 — the pivot word [attributed]
 - 1.1.1/1.1.1/1.2.888 — 1.2.888 — the convenience choice [attributed]
+- 1.1.1/1.1.1/1.2.889 — 1.2.889 — the twin schema [attributed]
+- 1.1.1/1.1.1/1.2.890 — 1.2.890 — the trigger word [attributed]
+- 1.1.1/1.1.1/1.2.891 — 1.2.891 — the broken twin [attributed]
+- 1.1.1/1.1.1/1.2.892 — 1.2.892 — the residue release [attributed]
+- 1.1.1/1.1.1/1.2.893 — 1.2.893 — the wrong-reasons score [attributed]
+- 1.1.1/1.1.1/1.2.894 — 1.2.894 — the seeded topic [attributed]
+- 1.1.1/1.1.1/1.2.895 — 1.2.895 — the polarity pattern [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -47510,6 +47519,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/92.2.1 — 92.2.1 — Synthesis: the way that works, and the way that almost does [attributed]
 - 1.1.1/1.1.1/92.2.2 — 92.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/92.3.1 — 92.3.1 — References [attributed]
+- 1.1.1/1.1.1/93.1.1 — Paper 075 delta: the WinoGrande paper (Sakaguchi et al.) -- the Winograd schema manufactured at scale: thirty-eight thousand crowdsourced twins built around seeded topics, validated by majority vote and debiased by AfLite, the adversarial filter founded here in its own pages -- seven concepts (1.2.889-1.2.895), one held concept revised (1.2.884, the filter's founding form and measured effect entered in its scroll), no foundation laid, no word coined, cluster AY extended (its eleventh paper; the twin schema as the unit of examination, the filter's discards released as the training pool on which the headline models train), the infrastructure founding weighed under Chapter 84's restated condition and declined an eighth time, cluster J weighed a twenty-second time and not joined (AfLite's ensemble verdicts spent at construction, before any judged computation exists; the validation majority and the human vote the key itself, standing outside every judged run; the fill-in scorer consulting no reference, the examined's own likelihoods compared at grading after the run; the weighing testifies on Q288 as narrowed at Chapter 84 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), no restructuring due (895 canonical concepts; Pass #41 set the next trigger at Paper 085 or 900 concepts), two claims by receipt (the house check at 93.1.3 -- forty-eight declarations, forty-eight pass, and twenty-three hand checks, two of them designed negatives; the author check at 93.1.6), queue rank 39 of the reference frontier, leg 36 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/93.1.2 — 93.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/93.1.4 — 93.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/93.1.5 — 93.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/93.2.1 — 93.2.1 — Synthesis: the pair that cancels itself [attributed]
+- 1.1.1/1.1.1/93.2.2 — 93.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/93.3.1 — 93.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
