@@ -7151,6 +7151,293 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #43 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 920 canonical concepts
+meet the 920 line set by Pass
+#42 exactly, reached at Paper
+079's filing): merges weighed,
+five, and held apart, each on its
+record. (i) 1.2.917, the faithful
+depth sample, into 1.2.649, the
+log-normal Poisson depth law —
+the nearest pair this pass has
+weighed: the newer scroll's whole
+content is the older one's
+drawing. Held apart: the law
+states a distribution — a Poisson
+whose rate is log-normal, set so
+the mean depth is the target,
+the median draw at about 0.88 of
+the mean, the heavy right tail
+reaching far past it, one draw
+locked across all workers for a
+micro-batch. It is a claim about
+which depths training should
+visit, statable entire without
+any truncation machinery, and it
+stands as named. The faithful
+depth sample states that the
+inherited sampler does not draw
+from that law: holding the
+backward window fixed at
+k = μ_bwd, it draws the forward
+count from the reduced mean
+μ_rec − μ_bwd, so the depths
+training actually visits form a
+shifted, compressed image of the
+named law, the constriction
+worsening as μ_rec approaches
+μ_bwd; its correction draws the
+total first, T ~ Λ(μ_rec), and
+lets the truncation fall where
+it lands. The two claims pull
+opposite ways on the same
+object: the law stands true as
+named while its drawing stands
+corrected. Filing the correction
+inside the law would bury,
+inside the law's own scroll, the
+finding that a held paper's
+algorithm misdraws its own
+distribution — the defect is a
+property of the sampler's
+construction (the regime at
+1.2.648, the truncation at
+1.2.650), not of the
+distribution; and the law
+carries content the correction
+nowhere carries — the median's
+discount, the tail's reach —
+which a merged scroll would
+subordinate to the repair. A
+distribution and the fidelity
+of its drawing are two claims,
+and the book's newest finding
+is exactly their separation.
+(ii) 1.2.908, the failure
+partition, into 1.2.884, the
+adversarial filter: both
+constitute an examination by
+what solvers fail. Held apart
+by the solvers, the act, and
+the residue. The filter's
+solvers are learned — ensembles
+of linear classifiers over a
+fine-tuned model's embeddings,
+in the parent form a
+discriminator re-initialized
+and re-finetuned at every
+iteration — run against a
+candidate pool until its
+accuracy converges, and what
+they solve is discarded: the
+marked instances never become
+data, the table is the residue
+of one model's predictability,
+and its folds are themselves
+produced by the filtering. The
+partition's solvers are two
+fixed, non-learned instruments
+— a retrieval solver over a
+large web corpus and a word
+co-occurrence solver — run once
+over pre-existing human-authored
+items; nothing is generated,
+nothing is iterated, and
+nothing is discarded: both
+halves are published as
+co-equal sets, the Easy Set
+standing as a test set, to be
+measured on, not trained on.
+And the partition carries a
+claim the filter nowhere
+carries — difficulty so defined
+is solver-relative and nearly
+orthogonal to the human axis,
+the two sets carrying nearly
+identical grade distributions,
+grade 8 the largest share of
+both — while the filter's table
+is bound to its instrument's
+blind spots in a way the
+partition's is not (Q333). One
+act iterates a learned battery
+and throws away what it
+catches; the other runs two
+fixed solvers once and keeps
+everything. (iii) 1.2.918, the
+tandem scaling laws, into
+1.2.734, the LoopLM scaling
+laws: the book's two fitted
+price lists for looped models.
+Held apart by their variable.
+The held laws fit loss in model
+size, training tokens and
+maximum recurrent step for a
+gated family, in Chinchilla
+form — the step a cap, the
+deepest the blueprint permits —
+and the pair is bound by
+substitution, the step-wise law
+returning the total law's form.
+The tandem laws fit at fixed
+stored parameters: the
+loss-optimal mean recurrence
+and the loss-optimal token
+count as power laws of the
+compute budget (μ_rec* ∝ C^0.40
+and D* ∝ C^0.78), a law of a
+budget's division over the mean
+of a sampled depth, carrying
+the tandem claim — neither axis
+substitutes for the other — and
+a parametric form split by
+whether gradients flow, for the
+FLOP accounting. A cap and a
+mean are different variables;
+the division law cannot be
+stated in the held scroll's
+terms, whose parameters vary;
+and the held pair's substitution
+identity has no analogue in the
+newer scroll. (iv) 1.2.909, the
+harvested examination, into
+1.2.861, the crowd-written
+examination: the examination
+country's authorship modes —
+Pass #41 held the crowd-written
+against the hand-written; this
+pass weighs the third mode
+against the second. Held apart
+by when the items were written
+and for whom. The crowd-written
+examination's items are
+commissioned for the set:
+piecework written to order — a
+one-sentence description, a
+reference function, exactly
+three asserts — by workers who
+knew they were making an
+examination; its price is
+piecework unevenness, priced by
+its own edited subset at
+sixteen points. The harvested
+examination's items were
+written for people, for stakes,
+before the set existed — real
+standardized tests for grades 3
+through 9, gathered over months
+— and the dataset-makers did
+not author them: no item
+carries the makers' construction
+artifacts, and that provenance
+is the work's anti-artifact
+defense; what selection the set
+applies comes afterward, at the
+partition (1.2.908), not at the
+writing. Filing the harvest
+inside the commission would
+bury the one claim that makes
+it a third mode: authorship
+that predates and is
+indifferent to the set. And the
+harvest carries a concentration
+the commission nowhere carries
+— one supplier contributing
+5,128 of 7,787 items, its
+breadth narrower than its
+source list suggests. (v)
+1.2.903, the co-evolving
+benchmark, into 1.2.703, the
+measure's half-life: the newer
+scroll names its own measure as
+double — a score on the current
+table, and a half-life whose
+founding concept stands at the
+held scroll. Held apart: the
+half-life is a property of a
+single set — its freshness,
+published postdating the
+training of the models first
+scored on it, spent by
+circulation (12,318 downloads,
+mirrors the counter does not
+see, bundles inside harnesses)
+down to absorption into
+training corpora (1.2.704) —
+and the decay is announced
+nowhere in the artifact: a
+spent measure's rows look
+exactly like a fresh one's. It
+holds of sets that are never
+rebuilt. The co-evolving
+benchmark is the succession
+itself: a lineage of tables
+across a task's life, each
+rebuilt harder from the same
+task against the very model
+that solved the last, the
+rebuilding's filter being the
+solver itself, offered in the
+expectation that it too will
+fall and be rebuilt again. The
+held scroll cannot hold the
+succession — nothing in it
+rebuilds anything — and the
+newer scroll cannot hold the
+invisibility: its whole premise
+is that the decay is answered,
+by rebuilding. Filing the
+disease inside the lineage that
+answers it would lose the claim
+that an unrebuilt set still
+decays, silently, by
+circulation alone. Splits:
+none — no concept of the
+nineteen (1.2.902-1.2.920)
+carries two claims that pull
+apart; the compound ones hold
+one claim each — 1.2.884,
+weighed for split now that its
+parent form stands filed at
+Paper 077, remains the
+charter's in-place form, one
+filter standing on three
+filings, its gap (Q333) common
+to all three and narrowed, not
+split, by the third: the hand
+holding the brush is re-rolled
+at every pass, within the one
+model family; 1.2.918's
+parametric form is the tandem
+laws' companion, fitted once
+over the same variables, its
+claim the training-side price
+of looping at fixed parameters;
+1.2.903's double measure is one
+claim about a succession, its
+half-life half already standing
+as its own scroll (1.2.703);
+1.2.908's orthogonality finding
+is the partition's second
+exhibit, the same claim —
+difficulty solver-relative —
+read on the human axis;
+1.2.914's two injection forms
+sort under the one recasting
+that is its claim. Retired:
+none. The standoff companions
+at 1.5.4 stand at 96. State
+machines stand at 299 (262
+stated, 37 inferred), unchanged
+— no taking-in. Registry
+entries 2,120 before and
+after; the pass's trace is this
+record and the path entry at
+1.5.5. Next restructuring pass
+due at Paper 095 or 940
+canonical concepts.
 - Pass #42 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 901 canonical concepts
@@ -57466,13 +57753,40 @@ computation. Seven concepts
 concept revised, no foundation,
 five questions (Q352-Q356).
 
-NEXT: Restructuring Pass #43
-falls due before Paper 080 —
-the count stands at 920
-canonical concepts, Pass #42's
-trigger met exactly at this
-filing; questions stand open at
-Q356.
+
+
+Restructuring Pass #43 — run as
+its own pass, no taking-in, on
+the concept-count trigger: 920
+canonical concepts meet the
+920 line set by Pass #42
+exactly, at Paper 079's filing.
+Five merges weighed and held
+apart, each on its record at
+1.1.5: the faithful depth
+sample against the log-normal
+Poisson depth law — the nearest
+pair the pass weighed; the
+failure partition against the
+adversarial filter; the tandem
+scaling laws against the LoopLM
+scaling laws; the harvested
+examination against the
+crowd-written examination; the
+co-evolving benchmark against
+the measure's half-life.
+Splits: none. Retired: none.
+The registry stands at 2,120
+entries and 920 concepts,
+unchanged in standing; the
+pass's trace is its record and
+this entry.
+
+NEXT: the next restructuring
+pass falls due at Paper 095 or
+940 canonical concepts; the
+next paper is Paper 080;
+questions stand open at Q356.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
