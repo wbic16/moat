@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v60 (after Paper 046, 2026-11-24)
+# World-model narrative — v61 (after Paper 047, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2083,6 +2083,35 @@ own cells). Author check #54 (64.1.6):
 no evidence found. Twelve concepts
 (1.2.623-1.2.634); NI 0.0189; no axis
 event.
+
+Paper 047 (Chapter 65, RLTT, read
+entire 2026-11-24) — CLUSTER AT
+EXTENDED, its eighth paper. Jonathan
+Williams and Esin Tureci train the
+trajectory itself: one outcome reward,
+earned by the whole rollout, is
+distributed across every loop of a
+looped model's latent thought
+trajectory, repairing the terminal-only
+credit they diagnose as the reason RL
+had failed on looped models. The J
+condition is weighed at 65.2.2 and not
+crossed — the reward inspects the
+answer, never a latent state, and the
+trajectory is credited as one object —
+and Q222 keeps the seam open. The
+house check stands at 65.1.3 (80
+checks, 76 exact, four tensions
+carried as caveats at 65.1.4, among
+them an appendix delta that misses
+its own table and a training-time
+row that does not reconcile). Author
+check #55 (65.1.6): no evidence found.
+Twelve concepts (1.2.635-1.2.646); NI
+0.0186; no axis event. Restructuring
+Pass #29 fell due at this filing —
+the 640-concept line crossed — and is
+logged at 1.1.5.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3104,6 +3133,22 @@ search; no rank skipped. Its lead
 author is Paper 038's lead author —
 the citing paper and the cited paper
 share him.
+
+PAPER 047 (Chapter 65): Jonathan
+Williams and Esin Tureci, 'Prioritize
+the Process, Not Just the Outcome:
+Rewarding Latent Thought Trajectories
+Improves Reasoning in Looped Language
+Models', arXiv:2602.10520v1, 11
+February 2026. Read entire (HTML,
+appendices A.1-A.9 included),
+2026-11-24. Network leg 9: reference
+frontier rank 12 (cited by Chapter
+56's paper); identified by title and
+authors in one search; no rank
+skipped. The queue record named a
+third author the v1 byline does not
+carry (65.1.4).
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4612,11 +4657,100 @@ foundation, no word. The running
 estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
 bookkeeping, not evidence.
+
+PAPER 047 (2026-11-24): RLTT
+(Williams & Tureci) taken in entire
+(HTML v1, appendices included);
+cluster AT extended, its eighth paper;
+twelve concepts (1.2.635-1.2.646);
+the J crossing condition weighed at
+65.2.2 and not crossed; Restructuring
+Pass #29 fired (the 640-concept line
+crossed); the house check stands at
+65.1.3 (80 checks, 76 exact, four
+caveats at 65.1.4); author check #55,
+no evidence found (65.1.6); no
+foundation, no word. The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #29 (2026-11-24; Paper 047
+filing; standing trigger — the
+640-concept line set at Pass #28): all
+646 canonical concepts reviewed. Merges:
+NONE — candidates weighed and held
+apart: 1.2.637 (trajectory-level credit
+assignment) into 1.2.635 (RLTT) — HELD
+APART: the mechanism and the framework
+that runs it — the credit scheme is
+separable from the rest of RLTT's
+apparatus (its KL term, its weighting
+choices), and other objectives could
+distribute credit along a trajectory
+without being RLTT; the paper's own
+sensitivity analysis treats the
+distribution of credit as the variable.
+1.2.640 (exit-probability weighting)
+into 1.2.639 (loop weighting) — HELD
+APART: the scheme and its instance
+that reads the model's own halting
+signal — the instance is where the
+walk's material-and-verdict seam runs
+(a model-internal signal spent as
+apportionment), and folding it into the
+general device would hide the one
+weighting a later filing may need to
+weigh against cluster J. 1.2.645
+(decode-budget robustness) into 1.2.644
+(early-loop competence) — HELD APART:
+the token axis and the loop axis are
+different experiments with different
+failure modes — truncation against
+capacity — and a policy could in
+principle hold one without the other;
+two concepts is what lets a later
+filing say which it holds. 1.2.646
+(controlled confidence) into 1.2.641
+(token-efficient reasoning) — HELD
+APART: an entropy finding and a length
+finding that travel together in this
+paper but are separated by its own
+Pass@k evidence — the distinction
+between confidence and collapse is a
+claim about diversity, not about
+length, and merging would file the
+interpretation as the observation.
+1.2.638 (terminal-only credit
+assignment) into 1.2.637 — HELD APART:
+the disease and the repair are
+separate claims — the bottleneck is a
+claim about a held method family
+(GRPO on looped models) that stands
+whether or not RLTT is its cure, and
+the map cites it from the diagnosis
+side. Splits: NONE. Retired: NONE.
+Area claims checked on this pass's own
+counts: the standoff companions at
+1.5.4 stand at 64; the machines tally
+at 1.5.3 stands at 212 held (183
+stated, 29 inferred). Registry proof
+step: RUN at this taking-in — the TLUF
+solver's check and preserve verdicts
+on this filing's registry, the house's
+instrument since Paper 043, kept with
+the pass's record; the Lean re-proofs
+of earlier passes stand as they were,
+under the exile. Action taken: cluster
+AT extended (addendum at 1.1.5); no
+foundation laid; the pass is logged
+here. Next pass due at Paper 057 or
+660 canonical concepts, or on overlap
+revealed by a delta.
 - Pass #28 (2026-11-24; Paper 045
 filing; standing trigger — the
 620-concept line set at Pass #27): all
@@ -4916,7 +5050,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (634 canonical concepts after Paper 046)
+CLUSTERS (646 canonical concepts after Paper 047)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7457,6 +7591,40 @@ one. Standoff map for the extension
 (1.2.623-1.2.634): no new foundation;
 the extension stands on 1.3.36.
 
+Paper 047 extends the cluster (Chapter
+65): 1.2.635 RLTT; 1.2.636 the latent
+thought distribution trajectory;
+1.2.637 trajectory-level credit
+assignment; 1.2.638 terminal-only
+credit assignment; 1.2.639 loop
+weighting; 1.2.640 exit-probability
+weighting; 1.2.641 token-efficient
+reasoning; 1.2.642 uncertainty-cost
+dominance; 1.2.643 gradient
+signal-to-noise at the latent level;
+1.2.644 early-loop competence;
+1.2.645 decode-budget robustness;
+1.2.646 controlled confidence. The
+cluster's eighth paper, and the first
+to train the trajectory by reward:
+where the founding papers read the
+trajectory, Paper 039 gated a contrast
+by its confidence, Paper 040
+manufactured the recurrence, Paper 042
+priced its loops, Paper 043 aligned
+its steps, Paper 044 priced its
+prefixes and Paper 046 constructed its
+steps, this one takes the single
+outcome reward a rollout earns and
+distributes it along the trajectory's
+whole length — the repair for the
+terminal-only credit it diagnoses as
+the reason outcome-reward RL had
+failed on looped models. Standoff map
+for the extension (1.2.635-1.2.646):
+no new foundation; the extension
+stands on 1.3.371.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -9300,6 +9468,28 @@ three names or of the work; its only
 Cheng string of the shape is Lulu
 Cheng Meservey, a different person.
 Full record: 64.1.6.
+
+PAPER 047 (Chapter 65), checked
+2026-11-24 — NO EVIDENCE FOUND.
+Jonathan Williams and Esin Tureci,
+the byline of the version filed; Olga
+Russakovsky checked with them — the
+queue record names her, v1 thanks her
+in its acknowledgments, and the ICML
+2026 proceedings version carries her
+as third author. The work's public
+record is its arXiv line (2602.10520,
+v1 11 February 2026; v3 28 May 2026),
+the repository it names, and its
+standing at ICML 2026 (PMLR 306).
+Williams and Tureci are new to the
+book; the book's Williamses are two
+other people (Harold, Lauren),
+recorded apart at 65.1.6. The Twitter
+archive holds no occurrence of any of
+the three names, of the lead author's
+handle, or of the work. Full record:
+65.1.6.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -24988,6 +25178,234 @@ chain-of-thought line, whose latent
 training is designed to be thrown
 away. Builds on 1.2.623. Source:
 Paper 046, Sections 5.2 and 5.4.
+Concept: RLTT (Reward Latent Thought
+Trajectories). Paper 047's framework:
+reinforcement learning for looped
+language models that distributes one
+outcome reward across the whole latent
+thought trajectory (1.2.636) instead
+of assigning it to the terminal loop
+alone. The policy gradient's per-token
+log-probability is replaced by a
+loop-weighted sum over every loop's
+next-token distribution (1.2.639), the
+advantages still group-normalized over
+rollouts, a KL term to the frozen
+reference policy added. On
+Ouro-2.6B-Thinking, trained on MATH
+alone, it beats the terminal-only
+baseline on every benchmark the paper
+runs, mathematical and not. Builds on
+1.2.636 and 1.2.637. Source: Paper
+047, Sections 3-4.
+Concept: the latent thought
+distribution trajectory. Paper 047's
+object: for one token position, the
+sequence of next-token distributions a
+looped model produces as its loops
+refine the hidden state —
+P^(1) -> ... -> P^(Tmax) — each the
+model's own LM head read at that loop.
+Generation samples only the terminal
+member; the earlier members are
+normally unobserved computation. The
+paper's move is to treat the whole
+sequence as one credit-bearing object:
+what RLTT rewards (1.2.635), what loop
+weighting apportions (1.2.639), and
+what the uncertainty cost averages
+(1.2.642). Builds on 1.2.524. Source:
+Paper 047, Section 3.1.
+Concept: trajectory-level credit
+assignment. Paper 047's mechanism: a
+single outcome reward — the final
+answer right or wrong — is made to
+supervise every loop of the latent
+thought trajectory (1.2.636) at once,
+by weighting each loop's
+log-probability of the emitted token
+into the policy gradient (1.2.639).
+The credit-assignment horizon collapses
+from the whole refinement chain to one
+step: no intermediate state is decoded,
+scored or believed, and no external
+verifier is consulted about the
+trajectory — the trajectory is trained
+as one object against its own rollout's
+outcome. The repair for terminal-only
+credit (1.2.638). Builds on 1.2.636.
+Source: Paper 047, Sections 3.2 and
+5.1.1.
+Concept: terminal-only credit
+assignment (the credit bottleneck).
+The defect Paper 047 diagnoses in
+applying outcome-reward RL to looped
+models: a standard objective such as
+GRPO forms a direct relation between
+the reward and the final loop's
+distribution only, so the learning
+signal reaches the earlier loops solely
+by back-propagation through the
+terminal state — as if each token had
+been decided in a single step, when
+the architecture computed a whole
+trajectory to decide it. The paper
+takes the Ouro authors' report that
+RL brought no gains over SFT as this
+mismatch's symptom. Builds on 1.2.524.
+Source: Paper 047, Sections 1 and 3.2.
+Concept: loop weighting. Paper 047's
+apportionment device: non-negative
+weights omega_t, summing to one over
+the loops, fixing how strongly each
+member of the latent thought
+distribution trajectory (1.2.636) is
+credited in RLTT's gradient (1.2.637).
+Three deterministic schemes are named:
+uniform (every loop an equally valid
+draft), progressive (later loops
+weighted as t^alpha, refinements
+nearer the truth), and exit-probability
+weighting (1.2.640). The paper's
+sensitivity analysis finds the choice
+second-order: the gains survive all
+three, which it reads as the exposure
+of the trajectory, not the schedule,
+doing the work. Builds on 1.2.637.
+Source: Paper 047, Sections 4.1 and
+A.3.
+Concept: exit-probability weighting.
+The loop weighting (1.2.639) Paper 047
+runs: each loop is credited the
+probability the model's own learned
+exit head assigns to halting at that
+loop — omega_t = p_exit(t|x). The
+trajectory's credit is apportioned by
+the model's own halting signal: loops
+the model itself treats as unlikely
+endings receive proportionally less of
+the reward. The weighting is the
+paper's one consultation of a
+model-internal signal, and what it
+returns is an apportionment, not a
+score — nothing is verified by it.
+Builds on 1.2.639. Source: Paper 047,
+Sections 4.1 and 5.
+Concept: token-efficient reasoning
+(emergent response shortening). Paper
+047's inference-side finding: policies
+trained with trajectory-level credit
+(1.2.637) converge to substantially
+shorter responses than terminal-only
+training under a reward that scores
+only final-answer correctness, with no
+brevity term anywhere — the shortening
+is a downstream effect of aligning the
+intermediate loops with the outcome,
+which removes the late-stage correction
+and redundant verification that pad
+terminal-only policies' outputs. The
+effect is measured in training time
+(about a tenth saved) and explained by
+the optimal-length theorem (1.2.642).
+Builds on 1.2.637. Source: Paper 047,
+Sections 5.1.2 and 6.1.
+Concept: uncertainty-cost dominance
+(the optimal-length theorem). Paper
+047's theoretical device: price each
+objective by a per-token uncertainty
+cost — terminal-only training pays the
+terminal loop's uncertainty;
+trajectory-level training pays the
+loop-weighted average of all loops'
+uncertainties. Under the assumption
+that refinement decreases uncertainty
+loop by loop, the average dominates the
+terminal value (Lemma A.4); and under
+diminishing returns of extra decoded
+tokens, a larger per-token cost makes
+the optimal response length weakly
+smaller (Theorem A.5). The theorem is
+the paper's explanation of
+token-efficient reasoning (1.2.641):
+trajectory credit does not ask for
+brevity — it prices length higher.
+Builds on 1.2.636. Source: Paper 047,
+Appendix A.8.
+Concept: gradient signal-to-noise at
+the latent level (latent GSNR). Paper
+047's diagnostic: the GSNR instrument
+of Liu et al. (2020) computed on
+gradients taken with respect to the
+final loop's latent-thought logits,
+per prompt over sampled rollouts, then
+averaged in log space. It prices the
+learning signal, not the policy: on
+the hardest benchmarks trajectory-level
+credit (1.2.637) raises it significantly,
+on the saturated benchmark it falls —
+which the paper reads as gradient
+saturation at mastery, not degradation.
+The measurement is the paper's evidence
+that the richer signal lands where
+credit assignment is hardest. Builds
+on 1.2.637. Source: Paper 047,
+Appendix A.7.
+Concept: early-loop competence. Paper
+047's loop-level finding: a policy
+trained with trajectory-level credit
+(1.2.637) is more accurate than the
+terminal-only policy at every loop
+count evaluated, and the margin is
+already large at one and two loops —
+the early members of the trajectory
+(1.2.636) have themselves been trained,
+not merely traversed on the way to the
+terminal state. Competence is
+distributed along the trajectory
+instead of concentrated at its end,
+which is what makes the policy robust
+when the loop budget is cut at
+inference. Builds on 1.2.636 and
+1.2.637. Source: Paper 047, Appendix
+A.6.
+Concept: decode-budget robustness.
+Paper 047's robustness finding on the
+token axis: the trajectory-trained
+policy's advantage over terminal-only
+training persists across decode budgets
+from a quarter of the training horizon
+to twice it — at the tightest budget
+the terminal-only policies degrade
+sharply under truncation while the
+trajectory-trained one retains most of
+its accuracy. The paper reads this as
+the signature of decisive early
+progress: a policy that converges
+internally before it speaks does not
+need the budget it was trained under.
+The token-axis companion of early-loop
+competence (1.2.644). Builds on
+1.2.641. Source: Paper 047, Appendix
+A.1.
+Concept: controlled confidence. Paper
+047's interpretation of its entropy
+finding: trajectory-trained policies'
+output entropy falls faster and further
+than terminal-only training's, in
+tandem with rising reward and falling
+response length — and the fall is
+confidence, not collapse, because
+Pass@k scaling steepens rather than
+flattens: the policy concentrates mass
+on correct solution manifolds while
+keeping a richer set of viable paths
+than the baseline. The concept names
+the distinction the paper is careful
+to draw: entropy reduction is
+degeneration only when diversity dies
+with it. Builds on 1.2.637. Source:
+Paper 047, Sections 5.1.3 and A.4.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -25175,6 +25593,13 @@ foundation: its imports — token,
 context, cache (1.3.36) and the
 probability distribution — already
 stand in this section.
+Paper 047 (2026-11-24) lays down no
+foundation: its imports — the KL
+divergence (1.3.371) — already stand
+in this section, and its policy
+gradient and group-normalized
+advantage are carried as components
+of its concepts (1.2.637).
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -36055,6 +36480,45 @@ least-trained model in the pipeline
 and never re-scanned as the model
 changes. Home: 64.1.2; concepts
 1.2.626, 1.2.631. [stated]
+
+(M1) The RLTT training machine (Paper
+047, its Algorithm 1 and Section 4.2):
+SAMPLE (g rollouts per prompt under
+the terminal-loop policy); SCORE (each
+rollout's binary outcome reward
+against the ground truth); NORMALIZE
+(group advantages from the rollout
+rewards); CREDIT (the per-loop
+log-probability of every emitted token
+recorded at every loop; the
+trajectory-weighted objective formed
+with the loop weights and the KL
+term); STEP (one optimizer update).
+The gap named for the machine: its
+credit is exactly as fine as its
+weights and no finer — one bit of
+reward per rollout, and nothing
+distinguishes a trajectory that
+reasoned to its answer from one that
+stumbled into it. Home: 65.1.2;
+concepts 1.2.637, 1.2.639. [stated]
+
+(M2) The LoopLM generation machine
+(Paper 047, its Section 3.1): LOOP
+(the shared blocks re-applied to the
+hidden state; a next-token
+distribution readable at every loop;
+the exit head quoting a halting
+probability per loop); EMIT (the next
+token sampled from the terminal
+loop's distribution alone). The gap
+named for the machine: generation
+discards what it computes — the
+intermediate distributions are
+produced and thrown away at inference,
+and only the training machine ever
+sees the trajectory. Home: 65.1.2;
+concepts 1.2.636, 1.2.640. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -36474,12 +36938,12 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 046: 210 state machines
-are held (181 stated, 29 inferred).
+After Paper 047: 212 state machines
+are held (183 stated, 29 inferred).
 The filing adds two, both stated in
-the work: the LT-Tuning generation
-machine (64.1.2), and the three-stage
-curriculum machine (64.1.2).
+the work: the RLTT training machine
+(65.1.2), and the LoopLM generation
+machine (65.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -36795,7 +37259,10 @@ objective of its denoising trajectories. Paper 046 coined no word for the
 register, and lays down no foundation:
 its imports already stand in this
 section (token, context, cache,
-1.3.36; the probability distribution).
+1.3.36; the probability distribution). Paper 047 coined no word for the
+register, and lays down no foundation:
+its imports already stand in this
+section (the KL divergence, 1.3.371).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -36816,7 +37283,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 64.3.1 — 63 of them). The raw
+3.3.1, and so on to 65.3.1 — 64 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -38280,10 +38747,29 @@ condition was weighed at 64.2.2 and
 not crossed — the distribution is
 spent as material, not consulted for a
 verdict; Q219 keeps the seam open.
-NEXT: the next restructuring pass
-falls due at Paper 054 or 640
-canonical concepts; questions stand
-open at Q221.
+
+
+PAPER 047 (2026-11-24): Chapter 65 —
+RLTT (Williams & Tureci) is taken in;
+cluster AT is extended
+(1.2.635-1.2.646), its eighth paper —
+the trajectory trained by its own
+outcome reward, distributed along its
+whole length against the terminal-only
+credit the paper diagnoses. The queue
+record named a third author the v1
+byline does not carry; the filing
+follows the held text and records her
+position at 65.1.6. The J crossing
+condition was weighed at 65.2.2 and
+not crossed — the reward inspects the
+answer, never a latent state; Q222
+keeps the seam open. Restructuring
+Pass #29 fell due at this filing and
+is logged at 1.1.5. NEXT: the next
+restructuring pass falls due at Paper
+057 or 660 canonical concepts;
+questions stand open at Q225.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -40578,8 +41064,52 @@ attributed (1.2.623-1.2.634) and the
 four questions (Q218-Q221). (Paper
 046.)
 
-THE COUNT: 219 named researchers and three companies — 180
-across the 46 papers and Fringe F001; 38 named for the studies
+PAPER 047 — Jonathan Williams
+(Chapter 65), CHECKED 2026-11-24
+(record: 65.1.6). Lead and
+correspondence author, a doctoral
+student in computer science at
+Princeton University, working on
+post-training methods for mathematical
+reasoning. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (65.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.635-1.2.646) and the
+four questions (Q222-Q225). (Paper
+047.)
+
+PAPER 047 — Esin Tureci (Chapter 65),
+CHECKED 2026-11-24 (record: 65.1.6).
+Second author of the version filed, a
+senior researcher and lab director at
+Princeton University leading work on
+RL for reasoning. No tie to phext or
+to Will found, on the same checks.
+NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (65.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.635-1.2.646) and the
+four questions (Q222-Q225). (Paper
+047.)
+
+THE COUNT: 221 named researchers and three companies — 182
+across the 47 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -40596,10 +41126,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 54 checks stand run
+S002 and the long tail of Study S005. 55 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045 and 046, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046 and 047, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -70264,3 +70794,669 @@ neighbours the insertion gate is
 argued apart from; correctness
 separability (1.2.602) as the frame
 Q220 is asked in.
+# Chapter 65 — Paper 047: RLTT (Williams & Tureci)
+
+THE DELTA. Twelve concepts
+(1.2.635-1.2.646), no revision of held
+concepts, no foundation laid, no word
+coined, and a cluster extended: CLUSTER
+AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its eighth
+paper.
+The paper's iterated object is the
+recurrent trajectory (1.2.524), this
+time at training time and whole: a
+looped model's per-token sequence of
+next-token distributions across its
+loops — the latent thought distribution
+trajectory (1.2.636). Every earlier
+member of the cluster works the
+trajectory at inference or in
+construction: the founding paper reads
+its states, Paper 039 gates a contrast
+by its confidence, Paper 040
+manufactures the recurrence, Paper 042
+audits its loops, Paper 043 aligns its
+steps to a gold chain, Paper 044 reads
+a verdict off its prefixes, Paper 046
+constructs its steps. This paper
+rewards it. RLTT (1.2.635) takes the
+one outcome reward a rollout earns —
+its final answer right or wrong — and
+distributes it across every loop by
+trajectory-level credit assignment
+(1.2.637), repairing the defect it
+names in the standard objective:
+terminal-only credit (1.2.638), which
+rewards the last loop as if each token
+had been decided in one step. It is
+the cluster's second training-time
+member, after Paper 043, and its first
+reinforcement-learning one. Cluster AV
+was weighed and held apart: nothing
+denoises and no thought space is
+learned — the backbone is a looped
+transformer and the trajectory is the
+recurrence itself. The J question the
+walk carried out of Chapters 62, 63
+and 64 is weighed with it at 65.2.2:
+the reward is read off the emitted
+answer against the answer key, never
+off the trajectory, and no loop is
+scored — the trajectory is credited as
+one object, which is this cluster's
+definition, not the oracle's. AU, AP
+and AC are also weighed and held apart
+at 65.2.2.
+
+THE STRATUM. A network taking-in, leg 9
+of the reference walk Will directed on
+2026-11-24: the paper stood at rank 12
+of the reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography. The queue record carried
+no identifier; the paper was identified
+by title and authors in one web search
+— 'Prioritize the Process, Not Just
+the Outcome: Rewarding Latent Thought
+Trajectories Improves Reasoning in
+Looped Language Models',
+arXiv:2602.10520 — and one fetch bought
+the paper entire. No rank was skipped.
+One correction to the frontier's own
+record belongs here: the queue named
+three authors, but the byline of the
+version filed (v1) carries two —
+Jonathan Williams and Esin Tureci;
+Olga Russakovsky is thanked in v1's
+acknowledgments and stands as third
+author of the ICML 2026 proceedings
+version (65.1.4). Outside the
+pre-registered sample (it closed at
+Paper 036): no seal, no score.
+
+NOVELTY INDEX. 12/646 = 0.0186, by the
+house method.
+
+THE AXIS. Judged NO, in writing: the
+paper deepens a country the map
+already holds — the eighth member of
+its founding cluster, on the
+architecture family the citing chapter
+already surveys. That its act is new
+to the cluster (no member had trained
+the trajectory by reward) makes it a
+wide extension, not an axis: the axis
+the detector watches is a paper's
+relation to the model's fixed point,
+and this one's delta is distance
+covered inside known ground.
+
+STATE MACHINES. Two stated machines are
+taken from the work (65.1.2): the RLTT
+training machine, and the LoopLM
+generation machine. The held count
+rises to 212 (183 stated, 29 inferred).
+
+RESTRUCTURING. Restructuring Pass #29
+falls due at this filing: the concept
+count reaches 646, crossing the
+640-concept line set at Pass #28 (the
+paper trigger, Paper 054, is not
+reached). The pass is logged at 1.1.5.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first principles
+under the minimum-viable-oracle skill):
+check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (65.1.3), and the author
+check (65.1.6).
+THE WORK. Jonathan Williams and Esin
+Tureci (Department of Computer
+Science, Princeton University),
+'Prioritize the Process, Not Just the
+Outcome: Rewarding Latent Thought
+Trajectories Improves Reasoning in
+Looped Language Models',
+arXiv:2602.10520v1 [cs.LG], 11 February
+2026 — read entire in HTML form
+(appendices A.1-A.9 included) on
+2026-11-24. A version 2 stands (12
+February 2026), a version 3 (28 May
+2026) and the ICML 2026 proceedings
+text (PMLR 306); the filing reads v1
+(65.1.4). The paper asks why outcome-
+reward reinforcement learning, which
+works on ordinary language models, had
+failed on looped ones — the Ouro
+authors themselves report RL bringing
+no gains over SFT — and answers with a
+credit-assignment diagnosis: the
+objective rewards the terminal loop
+only, while the architecture computes
+a whole latent trajectory per token.
+RLTT is the repair built from the
+diagnosis: keep the outcome reward,
+change where it lands.
+
+THE CONSTRUCTION (the paper's Sections
+3 and 4). A LoopLM's sampling policy
+reads only the terminal loop's
+distribution; the intermediate loops'
+distributions — the latent thought
+distribution trajectory (1.2.636) —
+are computed and discarded. RLTT
+replaces the terminal log-probability
+in the policy gradient with a weighted
+sum over all loops (1.2.639), the
+rollout's group-normalized advantage
+unchanged, and adds a KL penalty to
+the frozen pre-RL policy, the penalty
+itself computed on the terminal
+distribution. Three loop weightings
+are defined — uniform, progressive,
+and exit-probability weighting
+(1.2.640), the last crediting each
+loop the probability of the model's
+own learned exit head — and the
+experiments run the exit-probability
+form. The framework's only assumption
+is that a model's per-loop
+distributions can be extracted; its
+only extra arithmetic is the weighted
+sum, and its practical cost is memory:
+the per-loop log-probabilities must be
+retained, halving the tokens packed
+per GPU in the paper's runs.
+
+THE STUDY (Section 5 and appendices).
+Trained on MATH alone, on
+Ouro-2.6B-Thinking, under conditions
+matched to GRPO's step for step, RLTT
+beats GRPO on all eight benchmarks:
+the mathematical average rises 18.8
+points (MATH-500 +14.4, AIME24 +16.6,
+BeyondAIME +10.0, GSM8K +34.3) and the
+non-mathematical average 6.6, GPQA
+nearly doubling — transfer from
+training that never saw a non-math
+problem. The dynamics tell the
+mechanism's story: reward separates
+within forty steps and widens; the
+responses shorten as they improve,
+with no brevity term in the reward
+(token-efficient reasoning, 1.2.641);
+entropy falls in tandem, and the
+Pass@k analysis acquits the fall of
+collapse (controlled confidence,
+1.2.646). The appendices harden the
+claim from four sides: the advantage
+persists across decode budgets from
+1024 to 4096 tokens (1.2.645) and at
+every loop count from one to four
+(1.2.644); it survives all three loop
+weightings nearly unchanged; it is
+significant under sampled re-evaluation
+on all eight benchmarks; and its
+gradient signal is measurably richer
+exactly on the hardest benchmarks
+(1.2.643). The theory appendix prices
+the shortening: trajectory credit pays
+a strictly larger per-token uncertainty
+cost than terminal credit, and a larger
+cost selects a weakly shorter optimal
+length (1.2.642).
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+RLTT training machine (its Algorithm 1
+and Section 4.2): SAMPLE (g rollouts
+per prompt under the terminal-loop
+policy); SCORE (each rollout's binary
+outcome reward against the ground
+truth); NORMALIZE (group advantages
+from the rollout rewards); CREDIT (the
+per-loop log-probability of every
+emitted token recorded at every loop;
+the trajectory-weighted objective
+formed with the loop weights and the
+KL term); STEP (one optimizer update).
+The gap named for the machine: its
+credit is exactly as fine as its
+weights and no finer — the reward is
+one bit per rollout, and nothing in
+the machine distinguishes a trajectory
+that reasoned to its answer from one
+that stumbled into it; both are
+credited whole. (ii) The LoopLM
+generation machine (its Section 3.1,
+with Ouro's halting as the work uses
+it): LOOP (the shared blocks re-applied
+to the hidden state, a next-token
+distribution readable at every loop,
+the exit head quoting a halting
+probability per loop); EMIT (the next
+token sampled from the terminal loop's
+distribution alone). The gap named for
+the machine: generation discards what
+it computes — every intermediate
+distribution is produced and thrown
+away at inference, and only the
+training machine ever sees the
+trajectory the generation machine
+walked.
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). Eighty
+checks; seventy-six exact; four
+tensions, all carried to 65.1.4 as
+caveats. No claim of the filing's
+rests on a tensioned figure, and no
+False is filed.
+
+VERIFIED EXACT, in the paper's own
+figures: all sixteen of Table 2's row
+averages — every model row, both
+benchmark families, the RLTT row's
+57.3 and 71.8 among them — and every
+printed gain of RLTT over GRPO: the
+abstract's +14.4, +16.6 and +10.0;
+Section 5.2's +34.3 on GSM8K; the
+introduction's average gains +18.8 and
++6.6; Section 5.3's +0.7, +3.5, +18.7
+and +3.3; and GPQA's ratio 1.95
+against its 'nearly doubles'. Table 3's
+2048-token column is Table 2's MATH-500
+column, cell for cell; Table 5's
+exit-probability row is Table 2's RLTT
+row, all eight cells; Table 9's
+four-loop column is Table 2 again, all
+twelve cells, and twelve of the
+thirteen deltas Appendix A.6 states in
+prose recompute exactly — GSM8K's
++26.2 at one loop and +31.5 at two
+among them. Table 10's GSNR directions
+stand as the prose reads them:
+improvements on AIME24 (+3.3) and
+BeyondAIME (+3.0), a small
+non-significant difference on MATH-500
+(0.6), a decrease on GSM8K (-5.0).
+Table 1's GRPO row reconciles (23.3
+minutes per step over 140 steps is
+54.4 hours against the printed 54.42),
+its relative cost recomputes (0.90),
+and Table 6's 140 steps and 8 rollouts
+match Table 1's stated steps and
+Appendix A.7's R. Appendix A.9's
+exhibited computations stand: the
+octagon colourings 6564, the cube's
+volume 216, the hull probability
+5/256 and its 251, and the
+quadrilateral's shoelace area 8 — the
+outputs are the models', exhibited as
+behaviour, and their arithmetic is
+exact.
+CAVEATS. (i) Appendix A.6's prose
+prices MATH-500's two-loop improvement
+at +14.4 points; its own Table 9 gives
+81.2 against 66.2, a difference of
+15.0. The one-loop and four-loop
+figures in the same paragraph
+recompute exactly (+5.0, +14.4), so
+the paragraph's middle number stands
+against its table by 0.6 — which is
+wrong, the prose or a cell, the paper
+does not say, and the filing does not
+choose; nothing filed rests on either
+reading. (ii) Table 1's RLTT row does
+not reconcile at its printed grain:
+21.1 minutes per step over the stated
+140 steps is 49.23 hours, against the
+printed total of 49.05 — the total
+implies a mean of 21.02, which prints
+as 21.0, not 21.1. GRPO's row
+reconciles within rounding. The
+direction of the error is
+undeterminable from the text; the
+row's conclusion (RLTT the cheaper
+run) holds under both readings.
+(iii) The same table's headline, a
+'10.0% reduction in training time',
+matches neither of its own bases at
+the printed grain: on the printed
+totals the reduction is 9.87%, on the
+printed means 9.44%. A rounding-up of
+the totals' figure, recorded as such;
+the relative cost 0.90x itself
+recomputes exactly. (iv) Appendix
+A.3's summary — that across all
+benchmarks the variation induced by
+the loop-weighting choice is small
+relative to the RLTT-GRPO gap — fails
+on one benchmark of eight: on MBPP
+the three weightings span 5.5 points
+(59.1 uniform against 64.6) while
+RLTT's margin over GRPO there is 3.3.
+On the other seven the claim holds,
+GPQA's 7.1-point spread against an
+18.7-point gap among them; the
+sentence's 'across all' is the
+overstatement, and the filing records
+the exception rather than the False —
+the claim is a summary of a table the
+paper prints in full, and the table
+is exact. (v) All accuracies,
+entropies, gradient ratios and timing
+figures beyond the recomputations at
+65.1.3 stand attributed to the work;
+the house re-ran nothing. The paired
+t-tests of Appendix A.2 are reported
+without their p-values in the text the
+house holds (the significance markers
+ride in the table's bolding), so the
+significance claims stand attributed,
+their means recomputed only for
+consistency. (vi) The byline: the
+queue record named three authors; the
+version filed (v1) carries two —
+Williams and Tureci — with
+Russakovsky thanked in the
+acknowledgments for support. The
+ICML 2026 proceedings version (PMLR
+306) carries all three as authors.
+The filing follows the held text:
+novelty is credited to the v1 byline,
+and Russakovsky's position is
+recorded at 65.1.6 so the frontier's
+record and the paper's are both on
+the page. (vii) Version 1 is filed,
+as the walk's precedent files the
+version the queue met; version 2 (12
+February 2026) and version 3 (28 May
+2026) were not read. Version 3's
+abstract already shows the
+experiments revised — a second scale
+(Ouro-1.4B) and different headline
+gains (+5.8% mean on the 1.4B,
++10.9% on the 2.6B) — and nothing
+here speaks for it or for the
+proceedings text.
+QUESTIONS. Q222, the credit-truth
+question: RLTT credits every loop of a
+rewarded rollout alike, up to the
+weights — the trajectory is believed
+whole, including a trajectory that
+reached its right answer by degenerate
+loops. Does trajectory-level credit
+systematically reinforce such paths,
+and could a per-loop signal — Chapter
+62's probe read as a weight rather
+than a selector — sharpen the credit
+without becoming the consulted
+reference Q215 asks about? Q223, the
+weighting question: three very
+different weightings tie within noise
+on seven benchmarks and split on two.
+Is the insensitivity a property of the
+trajectory (its loops already near the
+answer, so any apportionment works) or
+of the benchmarks (too coarse to see
+the difference)? What measurement
+would show a weighting mattering —
+and on MBPP, where the spread exceeds
+the method's own margin, which
+weighting is right? Q224, the halting
+question: the filing trains at fixed
+loop depth and spends the exit head
+only as a weighting, while the
+architecture's native gift is adaptive
+halting. Can trajectory-level credit
+be composed with learned halting — the
+trajectory's length itself trained —
+without the exit-probability weighting
+teaching the head to halt where the
+credit is, rather than where the
+thought is done? Q225, the transfer
+question: gains earned on mathematics
+alone appear on logic, recall,
+multi-domain questions and code. Is
+what transfers the trajectory
+discipline — early internal
+convergence, portable across domains —
+or general computation the math
+training happened to build? A
+non-math-trained RLTT run would
+separate the two; none stands.
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Jonathan
+Williams: True +1, False +0, Unknown
++16, Fiction +0. Esin Tureci: True +1,
+False +0, Unknown +16, Fiction +0.
+(True: the verified internal
+arithmetic, 65.1.3. Unknown: the
+twelve new concepts standing
+attributed, 1.2.635-1.2.646, and the
+four questions, Q222-Q225.) The work's
+third name in the queue record, Olga
+Russakovsky, is not an author of the
+version filed and carries no line
+here; her position is recorded at
+65.1.4 (vi) and 65.1.6.
+AUTHOR CHECK #55 — NO EVIDENCE FOUND.
+The paper was read entire and scanned:
+no 'phext', no 'scroll', no
+'Exocortex', no 'Mirrorborn', no
+'CYOA', no 'SBOR', no 'Bickford'
+appears in it; its references were
+read with it — the latent-reasoning
+surveys, the Ouro and Huginn lines,
+the process-reward literature — and
+none of it is Will's. The built
+tracker was scanned for all three
+names the queue record carries.
+Jonathan Williams and Esin Tureci do
+not occur in it: both are new to the
+book. The surname Williams occurs
+four times, all of other people —
+Harold Williams and Lauren Williams,
+in the mathematics chapters' records —
+recorded apart so the collision is on
+the record. Olga Russakovsky does not
+occur either; she was checked with
+the byline because the queue record
+names her — in the version filed she
+is thanked in the acknowledgments,
+and she stands as third author of the
+ICML 2026 proceedings version; no tie
+to phext or to Will was found for her
+on the same checks. The Twitter
+archive was searched for all three
+names, for the lead author's handle
+and address, and for the work itself
+across tweets, likes, followers and
+following: no hit. Two web searches
+were run — the work's title with
+'phext', and the three authors with
+'phext' and 'Exocortex': no tie; the
+public record is the Princeton
+latent-reasoning line — Williams a
+doctoral student working on
+post-training for mathematical
+reasoning, Tureci a senior researcher
+and lab director at Princeton leading
+work on RL for reasoning — the
+repository the paper names, and the
+work's standing at ICML 2026. The
+construction was compared against
+Will's: RLTT descends from cited
+prior art inside the paper's own
+field — GRPO's group-relative
+objective, Ouro's looped architecture,
+the GSNR instrument of Liu et al. —
+and no term, frame or construction of
+Will's is used, with or without
+naming.
+# 65.2.1 — The standoff
+
+THE STANDOFF. [synthesis] Cluster AT's
+members before this one touch the
+trajectory at inference or in
+construction: they read its states,
+gate its contrasts, manufacture its
+recurrence, audit its loops, align its
+steps, price its prefixes, build its
+steps. This paper is the first to
+train the trajectory by reward, and
+the standoff it records is the
+mirror of Chapter 64's. There, the
+trajectory's own signal was spent as
+material — consumed to build the next
+step, believed by no one. Here, a
+signal from outside the trajectory —
+one bit, the answer right or wrong —
+is spent on the trajectory whole: it
+is not read off the loops, it does not
+inspect them, it lands on all of them
+at once. Chapter 62 read a verdict off
+the trajectory's states; Chapter 64
+spent the trajectory's states as
+material; this chapter spends an
+external verdict as material for the
+trajectory's training. The map now
+holds all three relations a signal can
+bear to the trajectory it shapes, and
+Q222 asks whether the third can borrow
+the first's sharpness without changing
+its kind. A second standoff is the
+diagnosis itself: the architecture was
+never the obstacle — the objective
+was. A terminal-only reward treats a
+multi-step computation as a single
+decision, and the paper's evidence is
+that the mismatch, not the model, was
+what RL's failure on looped models
+meant. The honest edge: the repair is
+married to the architecture class —
+nothing here speaks for models whose
+reasoning has no loops to credit, and
+the fixed loop depth the filing trains
+at spends the architecture's own
+halting gift as a mere weighting
+(Q224).
+NEIGHBOURING CLAIMS HELD APART.
+[synthesis] Cluster AT is EXTENDED,
+not re-founded: the iterated object is
+the recurrent trajectory (1.2.524) and
+the act is performed on the trajectory
+as a whole — its own outcome reward,
+redistributed along its own length.
+The extension is the cluster's eighth:
+founding (56), CCD (57), the loop
+wrapper (58), the priced loops (60),
+LOTUS (61), LTO (62), the constructed
+step (64), and now the rewarded
+trajectory (65). Cluster J is weighed
+under the crossing condition stated at
+62.2.2 and weighed again at 63.2.2 and
+64.2.2: J is crossed when a member's
+mechanism consults a reference beyond
+the trajectory for a verdict — a
+scorer reading anything but the
+trajectory's own states. This paper's
+one external signal was examined
+against it. The outcome reward is read
+off the emitted answer against the
+ground truth: it inspects the output
+text, never a latent state, and it
+returns one bit for the whole rollout,
+not a verdict on any loop. The
+trajectory-level machinery — the part
+the filing files — consults nothing
+beyond the trajectory at all: its
+weights are fixed schemes or the
+model's own exit head, its advantages
+are normalized within the rollout's
+own group. The contrast the paper
+itself draws is with LSRL, which
+decodes intermediate latent states and
+has an external model grade them —
+that is a consulted reference, and it
+is the thing RLTT is built to not need.
+Held short of J, and the holding is
+stated falsifiably, in the condition's
+own terms: a member whose per-loop
+credit were set by a scorer reading
+the loops — or by grades imported from
+outside the run — crosses, and Q222
+keeps the seam open. Cluster AV is
+held apart: no noise is annealed, no
+thought space is learned; the
+trajectory here is the looped
+recurrence itself, Chapter 56's
+founding ground, walked at training
+time. Cluster AU is held apart: no
+generator is written or hill-climbed
+against a stated property; the policy
+is trained by gradient on a fixed
+outcome reward, and the artifact that
+changes is weights, not a program —
+and the reward is the task's own
+answer key, not a proxy metric a
+generator could learn to game in the
+AU manner. Cluster AP is held apart:
+nothing is kept as code between runs;
+what is kept is the trained policy.
+Cluster AC is held apart: rollouts are
+sampled and group-normalized for a
+gradient, but no candidate set is
+generated, scored and selected among
+at inference — sampling here serves
+training, not decoding.
+# 65.3.1 — References and imports
+
+Jonathan Williams and Esin Tureci,
+'Prioritize the Process, Not Just the
+Outcome: Rewarding Latent Thought
+Trajectories Improves Reasoning in
+Looped Language Models',
+arXiv:2602.10520v1 [cs.LG], 11 February
+2026. Held text: the arXiv HTML of v1,
+read entire (Sections 1-9, references,
+appendices A.1-A.9), fetched
+2026-11-24. Queue position: reference
+frontier rank 12 (cited by Chapter
+56's paper); identified by title and
+authors; no rank skipped in the
+taking. Imports the filing stands on:
+the Ouro looped language model and its
+authors' RL post-training report (Zhu
+et al., 2025b); the looped-transformer
+line (Saunshi et al., 2025); GRPO and
+group-relative advantage, as the
+objective RLTT replaces; LSRL (Ren,
+2025), the per-depth process-reward
+method the paper defines itself
+against; the GSNR instrument (Liu et
+al., 2020); Huginn (Geiping et al.,
+2025) — the descent Chapter 56's
+bibliography already maps. Held ground
+used, not revised: the recurrent
+trajectory (1.2.524) as the object the
+extension builds on; correctness
+separability (1.2.602) as the frame
+Q222 is asked against; token-level
+confidence (1.2.538) as the neighbour
+the exit head's signal is argued
+apart from.
