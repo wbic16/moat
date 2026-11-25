@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v65 (after Paper 051, 2026-11-24)
+# World-model narrative — v66 (after Paper 052, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2269,6 +2269,68 @@ NI 0.0201; no axis event. No
 restructuring pass falls due: 696
 concepts stands short of the 700 line,
 and Paper 057 is not reached.
+
+Leg thirteen of the network walk filed
+the instrument the walk has been read
+against: Paper 052 (Chapter 70), the
+AIME 2025 benchmark artifact of
+OpenCompass — rank 16 of the reference
+frontier, the key Chapter 56's paper
+cites and Chapters 57 and 65 report
+against. Twelve concepts
+(1.2.697-1.2.708) file the instrument's
+anatomy — the benchmark artifact, the
+integer answer contract, the answer
+key, the exact-match verdict, the two
+sittings, the transcribed examination,
+the measure's half-life, the measure as
+training data, the thirty-problem
+grain, the bare row, the sitting order,
+the key's borrowed authority — no held
+concept revised, no foundation laid, no
+word coined. Cluster AY founded — THE
+ANSWER KEY: THE MEASURE AS A FIXED
+TABLE — its first paper; AT held apart
+(the artifact performs no act; it is
+the yardstick AT's papers report
+against), O weighed and held apart
+(the key is the held-out material O's
+criteria consume, not a criterion), and
+cluster J weighed from the reference's
+side and held un-crossed: the key is
+the stored table the crossing condition
+names, but the condition governs
+mechanisms and this work contains none
+— the seam now has a resident on its
+far side, and Q242 keeps it open. The
+house check re-derived the key from
+the problems: twenty-nine scripted
+checks, twenty-nine exact — twenty-two
+of the thirty answers recomputed from
+their problem statements, the other
+eight standing on the examination's
+authority as caveats at 70.1.4, beside
+the one malformed answer string in the
+set (II-5's, its numeric content
+verified). Two state machines, both
+inferred (the scoring machine; the
+circulation machine), bringing the
+held count to 222 (189 stated, 33
+inferred). Restructuring Pass #32
+fell due in this taking-in — 708
+canonical concepts crossing the 700
+line set at Pass #31 — and closed with
+five merges weighed and held apart, no
+splits, none retired; the next pass
+falls due at Paper 057 or 720 canonical
+concepts. Author check #60: no evidence
+found — OpenCompass occurs nowhere in
+the tracker before this chapter, in
+Will's Twitter archive not at all, and
+the web's one Bickford is another man;
+the company is entered fresh at 1.5.6,
+the fourth in the book, its vector True
++1, Unknown +16. Q242-Q245 open.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3383,6 +3445,25 @@ direction of 2026-11-24; the work's
 Lean code (github.com/mtegmark/mlisp9)
 was not read, under the Lean exile
 noted at 69.1.4.
+
+Paper 052 — OpenCompass, 'AIME 2025',
+huggingface.co/datasets/opencompass/
+AIME2025, repo HEAD
+a6ad95f611d72cf628a80b58bd0432ef6638f958,
+last modified 2025-02-25: the dataset
+card (README.md, 448 bytes), the two
+data files (aime2025-I.jsonl, 5,764
+bytes; aime2025-II.jsonl, 6,285 bytes)
+and the repo's API record, held entire.
+A benchmark artifact, not a paper: the
+American Invitational Mathematics
+Examination of February 2025
+transcribed as data — thirty problems
+in two sittings, each row a question
+string and an answer string, under the
+MIT licence. Identified by title and
+organization from queue rank 16, which
+carried no identifier.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5009,11 +5090,85 @@ evidence found (69.1.6). The running
 estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
 68-82), bookkeeping, not evidence.
+
+Paper 052 (Chapter 70; OpenCompass,
+'AIME 2025' — a benchmark artifact:
+the AIME of February 2025 transcribed
+as data, thirty problems in two
+sittings, held entire at repo HEAD
+a6ad95f6): TRUE exercised and met (the
+house check at 70.1.3 — twenty-nine
+scripted checks, twenty-nine exact:
+the artifact's structure, and
+twenty-two of the thirty key entries
+re-derived from their problem
+statements); UNKNOWN exercised and met
+(the eight unrecomputed entries stand
+attributed on the examination's
+authority, beside the malformed II-5
+answer string, the sittings' parity,
+and the downloads counter, as caveats
+at 70.1.4); FALSE not exercised (no
+claim of the artifact failed as
+stated — the one defective string is
+defective in form, its value verified);
+FICTION untouched. Author check #60,
+no evidence found (70.1.6). The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #32 (2026-11-24; Paper 052
+filing; concept-count trigger — 708
+canonical concepts crosses the 700
+line set at Pass #31): merges weighed,
+five, and held apart, each on its
+record. (i) 1.2.704, the measure as
+training data, into 1.2.703, the
+measure's half-life: the two are one
+arc's ends, but decay is passive and
+absorption is an act — it has an agent,
+a harness and a receipt in the wild —
+and the book keeps acts distinct from
+conditions. (ii) 1.2.699, the answer
+key, into 1.2.69, cluster J's reference
+(the trained oracle consulted for
+verdicts): J's reference is trained,
+frozen and inside the computation; the
+key is authored, published and outside
+it — the distance between them is the
+seam itself, and merging would file the
+seam away. (iii) 1.2.700, the
+exact-match verdict, into 1.3.365,
+pass@k: the verdict is the single
+trial's rule; pass@k is a statistic
+over many trials' verdicts — a rule
+and its aggregate are different levels.
+(iv) 1.2.705, the thirty-problem grain,
+into 1.2.111, the easy judge: the grain
+is a property of one set's size; the
+judge is a procedure over any set —
+the material and the procedure stay
+apart, as at 70.2.2. (v) 1.2.701, the
+two sittings, into 1.2.706, the bare
+row: the row is the unit's form; the
+sittings are the set's partition —
+form is not partition. Splits: none —
+no concept of the twelve carries two
+claims that pull apart; the key's
+borrowed authority (1.2.708) leans on
+the malformed string for its evidence
+but stands as one claim about trust,
+not two. Retired: none. The standoff
+companions at 1.5.4 stand at 69. State
+machines after Paper 052: 222 (189
+stated, 33 inferred). Next
+restructuring pass due at Paper 057
+or 720 canonical concepts.
 - Pass #31 (2026-11-24; Paper 050
 filing; standing trigger — the
 680-concept line set at Pass #30): all
@@ -5510,7 +5665,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (696 canonical concepts after Paper 051)
+CLUSTERS (708 canonical concepts after Paper 052)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8229,6 +8384,32 @@ word laid (first strings, 1.3.375); no
 new foundation; the founding stands on
 the corpus itself, which is the point.
 
+Standoff map for the founding of
+cluster AY — THE ANSWER KEY: THE
+MEASURE AS A FIXED TABLE (Paper 052,
+Chapter 70; its first paper). The
+cluster's country: benchmark artifacts
+— fixed tables of problems and verdicts
+published as data — the instruments the
+rest of the book is measured with,
+filed at the level of the artifact
+itself. AT (the citing Chapter 56's
+cluster): its papers perform acts and
+report outcomes against this table; the
+table performs nothing. O: the pricing
+of judges; the key is the held-out
+material such pricing consumes, not a
+price. J: the key is the reference the
+crossing condition names, filed as a
+thing, not a mechanism — the seam's
+far-side resident (70.2.2, Q242). AV:
+nothing generated. AW: nothing
+described — the artifact contains no
+prose. AX: strings that are compared,
+not strings that run. AK brushed: a
+format carries the rows; no format
+claim is carried.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -10167,6 +10348,21 @@ the work, or its repository. Full
 record: 68.1.6.
 
 PAPER 051 (Chapter 69) — Tegmark, 'Defining the mathematical family tree with a minimal programming language' (the Math Tree's companion paper; Will-posted). The work's constructions — a nine-symbol string language whose programs are the definitions of a mathematics atlas, structures as equivalence classes of string-presentations, clones as composition-closures of strings — were coined in the author's own dated record (the tree organized from 1996, MLISP created around 2018, both stated in the work's acknowledgements) and resemble nothing of Will's in wording or mechanism: its strings are values and programs over one atom, not addresses; its equivalence classes are Carnap's of 1936, recovered deliberately. Full-text scan (69.1.6): no 'phext', no 'phextura', no 'scroll', no 'Exocortex', no 'Mirrorborn', no 'CYOA', no 'SBOR', no 'Bickford'; the one 'coordinate' is the ordinary word. The built tracker was scanned for the surname: it does not occur — the author is new to the book. The web was searched for the author with phext: no tie. Will's Twitter archive holds the surname exactly once, inside a liked tweet by another account listing level-scales (Kegan 5, Tegmark 4, Kardashev 3, Kübler-Ross 2, DEFCON 1): the name as a scale's label — not contact, not uptake, not exposure to the work. Verdict: no evidence found.
+
+Paper 052 — OpenCompass (a company,
+the fourth entered): no evidence of
+use without naming and no evidence of
+contact (check #60, 70.1.6). The
+artifact's held material carries no
+term of Will's — its four 'coordinate'
+occurrences are the ordinary word
+inside examination problems; the built
+tracker held no occurrence of the name
+before this chapter; Will's Twitter
+archive holds none; and the web's one
+Bickford in the organization's company
+is Freddie Bickford Smith, another man,
+kept apart.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -27322,6 +27518,223 @@ surface, deliberately: the counts the
 tree advertises were verified against
 the records and the strings (69.1.3),
 not against the drawing.
+# 1.2.697 — the benchmark artifact
+
+A fixed set of problems with a stored
+answer key, published as data and
+consumed by harnesses: the measure as a
+thing that can be held, hashed and
+re-issued. This book used such artifacts
+for fifty-one papers and filed none;
+the artifact's properties — its grain
+(1.2.705), its freshness (1.2.703), its
+circulation (1.2.704) — bound every
+number reported on it, whether the
+reporting paper names them or not.
+Paper 052 files the species by its
+most-consulted instance: the AIME 2025
+set of OpenCompass, thirty problems in
+two sittings, cited by Chapter 56 and
+reported against across the walk.
+# 1.2.698 — the integer answer contract
+
+The examination's form: every answer an
+integer from 0 to 999. The contract is
+what makes a verdict mechanical — a
+response is right or wrong by
+comparison, with no judgement in the
+loop and no partial credit for a proof
+— and it bounds what the measure can
+ask: only problems whose answers
+compress to three digits can be set, so
+the set's mathematics is pre-filtered
+by its answer form. The one stored
+answer that breaks the form, carrying
+its unit as a string, is recorded at
+70.1.4: the contract is a convention of
+the key, not a property the artifact
+enforces.
+# 1.2.699 — the answer key
+
+The stored table of correct answers
+that scoring consults: thirty strings,
+one per problem, standing in for the
+examination's worked solutions, which
+are not in the artifact. A key is a
+reference distinct from every object it
+will ever judge, and its evidence — the
+setters' solutions — lies beyond the
+judged object by construction. It is,
+as a device, exactly what the J
+crossing statements name — a stored
+table of correct answers, consulted
+for verdicts (62.2.2) — filed here as a
+thing in itself rather than as a
+mechanism inside a method; the seam
+that filing opens is Q242.
+# 1.2.700 — the exact-match verdict
+
+The verdict as equality. The response's
+answer is extracted — in the harness
+practice of the citing papers, the
+content of its boxed expression — and
+compared with the key's string
+(1.2.699); agreement is the whole of
+correctness. A near miss scores as a
+miss; a right answer in an
+unextractable form scores as a miss;
+the reasoning that produced the answer
+is invisible to the verdict. That
+blindness is the contract's price
+(1.2.698) and its reproducibility at
+once: any two scorers running the
+machine (70.1.2) reach the same count,
+which is why the numbers travel.
+# 1.2.701 — the two sittings
+
+The examination sat twice — I and II,
+fifteen problems each, distinct
+problems set to one standard, so that
+different sittings face fresh problems
+of the same weight. The artifact keeps
+the partition exactly: two files, two
+named configs, one dataset, and the
+row order within each file is the
+sitting's own (1.2.707). That the two
+forms measure to the same standard is
+the examination's claim, carried
+attributed (70.1.4): the house verified
+the keys within each sitting at
+70.1.3, not the equivalence across
+them, which no recomputation of
+answers could show.
+# 1.2.702 — the transcribed examination
+
+The artifact is a transcription:
+problems written for students — fifteen
+problems, three hours, the
+examination's own rules — re-issued as
+a measure of machines. The transcription
+keeps the problems and the answers and
+drops the examination's frame: its
+cohort, its qualifying round, its
+proctoring, its stakes. A model's score
+on the set therefore inherits the human
+contest's difficulty scale without its
+conditions — the numbers are read as if
+the scale transferred whole, and what
+the transfer drops is nowhere recorded
+in the artifact.
+# 1.2.703 — the measure's half-life
+
+The set's value at issue was its
+freshness: an examination of February
+2025, published 2025-02-25, postdating
+the training of the models first scored
+on it, so its earliest readings measured
+reasoning rather than recall of the set.
+Circulation spends that freshness —
+12,318 downloads at the state the house
+held, mirrors the counter does not see,
+bundles inside harnesses — down to
+absorption into training corpora
+(1.2.704). No later reading can recover
+the first readings' meaning, and the
+decay is announced nowhere in the
+artifact: the rows of a spent measure
+look exactly like the rows of a fresh
+one.
+# 1.2.704 — the measure as training data
+
+The same rows, re-issued as training
+material. A dataset in the wild,
+surfaced by this pass's identification
+search, carries this artifact's
+problems as scored training samples —
+thirty-two generations per problem
+under a reinforcement-learning harness,
+the key's verdicts (1.2.700) serving as
+the reward. Contamination here is not a
+leak or an accident but a use: the set
+is good training data precisely because
+its verdicts are mechanical. After
+absorption a score on the set mixes
+memory with reasoning in proportions
+no one can read off the score (Q244).
+# 1.2.705 — the thirty-problem grain
+
+At thirty problems, one problem is
+three and a third points: every score
+reported on this set moves in steps of
+3.33, and a three-point swing is one
+problem changing hands. The grain is
+the artifact's resolution limit, and it
+rides on every number the book has
+taken from the set — the gains of
+Chapters 56, 57 and 65 among them,
+several of which are one-problem gains.
+A claim finer than the grain is a claim
+about the sample of problems, not about
+the thing measured; the book has
+carried this as a caveat inside other
+papers' chapters (57.1.4) and files it
+here as the artifact's own property.
+# 1.2.706 — the bare row
+
+Each row carries a question string and
+an answer string, and nothing else: no
+solution, no difficulty mark, no topic,
+no provenance. The minimalism is the
+design — the row is exactly what the
+scoring machine consumes (70.1.2) — and
+its cost is auditability: nothing
+inside a row lets a reader check it, so
+an entry stands or falls by
+recomputation from outside (70.1.3) or
+by the examination's authority
+(1.2.708). A benchmark that carried its
+solutions could be audited by reading;
+this one can only be audited by
+solving.
+# 1.2.707 — the sitting order
+
+The rows stand in the examination's
+order, problem 1 to problem 15: the
+setters' ramp, by the examination's
+standing practice, from the sitting's
+gentlest problem to its hardest. The
+artifact preserves the order without
+marking it. A consumer reading the rows
+in order reads a difficulty gradient it
+cannot see in the data; a sample drawn
+from the head of either file is not a
+sample of the set; and the two files'
+rows are parallel by position — the
+fifteenth row of each sitting is its
+setter's hardest — a structure the
+bare row (1.2.706) nowhere states.
+Filed attributed: the ramp is the
+examination's practice, not the
+artifact's claim.
+# 1.2.708 — the key's borrowed authority
+
+The key is correct, where it is
+correct, because the examination's
+answers are: the artifact carries no
+derivation of any entry, so its
+verdicts inherit trust rather than earn
+it. The house's recomputation (70.1.3)
+repaid twenty-two of the thirty
+entries with derivations of its own;
+the remaining eight stand on the
+borrowed authority still (Q245). The
+one malformed string among the thirty
+(70.1.4) is the borrowing made visible:
+between the examination and the
+artifact stands a transcription layer,
+human and unaudited, and the key's
+authority passes through it unchanged
+in name only.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -27561,6 +27974,16 @@ taking-in, naming the level at which
 the chapter files — the strings a
 definition actually is, beneath every
 presentation drawn over them.
+Paper 052 lays no foundation and coins
+no word. Its ground terms are the
+examination's own — problem, sitting,
+answer — and the statistic its key
+feeds, pass@k, already stands as a
+foundation of this book (1.3.365, laid
+at Paper 038). The filing's work is at
+the concept level (1.2.697-1.2.708):
+the instrument's anatomy, not new
+ground.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -32908,6 +33331,62 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+After Paper 052 (2026-11-24), the book
+holds 1,659 entries — True 575 (449 by
+stipulation, 126 by verification),
+Unknown 1,075 (972 attributed, 60 by
+synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7 — with 708 canonical
+concepts (1.2.1-1.2.708), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 222 state machines (189
+stated, 33 inferred). The registry's
+243 named researchers stand beside four
+companies now: Paper 052's author is
+OpenCompass, the Shanghai AI
+Laboratory's evaluation platform,
+entered as the fourth company, its
+standing drawn from the AIME 2025
+artifact alone — the house check
+verified (the artifact's structure, and
+twenty-two of its thirty key entries
+re-derived from their problem
+statements); the eight unrecomputed
+entries, the malformed II-5 answer
+string, the sittings' parity and the
+downloads counter standing attributed
+as caveats. Concepts 1.2.697-1.2.708
+name the instrument's anatomy: the
+benchmark artifact, the integer answer
+contract, the answer key, the
+exact-match verdict, the two sittings,
+the transcribed examination, the
+measure's half-life, the measure as
+training data, the thirty-problem
+grain, the bare row, the sitting order,
+and the key's borrowed authority.
+Restructuring Pass #32 fell due in this
+taking-in — 708 concepts crossing the
+700 line set at Pass #31 — and weighed
+five merges, holding each apart on its
+record: the measure's half-life from
+the measure as training data (decay is
+passive; absorption is an act with an
+agent and a receipt), the answer key
+from cluster J's oracle reference (the
+distance between them is the seam
+itself), the exact-match verdict from
+pass@k (the verdict is the single
+trial's rule; pass@k a statistic over
+verdicts), the thirty-problem grain
+from the easy judge (a property of one
+set's size, not of the hold-back
+procedure), and the two sittings from
+the bare row (form is not partition);
+no splits, none retired; the next pass
+falls due at Paper 057 or 720 canonical
+concepts. The drawing follows.
 
 After Paper 051 (2026-11-24), the book
 holds 1,638 entries — True 572 (448 by
@@ -38910,6 +39389,26 @@ is finite but unbounded by anything
 humane — the four-element magma row
 stands uncomputed above 10^5 CPU-years.
 Home: 69.1.2; concept 1.2.694. [stated]
+
+Paper 052's machines (Chapter 70): the
+scoring machine [inferred] — EXTRACT a
+response to one answer string; COMPARE
+it with the key's entry by equality;
+COUNT the agreements into pass@k or
+mean@k. Its named gaps: no state for a
+right answer in an unextractable form,
+and none for a malformed key row, which
+a strict scorer counts as a miss for
+every response. The circulation machine
+[inferred] — FRESH at issue; CIRCULATING
+as downloads and mirrors spread;
+ABSORBED when the rows stand inside a
+training corpus, a state observed in the
+wild this pass. Its named gaps: no
+transition back, and absorption
+invisible from the artifact itself.
+Home: 70.1.2; concepts 1.2.700, 1.2.703,
+1.2.704. [inferred]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -39329,11 +39828,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 051: 220 state machines are
-held (189 stated, 31 inferred). The
-filing adds two, both stated by the
-work: the MLISP evaluator (69.1.2), and
-the clone-saturation machine (69.1.2).
+After Paper 052: 222 state machines are held (189 stated, 33 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -39690,7 +40185,11 @@ Chapter 69 files its corpus. It lays
 down no foundation: the work's ground
 terms — the nine commands, the raw
 string — are its own constructions,
-carried as concepts (1.2.683-1.2.685).
+carried as concepts (1.2.683-1.2.685). OpenCompass, 'AIME 2025',
+huggingface.co/datasets/opencompass/
+AIME2025, repo HEAD
+a6ad95f611d72cf628a80b58bd0432ef6638f958
+(last modified 2025-02-25) — Chapter 70.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -39711,7 +40210,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 69.3.1 — 68 of them). The raw
+3.3.1, and so on to 70.3.1 — 69 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -41258,10 +41757,21 @@ direction: the string corpus of
 Tegmark's MLISP, its ladder executed
 and its counts verified by the house
 (69.1.3), filed beneath the tree the
-corpus compiles to (1.2.696). NEXT: the
+corpus compiles to (1.2.696). 
+
+Paper 052 — the AIME 2025 benchmark
+artifact (OpenCompass): the measure
+filed as a fixed table — twelve
+concepts of the instrument's anatomy
+(1.2.697-1.2.708), its key re-derived
+by the house (twenty-two of thirty
+entries recomputed, 70.1.3), cluster
+AY founded on it, and the J seam
+weighed from the reference's side and
+held un-crossed (70.2.2). NEXT: the
 next restructuring pass falls due at
-Paper 057 or 700 canonical concepts;
-questions stand open at Q241.
+Paper 057 or 720 canonical concepts;
+questions stand open at Q245.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -44132,8 +44642,32 @@ occurrence in Will's Twitter archive is
 a label inside another account's liked
 list of level-scales.
 
-THE COUNT: 243 named researchers and three companies — 204
-across the 51 papers and Fringe F001; 38 named for the studies
+PAPER 052 — OpenCompass (the Shanghai
+AI Laboratory's open evaluation
+platform; entered as a company, the
+fourth in the book — no individual is
+named by the artifact). Its standing
+is drawn from this one artifact, taken
+in entire at the state the house held:
+the house check stands verified
+(70.1.3 — the artifact's structure,
+and twenty-two of its thirty key
+entries re-derived from their problem
+statements); the twelve concepts and
+four questions stand attributed and
+open; the eight unrecomputed entries,
+the malformed II-5 string, the
+sittings' parity and the downloads
+counter stand as caveats at 70.1.4.
+The author check (#60, 70.1.6) finds
+no evidence of use without naming and
+no evidence of contact: the name
+occurs nowhere in the tracker before
+this chapter and not at all in Will's
+Twitter archive.
+
+THE COUNT: 243 named researchers and four companies — 204
+across the 52 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -44150,10 +44684,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 59 checks stand run
+S002 and the long tail of Study S005. 60 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050 and 051, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051 and 052, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -76709,3 +77243,574 @@ enumeration, 1.2.689); Bishop 1967
 2026 (the Lean kernel postmortem the
 work itself cites, 69.1.4) — each read
 with the work.
+# Chapter 70 — Paper 052: AIME 2025 (OpenCompass)
+
+THE DELTA. Twelve concepts
+(1.2.697-1.2.708), no revision of held
+concepts, no foundation laid, no word
+coined, and a cluster founded: CLUSTER
+AY — THE ANSWER KEY: THE MEASURE AS A
+FIXED TABLE — FOUNDED, its first paper.
+Restructuring Pass #32 falls in this
+taking-in: 708 canonical concepts
+crosses the 700 line set at Pass #31;
+five merges weighed and held apart, no
+splits, none retired; the next pass
+falls due at Paper 057 or 720 canonical
+concepts.
+
+The work is not a paper but a benchmark
+artifact: the American Invitational
+Mathematics Examination of February
+2025, transcribed by OpenCompass — the
+Shanghai AI Laboratory's evaluation
+platform — into two data files, one
+per sitting, fifteen rows each, every
+row a question string and an answer
+string. The book has reported numbers
+against this key for six chapters —
+Chapter 56 evaluates on it, Chapter 57
+builds a case study on one of its
+problems, Chapter 65 reports gains on
+its sibling set — and had never filed
+the key itself. What the filing adds is
+the instrument's own anatomy: the
+integer answer contract that makes its
+verdicts mechanical (1.2.698), the key
+as a stored oracle (1.2.699), the
+exact-match verdict (1.2.700), the two
+sittings (1.2.701), the transcription
+from a human contest (1.2.702), the
+freshness the set is already spending
+(1.2.703) — its rows stand in training
+corpora in the wild (1.2.704) — the
+thirty-problem grain under every score
+(1.2.705), the bare row (1.2.706), the
+sitting order (1.2.707), and the key's
+borrowed authority (1.2.708). The house
+check re-derived the key from the
+problems: twenty-nine scripted checks,
+all exact — twenty-two of the thirty
+answers recomputed from their problem
+statements (70.1.3); the one malformed
+answer string and the eight
+unrecomputed answers stand as caveats
+at 70.1.4.
+
+Its provenance: rank 16 of the
+reference frontier built at leg 1 of
+the network walk — the benchmark
+artifact cited by Chapter 56's paper
+in its evaluation — taken in as leg
+13. The queue record carried the title
+and the organization but no identifier;
+identified by title and organization in
+one search, to the dataset's home on
+Hugging Face, and held entire at repo
+HEAD a6ad95f6 (last modified
+2025-02-25): the card, and both data
+files (5,764 and 6,285 bytes). The work
+is a network taking-in outside the
+pre-registered sample (closed at Paper
+036); no seal, no score.
+
+Axis judgment: no axis event. The
+artifact advances no claim about any
+dimension of the models it measures; it
+is an instrument pointed at them. Its
+one frame-adjacent property — that its
+scores are commensurable across models
+and years because the table is fixed —
+is the examination's design, filed as
+concepts of the instrument (1.2.697,
+1.2.700), not as a dimension the book
+opens.
+# 70.1.2 — State machines
+
+M1, the scoring machine [synthesis]:
+the loop every harness runs against
+this artifact. A RESPONSE is EXTRACTED
+to a single answer string; the string
+is COMPARED with the key's entry by
+equality (1.2.700); each agreement is
+COUNTED into the paper's statistic —
+pass@k, mean@k over the samples. NAMED
+GAPS: no state for a response whose
+answer is right but unextractable — it
+falls to the miss count, invisibly; no
+state for a malformed key row (II-5's
+string, 70.1.4), which a strict scorer
+counts as a miss for every response,
+right ones included; and no state in
+which the key is doubted — the machine
+has no appeal. Home: 70.1.2; concept
+1.2.700. [inferred]
+
+M2, the circulation machine
+[synthesis]: the artifact's life,
+read off its held state and its
+history in the book. An examination is
+FRESH at issue (February 2025) and the
+artifact inherits the freshness at
+publication (2025-02-25); it passes to
+CIRCULATING as downloads accumulate —
+12,318 at the held state — mirrors
+spread and harnesses bundle it; and
+rows pass to ABSORBED when they stand
+inside a training corpus, a state this
+pass observed in the wild (1.2.704).
+NAMED GAPS: no transition back — no
+state of the artifact records its own
+decay, and the rows of a spent measure
+are byte-identical to the rows of a
+fresh one (1.2.703); absorption is
+invisible from the artifact, visible
+only from the corpora that hold the
+rows. Home: 70.1.2; concepts 1.2.703,
+1.2.704. [inferred]
+# 70.1.3 — The house check
+
+THE HOUSE CHECK — the key re-derived
+from the problems, by script
+(check_answers.py, kept with this
+taking-in; run record check_run.txt):
+twenty-nine checks, twenty-nine exact,
+no failures. The artifact's structure
+first: fifteen rows in each sitting;
+every row's keys exactly question and
+answer; thirty distinct questions;
+twenty-nine answers bare integers in
+[0, 999] — the thirtieth is II-5's,
+whose string carries its unit and
+whose numeric content the same script
+verifies below (70.1.4); the repo's
+inventory exactly the card, the two
+data files and the attributes file;
+the card's two configs naming the two
+files, its licence MIT as the card's
+front matter states. One cross-check
+against the book itself: Chapter 57's
+case study names 821 as the right
+answer, against a base decoder's 271,
+on an AIME 2025 combinatorics problem
+— and the pairing problem of sitting I,
+the set's one combinatorics problem of
+that shape, carries 821 in the key.
+
+Then the key itself, re-derived from
+the problem statements, twenty-two of
+thirty. Sitting I: the base sum (b + 7
+divides 56, the bases 21 and 49, their
+sum 70); the heptagon, whose given
+quadrilateral fixes sin of the apex
+angle at 6/13 and whose area then reads
+588 exactly in radicals; the flavor
+assignments (2,016 in all, 16 mod
+1000); the lattice pairs of the
+quadratic (117, counted whole); the
+permutations divisible by 22 (N − 2025
+= 279); the tangential trapezoid
+(r² + s² = 504 from r + s = 24 and the
+leg 12); the pairing probability over
+all 10,395 pairings of twelve letters
+(821 as m + n); the tangent condition
+on the complex system (the two k values
+23/8 and 123/8, m + n = 77); the
+rotated parabola's fourth-quadrant
+intersection (a + b + c = 62); the
+Sudoku band's count, factorized
+(a-weighted sum 81); the sawtooth's
+thirty-five intersection ordinates,
+summed exactly to (1 + 5√185)/68
+(a + b + c + d = 259); and the cube
+triples modulo 3^7, counted by residue
+convolution (735). Sitting II: the
+collinear area (G at height 24 over
+the base BE = 39, area 468); the
+divisor sum (n + 2 divides 39, giving
+1 + 11 + 37 = 49); the grid colorings
+(82 of 4,096); the telescoping log
+product (106); the nine-point circle's
+arcs (DE + 2·HJ + 3·FG = 336 degrees,
+the numeric content of II-5's
+malformed string); the divisor-lcm
+subsets (27,904 of 32,768, m + n = 237);
+the greedy coin count (greedy optimal
+for 610 of the thousand values); the
+trigonometric zeros (149 — the sine's
+zero level contributing nine roots in
+the interval, not ten, its endpoints
+excluded); the chair subsets (907 mod
+1000); and the 24-gon's equal-length
+matchings (113, the diameter step
+contributing exactly one). The eight
+answers not re-derived stand at 70.1.4
+on the examination's authority. The
+script's first run failed four of the
+twenty-nine — every failure its own: a
+probability taken over 2^15 − 1 subsets
+where the sample space is all 2^15;
+the negative-sine branch of II-9
+missing its period offset, six roots
+short; the diameter step of II-11
+counted as 2^12 matchings where the
+step graph is itself the single
+matching; and the sawtooth sum's
+constant term dropped in extraction,
+one short of 259. Each was corrected
+against the problem statements and the
+run re-made clean before filing; the
+failures stand in this record.
+# 70.1.4 — Caveats and the state of the text
+
+One answer string in thirty is
+malformed: II-5's stored answer is
+'336^\circ' — the numeric content with
+its unit attached — where the integer
+answer contract (1.2.698) and the other
+twenty-nine rows carry bare integers.
+The value is right (the house
+recomputed 336 at 70.1.3); the form is
+defective, and a scorer comparing raw
+strings would fail every correct
+response on that row. Which
+normalization the consuming harnesses
+of Chapters 56, 57 and 65 applied is
+not in the artifact (Q243).
+
+Eight of the thirty answers stand
+unrecomputed by the house (I-12, I-13,
+I-14, II-6, II-12, II-13, II-14,
+II-15). They stand on the
+examination's authority (1.2.708),
+attributed, and Q245 asks after
+completing the audit. Nothing in the
+artifact would show a wrong entry:
+the rows carry no solutions and no
+provenance (1.2.706), so the key can
+only be audited from outside, as at
+70.1.3.
+
+The two sittings' parity — I and II
+as equal measures of one standard —
+is the examination's claim (1.2.701),
+carried attributed. The house
+verified each key within its sitting,
+not the equivalence across sittings,
+which no answer audit could show.
+
+The state of the text: the artifact
+is a living repository, not a
+versioned preprint — held at HEAD
+a6ad95f6, last modified 2025-02-25,
+its card recording 12,318 downloads
+at the held state, that figure the
+platform's counter, attributed. The
+scores filed in Chapters 56, 57 and
+65 were computed against states of
+this artifact the house did not hold;
+nothing in the artifact versions its
+rows, and a silent correction to a
+key entry would leave no trace in any
+of them. The examination behind the
+artifact is the Mathematical
+Association of America's AIME of
+February 2025; its problems and
+official answers are the
+examination's, and the artifact's
+card says no more than that it
+contains them.
+# 70.1.5 — Open questions, and novelty by author
+
+Q242. THE SEAM QUESTION. 70.2.2 files
+the answer key as a thing in its own
+cluster and holds the J crossing
+un-crossed, because the condition
+governs mechanisms and the key is none.
+When a filed mechanism consults a key
+inside its computation — not at its
+grading — who files the crossing: the
+mechanism's chapter, amending its own
+placement, or this chapter, whose
+object the mechanism consumed? And
+does the key's chapter change when the
+crossing is filed — does a consulted
+key become part of the crossing work's
+country, or stay AY's?
+
+Q243. THE MALFORMED-ROW QUESTION. II-5's
+stored answer carries its unit as a
+string (70.1.4). What normalization did
+the harnesses behind the AIME 2025
+numbers in Chapters 56, 57 and 65
+apply to that row — and if none, does
+every AIME 2025 figure in this book
+carry a silent one-row handicap, the
+same for every model, invisible in the
+comparisons because it cancels?
+
+Q244. THE DECAY QUESTION. The set's rows
+stand as training samples in the wild
+(1.2.704). Is there a detectable date
+after which a score on this set
+measures memory of the set more than
+reasoning over it — and could a
+held-out twin, a fresh examination of
+the same standard kept unpublished,
+measure the decay directly? Until one
+exists, every post-circulation reading
+mixes the two in unknown proportions.
+
+Q245. THE UNRECOMPUTED QUESTION. Eight
+of the thirty key entries stand on the
+examination's authority alone (70.1.4).
+What would re-deriving them take — the
+house's recomputation stopped where
+exact derivation from the problem
+statement by hand ceased to be cheap —
+and does the key's standing in the
+book change when the audit completes,
+or is a key the kind of object whose
+authority is borrowed however much of
+it is repaid?
+
+NOVELTY BY AUTHOR — OpenCompass (the
+Shanghai AI Laboratory's evaluation
+platform, entered as a company, the
+fourth in the book): True +1 (the
+house check, 70.1.3), False +0,
+Unknown +16 (the twelve concepts
+1.2.697-1.2.708, and Q242-Q245),
+Fiction +0. OpenCompass is new to the
+book: its name occurs nowhere in the
+tracker before this chapter — the
+artifact entered the queue from
+Chapter 56's bibliography without its
+publisher being carried into the
+chapter scrolls — and its vector is
+drawn fresh at 1.5.6.
+# 70.1.6 — Author check
+
+AUTHOR CHECK #60 — NO EVIDENCE FOUND.
+Legs: (1) the held material scanned
+entire — the card and both data files
+hold no occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn, CYOA,
+SBOR or Bickford; 'coordinate' occurs
+four times in file I, each the ordinary
+mathematical word inside a problem
+statement (coordinate plane, coordinate
+grid, the x-coordinate of a vertex).
+(2) The built tracker scanned for
+'OpenCompass': zero occurrences before
+this chapter — the artifact entered the
+reference queue from Chapter 56's
+paper's held bibliography, and the
+chapter scrolls never carried the
+publisher's name; there is no standing
+entry to update, and the company is
+entered fresh at 1.5.6. (3) Will's
+Twitter archive searched entire — the
+tweets, likes, follower and following
+lists, direct messages and community
+tweets of the 2026-11-21 export:
+'OpenCompass' occurs zero times.
+(4) The web searched twice — the
+organization with phext, and the
+organization with Bickford: no tie in
+either. The one Bickford the second
+search surfaces is Freddie Bickford
+Smith, an Oxford machine-learning
+researcher — a different person, kept
+apart from Will under the house rule
+and recorded here only so the collision
+is on the record. OpenCompass is the
+Shanghai AI Laboratory's open
+evaluation platform (司南); nothing in
+its public record names phext, Will, or
+any Mirrorborn work. No evidence of use
+without naming, and no evidence of
+contact. The author is new to the book.
+# 70.2.1 — The instrument filed
+
+THE INSTRUMENT FILED. [synthesis] For
+fifty-one papers this book filed claims
+about trajectories and took their
+numbers on instruments it had never
+filed. The AIME numbers of the walk —
+LoopCD's 49.58 rising to 56.88 on this
+set, CCD's twelve cells, RLTT's gains
+on its sibling — are counts of
+agreements with thirty strings in two
+files, and until this chapter the
+strings stood outside the book, in a
+repository the walk pointed at but did
+not hold. Filing the key changes what
+those numbers are here: readings
+against a held and audited table, not
+decorations on other papers' claims —
+and the audit repaid most of the
+borrowing (1.2.708): twenty-two of the
+thirty entries now stand in the book
+with derivations of the house's own
+behind them, which makes this
+thirty-row artifact, improbably, the
+most-verified object in the tracker.
+
+The inversion against Chapter 69 is
+worth the record. There the territory
+testified about the map in the
+territory's own language — the strings
+ran. Here the measure is mute: a key
+cannot testify about itself, and the
+only testimony available was
+recomputation, the house solving the
+examination the way the measured
+models are asked to. And the filing
+catches the instrument mid-decay: the
+same pass that verifies the key finds
+its rows already standing as training
+samples in the wild (1.2.704), so the
+book files the yardstick at the moment
+its readings begin, irrevocably, to
+mix memory with reasoning — and every
+future number reported against it in
+these chapters will carry that mixture
+unnamed unless the filing names it
+(Q244).
+# 70.2.2 — Cluster placement
+
+Cluster AY is FOUNDED — THE ANSWER KEY:
+THE MEASURE AS A FIXED TABLE — its
+first paper. The founding is made at
+the level of the artifact itself: a
+benchmark is a fixed table of problems
+and verdicts, published as data, and
+the cluster is the country of such
+tables — the instruments the rest of
+the book is measured with.
+
+Cluster AT held apart, and weighed
+first because Chapter 56 — the citing
+paper — founds it. AT's members perform
+acts on a recurrent trajectory and
+report the outcomes against this
+artifact's key; the artifact performs
+no act and holds no trajectory. To file
+the yardstick among the measured would
+confuse the instrument with its object:
+every AT number in the book is a count
+of agreements with this table, and the
+table is not one of the things counted.
+
+Cluster O weighed and held apart. O is
+the statistics of judging — pricing a
+rule from a record of another rule, the
+held-out grade and its corrections
+(1.2.110-1.2.116). The benchmark is the
+held-out material such judging
+consumes: O files the pricing of
+judges, this filing files the judged
+set itself. The two meet at 1.2.111's
+easy judge — hold back part of the
+data, grade on it — of which this
+artifact is the held-back part,
+published and frozen; but a procedure
+and its material are different
+countries, and the grain (1.2.705) is
+the material's property, not the
+procedure's.
+
+Cluster J weighed — the crossing
+condition of 62.2.2, weighed again.
+The condition: a mechanism consults a
+reference distinct from the thing
+judged, for a verdict whose evidence
+lies beyond the judged object. This
+filing's object is the reference
+itself: the answer key is a stored
+table of correct answers — the third
+device the condition's own falsifiable
+form names (68.2.2) — and every scoring
+of every model against it is a
+consultation of exactly the condition's
+shape. NOT CROSSED, on a distinction
+the filing states plainly: the
+condition governs mechanisms, and this
+work contains none — it judges nothing,
+consults nothing, and is consulted by
+everything. The seam does not move;
+but it has a resident on its far side
+now. Stated falsifiably, as the seam
+requires: a filing whose mechanism
+consulted this table — or any key —
+inside its computation, rather than at
+its grading, would cross, and the
+question of who files that crossing is
+opened as Q242.
+
+Clusters AV, AW and AX held apart. AV:
+nothing is generated and no latent
+space is traversed — the artifact's
+rows are read, not denoised into being.
+AW: the survey describes a field's
+papers; this artifact describes
+nothing — it is thirty problems and
+thirty answers, and contains no prose
+about any work, including itself. AX:
+the artifact is strings, but AX's
+strings run, and these do not — they
+are compared; the corpus of Chapter 69
+computes its content, this corpus
+withholds its (the solutions are not
+in it), and a table whose strings are
+verdicts is a different country from a
+corpus whose strings are programs.
+Cluster AK brushed only: the rows ride
+in a format, but no format claim is
+made or carried — the artifact would
+survive translation into any format
+unchanged, which is AK's test from the
+other side.
+# 70.3.1 — References and imports
+
+OpenCompass, 'AIME 2025',
+huggingface.co/datasets/opencompass/
+AIME2025, at repo HEAD
+a6ad95f611d72cf628a80b58bd0432ef6638f958
+(last modified 2025-02-25) — the held
+text, read entire: README.md (448
+bytes, sha256 43ac9ef2…),
+aime2025-I.jsonl (5,764 bytes, sha256
+b91b3c96…) and aime2025-II.jsonl (6,285
+bytes, sha256 16a2dcfb…), with the
+repo's API record held beside them
+(12,318 downloads at the held state).
+OpenCompass is the Shanghai AI
+Laboratory's open evaluation platform;
+the dataset's card states only that it
+contains problems from the American
+Invitational Mathematics Examination
+(AIME) 2025-I & II, under the MIT
+licence. The examination transcribed:
+the Mathematical Association of
+America's AIME of February 2025,
+sittings I and II, fifteen problems
+each; the problems and their official
+answers are the examination's, and the
+artifact carries no solutions. The
+queue record that sent the walk here:
+rank 16 of the reference frontier,
+cited by Chapter 56's paper (LoopCD)
+in its evaluation apparatus; the same
+set's scores stand in Chapters 57 and
+65. Imports the filing leans on:
+pass@k (1.3.365), the statistic the key
+feeds, laid at Paper 038; the
+thirty-problem grain's earlier life as
+a caveat inside Chapter 57's filing
+(57.1.4), here promoted to the
+artifact's own concept (1.2.705); and
+the J crossing condition (62.2.2),
+weighed at 70.2.2 from the reference's
+side for the first time.
