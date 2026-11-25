@@ -7942,6 +7942,335 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #49 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 1,044 canonical concepts
+cross the 1040 line set by Pass #48,
+crossed at Paper 093's filing):
+merges weighed, five, and held apart,
+each on its record.
+(i) 1.2.1034, moderate growth, the
+paper's form, into 1.2.1022, moderate
+growth and the category HF^mod(G) —
+the nearest pair this pass has
+weighed: one condition standing in
+two constructions, the newer scroll
+itself recording that the two forms
+are one condition and that neither
+states the other's construction.
+Held apart. The newer scroll files
+the condition in Paper 093's own
+seminorm form: a continuous
+representation of G on a Frechet
+space V is of moderate growth if for
+every semi-norm p there exist a
+positive integer N and a semi-norm
+v with p(pi(g)v) bounded by ||g||^N
+v(v) for all v in V and g in G,
+||g|| the Banach norm of an
+algebraic embedding of G in a matrix
+algebra — the paper's ground, the
+class any Banach-space
+representation satisfies, and the
+class Paper 086 spends this paper at
+p. 391 to define its Jacquet modules
+over, finite-length moderate growth
+Frechet representations. The held
+scroll states the estimate through
+U(g)-translates — ||pi(g)xv||
+bounded by C||g||^d|v| for each x in
+U(g) — and carries what the newer
+scroll nowhere holds: the category
+HF^mod(G), the smallest analytic
+category in which the Harish-Chandra
+modules can be completed, the
+category the book's equivalence
+(1.2.1017) is stated over, and the
+seminorm content Paper 082 cites the
+book for ('fundamental to the theory
+of representations of moderate
+growth'). Filing the paper's form
+inside the book's would lose the
+seminorm quantifiers in the form
+the citing chapters spend and the
+p. 391 spend itself; filing the
+book's form inside the paper's would
+lose the category and the
+equivalence's stated home.
+(ii) 1.2.1035, the Harish-Chandra
+representation of G, into 1.1.1/1.1.1/1.2.496,
+the Casselman-Wallach
+representation: one class standing
+under two names. Held apart. The
+newer scroll files the category
+Paper 093 proposes, in the paper's
+own name: a Harish-Chandra
+representation of G is a smooth
+representation of moderate growth
+(1.2.1034) whose underlying (g,
+K)-module of K-finite vectors is a
+finitely generated Harish-Chandra
+module — the class of overlying
+representations the module
+determines uniquely (1.2.1042),
+proposed against the fault the paper
+opens with, that a module of finite
+length underlies many distinct
+continuous G-representations. The
+held scroll is the same class under
+the name the citing literature
+settled on, with the determination
+claim in the founding chapter's
+form: a Casselman-Wallach
+representation is a smooth Frechet
+representation of moderate growth
+whose K-finite vectors form a
+Harish-Chandra module (1.1.1/1.1.1/1.2.499) and
+which is the Casselman-Wallach
+globalization (1.1.1/1.1.1/1.2.500) of that
+module — the analytic object and the
+algebraic object determine each
+other — and it is the universe pi
+ranges over in the comparison
+(1.1.1/1.1.1/1.2.495), in the Tor and Ext
+comparisons (1.1.1/1.1.1/1.2.501, 1.1.1/1.1.1/1.2.502) and
+in the closedness results (1.1.1/1.1.1/1.2.504).
+The newer scroll itself records the
+identity of the two: 'the class
+Paper 036 quantifies over as the
+Casselman-Wallach representations
+(1.1.1/1.1.1/1.2.496) is this category under the
+name the citing literature settled
+on; this scroll files the founding
+paper's own name and definition.'
+Filing the proposal inside the class
+would lose the name the founding
+paper proposed and the fault it
+answers; filing the class inside the
+proposal would lose the
+determination claim in the exact
+form the founding chapter's theorems
+quantify over.
+(iii) 1.2.1042, the main theorem —
+every Harish-Chandra module is
+regular, into 1.2.1017, the
+Casselman-Wallach theorem as proved
+in the book: one theorem standing in
+two proofs. Held apart. The newer
+scroll is the founding paper's own
+form (Theorem 10.4): the several
+functors the paper constructs from
+finitely generated Harish-Chandra
+modules to smooth representations of
+moderate growth — the large and
+small principal-series extensions
+(1.2.1038, 1.2.1039) and the
+matrix-coefficient extensions
+(1.2.1043) — all agree, up to
+canonical topological isomorphism
+there is exactly one smooth
+representation of moderate growth
+over a given module, the assignment
+functorial and exact, its image
+class the Harish-Chandra
+representations (1.2.1035) — with
+Corollary 10.5, the automatic
+continuity theorem in full, as its
+working face, and the proof in the
+two halves the introduction lays
+out: essentially tempered modules
+regular through Section 8's
+matrix-coefficient argument, and the
+general case by induction on the
+Langlands rank through Section 9's
+thickened principal series. The
+scroll also carries the paper's own
+framing: a report on work 'to a
+great extent joint with Nolan
+Wallach', a sequel to his reference
+[38], and the theorem Chapter 54
+spends as [Cas89] with [Wal92,
+Chapter 11] for the existence and
+uniqueness of the globalization its
+comparison runs on. The held scroll
+is the book's form of the same
+guarantee: the functor V -> V_K from
+the category HF^mod(G) (1.2.1022) to
+the category of admissible finitely
+generated (g,K)-modules is an
+equivalence of categories, over the
+Borel-Wallach class, every morphism
+between completions extending
+continuously with closed image a
+direct summand, proved by building
+the completion twice — maximally
+(1.2.1018) and minimally (1.2.1019)
+— and showing the two agree on every
+module (1.2.1020); it is the unique
+reference for the general, nonlinear
+case (1.2.1023). Filing the paper's
+theorem inside the book's would lose
+regularity, the predicate the paper
+states the theorem through, and the
+coefficient half of its proof;
+filing the book's inside the paper's
+would lose the equivalence of
+categories and the closed-image
+clause in the form the citing
+chapters spend the guarantee.
+(iv) 1.2.1037, the n-adic completion
+and its dual, into 1.1.1/1.1.1/1.2.507, the
+Casselman-Jacquet functor: one
+completion formula standing in two
+functors. Held apart. The newer
+scroll is Paper 093's algebraic
+engine (its Section 5): for a
+parabolic P with unipotent radical's
+algebra n and a finitely generated
+Harish-Chandra module V, the
+completion V[n] is the projective
+limit of the quotients V/n^k V, or
+equivalently the tensor product of V
+with the completion of U(n) at its
+augmentation ideal, at once a module
+over g, over P, and over the
+completed ring — with its n-adic
+dual, the union of the subspaces
+annihilated by some n^k, the
+n-torsion in the algebraic dual of
+V; both functors exact by the
+Artin-Rees lemma (Proposition 5.5);
+the canonical map from a non-trivial
+V into V[n] an injection
+(Proposition 5.6, the elegant proof
+of V/nV's non-triviality credited to
+Beilinson and Bernstein); for large
+k the projection to V/n^k V
+embedding V in the representation
+induced from it (Corollary 5.7), the
+embedding every extension of
+Sections 7-8 is built on; and every
+Harish-Chandra module of finite
+length, proved through the
+completion's duality (Corollary
+5.8). The held scroll is Paper 036's
+functor pair: CJ_U(V) = lim<-_k
+V/u^k V, its u-adic completion — the
+same formula at the parabolic's u —
+standing beside what the newer
+scroll nowhere holds, the smooth
+functor CJ_U^infinity(pi) = lim<-_k
+pi/closure(u^k pi) with the
+inverse-limit topology, and the
+canonical surjection q_pi : pi ->
+CJ_U^infinity(pi), with the
+comparison chain (1.3) running
+through the completion: homology
+passes from V to E = CJ_U(V), E is
+globalized weight by weight, and
+Theorem 5.1 shows q_pi induces
+isomorphisms on u-homology. Filing
+the engine inside the functor would
+lose the dual, the tensor-product
+form and the finite-length
+corollary; filing the functor inside
+the engine would lose the smooth
+completion with its closures, the
+surjection, and the chain the
+founding chapter's proof runs on.
+(v) 1.2.1041, regularity, into
+1.2.1020, goodness: the two
+agreement predicates of the theory's
+two proofs. Held apart. The newer
+scroll is the predicate of Paper
+093's main theorem: a Harish-Chandra
+module V is regular if the canonical
+injection kappa from its small
+G-extension into its large
+G-extension (1.2.1039, 1.2.1038) is
+surjective, hence an isomorphism —
+the paper's two constructions of a
+G-representation over V agree. The
+predicate carries three equivalent
+forms: the concrete assertion that
+any continuous G-map between two
+Harish-Chandra representations
+induced from P has closed range; the
+exactness of the functor assigning
+to V its large extension; and,
+through Lemma 7.15, a two-of-three
+property in short exact sequences —
+if the outer terms are regular, so
+is the middle — with finite direct
+sums regular exactly when each
+summand is (Lemma 7.16), and
+quotients of regular modules regular
+(Lemma 10.3). The held scroll is the
+book's predicate: an admissible
+(g,K)-module V is good if its
+maximal and minimal globalizations
+(1.2.1018, 1.2.1019) are isomorphic
+in HF^mod(G) — the two completions,
+built from opposite ends, agree —
+with its own functoriality clauses:
+the conjugate dual of a good module
+is good, summands and subquotients
+of good modules are good (11.7.2),
+modules parabolically induced from
+good Levi modules are good (11.7.3),
+and square-integrable modules are
+good (11.7.4), hence the tempered
+spectrum is good. The two predicates
+assert the agreement of different
+pairs: the principal-series
+extensions, built by closure and by
+quotient inside one paper's Section
+7, against the book's two
+completions, built by closure in an
+induced globalization and by
+conjugate dual. Filing regularity
+inside goodness would lose the
+closed-range form and the
+two-of-three lemmas; filing goodness
+inside regularity would lose the
+11.7 clauses and the tempered
+spectrum's goodness the book's proof
+closes its induction on.
+Splits: none — no concept of the
+eleven filed by Paper 093 is one
+claim in two seats: 1.2.1038's large
+and 1.2.1039's small extension are a
+dual pair, covariant closure against
+contravariant quotient, joined by
+their agreement at 1.2.1041
+(regularity) as 1.2.1018 and
+1.2.1019 were joined by their
+agreement at 1.2.1020 (goodness) at
+Pass #48's record; 1.2.1037's
+completion and its n-adic dual are
+one engine, Proposition 5.5's
+exactness covering both functors;
+1.2.1043's two matrix-coefficient
+extensions stand in one chain of
+inclusions, the section's single
+argument, whose output is Corollary
+8.12. The split of 1.1.1/1.1.1/1.2.884, declined
+at Passes #43, #44, #45, #46, #47
+and #48, was re-weighed and stands
+declined: the filter's text has not
+changed since Paper 077 and nothing
+in Paper 093 touches it — no new
+evidence reopens it.
+Retired: none. The standoff
+companions at 1.1.1/1.1.1/1.5.4 stand at 110.
+State machines stand at 356 (319
+stated, 37 inferred), unchanged — no
+taking-in. Registry entries 2,370
+before and after; the pass's trace
+is this record and the path entry at
+1.5.5. Next
+restructuring pass due at Paper 125
+or 1060 canonical concepts.
 - Pass #48 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 1,025 canonical concepts
@@ -71890,11 +72219,57 @@ set by Restructuring Pass #48 IS
 crossed, at this filing's eighth
 concept (1.2.1041).
 
+
+
+Restructuring Pass #49 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 1,044
+canonical concepts cross the 1040
+line set by Pass #48, at Paper 093's
+filing. Five merges weighed and held
+apart, each on its record at 1.1.1/1.1.1/1.1.5:
+moderate growth, the paper's form,
+against moderate growth and the
+category HF^mod(G) — the nearest
+pair the pass weighed, one condition
+in two constructions, kept apart by
+the category standing on one side
+only; the Harish-Chandra
+representation of G against the
+Casselman-Wallach representation —
+one class under two names, the
+founding paper's proposal against
+the name the citing literature
+settled on, kept apart by the
+determination claim; the main
+theorem — every Harish-Chandra
+module is regular — against the
+Casselman-Wallach theorem as proved
+in the book — one theorem in two
+proofs, the extensions' agreement
+against the equivalence of
+categories; the n-adic completion
+and its dual against the
+Casselman-Jacquet functor — one
+completion formula in two functors,
+kept apart by the dual and the
+finite-length corollary on one side,
+the smooth completion and the
+canonical surjection on the other;
+regularity against goodness — the
+two agreement predicates, kept apart
+by the pairs whose agreement they
+assert. Splits: none. Retired: none.
+The registry stands at 2,370 entries
+and 1,044 concepts, unchanged in
+standing; the pass's trace is its
+record and this entry.
+
 NEXT: the next restructuring pass
-(Pass #49) falls due before Paper
-094, on the 1,040 crossing; the
-next paper is Paper 094; questions
-stand open at Q422.
+falls due at Paper 125 or 1060
+canonical concepts; the next paper is
+Paper 094; questions stand open at
+Q422.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -144319,7 +144694,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "b6a08a73b41fe6d5c6f5b41a6c65d0ff49ba325d3d1c6f9edd622ea2fd9a096b",
+ "phext_sha256": "40ada34097fbc8c1979e50f2fbbcc76d80b7cdd5d676bb08aaf29f2f77edffef",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -163285,13 +163660,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 40ada34097fbc8c1979e50f2fbbcc76d80b7cdd5d676bb08aaf29f2f77edffef
+source: research.phext sha256 f2449308afb792b8a29b789093e112178cf5e231966265fe24a82d988942a8c4
 source-scrolls: 2370
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 40ada34097fbc8c1979e50f2fbbcc76d80b7cdd5d676bb08aaf29f2f77edffef
+source: research.phext sha256 f2449308afb792b8a29b789093e112178cf5e231966265fe24a82d988942a8c4
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -163311,7 +163686,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1759
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:2656c61be9754e79ec03e090bb710f78
+corpus-checksum: xxh3-128:6b7851a984ac9631ae9aba4c392b57f0
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-0704-2891 -> 1.1.1/2.1.1/1.1.104
@@ -165075,7 +165450,7 @@ word:vierbein -> 1.1.1/1.1.1/1.3.204
 word:wrongness -> 1.1.1/1.1.1/1.3.339
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 1759 keys at conversion from source sha256 40ada34097fbc8c1 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 1759 keys at conversion from source sha256 f2449308afb792b8 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger
