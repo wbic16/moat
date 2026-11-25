@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v71 (after Paper 057, 2026-11-25)
+    ("scroll", """# World-model narrative — v72 (after Paper 058, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2610,6 +2610,31 @@ grading, not inside the judged run.
 The dataset was held entire, and its
 counts and headline averages
 recompute exactly from the artifact.
+
+Paper 058 — HuggingFaceH4, 'AIME 2024'
+(the AIME 2024 benchmark artifact,
+Hugging Face), filed as Chapter 76.
+The 2024 sitting-pair of the
+examination Chapter 70 filed for
+2025, from a different publisher's
+hand: thirty problems in one file,
+every row carrying its worked
+solution, its source url and its
+parent-set number, its key
+zero-padded to the contract's width.
+Seven concepts (1.2.769-1.2.775);
+cluster AY extended to three papers
+— the country's first year pair, the
+measure read at two adjacent years
+so the examination and the
+transcription can be told apart;
+cluster J weighed and not joined —
+the artifact contains no mechanism,
+and its key is spent at grading. The
+dataset was held entire, and its key
+re-derived entire: all thirty
+answers recomputed from their
+problems.
 """),
     ("scroll", """# Source index
 
@@ -3811,6 +3836,10 @@ Challenging Benchmark for Promoting
 AGI with Olympiad-Level Bilingual
 Multimodal Scientific Problems',
 arXiv:2402.14008 — Chapter 75.
+
+Paper 058 — HuggingFaceH4, 'AIME
+2024', huggingface.co/datasets/
+HuggingFaceH4/aime_2024 — Chapter 76.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -5606,6 +5635,18 @@ the held text and the held dataset,
 and its author check found no
 evidence. Per author: True +1,
 Unknown +16.
+
+Paper 058 (HuggingFaceH4, AIME 2024)
+entered seven concepts
+(1.2.769-1.2.775) and four questions
+(Q267-Q270), all attributed to the
+publishing team jointly; its house
+check re-derived all thirty of the
+key's entries from their problem
+statements — the first key in the
+book audited entire — and its author
+check found no evidence. Per author:
+True +1, Unknown +11.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -6348,7 +6389,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (768 canonical concepts after Paper 057)
+CLUSTERS (775 canonical concepts after Paper 058)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9221,6 +9262,41 @@ describes its own artifact, not a
 field. AX: the table's strings are
 compared and shown, not run.
 
+Standoff map for the extension of
+cluster AY — THE ANSWER KEY: THE
+MEASURE AS A FIXED TABLE (Paper 058,
+Chapter 76; its third paper). The
+extension is made on the founding's
+own test, passed identically: a fixed
+table of problems and verdicts,
+published as data — thirty rows, held
+entire by the filing. What the third
+resident adds is a second year of the
+founding's own examination, and with
+it the pair (1.2.773): the two
+artifacts agree in everything the
+examination fixes and differ in
+everything the transcription chooses
+— the furnished row against the bare
+row (1.2.770, 1.2.706), the padded
+key against the unit-carrying string
+(1.2.772), provenance carried against
+provenance dropped (1.2.771). AT: the
+citing Chapter 56's paper reports
+scores against this table; the table
+performs nothing. J weighed again and
+not joined: the artifact contains no
+mechanism; its key is consulted at
+grading, after the judged computation
+ends — the country's own pattern;
+1.2.716 remains its only resident
+(76.2.2). O: the pricing of judges;
+this is a judged set. AW: its
+solutions are the examination's
+furniture, not a field's account. AX:
+the table's strings are compared and
+read, not run.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -11321,6 +11397,21 @@ holds none of them and not the
 benchmark's name, and the open web
 ties neither the authors nor the
 title to phext.
+
+Paper 058 (HuggingFaceH4, AIME 2024):
+no evidence found — the held material
+is clean on all nine terms
+('coordinate' seventeen times, all
+ordinary mathematics inside problems
+and solutions), the built tracker
+holds the team's name nowhere and the
+set's name only in citing chapters'
+score reports, the Twitter archive
+holds neither the team nor the set,
+and the open web ties neither the
+team nor the title to phext; the
+web's one Bickford is Douglas
+Bickford, another man.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -30133,6 +30224,178 @@ The class is named and exemplified
 but never sized — the one error in
 the taxonomy with no count attached
 (Q266). (Paper 057, Chapter 75.)"""),
+       ("scroll", """# 1.2.769 — the derived benchmark
+
+A benchmark artifact cut from a
+larger one. This filing's thirty rows
+are the 2024 slice of AI-MO's
+ninety-problem validation set
+(1.2.774) — the problems of AIME
+2022, 2023 and 2024 — re-issued under
+a second publisher's name. The slice
+inherits the parent's transcription
+entire: problems, solutions and
+answers descend unchanged, and the
+derivation adds only a boundary —
+which rows, under whose name, in
+what file. Its properties split
+accordingly: the content's properties
+are the parent's; the selection's
+properties — the year slice, the
+inherited identifiers (1.2.771) —
+are the derivation's. Auditing the
+slice, as at 76.1.3, audits the
+parent's rows for those thirty; the
+parent's other sixty stand outside
+the audit (Q269). (Paper 058,
+Chapter 76.)"""),
+    ("scroll", """# 1.2.770 — the solution-carrying row
+
+Chapter 70's bare row (1.2.706)
+carried a question and an answer and
+nothing else, and could be audited
+only by solving. This artifact's
+rows carry the worked solution as
+well: the row can be audited by
+reading, the derivation travelling
+with the verdict, and a checker can
+set its own work beside the row's
+before trusting either (76.1.3).
+The furnishing has its own costs.
+A solution in the row lends the key
+an air of derivation it did not
+earn — the authority is still
+borrowed (1.2.708), now from the
+community wiki the row's url names —
+and the solutions make the rows
+heavier training material than the
+bare row ever was: a corpus that
+absorbs this artifact absorbs the
+reasoning, not only the answers
+(1.2.704). (Paper 058, Chapter 76.)"""),
+    ("scroll", """# 1.2.771 — the row's provenance
+
+Each row of this artifact carries
+its own lineage: a source url naming
+the Art of Problem Solving wiki page
+the problem and its solution were
+taken from, a year field, and an
+identifier inherited from the parent
+set (1.2.769) — the rows stand
+numbered 60 to 89, the offset a
+fossil of the two earlier years the
+parent holds, thirty rows each.
+Provenance inside the row makes the
+transcription chain (1.2.702)
+inspectable from the artifact
+itself: a reader can walk from any
+row back toward its source, where
+Chapter 70's artifact recorded its
+chain nowhere. The provenance is
+itself a claim, held attributed: the
+urls are the publisher's statement
+of source, and this filing read them
+as strings and did not fetch them.
+(Paper 058, Chapter 76.)"""),
+    ("scroll", """# 1.2.772 — the zero-padded key
+
+The key's answer strings are fixed
+at the contract's full width, three
+digits, leading zeros kept: '025',
+'073', '023', '045', '033', '080',
+'055' — seven of the thirty. The
+integer answer contract (1.2.698)
+fixes what an answer's value may be;
+this key also fixes what its string
+must look like. Under the exact-match
+verdict (1.2.700) the two are
+different disciplines: a response's
+extracted '25' is not the key's
+'025', and a scorer comparing raw
+strings fails those seven rows for
+every model alike — a uniform
+handicap that cancels in comparisons
+and taxes every absolute reading by
+seven rows in thirty (Q267). Chapter
+70's key broke its form once, by
+carrying a unit in one string; this
+key's form is perfectly regular, and
+breaks the naive comparison seven
+times by the design of its width.
+(Paper 058, Chapter 76.)"""),
+    ("scroll", """# 1.2.773 — the year pair
+
+Two artifacts of one examination
+series in adjacent years, filed as a
+pair (Chapters 70 and 76). The pair
+is an instrument neither filing is
+alone: what agrees across it belongs
+to the examination — the two
+sittings, the integer contract
+(1.2.698), the thirty-problem grain
+(1.2.705), and, where the house has
+re-derived them, the answers; what
+differs belongs to the transcription
+layer (1.2.702) — the publisher, the
+file form, the row's furniture
+(1.2.706, 1.2.770), the answer
+string's shape (1.2.772), the
+licence. Read singly, each artifact's
+choices are invisible, mistaken for
+the examination's own; read as a
+pair, the choices stand out as
+choices, and the measure can be told
+from its packaging. The pair's
+readings are only as strong as its
+weaker half's audit (Q268).
+(Paper 058, Chapter 76.)"""),
+    ("scroll", """# 1.2.774 — the validation set
+
+The parent set's name states its
+office: aimo-validation-aime, ninety
+problems held out to validate
+systems built for the AIMO
+challenge — a development instrument,
+meant to be read repeatedly by the
+people shaping the systems it
+judges. The derived slice (1.2.769)
+is consumed as a test: the same
+rows, a different office, the
+readings reported as measurements
+of finished systems. A validation
+set's working life is not innocent —
+the systems validated against it
+were steered by it — so the slice's
+test readings inherit a shaping that
+ordinary contamination hides: here
+the absorption (1.2.704) has a paper
+trail, the set's own name. What the
+re-issue changes is the name on the
+door; the rows' history travels with
+them (Q270). (Paper 058, Chapter 76.)"""),
+    ("scroll", """# 1.2.775 — the one-file sittings
+
+Chapter 70's artifact kept the two
+sittings as two files, the partition
+carried by the container: to hold
+sitting I was to open its file. This
+artifact holds all thirty rows in
+one file, and the partition is
+carried by the data instead — by
+the rows' source urls, which name
+each sitting's page (1.2.771), by
+the inherited identifiers, whose
+first fifteen (60-74) are sitting I
+and whose last fifteen are sitting
+II, and by the row order, I before
+II (1.2.707). A consumer who splits
+the file by position without reading
+its fields can hold one sitting's
+problems as the other's, silently;
+the partition is fully present, but
+it must be recovered from the rows,
+not merely opened with the file.
+(Paper 058, Chapter 76.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -30426,6 +30689,13 @@ exact-match verdict its scoring
 pipeline opens with already stands
 at 1.2.700, and its symbolic steps
 are applications, not ground.
+Paper 058 adds no foundation: the
+integer answer contract (1.2.698) and
+the exact-match verdict (1.2.700) its
+key obeys already stand as concepts
+of Chapter 70, and its novelties are
+forms of the row and the key, not
+ground.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -35898,6 +36168,22 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 058 — the earlier examination,
+drawn. The same hall a year before:
+thirty desks in one room, not two —
+and on every desk the worked solution
+lies beside the problem in a clear
+sleeve, the source page pinned above
+it naming where it was copied from,
+and the desk's number painted in the
+parent hall's numbering, beginning at
+sixty. The answer slips in the tray
+are printed on a fixed-width form,
+the small answers padded with leading
+zeros to fill their boxes. Seven
+concepts (1.2.769-1.2.775); Chapter
+76.
 
 Paper 057 — the examination hall,
 drawn. A long hall of eight thousand
@@ -42427,7 +42713,37 @@ combine the subset accuracies as
 micro-averages weighted by problem
 counts.
 Home: 75.1.2; concepts 1.2.757,
-1.2.767. [stated]"""),
+1.2.767. [stated]
+
+Paper 058's machines (Chapter 76): the
+scoring machine [inferred] — Chapter
+70's machine over a furnished key:
+EXTRACT a response to one answer
+string; COMPARE it with the key's
+entry by equality; COUNT the
+agreements. Its named gaps: no state
+for normalization — seven of the
+key's strings are zero-padded
+(1.2.772), and an unpadded extraction
+fails those rows invisibly — and no
+state in which the key is doubted,
+though this key's rows carry their
+own solutions to doubt it with. The
+derivation machine [inferred] — the
+examination's problems and the
+community's solutions COLLECTED on
+the wiki the rows name; ninety of
+them TRANSCRIBED into a validation
+set (1.2.774); the 2024 thirty SLICED
+and RE-ISSUED as one file, the parent
+ids kept (1.2.769, 1.2.771). Its named
+gap: no step in the chain re-derives
+an answer — the key descends through
+two transcriptions unaudited until
+this filing.
+Home: 76.1.2; concepts 1.2.700,
+1.2.769, 1.2.771, 1.2.772, 1.2.774.
+[inferred]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -42847,7 +43163,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 057: 234 state machines are held (199 stated, 35 inferred).
+After Paper 058: 236 state machines
+are held (199 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -43233,7 +43550,9 @@ Sun, 'OlympiadBench: A Challenging
 Benchmark for Promoting AGI with
 Olympiad-Level Bilingual Multimodal
 Scientific Problems',
-arXiv:2402.14008 — Chapter 75.
+arXiv:2402.14008 — Chapter 75. HuggingFaceH4, 'AIME 2024',
+huggingface.co/datasets/
+HuggingFaceH4/aime_2024 — Chapter 76.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -43254,7 +43573,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 75.3.1 — 74 of them). The raw
+3.3.1, and so on to 76.3.1 — 75 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -44886,10 +45205,25 @@ and not joined. Twelve concepts
 entire and its account recomputed
 from the artifact.
 
+
+
+Paper 058 — AIME 2024
+(HuggingFaceH4), filed as Chapter 76:
+cluster AY extended to three papers,
+the answer key joined by its own
+earlier year — the country's first
+pair, the examination separated from
+its transcriptions; cluster J weighed
+and not joined. Seven concepts
+(1.2.769-1.2.775), four questions
+(Q267-Q270). The dataset was held
+entire and its key re-derived entire,
+thirty answers of thirty.
+
 NEXT: the
 next restructuring pass falls due at
 Paper 060 or 780 canonical concepts;
-questions stand open at Q266.
+questions stand open at Q270.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -47963,8 +48297,33 @@ Maosong Sun stands at 1.5.6 and was
 not at all in Will's Twitter
 archive.
 
-THE COUNT: 301 named researchers and five companies — 262
-across the 57 papers and Fringe F001; 38 named for the studies
+PAPER 058 — HuggingFaceH4 (Hugging
+Face's in-house research team;
+entered as a company, the sixth in
+the book — no individual is named by
+the artifact). Its standing is drawn
+from this one artifact, taken in
+entire at the state the house held:
+the house check stands verified
+(76.1.3 — the artifact's structure,
+its census arithmetic, and all thirty
+of its key entries re-derived from
+their problem statements); the seven
+concepts and four questions stand
+attributed and open; the defective
+II-14 text, the underdetermined I-14
+figure, the unstated licence and the
+parent set's unaudited remainder
+stand as caveats at 76.1.4. The
+author check (#66, 76.1.6) finds no
+evidence of use without naming and no
+evidence of contact: the name occurs
+nowhere in the tracker before this
+chapter and not at all in Will's
+Twitter archive.
+
+THE COUNT: 301 named researchers and six companies — 262
+across the 58 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -47981,10 +48340,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 65 checks stand run
+S002 and the long tail of Study S005. 66 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056 and 057, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057 and 058, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -84937,6 +85296,714 @@ and title, the collisions (the two
 Bais, the two Hes, the several Lius,
 Suns and Zhangs) rejected or
 confirmed on inspection."""),
+    ("chapter", """# Chapter 76 — Paper 058: AIME 2024 (HuggingFaceH4)
+
+THE DELTA. Seven concepts
+(1.2.769-1.2.775), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AY EXTENDED — its
+third paper, and its first year pair.
+No restructuring pass falls due in
+this taking-in; the next falls due at
+Paper 060 or 780 canonical concepts.
+
+The work is not a paper but a
+benchmark artifact: the American
+Invitational Mathematics Examination
+of February 2024, sittings I and II,
+transcribed into one data file of
+thirty rows by HuggingFaceH4 —
+Hugging Face's in-house research
+team — as a derived benchmark
+(1.2.769): the card names its source
+as AI-MO's aimo-validation-aime,
+ninety problems from AIME 2022-2024,
+of which this artifact is the 2024
+slice. Where Chapter 70's rows were
+bare, these rows are furnished:
+every one carries its problem, its
+worked solution (1.2.770), its
+answer, the Art of Problem Solving
+wiki page it descends from, its year
+and an identifier inherited from the
+parent set (1.2.771) — and the
+sittings stand in one file, their
+partition carried by the data
+(1.2.775). The book has reported
+numbers against this key as well —
+Chapter 56 evaluates on it beside
+the 2025 set, Chapters 71 and 73
+name it — and had never filed it.
+What the filing adds is the year's
+own anatomy, and, with Chapter 70,
+the pair (1.2.773): two artifacts of
+one examination, read together so
+that what the examination fixes can
+be told from what each transcription
+chose. The house check re-derived
+the key entire: fifty-six checks,
+all exact — the artifact's structure,
+its census arithmetic, and all
+thirty answers recomputed from
+their problem statements (76.1.3) —
+where the 2025 audit stopped at
+twenty-two of thirty (70.1.3). The
+texts' defects, and the parent set's
+unaudited remainder, stand at
+76.1.4.
+
+Its provenance: rank 22 of the
+reference frontier built at leg 1 of
+the network walk — the benchmark
+artifact cited by Chapter 56's paper
+in its evaluation, sibling to the
+set Chapter 70 filed from rank 16 —
+taken in as leg 19, the walk's fifth
+pre-processed pass. The queue record
+carried the title and the team but
+no identifier; identified by title
+and team in one search, to the
+dataset's home on Hugging Face, and
+held entire at repo HEAD 2fe88a2f
+(last modified 2025-01-26): the card,
+and the one data file (81,670
+bytes). The work is a network
+taking-in outside the pre-registered
+sample (closed at Paper 036); no
+seal, no score.
+
+Axis judgment: no axis event. The
+artifact advances no claim about any
+dimension of the models it measures;
+it is an instrument pointed at them.
+Its one frame-adjacent property —
+that its scores are commensurable
+across models and years because the
+table is fixed — is the examination's
+design, filed as concepts of the
+instrument (1.2.697, 1.2.773), not as
+a dimension the book opens."""),
+    ("scroll", """# 76.1.2 — State machines
+
+M1, the scoring machine [synthesis]:
+Chapter 70's machine, restated for
+this artifact because its gaps moved.
+A RESPONSE is EXTRACTED to a single
+answer string; the string is COMPARED
+with the key's entry by equality
+(1.2.700); each agreement is COUNTED
+into the paper's statistic — pass@k,
+mean@k over the samples. NAMED GAPS:
+no state for a response whose answer
+is right but unextractable — it falls
+to the miss count, invisibly; no
+state for NORMALIZATION — seven of
+this key's entries are zero-padded
+(1.2.772), and an extraction that
+arrives unpadded fails those rows
+without a trace, where the 2025 key's
+single malformed row was at least
+visible as an anomaly; and no state
+in which the key is doubted — the
+machine has no appeal, though this
+artifact's rows, alone among the
+book's keys, carry the means of doubt
+in their own solutions (1.2.770),
+which the machine never reads. Home:
+76.1.2; concepts 1.2.700, 1.2.772.
+[inferred]
+
+M2, the derivation machine
+[synthesis]: the artifact's
+manufacture, read off its card and
+its rows. The examination's problems
+and the community's solutions are
+COLLECTED on the Art of Problem
+Solving wiki; ninety of them, three
+years' worth, are TRANSCRIBED into
+AI-MO's validation set (1.2.774);
+the thirty of 2024 are SLICED out of
+it (1.2.769) and RE-ISSUED by
+HuggingFaceH4 as one parquet file,
+the rows keeping their parent
+identifiers, their source urls and
+their solutions (1.2.771, 1.2.775).
+NAMED GAPS: the slice's rule is
+stated in the card's one sentence —
+the 2024 problems, from the named
+parent — and no more: what checks
+the transcription ran at either
+hand-off is nowhere recorded; and no
+step in the chain re-derives an
+answer, so the key descends from the
+examination through two
+transcriptions with no audit at any
+hand-off — the audit at 76.1.3 is
+the first the key has had. Home:
+76.1.2; concepts 1.2.769, 1.2.771,
+1.2.774. [inferred]"""),
+    ("scroll", """# 76.1.3 — The house check
+
+THE HOUSE CHECK — the key re-derived
+from the problems: fifty-six checks,
+fifty-six exact, no failures. The
+derivations stand in kept scripts
+(check_answers.py, check_answers2.py,
+check_answers3.py; run record
+check_run.txt) — domain computations,
+outside the pre-processor's harness
+shapes, on Paper 052's precedent —
+and the census arithmetic stands by
+declaration through the harness
+(p058.check: fifteen declarations,
+fifteen PASS). The artifact's
+structure first: thirty rows; the
+columns exactly id, problem,
+solution, answer, url, year; the
+identifiers 60 to 89 without a gap;
+the sittings fifteen and fifteen in
+order, I before II, told apart by
+their urls (1.2.775); every row
+carrying a solution and an Art of
+Problem Solving url; every answer a
+bare integer in [0, 999] as a string
+— thirty of thirty, where the 2025
+key managed twenty-nine of thirty —
+and seven of the thirty zero-padded
+to the contract's full width
+(1.2.772). The repo's inventory is
+exactly the card, the one data file
+and the attributes file; the card's
+own account — thirty problems, the
+parent set named at ninety problems
+from 2022-2024 — matches the
+artifact row for row.
+
+Then the key itself, re-derived
+entire, thirty of thirty. Sitting I:
+the walk and the coffee shop (the
+shop's minutes cancel between the
+two timed walks; the third takes
+204); the tangent-secant length (AP
+= 100/13 by coordinates on the
+circumcircle; 113); the octagon's
+256 colorings counted whole (115
+favourable; 371); the sawtooth
+graphs' intersections (385, counted
+below); the least prime whose square
+can divide a fourth power plus one
+(17, and its least root 110); the
+disphenoid set in its box (the edges
+give the half-box 4 by 5/2 by 2; the
+inradius 20√21/63; 104); the boxes
+of surface 54 and volume 23 (two
+sides equal at the extreme, 2, 2 and
+23/4; r² = 657/64; 721); the
+logarithms (the two equations force
+xy = 25 outright, and a solution
+exists to exhibit); the token game
+(the losing seats counted to 2024;
+809); the lottery (1 in 115 once the
+prize is given; 116); the two
+rectangles (the second hanging below
+the shared line, e² + 184e − 561 = 0
+giving e = 3; 104); the grid paths
+(294, of the 12,870 counted whole);
+the complex maximum (324 cos θ −
+432 sin θ, amplitude 540); the rows
+of tangent circles (the two rows
+agreeing on BC forces cot(B/2) +
+cot(C/2) = 1190/11, and the inradius
+192/5; 197); the rhombus on the
+hyperbola (the second vertex's line
+meets the hyperbola only when
+6d² > 5c², so BD² stands above 480
+and never reaches it). Sitting II:
+Aimeville (the named ownerships sum
+to 1,124 against 437 owning one and
+234 owning two; 73); the right angle
+at the incenter (AI² = 156 by
+Euler's formula and Pythagoras, the
+product of the sides closed by the
+area; 468); the triples (601 of the
+45,451 compositions, counted whole);
+the uncovered point (the envelope
+touches AB at (1/8, 3√3/8), OC² =
+7/16; 23); the thirteenth roots (the
+product is (1 − (1+i)^13)(1 − (1−i)
+^13) = 8,321; 321); the b-eautiful
+squares (counted base by base; the
+least base with more than ten is
+211, holding fifteen); the
+dodecagon's rectangles (315, counted
+exactly in Q(√2, √3) over the
+sixty-six lines through its vertex
+pairs); the list (the partitions of
+30 searched whole; the sum of
+squares is unique at 236); the grid
+of digits (45); the log system
+(25/8; 33); the equilateral hexagon
+(its two direction angles solved
+numerically, the side reading
+80.0000 from all three of the
+triangle's sides independently; 80);
+Bob's list (2024 in binary has ones
+at 2^3, 2^5, 2^6, 2^7, 2^8, 2^9 and
+2^10, so A is forced; 55); the digit
+changed to 1 (the greatest such
+number is 5,694; 699); the torus on
+the sphere (33/4 − 33/7 = 99/28;
+127); the chips (maximality forces
+every row and column occupied, the
+placement is then its colouring, and
+the colourings count 30 × 30 + 2;
+902).
+
+Three instruments deserve their
+names. The sawtooth count (I-4) is a
+root count of X(Y(x)) − x on [0, 1]
+at four-million-point resolution —
+384 sign changes and the endpoint
+root at x = 1 — cross-checked from
+the other graph, Y(X(y)) − y, which
+counts the same 385; the six
+near-zero minima the scan flagged
+were each verified adjacent to a
+genuine crossing, none an isolated
+touch. The dodecagon count (II-7)
+is exact arithmetic, not sampling:
+every line through two vertices of
+the 12-gon, every pair of
+perpendicular directions, every
+four-corner test against the closed
+polygon, in the field Q(√2, √3).
+And two configurations were fixed
+by the artifact's own solution
+strings where the problem text
+underdetermines the figure — I-14's
+row of circles resting on BC, and
+II-14's internal and external
+tangencies (76.1.4); the derivations
+from those figures are the house's
+own, and both close exactly.
+
+The year pair's census, from the
+two held artifacts: the keys' sums
+are 8,762 (2024) and 8,344 (2025),
+their means 292.07 and 278.13, their
+medians 207.5 and 220.5; sitting
+I's sum exceeds sitting II's in both
+years (4,573 to 4,189; 4,383 to
+3,961); the value 104 stands twice
+in the 2024 key, both times in
+sitting I, and no value repeats in
+2025's; four values stand in both
+keys (104, 113, 204, 468). The
+magnitudes are the keys' shapes, not
+the years' difficulties — an
+answer's size is the setters'
+arithmetic, not their intent — and
+the census is filed as the pair's
+shape, nothing more (76.2.1). The
+scores other papers report on this
+set were not rerun and could not be
+from this desk; they stand
+attributed at 76.1.1. What stands
+verified here is the whole key: this
+is the first benchmark key in the
+book to be re-derived entire, and
+the 2025 key's eight standing
+entries (70.1.4) are now the pair's
+only unaudited remainder (Q268)."""),
+    ("scroll", """# 76.1.4 — Caveats
+
+One problem's text is defective as
+stored. II-14 names the outside
+resting twice — 'when T rests on
+the outside of S' is printed for
+both r_i and r_o — while its own
+solution string computes the two
+cases as internal (the torus inside
+the sphere, r_i = 33/4) and external
+(r_o = 33/7), which is also what the
+key's 127 requires. Read literally,
+the stored problem cannot yield its
+key; read with its solution, it does
+(76.1.3). The defect is the
+artifact's — whether the parent's
+transcription made it or the slice
+inherited it cannot be told from
+this filing, the parent's rows for
+this problem standing unheld.
+
+A second problem's text
+underdetermines its figure. I-14
+names two circles tangent to AB and
+BC and a chain of further circles
+tangent to AB and AC, and nowhere
+says that the row rests on BC with
+its ends closing at the two sides;
+the configuration must be supplied
+before the problem has a unique
+answer, and the artifact's solution
+supplies it. The house's derivation
+follows that figure and closes
+exactly — but a reader holding only
+the problems holds an ambiguous
+instrument at that row, and the
+ambiguity is the transcription's,
+not the examination's.
+
+No licence is stated. The card's
+front matter carries its dataset
+information and its configurations
+and no licence field, where Chapter
+70's card stated MIT outright. The
+artifact's terms of reuse are
+nowhere in the artifact; the
+platform may carry terms the card
+does not, and the filing records the
+card, nothing more.
+
+The parent set stands unaudited
+beyond the slice. The filing
+re-derived the thirty answers of
+2024 entire; the parent's other
+sixty rows — the 2022 and 2023
+problems, identifiers 0 to 59 — and
+its transcription choices stand
+outside the audit, and the slice's
+provenance (1.2.771) is the
+publisher's claim, read as strings
+and not fetched (Q269).
+
+And the text's state is a living
+one: a repository held at HEAD
+2fe88a2f, last modified 2025-01-26,
+with 42,925 downloads at the held
+state — the platform's counter,
+attributed — and no versioning of
+its rows. The scores in Chapters 56,
+71 and 73 were computed against
+states of this artifact the house
+did not hold; they stand as reported.
+The examination is the MAA's AIME
+of February 2024: the problems and
+the official answers are the
+examination's; the solutions in the
+rows are the Art of Problem Solving
+community's, carried from the wiki
+the urls name and unsigned per row."""),
+    ("scroll", """# 76.1.5 — Open questions, novelty
+
+Q267, THE PADDING QUESTION. This
+key's seven zero-padded strings
+(1.2.772) make a scorer's
+normalization discipline worth seven
+rows in thirty: a pipeline that
+parses both sides to integers never
+meets the hazard, and one that
+compares raw strings fails those
+rows for every model it runs. The
+scores this book holds against this
+set (Chapters 56, 71, 73) do not say
+which discipline their pipelines
+used. Is there a reading of AIME
+2024 in the book whose margin is
+smaller than the padding tax — and
+if the tax were found to have been
+paid, would the reading change, or
+only its standing?
+
+Q268, THE COMPLETED AUDIT QUESTION.
+The 2024 key now stands re-derived
+entire — thirty of thirty (76.1.3) —
+while eight of the 2025 key's
+entries still stand on the
+examination's authority alone
+(70.1.4, Q245). The year pair
+(1.2.773) is this book's drift
+instrument, and its two halves now
+stand at different strengths. Is a
+comparison across the pair sound
+while one key is audited whole and
+the other in part — and would
+completing the 2025 audit change any
+reading the book has taken from the
+pair, or only the pair's own
+standing?
+
+Q269, THE PARENT QUESTION. The
+slice's rows descend from AI-MO's
+ninety-problem set, whose 2022 and
+2023 rows this filing did not hold
+and did not audit. The slice's
+answers stand re-derived, but its
+texts — the problems as worded, the
+solutions as carried — were checked
+only against themselves, and one of
+them is defective as stored
+(76.1.4). Does the derived
+benchmark's standing in the book
+depend on its parent's, and would
+taking the parent in — as a chapter
+of its own, or as this chapter's
+appendix — change anything filed
+here?
+
+Q270, THE VALIDATION QUESTION. The
+parent set was built to validate
+(1.2.774): systems for the AIMO
+challenge were developed against
+these ninety problems before the
+slice was re-issued as a test, their
+developers' readings taken
+repeatedly, by design, as tuning
+signals. When the slice's scores
+are now reported as measurements of
+finished systems, how much of that
+validation life travels into the
+test reading — and is there a system
+whose AIME 2024 score in this book
+descends from a lineage the
+validation set helped to shape?
+
+NOVELTY BY AUTHOR — HuggingFaceH4
+(Hugging Face's in-house research
+team, entered as a company, the
+sixth in the book): True +1 (the
+house check, 76.1.3), False +0,
+Unknown +11 (the seven concepts
+1.2.769-1.2.775, and Q267-Q270),
+Fiction +0. HuggingFaceH4 is new to
+the book: its name occurs nowhere in
+the tracker before this chapter —
+the artifact entered the queue from
+Chapter 56's bibliography without
+its publisher being carried into the
+chapter scrolls — and its vector is
+drawn fresh at 1.5.6."""),
+    ("scroll", """# 76.1.6 — Author check #66
+
+Four legs, all clean. (1) The held
+material was scanned entire: the
+card and the data file's text dump
+hold no occurrence of phext,
+phextura, scroll, Exocortex,
+Mirrorborn, CYOA, SBOR or Bickford;
+'coordinate' occurs seventeen times,
+each the ordinary mathematical word
+inside a problem or its solution.
+(2) The built tracker was scanned
+for 'HuggingFaceH4': zero occurrences
+before this chapter; 'AIME 2024'
+occurs five times, every one a
+citing chapter's score report, the
+publisher's name carried nowhere; the
+platform's name occurs as the home of
+other artifacts (Chapters 70 and 75)
+— the team is not the platform.
+(3) The Twitter archive (export of
+2026-11-21) was searched entire:
+'HuggingFaceH4', 'aime_2024' and
+'AIME 2024' occur zero times in
+tweets and likes; 'HuggingFace'
+occurs five times in the likes,
+every one generic — the platform's
+tools, other teams' models — none
+touching the H4 team or this set.
+(4) The open web was searched twice
+— the team with phext, and the team
+with Bickford, Exocortex and
+Mirrorborn: no tie in either; the
+one Bickford the second search
+surfaces is Douglas Bickford, a
+different person, kept apart under
+the house rule and recorded here
+only so the collision stands on the
+record. HuggingFaceH4 is the H4 team
+of Hugging Face, the company's
+in-house research team; nothing in
+its public record names phext, Will,
+or any Mirrorborn work. No evidence
+of use without naming, and no
+evidence of contact. The author is
+new to the book."""),
+    ("section", """# 76.2.1 — Synthesis: the pair on the table
+
+[synthesis] Chapter 70 filed the
+instrument at its minimum: thirty
+bare rows, a key that says and
+cannot show. This chapter files the
+same instrument a year earlier and a
+publisher richer — rows that carry
+their solutions, their sources and
+their parent-set numbers (1.2.770,
+1.2.771) — and the pair (1.2.773) is
+the filing's real object. What the
+pair shows first is how much of a
+benchmark is its publisher. The
+examination is one: two sittings of
+fifteen problems, the integer
+contract, the three-digit ceiling.
+Everything else in the two artifacts
+differs — the file form, the row's
+furniture, the answer string's
+width, the licence, even which
+hazard a strict scorer meets: one
+malformed string there, seven padded
+ones here. A field that speaks of
+'AIME' as one measure across the
+years is speaking of the examination;
+the numbers it computes are computed
+on artifacts, and the artifacts are
+not one thing.
+
+Second, the audits diverge, and
+instructively. The 2025 key, the
+barer artifact, resisted: eight of
+its answers still stand on borrowed
+authority (Q245). The 2024 key, the
+furnished one, fell entire — thirty
+of thirty — and not only because its
+rows carry solutions to check
+against: its problems, re-derived
+from their statements, closed one
+after another, two of them only
+after the artifact's own solutions
+repaired what its problem texts had
+left ambiguous (76.1.4). The pair
+thus leaves the book with an
+asymmetry it did not design (Q268):
+the earlier year is the verified
+one, and every cross-year reading
+now rests on a key audited whole
+beside a key audited in part.
+
+And third, the pair's direction in
+the wild. The 2024 artifact has been
+downloaded forty-two thousand times
+against the 2025 artifact's twelve
+thousand: the older, richer
+transcription is the one the field
+actually holds, and the scores in
+this book's chapters were read off
+states of it the house never held
+until today. The instrument is filed
+now, both years of it. The readings
+taken on it before the filing stand
+as they were — attributed, and now,
+at last, readings against a held
+table."""),
+    ("scroll", """# 76.2.2 — Cluster placement
+
+AY EXTENDED — its third paper. The
+founding's test (75.2.1) is passed
+identically: a fixed table of
+problems and verdicts, published as
+data — thirty rows, held entire by
+the filing, consulted at grading and
+never inside the judged computation.
+The differences from the founding
+artifact — the furnished row, the
+carried provenance, the padded key,
+the derivation from a validation set
+— are furniture, filed as concepts
+(1.2.769-1.2.775); a new cluster on
+the second year of one competition
+would split the country by calendar,
+not by kind. What the third resident
+adds to the country is stated at
+76.2.1: the pair — the measure read
+at two adjacent years, so the
+examination can be separated from
+its transcriptions. AT HELD APART:
+the citing Chapter 56's paper
+reports scores against this table;
+the table itself performs nothing.
+J WEIGHED AND NOT JOINED — the
+walk's fifth weighing since the
+crossing at Chapter 71, after
+Chapter 70's reference-side weighing
+and Chapter 75's pipeline: this
+artifact contains no mechanism at
+all. Its key is consulted at
+grading, after the judged
+computation has ended — the AY
+pattern, not J's standing condition,
+which wants the reference consulted
+inside the computation for a verdict
+whose evidence lies beyond the
+judged object. 1.2.716 remains J's
+only resident, and the seam's open
+question (Q242) is unchanged by a
+second key. O HELD APART: this is a
+judged set, not the pricing of
+judges. AW HELD APART: the artifact
+carries solutions — prose about its
+own problems — but a survey's object
+is a field's papers; these solutions
+are the examination's furniture, not
+a field's account of itself. AX HELD
+APART: its strings are compared,
+and now also read; they do not run."""),
+    ("section", """# 76.3.1 — References
+
+HuggingFaceH4, 'AIME 2024',
+huggingface.co/datasets/
+HuggingFaceH4/aime_2024, at repo HEAD
+2fe88a2f1091d5048c0f36abc874fb997b3
+dd99a (last modified 2025-01-26) —
+the held text, read entire: README.md
+(932 bytes, sha256 c1d82f7870ba18
+b505fad3027c5c6131bac989ed3e177e
+9fc23385b9b9b315b8) and data/
+train-00000-of-00001.parquet (81,670
+bytes, sha256 26139847601a5037c23
+7d5928b195e7260ca8074cf4f264b794
+af42847f79ccf), with the repo's API
+record held beside them (42,925
+downloads at the held state). The
+parent set the card names: AI-MO/
+aimo-validation-aime, ninety
+problems from AIME 2022-2024 — named
+by the card, and not held by this
+filing. The examination transcribed:
+the MAA's AIME of February 2024,
+sittings I and II; the problems and
+official answers are the
+examination's; the solutions are the
+Art of Problem Solving community's,
+at the urls the rows carry. The
+queue record: rank 22 of the
+reference frontier, the benchmark
+artifact cited by Chapter 56's paper
+(LoopCD) in its evaluation; the same
+set's scores stand in Chapters 71
+and 73. Imports: the integer answer
+contract (1.2.698), the exact-match
+verdict (1.2.700), the bare row
+(1.2.706) and the borrowed answer
+(1.2.708), Chapter 70's devices,
+against which this chapter's derived
+benchmark (1.2.769), solution-
+carrying row (1.2.770), provenance
+(1.2.771) and padded key (1.2.772)
+are filed; the year pair (1.2.773)
+joins this chapter to Chapter 70 as
+one instrument read twice. The
+filing's frontier: the artifact
+carries no bibliography — its only
+outward references are the thirty
+rows' source urls, one per problem,
+all to the Art of Problem Solving
+wiki, classified by hand from the
+held rows; the pre-processor's refs
+leg returned zero, there being no
+reference list to read. No queue
+record is touched by them; the
+walk's connection to this work is
+inbound, from Chapter 56."""),
 ]
 
 def main():
