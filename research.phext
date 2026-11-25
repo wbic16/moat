@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v77 (after Paper 063, 2026-11-25)
+# World-model narrative — v78 (after Paper 064, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2749,6 +2749,38 @@ printed summary numbers disagree
 with their own rows, the 'up to 8
 points' headline among them,
 carried as caveats.
+
+Paper 064 — Zhu, Zhang, Li, Shi,
+Duan, Wang, Zhou, Banerjee & Qin,
+'Beyond Parameters: Exploring
+Virtual Logic Depth for Scaling
+Laws' (arXiv:2506.18233v3), filed
+as Chapter 82. The looped
+transformer taken as a scaling
+dimension and its yield audited in
+two currencies: repeat the layers
+with tied parameters and the model
+stores no more than it did —
+absorbed entropy flat across every
+pattern and dose — while its
+reasoning climbs, a 50M model at
+twelve layers effective passing a
+native 150M model on the same
+test. Four concepts
+(1.2.817-1.2.820), no foundation;
+cluster AT extended to eighteen
+papers, not through the contrast
+line — nothing here is contrasted;
+cluster J weighed and not joined —
+the work's only verdicts are its
+benchmarks' keys, consulted after
+the runs. The paper's printed
+arithmetic was recomputed:
+forty-two declarations, forty-two
+pass — and its blanket 'across all
+tested configurations' fails
+against its own Table 1 in six
+cells, carried as caveats.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3979,6 +4011,11 @@ Paper 063 — O'Brien & Lewis,
 Reasoning in Large Language
 Models', arXiv:2309.09117v2 —
 Chapter 81.
+
+Paper 064 — Zhu et al., 'Beyond
+Parameters: Exploring Virtual
+Logic Depth for Scaling Laws',
+arXiv:2506.18233v3 — Chapter 82.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5857,6 +5894,20 @@ without naming; O'Brien is new to
 the book, Lewis returns from Paper
 061. Per author: True +1,
 Unknown +13.
+
+Paper 064 (Zhu et al., virtual
+logical depth for scaling laws)
+entered four concepts
+(1.2.817-1.2.820), no foundation
+and four questions (Q291-Q294);
+its house check recomputed the
+paper's printed arithmetic —
+forty-two declarations, forty-two
+pass — and its author check found
+no evidence of use without naming;
+all nine authors are new to the
+book. Per author: True +1,
+Unknown +8.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -6753,7 +6804,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (816 canonical concepts after Paper 063)
+CLUSTERS (820 canonical concepts after Paper 064)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9616,6 +9667,36 @@ nearest approach since the
 crossing — and states the line's
 law at 1.2.811.
 
+Paper 064 extends the cluster
+(Chapter 82): 1.2.817 virtual
+logical depth; 1.2.818 the reuse
+patterns; 1.2.819 the
+capacity–reasoning split; 1.2.820
+the absorbed-entropy measure. The
+cluster's eighteenth paper, and
+its first measurement filing: the
+founding object (1.2.523) taken as
+a scaling dimension, the axis of
+1.2.658 decomposed into its two
+currencies — where Paper 055's
+LoopLM laws (1.2.734) priced the
+axis in loss, this filing prices
+it in bits stored (flat under
+repetition) and problems solved
+(rising). No contrast is run and
+no new shape of reference is
+added, the seven standing.
+Standoff map for the extension
+(1.2.817-1.2.820): no new
+foundation; the extension stands
+on 1.2.523, 1.2.658 and 1.2.734,
+on foundation 1.3.281 (scaling
+law) and 1.3.343 (cross-entropy),
+weighs cluster J at 82.2.2 — not
+joined, the work's verdicts spent
+at grading — and states the split
+at 1.2.819.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -12044,6 +12125,25 @@ Day-Lewis), and the open web ties
 neither author to phext. O'Brien
 is new to the book; Lewis returns
 from Paper 061.
+
+Paper 064 (Zhu, Zhang, Li, Shi,
+Duan, Wang, Zhou, Banerjee & Qin,
+virtual logical depth): no
+evidence found of use without
+naming — the held paper is clean
+on all nine terms, 'coordinate'
+included (none occurs), the built
+tracker holds none of the nine
+full names before this chapter
+(its Tianyus and its Hanwen are
+other people; 'Duan' and
+'Banerjee' occur nowhere), the
+Twitter archive holds none of the
+names, the paper's title nor the
+phrase 'virtual logic depth', and
+the open web ties no author to
+phext. All nine authors are new to
+the book.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -32062,6 +32162,161 @@ the contrast taxes the tokens both
 models find easy, and parroting
 the prompt is the easiest mode
 there is. (Paper 063, Chapter 81.)
+# 1.2.817 — virtual logical depth
+
+The depth a model computes with,
+minus the depth it stores (Zhu et
+al., Paper 064, Section 3): a
+transformer whose layers repeat
+with tied parameters runs an
+effective algorithmic depth of
+base layers plus virtual layers,
+and virtual logical depth (VLD) is
+the virtual part — depth bought by
+repetition, at no new parameters.
+The paper names it a fourth
+scaling dimension beside depth,
+width and parameter count, and
+counts it in its own unit: its
+'VLD Depth ×k' multiplies the
+added passes, so ×2 on four base
+layers runs twelve deep — the
+factor counts passes, the depth
+counts layers, and the two agree
+only through the base. The book
+already holds the axis from the
+storage side (1.2.658: recurrence
+as a third scaling axis, priced in
+materialized parameters) and its
+first fitted form (1.2.734, the
+LoopLM laws, priced in loss); this
+concept names the same axis from
+the depth side, as a count of
+layers computed rather than layers
+held. What the axis buys, split by
+quantity, is 1.2.819; how the
+repetition is arranged is 1.2.818.
+(Paper 064, Chapter 82.)
+# 1.2.818 — the reuse patterns
+
+The three arrangements in which a
+looped transformer (1.2.523) can
+spend its repetitions (Zhu et al.,
+Paper 064, Sections 3 and
+Appendix D, after Takase & Kiyono
+2021): SEQUENCE — adjacent layers
+tied in blocks, the plainest
+sharing; CYCLE — a block of layers
+repeated in its own order, each
+unique layer standing at even
+intervals through the depth; and
+INVERSE CYCLE — the block repeated
+in reverse order, on the cited
+ground that higher layers draw
+larger gradients and want more
+freedom, so lower layers' parameters
+are the ones reused upward. The
+arrangement is a measured variable,
+not a detail. On the paper's iGSM
+runs the ordering is strict: cycle
+strongest, sequence next, inverse
+cycle weakest — and the weakest is
+worse than nothing at its first
+dose, the inverse cycle at ×1
+falling below the untied base in
+every column of Table 1 (82.1.4).
+Placement cuts the same way
+(Appendix H.1): on the eight-layer
+cycle, repeating only the later
+layers scores above repeating all
+of them, and repeating only the
+early layers falls below no reuse
+at all. And the dose is not
+monotone: the cycle's third
+repetition dips below its second
+at two of the three operation
+counts. Order, placement and dose
+— the loop's yield turns on all
+three. (Paper 064, Chapter 82.)
+# 1.2.819 — the capacity–reasoning split
+
+The central measurement of Paper
+064 (Zhu et al., Sections 4.1-4.3):
+the two quantities the field's one
+word 'capability' merges are priced
+by different dimensions. At a fixed
+parameter count, raising virtual
+logical depth (1.2.817) leaves
+knowledge capacity — measured as
+absorbed entropy, 1.2.820 — nearly
+unchanged across every pattern and
+dose tried, on the 5M and the 20M
+model alike (Figure 4, figure-only
+numbers, 82.1.4); across models,
+capacity scales with the parameter
+count itself, on the two-bits-per-
+parameter line the measure is built
+from. Reasoning moves the other
+way: on iGSM the four-layer base's
+46.3 at fifteen operations climbs
+to 70.7 under the cycle pattern at
+×5, and a 50M model at cycle ×2 —
+twelve layers effective — passes
+the native 150M twelve-layer model
+on the same test. Storage is priced
+in distinct parameters; reasoning
+is priced in effective depth; the
+loop buys the second without
+touching the first. Where the
+LoopLM laws (1.2.734) fit the
+recurrence axis's yield as one
+number — loss — this filing splits
+the yield into its two currencies
+and finds the axis spends in only
+one of them. The split's storage
+half rests on a single instrument
+(Q293); its reasoning half is
+tabulated entire at Table 1.
+(Paper 064, Chapter 82.)
+# 1.2.820 — the absorbed-entropy measure
+
+A way to price what a model can
+store, in bits (Zhu et al., Paper
+064, Section 3.1, after Allen-Zhu
+& Li 2024): build a corpus of k
+tokens drawn uniformly from n
+values, so the corpus's whole
+entropy is known before any model
+is trained — H1 = k·log2 n bits.
+Train the model to remember the
+corpus; then read, at every
+position, the entropy of the
+model's own next-token distribution
+and sum it — H2, the uncertainty
+the model still carries. The
+difference, ΔH = H1 − H2, is the
+information the model absorbed:
+its knowledge capacity. A model
+that remembered everything would
+drive H2 to zero; one that learned
+nothing leaves H2 at H1. The
+paper's design point sizes the
+corpus to saturate its smallest
+model: n = 50,257 and k = 640,000
+give H1 of about ten million bits,
+the two-bits-per-parameter
+capacity of a 5M model. The
+measure prices storage of the
+arbitrary — random tokens carry no
+structure to exploit, so nothing
+but capacity is measured — and
+that is its limit as well as its
+design: it cannot tell knowledge
+from noise memorized, and is not
+asked to. Its reading in this
+filing is the flat half of the
+capacity–reasoning split (1.2.819).
+(Paper 064, Chapter 82.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -37784,6 +38039,25 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 064 — the page read twice. A
+reader goes through the same page
+again with the same eyes, and the
+page holds no more words than it
+did — nothing new is stored, for
+there is nothing new to store. But
+the second reading understands
+what the first only saw, and a
+third reading understands more,
+until the readings begin to
+stumble over each other and one
+pass undoes the last. What grows
+with the re-reading is not the
+library but the thought; the shelf
+stays the size it was, and the
+mind at the desk gets quicker on
+the same shelf. Four concepts
+(1.2.817-1.2.820); Chapter 82.
 
 Paper 063 — the weaker voice,
 kept. A strong singer sings the
@@ -44696,6 +44970,43 @@ only.
 Home: 81.1.2; concepts 1.2.808,
 1.2.809, 1.2.810, 1.2.811, 1.2.814,
 1.2.815. [stated]
+
+Paper 064's machines (Chapter 82):
+the VLD scaling machine [stated] —
+TAKE a base transformer, APPLY a
+reuse pattern at a repetition
+factor, TRAIN from scratch or by
+fine-tuning, MEASURE absorbed
+entropy and exact-answer accuracy.
+Its named gaps: no state chooses
+pattern or factor, no state
+watches the dose for
+non-monotonicity, and its two
+measures never meet inside the
+machine. The capacity-measurement
+machine [stated] — BUILD a corpus
+of uniform random tokens, TRAIN
+the model to remember it, READ the
+summed entropy of its own
+next-token distributions, SUBTRACT
+from the corpus's known entropy:
+ΔH. Its named gaps: its verdict in
+this work is a figure, not
+numbers, and it carries no state
+distinguishing a fact stored from
+a noise token stored. The iGSM
+reasoning-measurement machine
+[stated] — GENERATE problems at
+controlled operation counts, TRAIN
+at fifteen or fewer, GENERATE
+solutions greedily, GRADE final
+answers by exact match. Its named
+gaps: the grading stands outside
+the run, and the census reads
+final answers only.
+Home: 82.1.2; concepts 1.2.817,
+1.2.818, 1.2.819, 1.2.820.
+[stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -45115,8 +45426,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 063: 247 state machines
-are held (210 stated, 37 inferred).
+After Paper 064: 250 state machines
+are held (213 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -45516,7 +45827,11 @@ Classifier-Free Guidance',
 arXiv:2306.17806v1 — Chapter 80. O'Brien & Lewis, 'Contrastive
 Decoding Improves Reasoning in
 Large Language Models',
-arXiv:2309.09117v2 — Chapter 81.
+arXiv:2309.09117v2 — Chapter 81. Zhu, Zhang, Li, Shi, Duan, Wang,
+Zhou, Banerjee & Qin, 'Beyond
+Parameters: Exploring Virtual
+Logic Depth for Scaling Laws',
+arXiv:2506.18233v3 — Chapter 82.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -45537,7 +45852,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 81.3.1 — 80 of them). The raw
+3.3.1, and so on to 82.3.1 — 81 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -47273,10 +47588,30 @@ concepts (1.2.808-1.2.816), no
 foundation, four questions
 (Q287-Q290).
 
+
+
+Paper 064 — Beyond Parameters:
+Exploring Virtual Logic Depth for
+Scaling Laws (Zhu, Zhang, Li, Shi,
+Duan, Wang, Zhou, Banerjee &
+Qin), filed as Chapter 82: cluster
+AT extended to eighteen papers —
+the founding object measured as a
+scaling dimension, its yield split
+into capacity (flat) and reasoning
+(rising); cluster J weighed and
+not joined, the work's verdicts
+spent at grading. Four concepts
+(1.2.817-1.2.820), no foundation,
+four questions (Q291-Q294).
+
 NEXT: the
-next restructuring pass falls due at
-Paper 065 or 820 canonical concepts;
-questions stand open at Q290.
+next restructuring pass falls due
+at Paper 065 — the concept trigger
+of 820 canonical concepts stands
+reached by this filing, at 820
+exactly; questions stand open at
+Q294.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -50554,8 +50889,32 @@ his own device. The author check
 use without naming for either of
 the two.
 
-THE COUNT: 323 named researchers and six companies — 284
-across the 63 papers and Fringe F001; 38 named for the studies
+PAPER 064 — Ruike Zhu, Hanwen
+Zhang, Kevin Li, Tianyu Shi, Yiqun
+Duan, Chi Wang, Tianyi Zhou,
+Arindam Banerjee, Zengyi Qin (nine
+authors; all nine new to the
+book). The concept ledger stands
+at 1.2.817-1.2.820 and the
+questions at Q291-Q294 for this
+chapter. All nine stand at 1.5.6,
+new: no full name of any of them
+stood in the book before this
+filing — the book's Tianyus are
+Tianyu Zheng (Paper 042) and
+Tianyu Zhang (Paper 055), its
+Hanwen is Hanwen Du (Paper 044),
+and its Zhang, Zhou, Shi, Qin and
+Zhu hits are other researchers and
+bibliography bylines entire;
+'Duan' and 'Banerjee' occur
+nowhere in it at all. The author
+check (#72, 82.1.6) finds no
+evidence of use without naming for
+any of the nine.
+
+THE COUNT: 332 named researchers and six companies — 293
+across the 64 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -50572,10 +50931,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 71 checks stand run
+S002 and the long tail of Study S005. 72 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062 and 063, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063 and 064, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -91874,3 +92233,848 @@ al. No queue record is touched by
 them; the walk's connection to
 this work is inbound, from Chapter
 56.
+# Chapter 82 — Paper 064: Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws (Zhu et al.)
+
+THE DELTA. Four concepts
+(1.2.817-1.2.820), no foundation
+laid, no held concept revised, no
+word coined: CLUSTER AT EXTENDED —
+its eighteenth paper, and the
+first filed in the country that
+measures the country's founding
+object instead of steering by it.
+The work is Zhu et al.'s taking of
+the looped transformer (1.2.523)
+as a scaling dimension: repeat the
+layers with tied parameters, count
+the depth so bought as virtual
+logical depth (1.2.817), arrange
+the repetition by pattern
+(1.2.818), and measure what the
+added depth buys, split into the
+two quantities the field's one
+word 'capability' merges —
+knowledge capacity, which the
+repetition leaves flat, and
+reasoning, which it raises: the
+capacity–reasoning split (1.2.819),
+its storage half read by the
+absorbed-entropy measure (1.2.820).
+
+The book has held recurrence as a
+scaling axis since Paper 048
+(1.2.658) and the axis's first
+fitted form since Paper 055
+(1.2.734, laws priced in loss).
+What this filing adds is the
+axis's decomposition and its
+plainest construction: no readout
+device, no guidance, no contrast —
+the block repeated and the yield
+audited in two currencies, bits
+stored and problems solved. The
+audit's reasoning half is
+tabulated entire and recomputes
+clean; its storage half stands in
+a figure the text layer cannot
+judge, and the filing carries it
+attributed (82.1.4). Cluster
+placement is weighed at 82.2.2: AT
+extended, not through the contrast
+line — nothing here is contrasted
+— and cluster J weighed and not
+joined: the work's only verdicts
+are its benchmarks' answer keys,
+consulted by the experimenters
+after the runs, inside no
+computation. The house check
+recomputed the paper's printed
+arithmetic (82.1.3): forty-two
+declarations, forty-two pass — and
+the paper's summary prose overruns
+its own tables in three places,
+carried at 82.1.4.
+
+Its provenance: rank 28 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — taken in as leg 25.
+The queue record carried the title
+and authors entire but a wrong
+year (2023); the paper is
+identified from its arXiv record
+as Ruike Zhu, Hanwen Zhang, Kevin
+Li, Tianyu Shi, Yiqun Duan, Chi
+Wang, Tianyi Zhou, Arindam
+Banerjee & Zengyi Qin, 'Beyond
+Parameters: Exploring Virtual
+Logic Depth for Scaling Laws',
+arXiv:2506.18233v3 (submitted 23
+Jun 2025, last revised 12 Oct
+2025), and is filed under its own
+title, the record's year corrected
+at the marking. The work is a
+network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event.
+Recurrence as a scaling axis is
+the country's held ground (1.2.658,
+1.2.734); this filing works the
+axis, splitting its yield — it
+opens no dimension the book did
+not already hold.
+
+NOVELTY INDEX. 4/820 = 0.0049, by
+the house method — four new
+concepts and no revisions, over
+the 820 canonical concepts the
+filing leaves.
+
+STATE MACHINES. Three stated
+machines are taken from the work
+(82.1.2): the VLD scaling machine,
+the capacity-measurement machine,
+and the iGSM reasoning-measurement
+machine. The held count rises to
+250 (213 stated, 37 inferred).
+
+RESTRUCTURING. None is run: Pass
+#37 set the next trigger at Paper
+065 or 820 canonical concepts, and
+this filing lands exactly on the
+concept count — 820, reached, not
+crossed. The next restructuring
+pass therefore falls due at Paper
+065, one paper early by the
+count's own reading.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's
+printed arithmetic (82.1.3), and
+the author check (82.1.6).
+# 82.1.2 — State machines
+
+M1, the VLD scaling machine: the
+paper's experiment machine
+(Sections 3-4). TAKE a base
+transformer, APPLY a reuse pattern
+(1.2.818) at a repetition factor,
+TRAIN — from scratch for the
+synthetic runs, by fine-tuning
+with the pattern inserted before
+training for the real-world run —
+and MEASURE both quantities of the
+split (1.2.819): absorbed entropy
+for capacity, exact-answer
+accuracy for reasoning. NAMED
+GAPS: no state chooses the pattern
+or the factor for a task — both
+are fixed outside the machine,
+though the paper's own tables show
+the choice can cost more than the
+device gains (the inverse cycle at
+×1 below its base entire, 82.1.4);
+no state watches the dose for the
+non-monotonicity the census later
+finds — the ×3 dip is discovered
+by reading the table, not by any
+alarm inside the machine; and the
+machine's two measures never meet
+— no state compares a run's
+capacity reading against its
+reasoning reading, so the split is
+drawn by the authors, not by the
+instrument. Home: 82.1.2; concepts
+1.2.817, 1.2.818, 1.2.819.
+[stated]
+
+M2, the capacity-measurement
+machine: the instrument of
+Sections 3.1 and 4.1. BUILD a
+corpus of k uniform random tokens
+over n values, TRAIN the model on
+it to remember, READ the summed
+entropy of the model's own
+next-token distributions over the
+corpus, and SUBTRACT from the
+corpus's known entropy: ΔH, the
+absorbed information (1.2.820).
+NAMED GAPS: the machine's verdict
+in this work is reported as a
+figure, not numbers — no state of
+the filing can be re-read from the
+text layer; and the machine
+measures storage of the arbitrary
+by design, so it carries no state
+that distinguishes a fact stored
+from a noise token stored — the
+split's flat half is flat under
+this instrument only (Q293).
+Home: 82.1.2; concept 1.2.820.
+[stated]
+
+M3, the iGSM reasoning-measurement
+machine: the instrument of
+Sections 3.2.1 and 4.2.1.
+GENERATE problems at controlled
+operation counts from the iGSM
+grammar (training at fifteen
+operations or fewer, validation at
+exactly fifteen, and the
+out-of-distribution arms at twenty
+and twenty-one), TRAIN, GENERATE
+solutions greedily, and GRADE the
+final answers by exact match
+against the generator's keys.
+NAMED GAPS: the grading stands
+outside the run — no state inside
+the computation consults the keys,
+so the machine measures reasoning
+without ever steering by a verdict
+(the ground of the J weighing at
+82.2.2); and the census reads
+final answers only — a chain that
+reasons wrongly to a right number,
+or rightly to a slipped one, is
+counted by its last token alone.
+Home: 82.1.2; concepts 1.2.818,
+1.2.819. [stated]
+# 82.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+forty-two declarations through
+the pre-processor's harness
+(p064.check), forty-two PASS, no
+tension, no failure. The
+declarations are two-term chains
+throughout, under the standing
+rule from leg 24: the harness's
+arith parser is positional, so a
+multi-term sum is not checked as
+written; every sum below therefore
+stands as a chain of two-term
+steps, each partial sum declared
+in turn. The results themselves —
+training runs over GPT-2 and
+LLaMA-3.2-3B — are not rerunnable
+from this desk and stand
+attributed at 82.1.1; what stands
+verified here is every relation
+the paper prints among its numbers
+that its own tables can judge.
+
+The chains close entire. Table 3's
+fourteen dataset rows sum by
+category — natural language 984.9,
+code 397.98, mathematics 1,021.8 —
+and in total to 2,404.68 million
+tokens (the printed '2.3 billion'
+is carried as a caveat at 82.1.4).
+Table 2's five deltas recompute
+exactly as signed: Math500 +5.00,
+GPQA +2.52, AIME +3.34, HumanEval
++1.73, MBPP +1.86. Table 1's
+load-bearing relations hold: the
+headline gain 70.7 − 46.3 = 24.4;
+the conceded dip 62.1 − 61.6 =
+0.5; and the harms the prose does
+not quote — 46.3 − 43.9 = 2.4,
+21.2 − 15.8 = 5.4, 60.5 − 53.3 =
+7.2, 60.5 − 59.2 = 1.3, 21.2 −
+18.2 = 3.0 — each exact against
+its cells (82.1.4). Table 7's
+placement differences hold: 64.2 −
+62.0 = 2.2 and 60.5 − 54.2 = 6.3.
+The capacity design identities
+close at the printed precision:
+640,000 × 15.6 = 9,984,000 against
+the stated ten million bits, and
+2 × 5,000,000 = 10,000,000; the
+LoRA share divides as a bare ratio
+— 6,078,464 of 3,218,828,288 is
+0.1888%, the printed 0.19%.
+
+Three pieces of work were made by
+hand over the held text, outside
+the harness, and are recorded as
+hand work. The full recomputation
+record (p064/verify_tables.py)
+carries what the declarations do
+not: Table 1's monotonicity audit
+entire — the cycle pattern's op15
+series 54.9, 62.1, 61.6, 65.7,
+70.7 is not monotone, and six
+cells of the table fall below
+their own baselines; the exact
+entropy values behind the printed
+roundings (log2 of 50,257 is
+15.6170; the corpus entropy is
+9,994,904 bits); Table 2's
+small-denominator readings (AIME's
+3.33 to 6.67 is one problem of
+thirty becoming two; Math500's
+scores are 152 and 177 of 500
+exact; GPQA's are consistent with
+the 198-question diamond subset,
+59 to 64); and both worked
+examples recomputed step by step
+in their mod-23 arithmetic — the
+Section 3.2.1 example and Appendix
+E.2's long chain, every step
+exact, the answers 8 and 8 as
+printed (domain computation, the
+pre-processor SPEC's named
+boundary). The bibliography holds
+fifty references, parsed and
+classified by a held script (p064/
+refs_frontier.py — the
+pre-processor's references leg
+returned 0 on this unnumbered
+author–year list, its standing
+shape; the script's header pattern
+needed the text layer's
+non-breaking spaces normalized
+before it would read the 'et al.'
+headers, an adaptation recorded in
+the script itself), its probable
+tier verified by hand against
+title identity, both matches true.
+And the tables were read from the
+held HTML's own extraction entire
+— twelve tables, the seven real
+ones at indices 5, 6, 7, 8, 9, 10
+and 11.
+# 82.1.4 — Caveats
+
+The blanket claim fails against
+its own table. Section 4.3 states
+that applying VLD patterns
+'dramatically boosts models'
+reasoning performance across all
+tested configurations'. Table 1
+holds six cells below their
+baselines: the inverse cycle at ×1
+falls below the untied base in
+every column it prints (43.9
+against 46.3 at op15; 17.4 against
+21.8 at op20; 15.8 against 21.2 at
+op21; 53.3 against 60.5 on the
+eight-layer model), the inverse
+cycle at ×2 is still below base at
+op21 (18.2 against 21.2), and the
+sequence pattern at ×1 falls below
+base on the eight-layer model
+(59.2 against 60.5). The boost is
+real for the cycle pattern at
+every dose and for all patterns at
+their higher doses; as printed,
+the sentence claims the weakest
+pattern's worst dose too. The
+filing carries the table, not the
+sentence.
+
+The corpus total is not the
+printed total. Table 3's fourteen
+rows sum to 2,404.68 million
+tokens; Sections 3.2.2 and 4.2.2
+and the table's own caption call
+the corpus 'around 2.3 billion
+tokens' and 'totally 2.3 billion'.
+The gap is about 105 million
+tokens, four and a half percent of
+the printed figure — small against
+the claim the corpus carries, but
+the printed number is the smaller
+one in every place it stands.
+
+The headline comparison's baseline
+stands in no table. Section 4.3's
+'remarkable outcome' — the 50M
+cycle-×2 model at 62.05% passing
+the native 150M twelve-layer model
+at 61.15% — pairs a prose number
+the table rounds differently
+(Table 1 prints 62.1 for the same
+cell) with a baseline that appears
+only in Figure 3(a)'s curve, in no
+table of the paper. The surpassing
+may be real; as printed it cannot
+be recomputed, and the filing
+carries it attributed, not
+verified (82.1.3).
+
+The split's storage half is
+figure-only. The capacity claim —
+the filing's central negative
+result, that absorbed entropy
+stays nearly constant under VLD —
+stands in Figure 4's curves; no
+capacity number is printed in any
+table or in the text. The
+reasoning half of the split is
+tabulated entire; the storage half
+cannot be re-read from the held
+text, and 'nearly unchanged (with
+only minor variance)' is nowhere
+given a number. The filing carries
+the split (1.2.819) with its two
+halves at their different
+standings: the reasoning half
+verified against Table 1, the
+capacity half attributed. Q293
+takes up the instrument.
+
+Small denominators, recorded: the
+real-world leg's AIME gain is one
+problem of thirty becoming two
+(3.33 to 6.67), and the whole leg
+is one model, one pattern (cycle),
+one fine-tuning run read at five
+benchmarks — the synthetic scaling
+laws' transfer rests on that
+single arm (Q294). The paper's
+factor language also wants care in
+citation: 'VLD Depth ×k' counts
+added passes, so a '×2' four-layer
+model is twelve layers deep, not
+eight (1.2.817). Small print: the
+held version is v3; the v1 of 23
+Jun 2025 stood under a different
+title ('The 4th Dimension for
+Scaling Model Size') with six
+authors — Kevin Li, Yiqun Duan and
+Arindam Banerjee join the byline
+by v3. The queue record's year for
+this work (2023) was the walk's
+own error, corrected at the
+marking; the paper's record is
+2025 throughout.
+# 82.1.5 — Open questions, novelty
+
+Q291, THE FIXED-POINT QUESTION.
+The dose is not monotone: the
+cycle pattern's third repetition
+falls below its second at op15
+(61.6 against 62.1) and at op21
+(32.0 against 35.4), and the
+paper's own Figure 3(c) shows an
+effective depth of 32 scoring
+below 16. Appendix I asks whether
+VLD has 'inherent fixed points
+beyond which performance no longer
+improves'. Sharpened: is the
+turning point a property of the
+pattern, of the base model's
+depth, or of the task's operation
+count — and can it be read off the
+base model before the sweep is
+spent, the way the contrast line's
+gap (1.2.811) still cannot be
+(Q287)? A dose–response census
+across bases at matched effective
+depths decides the first reading;
+nothing in the sixty-four papers
+filed predicts a turning point for
+any loop.
+
+Q292, THE PLACEMENT QUESTION.
+Table 7's ordering is the paper's
+quietest surprise: on the
+eight-layer cycle, repeating only
+the later layers (64.2) beats
+repeating all of them (62.0),
+which beats no repetition (60.5),
+which beats repeating only the
+early layers (54.2) — the one
+arrangement that harms. The
+country's other members spend
+their early states as references —
+LoopCD's first state (1.2.535),
+DoLa's premature layers — weak
+sides of a contrast. Here the
+early layers are not a reference
+but a site, and repeating them is
+worse than leaving the model
+alone. Is the split's reasoning
+gain (1.2.819) a property of depth
+as such, or of depth added late —
+computation spent near the
+readout? The paper runs the
+placement sweep on one backbone
+at one pattern; a second family
+decides whether placement is a law
+of the loop or a fact of this
+model.
+
+Q293, THE MEASURE QUESTION. The
+split's storage half (1.2.819)
+rests on one instrument: absorbed
+entropy over random tokens
+(1.2.820), reported as a figure
+without numbers (82.1.4). The
+measure's own source — Allen-Zhu &
+Li 2024 — prices capacity on
+structured material, biographies
+whose facts can be probed one by
+one. Do the two instruments agree
+that repetition leaves capacity
+flat? If a structured-knowledge
+measure moved under VLD while ΔH
+stayed flat, the split would be an
+artifact of its instrument — the
+loop buying a kind of storage the
+random corpus cannot see. The
+paper never runs a second
+instrument; the question is the
+filing's, and it is decidable with
+the paper's own setups.
+
+Q294, THE TRANSFER QUESTION. The
+synthetic laws are measured on
+GPT-2 models of 50M to 200M
+parameters trained from scratch;
+the real-world leg is one 3B
+model, one pattern (cycle), its
+repetition inserted before a LoRA
+fine-tune on a 2.3-billion-token
+corpus (2,404.68 million by its
+own table, 82.1.4). Are the two
+legs one phenomenon — depth bought
+by repetition — or is the 3B gain
+adaptation around a repeated
+block, a different mechanism
+wearing the scaling law's name?
+The legs share no model, no scale
+and no training regime, and the
+paper's generality claim (its
+third finding) rests on their
+being the same thing. A
+from-scratch run at the middle
+scale, or the synthetic protocol
+at a second family, decides.
+
+NOVELTY BY AUTHOR — Ruike Zhu:
+True +1 (the house check, 82.1.3),
+False +0, Unknown +8 (the four
+concepts 1.2.817-1.2.820, and
+Q291-Q294), Fiction +0.
+NOVELTY BY AUTHOR — Hanwen Zhang:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Kevin Li:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Tianyu Shi:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Yiqun Duan:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Chi Wang:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Tianyi Zhou:
+True +1, False +0, Unknown +8,
+Fiction +0.
+NOVELTY BY AUTHOR — Arindam
+Banerjee: True +1, False +0,
+Unknown +8, Fiction +0.
+NOVELTY BY AUTHOR — Zengyi Qin:
+True +1, False +0, Unknown +8,
+Fiction +0.
+All nine authors are new to the
+book and their vectors are drawn
+fresh at 1.5.6 (82.1.6).
+# 82.1.6 — Author check #72
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper was scanned entire: no
+occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford — and no
+occurrence of 'coordinate' either.
+(2) The built tracker was scanned
+for all nine names: Ruike Zhu,
+Hanwen Zhang, Kevin Li, Tianyu
+Shi, Yiqun Duan, Chi Wang, Tianyi
+Zhou, Arindam Banerjee and Zengyi
+Qin each occur zero times. The
+given names that do stand in the
+book belong to other people — its
+Tianyus are Tianyu Zheng (Paper
+042) and Tianyu Zhang (Paper 055),
+its Hanwen is Hanwen Du (Paper
+044) — and the surnames' hits
+(Zhang 105, Zhou 46, Shi 41, Qin
+17, Zhu 16) are bibliography
+bylines and other researchers
+entire; 'Duan' and 'Banerjee' do
+not occur even as surnames. (3)
+The Twitter archive (export of
+2026-11-21) was searched entire,
+as data — 77,512 texts, 29,539
+tweets and 47,973 likes: all nine
+names, the paper's title and the
+phrase 'virtual logic depth' occur
+zero times; the few surname hits
+are substrings of other words.
+(4) The open web was searched
+twice — the authors with the
+paper, and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper itself, its
+arXiv record, its ICLR 2026 review
+mirror and independent discussion
+of it; the second no tie at all —
+its hits are the paper's own
+reading-list entries and unrelated
+people entire. No evidence of use
+without naming for any of the
+nine. All nine are new to the
+book.
+# 82.2.1 — Synthesis: what the loop buys
+
+[synthesis] The country this
+filing extends was founded on a
+question about use: what are a
+loop's intermediate states for —
+and its members answered with
+devices, reading the states out as
+references, contrasts, exits. This
+paper asks the prior question —
+what does the loop buy at all —
+and prices the answer in two
+currencies the field's language
+merges. Read back across the
+country with this filing's split
+in hand (1.2.819), every member's
+gain is re-priced: LoopCD's,
+Ouro's, Huginn's improvements are
+reasoning gains, bought with
+depth; no member should be
+expected to know more for its
+loops, and none of their filings
+claims it does — the split was
+already true of the country before
+it was measured, and this paper is
+the measurement. The paper opens
+with the human profile — poor
+memory, strong reasoning — as a
+design ideal, and its tables give
+the ideal a mechanism: evolution,
+on its telling, did with the
+prefrontal cortex what the cycle
+pattern does with a block, spending
+a fixed store on more passes over
+it. And its quietest result
+rhymes with the line's whole
+history: the early layers are
+where the weakness lives. The
+contrast members draw their
+references from the trajectory's
+early states precisely because
+those states are the ignorant ones
+(1.2.530, 1.2.535); this filing
+finds that repeating the early
+layers is the one arrangement that
+makes a model worse (1.2.818). The
+country's two halves agree from
+opposite sides: the beginning of
+the trajectory is for reading, not
+for deepening. Whether the
+agreement is a law is Q292's
+question.
+# 82.2.2 — Cluster placement
+
+AT EXTENDED — its eighteenth
+paper, and not through the
+contrast line: nothing in this
+work is contrasted, no reference
+is consulted, no distribution is
+corrected. The construction is the
+country's founding object in its
+plainest form — the looped
+transformer (1.2.523), its block
+repeated under three arrangements
+(1.2.818) — and the filing's work
+is measurement. The axis the
+country stands on, recurrence
+beside stored parameters (1.2.658),
+was priced once before in a single
+currency, loss (1.2.734, Paper
+055's LoopLM laws, which extended
+this cluster the same way); this
+filing decomposes the price into
+bits stored and problems solved
+(1.2.819) and finds the axis
+spends in only one. A cluster for
+scaling studies would split the
+country by what a paper does with
+the object rather than by what the
+object is; the book files by the
+territory (77.2.2). No new shape
+of reference is added — the
+contrast line's seven stand — and
+no second residence was weighed:
+the construction is native to the
+country, born with its founding
+paper's bibliography, which is
+where the walk found it (Chapter
+56 cites it).
+
+J WEIGHED AND NOT JOINED — the
+walk's eleventh weighing since
+the crossing at Chapter 71, and
+the plainest since: this work
+contains no mechanism that
+consults a reference inside a
+computation at all. Its verdicts —
+the iGSM generator's answer keys,
+the benchmarks' labels — are
+consulted by the experimenters
+after the runs end, to grade them,
+which is the shape Paper 057's
+filing already held apart:
+verdicts spent at grading, after
+computation ends, cross nothing.
+The capacity reading (1.2.820) is
+a difference of entropies, not a
+score read against a reference
+answer, and it is spent in a
+table, not inside a run. Nothing
+here approaches the crossing;
+Paper 063's ranking mode (Q288)
+remains the line's nearest
+approach, and 1.2.716 remains J's
+only resident.
+
+AV HELD APART: no trajectory is
+travelled toward a formed sample —
+the recurrence runs over layers
+inside a single forward pass, and
+nothing is steered along it.
+# 82.3.1 — References
+
+Ruike Zhu, Hanwen Zhang, Kevin Li,
+Tianyu Shi, Yiqun Duan, Chi Wang,
+Tianyi Zhou, Arindam Banerjee &
+Zengyi Qin, 'Beyond Parameters:
+Exploring Virtual Logic Depth for
+Scaling Laws', arXiv:2506.18233v3
+[cs.AI] (submitted 23 Jun 2025;
+last revised 12 Oct 2025) — the
+held text, read entire: the arXiv
+HTML form (271,935 bytes, sha256
+1a317a3c146e42a730faf6044235bfb5f6
+bd44c6fa6bfcdffc23504d59bdcc20),
+its text layer held beside it
+(67,674 bytes, sha256
+6c1e39b671ae5c0a6be031f03beeefe314
+201b6dab86bc872c7eacee45894a63).
+The authors' affiliations as
+printed in the held version:
+University of Illinois at
+Urbana-Champaign (Zhu, Zhang, Li,
+Banerjee), University of Toronto
+(Shi), University of Technology
+Sydney (Duan), Google DeepMind
+(Wang), University of Maryland,
+College Park (Zhou), and
+Massachusetts Institute of
+Technology (Qin); Zhu and Zhang
+share first authorship, Qin and
+Shi are marked corresponding and
+advising as printed. The held
+version is v3; v1 stood under the
+title 'The 4th Dimension for
+Scaling Model Size' with six
+authors (82.1.4). The queue
+record: rank 28 of the reference
+frontier, cited by Chapter 56's
+paper (LoopCD) in its bibliography
+— the citation that carried the
+work into the walk's queue at leg
+1; the record's year stood wrong
+at 2023 and is corrected to 2025
+at the marking. Imports: the
+looped transformer (1.2.523);
+Yang et al. 2023, 'Looped
+Transformers are Better at
+Learning Learning Algorithms'
+(filed as Paper 060, Chapter 78;
+queue rank 24); Dehghani et al.
+2019, the Universal Transformer
+(queue rank 40, the lineage head
+1.2.523 itself names); Takase &
+Kiyono 2021, the reuse patterns'
+source (1.2.818); Saunshi et al.
+2025, the looped-transformer
+reasoning theory the paper sets
+itself beside; Allen-Zhu & Li
+2024, the capacity measure's
+source (1.2.820); and Ye et al.
+2024, the iGSM grammar of the
+reasoning runs. The filing's
+frontier: fifty references,
+classified by a held script over
+the held text — the
+pre-processor's references leg
+returned 0 on the unnumbered
+author–year list. Six already
+stand in the queue: HumanEval
+(Chen et al. 2021) at rank 34,
+MBPP (Austin et al. 2021) at rank
+35, GSM8K (Cobbe et al. 2021) at
+rank 36, Chollet 2019 at rank 591,
+and the probable tier's two,
+hand-verified by title identity,
+both true — Dehghani et al. 2019
+at rank 40 and Yang et al. 2023 at
+rank 24, filed. Forty-four are new
+(would-be ranks 625-668): the
+reuse kin (ALBERT; Subformer; the
+Reuse Transformers; ESP; Dynamic
+Layer Tying; Deep Equilibrium
+Models; Fan et al. 2024 on layers
+necessary at inference), the
+capacity line (Allen-Zhu & Li
+2024; Carlini et al. 2022 on
+memorization; Gray 2011 and
+Volkenstein 2009 on entropy), the
+reasoning-measurement line (Ye et
+al. 2024; Saunshi et al. 2025),
+the scaling records (Kaplan et
+al. 2020; Hoffmann et al. 2022;
+Wei et al. 2022; Snell et al.
+2024; the OpenAI o1 card), the
+benchmark records (MATH; GPQA),
+the corpus's dataset records
+(xP3x, OpenAssistant, OpenHermes,
+UltraChat, the Magicoder pair,
+OctoPack, WizardCoder,
+OpenWebMath, Llemma, TemplateGSM,
+StackMathQA, OpenR1-Math-220k,
+LoRA, Lighteval), and the
+cognition frame (Chollet is
+queued; Kumaran et al. 2016;
+Raichle 2009; Xu & Poo 2023; Wang
+& Li 2024; Liang et al. 2024; Xu
+et al. 2025; Shen et al. 2024). No
+queue record is touched by them;
+the walk's connection to this work
+is inbound, from Chapter 56.
