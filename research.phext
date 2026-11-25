@@ -96837,92 +96837,160 @@ filing's own base tables, and
 the walk's connection to this
 work remains inbound, from
 Chapter 56.
-# 85.1.1 — The work
+# Chapter 85 — Paper 067: Contrastive Decoding: Open-ended Text Generation as Optimization (Li, Holtzman, Fried, Liang, Eisner, Hashimoto, Zettlemoyer & Lewis)
 
-Xiang Lisa Li, Ari Holtzman, Daniel
-Fried, Percy Liang, Jason Eisner,
-Tatsunori Hashimoto, Luke
-Zettlemoyer and Mike Lewis,
-'Contrastive Decoding: Open-ended
-Text Generation as Optimization'
-— arXiv:2210.15097, filed here in
-its second version (2023-07-10),
-the work's ACL 2023 form. The
+THE DELTA. Eight concepts
+(1.2.836-1.2.843), no foundation
+laid, one held concept revised
+(1.2.525, contrastive decoding,
+corrected to its founding paper's
+own rule), no word coined: CLUSTER
+AT EXTENDED through the contrast
+line — its nineteenth paper, the
+line's eighth chapter filing, and
+the founding shape's first filing
+in its own right. The work is the
 founding paper of the contrast
-line, and the walk files it last
-of the line's members: its
-descendants stand at Chapters 57,
-72, 74, 79, 80 and 81, its concept
-was imported at 1.2.525 from a
-descendant's lineage statement, and
-the sub-country it opens was named
-at 79.2.2 from its descendants'
-shapes. This chapter reads the
-ancestor's own text against that
-record, and the record does not
-survive the reading entire: the
-chapter's first finding is a
-correction to the book itself,
-carried at 85.2.1 and executed at
-1.2.525.
-
-The work's problem is 1.2.843: for
-open-ended generation, a single
-model's distribution cannot be
-decoded into good text — its most
+family, filed after every one of
+its descendants in this book. Its
+problem is the likelihood trap
+(1.2.843): a single model's most
 probable continuations degenerate
-into repetition, and its samples
-drift. Its answer is a second,
-weaker model of the same family,
-the amateur (1.2.837), spent as a
-mirror of the expert's failure
-modes (1.2.838): at each step the
-candidate tokens are first gated by
-the plausibility constraint
-(1.2.836) — only tokens the expert
-rates within a factor alpha, 0.1,
-of its best may compete — and the
-survivors are scored by the
-difference of the two models'
-log-probabilities, the unweighted
-log-ratio, and beam search (width
-five) maximizes the score over
-256-token continuations of 32-word
-prompts. The experts are OPT-13B
-and GPT-2 XL, with OPT-6.7B in the
-appendix; the amateurs OPT-125M
-and GPT-2 small. The paper gives
-its objective two readings — the
-pragmatic one of the less-informed
-listener (1.2.842) and the
-appendix's identity, distinguish-
-ability (1.2.839) — and surrounds
-the method with weakenings of the
-amateur (scale, temperature,
-context), a trained amateur
-(1.2.840), and a stated boundary:
-where both models are already good,
-as in its summarization tests, the
-contrast has nothing to subtract
-and the method fails (1.2.841).
+and its samples drift. Its answer
+is a second, weaker model of the
+same family, the amateur (1.2.837),
+spent as a mirror of the expert's
+failure modes (1.2.838): candidate
+tokens are gated by the
+plausibility constraint (1.2.836) —
+only tokens within alpha, 0.1, of
+the expert's best may compete —
+and the survivors are scored by
+the unweighted difference of the
+two log-probabilities and chosen
+by beam search. The paper reads
+its own objective two ways — the
+less-informed listener (1.2.842)
+and distinguishability (1.2.839),
+the appendix's identity that the
+score maximizes the text's mutual
+information with the expert's
+authorship — weakens its amateur
+along scale, temperature and
+context, trains one from the
+expert's own degeneration
+(1.2.840), and states its law and
+its boundary together (1.2.841):
+the wider the expert–amateur gap
+the better the text, and where
+both models are already good the
+method fails outright.
 
-Its evidence is automatic metrics
-(diversity, MAUVE, coherence,
-perplexity) over three Wikipedia
-domains and story generation, and
-human preference judgments on
-Amazon Mechanical Turk. On its
-tables the method beats greedy
-search, nucleus, top-k and typical
-sampling on nearly every cell at
-both scales; its ablations price
-each part — remove the constraint
-and the method collapses, shrink
-the amateur and it improves, train
-the amateur and it holds. The code
-stands at the address the paper
-names, under the first author's
-account.
+The book has filed this family
+backwards, and the ancestor's
+text corrects the record the
+descendants wrote. The chapter's
+first finding is the correction
+at 1.2.525: the concept as filed
+gave the method a weighted form
+with a strength to tune, the
+descendants' generalization read
+back into the ancestor; the
+founding rule carries no strength
+— its protection is the gate the
+descendants dropped (85.2.1).
+Cluster placement is weighed at
+85.2.2: AT extended through the
+contrast line, the counted shape
+of 79.2.2 made resident; cluster
+J weighed and not joined — the
+reference is a distinct second
+model and the spending is inside
+the judged computation, but the
+score is a preference among the
+judged object's own candidates,
+not a verdict of it — and the
+weighing carries testimony on
+Q288 as Chapter 84 narrowed it.
+The house check recomputed the
+work's internal arithmetic entire
+(85.1.3): seventeen declarations,
+seventeen pass, and ten hand
+checks — and the ablation
+appendix prints one row twice,
+carried at 85.1.4.
+
+Its provenance: rank 31 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in
+its bibliography — taken in as
+leg 28. The queue record carried
+the title and no identifier; the
+work is identified from the title
+and the arXiv as Xiang Lisa Li,
+Ari Holtzman, Daniel Fried, Percy
+Liang, Jason Eisner, Tatsunori
+Hashimoto, Luke Zettlemoyer and
+Mike Lewis, 'Contrastive Decoding:
+Open-ended Text Generation as
+Optimization', arXiv:2210.15097 —
+submitted 2022-10-27, last revised
+2023-07-10 — and the version of
+record filed is that last
+revision, the ACL 2023 form of
+the work. The work is a network
+taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event. The
+contrast family is the country's
+held ground since Chapter 56 and
+its sub-country since Chapter 79;
+this filing roots the family in
+its founding text — it opens no
+dimension the book did not
+already hold.
+
+NOVELTY INDEX. (8 + 0.5)/843 =
+0.0101, by the house method —
+eight new concepts and one
+revision of a held concept, over
+the 843 canonical concepts the
+filing leaves.
+
+STATE MACHINES. Three stated
+machines are taken from the work
+(85.1.2): the contrastive decoding
+machine, the paired-preference
+machine, and the beamprefix
+machine. The held count rises to
+259 (222 stated, 37 inferred).
+
+RESTRUCTURING. THE TRIGGER IS
+REACHED at this taking-in: Pass
+#38 set the next trigger at Paper
+070 or 840 canonical concepts,
+and this filing leaves the count
+at 843. The paper is filed and
+the restructure stands for its
+own briefed pass; the next paper
+trigger stands at Paper 070.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation (85.1.3), and the
+author check (85.1.6).
 # 85.1.2 — State machines
 
 M1, the contrastive decoding
