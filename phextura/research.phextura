@@ -6617,6 +6617,190 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #41 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 881 canonical concepts
+cross the 880 line set by Pass
+#40, reached at Paper 073's
+filing): merges weighed, five, and
+held apart, each on its record.
+(i) 1.1.1/1.1.1/1.2.864, the challenge tests,
+into 1.1.1/1.1.1/1.2.828, the differential
+oracle — the nearest pair this
+pass has weighed: both deepen a
+shallow examination by bringing
+more tests against the counted.
+Held apart: the oracle manufactures
+its tests from a reference program
+— it stores a program, not answers,
+generates the suite by the hundred
+(1.1.1/1.1.1/1.2.830), and its verdict stays
+mechanical, its evidence a
+reference's behaviour on the same
+input. The challenge tests have no
+reference program and no
+generation: a person reads the
+counted solutions themselves —
+thirty-three passing of fifty
+sampled — and writes a few tests
+by hand, adversarially, against
+exactly where those solutions are
+thin; its evidence is the
+solutions' own weak places, found
+by reading them. One is a verdict
+computed from a program; the other
+is an audit aimed at answers
+already counted. And the newer
+scroll's lesson — the second law
+(1.1.1/1.1.1/75.2.1) read from the shallow
+end: what the unexamined part
+conceals is not distributed evenly
+among the counted — is a claim
+about the counted that the
+oracle's scroll nowhere carries.
+The newer scroll names the kinship
+itself — Chapter 84's deepening
+run by hand, a year earlier — and
+the book's practice is kin named,
+concepts separate. (ii) 1.1.1/1.1.1/1.2.869,
+the trained verifier, into
+1.1.1/1.1.1/1.2.716, the reference-answer
+judge — the book's two judges
+that are models. The held judge
+is handed a reference answer it
+did not produce and reads it at
+the moment of judgment; its
+verdict is consumed inside the
+training loop as reward — the
+crossing itself (1.1.1/1.1.1/62.2.2), evidence
+beyond the judged object, spent
+inside the computation. The
+trained verifier consulted the key
+once, at its own training, through
+the answer-only labels (1.1.1/1.1.1/1.2.872),
+and at judgment consults nothing:
+the reference survives in it as
+weights, and its verdict is spent
+after the judged run ends, by the
+ranked selection (1.1.1/1.1.1/1.2.870) — the
+remove weighed at 1.1.1/1.1.1/90.2.2, its
+forward shape named at Q323. One
+judge reads a reference; the other
+remembers one. Filing the trained
+judge inside the reading judge
+would bury the distinction the
+weighings of Chapters 88-90
+turned on. (iii) 1.1.1/1.1.1/1.2.881, the
+contamination audit, into 1.1.1/1.1.1/1.2.826,
+the decontamination pass: both
+stand between the training corpus
+and the examination, at the seam
+Pass #40 (iv) weighed across. The
+held pass is the builders'
+instrument on their own corpus,
+run before training, and it acts —
+measured thirteen-word overlaps
+cut out of training text, its
+claim mechanical. The audit is the
+examiners' instrument, run after
+the fact on the examined model's
+own scores, and it only reads:
+the correlation of a question's
+predictability with its accuracy —
+r = -0.43 zero-shot, -0.56
+few-shot — certifies the key
+unmemorized, and nothing is
+removed. One guards a corpus by
+cutting; the other certifies a
+table by reading the pattern of
+its results. Their limits differ
+as their acts do: the pass is
+blind past its definition, to
+paraphrase and translation (Q297);
+the audit reads the questions
+only, and verbatim memorization
+only — a paraphrased leak is
+invisible to it, as its own scroll
+states. (iv) 1.1.1/1.1.1/1.2.861, the
+crowd-written examination, into
+1.1.1/1.1.1/1.2.856, the hand-written
+examination — the examination
+country's two tables authored for
+the purpose. In the held scroll
+the hand is the defense: one
+hundred sixty-four problems
+written by a person for the set,
+never in the wild, so the founding
+readings are clean — its claim is
+provenance. In the newer one the
+hands are a workforce: nine
+hundred seventy-four problems
+commissioned as piecework from
+workers with basic Python, and
+its claim is the trade — scale
+enough to fine-tune on, and
+phrasing no one briefed, bought
+with uneven care the work itself
+prices: the edited subset of 426,
+hand-verified, on which the same
+models score sixteen points
+higher. Authorship as a wall
+against the corpus, against
+authorship as commissioning; and
+the newer set's three asserts a
+problem — the shallowest tried set
+the country holds, against the
+held set's average of 7.7 — is
+part of its claim, the ground its
+own audits (1.1.1/1.1.1/1.2.864) stand on.
+(v) 1.1.1/1.1.1/1.2.870, the ranked selection,
+into 1.1.1/1.1.1/1.2.855, pass@k: a procedure
+weighed against the measure it
+cashes. The held concept prices an
+oracle's pick — from n samples
+with c correct, the unbiased
+any-of-k estimate; no judge exists
+in it, and the count rises with k
+by construction. The ranked
+selection is that pick made real
+with a fallible judge (1.1.1/1.1.1/1.2.869),
+and its second half is a claim the
+measure nowhere carries: past
+roughly four hundred candidates
+the pick stops improving and then
+worsens, as the search finds the
+completions that fool the judge —
+the selection carries its judge's
+error surface as its own ceiling
+(Q325). A measure that can only
+rise, against a procedure that
+falls; filing the procedure inside
+the measure would bury the
+inversion that is its reason to
+stand. Splits: none — no concept
+of the twenty-one (1.1.1/1.1.1/1.2.861-1.1.1/1.1.1/1.2.881)
+carries two claims that pull
+apart; the compound ones hold one
+claim each — 1.1.1/1.1.1/1.2.868's naive
+extrapolation is the worked
+table's own pricing of its scale,
+1.1.1/1.1.1/1.2.870's ceiling is the
+selection's second half, 1.1.1/1.1.1/1.2.873's
+divergence is one phenomenon with
+its management inside it, 1.1.1/1.1.1/1.2.877's
+inversion already stands as Q330,
+and 1.1.1/1.1.1/1.2.875's four-question gap is
+a caveat carried at 1.1.1/1.1.1/91.1.4, not a
+second claim. Retired: none. The
+standoff companions at 1.1.1/1.1.1/1.5.4 stand
+at 90. State machines stand at
+275 (238 stated, 37 inferred),
+unchanged — no taking-in. Registry
+entries 2,027 before and after;
+the pass's trace is this record
+and the path entry at 1.5.5. Next
+restructuring pass due at Paper
+085 or 900 canonical concepts.
 - Pass #40 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 860 canonical concepts
@@ -58410,14 +58594,36 @@ Seven concepts (1.1.1/1.1.1/1.2.875-1.1.1/1.1.1/1.2.881),
 no foundation, four questions
 (Q327-Q330).
 
-NEXT: a restructuring pass falls
-due — the count stands at 881
-canonical concepts, across the
-880 line Pass #40 set — and
-stands for its own briefed pass;
-the next paper trigger stands at
-Paper 080; questions stand open
-at Q330.
+
+
+Restructuring Pass #41 — run as
+its own pass, no taking-in, on
+the concept-count trigger: 881
+canonical concepts cross the
+880 line set by Pass #40 at Paper
+073's filing. Five merges weighed
+and held apart, each on its
+record at 1.1.1/1.1.1/1.1.5: the challenge
+tests against the differential
+oracle — the nearest pair the pass
+weighed; the trained verifier
+against the reference-answer
+judge; the contamination audit
+against the decontamination pass;
+the crowd-written examination
+against the hand-written
+examination; the ranked selection
+against pass@k. Splits: none.
+Retired: none. The registry
+stands at 2,027 entries and 881
+concepts, unchanged in standing;
+the pass's trace is its record
+and this entry.
+
+NEXT: the next restructuring
+pass falls due at Paper 085 or
+900 canonical concepts; questions
+stand open at Q330.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -131077,11 +131283,11 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: phextura absorption of Paper 073 (Hendrycks et al., 'Measuring Massive Multitask Language Understanding' [arXiv:2009.03300v3], 2026-11-25) over the live post-072 shadow (2011 body scrolls)
-transaction: 16 inserts, 13 replaces, 0 removes (Body) + bibliography insert + registry redraw
+source: phextura absorption of Restructuring Pass #41 (standalone restructure, no paper absorbed, 2026-11-25) over the live post-073 shadow (2027 body scrolls)
+transaction: 0 inserts, 2 replaces, 0 removes (Body) + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 e5f418c32e76f44dd8c174984edf333abd65ef325bc3c2ba1d30997e40e2ec58
+source: research.phext sha256 12fb2740376d8bbc08b1e1b7e72c954959adec62ec0a983fb44b5b6588e4637f
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -131101,7 +131307,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1556
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:47a3b9993ee7425b074663578acc1b09
+corpus-checksum: xxh3-128:889853c95cb6987fe1bb81fb84157952
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -132886,5 +133092,8 @@ minted: 9 keys at Paper 072 absorption (bibentry:paper-072, concept:1-2-868-the-
 aliases: none
 tombstones: none
 minted: 9 keys at Paper 073 absorption (bibentry:paper-073, concept:1-2-875-the-breadth-examination, concept:1-2-876-the-pretraining-examination, concept:1-2-877-the-lopsided-profile, concept:1-2-878-the-chance-floor, concept:1-2-879-the-expert-line, ...)
+aliases: none
+tombstones: none
+minted: 0 keys at Restructuring Pass #41 (standalone restructure; no paper absorbed; the pass record and the path entry carried as Body replaces)
 aliases: none
 tombstones: none

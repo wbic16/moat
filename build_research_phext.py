@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v87 (after Paper 073, 2026-11-25)
+    ("scroll", """# World-model narrative — v88 (after Paper 074, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3203,6 +3203,65 @@ six are new to the book. The
 filing crosses the 880-concept
 line: a restructuring falls due,
 and stands for its own pass.
+
+Paper 074 — Bisk et al., 'PIQA:
+Reasoning about Physical
+Commonsense in Natural Language'
+(arXiv:1911.11641v1), filed as
+Chapter 92. The examination
+country gains its smallest table:
+a paired examination of physical
+commonsense — a goal, two
+finished solutions, exactly one
+correct — built because reporting
+bias keeps the physical world out
+of the text models read. Its
+wrong answers are trick solutions
+written by annotators to fool;
+its pairs are matched at the
+surface until only the physics
+differs; and the whole table is
+the residue of an adversarial
+filter that discarded whatever
+one model's embeddings could
+predict and produced the folds
+themselves. Humans score 94.9 on
+validation, the best model 77.1
+on test; priced per pivot word,
+the best model stands at 90
+percent on 'spoon', 75 on 'water'
+and 66 on 'freeze'; and a class
+of its items is keyed by
+convenience against the work's
+own exactly-one-correct rule.
+Seven concepts (1.2.882-1.2.888);
+no held concept revised. Cluster
+AY extended to ten papers — the
+deliverable a table of pairs, the
+unit of examination the pair
+itself; the infrastructure
+founding weighed under Chapter
+84's condition and declined a
+seventh time; cluster J weighed a
+twenty-first time and not joined
+— the pair's scores are the
+examined's own, spent at grading;
+the filter's verdicts are spent
+at construction, before any
+judged computation exists; and
+the human vote is the key itself.
+The house check recomputed the
+work's internal arithmetic:
+twenty-three declarations, all
+pass, and twenty-four hand
+checks, three of them designed
+negatives — the caption's gap
+overstated, the token total
+underivable from the work's own
+numbers, the parameter ratio not
+the ratio of the printed sizes.
+All five authors are new to the
+book.
 """),
     ("scroll", """# Source index
 
@@ -4493,6 +4552,11 @@ Paper 073 — Hendrycks et al.,
 'Measuring Massive Multitask
 Language Understanding',
 arXiv:2009.03300v3 — Chapter 91.
+
+Paper 074 — Bisk et al., 'PIQA:
+Reasoning about Physical
+Commonsense in Natural Language',
+arXiv:1911.11641v1 — Chapter 92.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6618,6 +6682,32 @@ falls due: the count stands at
 881 canonical concepts, across
 the 880 line Pass #40 set; the
 pass stands for its own brief.
+
+Paper 074 (Bisk et al., PIQA:
+Reasoning about Physical
+Commonsense in Natural Language)
+entered seven concepts
+(1.2.882-1.2.888) and four
+questions (Q331-Q334), laid no
+foundation, and revised no held
+concept; its house check
+recomputed the work's internal
+arithmetic — twenty-three
+declarations, all pass, and
+twenty-four hand checks, three of
+them designed negatives, the
+check working as designed against
+the work's own pages — and its
+author check found no evidence of
+use without naming; all five
+authors are new to the book,
+their vectors drawn fresh at this
+filing. Per author: True +1,
+Unknown +11. No restructuring
+falls due: the count stands at
+888 canonical concepts, and Pass
+#41 set the next trigger at Paper
+085 or 900 concepts.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8109,7 +8199,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (881 canonical concepts after Paper 073)
+CLUSTERS (888 canonical concepts after Paper 074)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11618,6 +11708,83 @@ queued the paper, and to Chapter
 83, which filed one of its
 authors first.
 
+Standoff map for the extension of
+cluster AY — THE PAIRED
+EXAMINATION: THE PHYSICAL WORLD
+IN TWO SOLUTIONS (Paper 074,
+Chapter 92; its tenth paper). The
+extension is made on the country's
+own definition, past Chapters 83,
+84, 88, 89, 90 and 91: the
+residents before it were a grader
+alone, a table audited, a coding
+set, a synthesis set, a table
+whose key is worked, and the
+union table of the whole
+curriculum; this one is the pair
+— a goal and two finished
+solutions, exactly one correct,
+over sixteen thousand training
+pairs of everyday physical tasks.
+What the tenth resident adds is
+the paired examination (1.2.882),
+the trick solution (1.2.883), the
+adversarial filter (1.2.884),
+reporting bias (1.2.885), the
+matched surface (1.2.886), the
+pivot word (1.2.887) and the
+convenience choice (1.2.888); no
+foundation is laid and no held
+concept is revised. The
+infrastructure founding deferred
+at Chapter 83 and declined at
+Chapters 84, 88, 89, 90 and 91
+was reweighed under its restated
+condition — a work whose center
+of mass is apparatus itself, no
+table of its own — and declined a
+seventh time: this work has a
+table, and its apparatus — an
+annotation pipeline, a filter —
+exists to build it and is
+discarded with the construction.
+J weighed a twenty-first time and
+not joined: the pair's scores are
+the examined's own, spent at
+grading; the filter's verdicts
+are spent at construction, before
+any judged computation exists;
+and the human majority vote is
+the key itself, not a verdict
+inside a computation — no verdict
+is spent inside any judged
+computation, and 1.2.716 remains
+its only resident (92.2.2). O:
+the pricing of judges; this work
+grades models against a key, and
+prices no judge. AZ: no family
+reports itself; models are
+examined, not chronicled. AX: no
+mathematics presented as strings.
+AV: nothing denoised, and the
+filter discards data without
+guiding a sampling process. AT:
+no trajectory.
+Standoff map for the extension of
+cluster AY (1.2.882-1.2.888): the
+new concepts stand beside the
+country's other tables — the
+breadth examination (1.2.875) and
+the worked examination (1.2.868)
+among them — and against the
+contamination audit (1.2.881),
+which certifies a table after the
+fact where this work's filter
+constitutes the table before it;
+and they reach back to Chapter
+56, whose bibliography queued the
+paper.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -14186,6 +14353,19 @@ and the other six nowhere at all,
 the Twitter archive holds none of
 the seven, and the open web ties
 no author to phext.
+
+Paper 074 (Bisk et al., PIQA:
+Reasoning about Physical
+Commonsense in Natural Language):
+no evidence found of use without
+naming — the held paper text is
+clean on all nine terms, the
+built tracker holds none of the
+five full names before this
+chapter, the Twitter archive
+holds none of the five and not
+the work's name, and the open web
+ties no author to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -37025,6 +37205,310 @@ questions only, and verbatim
 memorization only; a paraphrased
 leak is invisible to it. (Paper
 073, Chapter 91.)"""),
+       ("scroll", """# 1.2.882 — the paired examination
+
+An examination whose item is a
+pair. Each item gives a goal in
+plain words — make an outdoor
+pillow, separate egg whites — and
+exactly two finished solutions,
+of which exactly one is correct;
+the examined never writes
+anything, only chooses. Sixteen
+thousand pairs and more in
+training, some two thousand for
+validation, some three thousand
+held out for test, the splits
+printed as round numbers only.
+Its delta against the examination
+country's held tables is the
+pairing itself. The breadth
+examination (1.2.875) asks one
+question with four options across
+fifty-seven subjects; the worked
+examination's key is a teaching
+text a grader follows. Here the
+unit of knowledge is comparative:
+nothing is asked in the abstract,
+only which of two concrete ways
+of doing a small physical thing
+is the way that works. A model
+can therefore hold a fact and
+still fail the pair, if it cannot
+set the fact against a rival that
+differs by a word — and the
+country's other instruments
+cannot see that failure at all,
+because none of them puts the
+right way and a near-right way
+side by side. What the pairing
+cannot price is production: an
+examined that chooses well may
+still be unable to do, or say,
+the thing itself. (Paper 074,
+Chapter 92.)"""),
+    ("scroll", """# 1.2.883 — the trick solution
+
+The wrong member of the pair,
+authored as a deception. The
+paired examination's (1.2.882)
+incorrect solutions are not noise
+and not sampled negatives: a
+human annotator, having written
+a valid solution, is asked for a
+permutation of it that makes it
+invalid, often subtly — a swapped
+item topically similar but not
+helpful, a negation, a number
+changed, a precondition quietly
+dropped — until the two solutions
+may differ by as little as one
+word, and the work's interface
+carries a diff button because
+even its validators need the
+difference pointed out. The trick
+should sound reasonable and be
+wrong through a misunderstanding
+of preconditions or physics. Its
+delta is against every other
+wrong answer in the country. The
+breadth examination's (1.2.875)
+wrong options are the source
+examinations' own distractors,
+inherited; the synthesis set's
+wrong programs fail by execution.
+This one's wrongness is designed
+against a reader: it prices not
+whether the examined knows the
+right way, but whether it can be
+talked out of it by a plausible
+voice — the failure the work's
+first figure names, machines
+easily fooled. Because the tricks
+are human-authored, the table's
+difficulty is partly a portrait
+of what its annotators found
+deceivable, a bound carried at
+92.1.4. (Paper 074, Chapter 92.)"""),
+    ("scroll", """# 1.2.884 — the adversarial filter
+
+A table constituted by what a
+model cannot see through. Before
+the paired examination (1.2.882)
+is final, the AFLite algorithm
+cleans it: BERT-Large is
+fine-tuned on 5,000 of the
+original examples, embeddings are
+computed for all the rest, and an
+ensemble of linear classifiers,
+trained on random subsets, marks
+every instance whose embeddings
+collectively indicate its label;
+the marked instances are
+discarded as annotation artifacts
+or trivialities. The train,
+development and test folds are
+themselves produced by the
+filter. Its delta is against the
+contamination audit (1.2.881).
+There, an examination audits its
+own key after the fact and
+certifies itself from the pattern
+of its scores; the examined and
+the table both stand already.
+Here the filter acts before any
+examined sits the table, and what
+it removes never becomes data at
+all: the dataset is defined as
+the residue of one model's
+predictability. The construction
+buys its difficulty honestly
+against that model — and binds
+the table to it: whatever
+artifacts that one model's
+embeddings cannot express survive
+by construction, invisible to the
+only instrument that was run.
+Whether the table's difficulty is
+a property of physical
+commonsense or of one model's
+blind spots is Q333. (Paper 074,
+Chapter 92.)"""),
+    ("scroll", """# 1.2.885 — reporting bias
+
+The silence of text about the
+obvious. The work's founding
+diagnosis: physical commonsense
+is rarely written down precisely
+because it is common — facts like
+'it is a bad idea to apply
+eyeshadow with a toothpick' are
+almost never directly reported,
+since no reader needs telling.
+Text corpora, however large,
+therefore omit the physical world
+not at random but by the
+economics of saying: what
+everyone knows goes unsaid, and
+what goes unsaid cannot be
+learned from text. The bias also
+shapes what people produce when
+asked freely: annotators set
+loose on goals reached for
+prototypical solutions and the
+kitchen and the garage, and the
+work had to seed them with
+instruction pages to flatten the
+distribution of objects at all.
+Its delta is against the book's
+other accounts of missing
+knowledge. The chance floor
+(1.2.878) prices an absence in
+the weights below a scale; the
+contamination audit (1.2.881)
+guards against a presence that
+should not count. Reporting bias
+is an absence in the record
+itself, upstream of any model:
+the corpus is a faithful sample
+of what was said, and what was
+said is a biased sample of what
+is known. The paired examination
+(1.2.882) exists to measure the
+size of the hole — and its human
+score, 94.9 against the best
+model's 77.1, is the hole priced.
+(Paper 074, Chapter 92.)"""),
+    ("scroll", """# 1.2.886 — the matched surface
+
+A pair controlled at its surface,
+so the choice cannot be made from
+the surface. In the paired
+examination (1.2.882) the correct
+and incorrect solutions draw on
+nearly the same words: the
+vocabularies overlap by at least
+85 percent in every class the
+work counts — nouns, verbs,
+adjectives, adverbs — and roughly
+60 percent of the pairs in both
+training and validation differ by
+an edit of one or two words. The
+uniques are counted entire:
+6,881 nouns, 2,493 verbs, 2,263
+adjectives, 604 adverbs, 12,241
+in all, shared between the right
+way and the trick (1.2.883). Its
+delta is against tables whose
+wrong answers differ in kind from
+their right ones, where length,
+vocabulary or style can carry the
+label and a model can pass by
+reading the artifact instead of
+the physics — the failure the
+adversarial filter (1.2.884) is
+then needed to remove. Here the
+matching is built in at
+authorship and verified in the
+counting: with the surface held
+still, whatever signal remains
+must run through the words'
+physical content — the properties
+and affordances the top words
+name (dry, clean, hot; small,
+sharp, flat; cut, cover, soak,
+push). The matching has a price,
+carried at 92.1.4: pairs this
+close make the key's own errors
+hard to see, and the work's
+manual inspection finds some
+scored mistakes actually correct.
+(Paper 074, Chapter 92.)"""),
+    ("scroll", """# 1.2.887 — the pivot word
+
+The single word a pair turns on,
+taken as an instrument. Because
+so many of the paired
+examination's items differ by one
+word (1.2.886), the work prices
+its best model per pivot: gather
+the pairs where the two solutions
+differ by the word, and read the
+accuracy on those alone. The
+prices spread widely. 'Spoon' —
+a narrow object, few affordances
+— stands at 90 percent. 'Water'
+— a broad noun with many
+properties and affordances, three
+hundred training pairs turning on
+it — stands at 75, worse than the
+model's average. 'Freeze', a
+verb, stands at 66. Its delta is
+against the aggregate score,
+which averages these apart: the
+same model, on the same table, is
+nearly expert on one word's
+physics and near its floor on
+another's, and the headline
+number cannot say which knowledge
+is missing. The pivot is the
+examination country's finest
+diagnostic grain — finer than the
+lopsided profile's (1.2.877)
+subjects, down at the single
+relation. What it cannot settle
+is the cause: the spread may be a
+representation deficit, broad
+words carrying more world than
+the weights hold, or a property
+of the scoring machine, which
+prices each solution against the
+goal alone and never compares the
+two solutions with each other —
+that pricing is Q334. (Paper 074,
+Chapter 92.)"""),
+    ("scroll", """# 1.2.888 — the convenience choice
+
+A pair whose key is a preference,
+not a fact. The work's second
+figure sorts its examples into
+two kinds: pairs that turn on the
+basic properties of objects —
+flexibility, curvature, being
+porous — and pairs where both
+answers may be technically
+correct, but one is more
+convenient and preferable, and
+the key records that one. This
+stands against the work's own
+statement of its task, that of
+the two solutions exactly one is
+correct (1.2.882): for this class
+of item, correctness is not a
+property of the physical world
+but of a household's convenience,
+and the examined is graded on
+matching the preference. Its
+delta is against every other key
+in the country. The breadth
+examination's key (1.2.875) is
+inherited from certifying bodies;
+the worked examination's key is
+audited and its disagreement
+measured; even the trick
+(1.2.883) is wrong in fact, by a
+precondition or a swapped item.
+The convenience choice is right
+by agreement — closer to the
+human majority vote that produces
+this table's own human score than
+to any fact of physics. How much
+of the table is of this kind the
+work never counts, and what a
+model learns from those items —
+physics, or the annotators'
+convenience — is Q332. (Paper
+074, Chapter 92.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -42971,6 +43455,47 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 074 — the examiner of small
+things. An examiner grew tired of
+asking her candidates what the
+books said, for the books had
+never said the things she most
+wanted to know: nobody writes
+down that a toothpick is a bad
+eyeshadow brush, because nobody
+needs telling. So she gathered
+small tasks from the instruction
+pages people leave for one
+another — how to make, how to
+bake, how to mend — and for each
+she asked her workers to write
+the way that works, and then a
+second way, alike in every word
+they could manage, that quietly
+does not. She threw away every
+pair her own machine could see
+through, and let the machine deal
+the survivors into piles, so that
+what remained was exactly what
+machines found hard. Her human
+candidates, voting together,
+answered nearly everything on the
+one pile she showed them, and she
+left the other pile's cell empty,
+for she had not asked them. Her
+greatest candidate stumbled
+strangely: give him a spoon and
+he was nearly perfect; give him
+water, and he floundered; ask him
+about freezing, and he guessed
+like a schoolboy. And among her
+pairs were some where both ways
+worked, and she marked the more
+convenient one correct, and did
+not count how many. Seven
+concepts (1.2.882-1.2.888);
+Chapter 92.
 
 Paper 073 — the examiner of the
 whole curriculum. An examiner
@@ -50812,6 +51337,53 @@ or the choices' order; and it
 sees verbatim memorization only.
 Home: 91.1.2; concepts 1.2.875,
 1.2.876, 1.2.881.
+[stated]
+
+Paper 074's machines (Chapter 92):
+the pair-scoring machine [stated]
+— for each solution, ASSEMBLE the
+goal, the solution and a [CLS]
+token, SCORE the [CLS] state
+through a linear transformation,
+SOFTMAX over the two scores,
+RETURN the higher. Its named
+gaps: the two solutions are never
+compared inside the model, each
+priced against the goal alone;
+and fine-tuning is unstable, some
+configurations at chance, only
+the best-on-validation reported.
+The annotation machine [stated] —
+SEED annotators with instruction
+pages from six categories, ELICIT
+a goal, a valid solution and a
+trick permutation, QUALIFY above
+80 percent, VALIDATE by other
+annotators, REMOVE the
+low-agreement items. Its named
+gaps: validation deletes the
+expert tail, the commonsense
+boundary set by annotator
+agreement; and the tricks are
+human-authored, the difficulty
+partly a portrait of the
+annotators. The AFLite machine
+[stated] — FINE-TUNE BERT-Large
+on 5,000 examples, EMBED the
+rest, RUN an ensemble of linear
+classifiers on random subsets,
+DISCARD the instances whose
+labels the embeddings indicate,
+PRODUCE the folds from what
+survives. Its named gaps: the
+bias removed is one model's
+portrait, artifacts invisible to
+that model surviving by
+construction; and split identity
+and difficulty entangled, the
+folds the filter's own product.
+Home: 92.1.2; concepts 1.2.882,
+1.2.884, 1.2.885.
 [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
@@ -51232,8 +51804,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 073: 275 state machines
-are held (238 stated, 37 inferred).
+After Paper 074: 278 state machines
+are held (241 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -51694,7 +52266,11 @@ Word Problems', arXiv:2110.14168v2
 Mazeika, Song & Steinhardt,
 'Measuring Massive Multitask
 Language Understanding',
-arXiv:2009.03300v3 — Chapter 91.
+arXiv:2009.03300v3 — Chapter 91. Bisk, Zellers, Le Bras, Gao &
+Choi, 'PIQA: Reasoning about
+Physical Commonsense in Natural
+Language', arXiv:1911.11641v1 —
+Chapter 92.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -51715,7 +52291,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 91.3.1 — 90 of them). The raw
+3.3.1, and so on to 92.3.1 — 91 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -53770,10 +54346,39 @@ concepts, unchanged in standing;
 the pass's trace is its record
 and this entry.
 
+
+
+Paper 074 — PIQA: Reasoning about
+Physical Commonsense in Natural
+Language (Bisk et al.), filed as
+Chapter 92: cluster AY extended
+to ten papers — the examination
+country's smallest table, a goal
+and two solutions, the pair
+itself the unit of examination;
+the infrastructure founding
+weighed under Chapter 84's
+restated condition and declined a
+seventh time; cluster J weighed a
+twenty-first time and not joined,
+the weighing testifying on Q288
+as narrowed at Chapter 84 — the
+boundary holds at the locus: the
+pair's scores are the examined's
+own, spent at grading, the
+filter's verdicts are spent at
+construction before any judged
+computation exists, and no
+verdict is spent inside any
+judged computation. Seven
+concepts (1.2.882-1.2.888), no
+foundation, four questions
+(Q331-Q334).
+
 NEXT: the next restructuring
 pass falls due at Paper 085 or
 900 canonical concepts; questions
-stand open at Q330.
+stand open at Q334.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -57407,8 +58012,32 @@ check (#81, 91.1.6) finds no
 evidence of use without naming
 for any of the seven.
 
-THE COUNT: 448 named researchers and six companies — 418
-across the 73 papers and Fringe F001; 38 named for the studies
+PAPER 074 — Yonatan Bisk, Rowan
+Zellers, Ronan Le Bras, Jianfeng
+Gao, Yejin Choi (five authors;
+all five new to the book). The
+concept ledger stands at
+1.2.882-1.2.888 and the questions
+at Q331-Q334 for this chapter, no
+foundation is laid, and no held
+concept is revised by it. The
+five — Bisk, Zellers, Le Bras,
+Gao, Choi — stand at 1.5.6, new:
+no full name of any of them stood
+in the book before this filing —
+its Gao standings are Leo Gao of
+Paper 065 and the
+evaluation-harness bylines,
+another person entire, and its
+raw 'Choi' strings are 'Choice'
+and 'Choir', which are not the
+name. The author check (#82,
+92.1.6) finds no evidence of use
+without naming for any of the
+five.
+
+THE COUNT: 453 named researchers and six companies — 423
+across the 74 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -57425,10 +58054,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 81 checks stand run
+S002 and the long tail of Study S005. 82 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072 and 073, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073 and 074, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -107249,6 +107878,635 @@ and title head), and twenty-nine
 new, would-be ranks 625 and
 onward; the walk's connection to
 this work remains inbound, from
+Chapter 56."""),
+    ("chapter", """# Chapter 92 — Paper 074: PIQA: Reasoning about Physical Commonsense in Natural Language (Bisk et al.)
+
+THE DELTA. Seven concepts
+(1.2.882-1.2.888), no foundation
+laid, no held concept revised, no
+word coined: CLUSTER AY EXTENDED —
+its tenth paper. The work is the
+examination country's smallest
+instrument: PIQA, a paired
+examination (1.2.882) of physical
+commonsense — a goal in plain
+words, two finished solutions,
+exactly one correct — built
+because reporting bias (1.2.885)
+keeps the physical world out of
+the text the models read. Its
+wrong answers are trick solutions
+(1.2.883), human-authored
+deceptions differing from the
+right way by as little as one
+word; its surface is matched
+(1.2.886), the two solutions
+sharing at least 85 percent of
+their vocabulary, so the choice
+must run through the physics; and
+the whole table is the residue of
+an adversarial filter (1.2.884),
+which discarded whatever one
+model's embeddings could predict
+and produced the folds
+themselves. Humans score 94.9 on
+validation; the best model, 77.1
+on test. What the analysis finds
+is filed around the table: the
+pivot word (1.2.887), accuracy
+priced per single differing word
+— 'spoon' at 90 percent, 'water'
+at 75, 'freeze' at 66 — and the
+convenience choice (1.2.888),
+pairs whose key is a preference
+against the work's own
+exactly-one-correct rule. Cluster
+J weighed a twenty-first time and
+not joined (92.2.2); the
+infrastructure founding declined
+a seventh time. All five authors
+are new to the book. The filing
+carries the count to 888
+canonical concepts; no
+restructuring falls due — Pass
+#41 set the next trigger at Paper
+085 or 900 concepts."""),
+    ("scroll", """# 92.1.2 — State machines
+
+M1, the pair-scoring machine: the
+work's Experiments section. For
+each of the two solutions,
+ASSEMBLE the goal, the solution
+and a special [CLS] token; SCORE
+the [CLS] hidden state through a
+linear transformation; SOFTMAX
+over the two scores and RETURN
+the higher, trained by
+cross-entropy over the two
+options (GPT carrying an added
+language-modeling loss). NAMED
+GAPS: the two solutions are never
+compared inside the model — each
+is priced against the goal alone,
+so the machine cannot represent
+the difference the pair turns on;
+and fine-tuning is unstable, some
+configurations landing at chance,
+with only the best-on-validation
+configuration reported.
+M2, the annotation machine: the
+work's dataset section and its
+HIT figures. SEED annotators with
+instruction pages from six
+categories (costume, outside,
+craft, home, food, workshop);
+ELICIT a goal, a valid solution
+and a trick permutation of it;
+QUALIFY annotators above 80
+percent on well-formedness;
+VALIDATE by other annotators and
+REMOVE the low-agreement items.
+NAMED GAPS: validation deletes
+the expert tail — items removed
+for low agreement were often
+correct but needed expert
+knowledge, so the commonsense
+boundary is set by annotator
+agreement, not by the world; and
+the tricks are human-authored, so
+the table's difficulty is partly
+a portrait of its annotators.
+M3, the AFLite machine: the
+work's artifact-removal section.
+FINE-TUNE BERT-Large on 5,000
+examples of the original dataset;
+EMBED all remaining instances;
+RUN an ensemble of linear
+classifiers on random subsets
+over the embeddings; DISCARD
+every instance whose label the
+embeddings collectively indicate;
+and PRODUCE the train,
+development and test folds from
+what survives. NAMED GAPS: the
+bias removed is one model's
+portrait — artifacts invisible to
+BERT-Large's embeddings survive
+by construction; and split
+identity and difficulty are
+entangled, the folds being the
+filter's own product rather than
+a draw from the annotated pool."""),
+    ("scroll", """# 92.1.3 — The house check
+
+Twenty-three declarations ran
+under the harness and all
+twenty-three pass; twenty-four
+further checks were worked by
+hand (verify_tables.py), and all
+twenty-four pass — three of them
+designed negatives, the check
+working as designed against the
+work's own pages, carried at
+92.1.4: the first table's caption
+overstates its gap, the
+statistics section's token total
+does not follow from its own
+numbers, and the results prose's
+parameter ratio is not the ratio
+of its printed sizes.
+
+The table closes entire. Its
+eight rows stand as printed:
+random chance 50.0 and 50.0;
+majority class 50.5 and 50.4;
+GPT at 124M, 70.9 and 69.2; BERT
+at 340M, 67.1 and 66.8 — the
+worst of the three models on both
+splits, as the text says of a
+dataset built adversarial to it;
+RoBERTa at 355M, 79.2 and 77.1;
+and the human row at 94.9 on
+validation, its test cell empty.
+The prose closes at rounding
+grain: the abstract's 95 percent
+human and ~77 percent model are
+94.9 and 77.1 as printed; the
+'8pt gain' of RoBERTa over GPT is
+7.9 on the test split; 'roughly
+18 points short' is 17.8, the
+human validation score against
+the test score. The counting
+closes: the vocabulary uniques
+sum to 12,241 (6,881 nouns, 2,493
+verbs, 2,263 adjectives, 604
+adverbs); the majority class
+stands above chance on both
+splits, by 0.5 and 0.4; the pivot
+accuracies stand as printed —
+'water' 75 percent, 'spoon' 90,
+'freeze' 66.
+
+The designed negatives stand as
+the check's sharpest findings.
+The caption claims a gap of
+roughly 20 absolute points; the
+largest gap the printed cells
+support is 17.8, and that only
+across splits — 94.9 human on
+validation against 77.1 on test —
+an overshoot of 2.2, the
+same-split validation gap being
+15.7. The statistics section
+claims over 3.7 million lexical
+tokens in the training data; its
+own printed averages — a goal at
+7.8 words, two solutions at 21.3
+words each, 50.4 words a pair —
+over its printed 16,000 training
+pairs give 806,400, and the claim
+exceeds the derivable total by
+2,893,600, a factor of 4.59. And
+the results prose gives RoBERTa
+'twice the number of parameters'
+of GPT; on the printed sizes, 355
+over 124, the ratio is 2.86."""),
+    ("scroll", """# 92.1.4 — Caveats
+
+The splits are printed as round
+numbers only. Over 16,000
+training pairs, ~2K validation,
+~3K test — no exact count stands
+anywhere in the work, so no
+per-split arithmetic can be
+closed against it, and the token
+question (Q331) cannot be settled
+from the work's own pages either:
+the derivable total assumes the
+printed 16,000.
+
+The human score is a validation
+score. Human performance was
+measured on development data, by
+majority vote of annotators
+qualified at 90 percent, and the
+table's human test cell is empty;
+every human–model gap the work
+headlines therefore crosses
+splits — the caption's 'roughly
+20 absolute points' crosses them
+and overstates besides (92.1.3).
+
+The token total does not follow.
+'Over 3.7 million lexical tokens
+in the training data' exceeds
+what the work's own averages and
+count produce by 2,893,600
+(92.1.3); what counting reaches
+it — all splits, subwords, the
+pre-filter pool — the work does
+not say. The filed figure is the
+derivable one.
+
+The reported scores are
+best-of-search. Fine-tuning was
+often unstable, some
+configurations at chance,
+particularly for BERT; the work
+reports the best-scoring
+configuration on validation for
+each model. The filed scores are
+the work's, as printed, and
+cannot be re-run from this desk.
+
+The key carries unmeasured noise
+of its own. The work's manual
+inspection finds some scored
+'mistakes' actually correct, but
+needing a web search to verify;
+it prints no error rate for the
+key, and its convenience class
+(1.2.888) keys preference as
+correctness without a count."""),
+    ("scroll", """# 92.1.5 — Open questions, novelty
+
+Q331, THE TOKEN QUESTION. The
+statistics section claims over
+3.7 million lexical tokens in the
+training data, and the work's own
+printed numbers — goals averaging
+7.8 words, solutions 21.3 words
+each, over 16,000 training pairs
+— derive 806,400, the claim
+standing at 4.59 times the
+derivable total (92.1.3). What
+counting reaches the printed
+figure: all three splits, the
+pre-filter pool, subword tokens?
+The work does not say, and its
+splits are printed as round
+numbers only, so the question
+stands open on its own pages.
+
+Q332, THE CONVENIENCE QUESTION.
+The work's second figure files a
+class of pairs where both answers
+may be technically correct and
+one is more convenient and
+preferable, keyed correct —
+against the task statement's rule
+that exactly one of the two
+solutions is correct (1.2.888).
+How much of the table is of this
+kind, and what does a model learn
+from those items: the physics of
+the world, or the annotators'
+convenience? No count is printed,
+so the share of the key that is
+preference stands unmeasured.
+
+Q333, THE FILTER'S BLINDNESS.
+The adversarial filter (1.2.884)
+removes what BERT-Large's
+embeddings make predictable, and
+produces the folds themselves.
+Artifacts invisible to that one
+model survive by construction.
+Is the table's difficulty a
+property of physical commonsense,
+or of one 2019 model's blind
+spots — and as later models pass
+the filter's model entire, does
+the table stay adversarial, or
+does its difficulty expire with
+the instrument that made it?
+
+Q334, THE RELATIONS QUESTION. The
+pivot prices spread widely —
+'spoon' at 90 percent, 'water' at
+75, 'freeze' at 66 (1.2.887). Is
+the spread a deficit of
+representation, broad words
+carrying more affordances than
+the weights hold? Or is it an
+artifact of the pair-scoring
+machine (92.1.2), which prices
+each solution against the goal
+independently and never compares
+the two solutions with each
+other? A scorer that read the
+pair as a pair would price the
+two apart; no filed work runs it.
+
+NOVELTY BY AUTHOR — Yonatan Bisk:
+True +1 (the house check, 92.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.882-1.2.888, and
+Q331-Q334), Fiction +0.
+NOVELTY BY AUTHOR — Rowan
+Zellers: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Ronan Le
+Bras: True +1, False +0, Unknown
++11, Fiction +0.
+NOVELTY BY AUTHOR — Jianfeng Gao:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Yejin Choi:
+True +1, False +0, Unknown +11,
+Fiction +0.
+All five authors are new to the
+book; their vectors are drawn
+fresh at 1.5.6 (92.1.6)."""),
+    ("scroll", """# 92.1.6 — Author check #82
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 41,051 characters: no
+occurrence of phext, phextura,
+exocortex, mirrorborn, cyoa, sbor
+or bickford, and 'scroll' and
+'coordinate' zero times each.
+(2) The built tracker was scanned
+for all five names: Yonatan Bisk,
+Rowan Zellers, Ronan Le Bras,
+Jianfeng Gao and Yejin Choi occur
+zero times each — no full name of
+any of the five stood in the book
+before this chapter. The surnames
+at word boundary: Bisk, Zellers
+and Choi zero — the raw string
+'Choi' appears only inside
+'Choice' and 'Choir', which are
+not the name; Gao stands
+thirty-eight times, and every
+standing is another person — Leo
+Gao of Paper 065 and the
+evaluation-harness bylines, a
+different researcher entire.
+(3) The Twitter archive (export
+of 2026-11-21) was searched
+entire, as data: none of the five
+names occurs, and neither do
+'piqa', 'physical commonsense' or
+'physical interaction'. (4) The
+open web was searched twice —
+the authors with the work, and
+the authors with phext, exocortex
+and mirrorborn: the first
+surfaces the paper, its arXiv
+record, its AAAI 2020 proceedings
+entry and the authors' own pages;
+the second ties no author to
+phext — its hits are other works
+citing these authors in unrelated
+fields. No tie to phext or to
+Will found for any of the five;
+no use of Will's work without
+naming found."""),
+    ("section", """# 92.2.1 — Synthesis: the way that works, and the way that almost does
+
+[synthesis] The work's move is to
+shrink the examination until it
+fits a kitchen drawer. Not a
+curriculum, not a contest: one
+small goal — apply eyeshadow, make
+a pillow outdoors, separate an
+egg — and two ways of doing it,
+one of which fails in a way only
+the physical world can see. The
+wager underneath is about where
+knowledge lives. The facts this
+table tests are the facts nobody
+writes down (1.2.885): text, the
+models' whole education, is
+silent about them by the
+economics of saying, so a model
+can read everything and still not
+know that a toothpick is a bad
+eyeshadow brush. The table is
+built to make that silence
+measurable, and then hardened
+until the measurement cannot be
+gamed — the wrong way written by
+a person trying to fool you
+(1.2.883), the two ways matched
+word for word until only the
+physics differs (1.2.886), and
+everything a model could already
+see through thrown away before
+the examination opens (1.2.884).
+
+Read against the book, the
+chapter is the examination
+country at its most intimate. Its
+residents before this were
+subjects, contests, olympiads,
+code — knowledge at the scale of
+institutions. This one examines
+the knowledge a child has before
+language, at the scale of hands.
+And it is the country's most
+honest small instrument about its
+own limits: it files its human
+score on one split and leaves the
+other cell empty, it admits its
+scored mistakes are sometimes
+right, and it sorts some of its
+own items under a key that is
+preference rather than fact
+(1.2.888). Its loose threads are
+filed with it: a token total its
+own numbers cannot produce
+(92.1.4), a caption that overstates
+the gap it headlines, and the
+four questions it opens — Q331 on
+the counting, Q332 on the
+convenience key, Q333 on the
+filter's blindness, Q334 on
+whether the failure lives in the
+representations or in a scorer
+that never compares the pair."""),
+    ("scroll", """# 92.2.2 — Cluster placement
+
+AY EXTENDED — the cluster's tenth
+paper. The extension is made on
+the country's own definition, as
+the nine before it were: a fixed
+table of problems and verdicts,
+published as data and judging
+every work that reports against
+it. This work's deliverable is
+exactly such an artifact, and the
+country's smallest: a paired
+examination (1.2.882) of physical
+commonsense, over sixteen
+thousand training pairs and some
+three thousand held out, where
+the residents before it were a
+grader alone, a table audited, a
+coding set, a synthesis set, a
+table whose key is worked, and
+the union table of the whole
+curriculum. What the tenth
+resident adds is the pair as the
+unit of examination, and its
+instruments: the trick solution
+(1.2.883), reporting bias
+(1.2.885), the matched surface
+(1.2.886), the adversarial filter
+(1.2.884), the pivot word
+(1.2.887) and the convenience
+choice (1.2.888); no foundation
+is laid and no held concept is
+revised. The infrastructure
+founding deferred at Chapter 83
+and declined at Chapters 84, 88,
+89, 90 and 91 was reweighed under
+its restated condition — a work
+whose center of mass is apparatus
+itself, no table of its own — and
+declined a seventh time: this
+work ships a dataset and an
+annotation pipeline and a filter,
+but its center of mass is the
+table entire; the apparatus
+exists to build the table and is
+discarded with the construction,
+and the condition is not met.
+
+Cluster J was weighed a
+twenty-first time, at length, and
+not joined. The work holds three
+candidate spendings of verdicts,
+and each misses the standing
+condition — a mechanism consults
+a reference distinct from the
+judged object, for a verdict
+whose evidence lies beyond it,
+spent inside the computation
+(62.2.2, 68.2.2) — at a different
+clause. The pair-scoring softmax
+consults no reference at all: the
+examined's own two scores,
+computed independently against
+the goal, are compared at
+grading, after the run — the
+shape the boundary has declined
+since the country's founding
+papers. The adversarial filter's
+verdicts are spent at
+construction, before any judged
+computation exists: AFLite's
+classifiers judge the items, not
+a run, and their spending makes
+the table rather than steering or
+grading anything inside one —
+Chapter 89's before-the-run form,
+held again. And the human
+majority vote is not a verdict
+spent inside a computation at
+all: it is the key itself, the
+standard the table is graded
+against, standing outside every
+judged run. The weighing
+testifies on Q288 as narrowed at
+Chapter 84: the boundary holds at
+the locus even when the verdicts
+are spent by the table's own
+builders before the first
+examined arrives — and Q323's
+shape, spend the running verdict
+inside a generation, is untouched
+by anything here. 1.2.716 remains
+cluster J's only resident.
+
+The rest of the map, briefly. O,
+the pricing of judges: held apart
+— this work grades models against
+a key; it prices no judge. AT: no
+trajectory is travelled, recurred
+or contrasted. AV: nothing is
+denoised; the filter discards
+data, it guides no sampling
+process. AX: no mathematics is
+presented as strings; the table's
+items are prose about objects.
+AZ: no family reports itself;
+three laboratories' models are
+examined, none chronicled."""),
+    ("section", """# 92.3.1 — References
+
+Yonatan Bisk, Rowan Zellers,
+Ronan Le Bras, Jianfeng Gao &
+Yejin Choi, 'PIQA: Reasoning
+about Physical Commonsense in
+Natural Language',
+arXiv:1911.11641v1 (submitted
+2019-11-26) — the version of
+record, the record carrying no
+later version; published at AAAI
+2020 (DOI 10.1609/aaai.v34i05.
+6239, pp. 7432-7439) — read
+entire: the arXiv HTML (128,765
+bytes, sha256 dbd404092e26dab79
+fc585694a3222c3d0bb48762d8c63c5b
+4734f716ebe4fdc), its extracted
+text the held paper text (41,051
+characters, sha256 080b684e30600
+5d3cf15129c4aef9309b70dc260ef474
+b1cb8c35f1e239684cd), its tables
+extracted by the pre-processor's
+own tables arm — the first table
+kept with its scores, its
+model-name column dropped by the
+extraction and read against the
+held text where its cells are
+spent (92.1.3), the remaining two
+being figure layouts with empty
+cells. The queue record: rank 38
+of the reference frontier, cited
+by Chapter 56's paper in its
+bibliography; the record's fields
+carried the title alone, its
+arXiv ID null, before this pass,
+and stand completed at the
+marking with the identified
+version. Imports: none the book
+holds as filed works — the work
+stands on the era's three model
+families and on the instruction
+pages its annotators were seeded
+with, none filed here; and its
+examination's neighbours in the
+book are the tables of Chapters
+70, 75, 76, 88, 89, 90 and 91 and
+the instruments of Chapters 83
+and 84, none of which it cites —
+it predates most of them. The
+filing's frontier: the work's
+thirty-five references classified
+entire by the named fallback
+after the pre-processor's
+references leg returned none —
+the bibliography is unnumbered,
+author–year — one in-queue by
+exact title (rank 39 of the
+frontier, the Winograd challenge
+at scale), one further in-queue
+first flagged probable by the
+fallback and hand-verified entire
+as a true match (rank 41, the
+sentence-completion work — same
+first author, year and title
+head; the queue record's title
+carries its venue suffix, which
+held the token overlap under the
+gate), and thirty-three new,
+would-be ranks 625 and onward;
+the walk's connection to this
+work remains inbound, from
 Chapter 56."""),
 ]
 
