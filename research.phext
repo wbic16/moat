@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v100 (after Paper 086, 2026-11-25)
+# World-model narrative — v101 (after Paper 087, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3745,6 +3745,47 @@ The theory files as twelve concepts
 (1.2.962-1.2.973); no held concept is
 revised. The concept ledger reaches
 973. Cluster AR stands at six papers.
+
+Hundred-and-fifth walk: the
+substrate (Paper 087, Chapter 105).
+The queue's rank 57 was a work record
+mined from Chapter 54's bibliography
+— 'A. Aizenbud, D. Gourevitch', a
+title carrying extraction noise, its
+journal form standing in the citing
+chapter's own list. The held records
+named it: Avraham Aizenbud and
+Dmitry Gourevitch's 'Schwartz
+functions on Nash manifolds', Int.
+Math. Res. Not. IMRN 2008, no. 5,
+Art. ID rnm155 — the work Chapter 54
+spends as [AG08] for its Borel-lemma
+facts, Lemma 5.5.3 and Corollary
+5.5.4, and the work Paper 085's
+preliminaries rest on, its Schwartz
+sections of tempered bundles
+generalizing this work's Section 5.
+The filing holds the cluster's
+substrate at its source: the
+Schwartz, tempered and generalized
+sections of Nash bundles, the
+restricted topology they live in,
+the operators that test them,
+extension by zero and the
+characterization that makes it an
+isomorphism, the tempered partition
+of unity, extension from closed
+submanifolds, the transversal
+filtration of the supported
+generalized sections — the cited
+lemma and corollary themselves — and
+the Nash tubular neighborhood
+beneath them. The theory files as
+eleven concepts (1.2.974-1.2.984);
+no held concept is revised. The
+concept ledger reaches 984, crossing
+the 980 line. Cluster AR stands at
+seven papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5060,7 +5101,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7533,6 +7574,33 @@ Paper 086 — Noriyuki
   five questions (Q384-Q388),
   six machines. The concept
   ledger reaches 973.
+Paper 087 — Avraham
+  Aizenbud and Dmitry
+  Gourevitch (2008),
+  'Schwartz functions on
+  Nash manifolds', Int.
+  Math. Res. Not. IMRN
+  2008, no. 5, Art. ID
+  rnm155 — identified from
+  the queue's rank-57 work
+  record (w:aizenbud|2008),
+  the form Chapter 54's
+  bibliography cites as
+  [AG08], its Lemma 5.5.3
+  and Corollary 5.5.4 spent
+  by that chapter's body
+  and its definitions
+  standing under Paper
+  085's preliminaries;
+  filed as Chapter 105,
+  cluster AR's seventh
+  paper. Eleven concepts
+  (1.2.974-1.2.984), no
+  revision, no foundation,
+  five questions
+  (Q389-Q393), five
+  machines. The concept
+  ledger reaches 984.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9982,7 +10050,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (973 canonical concepts after Paper 086)
+CLUSTERS (984 canonical concepts after Paper 087)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12418,7 +12486,35 @@ chapter's language presupposes, and
 the pole-removal engine of Chapter
 101 stands revealed as this work's
 Section 4, built in 2012 for the
-induced case.
+induced case.Paper 087 extends the cluster (Chapter
+105): 1.2.974 Schwartz functions on a
+Nash manifold; 1.2.975 tempered
+functions; 1.2.976 generalized Schwartz
+functions; 1.2.977 the restricted
+topology; 1.2.978 Nash differential
+operators; 1.2.979 extension by zero;
+1.2.980 the characterization of
+Schwartz functions on an open subset;
+1.2.981 the tempered partition of
+unity; 1.2.982 extension from closed
+Nash submanifolds; 1.2.983 the
+filtration of supported generalized
+sections; 1.2.984 the Nash tubular
+neighborhood — the function theory
+the cluster's representation theory
+stands on, filed at its source: the
+work Chapter 54's bibliography
+carries as [AG08] and its body spends
+for the Borel-lemma facts, Lemma
+5.5.3 and Corollary 5.5.4, and the
+work Paper 085's preliminaries rest
+on for their Schwartz sections. The
+cluster's descent is complete in
+shape: beneath the Jacquet-module
+floor (Chapter 104) stands the
+substrate itself — the spaces, the
+topology and the devissage every
+chapter since the founding presupposes.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -16862,6 +16958,22 @@ the reference [1] inside Chapter
 concept scrolls — and the author's
 full name nowhere at all). Check
 #94: NO EVIDENCE (104.1.6).
+
+— and Paper 087's none (Avraham
+Aizenbud and Dmitry Gourevitch: new
+names to the book in full, no prior
+standing to check against beyond the
+archive and the web; the work itself
+stood in the book before its filing
+— as queue rank 57 out of Chapter
+54's bibliography, as the reference
+[2] inside Chapter 101, and as the
+reference [1] inside Chapter 103,
+its definitions standing under the
+later chapter's preliminaries — and
+the authors' full names nowhere at
+all). Check #95: NO EVIDENCE
+(105.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -43220,6 +43332,454 @@ and the work's Remark A.1 leaves the
 tempered spaces' dependence on the
 chosen compactification open (Q384).
 (Paper 086, Chapter 104.)
+# 1.2.974 — Schwartz functions on a Nash manifold
+
+For an affine Nash manifold M and a
+Nash vector bundle E over it, a
+smooth section phi of E is Schwartz
+when Dphi is bounded for every Nash
+differential operator D on E
+(Definition 4.1.1); S(M, E) carries
+the Frechet topology of the
+seminorms sup norm of Dphi, and is a
+Frechet space (Corollary 4.1.2). The
+test may be run on algebraic
+operators alone: if M is embedded
+closed in affine space and E is
+trivialized, boundedness under the
+algebraic differential operators of
+the embedding already gives Schwartz
+(Proposition 4.1.1) — so for affine
+space the space so defined is the
+classical Schwartz space (Corollary
+4.1.3). For an abstract Nash
+manifold the definition is glued:
+over a finite trivialization cover,
+S(M, E) is the image of the direct
+sum of the local Schwartz spaces
+under summation (Definition 5.1.2),
+and the result does not depend on
+the cover. For compact M the three
+classical spaces coincide:
+S(M, E) = T(M, E) = C^infty(M, E)
+(Theorem 5.3.1). The space is the
+theory's ground floor: tempered
+functions act on it by
+multiplication (1.2.975), its dual
+side carries the generalized
+functions (1.2.976), and Paper 085's
+Schwartz sections of tempered
+bundles are its descendant
+construction, built from linear
+families up. (Paper 087, Chapter
+105.)
+# 1.2.975 — Tempered functions on a Nash manifold
+
+A smooth function alpha on an affine
+Nash manifold M is tempered when,
+for every Nash differential operator
+D, the function D alpha is
+majorated by a Nash function on M:
+there is a Nash function f with
+|D alpha| at most f pointwise
+(Definition 4.2.1). The tempered
+functions form a unitary algebra
+T(M) (Lemma 4.2.3), and they act on
+the Schwartz space: for alpha
+tempered and phi Schwartz, the
+product alpha phi is Schwartz
+(Proposition 4.2.1) — T(M) is the
+multiplier ring the whole theory is
+a module over, and the tempered
+partition of unity (1.2.981) is
+built inside it. On an abstract Nash
+manifold temperedness is tested
+locally, over a finite
+trivialization cover (Section 5.1),
+and the tempered sections of a Nash
+bundle are defined the same way.
+The name is a warning as much as a
+definition: this tempered is not
+Harish-Chandra's — the work's Remark
+1.6.1 records that its Schwartz
+space does not coincide with the
+Harish-Chandra Schwartz space even
+for the multiplicative group.
+Whether temperedness can instead be
+characterized by the multiplier
+property itself — alpha smooth with
+alpha S(M) inside S(M) — the work
+asserts provable and neither uses
+nor proves (Q390). (Paper 087,
+Chapter 105.)
+# 1.2.976 — Generalized Schwartz functions
+
+The dual side of the theory. For a
+Nash manifold M and a Nash vector
+bundle E, write E-tilde for the
+twisted dual bundle E* tensor D_M,
+D_M the bundle of densities; the
+generalized Schwartz functions are
+the continuous dual of the Schwartz
+sections of the twist:
+G(M, E) = (S(M, E-tilde))* (Sections
+1.2 and 5.1) — distributions, but
+built on Schwartz sections rather
+than on compactly supported ones.
+The construction exists to repair a
+failure of the classical theory,
+the work's stated main motivation:
+for the circle and an open arc U in
+it, the quotient of the classical
+distributions on the circle by those
+supported off U is the dual of the
+Schwartz functions on U, not the
+distributions on U — the quotient
+property fails, and with it every
+devissage by support. For the
+generalized functions the quotient
+holds: G(M)/G(M)_Z is G(U) for U the
+complement of a closed Z (Corollary
+5.4.4, on the characterization
+1.2.980). As a sheaf over the
+restricted topology (1.2.977) G_M
+is flabby, where the Schwartz
+sections form a cosheaf; the
+supported spaces G(M, E)_Z carry
+the transversal filtration of
+1.2.983, the pair of statements
+Chapter 54 spends for its
+Borel-lemma facts. (Paper 087,
+Chapter 105.)
+# 1.2.977 — The restricted topology
+
+The topology the theory is forced to
+live in, taken from Delfs and
+Knebusch's work on locally
+semi-algebraic spaces (Section 3.2).
+On a Nash manifold M the open sets
+of the restricted topology are the
+open semi-algebraic subsets of M,
+and they are closed under finite
+unions and finite intersections
+only — an arbitrary union of open
+semi-algebraic sets need not be
+semi-algebraic, so covers in this
+topology are finite by design. A
+sheaf, resp. cosheaf, over M is a
+sheaf, resp. cosheaf, over this
+restricted topology (Definition
+3.2.1); the tempered and generalized
+functions form sheaves over it and
+the Schwartz sections a cosheaf
+(Sections 5.3-5.4, Appendix A.4),
+the cosheaf property being exactly
+what the tempered partition of unity
+(1.2.981) buys. The finiteness is
+load-bearing, not a defect: Nash
+geometry admits no infinite
+semi-algebraic partitions, and the
+theory is built to need none. One
+price is recorded in the work
+itself: a subset of M has no
+closure in general in this topology
+(Remark 3.2.1) — though an open set
+of the restricted topology does have
+one, its closure being the smallest
+Zariski closed set containing it
+(Proposition A.2.6). Supports,
+filtrations and devissage in this
+theory are therefore always taken
+at a chosen closed set, never at a
+closure the space does not provide.
+(Paper 087, Chapter 105.)
+# 1.2.978 — Nash differential operators
+
+The measuring instrument of the
+theory (Section 3.5). A Nash
+differential operator on a Nash
+vector bundle E over an affine Nash
+manifold M is an operator in the
+algebra generated by multiplication
+by Nash functions and derivations
+along Nash vector fields; the
+Schwartz condition (1.2.974) and
+the tempered condition (1.2.975)
+are both quantified over this
+algebra — boundedness, resp.
+majoration, under every one of its
+members. The algebra is smaller
+than it looks: for M embedded closed
+in affine space, the Nash operators
+are generated over the Nash
+functions N(M) by the algebraic
+differential operators of the
+embedding (Lemma 3.5.5), and this
+reduction is what lets the infinite
+Schwartz test collapse to the
+algebraic operators of a closed
+embedding (Proposition 4.1.1, the
+boundedness machine of 105.1.2).
+The operators are also the theory's
+scalpel: transversal derivatives
+along a closed submanifold —
+derivatives in the normal directions
+— are what stratify the supported
+generalized sections in the
+filtration of 1.2.983, and the
+restriction maps of the extension
+theorems (1.2.982) are statements
+about which jets, which finite
+strings of derivatives at a point or
+along a submanifold, a Schwartz or
+tempered section can be made to
+carry. (Paper 087, Chapter 105.)
+# 1.2.979 — Extension by zero of Schwartz functions
+
+The theory's first theorem-shaped
+fact (Section 4.3): if U is an open
+semi-algebraic subset of an affine
+Nash manifold M and phi is a
+Schwartz function on U, then the
+extension of phi by zero outside U
+is a Schwartz function on M, and it
+vanishes with all its derivatives
+outside U (Proposition 4.3.1). The
+content is at the boundary: a
+Schwartz function on U can blow up
+as it approaches a boundary point z
+of U in M, and the extension is
+smooth across z only because the
+Schwartz decay defeats the blow-up.
+The proof's engine is a division
+lemma (Lemma 4.3.2): if a smooth
+function vanishes near z and its
+derivative in one coordinate stays
+bounded after division by F_z^2,
+the squared distance-like Nash
+function vanishing at z, then the
+function divided by the coordinate
+itself stays smooth — division by
+the defining function of the
+boundary is bought with two powers
+of vanishing. Iterated, this gives
+extension by zero first for a
+half-space-like step and then for
+general U. The fact is the local
+form of the characterization of
+Schwartz functions on an open
+subset (1.2.980), and it is the
+property the whole generalized
+theory (1.2.976) is built to dualize:
+a Schwartz function lives on its
+open set and extends, so a
+generalized function restricts.
+(Paper 087, Chapter 105.)
+# 1.2.980 — The characterization of Schwartz functions on an open subset
+
+The theory's hinge (Section 5.4).
+Let U be an open semi-algebraic
+subset of a Nash manifold M, Z its
+complement, and W_Z the space of
+Schwartz sections on M vanishing
+with all their derivatives on Z.
+Then restriction to U and extension
+by zero are inverse isomorphisms
+between S(U) and W_Z: a Schwartz
+section on M comes from U exactly
+when it is flat on Z (Theorem
+5.4.1; for sections of a Nash bundle
+E, Theorem 5.4.3). Two structural
+consequences are drawn at once
+(Corollary 5.4.4): extension by zero
+is a closed embedding of Frechet
+spaces — the cosheaf S_M is flabby —
+and restriction of generalized
+sections G(M, E) -> G(U, E) is onto
+— the sheaf G_M is flabby — the
+quotient property whose failure for
+classical distributions motivated
+the whole construction (1.2.976).
+The theorem is proved for affine M
+in Section 4 (Theorems 4.5.1 and
+4.5.2) and carried to general M by
+the tempered partition of unity
+(1.2.981); the work's Remark 5.4.5
+records that ideas of the proof are
+taken from Casselman's unpublished
+manuscript on the Bruhat filtration,
+which stands on this filing's
+frontier (Q393). One softness is
+named in the work itself: the
+inverse map's continuity comes from
+the Banach open mapping theorem,
+not from the construction (Remark
+5.4.6). (Paper 087, Chapter 105.)
+# 1.2.981 — The tempered partition of unity
+
+The gluing engine (Sections 4.4 and
+5.2, Appendix A.3). Let U_1, ..., U_k
+be a finite cover of a Nash manifold
+M by open semi-algebraic sets. Then
+there are tempered functions
+alpha_1, ..., alpha_k on M with
+alpha_1 + ... + alpha_k = 1 and
+alpha_i phi in S(U_i) for every
+Schwartz phi on M: a partition of
+unity subordinate to the cover,
+tempered rather than merely smooth
+(Theorem 4.4.1 for affine M, Theorem
+5.2.1 in general). Temperedness is
+the point: an ordinary smooth
+partition would multiply a Schwartz
+function out of the Schwartz space;
+a tempered one multiplies inside it
+(1.2.975), so local Schwartz data
+can be cut, moved and reassembled
+without leaving the category. The
+construction runs through the basic
+collections of Appendix A.3 — a
+basic open is M_F, the locus where
+a finite set F of Nash functions is
+everywhere positive, and every
+finite semi-algebraic cover refines
+to a basic one carrying such a
+partition (Proposition A.3.4). This
+is the machine under the cosheaf
+property of S_M, under the passage
+from affine to abstract manifolds in
+the characterization 1.2.980, and
+under the localization step of the
+extension theorems 1.2.982. Whether
+the basic opens M_F form a basis of
+the topology for non-affine M the
+authors state they do not know
+(Q389). (Paper 087, Chapter 105.)
+# 1.2.982 — Extension from closed Nash submanifolds
+
+The work's first stated result
+(Result 1.1.1 = Theorems 4.6.1 and
+4.6.2). Let Z be a closed Nash
+submanifold of an affine Nash
+manifold M. Then the restriction
+maps S(M) -> S(Z) and T(M) -> T(Z)
+are onto: every Schwartz, resp.
+tempered, function on Z is the
+restriction of one on M. More, the
+extensions can be chosen with jet
+control: given a point z of M and a
+Schwartz or tempered function on Z
+vanishing with all its derivatives
+at z (when z lies on Z), the
+extension to M can be chosen
+vanishing with all its derivatives
+at z as well. The proof runs in
+three cases (Section 4.6): the
+product case M = Z x R, where the
+extension is built from a fixed
+Schwartz bump in the normal
+variable; the tubular case, where M
+is the total space of Z's normal
+bundle and the product construction
+is transported along the bundle
+structure; and the general case,
+reduced to the tubular one by the
+Nash tubular neighborhood (1.2.984)
+and localized by the tempered
+partition of unity (1.2.981). The
+theorem is the extension half of
+the theory's devissage: what
+1.2.983 stratifies on the dual side
+— the generalized sections supported
+on Z — this theorem supplies on the
+function side, the surjectivity
+that makes restriction a quotient.
+(Paper 087, Chapter 105.)
+# 1.2.983 — The filtration of supported generalized sections
+
+The devissage itself (Section 5.5),
+and the exact pair of statements
+Chapter 54 spends for its
+Borel-lemma facts, exhaustivity
+included: '[AG08, Lemma 5.5.3 and
+Corollary 5.5.4]'. Let Z be a closed
+Nash submanifold of M with normal
+bundle N and conormal bundle CN. For
+each i, differentiation i times in
+the normal directions — the i-th
+transversal derivative — maps the
+supported generalized sections onto
+the Schwartz sections of the i-th
+symmetric power of the conormal
+bundle: every member of
+S(Z, S^i(CN)) is the i-th
+transversal derivative of a
+supported generalized section
+(Lemma 5.5.3). Hence
+the space G(M, E)_Z of generalized
+sections supported on Z is filtered
+by transversal degree, and the
+filtration's factors are generalized
+sections on Z itself, twisted:
+gr_i is G(Z, E|_Z tensor S^i(N_Z^M)
+tensor D_M|_Z tensor D_Z*)
+(Corollary 5.5.4) — a supported
+generalized section is, degree by
+degree, an ordinary generalized
+section of the submanifold carrying
+a polynomial in the normal
+directions. The corollary is the
+Borel lemma of this theory: jets
+across Z are exhausted by the
+filtration, no transversal order is
+skipped and none is missing, which
+is precisely the exhaustivity the
+citing chapter imports. The work's
+Remark 5.4.5 records that the
+corollary appeared in a similar
+form in Casselman's unpublished
+work on the Bruhat filtration
+(Q393). (Paper 087, Chapter 105.)
+# 1.2.984 — The Nash tubular neighborhood
+
+The geometric engine (Section 3.6).
+A closed Nash submanifold Z of a
+Nash manifold M has a tubular
+neighborhood of Nash type: there is
+a strictly positive Nash function
+epsilon on Z and a Nash open
+neighborhood U of Z in M such that
+U is Nash diffeomorphic to the part
+of the normal bundle N_Z^M cut out
+by epsilon — the vectors of length
+below epsilon(z) at each z
+(Theorem 3.6.2). The radius is a
+Nash function, not a constant: the
+neighborhood may narrow where the
+geometry demands, but it narrows
+semi-algebraically, inside the
+category. The neighborhood can
+further be chosen disjoint from any
+closed Y disjoint from Z (Corollary
+3.6.3), so tubes around disjoint
+closed submanifolds can be kept
+apart. Everything local in the
+theory is bought here: the
+extension theorems (1.2.982) reduce
+the general closed submanifold to
+the total space of its normal
+bundle along this diffeomorphism,
+and the transversal filtration
+(1.2.983) differentiates in the
+normal directions the tube
+trivializes. In the smooth category
+the tubular neighborhood is
+classical; here both the radius and
+the identifying map are Nash, so the
+tube is an object of the theory's
+own category, and the reductions
+spent on it never leave Nash
+geometry. (Paper 087, Chapter 105.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -49041,6 +49601,27 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 087 draws no vectors and updates
+none. Avraham Aizenbud and Dmitry
+Gourevitch enter undrawn, awaiting a
+first drawing of their own. The book
+holds them first as the authors of
+the function theory the comparison
+cluster presupposes — their Lemma
+5.5.3 and Corollary 5.5.4 spent by the
+founding chapter for its Borel-lemma
+facts fifty-one chapters before their
+own chapter arrived, their Section 5
+standing under Paper 085's
+preliminaries, their names carried as
+initials in three chapters'
+bibliographies while the work waited
+at the queue's rank 57. This filing's
+increments are carried whole by each
+author (True +1, Unknown +16) on the
+standing basis, awaiting a first
+drawing of the new shape.
 
 Paper 086 draws no vectors and updates
 none. Noriyuki Abe enters undrawn,
@@ -57702,6 +58283,8 @@ Paper 084's machines (Chapter 102): the two-filtration descent machine (the comp
 Paper 085's machines (Chapter 103): the coinvariant machine (Theorem 1.4's identity won for the trivial representation by a dimension count through de Rham cohomology, tensored to every Frechet module, converted from the Lie algebra action to (g − 1)-sums by Dixmier-Malliavin, and split over the group's components); the resolution machine (a representation presented by its integration surjection, resolved by relatively projective terms under strong arrows, coinvariants taken degreewise as Frechet spaces, homology read off independent of the resolution — its Hausdorffness left open outside finite dimension); the Shapiro machine (a subgroup representation produced to the group, its resolution produced termwise with exactness and relative projectivity preserved, its coinvariants identified with the subgroup-side complex by Frobenius reciprocity, every identification carrying its modular characters); the de Rham resolution machine (the trivial representation resolved by the extended de Rham complex of G/K with Schwartz coefficients, tensored with the representation, its coinvariants computed termwise to the (g, K)-complex — the theory's central identification); the Borel filtration machine (the boundary quotient filtered by order of vanishing, its graded pieces moved to stabilizers by Shapiro's lemma, vanishing and finiteness checked degree by degree, the limit taken by Mittag-Leffler, the orbits of the closed complement peeled one at a time).
 
 Paper 086's machines (Chapter 104): the Bruhat filtration machine (the induced representation filtered by support on the closed Bruhat cell unions, restricted injectively to tempered distributions on each open cell, and modeled by normal derivatives of polynomial densities — an inclusion at this stage, equality waiting on Section 4); the analytic-continuation machine (a model element paired against the induced sections over the cell, the integral convergent for Re lambda large, continued meromorphically with its poles priced by the Knapp-Stein intertwining operators, and deformed along lambda + t rho with its equations preserved); the pole-removal machine (a meromorphic deformation's Laurent coefficients read off one filtration step down, each deformed holomorphically by induction on the cell, subtracted to drop the pole order, induction on the order closing at a holomorphic deformation); the twisting machine (a module twisted by w, localized at the shifted root vectors e_j - eta(e_j) along the ideal-chain ordering, and tensored with the bimodule S_{w, eta} — its canonicity a proved theorem, not a form); the dual-transport machine (the untwisted Jacquet module dualized over its h-finite part, its eta-torsion extracted, the composite identified with J^eta_* and the filtration transported quotient by quotient — proved by reduction to the nondegenerate case through the parabolic of eta's support); the Whittaker counting machine (the quotients' Whittaker spaces computed on the model as pure tensors, the exact sequences split by infinitesimal-character separation, and the dimensions summed over the admissible Weyl elements, collapsing to a Weyl count times one dimension at finite-dimensional sigma).
+
+Paper 087's machines (Chapter 105): the boundedness test (a smooth section tested against every Nash differential operator, the infinite test reduced by a closed affine embedding to its algebraic operators, on which the classical Schwartz space is recovered); the extension-by-zero machine (a Schwartz section on an open semi-algebraic set extended by zero across its boundary, the division lemma spending two powers of the boundary function per derivative, the arising sections exactly those flat on the complement — its inverse's continuity borrowed from the open mapping theorem, as the work itself records); the partition-of-unity machine (a finite semi-algebraic cover refined to a basic cover, tempered functions summing to one and multiplying Schwartz sections into the cover's pieces — finite covers only, the restricted topology admitting no other kind); the tubular extension machine (a Schwartz or tempered function on a closed submanifold extended through the product case, the normal-bundle case and localization, its jets at a chosen point preserved); the devissage machine (the generalized sections supported on a closed submanifold filtered by transversal degree, each factor read on the submanifold itself with polynomial normal coefficients — the Borel lemma of the theory, run on a chosen closed set because the space provides no closures).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -58121,42 +58704,46 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 086
+# 1.6.5 — The tally at Paper 087
 
-THE REGISTRY: 2,236 entries. True 648
-(stipulated 454, verified 194); Unknown
-1,579 (attributed 1,434, open 76,
-synthesis 67, estimate 2); False 2;
+THE REGISTRY: 2,256 entries. True 650
+(stipulated 454, verified 196); Unknown
+1,597 (attributed 1,450, open 77,
+synthesis 68, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.973 — 973 canonical concepts over
-381 foundations. State machines: 330
-held (293 stated, 37 inferred).
+1.2.984 — 984 canonical concepts over
+381 foundations. State machines: 335
+held (298 stated, 37 inferred).
 
-THE RESEARCHERS: 482 named and six
-companies; 454 stand across the eighty-
-six papers. Paper 086's increment: one
-new name — Noriyuki Abe enters with
-this filing, the author of the
-orbitwise description the comparison
-cluster's filtration language
-presupposes, his work standing in the
-book before him as a queue record out
-of the founding chapter's bibliography
+THE RESEARCHERS: 484 named and six
+companies; 456 stand across the
+eighty-seven papers. Paper 087's
+increment: two new names — Avraham
+Aizenbud and Dmitry Gourevitch enter
+with this filing, the authors of the
+function theory the comparison
+cluster's ground presupposes, their
+work standing in the book before them
+as a queue record out of the founding
+chapter's bibliography, as the second
+reference inside Paper 083's chapter,
 and as the first reference inside
-Paper 083's chapter. The increments
-(True +1, Unknown +17) are carried
-whole by the author, on the standing
-basis (twelve concepts attributed,
-five questions open, the house check
-verified).
+Paper 085's, its preliminaries resting
+on their definitions. The increments
+(each: True +1, Unknown +16) are
+carried whole by each author, on the
+standing basis (eleven concepts
+attributed, five questions open, the
+house check verified).
 
-Paper 086 draws no vectors and updates
-none. Noriyuki Abe enters undrawn,
-awaiting his first drawing. This
-filing's increments are carried whole
-by the author (True +1, Unknown +17)
-on the standing basis, awaiting a
-first drawing of the new shape.
+Paper 087 draws no vectors and updates
+none. Aizenbud and Gourevitch enter
+undrawn, awaiting their first
+drawings. This filing's increments
+are carried whole by the authors
+(each: True +1, Unknown +16) on the
+standing basis, awaiting a first
+drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -58766,7 +59353,31 @@ entire: every reference read from the
 held text and probed against the
 queue by title and by author-and-
 year, with two near-misses recorded
-at 104.3.1.
+at 104.3.1. Paper 087's frontier (105.3.1): thirteen
+references — two already queued
+(rank 144 — Bochnak-Coste-Roy's Real
+Algebraic Geometry; and rank 59 —
+Casselman-Hecht-Milicic's Bruhat
+filtrations and Whittaker vectors, the
+third member of Chapter 54's own spend
+and the comparison Q391 is filed
+beside), none already filed, eleven
+new at would-be ranks 669-679 (the
+authors' own Gelfand-pair paper with
+Sayag, Casselman's Schwartz space of
+Gamma\G, Casselman's unpublished
+Bruhat filtration, du Cloux,
+Delfs-Knebusch, Harish-Chandra's
+automorphic forms, Kashiwara-Schapira,
+Malgrange, Morando, Prelli, and
+Shiota's Nash manifolds). The refs leg
+returned 0 on the alpha-keyed
+bibliography, so the frontier stands
+hand-built entire: every reference
+read from the held text and probed
+against the queue by title and by
+author-and-year, with two near-misses
+recorded at 105.3.1.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -58787,7 +59398,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 104.3.1 — 103 of them). The raw
+3.3.1, and so on to 105.3.1 — 104 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -61326,11 +61937,51 @@ version itself — no arXiv form
 exists — and the concept ledger
 reaches 973.
 
-NEXT: the next restructuring pass
-falls due at Paper 105 or 980
-canonical concepts; the next paper
-is Paper 087; questions stand open
-at Q388.
+17. Paper 087 (Chapter 105) — Aizenbud
+and Gourevitch, 'Schwartz functions
+on Nash manifolds', Int. Math. Res.
+Not. IMRN 2008, no. 5: cluster AR
+extended to seven papers — the work
+Chapter 54's bibliography carries as
+[AG08] and its body spends for the
+Borel-lemma facts (Lemma 5.5.3,
+Corollary 5.5.4), and the work Paper
+085's preliminaries rest on, filed at
+its source: the Schwartz, tempered
+and generalized sections of Nash
+bundles, the restricted topology, the
+Nash differential operators,
+extension by zero and its
+characterization, the tempered
+partition of unity, extension from
+closed submanifolds, the supported
+sections' transversal filtration, and
+the Nash tubular neighborhood; no
+held concept revised (1.2.958,
+1.2.959, 1.2.955 and 1.2.960 weighed
+and held — each states its own
+paper's construction truly, and this
+work's cited pair is the dual side
+of the scroll it was weighed
+against); cluster J weighed a
+thirty-fourth time and not joined —
+definitions, extensions and
+stratifications that construct their
+object, not verdicts consulted inside
+a judged computation. Eleven concepts
+(1.2.974-1.2.984), no revision, no
+foundation, five questions
+(Q389-Q393). The version of record
+is arXiv:0704.2891v3, the text of the
+journal article, and the concept
+ledger reaches 984 — across the 980
+line.
+
+NEXT: Restructuring Pass #46 stands
+due before Paper 088, the 980-concept
+line crossed by Paper 087's filing;
+the next paper is Paper 088;
+questions stand open at Q393.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -65291,8 +65942,10 @@ PAPER 085 — Yangyang Chen & Binyong Sun (two authors; both new to the book). E
 
 PAPER 086 — Noriyuki Abe (one author; new to the book by full name — the surname stood in the book before this filing only inside this work's own citations). Each author, carried whole: True +1, Unknown +17 (twelve concepts, five questions).
 
-THE COUNT: 482 named researchers and six companies — 454
-across the 86 papers and Fringe F001; 38 named for the studies
+PAPER 087 — Avraham Aizenbud and Dmitry Gourevitch (two authors; both new to the book by full name — the surnames stood in the book before this filing only inside this work's own citations). Each author, carried whole: True +1, Unknown +16 (eleven concepts, five questions).
+
+THE COUNT: 484 named researchers and six companies — 456
+across the 87 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -65309,10 +65962,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 94 checks stand run
+S002 and the long tail of Study S005. 95 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085 and 086, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086 and 087, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -124941,3 +125594,746 @@ Chapter 54 was filed. The next
 restructuring pass falls due at
 Paper 105 or 980 canonical concepts;
 the concept ledger stands at 973.
+# Chapter 105 — Paper 087: Schwartz functions on Nash manifolds (Aizenbud & Gourevitch)
+
+Avraham Aizenbud and Dmitry
+Gourevitch (Faculty of Mathematics
+and Computer Science, The Weizmann
+Institute of Science, Rehovot,
+Israel), 'Schwartz functions on Nash
+manifolds', Int. Math. Res. Not.
+IMRN 2008, no. 5, Art. ID rnm155,
+37 pp. — the version of record is
+arXiv:0704.2891v3 [math.AG], 5 Dec
+2007, the final arXiv version, the
+text of the journal article: v1 was
+submitted 23 Apr 2007 and v2 on
+26 Apr 2007, v3 is the last revision
+and no later version exists, and all
+three citing records in the book
+cite the journal form this text
+carries. Keywords as printed:
+Schwartz functions, tempered
+functions, generalized functions,
+distributions, Nash manifolds. The
+acknowledgements thank Joseph
+Bernstein, to whom the results were
+communicated before the authors knew
+of du Cloux's earlier work on the
+affine case. Queue rank 57 — a work
+record, key w:aizenbud|2008, its
+title carrying extraction noise
+('...manifolds , Int') and its
+authors standing as 'A. Aizenbud,
+D. Gourevitch', mined from Chapter
+54's ground: the citing chapter's
+bibliography carries the work in
+journal form as [AG08], and its body
+spends it once, beside Paper 085's
+propositions, for the Borel-lemma
+facts including exhaustivity —
+'These facts, including
+exhaustivity, follow from the Borel
+lemma; see [AG08, Lemma 5.5.3 and
+Corollary 5.5.4], [CS21,
+Propositions 8.2-8.3], and [CHM00,
+Section 2]'. Paper 083's chapter
+carries the work as its bibliography
+reference [2] in the same journal
+form; Paper 085's chapter carries it
+as its reference [1], and Paper
+085's preliminaries rest on it,
+defining Schwartz sections of
+tempered vector bundles by
+generalizing this work's Schwartz
+sections of Nash bundles at its
+Section 5. HELD SCOPE: ENTIRE — the
+arXiv PDF fetched once (372,377
+bytes, sha256 d99d32c8...), its
+extraction held whole (88,541 bytes,
+1,622 lines, sha256 02f05cb0...),
+read entire: five sections, an
+appendix in four parts,
+acknowledgements, references. The
+delta of this filing: eleven
+concepts (1.2.974-1.2.984), five
+questions (Q389-Q393), five stated
+machines, no foundation, no revision
+(105.2.2) — and the concept ledger
+crosses the 980 line inside the
+filing, at its seventh concept.
+# 105.1.2 — The formal core: five stated machines
+
+THE SETTING AND THE THEOREMS. A Nash
+manifold is a semi-algebraic smooth
+manifold with semi-algebraic
+transition maps; over it the work
+builds three spaces of sections of a
+Nash vector bundle E — the Schwartz
+sections S(M, E), bounded under
+every Nash differential operator
+(1.2.974); the tempered sections
+T(M, E), majorated by Nash functions
+under the same operators (1.2.975);
+and the generalized sections
+G(M, E), the dual of the Schwartz
+sections of the twisted bundle
+(1.2.976) — all inside the restricted
+topology (1.2.977), where covers are
+finite and the operators of 1.2.978
+are the measuring instrument. The
+affine theory (Section 4) proves
+extension by zero (1.2.979), the
+tempered partition of unity
+(1.2.981), the restriction theorems
+for tempered functions and the
+characterization of Schwartz
+functions on an open subset, and the
+extension theorems from closed
+submanifolds (1.2.982). The general
+theory (Section 5) glues the
+definitions over finite covers,
+carries the characterization to
+arbitrary M (1.2.980), and closes
+with the devissage: the supported
+generalized sections filtered by
+transversal degree, their factors
+living on the submanifold itself
+(1.2.983) — the pair of statements
+the citing chapter spends. Five
+stated state machines are drawn out.
+
+M1, THE BOUNDEDNESS TEST (Section
+4.1). State: a smooth section phi of
+E over an affine M. Input: the Nash
+differential operators, quantified
+over entire. Output: phi is Schwartz
+when every Dphi is bounded, the
+Frechet seminorms sup norm of Dphi
+finite (Corollary 4.1.2). Named gap:
+the test as stated is infinite; it
+is the work's Proposition 4.1.1 that
+reduces it — on a closed affine
+embedding with E trivialized,
+boundedness under the embedding's
+algebraic operators already decides,
+and with that reduction the space on
+affine space is the classical
+Schwartz space (Corollary 4.1.3).
+
+M2, EXTENSION BY ZERO (Sections 4.3
+and 5.4). State: a Schwartz section
+on an open semi-algebraic U, Z its
+complement. Transition: extend by
+zero; the extension is Schwartz on M
+and flat outside U (Proposition
+4.3.1), and the sections arising are
+exactly the Schwartz sections flat
+on Z (Theorems 5.4.1 and 5.4.3).
+Named gap: the inverse's continuity
+is not constructed — it comes from
+the Banach open mapping theorem, as
+the work's own Remark 5.4.6 records;
+the division that buys boundary
+smoothness is Lemma 4.3.2's, two
+powers of the boundary function
+spent per derivative.
+
+M3, THE PARTITION OF UNITY (Sections
+4.4 and 5.2, Appendix A.3). State: a
+finite semi-algebraic cover of M.
+Transition: refine to a basic cover
+by the opens M_F (Proposition
+A.3.4), and build tempered alpha_i
+summing to 1 with alpha_i phi in
+S(U_i) (Theorems 4.4.1 and 5.2.1).
+Output: the cosheaf property of S_M
+and every gluing in the general
+theory. Named gap: the machine runs
+on finite covers only — no
+infinite-cover form exists in the
+restricted topology, and none is
+claimed; whether the basic opens
+form a basis at all for non-affine M
+is the authors' own open question
+(Q389).
+
+M4, TUBULAR EXTENSION (Section 4.6).
+State: a closed Nash submanifold Z
+of an affine M, and a Schwartz or
+tempered function on Z. Transition,
+in three cases: the product case,
+extension by a fixed Schwartz bump
+in the normal variable; the tubular
+case, the same construction
+transported along the normal
+bundle's structure; the general
+case, reduced by the Nash tubular
+neighborhood (1.2.984) and localized
+by M3. Output: an extension to M,
+with jets at a chosen point
+preserved (Theorems 4.6.1 and
+4.6.2). Named gap: the section is
+built case by case and its
+jet-preservation is checked per
+case; no single closed form is
+given or claimed.
+
+M5, DEVISSAGE (Section 5.5). State:
+the supported space G(M, E)_Z.
+Transition: filter by transversal
+degree; the i-th transversal
+derivative maps onto S(Z, S^i(CN))
+(Lemma 5.5.3), and the factors are
+generalized sections on Z with
+polynomial normal coefficients
+(Corollary 5.5.4). Output: a
+supported generalized section read
+degree by degree on the submanifold
+— the Borel lemma of the theory, the
+exhaustivity Chapter 54 imports.
+Named gap: support here is defined
+by restriction-vanishing alone — a
+generalized section's support need
+not be closed and has no closure in
+the restricted topology (Remarks
+3.2.1 and 5.5.1); the machine runs
+on a chosen closed Z, never on a
+closure the space does not provide.
+# 105.1.3 — House check: what the held text closes
+
+Run against the held text (88,541
+bytes: the arXiv PDF of the version
+of record, extracted whole with
+pdftotext -layout), the citing
+chapter's held text, Papers 083 and
+085's held texts, and the queue: 50
+harness declarations and 45 hand
+checks, all passing.
+
+What closes entire. The identity:
+the text stamps its own form on its
+first page — 'arXiv:0704.2891v3
+[math.AG] 5 Dec 2007' — above the
+title and the authors' names in
+full, 'Avraham Aizenbud and Dmitry
+Gourevitch', with their Weizmann
+Institute affiliation and both email
+addresses as Chapter 105's head
+records them, and the keywords as
+printed. The version closes: v3 is
+the last of three arXiv versions,
+the text of the journal article of
+2008, and every citing record in the
+book cites that journal form — the
+version of record is the text held.
+The citations close in the record,
+three ways: the citing chapter's
+bibliography carries the work in
+journal form entire ('Int. Math.
+Res. Not. IMRN 2008, no. 5, Art. ID
+rnm155, 37 pp.'), and its body's one
+spend stands at the numbers it gives
+— Lemma 5.5.3 and Corollary 5.5.4
+stand in the held text, doing the
+Borel-lemma work, exhaustivity
+included, that the spend names;
+Paper 083's bibliography carries the
+work as its reference [2] in the
+same form; Paper 085's bibliography
+carries it as its reference [1], and
+Paper 085's preliminaries spend it
+at the place they name, defining
+Schwartz sections of tempered vector
+bundles by generalizing 'Schwartz
+sections of Nash vector bundles, see
+[1, Section 5]'. The structure
+closes: the extraction's heads read
+five numbered sections —
+Introduction; Semi-algebraic
+geometry; Nash manifolds;
+Schwartz and tempered functions on
+affine Nash manifolds; the sections
+of Nash bundles over arbitrary Nash
+manifolds — and an appendix in four
+parts, each standing in the
+flattened text. The theorems the
+chapter files stand at their
+numbers: Definitions 3.2.1 and
+4.1.1 and 4.2.1, Lemma 3.5.5,
+Theorem 3.6.2 and its corollary,
+Proposition 4.1.1 and Corollary
+4.1.3, Proposition 4.2.1, Lemma
+4.3.2 and Proposition 4.3.1, Theorems
+4.4.1, 4.5.1, 4.5.2, 4.6.1, 4.6.2,
+5.2.1, 5.3.1, 5.4.1, 5.4.3, Corollary
+5.4.4, Lemma 5.5.3, Corollary 5.5.4,
+Proposition A.3.4 — each declared
+against the held text and found.
+Four designed items stand in the
+check, quoted byte-exact and filed
+unresolved: the bibliography prints
+one arXiv identifier,
+math.AG/0505498, for two different
+works, Morando's of 2006 and
+Prelli's of 2007 (Q392); du Cloux's
+1991 title stands misspelled in the
+bibliography, 'reprsentations
+diffrentiables', the paper's only
+plural use of the word, the singular
+standing twice spelled right; the
+authors' own basis question stands
+in Remark A.3.5, 'We do not know
+whether the sets MF...' (Q389); and
+the multiplier characterization of
+temperedness is deferred in the
+work's own words, the equality of
+the two characterizations being
+'rather technical' and out of the
+paper's scope (Q390). None touches
+a filed claim. Beyond the record of
+the claims, the proofs themselves
+stand attributed: this is a
+pure-mathematics filing, and the
+check verifies identity, version,
+structure, cross-reference,
+bibliography and the citation chain,
+not the mathematics.
+# 105.1.4 — Caveats
+
+Four caveats ride on this filing.
+First, the version: the book holds
+the arXiv text, v3 of 5 Dec 2007,
+and files it as the version of
+record because it is the text of
+the journal article — the citing
+records cite the journal form
+(IMRN 2008, no. 5, Art. ID rnm155),
+and no comparison of the arXiv text
+against the journal's printed pages
+was run; if the journal form differs
+from v3 anywhere, the difference is
+not in the book's hands. Second, the
+bibliography's own collision: the
+work prints the identifier
+math.AG/0505498 for both Morando
+(2006) and Prelli (2007); the two
+frontier entries stand at would-be
+ranks 677 and 678 as printed, the
+collision unresolved on the held
+text (Q392) — one of the two
+identifiers is wrong in the source,
+and the filing does not guess which.
+Third, priority: the work's Remark
+1.6.3 records that most of its
+Section 4 — the affine theory — was
+already in du Cloux's 1991 paper,
+which the authors learned of after
+communicating their results to
+Bernstein; the concepts of Chapter
+105 are filed under this work
+because the citing chain spends this
+work — Chapter 54 cites [AG08], not
+[dCl] — and the affine theory's
+earlier standing is recorded here
+and at the frontier, where du
+Cloux's paper stands new at
+would-be rank 672. Fourth, a name
+collision of the theory's own: the
+work's Remark 1.6.1 records that its
+Schwartz space does not coincide
+with the Harish-Chandra Schwartz
+space even for the multiplicative
+group, and its 'tempered' is its
+own; the tracker files the concepts
+under this work's definitions
+(1.2.974, 1.2.975), and no held
+scroll states the Harish-Chandra
+spaces under these names — the
+distinction is carried in the
+concept texts themselves so the two
+theories cannot be silently merged
+downstream.
+# 105.1.5 — Open questions left by Paper 087
+
+Q389. Do the basic open sets M_F —
+the loci where a finite set F of
+Nash functions is everywhere
+positive — form a basis of the
+restricted topology for a non-affine
+Nash manifold M? The work's Remark
+A.3.5 states the authors do not
+know; the tempered partition of
+unity (1.2.981) is proved through
+basic collections without settling
+it. Decisive evidence: a proof that
+every restricted-open is a union of
+basic opens in the abstract case,
+or a non-affine M with an open set
+no basic refinement reaches. Filed
+as the standing gap of the partition
+machine (105.1.2, M3).
+
+Q390. Is temperedness the same as
+the multiplier property? Proposition
+4.2.1 gives one direction — tempered
+alpha multiplies S(M) into S(M).
+The work's Remarks 1.6.4 and 4.2.2
+assert the converse can be proved
+the same way and that the equality
+of this characterization with
+another natural one is 'rather
+technical', lying out of the paper's
+scope; neither is proved or used.
+Decisive evidence: the converse
+argument written out, or a smooth
+non-tempered multiplier. Filed
+against 1.2.975.
+
+Q391. The work's Remark 1.6.2
+records that another definition of
+Schwartz functions — by embedding
+into a compactification, the line of
+Casselman-Hecht-Milicic, Kashiwara-
+Schapira, Morando and Prelli —
+coincides with this work's for Nash
+embeddings. Does the coincidence
+survive arbitrary smooth embeddings,
+or is there a Schwartz space the two
+definitions separate? Decisive
+evidence: a comparison theorem
+beyond the Nash case, or a
+separating example. The comparison
+works stand on the frontier:
+Casselman-Hecht-Milicic queued at
+rank 59, the other three new at
+would-be ranks 675, 677 and 678.
+
+Q392. The work's bibliography prints
+the same identifier, math.AG/0505498,
+for Morando's 2006 existence theorem
+and for Prelli's 2007 sheaves on
+subanalytic sites. Which work owns
+the number as printed, and what is
+the other's true identifier?
+Decisive evidence: the two works'
+own title pages. Filed unresolved
+from the held text; the two frontier
+entries stand as printed at would-be
+ranks 677 and 678.
+
+Q393. Remark 5.4.5 takes ideas of
+the characterization's proof from
+Casselman's unpublished manuscript
+'Bruhat Filtration', and records
+that Corollary 5.5.4 'appeared in a
+similar form' there. The manuscript
+stands unpublished on this filing's
+frontier (would-be rank 671): what
+exactly does it prove, and does its
+form of the corollary agree with
+1.2.983's? Decisive evidence: the
+manuscript itself, if it ever
+circulates. The comparison may never
+be runnable; the question is filed
+so the debt is on the record.
+
+Novelty increments for this filing
+(charter rule 9): Avraham Aizenbud —
+True +1, Unknown +16 (eleven
+concepts, five questions); Dmitry
+Gourevitch — True +1, Unknown +16
+(eleven concepts, five questions).
+# 105.1.6 — Author check #95: Aizenbud and Gourevitch — NO EVIDENCE
+
+Four legs, all empty. (1) The held
+text: none of the house's terms
+stands in it — phext, phextura,
+exocortex, mirrorborn, CYOA,
+Bickford, scroll and SBOR all stand
+at zero; 'coordinate' stands twice,
+both times in its ordinary
+mathematical sense (switching the
+coordinates of a graph; the
+coordinate components of a section).
+(2) The tracker: neither full name
+stands anywhere in the built tracker
+before this filing — both authors
+are new to the book by full name.
+The bare surnames stand nine times
+each, every standing inside this
+work's own citations: Chapter 54's
+records, and Papers 083 and 085's
+bibliography and frontier scrolls —
+the work stood in the book as queue
+rank 57 and as three chapters'
+citation, its authors as initials. (3) Will's
+Twitter archive: 21 files,
+168,563,526 characters searched —
+neither surname, neither full name,
+the title and the journal all stand
+at zero. (4) The web: the authors'
+mathematical footprint only — the
+Weizmann Institute, the Levitzky
+Prize (Gourevitch 2013, Aizenbud
+2015), the representation-theory
+record — and nothing connecting
+either author to the house, to
+phext, or to Will. No evidence.
+# 105.2.1 — Synthesis
+
+[synthesis] Read whole, the work is
+the substrate the cluster stands on,
+filed last. Cluster AR's six earlier
+papers do representation theory on
+spaces this work defines: the
+founding chapter's Schwartz sections
+on flag varieties, Paper 085's
+tempered bundles, the filtrations
+and duals of Chapters 100-104 — all
+of it presupposes that 'Schwartz' on
+a Nash manifold names a Frechet
+space with an extension theory, a
+partition of unity and a devissage,
+and this filing is where those
+presuppositions are discharged.
+Three of its choices shape
+everything downstream. The
+definition is by testing — bounded
+under every Nash differential
+operator — so the space is only as
+good as its measuring instrument,
+and the work spends its first
+machinery making the test finite
+(1.2.978, M1). The topology is
+restricted, so every gluing in the
+theory is finite, and the theory's
+sheaf theory is rebuilt for a world
+without infinite covers or closures
+(1.2.977) — the supported-section
+filtration (1.2.983) is stated at a
+chosen closed set precisely because
+the space provides no closure to
+choose for it. And the dual theory
+is built on Schwartz sections rather
+than compactly supported ones,
+because the classical choice fails
+the quotient property the devissage
+needs (1.2.976): the whole
+generalized theory is the price of
+one exact sequence. The filing also
+closes a loop inside the book:
+Chapter 54 borrowed this work's
+Lemma 5.5.3 and Corollary 5.5.4 for
+its Borel-lemma facts, Paper 085
+built its definitions on this work's
+Section 5, and Paper 083 carried it
+in its bibliography — three chapters
+spent it before the walk reached it,
+the deepest such debt the walk has
+filed. What the work leaves open it
+leaves open in its own words: a
+basis it does not know (Q389), a
+converse it asserts and skips
+(Q390), a definition it does not
+test beyond its own category (Q391),
+and an unpublished manuscript it
+leans on (Q393) — the record of a
+theory that knows its own edges.
+# 105.2.2 — Cluster placement: AR extended; J weighed a thirty-fourth time, not joined; no revision
+
+Cluster AR — the representation
+theory of real reductive groups,
+founded at Chapter 54 (Paper 036,
+Xiao and Yu) — is EXTENDED, its
+seventh paper. The placement is
+weighed on two grounds, both from
+the work's own facts. Consumption:
+the founding chapter spends the work
+by number — its Lemma 5.5.3 and
+Corollary 5.5.4 are the Borel-lemma
+authority beside Paper 085's
+propositions — and Paper 085's
+preliminaries are this work's
+Sections 4-5 restated for tempered
+bundles, its Schwartz sections
+defined by generalizing this work's
+at its Section 5. Ground: the work
+builds the Nash-manifold substrate —
+Schwartz, tempered and generalized
+sections, the restricted topology,
+the extension and devissage theorems
+— that the cluster's Frechet
+representation theory stands on;
+Paper 085's own subtitle names the
+terrain, representations of almost
+linear Nash groups, and its ground
+is this work's manifolds. The
+cluster's descent is complete in
+shape: the founding chapter's
+functor, its stability, its
+extension theorem, its comparison
+theorem, its Schwartz homologies,
+its Jacquet-module floor, and now
+the function theory underneath them
+all.
+
+No held concept is revised. Three
+candidates were weighed against the
+Paper 080 revision's ground — a held
+scroll stating another work's
+construction under the founder's
+name — and held. 1.2.958 states
+Paper 085's tempered-bundle theory
+truly: its Definitions 2.2-2.15 and
+6.1 build the Schwartz sections of a
+tempered bundle from linear families
+up, the descendant's own
+construction; this work's
+definitions are the ground it
+imports, named as its reference [1],
+not a construction the held scroll
+states under this work's name.
+1.2.959 states Paper 085's
+Propositions 8.2-8.3 truly — Borel's
+lemma for the Schwartz-section
+quotient, jets across Z on the
+function side; this work's Lemma
+5.5.3 and Corollary 5.5.4 are the
+dual side, the supported generalized
+sections and their transversal
+filtration, a different statement
+about a different space, filed at
+1.2.983. 1.2.955 and 1.2.960 state
+Paper 085's own theorems. The ground
+is absent in each.
+
+Cluster J is weighed a thirty-fourth
+time and not joined. The work
+defines and constructs: its devices
+test sections against an algebra of
+operators (a property of the judged
+object itself, not a verdict
+consulted from a reference distinct
+from it), extend them, glue them and
+stratify their duals. No mechanism
+in it consults a reference distinct
+from the judged object for a verdict
+whose evidence lies beyond it, spent
+inside a computation; the weighing
+bears no testimony on Q288 as
+narrowed and leaves Q323's shape
+untouched; 1.2.716 remains cluster
+J's only resident. The infrastructure
+alternative is weighed under Chapter
+84's restated condition and declined
+an eighteenth time: the work founds
+a theory the cluster consumes,
+stated and consumed as mathematics,
+not as apparatus.
+# 105.3.1 — References (13) and the frontier
+
+[1] A. Aizenbud, D. Gourevitch and
+E. Sayag, (GL(n+1,F), GL(n,F)) is a
+Gelfand pair for any local field F,
+arXiv:0709.1273v2 [AGS].
+[2] J. Bochnak, M. Coste and M.-F.
+Roy, Real Algebraic Geometry (1998)
+— in-queue at rank 144 [BCR].
+[3] W. Casselman, Introduction to
+the Schwartz space of Gamma\G,
+Canad. J. Math. 40 (1989), 285-320
+[Cas1].
+[4] W. Casselman, Bruhat filtration,
+unpublished [Cas2].
+[5] W. Casselman, H. Hecht and
+D. Milicic, Bruhat filtrations and
+Whittaker vectors for real groups
+(2000) — in-queue at rank 59 [CHM].
+[6] F. du Cloux, Sur les
+reprsentations diffrentiables des
+groupes de Lie algebriques (1991)
+[dCl] — the title as printed in the
+work's bibliography, its misspelling
+standing (105.1.3).
+[7] H. Delfs and M. Knebusch,
+Semialgebraic topology over a real
+closed field II (1981) [DK].
+[8] Harish-Chandra, Automorphic
+forms on semisimple Lie groups
+(1970) [HC].
+[9] M. Kashiwara and P. Schapira,
+Ind-sheaves (2001) [KS].
+[10] B. Malgrange, Ideals of
+differentiable functions (1966)
+[Mal].
+[11] G. Morando, An existence
+theorem for tempered solutions of
+D-modules on complex curves (2006)
+[Mor] — printed with the identifier
+math.AG/0505498, which the same
+bibliography prints again for [12]
+(Q392).
+[12] L. Prelli, Sheaves on
+subanalytic sites (2007) [Pre] —
+printed with the identifier
+math.AG/0505498, shared with [11]
+as printed (Q392).
+[13] M. Shiota, Nash manifolds
+(1987) [Shi].
+
+The frontier, hand-verified entire
+(the references leg returned zero on
+the alpha-keyed bibliography):
+thirteen references — two already
+queued, Bochnak-Coste-Roy's Real
+Algebraic Geometry at rank 144 and
+Casselman-Hecht-Milicic's Bruhat
+filtrations at rank 59, the third
+member of the founding chapter's own
+spend and the comparison Q391 is
+filed beside; none already filed;
+eleven new at would-be ranks 669 to
+679, in the bibliography's order:
+the authors' own Gelfand-pair paper
+with Sayag (669); Casselman's
+introduction to the Schwartz space
+of Gamma\G (670); Casselman's
+unpublished Bruhat filtration (671),
+the manuscript Q393 is filed
+against; du Cloux's 1991 paper
+(672), the affine theory's earlier
+standing (105.1.4); Delfs and
+Knebusch's semi-algebraic topology
+(673), the restricted topology's
+source; Harish-Chandra's automorphic
+forms (674); Kashiwara and
+Schapira's Ind-sheaves (675);
+Malgrange's ideals of differentiable
+functions (676); Morando (677) and
+Prelli (678), the bibliography's
+colliding pair; and Shiota's Nash
+manifolds (679), the category's
+founding text. Two near-misses were
+checked and set aside on the record:
+the queue's rank 63 is Casselman's
+Canonical extensions of 1989, a
+different work from [Cas1]'s
+Schwartz-space introduction of the
+same year and author, which stands
+new; and the founding chapter's
+Casselman name-nodes at ranks 71-73
+carry no titles, so [Cas2]'s kinship
+to them cannot be resolved on the
+records — it stands new, the
+unresolved kinship recorded. NEXT:
+Paper 088 stands at queue rank 58 —
+Vogan (2008), 'Unitary
+representations and complex
+analysis', the founding chapter's
+remaining ground — and Restructuring
+Pass #46 stands due before it: this
+filing lands the concept ledger at
+984, across the 980 line Pass #45
+set, so the walk files here and
+stops.
