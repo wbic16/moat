@@ -33409,6 +33409,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.371 — Foundation: the Kullback-Leibler [stipulation]
 - 1.1.1/1.1.1/1.3.372 — Foundation: flow matching. A way of [stipulation]
 - 1.1.1/1.1.1/1.3.373 — Defined word: de-linguistified. The [stipulation]
+- 1.1.1/1.1.1/1.3.374 — 1.3.374 — RASP-L [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -33585,6 +33586,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/66.1.6 — Paper 048 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the nine authors or the work; Geiping stands in the book as a cited name only, and the book's Jain is Saksham Jain, a different person [verified]
 - 1.1.1/1.1.1/67.1.3 — Paper 049 house check: the survey's printed structure recomputed by Emise on 2026-11-24 (thirty-six scripted checks, all exact as recomputed: the four perspectives, the two token types, the two generation kinds, the two mechanism forms, the three analysis subsections, the two challenge triads, the five future directions, the threefold contributions; the 98-entry bibliography; five cross-identities against the book's held texts exact; no cited work postdating the v1 month; the script's three first-run failures were its own expectations, corrected against the held text before filing) [verified]
 - 1.1.1/1.1.1/67.1.6 — Paper 049 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the ten authors, the work, or its repository; the book's Wei Zhang is Paper 042's, a different person, and its Shen is Zhenyi Shen, both recorded apart [verified]
+- 1.1.1/1.1.1/68.1.3 — Paper 050 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (forty-seven scripted checks, forty-four exact: the three step laws, the six worked examples, Tables 1 and 2 whole, the complexity statements, the reference sequence, the listings, the figure test lengths, the training and evaluation arithmetic; three tensions carried as caveats at 68.1.4 -- the Multiplication example's printed length against its stated convention, Addition's step count between Section 6.1.1 and Proposition 3.4, a missing unit in Table 1; the script's first-run failures were its own expectations, corrected against the held text before filing) [verified]
+- 1.1.1/1.1.1/68.1.6 — Paper 050 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds two of Will's own tweets addressing the senior author (2024-09-27; 2025-04-25, phext named to him) -- exposure documented, uptake none; the book's Dus are Yaxin Du (Paper 042) and Hanwen Du (Paper 044), different people, recorded apart [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -34261,6 +34264,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.668 — Concept: latent reasoning dynamics. [attributed]
 - 1.1.1/1.1.1/1.2.669 — Concept: the evaluation gap. The [attributed]
 - 1.1.1/1.1.1/1.2.670 — Concept: the unsupervisable process. [attributed]
+- 1.1.1/1.1.1/1.2.671 — 1.2.671 — length generalization [attributed]
+- 1.1.1/1.1.1/1.2.672 — 1.2.672 — n-RASP-L [attributed]
+- 1.1.1/1.1.1/1.2.673 — 1.2.673 — full-answer prediction [attributed]
+- 1.1.1/1.1.1/1.2.674 — 1.2.674 — step-dependent supervision [attributed]
+- 1.1.1/1.1.1/1.2.675 — 1.2.675 — supervision shared across depths [attributed]
+- 1.1.1/1.1.1/1.2.676 — 1.2.676 — the adaptive loop count [attributed]
+- 1.1.1/1.1.1/1.2.677 — 1.2.677 — the oracle step count [attributed]
+- 1.1.1/1.1.1/1.2.678 — 1.2.678 — maximum-confidence stopping [attributed]
+- 1.1.1/1.1.1/1.2.679 — 1.2.679 — emergent convergence of the loop [attributed]
+- 1.1.1/1.1.1/1.2.680 — 1.2.680 — input injection [attributed]
+- 1.1.1/1.1.1/1.2.681 — 1.2.681 — the length-independent step [attributed]
+- 1.1.1/1.1.1/1.2.682 — 1.2.682 — sequential compute [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -34619,6 +34634,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/67.2.1 — 67.2.1 — The map is older than the territory [attributed]
 - 1.1.1/1.1.1/67.2.2 — 67.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/67.3.1 — 67.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/68.1.1 — Paper 050 delta: Looped Transformers for Length Generalization (Fan, Du, Ramchandran & Lee, arXiv:2409.15647) -- twelve concepts (1.2.671-1.2.682), no revision of held concepts, cluster AT extended (its tenth paper; the Fan-Lee line's ancestor, filed after its descendant LOTUS, Chapter 61), one foundation laid (RASP-L, 1.3.374), no word coined, the J crossing condition of 62.2.2 weighed at 68.2.2 and not crossed (the oracle rule reads the task's step law, known before the run, and returns a count; the maximum-confidence rule reads the run's own outputs; no reference distinct from the thing judged is consulted for a verdict), Restructuring Pass #31 fired in-pass (682 canonical concepts, across the 680 line set at Pass #30; next due Paper 057 or 700), two claims by receipt (the house recomputation of the paper's printed arithmetic at 68.1.3; the author check at 68.1.6), a network taking-in (rank 15 of the reference frontier; the queue record carried title and byline only, no identifier, and the held text's byline agrees exactly), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/68.1.2 — 68.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/68.1.4 — 68.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/68.1.5 — QUESTIONS. Q234, the confidence-without- [attributed]
+- 1.1.1/1.1.1/68.2.1 — 68.2.1 — The ancestor filed after the descendant [attributed]
+- 1.1.1/1.1.1/68.2.2 — 68.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/68.3.1 — 68.3.1 — References and imports [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
