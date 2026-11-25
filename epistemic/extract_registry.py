@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "7089866babab93038845465493d7ef803b7c9a22bc76fd1e84bf06ecdf9c4a73"
+EXPECTED_SHA = "7c31f78c191837b66db5535809fb56b50bf2023843eb2452c1d452446d62cbad"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3813,6 +3813,77 @@ OVERRIDES = {
         "record, scholarly mirrors and namesakes "
         "entire)",
     ),
+    "1.1.1/1.1.1/106.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 088, run by Emise "
+        "2026-11-25: the held text (218,697 bytes -- the "
+        "author's final version of 2 January 2008, "
+        "fetched once from his MIT papers page and "
+        "extracted whole with pdftotext) recomputed and "
+        "searched by declaration through the house "
+        "pre-processor's check harness (p090.check -- "
+        "fifty declarations, fifty pass: the text "
+        "stamping its own title and the author's full "
+        "name on its first page, with his MIT address, "
+        "his email, the NSF grant and the classification "
+        "closing; the citing chapter's bibliography "
+        "carrying the work as [Vog08] in the LNM form "
+        "entire, and its body's spend standing at "
+        "Conjecture 10.3 in Section 10; Paper 084's "
+        "bibliography carrying it as its reference "
+        "[19] in the same form, and Paper 036's "
+        "acknowledgements thanking the author by name; "
+        "the theorems standing at their numbers; the "
+        "bibliography's twenty-four closing as two "
+        "in-queue and twenty-two new by the named hand "
+        "fallback; the queue preserved with rank 58 "
+        "queued and cited by Chapter 54 alone; and the "
+        "hand checks beside them (verify_hand.py -- "
+        "thirty-two checks: the contents heads standing "
+        "in the flattened text, the designed items at "
+        "their measured counts, the bibliography read "
+        "entire, the frontier hand-verified entire, "
+        "the author's standings) -- with five designed "
+        "items standing in the check, quoted byte-exact "
+        "and filed unresolved, none touching a filed "
+        "claim; the proofs themselves attributed to "
+        "their author, no solver run from this desk",
+    ),
+    "1.1.1/1.1.1/106.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 088, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (218,697 bytes; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'bickford' or 'scroll' -- all zero; "
+        "the one 'sbor' substring standing inside the "
+        "name 'Casselman-Osborne', and the word "
+        "'coordinate' standing five times, every one "
+        "in its ordinary mathematical sense); the built "
+        "tracker scanned for the author's full names "
+        "('David A. Vogan' and 'David Vogan' nowhere as "
+        "contiguous strings -- the author new to the "
+        "book by full name, holding no researcher "
+        "entry; the bare surname 'Vogan' nine times, "
+        "every one inside this work's own citations in "
+        "Chapter 54's records and Papers 083, 084 and "
+        "085's frontier and bibliography scrolls, and "
+        "Chapter 105's forward pointer; the work "
+        "standing in the book before its filing as "
+        "queue rank 58); Will's Twitter archive "
+        "searched entire (twenty-one files, 168,563,526 "
+        "characters; the surname, the title and "
+        "'cohomological induction' -- all zero); the "
+        "web searched for the author with phext: no "
+        "tie of any kind, the returns being the "
+        "author's mathematical record entire (MIT; "
+        "the Levi L. Conant Prize; the presidency of "
+        "the American Mathematical Society; the "
+        "National Academy of Sciences; the Atlas of "
+        "Lie Groups project)",
+    ),
     "1.1.1/1.1.1/105.1.3": (
         "True",
         "verified",
@@ -4309,6 +4380,7 @@ CHAPTER_SOURCE = {
     103: "Paper 085 (Chen & Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, revised 2026-09-11)",
     104: "Paper 086 (Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419-473)",
     105: "Paper 087 (Aizenbud & Gourevitch, 'Schwartz functions on Nash manifolds', arXiv:0704.2891v3)",
+    106: "Paper 088 (Vogan, 'Unitary representations and complex analysis', Lecture Notes in Math. 1931 (2008), 259-344)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -4522,6 +4594,8 @@ def concept_source(scroll_no):
         return "Paper 086 (Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419-473)"
     if scroll_no <= 984:
         return "Paper 087 (Aizenbud & Gourevitch, 'Schwartz functions on Nash manifolds', arXiv:0704.2891v3)"
+    if scroll_no <= 996:
+        return "Paper 088 (Vogan, 'Unitary representations and complex analysis', Lecture Notes in Math. 1931 (2008), 259-344)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4831,6 +4905,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/105.1.1": "Paper 087 delta: the Schwartz-functions-on-Nash-manifolds paper (Aizenbud & Gourevitch) -- the work the queue carried as a work record (rank 57, w:aizenbud|2008, its title carrying extraction noise and its authors standing as 'A. Aizenbud, D. Gourevitch', cited by Chapter 54), identified as Chapter 54's bibliography entry [AG08] in the journal form (Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155), spent by that chapter's body for the Borel-lemma facts including exhaustivity at its Lemma 5.5.3 and Corollary 5.5.4, carried by Paper 083's chapter as its reference [2], and standing under Paper 085's preliminaries as its reference [1], its Schwartz sections of tempered bundles generalizing this work's Section 5 -- and filed at its source: the Schwartz sections bounded under every Nash differential operator, the tempered sections majorated by Nash functions, the generalized sections as the Schwartz dual, all in the restricted topology where covers are finite; extension by zero and its characterization as the sections flat on the complement; the tempered partition of unity; extension from closed submanifolds with jet control; the supported generalized sections filtered by transversal degree, the cited pair themselves; and the Nash tubular neighborhood beneath the reductions -- eleven concepts (1.2.974-1.2.984), no held concept revised (1.2.958, 1.2.959, 1.2.955 and 1.2.960 weighed and held: each states its own paper's construction truly; this work's definitions are the ground Paper 085's scrolls import by citation, and its cited pair is the dual side of the statement 1.2.959 files, a different statement about a different space), no foundation laid, cluster AR extended (its seventh paper; the substrate the cluster's Frechet representation theory stands on, the founding chapter's spend and Paper 085's definitions both presupposing it), cluster J weighed a thirty-fourth time and not joined (the work defines and constructs; its operator test is a property of the judged object itself, not a verdict consulted from a reference distinct from it; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined an eighteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 105.1.3 -- fifty declarations, fifty pass, and forty-five hand checks beside them; the author check at 105.1.6), queue rank 57 of the reference frontier, leg 51 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv PDF of the version of record (arXiv:0704.2891v3 [math.AG] 5 Dec 2007, the final arXiv version, the text of the journal article all three citing records cite), held whole, the held scope stated at 105.1.1 -- the concept ledger reaching 984 canonical concepts, across the 980 line set by Restructuring Pass #45, Restructuring Pass #46 standing due before Paper 088",
     "1.1.1/1.1.1/105.1.3": "Paper 087 house check: the held text recomputed by Emise on 2026-11-25 (fifty declarations through the house pre-processor, fifty pass -- the arXiv form self-stamped on the text's first page, the authors and their Weizmann address closing, the citations closing in the citing records (Chapter 54's bibliography in journal form entire and its body's spend standing at Lemma 5.5.3 and Corollary 5.5.4; Paper 083's reference [2]; Paper 085's reference [1] spent at its Section 5 in the preliminaries), the theorems standing at their numbers, the bibliography's thirteen closing as two in-queue and eleven new by the named hand fallback, the queue preserved with rank 57 queued and cited by Chapter 54 alone; and the hand checks -- the section heads standing in the flattened text, the designed items at their measured counts, the bibliography read entire, the frontier hand-verified entire, the authors' standings) -- with the check working as designed against the work's own text: four designed items standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
     "1.1.1/1.1.1/105.1.6": "Paper 087 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book as researchers by full name (Avraham Aizenbud and Dmitry Gourevitch, their full names standing nowhere in the built tracker before this filing, the bare surnames nine times each inside this work's own citations), entered fresh at 1.5.6, not drawn; the work itself already standing in the book as queue rank 57 out of the founding chapter's bibliography and as a cited ground inside Papers 083 and 085's chapters -- the cluster's preliminaries resting on this filing's definitions before the walk reached them",
+    "1.1.1/1.1.1/106.1.1": "Paper 088 delta: the unitary-representations-and-complex-analysis paper (Vogan) -- the work the queue carried as a work record (rank 58, w:vogan|2008, its title carrying extraction noise and its author standing as 'D. A. Vogan', cited by Chapter 54), identified as Chapter 54's bibliography entry [Vog08] in the LNM form (in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344), spent by that chapter's body for the broader comparison problem for canonical globalizations at its Conjecture 10.3, carried by Paper 084's chapter as its reference [19], and thanked in Paper 036's acknowledgements -- and filed at its source: the four canonical globalizations of a Harish-Chandra module and the unitarity problem they serve, the Casselman-Wallach canonicity of the measuring norms, the sequence-space forms of the completions, real parabolic induction in the compact picture, the measurable complex partial flag varieties, the maximal Hausdorff quotient, cohomological parabolic induction in its maximal (Wong) and minimal (Bratten, through compact supports and Serre duality) forms, the dominance transfer theorem, and invariant Hermitian forms read as cohomology classes on the product with the opposite manifold, with a unitary representation built by completing one -- twelve concepts (1.2.985-1.2.996), no held concept revised (1.2.500, 1.2.496 and 1.2.499 weighed and held: each states its own paper's construction truly; the general theories are filed here, not read back into the scrolls that spend them), no foundation laid, cluster AR extended (its eighth paper; the theory of completions the cluster's comparison theorems presuppose, the founding chapter citing this work for the broadest form of its own problem), cluster J weighed a thirty-fifth time and not joined (the work constructs and classifies; its Hermitian-form test is a self-duality property of the judged object itself, not a verdict consulted from a reference distinct from it; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a nineteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 106.1.3 -- fifty declarations, fifty pass, and thirty-two hand checks beside them; the author check at 106.1.6), queue rank 58 of the reference frontier, leg 52 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the author's final version of 2 January 2008 (the text of the published LNM 1931 chapter the citing records cite), held whole, the held scope stated at 106.1.1 -- the concept ledger reaching 996 canonical concepts, four short of the 1,000 line set by Restructuring Pass #46 beside Paper 110",
+    "1.1.1/1.1.1/106.1.3": "Paper 088 house check: the held text recomputed by Emise on 2026-11-25 (fifty declarations through the house pre-processor, fifty pass -- the identity self-stamped on the text's first page (the title, the author's full name, his MIT address and email, the NSF grant DMS-9721441, the classification 22E46), the version closing against the citing records (Chapter 54's bibliography in the LNM form entire and its body's spend standing at Conjecture 10.3; Paper 084's reference [19]; Paper 036's acknowledgements thanking the author), the theorems standing at their numbers, the bibliography's twenty-four closing as two in-queue and twenty-two new by the named hand fallback, the queue preserved with rank 58 queued and cited by Chapter 54 alone; and the hand checks -- the contents heads standing in the flattened text, the designed items at their measured counts, the bibliography read entire, the frontier hand-verified entire, the author's standings) -- with the check working as designed against the work's own text: five designed items standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
+    "1.1.1/1.1.1/106.1.6": "Paper 088 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the author new to the book as a researcher by full name (David A. Vogan Jr., his full name standing nowhere in the built tracker before this filing in either form, the bare surname nine times inside this work's own citations), entered fresh at 1.5.6, not drawn; the work itself already standing in the book as queue rank 58 out of the founding chapter's bibliography and as a cited ground inside Paper 084's chapter -- the founding chapter's broader comparison problem naming this filing's conjecture before the walk reached it",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -5053,6 +5130,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/102.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'scroll' and 'coordinate' — all zero, 'sbor' once, inside the surname Osborne in the bibliography; the built tracker scanned for the three full names — 'Ning Li' and 'Gang Liu' nowhere, both new to the book; 'Jun Yu' twenty times, all inside his own filings' chapters, and the work three times as 'Li-Liu-Yu'; Will's Twitter archive searched entire as data — no author's name, and neither 'Casselman' nor 'comparison theorem'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/103.1.3": "Emise's own recomputation of 2026-11-25 over the held text (120,766 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 103.1.3 of the built phext",
         "1.1.1/1.1.1/103.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' — all zero; the built tracker scanned for the two full names — 'Yangyang Chen' and 'Binyong Sun' nowhere, both new to the book; the work standing as 'Chen-Sun' once and inside Q375; Will's Twitter archive searched entire as data — no author's name, and neither 'Schwartz homology' nor 'Nash group'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
+        "1.1.1/1.1.1/106.1.3": "Emise's own recomputation of 2026-11-25 over the held text (218,697 bytes, the author's final version of 2 January 2008 fetched once from his MIT papers page and extracted whole), the declarations run through the house pre-processor's harness (run record on ni-knight, ~/p090-check) and the hand work by verify_hand.py, recorded at 106.1.3 of the built phext",
+        "1.1.1/1.1.1/106.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford' and 'scroll' — all zero but the one 'sbor' substring inside the name 'Casselman-Osborne', the five 'coordinate' standings the word in its ordinary sense; the built tracker scanned for the full names — 'David A. Vogan' and 'David Vogan' nowhere, the author new to the book by full name, the surname standing nine times inside this work's own citations; Will's Twitter archive searched entire as data — neither the author's name, nor the work's title, nor 'cohomological induction'; the web searched for this check, the author by name with phext — no tie)",
         "1.1.1/1.1.1/105.1.3": "Emise's own recomputation of 2026-11-25 over the held text (88,541 bytes, the arXiv PDF of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record on ni-knight, ~/p089-check) and the hand work by verify_hand.py, recorded at 105.1.3 of the built phext",
         "1.1.1/1.1.1/105.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford' and 'scroll' — all zero, the two 'coordinate' standings the word in its ordinary sense; the built tracker scanned for the full names — 'Avraham Aizenbud' and 'Dmitry Gourevitch' nowhere, both new to the book by full name, the surnames standing nine times each inside this work's own citations; Will's Twitter archive searched entire as data — neither author's name, nor the work's title; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/104.1.3": "Emise's own recomputation of 2026-11-25 over the held text (175,385 bytes, the publisher's PDF of the journal version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 104.1.3 of the built phext",
