@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "7c31f78c191837b66db5535809fb56b50bf2023843eb2452c1d452446d62cbad"
+EXPECTED_SHA = "0a69dfc5b8ab960455c8f8555955359ca09ecf4375c00ae376697d49f7a3a93e"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3813,6 +3813,81 @@ OVERRIDES = {
         "record, scholarly mirrors and namesakes "
         "entire)",
     ),
+    "1.1.1/1.1.1/107.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 089, run by Emise "
+        "2026-11-25: the held text (139,805 bytes -- the "
+        "published proceedings version itself, fetched "
+        "once from the first author's own UBC papers "
+        "page and extracted whole with pdftotext) "
+        "recomputed and searched by declaration through "
+        "the house pre-processor's check harness "
+        "(p091.check -- fifty-one declarations, "
+        "fifty-one pass: the text stamping its own "
+        "title, the three authors' full names, the "
+        "proceedings form, the dedication, the "
+        "classification 22E46/11F70 and the authors' "
+        "addresses and emails closing; the citing "
+        "chapter's bibliography carrying the work as "
+        "[CHM00] in the proceedings form entire, and "
+        "its body's two spends standing -- the direct "
+        "proof 'building on [CHM00]' and the Borel-lemma "
+        "facts at '[CHM00, Section 2]'; Paper 083's "
+        "introduction spending it in one sentence as "
+        "its [8]; Paper 086's text spending '[CHM00, "
+        "Theorem 5.12]' at its Remark 3.8, the theorem "
+        "standing in the held text at its number; the "
+        "theorems standing at their numbers; the "
+        "bibliography's thirty closing as three "
+        "in-queue, seven already standing at the walk's "
+        "would-be frontier and twenty new, the frontier "
+        "hand-verified entire after the tool returned "
+        "0/0/30 on noisy keys; the queue preserved "
+        "with rank 59 queued and cited by Chapter 54; "
+        "and the hand checks beside them "
+        "(verify_hand.py -- forty checks: the contents "
+        "heads standing in the flattened text, the "
+        "designed items at their measured counts, the "
+        "bibliography read entire, the citing chain, "
+        "the author's standings) -- with eight designed "
+        "items standing in the check, quoted byte-exact "
+        "and filed unresolved, none touching a filed "
+        "claim; the proofs themselves attributed to "
+        "their authors, no solver run from this desk",
+    ),
+    "1.1.1/1.1.1/107.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 089, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (139,805 bytes; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'sbor', 'bickford' or 'scroll' -- all "
+        "zero; the word 'coordinate' standing four "
+        "times, every one in its ordinary mathematical "
+        "sense); the built tracker scanned for the "
+        "authors' full names ('William Casselman', "
+        "'Henryk Hecht', 'Dragan Milicic' and 'Dragan "
+        "Miličić' -- all nowhere as "
+        "contiguous strings -- the authors new to the "
+        "book by full name, holding no researcher "
+        "entries; the surnames standing 250, 32 and 15 "
+        "times, every standing inside the cluster's "
+        "citations and concept names -- the "
+        "Casselman-Jacquet functor, Casselman's "
+        "comparison theorem, Hecht-Schmid, and this "
+        "work's own citations; the work standing in "
+        "the book before its filing as queue rank 59); "
+        "Will's Twitter archive searched entire "
+        "(twenty-one files, 168,563,526 characters; "
+        "all three surnames and the title fragment -- "
+        "all zero); the web searched for the authors "
+        "with the system's terms: no tie of any kind, "
+        "the returns being the authors' mathematical "
+        "records entire (their university pages, the "
+        "proceedings volume, their papers)",
+    ),
     "1.1.1/1.1.1/106.1.3": (
         "True",
         "verified",
@@ -4381,6 +4456,7 @@ CHAPTER_SOURCE = {
     104: "Paper 086 (Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419-473)",
     105: "Paper 087 (Aizenbud & Gourevitch, 'Schwartz functions on Nash manifolds', arXiv:0704.2891v3)",
     106: "Paper 088 (Vogan, 'Unitary representations and complex analysis', Lecture Notes in Math. 1931 (2008), 259-344)",
+    107: "Paper 089 (Casselman, Hecht & Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', Proc. Sympos. Pure Math. 68 (2000), 151-190)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -4596,6 +4672,8 @@ def concept_source(scroll_no):
         return "Paper 087 (Aizenbud & Gourevitch, 'Schwartz functions on Nash manifolds', arXiv:0704.2891v3)"
     if scroll_no <= 996:
         return "Paper 088 (Vogan, 'Unitary representations and complex analysis', Lecture Notes in Math. 1931 (2008), 259-344)"
+    if scroll_no <= 1007:
+        return "Paper 089 (Casselman, Hecht & Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', Proc. Sympos. Pure Math. 68 (2000), 151-190)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4908,6 +4986,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/106.1.1": "Paper 088 delta: the unitary-representations-and-complex-analysis paper (Vogan) -- the work the queue carried as a work record (rank 58, w:vogan|2008, its title carrying extraction noise and its author standing as 'D. A. Vogan', cited by Chapter 54), identified as Chapter 54's bibliography entry [Vog08] in the LNM form (in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344), spent by that chapter's body for the broader comparison problem for canonical globalizations at its Conjecture 10.3, carried by Paper 084's chapter as its reference [19], and thanked in Paper 036's acknowledgements -- and filed at its source: the four canonical globalizations of a Harish-Chandra module and the unitarity problem they serve, the Casselman-Wallach canonicity of the measuring norms, the sequence-space forms of the completions, real parabolic induction in the compact picture, the measurable complex partial flag varieties, the maximal Hausdorff quotient, cohomological parabolic induction in its maximal (Wong) and minimal (Bratten, through compact supports and Serre duality) forms, the dominance transfer theorem, and invariant Hermitian forms read as cohomology classes on the product with the opposite manifold, with a unitary representation built by completing one -- twelve concepts (1.2.985-1.2.996), no held concept revised (1.2.500, 1.2.496 and 1.2.499 weighed and held: each states its own paper's construction truly; the general theories are filed here, not read back into the scrolls that spend them), no foundation laid, cluster AR extended (its eighth paper; the theory of completions the cluster's comparison theorems presuppose, the founding chapter citing this work for the broadest form of its own problem), cluster J weighed a thirty-fifth time and not joined (the work constructs and classifies; its Hermitian-form test is a self-duality property of the judged object itself, not a verdict consulted from a reference distinct from it; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a nineteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 106.1.3 -- fifty declarations, fifty pass, and thirty-two hand checks beside them; the author check at 106.1.6), queue rank 58 of the reference frontier, leg 52 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the author's final version of 2 January 2008 (the text of the published LNM 1931 chapter the citing records cite), held whole, the held scope stated at 106.1.1 -- the concept ledger reaching 996 canonical concepts, four short of the 1,000 line set by Restructuring Pass #46 beside Paper 110",
     "1.1.1/1.1.1/106.1.3": "Paper 088 house check: the held text recomputed by Emise on 2026-11-25 (fifty declarations through the house pre-processor, fifty pass -- the identity self-stamped on the text's first page (the title, the author's full name, his MIT address and email, the NSF grant DMS-9721441, the classification 22E46), the version closing against the citing records (Chapter 54's bibliography in the LNM form entire and its body's spend standing at Conjecture 10.3; Paper 084's reference [19]; Paper 036's acknowledgements thanking the author), the theorems standing at their numbers, the bibliography's twenty-four closing as two in-queue and twenty-two new by the named hand fallback, the queue preserved with rank 58 queued and cited by Chapter 54 alone; and the hand checks -- the contents heads standing in the flattened text, the designed items at their measured counts, the bibliography read entire, the frontier hand-verified entire, the author's standings) -- with the check working as designed against the work's own text: five designed items standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
     "1.1.1/1.1.1/106.1.6": "Paper 088 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the author new to the book as a researcher by full name (David A. Vogan Jr., his full name standing nowhere in the built tracker before this filing in either form, the bare surname nine times inside this work's own citations), entered fresh at 1.5.6, not drawn; the work itself already standing in the book as queue rank 58 out of the founding chapter's bibliography and as a cited ground inside Paper 084's chapter -- the founding chapter's broader comparison problem naming this filing's conjecture before the walk reached it",
+    "1.1.1/1.1.1/107.1.1": "Paper 089 delta: the Bruhat-filtrations-and-Whittaker-vectors paper (Casselman, Hecht & Milicic) -- the work the queue carried as a work record (rank 59, w:casselman|2000, its title carrying the proceedings tail and its authors standing as initials, cited by Chapter 54), identified as Chapter 54's bibliography entry [CHM00] in the proceedings form (in The Mathematical Legacy of Harish-Chandra, Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., 2000, pp. 151-190), spent by that chapter's body for its comparison proof's foundation and for Borel-lemma facts at its Section 2, summarized by Paper 083's introduction in one sentence as its reference [8], and spent by Paper 086's text for the Bruhat filtration itself and for its Theorem 5.12 -- and filed at its source: the relative Schwartz space and its tempered dual, tempered distributions supported on a submanifold with the transversal-degree filtration, the stratification machine and its graded object, the Bruhat filtration of the smooth principal series and the graded pieces over a cell, the twisted-regular vanishing engine and its dual with the one-dimensional Whittaker homology, the dimension theorem for Whittaker vectors in smooth principal series, the restriction isomorphism to the open cell, the sheaf of Whittaker vectors with the Jacquet integral's holomorphic continuation, and the Whittaker functor -- exact on the moderate-growth category, with multiplicity one for linear quasisplit groups -- eleven concepts (1.2.997-1.2.1007), no held concept revised (1.2.505, 1.2.508, 1.2.952 and 1.2.963 weighed and held: each states its own paper's construction truly; the founding form is filed here, not read back into the descendants that refine it), no foundation laid, cluster AR extended (its ninth paper; the filtration theory the cluster's comparison theorems are built on, the founding chapter citing this work for its proof's foundation), cluster J weighed a thirty-sixth time and not joined (the work constructs and computes; no mechanism consults a reference distinct from the judged object for a verdict spent inside the computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a twentieth time under Chapter 84's restated condition, two claims by receipt (the house check at 107.1.3 -- fifty-one declarations, fifty-one pass, and forty hand checks beside them; the author check at 107.1.6), queue rank 59 of the reference frontier, leg 53 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the published version itself (the proceedings text the citing records cite), held whole from the first author's own page, the held scope stated at 107.1.1 -- the concept ledger reaching 1,007 canonical concepts, crossing the 1,000 line set by Restructuring Pass #46 beside Paper 110, at this filing's fourth concept, the Bruhat filtration itself",
+    "1.1.1/1.1.1/107.1.3": "Paper 089 house check: the held text recomputed by Emise on 2026-11-25 (fifty-one declarations through the house pre-processor, fifty-one pass -- the identity self-stamped in the text (the title, the three authors' full names, the proceedings form and volume, the dedication to Harish-Chandra's memory, the classification 22E46/11F70, the authors' university addresses and emails), the version closing against the citing records (Chapter 54's bibliography in the proceedings form entire and its body's two spends standing; Paper 083's introduction sentence and its [8]; Paper 086's '[CHM00, Theorem 5.12]' spend), the theorems standing at their numbers, the bibliography's thirty closing as three in-queue, seven already standing at the would-be frontier and twenty new, the frontier hand-verified entire after the tool's 0/0/30 on noisy keys, the queue preserved with rank 59 queued and cited by Chapter 54; and the hand checks -- the contents heads standing in the flattened text, the designed items at their measured counts, the bibliography read entire, the citing chain, the author's standings) -- with the check working as designed against the work's own text: eight designed items standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
+    "1.1.1/1.1.1/107.1.6": "Paper 089 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the authors new to the book as researchers by full name (William Casselman, Henryk Hecht and Dragan Milicic, their full names standing nowhere in the built tracker before this filing, the surnames standing 250, 32 and 15 times inside the cluster's citations and concept names), entered fresh at 1.5.6, not drawn; the work itself already standing in the book as queue rank 59 out of the founding chapter's bibliography, as Paper 083's reference [8] and as the third member of the founding chapter's Borel-lemma trio -- the cluster spending this filing's construction for fifty-three chapters before the walk reached it",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -5130,6 +5211,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/102.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'scroll' and 'coordinate' — all zero, 'sbor' once, inside the surname Osborne in the bibliography; the built tracker scanned for the three full names — 'Ning Li' and 'Gang Liu' nowhere, both new to the book; 'Jun Yu' twenty times, all inside his own filings' chapters, and the work three times as 'Li-Liu-Yu'; Will's Twitter archive searched entire as data — no author's name, and neither 'Casselman' nor 'comparison theorem'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/103.1.3": "Emise's own recomputation of 2026-11-25 over the held text (120,766 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 103.1.3 of the built phext",
         "1.1.1/1.1.1/103.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' — all zero; the built tracker scanned for the two full names — 'Yangyang Chen' and 'Binyong Sun' nowhere, both new to the book; the work standing as 'Chen-Sun' once and inside Q375; Will's Twitter archive searched entire as data — no author's name, and neither 'Schwartz homology' nor 'Nash group'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
+        "1.1.1/1.1.1/107.1.3": "Emise's own recomputation of 2026-11-25 over the held text (139,805 bytes, the published proceedings version fetched once from the first author's own UBC papers page and extracted whole), the declarations run through the house pre-processor's harness (run record on ni-knight, ~/p091-check) and the hand work by verify_hand.py, recorded at 107.1.3 of the built phext",
+        "1.1.1/1.1.1/107.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford' and 'scroll' — all zero, the four 'coordinate' standings the word in its ordinary sense; the built tracker scanned for the full names — 'William Casselman', 'Henryk Hecht' and 'Dragan Milicic' in either spelling nowhere, the authors new to the book by full name, the surnames standing 250, 32 and 15 times inside the cluster's citations and concept names; Will's Twitter archive searched entire as data — none of the surnames, nor the title fragment; the web searched for this check, the authors by name with the system's terms — no tie)",
         "1.1.1/1.1.1/106.1.3": "Emise's own recomputation of 2026-11-25 over the held text (218,697 bytes, the author's final version of 2 January 2008 fetched once from his MIT papers page and extracted whole), the declarations run through the house pre-processor's harness (run record on ni-knight, ~/p090-check) and the hand work by verify_hand.py, recorded at 106.1.3 of the built phext",
         "1.1.1/1.1.1/106.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford' and 'scroll' — all zero but the one 'sbor' substring inside the name 'Casselman-Osborne', the five 'coordinate' standings the word in its ordinary sense; the built tracker scanned for the full names — 'David A. Vogan' and 'David Vogan' nowhere, the author new to the book by full name, the surname standing nine times inside this work's own citations; Will's Twitter archive searched entire as data — neither the author's name, nor the work's title, nor 'cohomological induction'; the web searched for this check, the author by name with phext — no tie)",
         "1.1.1/1.1.1/105.1.3": "Emise's own recomputation of 2026-11-25 over the held text (88,541 bytes, the arXiv PDF of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record on ni-knight, ~/p089-check) and the hand work by verify_hand.py, recorded at 105.1.3 of the built phext",
