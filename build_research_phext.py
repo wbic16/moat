@@ -46551,6 +46551,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/92.1.6 — Paper 074 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all five authors new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/93.1.3 — Paper 075 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (forty-eight declarations through the house pre-processor, forty-eight pass -- the two releases' split sums, the residue difference, the AfLite subset and pool arithmetic, the human gaps, the Winogender mean and its ten printed gaps, the tables' row counts and kept cells, fifteen load-bearing sentences present; and twenty-three hand checks -- the results tables read cell-for-cell where the extraction kept them and against the held text where it dropped cells, the transfer table's claim discipline, the round-grain closings -- with two lines the check working as designed against the work's own pages: the collected 77k questions against the 76k its own twin count derives, and the DPR split's parts at 1,322 against their stated 1,332), no model run from this desk, the accuracies attributed [verified]
 - 1.1.1/1.1.1/93.1.6 — Paper 075 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; two authors new to the book, entered fresh at 1.5.6; two returning from Paper 074, their vectors drawn in this chapter's entry from their Paper 074 balances carried forward on the standing basis [verified]
+- 1.1.1/1.1.1/94.1.3 — Paper 076 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (forty-four declarations through the house pre-processor, forty-four pass -- the tables' row counts and kept cells, the appendix best-seed table's row sums and printed averages, the translation gaps, the seed-average sums and means, fifteen load-bearing sentences present; and seventeen hand checks -- the results tables read cell-for-cell where the extraction kept them and against the held text where it dropped cells entire, the failed counts, the agreement table's deltas and totals, the headline configuration, the ponder ordering -- with two lines the check working as designed against the work's own pages: the agreement table's one-attractor delta printed as -0.008 against the derived -0.010, and the learning-to-execute summary sentence's 'respectively' inverted against its tables' captions), no model run from this desk, the scores attributed [verified]
+- 1.1.1/1.1.1/94.1.6 — Paper 076 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; four authors new to the book, entered fresh at 1.5.6; one returning from Papers 070 and 072, his vector drawn in this chapter's researchers entry from his Paper 072 balance carried forward on the standing basis [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -47452,6 +47454,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.893 — 1.2.893 — the wrong-reasons score [attributed]
 - 1.1.1/1.1.1/1.2.894 — 1.2.894 — the seeded topic [attributed]
 - 1.1.1/1.1.1/1.2.895 — 1.2.895 — the polarity pattern [attributed]
+- 1.1.1/1.1.1/1.2.896 — 1.2.896 — per-position halting [attributed]
+- 1.1.1/1.1.1/1.2.897 — 1.2.897 — the ponder time [attributed]
+- 1.1.1/1.1.1/1.2.898 — 1.2.898 — the two-dimensional coordinate embedding [attributed]
+- 1.1.1/1.1.1/1.2.899 — 1.2.899 — the remainder-weighted state [attributed]
+- 1.1.1/1.1.1/1.2.900 — 1.2.900 — universality by scalable depth [attributed]
+- 1.1.1/1.1.1/1.2.901 — 1.2.901 — the sharpening trajectory [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -47992,6 +48000,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/93.2.1 — 93.2.1 — Synthesis: the pair that cancels itself [attributed]
 - 1.1.1/1.1.1/93.2.2 — 93.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/93.3.1 — 93.3.1 — References [attributed]
+- 1.1.1/1.1.1/94.1.1 — Paper 076 delta: the Universal Transformers paper (Dehghani et al.) -- the Transformer made recurrent over depth instead of over positions: one block, self-attention and transition together, its weights tied across every step, revising all positions' representations in parallel -- six concepts (1.2.896-1.2.901), one held concept revised (1.2.523, the looped Transformer, the lineage head it has named since Paper 038 now filed in its own right and the scroll revised to stand on its source, the founding form entered from the work itself: both the attention weights and the transition weights tied across steps), no foundation laid, no word coined, cluster AT extended (its twentieth paper; the cluster's founding ancestor arriving after its descendants, as contrastive decoding's founding arrived at Chapter 85 and the HumanEval table's at Chapter 88), cluster J weighed a twenty-third time and not joined (the halting mechanism decides inside the run whether each position's computation continues, but consults no reference distinct from the judged object -- the halting probability read off the run's own state, the decision spent on the run's length and not on its content; a stopping rule, kin to the oracle step count and the convergence exit, on the steering side of the line drawn at 77.2.2; the weighing testifies on Q288 as narrowed at Chapter 84 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), a restructuring falls due (901 canonical concepts, across the 900 line Pass #41 set; the restructure runs as its own pass before Paper 077), two claims by receipt (the house check at 94.1.3 -- forty-four declarations, forty-four pass, and seventeen hand checks, one a designed tension and one a designed negative; the author check at 94.1.6), queue rank 40 of the reference frontier, leg 37 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/94.1.2 — 94.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/94.1.4 — 94.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/94.1.5 — 94.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/94.2.1 — 94.2.1 — Synthesis: the ancestor at the head of the line [attributed]
+- 1.1.1/1.1.1/94.2.2 — 94.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/94.3.1 — 94.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
