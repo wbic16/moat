@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v108 (after Paper 094, 2026-11-25)
+    ("scroll", """# World-model narrative — v109 (after Paper 095, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4055,6 +4055,33 @@ the 1,060 line set by
 Restructuring Pass #49 is NOT
 crossed. Cluster AR stands at
 fourteen papers.
+
+Hundred-and-thirteenth walk: the
+queue's rank 65 was Henryk Hecht
+and Wilfried Schmid's
+'Characters, asymptotics and
+n-homology of Harish-Chandra
+modules', Acta Mathematica 151
+(1983) — the work Chapter 54's
+bibliography carries as [HS83]
+and its body spends at three
+points, Paper 082 spends for
+Frobenius reciprocity, and Paper
+084 spends for its Lemma 2.37.
+The full text is held entire:
+the publisher's platform refused
+the fetcher and an institutional
+archive served the copy, so the
+filing is made on the text
+itself — Osborne's conjecture
+proved ab initio, the cluster's
+engine room. Ten concepts
+(1.2.1055-1.2.1064); the concept
+ledger reaches 1,064 — the 1,060
+line set by Restructuring Pass
+#49 IS crossed, at the sixth
+concept. Cluster AR stands at
+fifteen papers.
 """),
     ("scroll", """# Source index
 
@@ -5371,7 +5398,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf, 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990 — Chapter 110.Paper 093 — W. Casselman, 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, 1989, pp. 385-438 — Chapter 111.Paper 094 — Nolan R. Wallach, 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press, 1988 — Chapter 112.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf, 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990 — Chapter 110.Paper 093 — W. Casselman, 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, 1989, pp. 385-438 — Chapter 111.Paper 094 — Nolan R. Wallach, 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press, 1988 — Chapter 112.Paper 095 — Henryk Hecht and Wilfried Schmid, 'Characters, asymptotics and n-homology of Harish-Chandra modules', Acta Mathematica 151 (1983), no. 1-2, 49-151 — Chapter 113.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -7969,6 +7996,7 @@ Pass #48 stands due before Paper 092.
 Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf (1990), 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press — identified from the queue's rank-62 work record (w:corwin|1990), the form Chapter 54's bibliography cites as [CG90], its body spending Theorem 1.1.13(a) and Proposition 1.2.8, and Paper 086's text citing it as [CG90] for its section 1.2; filed as Chapter 110, cluster AR's twelfth paper, on a partial text (the publisher's description and the book's record; the authors' companion account; the citing records). Eight concepts (1.2.1026-1.2.1033), no revision, no foundation, five questions (Q413-Q417), one machine. The concept ledger reaches 1,033 — short of the 1,040 line; the next restructuring pass falls due at Paper 120 or 1,040 concepts.
 Paper 093 — W. Casselman (1989), 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, pp. 385-438 — identified from the queue's rank-63 work record (w:casselman|1989), the form Chapter 54's bibliography cites as [Cas89], its body spending it jointly with [Wal92, Chapter 11] for the Casselman-Wallach globalization theorem, and Paper 086's text spending it at p. 391 for its ground class; filed as Chapter 111, cluster AR's thirteenth paper, on the full text (the published paper entire, from the publisher's own service). Eleven concepts (1.2.1034-1.2.1044), no revision, no foundation, five questions (Q418-Q422), four machines. The concept ledger reaches 1,044 — the 1,040 line is crossed; the next restructuring pass (Pass #49) falls due before Paper 094, and thereafter at Paper 120.
 Paper 094 — Nolan R. Wallach (1988), 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press — identified from the queue's rank-64 work record (w:wallach|1988), the form Chapter 54's bibliography cites as [Wal88], its body spending it in the proof of its Theorem 5.1 for Proposition 4.2.3, Paper 082's text spending it for the algebraic scale (Section 2.A.2) and the finiteness equivalence (Chapter 4), and Paper 086's text spending it for the four duality properties of its Proposition 7.2; filed as Chapter 112, cluster AR's fourteenth paper, on a partial text (the book's printed front matter and contents, its catalogue record, its published review, the author's own exposition, and the three citing records; the body is not publicly readable). Ten concepts (1.2.1045-1.2.1054), no revision, no foundation, five questions (Q423-Q427), four machines. The concept ledger reaches 1,054 — the 1,060 line is NOT crossed; the next restructuring pass falls due at Paper 125 or 1,060 canonical concepts.
+Paper 095 — Henryk Hecht and Wilfried Schmid (1983), 'Characters, asymptotics and n-homology of Harish-Chandra modules', Acta Mathematica 151, no. 1-2, 49-151 — identified from the queue's rank-65 work record (w:hecht|1983), the form Chapter 54's bibliography cites as [HS83], its body spending it at three points (Lemma 2.22 once; Proposition 2.24 twice), Paper 082's text spending it for Frobenius reciprocity (Theorem 4.9) and printing its DOI 10.1007/BF02393204, and Paper 084's text spending it for Lemma 2.37; filed as Chapter 113, cluster AR's fifteenth paper, on the full text held entire (the publisher's platform returned HTTP 403, recorded and not bypassed; the text fetched once from an institutional archive). Ten concepts (1.2.1055-1.2.1064), no revision, no foundation, five questions (Q428-Q432), two machines. The concept ledger reaches 1,064 — the 1,060 line IS crossed at the sixth concept (1.2.1060); Restructuring Pass #50 falls due before Paper 096.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -11571,7 +11599,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1054 canonical concepts after Paper 094)
+CLUSTERS (1064 canonical concepts after Paper 095)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14158,7 +14186,7 @@ reaches the ground: beneath the relay
 (Chapter 108) stands the theorem that
 makes the two completions one, proved
 for the nonlinear groups no other
-proof of the era reaches.Paper 092 extends the cluster (Chapter 110): 1.2.1026 ordered exponential coordinates and the algebraic section; 1.2.1027 Malcev bases, strong and weak; 1.2.1028 the polynomial ring P(N); 1.2.1029 Kirillov theory, the orbit correspondence; 1.2.1030 the parametrization of coadjoint orbits; 1.2.1031 rational structures and uniform subgroups; 1.2.1032 the Plancherel formula and Fourier inversion; 1.2.1033 the projected second volume — the nilpotent ground beneath the cluster's ground: the textbook Chapter 54's bibliography carries as [CG90] and its body spends for the algebraic section its comparison machinery runs on, and Paper 086 spends for the polynomial ring beneath its Appendix A.3. The cluster's founding papers work on reductive groups; their unipotent corners stand on this book's first chapter.Paper 093 extends the cluster (Chapter 111): 1.2.1034 moderate growth, the paper's form; 1.2.1035 the Harish-Chandra representation of G; 1.2.1036 readability — matrix coefficients; 1.2.1037 the n-adic completion and its dual; 1.2.1038 the large G-extension; 1.2.1039 the small G-extension and the canonical injection; 1.2.1040 Frobenius extensions; 1.2.1041 regularity; 1.2.1042 the main theorem — every Harish-Chandra module is regular; 1.2.1043 the matrix-coefficient extensions; 1.2.1044 the asymptotic expansion of matrix coefficients — the globalization theorem at its source: the paper Chapter 54's bibliography carries as [Cas89] and its body spends for the existence and uniqueness its whole comparison runs on, and Paper 086 spends at p. 391 for the class its subject is defined over. The cluster's founding theorem, filed thirteenth, in its founding paper's own vocabulary.Paper 094 extends the cluster (Chapter 112): 1.2.1045 a real reductive group, the book's definition; 1.2.1046 norms on a real reductive group; 1.2.1047 the Jacquet module of an admissible (g, K)-module; 1.2.1048 the embedding coresolution (Proposition 4.2.3, as spent); 1.2.1049 the asymptotic arc of matrix coefficients; 1.2.1050 finite generation and finite length; 1.2.1051 the duality properties of the Jacquet functors; 1.2.1052 the Langlands classification; 1.2.1053 the fundamental series; 1.2.1054 the two-volume design — the groundwork volume at its source: the book Chapter 54's bibliography carries as [Wal88] and its main proof runs on at the coresolution step, Paper 082 takes its scale and its finiteness vocabulary from, and Paper 086 takes the duality of its seventh section from. The cluster's ground, filed fourteenth, in its ground volume's own architecture.
+proof of the era reaches.Paper 092 extends the cluster (Chapter 110): 1.2.1026 ordered exponential coordinates and the algebraic section; 1.2.1027 Malcev bases, strong and weak; 1.2.1028 the polynomial ring P(N); 1.2.1029 Kirillov theory, the orbit correspondence; 1.2.1030 the parametrization of coadjoint orbits; 1.2.1031 rational structures and uniform subgroups; 1.2.1032 the Plancherel formula and Fourier inversion; 1.2.1033 the projected second volume — the nilpotent ground beneath the cluster's ground: the textbook Chapter 54's bibliography carries as [CG90] and its body spends for the algebraic section its comparison machinery runs on, and Paper 086 spends for the polynomial ring beneath its Appendix A.3. The cluster's founding papers work on reductive groups; their unipotent corners stand on this book's first chapter.Paper 093 extends the cluster (Chapter 111): 1.2.1034 moderate growth, the paper's form; 1.2.1035 the Harish-Chandra representation of G; 1.2.1036 readability — matrix coefficients; 1.2.1037 the n-adic completion and its dual; 1.2.1038 the large G-extension; 1.2.1039 the small G-extension and the canonical injection; 1.2.1040 Frobenius extensions; 1.2.1041 regularity; 1.2.1042 the main theorem — every Harish-Chandra module is regular; 1.2.1043 the matrix-coefficient extensions; 1.2.1044 the asymptotic expansion of matrix coefficients — the globalization theorem at its source: the paper Chapter 54's bibliography carries as [Cas89] and its body spends for the existence and uniqueness its whole comparison runs on, and Paper 086 spends at p. 391 for the class its subject is defined over. The cluster's founding theorem, filed thirteenth, in its founding paper's own vocabulary.Paper 094 extends the cluster (Chapter 112): 1.2.1045 a real reductive group, the book's definition; 1.2.1046 norms on a real reductive group; 1.2.1047 the Jacquet module of an admissible (g, K)-module; 1.2.1048 the embedding coresolution (Proposition 4.2.3, as spent); 1.2.1049 the asymptotic arc of matrix coefficients; 1.2.1050 finite generation and finite length; 1.2.1051 the duality properties of the Jacquet functors; 1.2.1052 the Langlands classification; 1.2.1053 the fundamental series; 1.2.1054 the two-volume design — the groundwork volume at its source: the book Chapter 54's bibliography carries as [Wal88] and its main proof runs on at the coresolution step, Paper 082 takes its scale and its finiteness vocabulary from, and Paper 086 takes the duality of its seventh section from. The cluster's ground, filed fourteenth, in its ground volume's own architecture.Paper 095 extends the cluster (Chapter 113): 1.2.1055 Osborne's conjecture — the character identity; 1.2.1056 the vanishing theorem and leading homology exponents; 1.2.1057 the homology groups are Harish-Chandra modules for the Levi; 1.2.1058 finite generation over U(n) and over U(p); 1.2.1059 the [n]-part of the dual; 1.2.1060 Frobenius reciprocity; 1.2.1061 the descent of exponents; 1.2.1062 coherent continuation; 1.2.1063 the Cartan form of the identity; 1.2.1064 leading exponents coincide, and the temperedness criterion — Osborne's conjecture at its source: the paper Chapter 54's founding proof runs on at its finiteness and homology steps, Paper 084 quotes for its duality lemma, and Paper 082 spends for reciprocity. The cluster's engine room, filed fifteenth, on its full text.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -18695,6 +18723,8 @@ none added (109.1.6).
 — and Paper 093's case (William Casselman: an author already standing in the book from Paper 089, whose surname stood 384 times before this filing — inside the Casselman-Wallach theorem's name, the comparison theorem's, and the cluster's citations — while the work itself stood as queue rank 63 out of Chapter 54's bibliography, spent by two chapters for the theorem the whole cluster runs on; the check ran entire regardless, and the open-record leg's namesakes — a veteran, a lawyer, a novelist — were separated from the mathematician on the record). Check #101: NO EVIDENCE (111.1.6).
 
 — and Paper 094's case (Nolan R. Wallach: an author already standing in the book from Paper 091, whose surname stood 237 times before this filing — inside the Casselman-Wallach theorem's name, the two volumes' records and frontiers, and the cluster's citations of both books — while the work itself stood as queue rank 64 out of Chapter 54's bibliography, spent by three chapters for the ground the whole cluster stands on; the check ran entire regardless, and the open-record leg returned the system's own pages and nothing of the mathematician at all). Check #102: NO EVIDENCE (112.1.6).
+
+— and Paper 095's case (Wilfried Schmid: a researcher whose surname stood 44 times before this filing — inside this work's own citation key in Chapter 54, the minimal globalization's credit in Chapter 108, the Schmid footnote of Paper 090's remark, and the cluster's bibliography lines — while his full name stood nowhere at all; his co-author Henryk Hecht already standing in the book from Paper 089, his surname at 93; the check ran entire regardless, and the open-record leg returned the mathematicians' own record and nothing of either man in any tie to the system). Check #103: NO EVIDENCE (113.1.6).
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -47861,6 +47891,397 @@ author's exposition; [Wal88] and
 [Wal92] side by side in the citing
 bibliographies).
 Source: Paper 094. NEW in Paper 094."""),
+    ("scroll", """Concept: Osborne's conjecture —
+the character identity — the
+object of Paper 095 (its Theorem
+3.6). For a parabolic P = MAN
+with Levi L = MA and nilradical
+n, and every Harish-Chandra
+module V, the paper proves: the
+character of V, restricted to
+(MA)- n G' — the part of MA cut
+out by the sign condition (3.4)
+against the negative chamber —
+equals the Euler characteristic
+of the n-homology's characters
+divided by that of the exterior
+algebra of n:
+[sum_p (-1)^p Th_MA(H_p(n, V))] /
+[sum_p (-1)^p Th_MA(L^p n)]. In
+the introduction's formal form
+(1.1), on L itself: Th_G(V)|_L
+times sum_p (-1)^p Th_L(L^p n)
+equals sum_p (-1)^p Th_L(H_p(n,
+V)). The restriction loses
+nothing: by (3.8)-(3.9) an
+MA-character is completely
+determined by its restriction to
+(MA)- n G', so the homology
+determines Th_G(V) on all of L,
+and conversely. The set (MA)- is
+large in the sense of (1.2) —
+its G-conjugates are dense open
+in L — and contains the domain
+Casselman predicted. The
+conjecture is Osborne's, from
+his 1972 thesis (the paper's
+[33]); the paper was conceived
+as deducing it from Langlands'
+classification and
+Harish-Chandra's tempered
+estimates, then rewritten to
+prove it ab initio, re-proving
+its known ingredients as it
+goes. Chapter 54's founding
+proof and Papers 082 and 084
+spend this work's lemmas as
+working steps; the identity
+itself is the bridge they
+presuppose, between the
+character on the group and the
+homology on the Levi.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: the vanishing theorem
+and leading homology exponents —
+the objects of Paper 095 (its
+(1.5), (2.29)-(2.31)). The
+n-homology of a Harish-Chandra
+module V decomposes under the
+split torus's Lie algebra a into
+generalized eigenspaces
+H_p(n, V) = the direct sum over
+nu of H_p(n, V)_nu, the summands
+labelled by linear forms nu on
+a, shifted by rho_P — half the
+trace of ad n on n — so the
+labelling matches
+Harish-Chandra's parametrization
+of the center's characters
+(2.29)-(2.30). A nu with
+H_p(n, V)_nu nonzero for some p
+is a homology exponent; the
+exponents carry a partial order
+(2.31), and a leading homology
+exponent is one that cannot be
+written as another homology
+exponent plus a non-zero sum of
+positive restricted roots. The
+vanishing theorem (1.5): if nu
+is a leading homology exponent
+and p > 0, then H_p(n, V)_nu =
+0. In particular there is no
+cancellation in the character
+identity (1.1) among the terms
+at a leading exponent — the
+Euler characteristic there is
+H_0's character alone — which
+is what lets the leading
+homology exponents measure the
+growth of the character and of
+the matrix coefficients on the
+negative chamber alike (the
+ground of 1.2.1064). The theorem
+is deduced in section 2 from a
+lemma of Casselman-Osborne and
+the Artin-Rees lemma for U(n).
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: the homology groups are
+Harish-Chandra modules for the
+Levi — the object of Paper 095
+(its Proposition 2.24). Let V be
+a Harish-Chandra module for G
+and P = MAN a parabolic with
+nilradical n. Proposition 2.24:
+with respect to the natural
+actions of U(m + a) and M n K,
+the n-homology and n-cohomology
+groups of V become
+Harish-Chandra modules for MA.
+The proof resolves V by free
+U(p)-modules of finite rank —
+possible by the finite
+generation of Corollary 2.23 —
+identifies H_p(n, V) with the
+homology of the coinvariant
+complex (2.26), and checks the
+four Harish-Chandra conditions
+on the complex's terms, the
+center-finiteness carried across
+by Lemma 2.21's annihilation
+transport. This is the result
+Chapter 54 spends, twice, for
+its H_i(u, V) standing in
+HC(l, K_L) — in degree zero,
+E/uE as H_0(u, V): the guarantee
+that the homology the character
+identity (1.2.1055) prices never
+leaves the category the identity
+is stated in.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: finite generation over
+U(n) and over U(p) — the object
+of Paper 095 (its Lemma 2.22 and
+Corollary 2.23). Lemma 2.22
+(Casselman-Osborne, the paper's
+[10]): every Harish-Chandra
+module V is finitely generated
+over U(n_m), the enveloping
+algebra of a maximal nilpotent
+subalgebra. Since n_m contains
+the parabolic's nilradical n up
+to K-conjugacy, Corollary 2.23
+follows: every Harish-Chandra
+module is finitely generated
+over U(p). The finiteness is the
+load-bearing one of the paper's
+second section: it is what makes
+the free resolutions of
+Proposition 2.24 finite-rank,
+and with Lemma 2.21 — an ideal
+of the center annihilating V has
+its image annihilating the
+homology — it carries the
+center's finiteness from V to
+its homology groups. Chapter 54
+spends Lemma 2.22 directly,
+jointly with Casselman-Osborne
+[CO78]: 'V is finitely generated
+over U(n) and hence over A' —
+the finiteness beneath its
+coresolution step. One of the
+two algebraic lemmas the
+introduction names as assumed
+ingredients; its sibling, the
+n-cohomology paper of 1975,
+stands in the walk's would-be
+pool at 722, and the restriction
+paper of 1978 stands queued at
+rank 68.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: the [n]-part of the
+dual — the object of Paper 095
+(its (2.33)-(2.35), Lemmas
+2.36-2.37). For a finitely
+generated U(n_m)-module V, the
+[n]-part V^[n] is the locally
+n-finite part of the algebraic
+dual V*: the subspace of vectors
+annihilated, each, by some power
+of n acting through the dual —
+the part of the dual on which n
+acts locally nilpotently. The
+assignment V to V^[n] is a
+contravariant duality functor
+(2.35); Lemma 2.36: restricted
+to finitely generated
+U(n_m)-modules it is exact, by
+the Artin-Rees lemma for U(n).
+Lemma 2.37: the inclusion
+V^[n] into V* induces
+isomorphisms H^p(n, V^[n]) =
+H^p(n, V*) in every degree — the
+[n]-part, though far smaller
+than the dual, computes the
+dual's whole n-cohomology. This
+is the ancestor form of a
+mechanism the book already holds
+twice in its descendants'
+dresses: the Casselman-Jacquet
+module as the locally nilpotent
+part (1.2.949, Paper 084's
+construction following Abe) and
+the n-adic completion's dual as
+the union of subspaces
+annihilated by some n^k
+(1.2.1037, Casselman's 1989
+form). Paper 084 spends this
+lemma itself, in its
+introduction, as 'a theorem of
+Hecht-Schmid ([10, Lemma
+2.37])': H^i(n, V_K*) =
+H^i(n, (V_K*)^[n]).
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: Frobenius reciprocity —
+the object of Paper 095 (its
+Theorem 4.9, Casselman's [7]).
+For U a Harish-Chandra module
+for MA and V one for G, the
+paper states and sketches the
+proof of the natural isomorphism
+Hom_G(V, Ind(U)) = Hom_MA(H_0(n,
+V), U tensor C_{rho_P}): maps
+from V into the module induced
+from U are the same as maps, on
+the Levi, from the zeroth
+n-homology of V into U with its
+rho_P twist. The isomorphism is
+evaluation at the identity: a
+K-finite induced function is
+evaluated at e, the resulting
+map descends through the
+coinvariants H_0(n, Ind(U)) =
+Ind(U)/n Ind(U) to U tensor
+C_{rho_P}, and (4.10) rebuilds
+the intertwining operator from
+its value. In the introduction's
+form (1.3) it is the bridge that
+makes H_0(n, V) the object of
+interest for intertwining
+operators into induced
+representations — and, derived,
+it relates all the homology
+groups to Ext groups in the
+category. Paper 082 spends this
+theorem, citing it as [HS83,
+Theorem 4.9] (with Borel-Wallach
+as the alternative source), for
+the Frobenius reciprocity its
+stability proof runs on. The
+concept on which the ledger
+crosses 1,060.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: the descent of
+exponents — the object of Paper
+095 (its Proposition 2.32). If
+H_p(n, V)_mu is nonzero for some
+p > 0 — higher homology at the
+exponent mu — then there exists
+a strictly smaller exponent nu <
+mu, in the partial order (2.31)
+of 1.2.1056, with H_0(n, V)_nu
+nonzero: higher homology never
+stands alone at an exponent;
+below it, in the order, the
+zeroth homology already stands.
+The proposition is the weak form
+of the vanishing theorem's
+descent — at a leading exponent
+there is nothing below, so the
+higher homology must vanish
+(1.2.1056) — and the paper says
+so plainly: in the
+minimal-parabolic case the
+statement is Casselman's
+(unpublished); a much more
+precise version stands in
+Schmid's vanishing theorems
+[36], whose general-parabolic
+analogue the paper expressly
+does not pursue (Q429). The
+descent is the combinatorial
+spine of section 2: exponents
+are chased downward until only
+degree zero remains.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: coherent continuation —
+the object of Paper 095 (its
+section 3). The paper's proof of
+Osborne's conjecture does not
+attack the character identity
+(1.2.1055) directly: it reduces
+the conjecture to equating the
+contributions of certain extreme
+exponential terms on the two
+sides of (1.1), and the mechanism
+that performs the reduction is
+coherent continuation — the
+transport of character identities
+along coherent families of
+representations, in which a
+module's data is continued
+across the space of infinitesimal
+characters so that identities
+proved at a special, tractable
+member of the family propagate
+to the general member. The
+process originates with Schmid
+[35] and Speh-Vogan [37]; the
+paper develops it 'in the form
+most suited to our purposes',
+and it is what lets the proof
+run the minimal-parabolic case
+(section 6) first and the
+general case (section 7) after.
+One of the paper's two stated
+machines: not a construction on
+a module but a transport on the
+identity itself, across the
+family of judged objects.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: the Cartan form of the
+identity — the object of Paper
+095 (its Theorem 7.22). Where
+Theorem 3.6 states Osborne's
+identity on the Levi MA of a
+parabolic, section 7 restates
+the whole theory on a Cartan
+subgroup B: Theorem 7.22 — the
+b-homology groups of a
+Harish-Chandra module V are
+finite-dimensional, and for b in
+B- n G' the character identity
+holds in Cartan form, with the
+Weyl denominator: the identity
+(7.23) prices Th_G(V) on the
+Cartan by the alternating sum of
+the b-homology's characters
+against the denominator, as the
+Levi form prices it by homology
+against the exterior algebra.
+Corollary 7.24: the Weyl
+numerator of the character
+extends real-analytically. The
+Cartan form is the general case
+of the proof (section 7, after
+the minimal-parabolic case of
+section 6) and the form in which
+the identity meets the character
+theory's classical dress — a
+numerator over the Weyl
+denominator, on the compact
+Cartan's negative chamber.
+Source: Paper 095. NEW in Paper 095."""),
+    ("scroll", """Concept: leading exponents
+coincide, and the temperedness
+criterion — the objects of Paper
+095 (its Theorem 8.1 and
+Corollary 8.10). Theorem 8.1:
+the set of leading character
+exponents of V along P coincides
+with the set of leading homology
+exponents along P, and at a
+leading exponent mu the
+character's leading term is the
+zeroth homology's: Th_G(V)_mu =
+Th_MA(H_0(n, V)_mu) on (MA)- n
+G'. Corollary 8.3: for P minimal
+these are also the leading
+exponents of the asymptotic
+expansion of matrix coefficients
+(Theorem 4.16, on Milicic's
+characterization [31]);
+Corollary 8.4: V and its
+semisimplification have the same
+leading exponents. The section
+closes the paper's arc: the
+character and the matrix
+coefficients have exactly the
+same asymptotic behavior on the
+negative chamber, and both are
+read off the homology.
+Corollary 8.10 [19, 39, 31]: a
+Harish-Chandra module V is
+tempered if and only if its
+character has order of growth
+zero; and its matrix
+coefficients lie in L^p(G) if
+and only if the character's
+order of growth is less than
+1 - 2/p — Harish-Chandra's and
+Trombi's tempered estimates,
+recovered as corollaries of the
+identity the paper proves.
+Source: Paper 095. NEW in Paper 095."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -53807,6 +54228,8 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 095 draws no vectors and updates none. Wilfried Schmid enters with this filing, and Henryk Hecht stands already drawn from Paper 089; this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +17) on the standing basis, awaiting a first drawing of the new shape.
 
 Paper 094 draws no vectors and updates none. Nolan R. Wallach stands already drawn from Paper 091, and this filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +17) on the standing basis, the new shape being the ground's, not a researcher's.
 
@@ -62871,7 +63294,9 @@ Paper 092's machine (Chapter 110): the coadjoint-orbit parametrization procedure
 
 Paper 093's machines (Chapter 111): the n-adic completion procedure (the projective limit of V/n^k V, Section 5 — the paper's algebraic engine, exact by Artin-Rees); the large-extension closure (the closure of V in the smoothly induced representation at large k, Section 7); the small-extension quotient (the functorial quotient construction from presentations by induced representations, Section 7); the analytic-family thickening (the m-thickened modules of Section 9, the algebraic form of the meromorphicity of intertwining operators, on which the main theorem's induction runs).
 
-Paper 094's machines (Chapter 112): the Jacquet-module functor (Chapter 4's engine — the coinvariants of an admissible (g, K)-module under the nilradical, with its three applications in section 4.2); the Zuckerman cohomological induction (Chapter 6's construction of the fundamental series, from section 6.3's functors and the vanishing theorems); the Harish-Chandra transform and the orbital integrals (Chapter 7, on cusp forms — section 7.4 the transform, section 7.5 the integrals); the Dirac-operator criterion (Chapter 9, sections 9.6-9.7 — unitarizability and the (g, K)-cohomology of unitary representations)."""),
+Paper 094's machines (Chapter 112): the Jacquet-module functor (Chapter 4's engine — the coinvariants of an admissible (g, K)-module under the nilradical, with its three applications in section 4.2); the Zuckerman cohomological induction (Chapter 6's construction of the fundamental series, from section 6.3's functors and the vanishing theorems); the Harish-Chandra transform and the orbital integrals (Chapter 7, on cusp forms — section 7.4 the transform, section 7.5 the integrals); the Dirac-operator criterion (Chapter 9, sections 9.6-9.7 — unitarizability and the (g, K)-cohomology of unitary representations).
+
+Paper 095's machines (Chapter 113): the standard homology complex (2.26) — the coinvariant complex of a finite-rank free U(p)-resolution of V, whose homology is the n-homology and which carries the U(m + a)-action the Levi inherits (Proposition 2.24's engine); coherent continuation (section 3's process — the transport of the character identity along coherent families of Harish-Chandra modules, reducing Osborne's conjecture to equating the extreme exponential terms)."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -63291,46 +63716,49 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 094
+# 1.6.5 — The tally at Paper 095
 
-THE REGISTRY: 2,389 entries. True 664
-(stipulated 454, verified 210);
-Unknown 1,716 (attributed 1,555, open
-84, synthesis 75, estimate 2); False
+THE REGISTRY: 2,408 entries. True 666
+(stipulated 454, verified 212);
+Unknown 1,733 (attributed 1,570, open
+85, synthesis 76, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.1054 — 1,054 canonical
+stands at 1.2.1064 — 1,064 canonical
 concepts over 381 foundations. State
-machines: 360 held (323 stated, 37
+machines: 362 held (325 stated, 37
 inferred).
 
-THE RESEARCHERS: 491 named and six
-companies; 463 stand across the
-ninety-four papers. Paper 094's
-increment: no new name — the filing's
-author already stands in the book,
-entered at Paper 091's check as the
-author of Real Reductive Groups II,
-his surname standing 237 times before
-this filing, carried by the
-Casselman-Wallach theorem's name, the
-two volumes' records and frontiers,
-and the cluster's citations of both
-books; his check is clean and adds no
-standing. The increments (True +2,
-Unknown +17) are carried by the
-chapter itself, on the standing basis
-(ten concepts attributed, five
-questions open, the house check and
-the author check verified).
+THE RESEARCHERS: 492 named and six
+companies; 464 stand across the
+ninety-five papers. Paper 095's
+increment: one new name — Wilfried
+Schmid, the paper's second author,
+whose full name stood 0 times
+before this filing and his surname
+44, every standing a citation of
+this work or of his constructions
+inside the cluster's filings; his
+co-author Henryk Hecht already
+stands in the book, entered at
+Paper 089's check, his surname
+standing 93 times before this
+filing; both checks clean. The
+increments (True +2, Unknown +17)
+are carried by the chapter itself,
+on the standing basis (ten
+concepts attributed, five
+questions open, the house check
+and the author check verified).
 
-Paper 094 draws no vectors and updates
-none. No author enters with this
-filing; the ledger's growth is the
-ground's, not a roster's. This
-filing's increments are carried whole
-by the chapter (True +2, Unknown +17)
-on the standing basis, awaiting a
-first drawing of the new shape.
+Paper 095 draws no vectors and
+updates none. One author enters
+with this filing; his novelty is
+drawn at 1.1.4 in the ordinary
+way. This filing's increments are
+carried whole by the chapter
+(True +2, Unknown +17) on the
+standing basis, awaiting a first
+drawing of the new shape.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -64112,7 +64540,7 @@ not numbered — and the frontier tool
 returned 0 in-queue / 0 probable /
 0 new, corrected entire by hand
 against the queue and the would-be
-pool. Paper 092's frontier (110.3.1): four references — the book's own bibliography not being held, the frontier drawn from the held record of the book (the work its description names as its foundation, its authors' two prior statements of the program, and its first author's same-year companion account) — all four new at would-be ranks 735-738, continuing the frontier sequence from Paper 091's 724-734 (Kirillov's unitary representations of nilpotent Lie groups at 735 — not the queue's two other Kirillov books at ranks 202 and 488; the authors' intertwining operators of 1976 at 736; Corwin's induced representations of discrete groups of 1975 at 737; Corwin's Bowdoin chapter at 738). The refs leg yielded 0 on the held record and the frontier tool returned 0/0/0 — the book carries no held bibliography — and the frontier was hand-verified entire against the queue and the would-be pool. Paper 093's frontier (111.3.1): forty references — three in-queue (Casselman and Osborne 1978 at rank 68; Hecht and Schmid 1983 at rank 65; Hormander 1983 at rank 194), nine already standing in the would-be pool (Borel and Wallach 1980 at 631; Dixmier and Malliavin 1978 at 634; Casselman's Jacquet modules 1980 at 656; Knapp 1986 at 659; Kostant 1978 at 663; Wallach's asymptotic expansions 1983 at 667 — the paper's own predecessor; Casselman's Schwartz space introduction, published form, at 670; Schmid 1984 at 693; Treves 1967 at 696), and twenty-eight new at would-be ranks 739-766, continuing the frontier sequence from Paper 092's 735-738. The refs leg yielded 0 on the numbered author-year bibliography and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 094's frontier (112.3.1): five works drawn from the held record of the book (its own bibliography, pp. 403-409, is not held) — one in-queue (Casselman and Osborne 1978 at rank 68), three already standing in the would-be pool (Borel and Wallach, second edition at 681 and first edition at 631; Vogan and Wallach 1990 at 732; the author's Basic geometric invariant theory at 734), and one new (Collingwood's review of this book, 1990, at would-be rank 767, continuing the frontier sequence from Paper 093's 739-766). The refs leg returned 0 on the held record and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool.
+pool. Paper 092's frontier (110.3.1): four references — the book's own bibliography not being held, the frontier drawn from the held record of the book (the work its description names as its foundation, its authors' two prior statements of the program, and its first author's same-year companion account) — all four new at would-be ranks 735-738, continuing the frontier sequence from Paper 091's 724-734 (Kirillov's unitary representations of nilpotent Lie groups at 735 — not the queue's two other Kirillov books at ranks 202 and 488; the authors' intertwining operators of 1976 at 736; Corwin's induced representations of discrete groups of 1975 at 737; Corwin's Bowdoin chapter at 738). The refs leg yielded 0 on the held record and the frontier tool returned 0/0/0 — the book carries no held bibliography — and the frontier was hand-verified entire against the queue and the would-be pool. Paper 093's frontier (111.3.1): forty references — three in-queue (Casselman and Osborne 1978 at rank 68; Hecht and Schmid 1983 at rank 65; Hormander 1983 at rank 194), nine already standing in the would-be pool (Borel and Wallach 1980 at 631; Dixmier and Malliavin 1978 at 634; Casselman's Jacquet modules 1980 at 656; Knapp 1986 at 659; Kostant 1978 at 663; Wallach's asymptotic expansions 1983 at 667 — the paper's own predecessor; Casselman's Schwartz space introduction, published form, at 670; Schmid 1984 at 693; Treves 1967 at 696), and twenty-eight new at would-be ranks 739-766, continuing the frontier sequence from Paper 092's 735-738. The refs leg yielded 0 on the numbered author-year bibliography and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 094's frontier (112.3.1): five works drawn from the held record of the book (its own bibliography, pp. 403-409, is not held) — one in-queue (Casselman and Osborne 1978 at rank 68), three already standing in the would-be pool (Borel and Wallach, second edition at 681 and first edition at 631; Vogan and Wallach 1990 at 732; the author's Basic geometric invariant theory at 734), and one new (Collingwood's review of this book, 1990, at would-be rank 767, continuing the frontier sequence from Paper 093's 739-766). The refs leg returned 0 on the held record and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 095's frontier (113.3.1): forty-three references — one in-queue (Casselman and Osborne 1978 at rank 68), ten already standing in the would-be pool (Borel and Wallach at 631; Bruhat at 683; Cartan and Eilenberg at 706; Casselman's Jacquet modules at 656; Casselman and Milicic at 747; Casselman and Osborne's n-cohomology at 722; Harish-Chandra's Maass-Selberg paper at 712; Langlands' classification at 756; McConnel's intersection theorem at 757; Milicic's discrete series at 758), and thirty-two new (would-be ranks 768-799). The refs leg returned 35 records on the numbered bibliography and the frontier tool 0/2/33 on them; the hand fallback ran entire, both probables corrected as keying artifacts, every classification hand-verified against the queue and the would-be pool.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -64133,7 +64561,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 112.3.1 — 111 of them). The raw
+3.3.1, and so on to 113.3.1 — 112 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -67205,11 +67633,76 @@ ledger reaches 1,054 — the 1,060
 line set by Restructuring Pass
 #49 is NOT crossed.
 
-NEXT: the next restructuring pass
-falls due at Paper 125 or 1060
-canonical concepts; the next paper is
-Paper 095; questions stand open at
-Q427.
+25. Paper 095 (Chapter 113) —
+Henryk Hecht and Wilfried
+Schmid, 'Characters, asymptotics
+and n-homology of Harish-Chandra
+modules', Acta Mathematica 151
+(1983), no. 1-2, 49-151: cluster
+AR extended to fifteen papers —
+the work Chapter 54's
+bibliography carries as [HS83]
+and its body spends at three
+points (Lemma 2.22 once, for
+finite generation; Proposition
+2.24 twice, for the homology
+groups' standing in the Levi's
+category), Paper 082 spends
+once, for Frobenius reciprocity
+(Theorem 4.9), and Paper 084
+spends once, for Lemma 2.37,
+filed at its source on the full
+text held entire (the
+publisher's platform returned
+HTTP 403, recorded and not
+bypassed; the text fetched once
+from an institutional archive):
+Osborne's conjecture — the
+character identity; the
+vanishing theorem and leading
+homology exponents; the homology
+groups are Harish-Chandra
+modules for the Levi; finite
+generation over U(n) and over
+U(p); the [n]-part of the dual;
+Frobenius reciprocity; the
+descent of exponents; coherent
+continuation; the Cartan form of
+the identity; and leading
+exponents coincide, with the
+temperedness criterion; no held
+concept revised (1.2.949,
+1.2.950, 1.2.951, 1.2.952,
+1.2.953, 1.2.1008-1.2.1016,
+1.2.1037, 1.2.500 and 1.2.507
+weighed and held — each states
+its own paper's construction and
+names this work only as a
+citation target; this work's own
+constructions file beside them);
+cluster J weighed a forty-second
+time and not joined — the
+identity is computed from the
+judged module's own homology, no
+verdict consulted inside a
+judged computation. Ten concepts
+(1.2.1055-1.2.1064), no revision,
+no foundation, five questions
+(Q428-Q432). The version of
+record is the published article
+itself (DOI 10.1007/BF02393204),
+filed on its full text, and the
+concept ledger reaches 1,064 —
+the 1,060 line set by
+Restructuring Pass #49 IS
+crossed, at the sixth concept.
+
+NEXT: Restructuring Pass #50
+falls due before Paper 096 —
+the 1,060 canonical-concept line
+is crossed at this filing; the
+next paper is Paper 096;
+questions stand open at Q432.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -71194,8 +71687,10 @@ PAPER 093 — William Casselman (one author; the check records a standing, not a
 
 PAPER 094 — Nolan R. Wallach (one author; the check records a standing, not an entry — the author entered at Paper 091's check, as author of Real Reductive Groups II; the surname stood 237 times before this filing, carried by the Casselman-Wallach theorem's name, the two volumes' records and frontiers, and the cluster's citations of both books, the full name 'Nolan Wallach' 6 times and 'Nolan R. Wallach' 10, the initials form 'N. R. Wallach' 12; the open-record leg returns the system's own pages and nothing of the mathematician in any tie to the system; no tie to phext found). No new author is carried: the filing's increments (True +2, Unknown +17) stand on the chapter's own basis (ten concepts attributed, five questions open, house check and author check verified).
 
-THE COUNT: 491 named researchers and six companies — 461
-across the 94 papers and Fringe F001; 38 named for the studies
+PAPER 095 — Henryk Hecht and Wilfried Schmid (two authors; the check splits — Hecht already stands in the book as a co-author of Paper 089, entered at its check, his full name standing 12 times before this filing and his surname 93, carried by the Casselman-Hecht-Milicic paper's citations, the Hecht-Taylor remark, and this work's own spend inside Chapter 54; Schmid new to the book by full name — 'Wilfried Schmid' stood 0 times, the surname 44, every standing a citation: this work's key in Chapter 54's spend, the minimal globalization Chapter 108 credits to his construction, the Schmid footnote of Paper 090's remark, and his name inside the cluster's bibliography lines; no tie to phext found for either). The new author, carried whole: True +1, Unknown +15 (ten concepts, five questions).
+
+THE COUNT: 492 named researchers and six companies — 462
+across the 95 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -71212,10 +71707,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 102 checks stand run
+S002 and the long tail of Study S005. 103 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093 and 094, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094 and 095, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -136524,6 +137019,744 @@ restructuring pass falls due at
 Paper 125 or 1,060 canonical
 concepts, whichever a filing reaches
 first."""),
+    ("chapter", """# Chapter 113 — Paper 095: Characters, asymptotics and n-homology of Harish-Chandra modules (Hecht & Schmid)
+
+Paper 095 is Henryk Hecht and
+Wilfried Schmid, 'Characters,
+asymptotics and n-homology of
+Harish-Chandra modules', Acta
+Mathematica 151 (1983), no. 1-2,
+49-151 (DOI 10.1007/BF02393204) —
+the paper that proves Osborne's
+conjecture: the character of a
+Harish-Chandra module, restricted
+to a Levi factor, is the Euler
+characteristic of the module's
+n-homology, divided by that of the
+exterior algebra of n. The work
+the queue carried as a work record
+(rank 65, key w:hecht|1983, its
+title truncated to 'asymptotics
+and n-homology of Harish-Chandra
+modules' and its authors standing
+as 'H. Hecht, W. Schmid,
+Characters'), cited by Chapter
+54. Identified on held records
+entire: Chapter 54's bibliography
+carries it in full form as [HS83],
+and its body spends it twice — its
+Lemma 2.22, jointly with
+Casselman-Osborne [CO78], for the
+finite generation beneath its
+coresolution, and its Proposition
+2.24, for the homology groups'
+standing as Harish-Chandra modules
+for the Levi. Paper 082's text
+carries it as [HS83] and spends
+its Theorem 4.9 for Frobenius
+reciprocity; its bibliography
+prints the work with its DOI.
+Paper 084's text spends it once
+more, as its reference [10]: 'a
+theorem of Hecht-Schmid ([10,
+Lemma 2.37])'. Paper 093's
+frontier found the work standing
+in Casselman's bibliography under
+a descriptive title — 'Hecht and
+Schmid, a characterization of
+Blattner's conjecture (1983)' —
+at this same rank: one work, two
+titles in the citing literature,
+the title page's form governing.
+THE TEXT IS HELD ENTIRE, and no
+partial-text clause is needed:
+the journal's official platform
+(Project Euclid) returned HTTP
+403 to the fetcher — recorded,
+not retried, not bypassed — and
+the full text was fetched once
+from an institutional archive
+(the Yau Mathematical Sciences
+Center, Tsinghua University):
+103 pages, pp. 49-151, its title
+page carrying both authors and
+affiliations (Hecht, University
+of Utah; Schmid, Harvard
+University) and the imprint 'Acta
+Mathematica 151. Imprime le 25
+octobre 1983'. All four spent
+items stand in the held text at
+their cited numbers."""),
+    ("scroll", """# 113.1.2 — The formal core: the character identity at its source
+
+Concepts and questions introduced
+by Paper 095 are listed at the
+chapter's formal core (this
+section). Concepts: 1.2.1055
+Osborne's conjecture — the
+character identity (Theorem 3.6);
+1.2.1056 the vanishing theorem
+and leading homology exponents;
+1.2.1057 the homology groups are
+Harish-Chandra modules for the
+Levi (Proposition 2.24); 1.2.1058
+finite generation over U(n) and
+over U(p) (Lemma 2.22, Corollary
+2.23); 1.2.1059 the [n]-part of
+the dual (Lemmas 2.36-2.37);
+1.2.1060 Frobenius reciprocity
+(Theorem 4.9); 1.2.1061 the
+descent of exponents (Proposition
+2.32); 1.2.1062 coherent
+continuation; 1.2.1063 the Cartan
+form of the identity (Theorem
+7.22); 1.2.1064 leading exponents
+coincide, and the temperedness
+criterion (Theorem 8.1, Corollary
+8.10). Two state machines are
+stated, as the work presents its
+working constructions (the
+standard homology complex (2.26);
+coherent continuation). The
+tracker now holds 362 (325
+stated, 37 inferred). Questions:
+Q428-Q432."""),
+    ("scroll", """# 113.1.3 — The house check: identification, spends, the held text
+
+The identification closes on held
+records entire. Chapter 54's
+bibliography carries the work as
+[HS83] in full form (Acta Math.
+151 (1983), no. 1-2, 49-151);
+Paper 082's bibliography carries
+the same entry with the DOI
+10.1007/BF02393204; Paper 084's
+bibliography prints 'Acta Math.
+151 (1983), no. 1-2, 49-151'; the
+held text's own title page and
+imprint agree (Acta Mathematica
+151, printed 25 October 1983, pp.
+49-151 — 103 pages). The queue's
+rank-65 record is the same work,
+its title truncated and its
+authors carrying the title's head
+word as an extraction artifact;
+the J. Funct. Anal. venue carried
+in the pass's own brief is wrong
+on every held record — the
+journal is Acta Mathematica.
+
+The spends close on the held
+bytes. Chapter 54's body spends
+the work at three points: Lemma
+2.22 once, jointly with
+Casselman-Osborne [CO78], for V
+finitely generated over U(n) and
+hence over A; Proposition 2.24
+twice, for the homology groups'
+standing in HC(l, K_L), in degree
+zero E/uE as H_0(u, V). Paper 082
+spends Theorem 4.9 once, for
+Frobenius reciprocity. Paper 084
+spends Lemma 2.37 once, as 'a
+theorem of Hecht-Schmid'. All
+four spent items stand in the
+held text at their cited numbers:
+Lemma 2.22 (p. 58 of the journal
+pagination), Proposition 2.24,
+Lemma 2.37, Theorem 4.9.
+
+The scope stands as filed. The
+text is held entire — the one
+fetch the publisher's platform
+refused (Project Euclid, HTTP
+403; recorded, not retried, not
+bypassed) and the one an
+institutional archive served are
+both on the trail at 113.1.1; no
+claim in this chapter rests on
+anything not held.
+
+Forty-two declarations through
+the house pre-processor, forty-two
+pass, and twenty-nine hand checks
+beside them (the held-record
+hashes and sizes, the spent items
+at their lines, the queue record's
+fields, the citing contexts, the
+author forms on the flattened
+basis, the frontier's standings in
+the cited chapters' own texts, the
+filing arithmetic); the proofs
+attributed, the check verifying
+the record of the claims and not
+the mathematics."""),
+    ("scroll", """# 113.1.4 — Caveats
+
+The extraction governs first.
+The held text is a scan
+extraction, and its fraktur is
+garbled throughout: the
+nilradical's letter prints as
+'n', 'rl' or 'rt' by turns (the
+extraction's 'U(rt)' is U(n)'s
+enveloping algebra), 'THEOEREM'
+stands for THEOREM at the main
+result's head, accents drop
+('Imprime' for 'Imprime' with its
+accent), and the bibliography's
+OCR merges the two
+Casselman-Osborne entries into
+one record and sprawls
+Harish-Chandra's ten entries
+across three. The filing reads
+the text through those artifacts
+and rests no claim on a garbled
+cell; where a statement's exact
+form matters — the twist in
+Theorem 4.9, the sign condition
+in (3.4) — the filing states it
+at the level the extraction
+supports and files the residue
+in the questions.
+
+The venue governs second. The
+queue record carries no journal
+at all, and the pass's brief
+carried the wrong one; three
+independent citing bibliographies
+and the work's own imprint agree
+on Acta Mathematica. The filing
+stands on the held records
+against the brief — recorded
+here so the correction is not
+silent.
+
+The two titles govern third.
+Casselman's bibliography cites
+this work as 'a characterization
+of Blattner's conjecture' — a
+descriptive title for the same
+work (its character identities do
+characterize the Blattner
+formula's terms, and the authors'
+1975 paper, reference [24] here,
+is the conjecture's proof). The
+queue's rank 65 is one record,
+not two; the title page's form
+governs the filing.
+
+The unpursued analogue governs
+last. The paper states plainly
+that a much more precise
+vanishing theorem than its
+Proposition 2.32 stands in
+Schmid's [36], for the
+minimal-parabolic case, and that
+it does not pursue the
+general-parabolic analogue. The
+filing records the boundary
+where the work draws it (Q429)
+and claims nothing past it."""),
+    ("scroll", """# 113.1.5 — Open questions left by Paper 095
+
+Q428. The restriction's exact
+force (1.2.1055). Theorem 3.6
+states the character identity on
+(MA)- n G', and (3.9) adds that
+an MA-character is completely
+determined by its restriction to
+that set — so the homology's
+Euler characteristic determines
+the character on all of L. Is
+the identity itself true
+pointwise beyond (MA)- n G', or
+is determination, not identity,
+the theorem's exact reach? What
+in the work decides it?
+
+Q429. The unpursued analogue
+(1.2.1061). Proposition 2.32's
+descent is, by the paper's own
+note, the weak form: a much more
+precise vanishing stands in
+Schmid's vanishing theorems
+[36], whose general-parabolic
+analogue the paper expressly
+does not pursue. Does any later
+work standing in the cluster's
+ground state the precise form
+for a general parabolic?
+
+Q430. Milicic's lemma (113.1.1).
+The paper's appendix verifies a
+lemma of Milicic — that certain
+induced modules have unique
+irreducible submodules — on
+which section 4's Langlands
+embedding construction rests.
+In what form does the citing
+literature spend the lemma: the
+appendix's verification, or
+Milicic's own account in [31]?
+
+Q431. Osborne's thesis form
+(1.2.1055). The conjecture this
+paper proves is Osborne's, from
+his 1972 thesis [33]. Does the
+thesis state the identity in
+the paper's (1.1) form, and how
+does the domain Casselman
+predicted — which the paper
+says (MA)- contains — compare
+with the domain Osborne himself
+expected?
+
+Q432. The technical hypothesis
+(113.1.1). Footnote (1) flags 'a
+technical hypothesis, which is
+satisfied in all known cases
+[13, 29]'; the introduction
+likewise uses the lifting of
+every irreducible Harish-Chandra
+module to a representation of G
+[29] while declaring the proof
+logically independent of it.
+What exactly is the hypothesis,
+and does any case stand where
+it fails?"""),
+    ("scroll", """# 113.1.6 — Author check #103: Hecht & Schmid
+
+The hundred-and-third check, run
+entire on the held bytes and the
+open record. The authors are
+Henryk Hecht, of the University
+of Utah at this paper's printing
+(its title page carries the
+affiliation, Salt Lake City), and
+Wilfried Schmid, of Harvard
+University (Cambridge, Mass.).
+Hecht already stands in this
+book: entered at Paper 089's
+check as a co-author of
+Casselman, Hecht and Milicic
+(2000), and carried again at
+Paper 090, his and Taylor's
+remark. Before this filing the
+surname Hecht stood 93 times in
+the built tracker, 'Henryk
+Hecht' 12 — the standings
+running through the cluster's
+citations of this very work and
+the Hecht-Schmid name inside its
+concept scrolls. Schmid is new
+to the book as an author:
+'Wilfried Schmid' stood 0 times
+before this filing, the surname
+Schmid 44 — every standing a
+citation: this work's own key in
+Chapter 54's spend, the minimal
+globalization Chapter 108's
+filing credits to his
+construction, the Schmid footnote
+of Paper 090's remark, and his
+name inside the cluster's
+bibliography lines. No tie to
+phext found for either.
+
+The check asks its two standing
+questions. First, a tie to phext
+or to Will: the system terms
+(phext, phextura, exocortex,
+mirrorborn, cyoa, bickford) occur
+zero times in the held text; its
+34 'sbor' hits are the substrings
+of 'Osborne' — the conjecture
+this paper proves, the known
+extraction artifact, counted and
+matched name for name. The
+open-record leg — one search on
+both authors' names with the
+system's terms, run at this
+filing — returns the
+mathematicians' own record (the
+1975 Blattner proof this paper's
+reference [24] files, the
+D-module literature their later
+joint work founded) and nothing
+of either man in any tie to the
+system. Second, use of Will's
+work without naming: none found;
+the paper's references are the
+field's own, forty-three of them,
+classified at 113.3.1.
+
+Check #103: NO EVIDENCE on both
+questions. One new name enters:
+the researchers stand at 492
+named, and this filing's
+increments stand on the chapter's
+own basis, the new author's
+carried whole beside an author
+already in the book."""),
+    ("section", """# 113.2.1 — Synthesis: the engine room, filed fifteenth [synthesis]
+
+[synthesis] Read whole, the
+cluster has been running on this
+paper's machinery since its
+founding chapter. Chapter 54's
+main proof takes its finite
+generation from the paper's
+Lemma 2.22 and its homology
+groups' category standing from
+its Proposition 2.24 — working
+steps, not decorations. Paper
+084's comparison proof quotes
+its Lemma 2.37 as 'a theorem of
+Hecht-Schmid', the form a field
+uses for a result it no longer
+argues about. Paper 082 takes
+its Frobenius reciprocity from
+its Theorem 4.9. What the paper
+itself proves is the identity
+the whole neighbourhood
+presupposes: a character on the
+group is an Euler characteristic
+of homology on the Levi — the
+bridge between the analytic
+object (the character, with its
+asymptotics) and the algebraic
+one (the homology, with its
+exponents) that every later
+comparison theorem in the
+cluster crosses. The authors
+prove it ab initio, re-proving
+their ingredients as they go,
+because — their introduction
+says it plainly — the conjecture
+turned out to explain the
+results it was first deduced
+from: Langlands' classification
+and Harish-Chandra's tempered
+estimates among them. The walk's
+order filed the theorem's
+descendants first and the engine
+room fifteenth, because the
+queue's order is the citing
+chapters' bibliography order.
+What the filing changes is not
+any held claim — no scroll is
+revised — but the footing: the
+three spends now stand on a
+filed source whose own
+constructions (the identity, the
+vanishing, the [n]-part, the
+reciprocity) are on the record
+in its own dress, and the
+crossing the ledger makes at
+this filing's sixth concept is
+the reciprocity itself — the
+oldest tool in the room carries
+the count over the line."""),
+    ("scroll", """# 113.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision
+
+Cluster AR extends to fifteen
+papers. The placement is weighed
+from the work's own construction,
+not its citations: the paper is
+the n-homology character theory
+of Harish-Chandra modules — the
+identity of a character with an
+Euler characteristic of homology
+on the Levi, its vanishing
+theorem, and its reciprocity —
+and the citing chain spends it
+inside the cluster's proofs, at
+the founding proof's finiteness
+step, at a comparison proof's
+duality step, and at a stability
+proof's reciprocity step. No
+other cluster's ground touches
+it.
+
+Cluster J is weighed a
+forty-second time and not
+joined, against the standing
+test (77.2.2, as narrowed at
+Chapter 84; Q323's shape): the
+identity computes the judged
+object's character from the
+judged object's own homology —
+the evidence never leaves the
+module; Frobenius reciprocity
+is an isomorphism of Hom-sets,
+proved in the paper, not a
+verdict consulted from a
+reference distinct from the
+judged object; coherent
+continuation transports the
+identity across a family of the
+judged objects themselves. No
+mechanism in the work consults
+a reference distinct from the
+judged object for a verdict
+spent inside a computation.
+1.2.716 remains J's only
+resident.
+
+The infrastructure-founding
+alternative is weighed a
+twenty-sixth time under Chapter
+84's restated condition and
+declined: the work is a research
+paper of its field — heavily
+consulted by the cluster, but a
+paper is read, not re-run;
+nothing in it is an examination
+or an apparatus built to be
+re-run by strangers as a
+measure.
+
+No revision: 1.2.949 states the
+Casselman-Jacquet module as the
+locally nilpotent part in Paper
+084's dress, following Abe;
+1.2.950 its exactness on the
+Bruhat sequences; 1.2.951 the
+regular-density form; 1.2.952
+the transversal degree against
+this work's student; 1.2.953 the
+scalar comparison; 1.2.1008-
+1.2.1016 the remark chapter's
+constructions, 1.2.1009 among
+them crediting the minimal
+globalization to Schmid's own
+earlier construction, which this
+paper's introduction also
+records; 1.2.1037 the n-adic
+completion's dual as a union of
+annihilated subspaces, in
+Casselman's 1989 dress;
+1.2.500 the smooth completion;
+1.2.507 the Casselman-Jacquet
+functor. Each held scroll states
+its own paper's construction
+truly and names this work, where
+it names it, only as a citation
+target; this work's own
+constructions file beside them."""),
+    ("section", """# 113.3.1 — References (43) and the frontier
+
+The paper's forty-three
+references, weighed against the
+queue and the walk's would-be
+pool entire. The refs leg
+returned 35 records on the
+numbered bibliography — its OCR
+merges the two Casselman-Osborne
+entries into one record and
+sprawls Harish-Chandra's ten
+entries across three — and the
+frontier tool returned 0
+in-queue, 2 probable, 33 new on
+those records; the hand fallback
+ran entire on the bibliography
+as printed, and every
+classification below was
+verified by hand against both
+pools. Both of the tool's
+probables were keying artifacts:
+its rank-68 match belongs to
+reference [10], not to the
+merged [8]/[9] record it was
+raised on; and its rank-253
+match is Langlands' 1970 Artin
+L-function preprint, not [28].
+
+One stands in-queue: [10]
+Casselman and Osborne, the
+restriction of admissible
+representations to n (1978), at
+rank 68 — one of the two
+algebraic lemmas the
+introduction names as an assumed
+ingredient, queued at the
+cluster's founding.
+
+Ten already stand in the
+would-be pool: [3] Borel and
+Wallach, continuous cohomology,
+at 631 (Chapter 111's frontier;
+Chapter 100's carried it at
+681); [4] Bruhat, sur les
+representations induites (1956),
+at 683 (Paper 088's frontier);
+[5] Cartan and Eilenberg,
+Homological Algebra (1956), at
+706 (Chapter 107's frontier);
+[7] Casselman, Jacquet modules
+for real reductive groups, at
+656 (Chapter 111's; Chapters 100
+and 102 carried it at 684 and
+629); [8] Casselman and
+Milicic, asymptotic behavior of
+matrix coefficients of
+admissible representations, at
+747 (Chapter 111's; Chapter 107
+carried it at 708); [9]
+Casselman and Osborne, the
+n-cohomology of representations
+with an infinitesimal character
+(1975), at 722 (Chapter 108's
+frontier) — the introduction's
+other assumed lemma, kept apart
+from its 1978 sibling at rank
+68; [22] Harish-Chandra,
+harmonic analysis on real
+reductive groups III — the
+Maass-Selberg relations — at
+712 (Chapter 107's frontier,
+under its J. Funct. Anal.
+citation; this bibliography
+prints the Ann. of Math. form);
+[28] Langlands, on the
+classification of irreducible
+representations of real
+algebraic groups (1973), at
+756; [30] McConnel, the
+intersection theorem (1967), at
+757; [31] Milicic, asymptotic
+behavior of matrix coefficients
+of the discrete series (1977),
+at 758 — the last three Chapter
+111's frontier.
+
+Thirty-two are new, at would-be
+ranks 768-799 in the
+bibliography's order: 768 Atiyah
+and Schmid, a geometric
+construction of the discrete
+series (1977); 769 Borel,
+Introduction aux groupes
+arithmetiques (1969); 770
+Casselman, characters and
+Jacquet modules (1977); 771
+Dixmier, Algebres enveloppantes
+(1974); 772 Fomin and
+Shapovalov, a property of the
+characters of real semisimple
+Lie groups (1974); 773-781
+Harish-Chandra's nine, in the
+bibliography's order —
+representations of semisimple
+Lie groups I (1953), II (1954)
+and III (1954); the characters
+of semisimple Lie groups (1956);
+spherical functions I (1958);
+invariant eigendistributions
+(1965); discrete series II
+(1966); on the theory of the
+Eisenstein integral (1972); and
+harmonic analysis on real
+reductive groups I (1975) — the
+tenth of the bibliography's
+Harish-Chandra entries, the
+Maass-Selberg paper, already
+stands at 712, above; 782
+Hecht, on characters and
+asymptotics of representations
+(1979); 783
+Hecht and Schmid, a proof of
+Blattner's conjecture (1975) —
+the pair's earlier joint work,
+this paper's own ancestor; 784
+Hirai, the characters of some
+induced representations (1968);
+785 Harish-Chandra, explicit
+form of the characters of
+discrete series representations
+(1973), the bibliography's [26];
+786 Knapp and Zuckerman,
+classification of irreducible
+tempered representations
+(preprint); 787 Lepowsky,
+algebraic results on
+representations of semisimple
+Lie groups (1973) — the lifting
+result the introduction uses at
+[29]; 788 Nouaze and Gabriel,
+ideaux premiers d'algebre
+enveloppante (1967); 789
+Osborne, Lefschetz formulas on
+non-elliptic complexes, his
+Yale thesis (1972) — the
+conjecture's home, Q431's
+object; 790 Schmid,
+L2-cohomology and the discrete
+series (1976); 791 Schmid, two
+character identities (1977) —
+coherent continuation's source;
+792 Schmid, vanishing theorems
+for Lie algebra cohomology
+(1981) — Q429's object; 793
+Speh and Vogan, reducibility of
+generalized principal series
+representations (1980); 794
+Trombi, the tempered spectrum
+(1977); 795 Trombi and
+Varadarajan, asymptotic
+behavior of eigenfunctions
+(1972); 796 Vogan, Lie algebra
+cohomology and the
+representations of semisimple
+Lie groups, his MIT thesis
+(1976); 797 Vogan, complex
+geometry and representations of
+reductive groups (preprint);
+798 Wolf, unitary
+representations on partially
+holomorphic cohomology spaces
+(1974); 799 Zuckerman, tensor
+products of finite and infinite
+dimensional representations
+(1977).
+
+The near-misses, kept apart on
+the record: queue rank 69 is
+Borel and Tits (1965), not [2];
+rank 294 is Bruhat's 1961
+distributions paper, not [4],
+which stands at 683 already;
+rank 304 is Dixmier (1957), not
+[11]; rank 269 is Eilenberg and
+Kelly's closed categories, not
+[5]; rank 120 is Atiyah's
+twisted K-theory (2004), not
+[1]; rank 225's Osborne is
+Scott's, not [33]'s; and the
+Harish-Chandra name-node at
+rank 2 carries no title, so the
+ten Harish-Chandra works stand
+new on their own titles, as
+Chapter 107 ruled for its three.
+The work itself stands in the
+queue at rank 65 (this filing).
+
+NEXT: Paper 096 stands at queue
+rank 66 — Stafford and Wallach
+(1982), 'Restriction of
+admissible modules to parabolic
+subalgebras' — and the concept
+ledger stands at 1,064: the
+1,060 line Restructuring Pass
+#49 set IS crossed at this
+filing, at its sixth concept
+(1.2.1060, Frobenius
+reciprocity), so Restructuring
+Pass #50 falls due before Paper
+096; the next restructuring pass
+thereafter falls due at Paper
+125."""),
 ]
 
 def main():
