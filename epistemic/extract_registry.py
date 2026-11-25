@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "92e1bc7e797284e8c3eafb507c2c62fa42b715cc985f7722450da55a94579daf"
+EXPECTED_SHA = "91d28e0136d12ad96ff6a4ddd714e4f6f1c5a44d9adb7483320384cc20e18f10"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2018,6 +2018,56 @@ OVERRIDES = {
         "title and lead author with phext and the senior "
         "authors with phext (no tie in either).",
     ),
+    "1.1.1/1.1.1/76.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 058, run by Emise 2026-11-25: "
+        "the artifact's structure verified and all thirty of the "
+        "key's entries re-derived from their problem statements "
+        "by kept scripts (check_answers.py, check_answers2.py, "
+        "check_answers3.py -- forty-one checks, forty-one exact: "
+        "the census -- thirty rows, columns id, problem, "
+        "solution, answer, url, year; identifiers 60 to 89 "
+        "without a gap; sittings fifteen and fifteen by their "
+        "urls; every answer a bare integer in [0, 999], seven "
+        "zero-padded -- and the thirty derivations: exact "
+        "algebra and whole enumeration for twenty-seven, exact "
+        "enumeration in Q(sqrt2, sqrt3) for the dodecagon's 315 "
+        "rectangles, a four-million-point root count "
+        "cross-checked from the other graph for the sawtooth "
+        "intersections (385), a numeric two-angle solve for the "
+        "hexagon whose side reads 80.0000 from all three of the "
+        "triangle's sides), and the year pair's census "
+        "arithmetic by declaration through the house "
+        "pre-processor's check harness (fifteen declarations, "
+        "fifteen pass: the 2024 key's sum 8,762 against the "
+        "2025 key's 8,344, sitting I outweighing sitting II in "
+        "both years, four values shared between the keys) -- as "
+        "recorded at 76.1.3, where the two configurations fixed "
+        "by the artifact's own solution strings (I-14's row "
+        "resting on BC; II-14's internal and external "
+        "tangencies) are named.",
+    ),
+    "1.1.1/1.1.1/76.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 058, run by Emise 2026-11-25 "
+        "under charter rule 15: the held material scanned entire "
+        "(the card and the data file's text dump -- no 'phext', "
+        "'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', "
+        "'Bickford' or 'scroll'; 'coordinate' seventeen times, "
+        "all ordinary mathematics inside problems and "
+        "solutions); the built tracker scanned ('HuggingFaceH4' "
+        "zero times before this chapter; 'AIME 2024' five times, "
+        "all citing chapters' score reports); Will's Twitter "
+        "archive (export of 2026-11-21) searched entire "
+        "('HuggingFaceH4', 'aime_2024' and 'AIME 2024' zero "
+        "times in tweets and likes; 'HuggingFace' five times in "
+        "the likes, all generic); the web searched twice, the "
+        "team with phext and the team with Bickford, Exocortex "
+        "and Mirrorborn (no tie in either; the one Bickford "
+        "surfaced is Douglas Bickford, a different person).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2344,6 +2394,7 @@ CHAPTER_SOURCE = {
     73: "Paper 055 (Zhu et al., 'Scaling Latent Reasoning via Looped Language Models', arXiv:2510.25741v1, submitted 2025-10-29)",
     74: "Paper 056 (Chuang, Xie, Luo, Kim, Glass & He, 'DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models', arXiv:2309.03883v1, submitted 2023-09-07)",
     75: "Paper 057 (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun, 'OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems', arXiv:2402.14008v2, submitted 2024-02-21)",
+    76: "Paper 058 (HuggingFaceH4, 'AIME 2024', huggingface.co/datasets/HuggingFaceH4/aime_2024, repo HEAD 2fe88a2f1091d5048c0f36abc874fb997b3dd99a, last modified 2025-01-26)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2496,6 +2547,8 @@ def concept_source(scroll_no):
         return "Paper 056 (Chuang, Xie, Luo, Kim, Glass & He, 'DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models', arXiv:2309.03883v1, submitted 2023-09-07)"
     if scroll_no <= 768:
         return "Paper 057 (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun, 'OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems', arXiv:2402.14008v2, submitted 2024-02-21)"
+    if scroll_no <= 775:
+        return "Paper 058 (HuggingFaceH4, 'AIME 2024', huggingface.co/datasets/HuggingFaceH4/aime_2024, repo HEAD 2fe88a2f1091d5048c0f36abc874fb997b3dd99a, last modified 2025-01-26)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2715,6 +2768,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/75.1.1": "Paper 057 delta: OlympiadBench (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun) -- a benchmark artifact of 8,476 olympiad-level problems in mathematics and physics, English and Chinese, every problem carrying its expert solution, graded by a shipped automatic scoring pipeline over a five-type answer contract -- twelve concepts (1.2.757-1.2.768), no revision of held concepts, no foundation laid, no word coined, cluster AY extended (its second paper: the answer key grown to a table with solutions, annotations and its own grader), cluster J weighed and not joined (the pipeline's verdicts are spent at grading, after the judged computation ends; 1.2.716 remains J's only resident mechanism), Restructuring Pass #35 falling due in this taking-in (768 canonical concepts crossing the 760 line set at Pass #34; five merges weighed and held apart, no splits, none retired; next due Paper 060 or 780), two claims by receipt (the recomputed artifact census and averages at 75.1.3; the author check at 75.1.6), queue rank 21 of the reference frontier, leg 18 of the network walk and its fourth pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/75.1.3": "Paper 057 house check: the paper's printed arithmetic recomputed from the held text and the held dataset by Emise on 2026-11-25, by declaration through the house pre-processor (one hundred thirty-seven checks, one hundred thirty-seven exact, none at tension, none failing: the artifact census against Table 2 and Table 9; the answer-type census; the micro-average recomputations of Table 4's headline rows; the caveat arithmetic of Tables 5 and 8 and the five-times claim), the parquet census and the reference count standing as named hand fallbacks",
     "1.1.1/1.1.1/75.1.6": "Paper 057 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the fourteen names occurs in the built tracker before this chapter, their surnames standing there only for other people; in Will's Twitter archive the names and 'OlympiadBench' are absent; the fourteen authors are new to the book, entered fresh at 1.5.6",
+    "1.1.1/1.1.1/76.1.1": "Paper 058 delta: AIME 2024 (HuggingFaceH4) -- a benchmark artifact: the 2024 American Invitational Mathematics Examination, sittings I and II, thirty problems in one file, derived as the 2024 slice of AI-MO's ninety-problem validation set, every row carrying its worked solution, its Art of Problem Solving source url and its parent-set identifier, its key zero-padded to the contract's width -- seven concepts (1.2.769-1.2.775), no revision of held concepts, no foundation laid, no word coined, cluster AY extended (its third paper: the country's first year pair -- the same competition as Chapter 70, one year earlier, from a different publisher), cluster J weighed and not joined (the artifact contains no mechanism; its key is consulted at grading, after the judged computation ends; 1.2.716 remains J's only resident mechanism), no restructuring pass falling due (next at Paper 060 or 780 canonical concepts), two claims by receipt (the key re-derived entire at 76.1.3 -- thirty answers of thirty, the first key in the book audited whole; the author check at 76.1.6), queue rank 22 of the reference frontier, leg 19 of the network walk and its fifth pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/76.1.3": "Paper 058 house check: the artifact's structure verified and all thirty of the key's entries re-derived from their problem statements by Emise on 2026-11-25, by kept script (forty-one checks, forty-one exact -- exact algebra and whole enumeration for twenty-seven derivations, field-exact enumeration in Q(sqrt2, sqrt3) for the dodecagon rectangles, a cross-checked root count for the sawtooth intersections, a numeric solve for the hexagon), and the year pair's census arithmetic by declaration through the house pre-processor (fifteen declarations, fifteen pass), the two configurations fixed by the artifact's own solutions named at 76.1.4",
+    "1.1.1/1.1.1/76.1.6": "Paper 058 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the team's name occurs nowhere in the built tracker before this chapter and neither the team nor the set occurs in Will's Twitter archive; the author is new to the book, entered fresh at 1.5.6 as a company, the sixth in the book",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2881,6 +2937,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/74.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the six names -- all zero times, 'Chuang' four times as Chuang Tzu twice and this book's own DoLa citations twice, 'DoLa' nine times as the cited method; Will's Twitter archive of 2026-11-21 searched -- the six names and 'DoLa' zero times in tweets and likes; the web searched twice, the work's authors with phext and the work's title with phext -- no tie)",
         "1.1.1/1.1.1/75.1.3": "Emise's own recomputation of 2026-11-25 over the paper's held text (the arXiv HTML rendering, 230,781 bytes, sha256 272aac77...) and the held dataset (eighteen parquet configurations from the benchmark's Hugging Face home, counted row by row by a kept script), the checkfile's one hundred thirty-seven declarations run through the house pre-processor's harness, the run record kept with the taking-in, recorded at 75.1.3 of the built phext",
         "1.1.1/1.1.1/75.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's, the one 'coordinate' being polar coordinates; the built tracker scanned for the fourteen names -- all zero times, their surnames present only for others, 'Hu' and 'Qi' absent as words; Will's Twitter archive of 2026-11-21 searched -- the fourteen names and 'OlympiadBench' zero times in tweets and likes, 'Olympiad' three times in the likes, all generic; the web searched twice, the work's title and lead author with phext and the senior authors with phext -- no tie)",
+        "1.1.1/1.1.1/76.1.3": "Emise's own recomputation of 2026-11-25 over the held artifact (README.md, 932 bytes, sha256 c1d82f78...; data/train-00000-of-00001.parquet, 81,670 bytes, sha256 26139847...), the derivations run by kept scripts kept with the taking-in (run record check_run.txt), the census declarations run through the house pre-processor's harness (run record checkfile_run.txt), recorded at 76.1.3 of the built phext",
+        "1.1.1/1.1.1/76.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held material scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's, the seventeen 'coordinate' being ordinary mathematics; the built tracker scanned for 'HuggingFaceH4' -- zero times -- and 'AIME 2024' -- five times, all citing chapters; Will's Twitter archive of 2026-11-21 searched -- the team and the set zero times in tweets and likes, 'HuggingFace' five times in the likes, all generic; the web searched twice, the team with phext and the team with Bickford, Exocortex and Mirrorborn -- no tie, the one Bickford being Douglas Bickford)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

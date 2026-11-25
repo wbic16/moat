@@ -37607,6 +37607,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/74.1.6 — Paper 056 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the six names occurs in the built tracker before this chapter, the surname standing there only for Chuang Tzu and the method's name only as this book's own citations of the work; in Will's Twitter archive the names and 'DoLa' are absent; the six authors are new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/75.1.3 — Paper 057 house check: the paper's printed arithmetic recomputed from the held text and the held dataset by Emise on 2026-11-25, by declaration through the house pre-processor (one hundred thirty-seven checks, one hundred thirty-seven exact, none at tension, none failing: the artifact census against Table 2 and Table 9; the answer-type census; the micro-average recomputations of Table 4's headline rows; the caveat arithmetic of Tables 5 and 8 and the five-times claim), the parquet census and the reference count standing as named hand fallbacks [verified]
 - 1.1.1/1.1.1/75.1.6 — Paper 057 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the fourteen names occurs in the built tracker before this chapter, their surnames standing there only for other people; in Will's Twitter archive the names and 'OlympiadBench' are absent; the fourteen authors are new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/76.1.3 — Paper 058 house check: the artifact's structure verified and all thirty of the key's entries re-derived from their problem statements by Emise on 2026-11-25, by kept script (forty-one checks, forty-one exact -- exact algebra and whole enumeration for twenty-seven derivations, field-exact enumeration in Q(sqrt2, sqrt3) for the dodecagon rectangles, a cross-checked root count for the sawtooth intersections, a numeric solve for the hexagon), and the year pair's census arithmetic by declaration through the house pre-processor (fifteen declarations, fifteen pass), the two configurations fixed by the artifact's own solutions named at 76.1.4 [verified]
+- 1.1.1/1.1.1/76.1.6 — Paper 058 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the team's name occurs nowhere in the built tracker before this chapter and neither the team nor the set occurs in Will's Twitter archive; the author is new to the book, entered fresh at 1.5.6 as a company, the sixth in the book [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -38381,6 +38383,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.766 — 1.2.766 — the subfield annotation [attributed]
 - 1.1.1/1.1.1/1.2.767 — 1.2.767 — the unavailable-response removal [attributed]
 - 1.1.1/1.1.1/1.2.768 — 1.2.768 — incorrect judging [attributed]
+- 1.1.1/1.1.1/1.2.769 — 1.2.769 — the derived benchmark [attributed]
+- 1.1.1/1.1.1/1.2.770 — 1.2.770 — the solution-carrying row [attributed]
+- 1.1.1/1.1.1/1.2.771 — 1.2.771 — the row's provenance [attributed]
+- 1.1.1/1.1.1/1.2.772 — 1.2.772 — the zero-padded key [attributed]
+- 1.1.1/1.1.1/1.2.773 — 1.2.773 — the year pair [attributed]
+- 1.1.1/1.1.1/1.2.774 — 1.2.774 — the validation set [attributed]
+- 1.1.1/1.1.1/1.2.775 — 1.2.775 — the one-file sittings [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -38795,6 +38804,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/75.2.1 — 75.2.1 — The table that shows its work [attributed]
 - 1.1.1/1.1.1/75.2.2 — 75.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/75.3.1 — 75.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/76.1.1 — Paper 058 delta: AIME 2024 (HuggingFaceH4) -- a benchmark artifact: the 2024 American Invitational Mathematics Examination, sittings I and II, thirty problems in one file, derived as the 2024 slice of AI-MO's ninety-problem validation set, every row carrying its worked solution, its Art of Problem Solving source url and its parent-set identifier, its key zero-padded to the contract's width -- seven concepts (1.2.769-1.2.775), no revision of held concepts, no foundation laid, no word coined, cluster AY extended (its third paper: the country's first year pair -- the same competition as Chapter 70, one year earlier, from a different publisher), cluster J weighed and not joined (the artifact contains no mechanism; its key is consulted at grading, after the judged computation ends; 1.2.716 remains J's only resident mechanism), no restructuring pass falling due (next at Paper 060 or 780 canonical concepts), two claims by receipt (the key re-derived entire at 76.1.3 -- thirty answers of thirty, the first key in the book audited whole; the author check at 76.1.6), queue rank 22 of the reference frontier, leg 19 of the network walk and its fifth pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/76.1.2 — 76.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/76.1.4 — 76.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/76.1.5 — 76.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/76.2.1 — 76.2.1 — Synthesis: the pair on the table [attributed]
+- 1.1.1/1.1.1/76.2.2 — 76.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/76.3.1 — 76.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
