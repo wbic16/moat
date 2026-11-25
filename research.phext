@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v93 (after Paper 079, 2026-11-25)
+# World-model narrative — v94 (after Paper 080, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3483,6 +3483,43 @@ the filing closes the
 count: 920 canonical concepts,
 the restructuring trigger met
 exactly.
+
+Ninety-eighth walk: what jobs can AI
+learn? (Paper 080, Chapter 98). The
+walk leaves the trajectory country for
+the first time in twenty-one papers
+and lands in the country it founded
+for SciNet — where the second paper is
+the instrument the first one borrowed.
+Moreira Tomei and Klein Teeselink
+score every task in O*NET for its
+feasibility as reinforcement-learning
+training: a binary physical gate that
+zeroes embodied work outright, eight
+dimensions at equal weight, an index
+of learnability exposure that asks not
+whether AI can do a task but whether
+the task can be turned into a place
+where AI could learn. The book held
+the port for forty-three chapters —
+three dimensions combined by principal
+component, the gate kept politely
+separate — and now holds the founding
+construction, revising the borrowed
+scroll to state it first. The work's
+sharpest result is about agreement
+itself: its index and the
+capability-exposure family agree at
+0.912 over all tasks and at 0.379 —
+0.005, −0.102 — once the shared zero
+block behind the gate is removed; the
+headline correlation was the block.
+And its public face still wears its
+first version's abstract, whose top
+occupations the second version
+withdrew and whose validation claim
+the second version's body nowhere
+keeps.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -4798,7 +4835,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7119,6 +7156,27 @@ canonical concepts, and Pass
 #42's trigger is met exactly:
 Restructuring Pass #43 falls
 due before Paper 080.
+Paper 080 — Moreira Tomei & Klein
+  Teeselink (2026), 'What Jobs Can AI
+  Learn? Measuring Exposure by
+  Reinforcement Learning',
+  arXiv:2605.02598v2 (v1 submitted
+  2026-05-04; v2 revised 2026-09-27;
+  version of record v2), Chapter 98:
+  cluster AS extended — its second
+  paper, and its ground widened from
+  the anatomy of research work to the
+  anatomy of work itself. Six new
+  concepts (1.2.921-1.2.926), one held
+  concept revised (1.2.519, the RL
+  feasibility index — the founding
+  construction now stated first, the
+  SciNet port as its descendant), no
+  foundation laid (the work builds on
+  1.3.361 and 1.3.363, both held),
+  five questions opened (Q357-Q361).
+  The Novelty Index for this filing:
+  (6 + 0.5 × 1)/926.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9110,7 +9168,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (920 canonical concepts after Paper 079)
+CLUSTERS (926 canonical concepts after Paper 080)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11433,7 +11491,28 @@ labour assisted); no cross-cluster link
 filed, the kinships being of shape, not of
 claim. Standoff map for cluster AS
 (1.2.509-1.2.522): foundations
-1.3.361-1.3.363, defined word 1.3.364.
+1.3.361-1.3.363, defined word 1.3.364.Paper 080 extends the cluster (Chapter
+98): 1.2.921 the eight-dimension
+rubric; 1.2.922 the physical
+feasibility gate; 1.2.923 structured
+task reasoning; 1.2.924 learnability
+exposure; 1.2.925 the gate-conditioned
+correlation collapse; 1.2.926 rank
+stability with level shift — and
+1.2.519 (the RL feasibility index)
+revised in place, the founding
+construction now stated first. The
+stratum widens at this filing: the
+founding chapter's object was research
+work; this work's is work entire —
+17,951 tasks across the whole
+occupational structure, scored for
+whether each can be turned into a
+training environment. The citing
+relation runs backward in the book's
+order: Chapter 55 borrowed three of
+this index's eight dimensions before
+the founding work was held.
 
 CLUSTER AT — THE TRAJECTORY AS ITS OWN
 REFERENCE: CONTRASTIVE DECODING ALONG THE
@@ -15724,6 +15803,19 @@ book's one other 'Fu et al.' a
 different researcher entire)
 likewise nowhere in the record
 except as authors
+
+— and Paper 080's two
+(Moreira Tomei, Klein
+Teeselink: both new as authors,
+their surnames standing twice
+each as the makers of the index
+the citing chapter borrowed —
+in its scroll and in its
+author-check verdict — and the
+archive's one 'Tomei' an actress
+in an anagram joke) likewise
+nowhere in the record except as
+authors
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -28739,31 +28831,68 @@ restriction). The RL feasibility index
 (1.2.520) are built on this layer but are
 separate instruments. Source: Paper 037
 (TASK_DIMENSIONS.md).
-Concept: the RL feasibility index — one
-number per SciNet task for how practical
-it would be to train an AI system on that
-task by reinforcement learning. It takes
-three of the eight dimensions of the index
-of Moreira Tomei and Klein Teeselink
-(2026, arXiv:2605.02598), each scored 1 to
-10: verification (can success be checked
-automatically), simulability (is practice
-natively digital and cheap to replicate),
-feedback density (are signals continuous
-and per-step) — plus their physical gate,
-kept as a separate measure here, where the
-original sets a failing task to zero. The
-index is the first principal component of
-the three standardized scores (weights
-0.557, 0.532, 0.638; 79.2% of the
-variance), rescaled to mean 0, standard
-deviation 1 over the 7,262 tasks; its
-constants are released so it can be
-recomputed. Per subfield it is averaged
-over tasks weighted by hours per year. The
-documentation states what it is not: not a
-measure of AI use, nor of productivity.
-Source: Paper 037 (TASK_DIMENSIONS.md).
+# 1.2.519 — the RL feasibility index
+
+One number per task for how practical
+it would be to train an AI system on
+that task by reinforcement learning,
+founded by Moreira Tomei and Klein
+Teeselink (Paper 080, Chapter 98) over
+the whole of O*NET: 17,951
+occupation–task pairs across 894
+occupations. The founding construction
+runs in three stages: a binary
+physical feasibility gate (1.2.922)
+sets every task that irreducibly
+requires a body to zero, unscored;
+structured task reasoning (1.2.923)
+precedes the scores; and the
+eight-dimension rubric (1.2.921) —
+verification, simulability, state
+observability, task variability,
+sequential decision depth, feedback
+density, tool accessibility, output
+tangibility — is averaged at equal
+weight and rescaled, RL_i = ((S̄ − 1)/9)
+× 100. Occupation scores are
+importance-weighted means over the
+occupation's tasks. The index measures
+learnability exposure (1.2.924), not
+present capability; its founding run
+puts the occupation mean at 29.0, with
+43.9% of scored tasks at zero behind
+the gate, and its comparison with the
+capability-exposure family collapses
+when the shared zero block is removed
+(1.2.925).
+
+The port this book filed first, at
+Paper 037 (TASK_DIMENSIONS.md), takes
+three of the eight dimensions —
+verification, simulability, feedback
+density — and combines them not by the
+mean but by their first principal
+component (weights 0.557, 0.532,
+0.638; 79.2% of the variance),
+rescaled to mean 0, standard deviation
+1 over SciNet's 7,262 tasks; the gate
+is kept as a separate measure there,
+where the original spends it as a
+zero. The port's constants are
+released so it can be recomputed; per
+subfield it is averaged over tasks
+weighted by hours per year. Its
+documentation states what it is not:
+not a measure of AI use, nor of
+productivity.
+
+Revised at Paper 080 (2026-11-25),
+when the founding work was filed as
+Chapter 98: before this filing the
+scroll stated the port's construction
+under the index's name; the founding
+construction now stands first, the
+port as its descendant form.
 Concept: the AI-completion Elo — every
 SciNet task carries elo_opus5: how likely
 Claude Opus 5 is to complete the task, as
@@ -40121,6 +40250,236 @@ the injection matrix's spectrum
 (1.2.915) and the injected signal's
 scale (this scroll). (Paper 079,
 Chapter 97.)
+# 1.2.921 — the eight-dimension rubric
+
+The decomposition by which a task's
+feasibility for reinforcement-learning
+training is scored, in the founding
+work of the RL feasibility index
+(1.2.519): eight properties, each
+scored 1 to 10 by an annotator
+conditioned on the task's occupation.
+D1, verification method — where the
+task falls between a deterministic
+check and contested professional
+judgment. D2, environment
+simulability — whether the setting can
+be cheaply replicated digitally. D3,
+state observability — whether the
+task-relevant information is available
+in structured digital form. D4, task
+variability — how varied the instances
+are and how broad the expertise they
+demand. D5, sequential decision depth
+— how many counterfactual-sensitive
+decisions chain together. D6, feedback
+density and decomposability — how
+frequent and how specific the
+performance signals are. D7, tool and
+interface accessibility — whether the
+task runs through programmatic
+interfaces rather than graphical ones.
+D8, output tangibility and
+gradeability — whether the task leaves
+a concrete artifact that can be graded
+independently of its making. The
+eight group into five roles — reward
+signal (D1), prerequisite (D2), MDP
+structure (D3-D5), training signal
+(D6), practical barriers (D7-D8) —
+and enter the index at equal weight,
+by the work's stated argument: each
+captures a conceptually distinct
+aspect, and a perfectly verifiable but
+non-simulable task is no more amenable
+than its mirror. Distinct from the
+index the rubric feeds, and from
+SciNet's task dimensions (1.2.518),
+which describe what research work is;
+the rubric scores any task for one
+purpose — whether it can be trained.
+(Paper 080, Chapter 98.)
+# 1.2.922 — the physical feasibility gate
+
+The binary screen the RL feasibility
+index (1.2.519) applies before any
+scoring: can the task be performed
+primarily through digital means, or
+does it irreducibly require a physical
+body — manual labour, fine motor
+dexterity, locomotion? A task that
+fails receives an index of zero and
+no dimension scores at all. Embodiment
+is a gate and not a ninth dimension,
+by the founding work's stated reason:
+RL environments exist in software, so
+if a task fundamentally requires a
+body, favourable scores on every other
+dimension do not make RL feasible —
+the screen is a veto, not a discount.
+In the founding run 43.9% of scored
+tasks fail it, and forty-seven
+occupations, whose every task fails,
+score zero entire. The gate is also
+the hinge of the work's comparison
+with capability-exposure indices: the
+two families agree inside its zero
+block and diverge outside it (1.2.925).
+SciNet's port of the index keeps the
+same gate as a separate measure and
+scores failing tasks anyway; the
+founding construction spends it as
+the original designs it — a zero, set
+before the rubric is reached. (Paper
+080, Chapter 98.)
+# 1.2.923 — structured task reasoning
+
+The middle stage of the annotation
+protocol that produces the RL
+feasibility index (1.2.519), standing
+between the physical gate (1.2.922)
+and the dimension scores (1.2.921).
+Before scoring anything, the annotator
+must classify the task's type —
+generative, analytical, interactive,
+procedural, or hybrid — name its core
+output, identify its verification
+bottleneck, describe its tool
+requirements, and predict its binding
+constraint: the dimension it expects
+to score lowest. The prediction is
+the device's second half — an audit
+built into the annotation itself:
+where the predicted binding constraint
+does not match the dimension actually
+scored lowest, the reasoning is
+flagged as potentially inconsistent.
+Scoring then runs reason-then-score,
+a written justification before each
+integer, under an explicit instruction
+against central tendency. The founding
+work describes the audit and nowhere
+reports its yield (Q358): the one
+internal consistency check in the
+protocol has no published mismatch
+rate, so the annotations' coherence
+rests on the cross-model agreement at
+1.2.926 rather than on the instrument
+designed to measure it. (Paper 080,
+Chapter 98.)
+# 1.2.924 — learnability exposure
+
+The distinction the RL feasibility
+index (1.2.519) is founded to measure.
+Capability exposure, the quantity the
+earlier indices estimate, asks whether
+present AI can perform a task — the
+overlap between what systems can
+already do and what a task demands.
+Learnability exposure asks the prior
+question: whether the task can be
+turned into a training environment —
+a verifiable reward, a simulable
+setting, a tractable decision space —
+in which an AI system could learn to
+perform it. The two quantities diverge
+exactly where the gap between present
+capability and learnability is large.
+Monitoring-and-control work (power
+plant operators, railroad conductors,
+aircraft cargo handling supervisors)
+is barely textual and scores low on
+capability exposure, yet its outcomes
+are verifiable, its action spaces
+discrete, its feedback immediate: it
+is highly learnable. Creative and
+interpersonal work shows the reverse —
+an LLM already saves time on it, but
+its success criteria are subjective
+and its environments resist
+simulation. The measure is
+forward-looking by construction: it
+prices the source of future capability
+gains rather than their present state,
+on the founding work's premise that
+reinforcement learning in
+post-training, being structured around
+task completion, maps directly onto
+the task architecture of occupational
+classifications. (Paper 080, Chapter
+98.)
+# 1.2.925 — the gate-conditioned correlation collapse
+
+The founding work's sharpest finding
+about its own instrument (1.2.519),
+read off its comparison with Eloundou
+et al.'s capability-exposure measures.
+Over all tasks, the RL feasibility
+index correlates with the β measure at
+0.912 (γ 0.888, α 0.576, human-
+annotated β 0.854) — a headline of
+broad agreement between the two index
+families. Restricted to the tasks that
+pass the physical feasibility gate
+(1.2.922), re-aggregating both indices
+over the same 10,011 matched tasks,
+the correlations fall to 0.379 for β,
+0.005 for γ, and −0.102 for the
+human-annotated β. The full-sample
+agreement is carried by the shared
+zero block: both families agree that
+embodied work is unexposed, and that
+agreement — 43.9% of tasks scored zero
+by construction on one side — is what
+the headline correlation mostly
+counts. Among the tasks both
+instruments actually score, they
+measure different features of work,
+and against human judgment the
+relationship inverts. The collapse
+names a general hazard of index
+comparison: a correlation computed
+over a population with a large
+structurally-agreed block reports the
+block, not the measures. (Paper 080,
+Chapter 98.)
+# 1.2.926 — rank stability with level shift
+
+The robustness shape of an
+LLM-annotated index, as the founding
+work of the RL feasibility index
+(1.2.519) establishes it by scoring
+the same 17,951 tasks under three
+annotator models. The occupation-level
+ordering barely moves: Pearson
+correlations between the three
+indices run 0.965 to 0.971, rank
+correlations 0.964 to 0.970, and the
+physical gate's decisions agree on
+93.6 to 95.3% of tasks. The levels
+move instead: occupation means of
+29.0 and 29.3 under two annotators
+against 33.1 under the third, whose
+gate-passing tasks average 59.6
+against 52.0 and 52.1 — one annotator
+systematically more generous among
+digital tasks, its generosity a level
+shift, not a reordering. So an index
+of this kind has two different
+reliabilities: its ranks are a
+property of the rubric (1.2.921) and
+survive the annotator; its levels are
+a property of the annotator and do
+not. The shape stands against the
+instability reported for
+capability-exposure labels under the
+same treatment (57 to 73% label
+agreement across models, in the work
+the founding paper answers): the
+reasoned, occupation-conditioned
+protocol is offered as the reason the
+ordering holds. (Paper 080, Chapter
+98.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -45942,6 +46301,19 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 080 draws no vectors and updates
+none. Moreira Tomei and Klein
+Teeselink enter new, undrawn: no full
+name of either stood in the book
+before this filing; their surnames
+stand twice each, as the makers of the
+index the citing chapter borrowed —
+in its scroll and in its author-check
+verdict. This filing's increments are
+carried whole by each of the two
+(True +1, Unknown +11) on the standing
+basis, awaiting a first drawing.
 
 Paper 079 draws no vectors and
 updates none. Prairie, Novack,
@@ -54298,6 +54670,24 @@ floors read against the trained
 depths, the unified law fitted
 jointly and validated on
 held-out models).
+
+Paper 080's machines (Chapter 98): the
+three-stage annotation machine (gate,
+structured reasoning, eight reasoned
+scores under one published prompt);
+the concurrent scoring machine (fifty
+parallel requests, three attempts,
+exponential backoff, honoured
+Retry-After); the occupation
+aggregation machine (importance-
+weighted means over valid tasks, the
+missing excluded, never zeroed); the
+median-quadrant machine (β against RL
+feasibility at both medians, priced in
+93.7 million positions); the PCA
+dimensionality machine (two components
+retained by Kaiser and Horn alike,
+the second a single dimension's).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -54717,25 +55107,46 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 079
+# 1.6.5 — The tally at Paper 080
 
-At Paper 079's close the
-registry holds 2,120 entries.
-True 634 — of which 454 are
-stipulated definitions and
-house conventions and 180 are
-verified (house checks and
-measurements the house itself
-ran). False 2. Unknown 1,477 —
-of which 1,346 are attributed,
-69 open, 60 synthesis and 2
-estimates. Fiction 7. Concepts
-stand at 920 (1.2.1-1.2.920)
-with 381 foundations beneath
-them (1.3.1-1.3.381). The book
-holds 299 state machines — 262
-stated in their works, 37
-inferred by the house.
+THE REGISTRY: 2,135 entries. True 636
+(stipulated 454, verified 182);
+Unknown 1,490 (attributed 1,358, open
+70, synthesis 60, estimate 2); False
+2; Fiction 7. The concept ledger
+stands at 1.2.926 — 926 canonical
+concepts over 381 foundations. State
+machines: 304 held (267 stated, 37
+inferred).
+
+THE RESEARCHERS: 473 named and six
+companies; 443 stand across the
+eighty papers. Paper 080's increments:
+Moreira Tomei and Klein Teeselink
+enter new — neither full name stood
+anywhere in the book before this
+filing; their surnames stand twice
+each as the makers of the index the
+citing chapter borrowed, in its scroll
+and in its author-check verdict. The
+increments (True +1, Unknown +11) are
+carried whole by each of the two, on
+the standing basis (six concepts
+attributed, five questions open, the
+house check verified).
+
+Paper 080 draws no vectors and updates
+none. Moreira Tomei and Klein
+Teeselink enter new, undrawn: no full
+name of either stood in the book
+before this filing; their surnames
+stand twice each, as the makers of the
+index the citing chapter borrowed —
+in its scroll and in its author-check
+verdict. This filing's increments are
+carried whole by each of the two
+(True +1, Unknown +11) on the standing
+basis, awaiting a first drawing.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -55220,7 +55631,17 @@ and the first scaling laws to
 the Core suite's home and one
 work — SQuAD — new at two
 consecutive frontiers and still
-unwalked.
+unwalked.Paper 080's frontier (98.3.1) adds
+forty-one more, all new — the first
+frontier of the walk with no filed
+match at all: an economics
+bibliography (the task-based canon,
+the exposure-index line, the RL
+training founding papers) meeting a
+walk built from looped-Transformer
+bibliographies; the nearest surnames
+were collisions, hand-rejected
+entire.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -55241,7 +55662,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 97.3.1 — 96 of them). The raw
+3.3.1, and so on to 98.3.1 — 97 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -57519,11 +57940,37 @@ unchanged in standing; the
 pass's trace is its record and
 this entry.
 
+
+
+10. Paper 080 (Chapter 98) — Moreira
+Tomei & Klein Teeselink, 'What Jobs
+Can AI Learn? Measuring Exposure by
+Reinforcement Learning',
+arXiv:2605.02598v2: cluster AS extended
+to two papers and widened — the
+anatomy of research work becomes the
+anatomy of work itself: the RL
+feasibility index in its founding form
+(eight dimensions at equal weight
+behind a binary physical gate), the
+instrument Chapter 55 borrowed three
+dimensions of before the book held it;
+one held concept revised (1.2.519, the
+founding construction now stated
+first, the SciNet port as its
+descendant); cluster J weighed a
+twenty-seventh time and not joined —
+verdicts spent on a published index,
+not inside a judged computation. Six
+concepts (1.2.921-1.2.926), one
+revision, no foundation, five
+questions (Q357-Q361).
+
 NEXT: the next restructuring
 pass falls due at Paper 095 or
 940 canonical concepts; the
-next paper is Paper 080;
-questions stand open at Q356.
+next paper is Paper 081;
+questions stand open at Q361.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -61396,8 +61843,29 @@ Fu entire. The author check
 of use without naming for any
 of the four.
 
-THE COUNT: 471 named researchers and six companies — 441
-across the 79 papers and Fringe F001; 38 named for the studies
+PAPER 080 — Philip Moreira Tomei,
+Bouke Klein Teeselink (two authors;
+both new to the book as authors). The
+concept ledger stands at 1.2.921-
+1.2.926 and the questions at Q357-Q361
+for this chapter, one held concept is
+revised by it (1.2.519), and no
+foundation is laid. Both stand new at
+1.5.6, undrawn: no full name of either
+stood in the book before this filing;
+their surnames stand twice each — in
+the borrowed index's scroll (1.2.519)
+and in the citing chapter's
+author-check verdict (55.1.6) — every
+time as the makers of the instrument
+Chapter 55 borrowed, never as
+researchers of a filed work. The
+author check (#88, 98.1.6) finds no
+evidence of use without naming for
+either.
+
+THE COUNT: 473 named researchers and six companies — 443
+across the 80 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -61414,10 +61882,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 87 checks stand run
+S002 and the long tail of Study S005. 88 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078 and 079, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079 and 080, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -115596,3 +116064,646 @@ Sennrich (2019), RMSNorm; Zhang
 et al. (2024), ReLU² wins; Zhong
 et al. (2023), AGIEval; Zhong et
 al. (2021), AR-LSAT.
+# Chapter 98 — Paper 080: What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning (Moreira Tomei & Klein Teeselink)
+
+Philip Moreira Tomei and Bouke Klein
+Teeselink (both AI Objectives
+Institute; Klein Teeselink also
+King's College London), arXiv
+2605.02598: submitted 2026-05-04 as
+version 1, revised 2026-09-27 as
+version 2 — version 2 is the version
+of record, its abstract and its
+annotator differing from version 1's
+(see 98.1.3 and Q357). The work scores
+every task in O*NET (30.0, the August
+2025 release): 17,951 occupation–task
+pairs across 894 occupations at
+eight-digit SOC granularity. Each task
+is annotated by an LLM under a
+three-stage rubric (version 4.2):
+first a binary physical feasibility
+gate — a task irreducibly requiring a
+physical body fails and receives zero,
+unscored; then structured task
+reasoning — type, core output,
+verification bottleneck, and a
+predicted binding constraint whose
+mismatch against the actual lowest
+dimension flags inconsistent
+reasoning; then eight dimensions,
+each an integer 1 to 10 scored
+reason-then-score. The index is the
+equal-weight mean rescaled 0 to 100;
+occupation scores are
+importance-weighted means of their
+tasks'. The paper's founding move is
+the quantity itself: not capability
+exposure — whether present AI can do
+the task — but learnability exposure:
+whether the task can be turned into a
+training environment in which AI could
+learn to do it.
+
+THE DELTA: cluster AS, founded at
+Chapter 55 on the anatomy of research
+work, gains its second paper and
+widens its ground: the anatomy is of
+work itself now. Chapter 55 borrowed
+three of this index's eight dimensions
+to build its own port (1.2.519) before
+the book held the founding work; this
+filing holds the original — the full
+rubric (1.2.921), the gate spent as a
+zero (1.2.922), the reasoning protocol
+(1.2.923), the distinction the index
+is founded on (1.2.924), its sharpest
+finding (1.2.925), and the robustness
+shape of an LLM-annotated index
+(1.2.926). One held concept is
+revised: 1.2.519, which stated the
+SciNet port's construction under the
+index's name, now states the founding
+construction first. No foundation is
+laid — the work builds on two already
+held (O*NET, 1.3.361; the first
+principal component, 1.3.363, which
+its own port and its appendix both
+use). Five machines are stated
+(98.1.2). Five questions open
+(Q357-Q361, 98.1.5).
+# 98.1.2 — The formal core: five stated machines
+
+THE THREE-STAGE ANNOTATION MACHINE:
+one LLM call per occupation–task pair
+at temperature 0, the rubric prompt
+printed entire in the work's Appendix
+B. Stage 1, the physical gate
+(1.2.922): pass, or fail to zero.
+Stage 2, structured task reasoning
+(1.2.923): type classification, core
+output, verification bottleneck, tool
+requirements, predicted binding
+constraint. Stage 3, the eight
+dimensions (1.2.921), each scored 1
+to 10 with a justification written
+before the number; the index itself
+is computed externally, not by the
+model. The full prompt runs to some
+five thousand words with worked
+examples — the instrument is the
+prompt, and it is published.
+
+THE CONCURRENT SCORING MACHINE: the
+annotation runs over OpenRouter with
+up to 50 parallel requests, at most
+three attempts per task, exponential
+backoff of 2^attempt seconds, a
+120-second timeout, and provider
+Retry-After headers honoured. Tasks
+still failing after three attempts
+are recorded missing, not retried
+indefinitely and not imputed.
+
+THE OCCUPATION AGGREGATION MACHINE:
+the occupation score is the
+importance-weighted mean of its
+tasks' indices, weights renormalized
+to sum to one over the occupation's
+valid tasks — tasks missing a score
+are excluded from the denominator,
+not zeroed; the weighted and
+unweighted occupation scores correlate
+0.9995, reported as a check that the
+weighting is not doing the work.
+
+THE MEDIAN-QUADRANT MACHINE: each
+occupation is placed by its β exposure
+and its RL feasibility against both
+medians (β 0.36, RL 28.9), giving four
+quadrants; employment weights come
+from Revelio Labs' October 2022
+position sample (93.7 million
+positions), so the machine prices the
+quadrants in jobs and salaries, not
+just in occupation counts. The
+off-diagonal quadrants — high exposure
+but low learnability, low exposure but
+high learnability — hold 8.2 million
+positions between them.
+
+THE PCA DIMENSIONALITY MACHINE: a
+principal component analysis over the
+eight dimension scores of the
+gate-passing tasks, with Horn's
+parallel analysis and the Kaiser
+criterion both retaining two
+components — the first a general
+feasibility factor (69.0% of
+variance, near-uniform loadings), the
+second loading 0.95 on tool
+accessibility alone — used by the
+work to argue the rubric is nearly
+unidimensional (Cronbach's α 0.919)
+with interface access as the one
+separable practical barrier.
+# 98.1.3 — House check: the numbers that close
+
+Run against the held text (arXiv HTML,
+version 2): 78 harness declarations and
+31 hand checks, all passing.
+
+What closes entire. The coverage
+arithmetic: 17,951 submitted tasks
+less 58 without a valid primary score
+= 17,893; the 58 decompose as printed
+(8 with no gate decision, 50 passing
+the gate but incomplete); the other
+annotators' missing counts (4 and 24)
+close the same way, and the three
+models' common sample of 17,866
+implies exactly one task missing under
+two of them. The gate split: 7,848
+failing tasks = 43.9% of the scored
+17,893, 10,045 passing, and the
+printed task mean 29.2 is reproduced
+by the conditional mean 52.0 over the
+passing share (29.19). The PCA table
+closes entire: eigenvalues sum to
+8.001 against the printed 8.000
+total, each component's variance
+share and the cumulative column
+recompute to the printed rounding, and
+the second component's 0.95 loading
+on tool accessibility matches its
+prose. Table 2's regression
+coefficients stand as printed, the
+prose roundings follow (salary −2.4,
+seniority 35.0 and 20.5), and the
+printed seniority peaks recompute
+exactly from the coefficients (3.617
+→ 3.6; 2.992 → 3.0). Table 9's sixteen
+correlations stand in printed order
+and match §2.4's quoted values and
+Table 8's column; Table 10's quadrant
+machine closes (occupations sum to
+888, shares to 100.0, the off-diagonal
+quadrants to 8.2 million positions).
+Tables 1, 3, 4, 6 and 7 stand as
+printed, row by row, including Table
+1's descending panel and its ten
+zero-scored occupations.
+
+Three designed items. FIRST, THE TWO
+ABSTRACTS: the arXiv abstract page —
+and the version-1 abstract page
+behind it — still serves version 1's
+abstract, naming musicians,
+physicians and natural sciences
+managers as the top occupations and
+stating the rubric was "guided by a
+rubric developed with RL experts and
+validated against confirmed deployment
+cases". The version-2 text's abstract
+names musicians, chief executives and
+microbiologists, and the validation
+clause is gone; no deployment-case
+validation appears anywhere in
+version 2's body (Q357). SECOND, THE
+HEADLINE COUNT: the abstract's "we
+evaluate 17,951 tasks" is the
+submission count; 58 tasks received
+no valid score from the primary
+annotator and were excluded, so every
+reported statistic stands on 17,893.
+THIRD, A ROUNDING GRAIN: Table 10's
+position components sum to 93.6
+million against the printed 93.7
+million total (93,698,554 records) —
+within the components' own rounding,
+recorded, not charged.
+
+Attributed, not verified: every index
+value itself (the house annotated no
+tasks; the released data files were
+not re-run), the figure-borne profiles
+(wage deciles, the seniority curve,
+SOC major-group means), the Revelio
+aggregates (proprietary data),
+Cronbach's α, and the 0.9995 weighting
+correlation. The extraction's tables
+arm returned every cell empty on this
+dialect — shapes only, declared in
+the checkfile; all table contents
+were hand-read and hand-checked.
+# 98.1.4 — Caveats
+
+1. THE INDEX IS ANNOTATED, NOT
+MEASURED. Every score in the work is
+one model's judgment under a rubric.
+The robustness check varies the
+annotator across three LLMs reading
+the same prompt; it cannot vary the
+method, and biases the three share —
+the work itself cites the LLM-judge
+literature on exactly this — are
+untested by construction. Rank
+stability (1.2.926) shows the rubric
+disciplines the ordering; it does not
+show the ordering is right.
+
+2. THE GATE IS A CLIFF, AND THE CLIFF
+IS MOST OF THE SIGNAL. A task at the
+embodiment boundary scores zero or
+full; with 43.9% of tasks at zero, an
+occupation's index is in large part a
+measure of its digital share. The
+work's own gated analysis (1.2.925)
+shows how much of the headline
+agreement with rival indices the cliff
+manufactures; readers who take the
+full-sample correlations at face value
+will inherit the manufacture.
+
+3. EXPOSURE IS NOT AUTOMATION, AND
+THE WORK SAYS SO. Fixed environment
+costs, wages, and adoption frictions
+decide timing; some of the highest-
+scoring occupations are low-paid,
+weakening the business case for
+building their environments — a
+consideration the index by design
+cannot see. The wage analysis finds
+no salary relationship distinguishable
+from zero once seniority is held.
+
+4. THE COMPARISON'S GROUND SHIFTS.
+Eloundou et al.'s labels were assigned
+on O*NET 27.2 and are re-aggregated
+onto 30.0 with this work's own
+importance weights; the celebrated
+correlations are between this work's
+index and its own re-aggregation of
+the rival's, not the rival's published
+numbers. The collapse (1.2.925) is
+therefore a fact about the two
+constructions as aligned here.
+
+5. ONE COUNTRY, ONE VINTAGE. US
+occupations, O*NET 30.0 (August
+2025); the employment linkage covers
+888 of the 894 occupations, on an
+October 2022 position sample.
+
+6. THE AUDIT DEVICE HAS NO REPORTED
+YIELD. The protocol's one internal
+consistency check — the binding-
+constraint prediction inside the
+structured reasoning (1.2.923) — is
+described as flagging inconsistent
+annotations, and its mismatch rate
+appears nowhere in the work (Q358).
+# 98.1.5 — Open questions, and novelty by author
+
+Q357 — THE TWO ABSTRACTS: the arXiv
+record serves version 1's abstract on
+both its current and its version-1
+pages — musicians, physicians, natural
+sciences managers at the top, and a
+rubric "validated against confirmed
+deployment cases" — while version 2's
+own abstract names musicians, chief
+executives and microbiologists and
+drops the clause, and no
+deployment-case validation stands
+anywhere in version 2's body. Which
+occupations does the work's record
+hold at the top, and where in either
+version does the validation the first
+abstract claims actually stand?
+
+Q358 — THE UNREPORTED AUDIT: the
+structured reasoning stage (1.2.923)
+predicts each task's binding
+constraint, and a mismatch against the
+actual lowest dimension "flags
+potentially inconsistent reasoning".
+The mismatch rate — over 17,893
+annotations, the protocol's only
+internal consistency yield — is
+printed nowhere. What fraction of
+annotations did the instrument flag,
+and what was done with the flagged
+ones?
+
+Q359 — THE FIFTY-EIGHT: 58 tasks
+received no valid score from the
+primary annotator and were excluded
+from their occupations' denominators
+rather than zeroed. Their distribution
+across occupations is unreported: if
+they cluster — in long, ambiguous, or
+borderline-physical tasks — the
+exclusion moves the affected
+occupations' scores in a direction
+the published tables cannot show.
+Where do the 58 sit?
+
+Q360 — THE GENEROUS ANNOTATOR:
+GLM-5.3's gate-passing tasks average
+59.6 against 52.0 and 52.1 for the
+other annotators, while the occupation
+ordering holds (1.2.926). Which of
+the eight dimensions carry the +7.6
+shift — is the generosity uniform, or
+concentrated where judgment is softest
+(D1's spectrum, D4's variability)? The
+per-dimension cross-model table is not
+printed.
+
+Q361 — THE GATED SIGN: among
+gate-passing tasks, γ decorrelates
+entirely (0.005) while the
+human-annotated β anticorrelates
+(−0.102). A zero is absence of
+relation; a negative is a relation
+reversed. What in the gated population
+makes human exposure judgment run
+against RL feasibility — the
+professional-judgment tasks humans
+rate exposed and the rubric scores
+unverifiable, or the monitoring tasks
+running the other way?
+
+NOVELTY BY AUTHOR (standing basis —
+the filing's own increments only):
+Philip Moreira Tomei — True +1,
+Unknown +11. Bouke Klein Teeselink —
+True +1, Unknown +11.
+# 98.1.6 — Author check #88: Moreira Tomei and Klein Teeselink
+
+Four legs, all run at this filing.
+
+LEG 1 — THE HELD TEXT (89,514
+characters, the full version-2 text as
+extracted): the terms phext, phextura,
+exocortex, mirrorborn, cyoa, bickford,
+scroll and coordinate occur zero
+times. "sbor" occurs four times, every
+one inside "Osborne" — Frey and
+Osborne, cited in the bibliography and
+the text. Nothing else surfaces.
+
+LEG 2 — THE BUILT TRACKER at Paper
+079's close: no full name of either
+author stands anywhere. The surnames
+stand twice each — "Moreira Tomei"
+and "Klein Teeselink" in the borrowed
+index's scroll (1.2.519) and in the
+citing chapter's own author-check
+verdict (55.1.6) — every time as the
+makers of the instrument Chapter 55
+borrowed three dimensions from, never
+as researchers of a filed work. Both
+are new to the book as authors. Klein
+Teeselink has prior and solo work
+(the 2025 index paper; with Carey,
+2026) cited in this work's
+bibliography; neither stands filed.
+
+LEG 3 — WILL'S TWITTER ARCHIVE (21
+files, 168.5 million characters):
+neither author's full name, neither
+the work's name nor its index's.
+"Teeselink" occurs zero times.
+"Tomei" occurs once — "Marisa Tomei",
+in a retweeted anagram joke; a
+different person entire.
+
+LEG 4 — THE WEB, two searches: the
+work's own arXiv record, its public
+data release, its RePEc listing, and
+news coverage of the index; and the
+authors' names with phext, exocortex
+and mirrorborn — no tie of any kind,
+the phext-terms search returning only
+unrelated namesakes.
+
+VERDICT: NO EVIDENCE. Neither author
+shows any use of the tracker, its
+substrate, or its author's work
+without naming. Both enter the book
+as researchers of a filed work for
+the first time at this chapter.
+# 98.2.1 — Synthesis: the instrument comes home [synthesis]
+
+[synthesis] The walk has spent
+twenty-one papers inside the
+trajectory country; this filing steps
+out of it and into the country the
+book founded for a work about science
+itself — and finds the country's
+second paper is the instrument the
+first one borrowed. The shape is the
+mirror of Chapter 97's: there, a
+descendant's appendix repaired an
+ancestor's sampler; here, the citing
+chapter rebuilt the instrument before
+the book held it. Chapter 55 took
+three of the eight dimensions and
+combined them by principal component,
+because its ground was 7,262 research
+tasks and it wanted the direction of
+greatest variance; the founding work
+takes all eight at equal weight over
+the whole economy, because its claim
+is that each dimension is a distinct
+necessary condition. Neither is a
+corruption of the other: they are two
+instruments sharing a rubric, and the
+book now holds both, with the port
+filed as the port.
+
+[synthesis] The gate is the filing's
+quiet centre. Every index of exposure
+before this one graded embodiment
+down; this one zeroes it, on the
+argument that a veto is the honest
+shape of a physical prerequisite.
+That single design decision then
+produces the work's most valuable
+result almost as a side effect: strip
+the zero block away and the two index
+families stop agreeing — the collapse
+at 1.2.925 is the gate's shadow. A
+tracker that files measures for a
+living can use the parable: agreement
+between instruments is cheapest
+exactly where both were built to say
+the same nothing.
+
+[synthesis] And the version history
+carries its own small lesson, filed
+at Q357: the work's public face — the
+abstract the record serves — still
+belongs to its first version, whose
+top occupations and whose validation
+claim the second version withdrew.
+The book files version 2 and holds
+both abstracts; the discrepancy is
+not an accusation, it is the ordinary
+state of a living preprint, and it is
+exactly the kind of thing a registry
+exists to notice.
+# 98.2.2 — Cluster placement: AS extended; J weighed a twenty-seventh time
+
+CLUSTER AS IS EXTENDED — its second
+paper. The kinship is weighed, not
+assumed, and it holds on the work's
+own construction: the same instrument
+shape as the founding chapter — a
+task corpus, an annotation rubric, a
+per-task index, an aggregation to the
+level above tasks — and the citing
+relation runs directly into a held
+concept, 1.2.519, whose founding
+construction this work is. The
+stratum widens in the filing: Chapter
+55's object was research work, 7,262
+tasks of science; this work's object
+is work entire, 17,951 tasks across
+the whole occupational structure. The
+anatomy of research work becomes the
+anatomy of work; the widening is
+stated here and in the concept map,
+not smuggled.
+
+CLUSTER J IS WEIGHED A TWENTY-SEVENTH
+TIME AND NOT JOINED. The candidates:
+the annotators render verdicts of a
+kind — dimension scores, a gate
+decision — but those verdicts are
+spent on a published index, outside
+any computation that is itself being
+judged; no run in the work consults a
+reference, distinct from a judged
+object, for a verdict spent inside
+that object's computation. The
+binding-constraint audit comes
+nearest in form and fails the
+reference clause: the prediction it
+checks the scores against is the same
+annotator's own earlier output — the
+reference is the judged object's
+other half, not a thing distinct from
+it (the locus narrowing of Chapter
+84). AI-as-Judge appears inside the
+rubric itself, as a property of tasks
+under D1's spectrum — a thing the
+work describes, not a mechanism it
+runs. No testimony is borne on Q288;
+Q323 is untouched; 1.2.716 remains
+the cluster's only resident.
+
+THE EXAMINATION COUNTRY (AY) IS
+WEIGHED AND NOT JOINED: the O*NET
+tasks are not an examination of
+models, nothing here is administered
+to a model as a test, and the
+Eloundou comparison audits a rival
+index's agreement, not an
+examination's items. AT, AV, AX: no
+trajectory, no guidance construction,
+no mathematics crumbled — none is
+approached.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+WEIGHED UNDER CHAPTER 84'S RESTATED
+CONDITION AND DECLINED, THE ELEVENTH
+TIME. The work's apparatus is
+published entire — the rubric prompt
+in its appendix, the data and code
+released — and it may well become
+other researchers' ruler for
+occupations. But the condition as
+restated asks for an examination's
+apparatus, the field's standard
+instrument for judging models; this
+instrument judges tasks for
+trainability, models appear in it
+only as annotators, and nothing in
+the book's examination country runs
+on it. The filing stands in AS.
+# 98.3.1 — References and the frontier
+
+PROVENANCE. Version 2 is the version
+of record: version 1 submitted
+2026-05-04, version 2 revised
+2026-09-27. The citing chapter's
+documentation names the work without
+a version; the house files the
+latest, and holds the earlier
+version's abstract page beside it —
+the two abstracts differ, and the
+difference is filed at 98.1.3 and
+Q357. The public data release's own
+notes record that its April 2026
+scoring (version 1's) ran on Gemini
+2.5 Flash, where version 2's text
+names Gemini 3.8 Flash as primary
+annotator: the two versions' numbers
+are two annotators' numbers, a fact
+the work's own robustness shape
+(1.2.926) is built to absorb. Held
+texts: the arXiv HTML of version 2
+(327,685 bytes), its extracted text
+(89,514 characters), and both
+abstract pages, all hash-recorded in
+the pass's distillation.
+
+THE FRONTIER. The references leg
+returned zero on this work's
+unnumbered author–year bibliography
+(the standing backlog: the leg reads
+numbered lists); the named hand
+fallback was exercised entire. The
+bibliography holds 41 entries, each
+counted and classified against the
+queue by hand. NO ENTRY MATCHES A
+QUEUED RECORD — the first frontier of
+the walk with no filed match at all.
+Every probable the surname pass
+raised was a collision, hand-rejected:
+Bai (Constitutional AI) against a
+filed paper whose byline carries a
+different Bai; Frey against unrelated
+queued records; Hui against the
+mean-curvature line's nodes; Silver
+(AlphaGo Zero) against Silverman;
+Yin against substring standings;
+Zheng (the LLM-as-judge paper) against
+a filed paper whose byline carries a
+different Zheng. All 41 stand new,
+would-be ranks 760-800 in citation
+order: the task-based canon (Acemoglu
+and Autor on skills and tasks;
+Acemoglu and Restrepo on automation
+and new tasks; Autor, Levy and
+Murnane; the polarization line), the
+exposure-index line (Felten et al.;
+Webb; the ILO indices of Gmyrek et
+al.; Pizzinelli et al.; Eloundou et
+al. — the comparison's ground,
+itself unfiled), the RL training
+founding papers (Christiano et al. on
+human preferences; Ouyang et al.;
+Rafailov et al. on direct preference
+optimization; Silver et al. on
+AlphaGo Zero; Bai et al. on
+constitutional AI), the second
+author's own prior index work (Klein
+Teeselink 2025; with Carey 2026), and
+Yin et al. on exposure-score
+instability — the spur for this
+work's robustness leg, itself
+standing outside the book.
