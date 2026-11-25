@@ -38321,6 +38321,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.373 — Defined word: de-linguistified. The [stipulation]
 - 1.1.1/1.1.1/1.3.374 — 1.3.374 — RASP-L [stipulation]
 - 1.1.1/1.1.1/1.3.375 — 1.3.375 — first strings [stipulation]
+- 1.1.1/1.1.1/1.3.376 — 1.3.376 — fixed-point iteration [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -38517,6 +38518,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/76.1.6 — Paper 058 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the team's name occurs nowhere in the built tracker before this chapter and neither the team nor the set occurs in Will's Twitter archive; the author is new to the book, entered fresh at 1.5.6 as a company, the sixth in the book [verified]
 - 1.1.1/1.1.1/77.1.3 — Paper 059 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (twenty-seven declarations, twenty-seven pass -- Table 1's deltas, ablation costs and records on both ImageNet resolutions and the unconditional line; the synthetic-degradation recovery of Section 4; the toy census of Appendix C; Algorithm 1's T/16 snapshot ratio; Appendix B.1's energy bookkeeping closing exactly on 60-150 MWh; the +11% cost recomputed), the scores themselves named at 77.1.4 as search optima and not rerunnable from this desk [verified]
 - 1.1.1/1.1.1/77.1.6 — Paper 059 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no surname of the six occurs in the built tracker before this chapter; the archive holds one exposure -- Will's 2017 tweet linking Jaakko Lehtinen's demo post -- recorded as exposure, not contact; all six authors are new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/78.1.3 — Paper 060 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (ten declarations, ten pass -- the parameter ratio exactly 12 and the looped share 0.0833; Appendix B's parameter censuses 31 and 2,100; Section 5.4's solver-error relations 2.78 and 4.64), the results themselves named at 78.1.4 as figure-carried and not rerunnable from this desk, and the bibliography and OpenML counts recorded as hand work [verified]
+- 1.1.1/1.1.1/78.1.6 — Paper 060 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; three authors new to the book, entered fresh at 1.5.6; the fourth, Kangwook Lee, a returning author (Papers 043 and 050) whose documented contact -- Will's two tweets, the second naming phext -- stands as recorded since Paper 043, with no uptake [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -39306,6 +39309,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.781 — 1.2.781 — disentangled guidance [attributed]
 - 1.1.1/1.1.1/1.2.782 — 1.2.782 — guidance at every noise level [attributed]
 - 1.1.1/1.1.1/1.2.783 — 1.2.783 — the post-hoc EMA pair [attributed]
+- 1.1.1/1.1.1/1.2.784 — 1.2.784 — the learned learning algorithm [attributed]
+- 1.1.1/1.1.1/1.2.785 — 1.2.785 — the truncated loss window [attributed]
+- 1.1.1/1.1.1/1.2.786 — 1.2.786 — the fixed point past the training horizon [attributed]
+- 1.1.1/1.1.1/1.2.787 — 1.2.787 — loop budget as a difficulty measure [attributed]
+- 1.1.1/1.1.1/1.2.788 — 1.2.788 — the loop's simplicity bias [attributed]
+- 1.1.1/1.1.1/1.2.789 — 1.2.789 — monotone refinement of the iterate [attributed]
+- 1.1.1/1.1.1/1.2.790 — 1.2.790 — the iteration–layer exchange rate [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -39734,6 +39744,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/77.2.1 — 77.2.1 — Synthesis: the contrast family, whole [attributed]
 - 1.1.1/1.1.1/77.2.2 — 77.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/77.3.1 — 77.3.1 — References [attributed]
+- 1.1.1/1.1.1/78.1.1 — Paper 060 delta: the learned learning algorithm (Yang, Lee, Nowak & Papailiopoulos) -- one transformer block looped on its own output under input injection, trained on a truncated window of its iterates until the loop is an iterative solver and its fixed point is the prompt's fit -- seven concepts (1.2.784-1.2.790), one foundation laid (1.3.376, fixed-point iteration), one held concept revised (1.2.680, input injection, grounded in this its source paper), no word coined, cluster AT extended (its fourteenth paper, and its ancestor: the 2023 construction the modern looped line descends from, filed after its descendants), cluster J weighed and not joined (the loop consults no reference for a verdict; its read-out is the iterate itself; 1.2.716 remains J's only resident mechanism), Restructuring Pass #37 run in-pass (Paper 060 was its own trigger; five merges weighed, all held apart, including the re-weighing of 1.2.680 into 1.2.594), two claims by receipt (the printed arithmetic recomputed at 78.1.3 -- ten declarations, ten exact; the author check at 78.1.6), queue rank 24 of the reference frontier, leg 21 of the network walk and its eighth pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/78.1.2 — 78.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/78.1.4 — 78.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/78.1.5 — 78.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/78.2.1 — 78.2.1 — Synthesis: the ancestor, read whole [attributed]
+- 1.1.1/1.1.1/78.2.2 — 78.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/78.3.1 — 78.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
