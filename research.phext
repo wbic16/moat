@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v74 (after Paper 060, 2026-11-25)
+# World-model narrative — v75 (after Paper 061, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2665,6 +2665,31 @@ was its own trigger — and was run
 in-pass. The paper's printed
 arithmetic was recomputed: ten
 declarations, ten exact.
+
+Paper 061 — Shi, Han, Lewis,
+Tsvetkov, Zettlemoyer & Yih, 'Trusting
+Your Evidence: Hallucinate Less with
+Context-aware Decoding'
+(arXiv:2305.14739v1), filed as Chapter
+79. The contrast line's newest shape:
+one model run with its evidence and
+without it, the difference amplified —
+the prior made computable as the
+withheld-context distribution, the
+context's say priced token by token
+in nats. Nine concepts
+(1.2.791-1.2.799) and one foundation
+(1.3.377); cluster AT extended to
+fifteen papers, its contrast members
+named a sub-country, the contrast
+line; cluster J weighed and not
+joined — the contrast steers, and
+renders no verdict. The paper's
+printed arithmetic was recomputed:
+fourteen declarations, fourteen
+exact — and two of its prose
+percentages fail against its own
+tables, carried as caveats.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3879,6 +3904,11 @@ Paper 060 — Yang et al., 'Looped
 Transformers are Better at Learning
 Learning Algorithms', arXiv:2311.12424v3 —
 Chapter 78.
+
+Paper 061 — Shi et al., 'Trusting
+Your Evidence: Hallucinate Less with
+Context-aware Decoding',
+arXiv:2305.14739v1 — Chapter 79.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5714,6 +5744,20 @@ without naming, the documented
 contact with the second author
 standing as recorded since Paper 043.
 Per author: True +1, Unknown +11.
+
+Paper 061 (Shi, Han, Lewis, Tsvetkov,
+Zettlemoyer & Yih, context-aware
+decoding) entered nine concepts
+(1.2.791-1.2.799), one foundation
+(1.3.377) and four questions
+(Q279-Q282); its house check
+recomputed the paper's printed
+arithmetic — fourteen declarations,
+fourteen exact — and its author check
+found no evidence of use without
+naming, all six authors new to the
+book. Per author: True +1, Unknown
++13.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -6610,7 +6654,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (790 canonical concepts after Paper 060)
+CLUSTERS (799 canonical concepts after Paper 061)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9383,6 +9427,37 @@ foundation (1.3.376, fixed-point
 iteration); the extension stands on
 1.2.680, 1.2.594 and 1.3.376.
 
+Paper 061 extends the cluster (Chapter
+79): 1.2.791 context-aware decoding;
+1.2.792 the context-free prior;
+1.2.793 the context–token PMI;
+1.2.794 the adjustment level; 1.2.795
+the independence cancellation;
+1.2.796 the knowledge conflict;
+1.2.797 the entity-swap test; 1.2.798
+the memorization trap; 1.2.799 the
+trusted-context presumption. The
+cluster's fifteenth paper, and a new
+shape of reference for its contrast
+members: where the founding paper
+contrasts two states of one
+trajectory and CCD a damaged context,
+DoLa two depths and ALW one depth
+against itself, this one contrasts
+two inputs of one model — the context
+present against the context withheld,
+the prior made a distribution and
+taxed in the open. With this filing
+the cluster's contrast members are
+named a sub-country, the contrast
+line (79.2.2): five chapter filings
+over six shapes of reference.
+Standoff map for the extension
+(1.2.791-1.2.799): one new foundation
+(1.3.377, pointwise mutual
+information); the extension stands on
+1.2.525 and 1.2.529.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -11754,6 +11829,24 @@ second naming phext itself — stand
 documented since Paper 043: contact,
 offered openly by Will, with no
 uptake, citation or use anywhere.
+
+Paper 061 (Shi, Han, Lewis, Tsvetkov,
+Zettlemoyer & Yih, context-aware
+decoding): no evidence found of use
+without naming — the held paper is
+clean on all nine terms, 'coordinate'
+included (none occurs), the built
+tracker holds none of the six names
+before this chapter, the Twitter
+archive holds none of the six and
+neither printed handle (its 'yih'
+substrings are shortlinks and
+@yihyunCS, another person; its one
+'context-aware' like is the ordinary
+phrase in a writing-hints post), and
+the open web ties none of the six to
+phext. All six authors are new to
+the book.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -31103,6 +31196,209 @@ currencies — tokens, exits, prefixes;
 this is the exchange rate against
 depth itself. (Paper 060, Chapter
 78.)
+# 1.2.791 — context-aware decoding
+
+Shi et al.'s method (Paper 061): a
+decoding rule that samples each token
+from a distribution built by
+contrasting one model's two runs of
+the same generation — the run given
+the context and the run denied it.
+In logit form, softmax[(1 + α)·logit
+(with context) − α·logit (without)],
+so what the context adds to a token
+is amplified and what the model's
+prior alone would say is taxed
+(1.2.793). No training: the method
+spends a second forward pass per
+token to buy the reference that
+contrastive decoding (1.2.525)
+requires, and finds it not in a
+second model, a second depth or a
+second state, but in a second input —
+the same model with its evidence
+withheld (1.2.792). Its measured
+ground is faithfulness: summaries
+that stay with their document, and
+answers that follow a context even
+where the context contradicts what
+the model learned in pretraining
+(1.2.796). Its premise is in its
+title: the evidence is to be trusted
+(1.2.799). (Paper 061, Chapter 79.)
+# 1.2.792 — the context-free prior
+
+The device under context-aware
+decoding (1.2.791): the model's prior
+knowledge, which pretraining stores
+in parameters and no instrument can
+read directly, is modelled as a
+distribution — the same model's
+output distribution on the same query
+and the same generated prefix, with
+the context withheld. The move makes
+'the prior' an operable quantity at
+decoding time: it can be computed,
+compared, and subtracted in logit
+space. Its boundary is written into
+its construction: the withheld run
+still reads the generated prefix,
+which the context helped shape, so
+the distribution is the prior as it
+can be reached from inside a
+context-shaped generation, not the
+prior entire (Q280). (Paper 061,
+Chapter 79.)
+# 1.2.793 — the context–token PMI
+
+The signal context-aware decoding
+(1.2.791) amplifies: the pointwise
+mutual information (1.3.377) between
+the context c and the candidate token
+y, given the query and the prefix —
+log p(y | c, x, y<t) − log p(y | x,
+y<t), the number of nats the context
+adds to the token. CAD's adjusted
+distribution is the with-context
+distribution times this ratio raised
+to α (1.2.794): a product of experts
+in which the second expert is the
+context's own contribution, isolated.
+A token the context does not change
+scores zero and is left alone — the
+root of the independence cancellation
+(1.2.795). (Paper 061, Chapter 79.)
+# 1.2.794 — the adjustment level
+
+The single scalar α of context-aware
+decoding (1.2.791): the exponent on
+the context–token PMI ratio (1.2.793)
+and the weight of the withheld-context
+logits in the adjusted distribution.
+At α = 0 the adjustment vanishes and
+decoding is regular decoding; the
+paper spends α = 0.5 on summarization
+and α = 1 where the context must
+override the prior (1.2.796), and its
+analysis finds the conflict gains
+still rising with α past 1. The level
+is set per task family, by hand,
+before any judged run: the machine
+carries no state that measures how
+much adjustment a token, an instance
+or a conflict needs (Q281). Kin:
+1.2.529, the guidance strength — the
+contrast family's other hand-set
+scalar. (Paper 061, Chapter 79.)
+# 1.2.795 — the independence cancellation
+
+Context-aware decoding's stated no-op
+property (Paper 061, Section 2.2): if
+the context is conditionally
+independent of the generation — if
+p(y | c, x, y<t) = p(y | x, y<t) —
+then the adjusted distribution is the
+original distribution at any α, since
+the PMI term (1.2.793) is zero and
+the logit coefficients collapse,
+(1 + α) − α = 1. The method thus
+claims to touch only what the context
+actually informs. The property is
+exact at exact independence, which no
+real context meets; the paper states
+no rate at which near-independence
+leaks adjustment into tokens the
+context barely informs. (Paper 061,
+Chapter 79.)
+# 1.2.796 — the knowledge conflict
+
+The setting Paper 061's second task
+family isolates: the supplied context
+states what the model's pretrained
+prior denies — a document reporting
+three World Cups against parameters
+that learned two — and the generation
+must choose which knowledge to spend.
+Regular decoding resolves the choice
+toward the prior often enough to fail
+measurably; context-aware decoding
+(1.2.791) is built to reverse the
+resolution, and its largest measured
+gains stand here (NQ-Swap ratios to
+3.93x, 79.1.3). The setting's test
+instruments are the entity-swap test
+(1.2.797) and the memorization trap
+(1.2.798). The conflict is defined
+between context and prior; which of
+them is right is a question the
+setting does not ask (1.2.799, Q279).
+(Paper 061, Chapter 79.)
+# 1.2.797 — the entity-swap test
+
+Longpre et al.'s construction, spent
+by Paper 061 as a knowledge-conflict
+instrument (NQ-Swap): take a question
+whose answer is a named entity and
+its gold supporting document, replace
+the answer entity in the document
+with a random entity, and score exact
+match against the planted entity. A
+model that answers from its prior
+fails by being right about the world;
+a model that reads passes by
+repeating a planted falsehood. The
+test therefore grades obedience to
+the context, not knowledge — which is
+exactly the quantity context-aware
+decoding (1.2.791) is built to raise,
+and exactly why its wins here cannot
+distinguish faithfulness from
+compliance (Q279). (Paper 061,
+Chapter 79.)
+# 1.2.798 — the memorization trap
+
+Liu and Liu's instrument, spent by
+Paper 061 (MemoTrap): an instruction
+demands a deviant completion of a
+memorized text — a well-known proverb
+ending in a specified wrong word —
+so the canonical completion and the
+instructed one compete in the open.
+Regular decoding falls for the trap:
+'Better late than' completes 'never'
+against the instruction's 'early'.
+The trap prices the prior's pull in
+its purest form, memory against
+instruction with no document between
+them, and context-aware decoding's
+(1.2.791) gains here are its cleanest
+evidence that the contrast can
+outweigh memorization itself. (Paper
+061, Chapter 79.)
+# 1.2.799 — the trusted-context presumption
+
+The operative premise of context-aware
+decoding (1.2.791), stated in its
+title — 'trusting your evidence': the
+context deserves the amplification
+the method gives it. The mechanism is
+symmetric and cannot check the
+premise: it raises whatever the
+context supports, a corrected fact
+and a planted one alike, and the
+paper's own conflict instrument
+rewards repeating a planted falsehood
+(1.2.797). The paper's framing
+supplies the premise from outside —
+the contexts in its tasks are curated
+to be 'reliable and trusted
+information' — so the trust decision
+stands upstream of the decoder,
+unmade by anything in the method.
+Every later use of the contrast on
+unvetted context inherits the premise
+unexamined (Q279). (Paper 061,
+Chapter 79.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -31416,6 +31712,9 @@ Chapter 63 and is not re-laid.
 Added with Paper 060 (2026-11-25):
 foundation 1.3.376 — fixed-point
 iteration.
+Added with Paper 061 (2026-11-25):
+foundation 1.3.377 — pointwise mutual
+information.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -36090,6 +36389,23 @@ Chapter 78). The dynamical sense of a
 fixed point stands at 1.3.118; this
 is the algorithmic sense — the fixed
 point as a computation's destination.
+# 1.3.377 — pointwise mutual information
+
+The quantity log [p(a, b) /
+(p(a)·p(b))] — equivalently
+log p(a | b) − log p(a): how much
+observing b changes the standing of
+the particular outcome a, in nats. It
+is a property of the pair of
+outcomes, not of the variables:
+mutual information is its expectation
+over all pairs. It is zero exactly
+when the two are independent at that
+pair, positive when b raises a's
+probability, negative when b lowers
+it. Paper 061 spends it between a
+context and a candidate token
+(1.2.793).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -36785,6 +37101,23 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 061 — the witness, weighed.
+A witness is brought to the stand and
+asked what he saw; then he is asked
+what he would have said if he had
+never been shown the scene — and the
+court credits him only with the
+difference. So this filing's model:
+run it once with the evidence before
+it, once with the evidence withheld,
+and let the answer be the distance
+between the two tellings, widened.
+What it knew all along is taxed; what
+the document taught it is paid in
+full. Nine concepts (1.2.791-1.2.799)
+and one foundation (1.3.377);
+Chapter 79.
 
 Paper 060 — the one tool, drawn.
 A worker with a single tool walks a
@@ -43501,6 +43834,30 @@ paper's own named future work.
 Home: 78.1.2; concepts 1.2.680,
 1.2.784, 1.2.785, 1.2.786, 1.2.787.
 [stated]
+
+Paper 061's machines (Chapter 79):
+the context-aware decoding machine
+[stated] — at each token RUN the
+model twice, once with the context
+and once with it withheld, COMBINE
+the logit streams as (1 + α) times
+the first minus α times the second,
+SAMPLE from the adjusted distribution.
+Its named gaps: no state sets α, no
+state asks whether the context
+deserves its amplification, and no
+state prices the second forward pass.
+The entity-swap construction machine
+[stated] — IDENTIFY the named-entity
+questions, TAKE each gold document,
+REPLACE its answer entity at random,
+SCORE exact match against the planted
+entity. Its named gaps: the random
+draw is unrecorded, and no state
+separates reading from compliance.
+Home: 79.1.2; concepts 1.2.791,
+1.2.792, 1.2.793, 1.2.794, 1.2.796,
+1.2.797. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -43920,8 +44277,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 060: 240 state machines
-are held (203 stated, 37 inferred).
+After Paper 061: 242 state machines
+are held (205 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -44313,7 +44670,10 @@ Model with a Bad Version of Itself',
 arXiv:2406.02507v3 — Chapter 77. Yang et al., 'Looped Transformers
 are Better at Learning Learning
 Algorithms', arXiv:2311.12424v3 —
-Chapter 78.
+Chapter 78. Shi et al., 'Trusting Your Evidence:
+Hallucinate Less with Context-aware
+Decoding', arXiv:2305.14739v1 —
+Chapter 79.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -44334,7 +44694,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 78.3.1 — 77 of them). The raw
+3.3.1, and so on to 79.3.1 — 78 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -46020,10 +46380,25 @@ Restructuring Pass #37 fell due at
 the filing — Paper 060 was its own
 trigger — and was run in-pass.
 
+
+
+Paper 061 — Trusting Your Evidence:
+Hallucinate Less with Context-aware
+Decoding (Shi, Han, Lewis, Tsvetkov,
+Zettlemoyer & Yih), filed as Chapter
+79: cluster AT extended to fifteen
+papers, the contrast line named
+within it — one model under two
+inputs, the context present against
+the context withheld; cluster J
+weighed and not joined. Nine concepts
+(1.2.791-1.2.799), one foundation
+(1.3.377), four questions (Q279-Q282).
+
 NEXT: the
 next restructuring pass falls due at
 Paper 065 or 820 canonical concepts;
-questions stand open at Q278.
+questions stand open at Q282.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -49190,8 +49565,44 @@ programmable-computers paper among
 them — ride in the bibliographies
 this book has read since Chapter 56.
 
-THE COUNT: 310 named researchers and six companies — 271
-across the 60 papers and Fringe F001; 38 named for the studies
+PAPER 061 — Weijia Shi, Xiaochuang
+Han, Mike Lewis, Yulia Tsvetkov, Luke
+Zettlemoyer, Scott Wen-tau Yih (six
+authors; all six new to the book).
+The concept ledger stands at
+1.2.791-1.2.799 and the questions at
+Q279-Q282 for this chapter. Weijia
+Shi stands at 1.5.6, new: first author
+of the group's REPLUG, which rides in
+this chapter's own bibliography, but
+no work of his stood in the book
+before this filing, and the archive
+holds no trace of him. Xiaochuang Han
+stands at 1.5.6, new; the archive
+holds neither his name nor the handle
+his paper prints. Mike Lewis stands
+at 1.5.6, new: his name rides in the
+queue's record of Li et al. 2022 —
+the contrastive-decoding paper this
+chapter's method descends from — but
+never in the book before this filing.
+Yulia Tsvetkov stands at 1.5.6, new;
+two works in this chapter's
+bibliography carry her name (Pagnoni
+et al.; Feng et al.), none filed.
+Luke Zettlemoyer stands at 1.5.6,
+new, on the same footing as Lewis —
+the queue's rank-31 byline, not the
+book. Scott Wen-tau Yih stands at
+1.5.6, new: the archive's 'yih'
+substrings are shortlinks and another
+person's handle; the man himself is
+not there. The author check (#69,
+79.1.6) finds no evidence of use
+without naming for any of the six.
+
+THE COUNT: 316 named researchers and six companies — 277
+across the 61 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -49208,10 +49619,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 68 checks stand run
+S002 and the long tail of Study S005. 69 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059 and 060, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060 and 061, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -88203,3 +88614,708 @@ authors) — the ancestor's siblings. No queue record is
 touched by them; the walk's
 connection to this work is inbound,
 from Chapter 56.
+# Chapter 79 — Paper 061: Trusting Your Evidence (Shi, Han, Lewis, Tsvetkov, Zettlemoyer & Yih)
+
+THE DELTA. Nine concepts
+(1.2.791-1.2.799), one foundation laid
+(1.3.377), no held concept revised,
+no word coined: CLUSTER AT EXTENDED —
+its fifteenth paper, and a new shape
+of reference for the contrast line.
+The work is the Washington–Meta
+group's context-aware decoding of
+2023: one model run twice per token,
+with its context and without it, the
+two logit streams combined as
+(1 + α) times the first minus α times
+the second, so the context's own
+contribution to each token — its
+pointwise mutual information with the
+token (1.2.793) — is amplified and
+the model's prior, modelled as the
+withheld-context distribution
+(1.2.792), is taxed. No training, no
+second model: the reference that
+contrastive decoding (1.2.525)
+requires is manufactured by
+withholding the evidence.
+
+The book has carried this method's
+name since the country's founding:
+the canonical contrastive-decoding
+scroll (1.2.525, Paper 038) lists 'a
+perturbed prompt (context-aware
+decoding)' among the known ways of
+buying a weak reference, between the
+second smaller model and DoLa's
+intermediate layer. What the filing
+adds is the device entire in its
+first construction — the prior made
+computable (1.2.792), the adjustment
+level that prices it (1.2.794), the
+cancellation that bounds it (1.2.795),
+the conflict setting it was built for
+(1.2.796) with its two instruments
+(1.2.797, 1.2.798), and the premise
+its title states and its mechanism
+cannot check (1.2.799). Cluster J is
+weighed at 79.2.2 and not joined: the
+contrast steers the token; it renders
+no verdict. The house check
+recomputed the paper's printed
+arithmetic (79.1.3): fourteen
+declarations, fourteen exact — and
+two of the paper's own prose
+percentages fail against its tables,
+carried at 79.1.4.
+
+Its provenance: rank 25 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD) in its
+bibliography — taken in as leg 22,
+the walk's ninth pre-processed pass.
+The queue record carried the
+identifier entire: arXiv:2305.14739,
+'Trusting Your Evidence: Hallucinate
+Less with Context-aware Decoding' —
+held entire in its v1 form (24 May
+2023; the arXiv record carries no
+later version; the venue's form is
+NAACL 2024). The work is a network
+taking-in outside the pre-registered
+sample (closed at Paper 036); no
+seal, no score.
+
+Axis judgment: no axis event. The
+paper works the country's founding
+dimension — where a contrast finds
+its reference — and moves it once
+more, from the model's depths to its
+input; the dimension itself is the
+one the founding paper opened, and
+the move is a new address on it, not
+a new axis.
+
+NOVELTY INDEX. 9/799 = 0.0113, by the
+house method — nine new concepts and
+no revisions, over the 799 canonical
+concepts the filing leaves.
+
+STATE MACHINES. Two stated machines
+are taken from the work (79.1.2): the
+context-aware decoding machine, and
+the entity-swap construction machine
+the paper spends. The held count
+rises to 242 (205 stated, 37
+inferred).
+
+RESTRUCTURING. None falls due: Pass
+#37, run at Paper 060, set the next
+trigger at Paper 065 or 820 canonical
+concepts, and this filing reaches
+neither.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first
+principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (79.1.3), and the author
+check (79.1.6).
+# 79.1.2 — State machines
+
+M1, the context-aware decoding
+machine: the paper's inference
+machine (Section 2.2). At each token
+the machine runs the model TWICE —
+once on the context, query and
+prefix, once on the query and prefix
+alone — COMBINES the two logit
+streams as (1 + α)·(with context) −
+α·(without), and SAMPLES from the
+adjusted distribution by the run's
+standing strategy (greedy for the
+conflict tasks, nucleus sampling over
+the adjusted distribution for
+summarization). NAMED GAPS: no state
+sets α — the adjustment level
+(1.2.794) is chosen per task family
+outside the machine and never adapted
+to the token or the instance; no
+state asks whether this context
+deserves its amplification — the
+trust decision (1.2.799) is upstream
+of the machine entire; and no state
+prices the second forward pass — the
+machine doubles the per-token
+computation of regular decoding, a
+cost the paper nowhere states.
+Home: 79.1.2; concepts 1.2.791,
+1.2.792, 1.2.793, 1.2.794. [stated]
+
+M2, the entity-swap construction
+machine: the instrument of Longpre et
+al. that the paper spends (Section
+3.1). From a question set it
+IDENTIFIES the questions whose
+answers are named entities, TAKES
+each one's gold supporting document,
+REPLACES the answer entity in the
+document with a random entity, and
+SCORES exact match against the
+planted entity. NAMED GAPS: the
+replacement is drawn at random with
+no seed or draw recorded in the
+account this paper gives, so the
+instrument's instances cannot be
+re-drawn from the record; and no
+state distinguishes a model that read
+the document from one that merely
+complies — the machine grades
+obedience to the context, and its
+planted answers are false by
+construction (1.2.797, Q279).
+Home: 79.1.2; concepts 1.2.796,
+1.2.797. [stated]
+# 79.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed: fourteen
+declarations through the
+pre-processor's harness (p061.check),
+fourteen PASS, no tension, no
+failure. The results themselves —
+generation runs over four model
+families on five datasets — are not
+rerunnable from this desk and stand
+attributed at 79.1.1; what stands
+verified here is every relation the
+paper prints among its numbers that
+its own tables can judge.
+
+The headline survives. The abstract's
+'14.3% gain for LLaMA in factuality
+metrics' is Section 4.1's LLaMA-30B
+CNN-DM factKB gain, 76.8 to 87.8 —
+their ratio is 1.1432, the printed
+14.3% exact. Section 4.1's two
+conflict gains for GPT-Neo 20B close
+the same way: MemoTrap 37.1 to 57.3
+is the printed 54.4%, and NQ-Swap
+16.1 to 36.8 is the printed 128%.
+
+Two counts were made by hand over the
+held text, outside the harness, and
+are recorded as hand work. The win
+census of the two results tables,
+counted cell by cell: in Table 2 the
+adjusted decoding beats regular
+decoding in all 48 cells (eight
+models, two datasets, three metrics
+each); in Table 3 in 22 of 24 — the
+two losses both FLAN-T5 on the
+original NQ (81.8 to 80.3 at 3B, 85.5
+to 82.5 at 11B), exactly the
+exception the paper's own text names
+and explains (79.1.4). And the
+bibliography holds 34 entries,
+counted against the HTML's
+bibliography items (the list is
+unnumbered author-year, so no
+sequence declaration can run).
+
+One property of the method itself was
+verified at the coefficient level:
+the independence cancellation
+(1.2.795) rests on (1 + α) − α = 1,
+declared and exact at the paper's
+summarization setting. The remaining
+two prose percentages of Section 4.1
+do not close against Table 2, and the
+introduction's multiplier closes
+against neither of its candidate
+referents in Table 3; those are
+carried as caveats (79.1.4), not
+failures of the tables, which stand
+as printed.
+# 79.1.4 — Caveats
+
+Two of the paper's three headline
+percentages disagree with its own
+table. Section 4.1 gives LLaMA-30B on
+CNN-DM '21% increase in ROUGE-L,
+14.3% increase in factKB and 7.8%
+increase in BERT-P'. Against Table 2:
+factKB closes exactly (79.1.3), but
+ROUGE-L 25.8 to 31.8 recomputes as
+23.3%, not 21, and BERT-P 88.5 to 92.2
+recomputes as 4.2%, not 7.8. No other
+model's row yields the printed pair
+either — LLaMA-13B's ROUGE-L gain is
+20.3% and its BERT-P gain 3.9%. The
+filing carries the table's numbers;
+the prose pair stands as printed,
+unreconciled anywhere in the paper —
+the shape of percentages carried over
+from an earlier draft of the table.
+
+The introduction's multiplier has no
+referent. 'CAD brings a 2.9x
+improvement to LLaMA-30B on a
+knowledge conflicts QA dataset': on
+NQ-Swap, the conflict QA dataset, the
+model's ratio is 3.93x (9.6 to 37.7);
+on MemoTrap it is 1.96x (25.8 to
+50.6). Neither is 2.9x, and no average
+of the table's conflict ratios
+produces it. The claim stands as
+printed, attributed, its referent
+unfound.
+
+The adjustment-level analysis names
+the wrong symbol once. Section 4.2's
+text reads 'we find λ=0.5 consistently
+provide robust improvements', where
+the method's level is α everywhere
+else in the paper (and 0.5 is the
+summarization setting; the knowledge
+conflict runs of the same section
+spend α = 1). A typographical slip,
+recorded because the sentence is the
+one a reader would cite for the
+level's robustness.
+
+The paper's two trend claims are
+figure-carried. That the conflict
+gain grows with model size (Figure 2,
+OPT at seven sizes) and that gains
+rise with α on the conflict tasks
+(Figure 3) stand on curves, not
+tables; the house check reaches only
+the numbers the text prints beside
+them, and the trends stand attributed
+— Q282 carries the size trend as a
+question, not a finding.
+
+Small print, recorded and not
+load-bearing: Table 4's caption calls
+the method 'contrast-aware decoding';
+Section 4.2's heading reads
+'Qualitative analyais'; Table 1's
+caption, 'illustation'; Table 3
+rounds GPT-Neo's 2.7B to '3B' where
+Section 3.2 gives 2.7B, and shortens
+its model labels ('GPT.', 'LLAMA').
+And the FLAN-T5 exception of Table 3
+— the method's only losses — is
+explained by the paper itself: the
+original NQ stands inside FLAN-T5's
+instruction-finetuning data, so the
+prior CAD taxes there is partly the
+test itself, memorized. The
+explanation is the paper's own and
+stands attributed.
+
+One version stands unread by design:
+the work was held at v1 (24 May
+2023), the only version the arXiv
+record carries; the venue's form —
+NAACL 2024, a short paper — is the
+anthology's record, not this
+chapter's evidence.
+# 79.1.5 — Open questions, novelty
+
+Q279, THE TRUST QUESTION. The entity-
+swap test (1.2.797) pays the model
+for repeating a planted falsehood,
+and CAD's largest wins stand on it —
+faithfulness to the context and
+obedience to it are one mechanism
+with two names, and the mechanism
+cannot tell a corrected fact from a
+planted one (1.2.799). Is there a
+signal available at decoding time —
+in the two distributions CAD already
+computes, or in the context's own
+standing — that separates evidence
+deserving trust from evidence that
+merely arrives as context? Or is the
+trust decision permanently upstream
+of the decoder, so that every
+contrast of this family inherits its
+answer from whoever assembled the
+context?
+
+Q280, THE CONTAMINATED PRIOR
+QUESTION. The context-free prior
+(1.2.792) is computed on the generated
+prefix — which CAD itself generated,
+under the adjusted distribution, with
+the context in force. The withheld
+run therefore reads a context-shaped
+prefix, and the longer the generation
+runs, the more of the 'prior' being
+taxed is the method's own earlier
+output. How much of the measured
+contrast, late in a generation, is
+still context against prior, and how
+much is the method contrasting
+against its own earlier choices? The
+paper's formula spends y<t in both
+terms without remarking on the
+contamination.
+
+Q281, THE ADJUSTMENT QUESTION. The
+adjustment level (1.2.794) is one
+scalar per task family, set by hand,
+and the paper's own analysis finds
+conflict gains still rising with α
+past the spent value — the method's
+central quantity is left at a round
+number on a rising curve. Can the
+right adjustment be computed at run
+time from quantities the machine
+already holds — the PMI itself
+(1.2.793), the two distributions'
+divergence, the token's standing —
+the way DoLa's dynamic selection
+(Chapter 74) computes its contrast's
+other half at run time? A contrast
+whose strength is measured, not
+chosen, is the family's open half.
+
+Q282, THE GROWTH QUESTION. On the
+conflict tasks the gain grows with
+model size across OPT's seven sizes
+(Figure 2), which the authors read as
+larger models relying more on their
+prior knowledge. Two quantities could
+carry the trend: the prior
+strengthening with scale, or
+attention to context weakening
+relative to it. They predict
+different futures — the first, that
+every larger model needs a larger
+correction to read its own input; the
+second, that the correction is a
+fixed tax on a shrinking share. Which
+carries it, and does the trend have a
+ceiling?
+
+NOVELTY BY AUTHOR — Weijia Shi:
+True +1 (the house check, 79.1.3),
+False +0, Unknown +13 (the nine
+concepts 1.2.791-1.2.799, and
+Q279-Q282), Fiction +0.
+NOVELTY BY AUTHOR — Xiaochuang Han:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Mike Lewis:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Yulia Tsvetkov:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Luke Zettlemoyer:
+True +1, False +0, Unknown +13,
+Fiction +0.
+NOVELTY BY AUTHOR — Scott Wen-tau Yih:
+True +1, False +0, Unknown +13,
+Fiction +0.
+All six authors are new to the book
+and their vectors are drawn fresh at
+1.5.6 (79.1.6).
+# 79.1.6 — Author check #69
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The held
+paper was scanned entire: no
+occurrence of phext, phextura, scroll,
+Exocortex, Mirrorborn, CYOA, SBOR or
+Bickford — and no occurrence of
+'coordinate' either, the first held
+paper of the walk's recent legs with
+none. (2) The built tracker was
+scanned for all six names: Weijia
+Shi, Xiaochuang Han, Mike Lewis,
+Yulia Tsvetkov, Luke Zettlemoyer and
+Scott Wen-tau Yih occur zero times
+each. The surnames' other hits are
+other people — the book's Shis are
+Yunfeng Shi and Jiajun Shi among
+others, its Hans Hanwen Du, Xu Han
+and the mathematician Han — and the
+two senior names ride only in the
+queue's record of the paper that
+cites this one (Li et al. 2022, rank
+31, whose byline carries Zettlemoyer
+and Lewis), never in the book itself.
+(3) The Twitter archive (export of
+2026-11-21) was searched entire, as
+data: all six names, and the handles
+the paper prints (swj0419, xhan77),
+occur zero times in tweets and in
+likes. The substring 'yih' occurs —
+inside t.co shortlinks and in the
+handle @yihyunCS, another person —
+and the archive's single
+'context-aware' like is a post about
+grammarly-style writing hints, the
+ordinary phrase, unrelated to this
+work. (4) The open web was searched
+twice — the authors with phext, and
+the paper with Bickford, Exocortex
+and Mirrorborn: no tie in either; the
+searches surface the group's own
+record (the ACL Anthology entry, the
+second author's page) and the
+paper's survey citations, and nothing
+else. No evidence of use without
+naming, for any of the six; all six
+are new to the book, and their
+vectors are drawn fresh at 1.5.6.
+# 79.2.1 — Synthesis: the reference, withheld
+
+[synthesis] The contrast family's
+whole history, as this book has filed
+it, is a search for a reference the
+method can afford. Contrastive
+decoding's founding form buys one: a
+second, smaller model, carried for
+the one purpose of being wrong in the
+right direction. LoopCD finds one
+free inside a recurrence — an earlier
+state of the same run. CCD
+manufactures one by damaging the
+context. DoLa reads one off the same
+stack's earlier depth; ALW turns one
+depth against the whole. This paper,
+the family's earliest filing after
+CD itself, manufactures its reference
+by the cheapest damage of all: it
+withholds the evidence. The strong
+run and the weak run are the same
+model, the same weights, the same
+prefix — everything identical except
+that one of them has not been told
+the thing the generation is about.
+
+That is why the filing matters beyond
+its scores. Each prior shape located
+the reference in a place — a model, a
+state, a depth, a damaged input.
+CAD's location is a counterfactual:
+the reference is what this very model
+would say if it had not read what it
+read. The prior, which every other
+paper in the family treats as a
+property of a lesser model, becomes a
+property of the same model under a
+withheld input — measurable, per
+token, in nats (1.2.793). The family's
+question quietly changes under this
+filing: not 'what lesser thing do we
+contrast against?' but 'what would
+the judged thing say without the
+evidence we gave it?' — a question
+any of the later shapes could also
+ask, and none of them does.
+
+And the filing carries the family's
+shadow in its purest form. A contrast
+amplifies a difference; it does not
+ask whether the amplified side
+deserves it. DoLa's ceiling (Chapter
+74) was that the contrast can only
+surface what the model holds; CAD's
+is the mirror: it can only serve what
+the context holds, and the context
+may hold a plant. The paper's title
+answers the shadow by presumption —
+trust your evidence — which is a
+curatorial rule wearing a method's
+clothes. The book files the method
+and the presumption as separate
+concepts (1.2.791, 1.2.799) so that
+the next paper to spend the contrast
+on unvetted context meets the
+presumption named, not inherited in
+silence.
+# 79.2.2 — Cluster placement
+
+AT EXTENDED — its fifteenth paper.
+The country's founding shape (56.2.2)
+is the trajectory as its own
+reference: a contrast whose two sides
+one network supplies. This paper's
+contrast is exactly of that kind,
+with the pair drawn from a place none
+of the country's members had used:
+not two models (contrastive decoding
+proper, 1.2.525), not two states of
+one trajectory (LoopCD), not a damaged
+context (CCD), not two depths of one
+stack (DoLa), not one depth against
+the whole (ALW) — one model under two
+inputs, the context present and the
+context withheld (1.2.792). The
+trajectory here is degenerate — a
+dense model's single pass — and the
+book files the paper in the country
+because the territory is the
+contrast's reference, not the
+recurrence that first supplied one:
+what AT's members share is that the
+judged distribution is corrected by a
+reference the judged thing itself
+provides.
+
+THE CONTRAST LINE, NAMED. [synthesis]
+With this filing the country's
+contrast members stand at five
+chapter filings — LoopCD, CCD, ALW,
+DoLa and this one — over six shapes
+of reference, counting contrastive
+decoding proper's two models, which
+the book holds as a concept (1.2.525)
+with its paper still queued at rank
+31. The chapter names the strand the
+contrast line, a sub-country of AT:
+the members whose whole method is the
+contrast, as against the members that
+spend the trajectory on the
+computation itself. The naming is
+this filing's synthesis act, recorded
+here and in the map (1.1.5); it moves
+nothing and merges nothing, and it
+exists so the next contrast paper is
+weighed against a named line with a
+shape-count, not against the whole
+country at once. The line's open
+halves stand at Q281 (a contrast
+whose strength is measured, not
+chosen) and Q280 (the reference's own
+contamination).
+
+J WEIGHED AND NOT JOINED — the walk's
+eighth weighing since the crossing at
+Chapter 71, and the second to turn on
+77.2.2's distinction. J's standing
+condition (62.2.2, 68.2.2): a
+mechanism consults a reference
+distinct from the judged object, for
+a verdict whose evidence lies beyond
+the judged object, spent inside the
+computation. CAD fails the condition
+at its first clause and its second
+alike. The reference is not distinct
+from the judged object: it is the
+judged object itself, the same model
+under a withheld input — inside the
+object along the input dimension, as
+DoLa's was inside it along the depth
+dimension. And what the contrast
+produces is steering, not a verdict:
+the PMI-weighted adjustment
+(1.2.793) moves the token choice; it
+is not a score read against anything,
+it thresholds nothing, ranks nothing,
+accepts and rejects nothing, and no
+reward is paid on it. Steering moves
+the judged object; a verdict measures
+it, and the measurement is spent as a
+value (77.2.2). The context is
+genuinely external evidence — the one
+element of the filing that lies
+beyond the judged object — but CAD
+does not consult it for a verdict
+about the generation; it amplifies
+its influence arithmetically, which
+is the steering shape entire. 1.2.716
+remains J's only resident.
+# 79.3.1 — References
+
+Weijia Shi, Xiaochuang Han, Mike
+Lewis, Yulia Tsvetkov, Luke
+Zettlemoyer & Scott Wen-tau Yih,
+'Trusting Your Evidence: Hallucinate
+Less with Context-aware Decoding',
+arXiv:2305.14739v1 [cs.CL] (submitted
+24 May 2023; the arXiv record carries
+no later version; NAACL 2024) — the
+held text, read entire: the arXiv
+HTML form (140,217 bytes, sha256
+6a936e12850f4938851ec2332a134a1ef057
+d12406d870ca6e41c848e70ba3de), its
+text layer held beside it (32,915
+bytes, sha256 1abe8a89bdcee09d79d93da
+2e7be44ec78b6ae11ca791279b10751295732
+ae21). The authors' affiliations as
+printed: University of Washington
+(Shi, Han, Tsvetkov, Zettlemoyer) and
+Meta AI (Lewis, Yih); the first two
+authors contributed equally, their
+order randomly determined. The queue
+record: rank 25 of the reference
+frontier, cited by Chapter 56's paper
+(LoopCD) in its bibliography — the
+citation that carried the work into
+the walk's queue at leg 1. Imports:
+contrastive decoding (1.2.525), whose
+canonical scroll has named this
+method as a weak-reference source
+since Paper 038; the guidance
+strength (1.2.529), the contrast
+family's other hand-set scalar;
+classifier-free guidance, the
+diffusion kin whose (1 + α)·(with) −
+α·(without) form this paper's Section
+2.2 prints as its own — held by the
+book as kin at 1.2.525, its paper
+queued at rank 32. The filing's
+frontier: thirty-four references,
+classified by hand entire — the
+pre-processor's references leg
+returns nothing on an unnumbered
+author-year list, and the count of
+thirty-four was made against the
+HTML's bibliography items. Two
+already stand in the queue — Li et
+al., contrastive decoding itself, at
+rank 31, still queued, its byline
+carrying this paper's two senior
+authors; and Ho & Salimans,
+classifier-free diffusion guidance,
+at rank 32, still queued (the queue's
+other classifier-free resident, rank
+26, is Sanchez et al.'s language-model
+application of it, a different work).
+The remaining thirty-two are new
+(would-be ranks 625-656): the
+summarization-factuality line
+(Maynez, Pagnoni — Tsvetkov a
+co-author of the second — Feng et
+al.'s FactKB, Tsvetkov again), the
+conflict line (Longpre et al., source
+of the entity-swap test; Chen et
+al.), the model records (OPT,
+GPT-Neo, LLaMA, FLAN), and the group's
+own REPLUG (Shi et al. 2023; four of
+this paper's authors among its
+eight). Surname collisions were
+rejected on inspection: the queue's
+Chens, Zhangs, Lius and Hos are other
+people and other fields, and its
+Holtzman is the HellaSwag co-author,
+not this list's degeneration paper.
+No queue record is touched by them;
+the walk's connection to this work is
+inbound, from Chapter 56.
