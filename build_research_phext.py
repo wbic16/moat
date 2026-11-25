@@ -46544,7 +46544,7 @@ fix is the author's own. Q411 keeps
 the error's reach under standing
 check.
 Source: Paper 091. NEW in Paper 091."""),
-    ("section", """Concept: ordered exponential
+    ("scroll", """Concept: ordered exponential
 coordinates and the algebraic section
 — the construction of Paper 092 that
 the founding chapter spends (its
@@ -46573,7 +46573,7 @@ number. Filed from the citing
 chapter's spend, the statement as the
 book's own attributed to that account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: Malcev bases, strong and
+    ("scroll", """Concept: Malcev bases, strong and
 weak — the coordinate apparatus of
 Paper 092 (its Chapter 1, the
 vocabulary of its section 1.2). A
@@ -46601,7 +46601,7 @@ from the book's record; the grades as
 the book presents them attributed to
 that account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: the polynomial ring P(N) —
+    ("scroll", """Concept: the polynomial ring P(N) —
 the function ring of Paper 092 (its
 section 1.2, as cited). A simply
 connected nilpotent Lie group N,
@@ -46627,7 +46627,7 @@ citing paper's spends; the definition
 as the book's own attributed to that
 account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: Kirillov theory — the orbit
+    ("scroll", """Concept: Kirillov theory — the orbit
 correspondence as Paper 092 presents
 it (the book's founding theory, in
 its publisher's words 'basic Kirillov
@@ -46655,7 +46655,7 @@ record; the correspondence as the
 book presents it attributed to that
 account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: the parametrization of
+    ("scroll", """Concept: the parametrization of
 coadjoint orbits — the algorithmic
 heart of Paper 092 (its publisher's
 description: 'algorithms for
@@ -46681,7 +46681,7 @@ book's record; the procedures as the
 book presents them attributed to that
 account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: rational structures and
+    ("scroll", """Concept: rational structures and
 uniform subgroups — the arithmetic
 apparatus of Paper 092 (the
 vocabulary of its publisher-sanctioned
@@ -46710,7 +46710,7 @@ the book's record; the apparatus as
 the book presents it attributed to
 that account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: the Plancherel formula and
+    ("scroll", """Concept: the Plancherel formula and
 Fourier inversion — the harmonic
 analysis of Paper 092 (the 'Plancherel
 formula' of its preview's vocabulary;
@@ -46739,7 +46739,7 @@ witness; the formula as the book
 presents it attributed to that
 account.
 Source: Paper 092. NEW in Paper 092."""),
-    ("section", """Concept: the projected second volume
+    ("scroll", """Concept: the projected second volume
 — Paper 092 as Part I of two (a
 contents-level concept, on the
 publisher's record). The book's
