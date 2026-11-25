@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v91 (after Paper 077, 2026-11-25)
+    ("scroll", """# World-model narrative — v92 (after Paper 078, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3412,6 +3412,42 @@ is reserved for its own appendix, where
 the human task is called the models'
 own and given five endings against
 their four.
+
+Ninety-sixth walk: the examination is
+founded on failure (Paper 078,
+Chapter 96). Seven researchers at the
+Allen Institute gather grade-school
+science questions written for human
+tests — months of searching across
+states, nations and one dominant
+supplier — and run two simple solvers
+over them: one that searches, one that
+counts co-occurrences. The questions
+both miss become the Challenge Set;
+the rest, the Easy Set; and the
+partition's grade profile matches the
+easy half's nearly cell for cell, so
+whatever was measured, it was not
+difficulty as schools know it. They
+ship the questions with a library of
+14M science sentences gathered for
+them, and the library mentions
+knowledge relevant to nearly every
+challenge question — and the search
+over it scores below chance, because
+answers live in chains of sentences
+and search returns the one sentence
+that looks most like the question.
+Every strong baseline of the day sits
+the Challenge Set and lands at chance;
+the work prints the null result as its
+finding, over tables that close
+entire. Its slips are small and human:
+a contributions list that counts its
+neural models as two and then names
+three, a footnote whose eleven
+missing words are ten, one paper
+entered twice in its own bibliography.
 """),
     ("scroll", """# Source index
 
@@ -4718,6 +4754,11 @@ Transformers', arXiv:1807.03819v3 — Chapter 94.
 Paper 077 — Zellers et al., 'HellaSwag:
 Can a Machine Really Finish Your Sentence?',
 arXiv:1905.07830v1 — Chapter 95.
+
+Paper 078 — Clark et al., 'Think you have
+Solved Question Answering? Try ARC, the
+AI2 Reasoning Challenge',
+arXiv:1803.05457v1 — Chapter 96.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6971,6 +7012,34 @@ falls due: the count stands at
 907 canonical concepts, and Pass
 #42 set the next trigger at Paper
 090 or 920 concepts.
+
+Paper 078 (Clark et al.,
+Think you have Solved Question
+Answering? Try ARC, the AI2
+Reasoning Challenge) entered
+six concepts (1.2.908-1.2.913)
+and four questions (Q348-Q351),
+laid no foundation, and revised
+no held concept; its house check
+recomputed the work's internal
+arithmetic — thirty-seven
+declarations, all pass, and the
+hand checks beside them, its
+three partition tables closing
+entire and its results table's
+ordering and confidence band
+verified against the printed
+scores — and its author check
+found no evidence of use without
+naming; all seven authors are
+new to the book, none drawn,
+their increments carried whole.
+Per author: True +1, Unknown
++10. No restructuring falls due:
+the count stands at 913 canonical
+concepts, and Pass #42 set the
+next trigger at Paper 090 or 920
+concepts.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8676,7 +8745,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (907 canonical concepts after Paper 077)
+CLUSTERS (913 canonical concepts after Paper 078)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12476,6 +12545,90 @@ is a model's continuation, written to
 be wrong plausibly and kept only if
 it deceives.
 
+EXTENSION at Chapter 96 (Paper 078):
+the examination founded on failure.
+Clark, Cowhey, Etzioni, Khot,
+Sabharwal, Schoenick & Tafjord, ARC —
+the AI2 Reasoning Challenge
+(arXiv:1803.05457v1): 7,787
+grade-school science questions
+harvested from human standardized
+tests (1.2.909, the harvested
+examination), partitioned by two
+simple solvers' joint failure into a
+Challenge Set and an Easy Set
+(1.2.908, the failure partition),
+published with the library gathered
+for them (1.2.911, the companion
+corpus) and scored under a rubric
+that pays fractional credit for ties
+(1.2.910, the tie-credit rubric). No
+baseline significantly beats chance
+on the Challenge Set — not even the
+entailment construction that prices
+each option against retrieved
+premises (1.2.913, the entailment
+conversion) — and the corpus that
+mentions knowledge relevant to 95%
+of the Challenge questions cannot be
+spent by the retrieval over it
+(1.2.912, coverage without
+retrievability). The country gains
+its thirteenth paper and its
+earliest-dated member: the founding
+partition of which the country's
+later filters are iterations. J
+weighed a twenty-fifth time, not
+joined: the partition's verdicts are
+spent at construction — Chapter 89's
+form — and the entailment scorer
+consults evidence, never a reference
+answer.
+Standoff map for the extension of
+cluster AY (1.2.908-1.2.913): the
+failure partition (1.2.908) against
+the adversarial filter (1.2.884) —
+the filter iterates learned
+discriminators against a growing
+pool and discards what they solve;
+the partition runs two fixed solvers
+once and publishes both halves. The
+harvested examination (1.2.909)
+against the crowd-written examination
+(1.2.861) — the crowd's items are
+commissioned for the set; the
+harvest's items were written for
+people, for stakes, before the set
+existed. The tie-credit rubric
+(1.2.910) against pass@k (1.2.855) —
+pass@k credits any success among k
+independent samples; the rubric pays
+one solver's single-pass indecision,
+fractionally, when its tie covers the
+key. The companion corpus (1.2.911)
+against the harvested examination
+(1.2.909) — two gatherings in
+opposite directions: the questions
+gathered from the world's tests to
+the table; the knowledge gathered
+from the web to the questions.
+Coverage without retrievability
+(1.2.912) against the companion
+corpus (1.2.911) — the corpus is the
+artifact, a library shipped; the
+coverage gap is the finding about
+it, that presence and spendability
+are separate properties. The
+entailment conversion (1.2.913)
+against the reference-answer judge
+(1.2.716) — the judge prices a
+finished computation against a
+reference answer; the conversion
+prices a candidate assertion against
+retrieved text, inside the answering,
+with no key consulted: evidence is
+not a verdict.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -15097,6 +15250,16 @@ four returning from earlier
 bylines, Farhadi new entire, and
 no standing of any house term in
 the work's own text) likewise
+nowhere in the record except as
+authors
+
+— and Paper 078's seven (Clark,
+Cowhey, Etzioni, Khot, Sabharwal,
+Schoenick, Tafjord: all seven new
+entire, no name or surname standing
+anywhere in the book before this
+filing, and no standing of any house
+term in the work's own text) likewise
 nowhere in the record except as
 authors
 """),
@@ -39149,6 +39312,217 @@ the distance between two machines
 (the generator and the examined)
 with the human key as referee.
 (Paper 077, Chapter 95.)"""),
+       ("scroll", """# 1.2.908 — the failure partition
+
+A partition of a question set by
+two solvers' joint failure. Every
+question is run through both
+solvers; the questions both answer
+incorrectly become the Challenge
+Set, and the remainder the Easy
+Set. The defining solvers here are
+a retrieval solver (search over a
+large web corpus) and a word
+co-occurrence solver (pointwise
+mutual information). The partition
+is a single pass over pre-existing
+human-authored items: nothing is
+generated, nothing is iterated,
+and the residue is published as a
+co-equal set, not discarded.
+Difficulty so defined is
+solver-relative, and the work's
+own grade table shows the two
+sets carrying nearly identical
+grade distributions — grade 8 the
+largest share of both — so the
+human difficulty axis and the
+solver axis stand nearly
+orthogonal. Distinct from the
+adversarial filter (1.2.884),
+which iterates a battery of
+learned discriminators against a
+growing candidate pool and
+discards what they solve: the
+failure partition runs two fixed,
+non-learned solvers once, and
+keeps both halves. Distinct from
+the residue release (1.2.892),
+which republishes a filter's
+discards as training fuel: here
+the residue is a test set,
+published to be measured on, not
+trained on. (Paper 078,
+Chapter 96.)"""),
+    ("scroll", """# 1.2.909 — the harvested examination
+
+An examination whose questions
+were authored for real human
+standardized tests — state and
+national examinations for grades
+3 through 9 — and gathered over
+months of search from many
+sources, then published as a
+machine examination. The third
+authorship mode the book holds:
+beside the hand-written
+examination (1.2.856), whose items
+an author composes for the set,
+and the crowd-written examination
+(1.2.861), whose items are
+commissioned for the set, the
+harvested examination's items
+were written for people, for
+stakes, before the set existed.
+Their provenance is the work's
+anti-artifact defense: no item
+carries construction artifacts of
+the dataset-makers' own authoring,
+because the dataset-makers did
+not author them. What selection
+the set applies comes afterward,
+at the partition (1.2.908), not
+at the writing. One supplier
+contributes two-thirds of the
+items (5,128 of 7,787), so the
+harvest's breadth is narrower
+than its source list suggests.
+(Paper 078, Chapter 96.)"""),
+    ("scroll", """# 1.2.910 — the tie-credit rubric
+
+The scoring rule under which a
+solver earns one point for naming
+the keyed answer and 1/k points
+for a k-way tie that includes it.
+The rule is what lets the failure
+partition's defining solvers
+score 1.02 and 2.03 on the set
+defined by their failure rather
+than zero: run over the whole
+set they tie constantly, and the
+ties that happen to cover the key
+pay fractional credit. The rule
+also fixes the floor exactly — a
+solver that guesses all options
+on every question scores exactly
+the printed random baseline, so
+the baseline is the rubric's
+fixed point, not an estimate.
+Distinct from pass@k (1.2.855),
+which credits any success among
+k independent samples drawn from
+a generator: the tie here is one
+solver's simultaneous indecision
+on a single pass, scored once.
+Kin to the chance floor
+(1.2.878), which names what
+guessing earns on a set of this
+shape; the rubric is the
+mechanism that pays it, and the
+device that makes a set defined
+by failure still scorable by the
+solvers who defined it.
+(Paper 078, Chapter 96.)"""),
+    ("scroll", """# 1.2.911 — the companion corpus
+
+An examination published together
+with its own library: a body of
+14M science sentences, 1.4 GB of
+text, mined by running roughly
+100 hand-written query templates
+across 80 science topics through
+a search engine and augmented
+with an existing smaller corpus,
+released alongside the question
+set with its use expressly
+optional. The corpus is not the
+examination's source — the
+questions were harvested from
+human tests (1.2.909) — but its
+companion: the knowledge the
+questions draw on, gathered by
+the examiners and handed to the
+examined. It is deliberately
+noisy, web text with boilerplate
+and extraction errors, offered
+as-is. No earlier filing names a
+set that ships its own library;
+the nearest devices in the book
+assemble their evidence per
+question at answering time, from
+corpora the examined must find
+for itself. The companion corpus
+moves that gathering to the
+examiners' side of the table —
+and its measured failure to help
+is filed separately, as coverage
+without retrievability (1.2.912).
+(Paper 078, Chapter 96.)"""),
+    ("scroll", """# 1.2.912 — coverage without retrievability
+
+The condition, measured by a work
+on its own companion corpus, in
+which the knowledge a question
+needs is present in the text and
+unusable by the retrieval meant
+to spend it. A sampled analysis
+finds the corpus mentions
+knowledge relevant to about 95%
+of the Challenge questions, while
+the retrieval solver over that
+same corpus scores below the
+random baseline on the Challenge
+Set. The work's own diagnosis is
+chaining: answering typically
+needs several sentences jointly,
+and retrieval favors the single
+sentence most similar to the
+question over the set of
+sentences that together would
+explain the answer. Presence of
+knowledge in a body of text and
+a solver's ability to retrieve
+and spend it are separate
+properties, and this filing names
+their measured separation: a
+library can cover an examination
+almost entire and still leave
+the examined at chance.
+(Paper 078, Chapter 96.)"""),
+    ("scroll", """# 1.2.913 — the entailment conversion
+
+The answering construction by
+which a multiple-choice question
+is sat by an entailment model:
+the question and one of its
+options are converted into a
+fill-in-the-blank assertion,
+candidate premises are retrieved
+for that assertion, each premise
+is scored for whether it entails
+the assertion, and the option
+whose assertion draws the maximum
+entailment score over its
+premises is the answer. Each
+option is priced in its own pass,
+against its own retrieved
+evidence; the options are never
+held against each other, and the
+key is never consulted at
+answering time. The conversion is
+what lets models built for
+premise–hypothesis pairs — trained
+on entailment corpora, never on
+the examination — sit a
+multiple-choice test at all.
+It is the work's strongest
+baseline family and still scores
+at chance on the Challenge Set,
+which is the work's point: the
+conversion is sound, the
+retrieval beneath it is where
+the answering fails (1.2.912).
+(Paper 078, Chapter 96.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -45095,6 +45469,20 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 078 draws no vectors and
+updates none. Clark, Cowhey,
+Etzioni, Khot, Sabharwal,
+Schoenick and Tafjord enter new,
+undrawn: no full name of any of
+the seven stood in the book before
+this filing, and no surname of any
+of the seven stands anywhere in it
+either. This filing's increments
+are carried whole by each of the
+seven (True +1, Unknown +10) on the
+standing basis, awaiting a first
+drawing.
 
 Paper 077 draws four vectors and
 updates a fifth. Zellers and Bisk
@@ -53339,7 +53727,34 @@ trained and withheld halves before any
 question is drawn (stated); the
 four-way scoring machine — each ending
 encoded with the context, a logit per
-ending, the highest taken (stated)."""),
+ending, the highest taken (stated).
+
+Paper 078's machines (Chapter 96):
+the failure-partition machine — both
+defining solvers run over every
+question, the jointly-failed becoming
+the Challenge Set and the rest the
+Easy Set, partitions drawn within
+each (stated); the corpus-mining
+machine — roughly 100 hand-written
+templates instantiated over 80
+topics, top documents collected,
+de-duplicated, stripped and chunked,
+an existing corpus added (stated);
+the entailment answering machine —
+question and option converted to a
+fill-in-the-blank assertion, top-8
+premises retrieved and filtered, the
+option scored by its best-entailing
+premise, the argmax taken (stated);
+the span-overlap answering machine —
+retrieved sentences concatenated
+into one paragraph, a span selected,
+the option overlapping it most taken
+(stated); the tie-credit scoring
+machine — one point for the key,
+1/k for a k-way tie including it
+(stated)."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -53759,7 +54174,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-THE LEDGER (at Paper 077, 2026-11-25): 2,089 entries. True 630 (454 stipulated — the 19th-century stratum's own record of itself, plus the house's stipulated framing — and 176 verified: the recomputed, the re-derived and the observed, at 1.1.5); False 2 (both naive: the GRH draft's two filings, at 1.2.465 and 1.2.468); Unknown 1,450 (attributed 1,321; open questions 67; the synthesis layer 60; estimates 2); Fiction 7 (the bestiary and the named fictions). Concepts: 907 canonical (1.2.1-1.2.907), 381 foundations beneath them (1.3.1-1.3.381), and the state machines held at 1.4.1 — 289 of them, 252 stated and 37 inferred, as the tally stands at Paper 077. The registry's own shape is the finding the walk keeps re-deriving: almost everything a field knows about itself is attributed — carried on the word of the works that filed it — and the verified layer is the thin, hard crust the house checks lay down one paper at a time.
+THE LEDGER (at Paper 078, 2026-11-25): 2,104 entries. True 632 (454 stipulated — the 19th-century stratum's own record of itself, plus the house's stipulated framing — and 178 verified: the recomputed, the re-derived and the observed, at 1.1.5); False 2 (both naive: the GRH draft's two filings, at 1.2.465 and 1.2.468); Unknown 1,463 (attributed 1,333; open questions 68; the synthesis layer 60; estimates 2); Fiction 7 (the bestiary and the named fictions). Concepts: 913 canonical (1.2.1-1.2.913), 381 foundations beneath them (1.3.1-1.3.381), and the state machines held at 1.4.1 — 294 of them, 257 stated and 37 inferred, as the tally stands at Paper 078. The registry's own shape is the finding the walk keeps re-deriving: almost everything a field knows about itself is attributed — carried on the word of the works that filed it — and the verified layer is the thin, hard crust the house checks lay down one paper at a time.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -54230,7 +54645,7 @@ Winograd Schema Challenge at
 Scale', arXiv:1907.10641v2 —
 Chapter 93. Dehghani, Gouws, Vinyals, Uszkoreit &
 Kaiser, 'Universal Transformers',
-arXiv:1807.03819v3 — Chapter 94. Paper 077's frontier (95.3.1) adds nineteen more, every one new to the queue — the examined models' own foundings among them (BERT; the two GPT reports; ELMo; ESIM; fastText), the artifact diagnostics the investigation leans on, the sources' foundings, and the predecessor dataset itself, still unwalked.
+arXiv:1807.03819v3 — Chapter 94. Paper 077's frontier (95.3.1) adds nineteen more, every one new to the queue — the examined models' own foundings among them (BERT; the two GPT reports; ELMo; ESIM; fastText), the artifact diagnostics the investigation leans on, the sources' foundings, and the predecessor dataset itself, still unwalked. Paper 078's frontier (96.3.1) adds thirty-two more, every one new to the queue — the defining solvers' homes among them (the co-occurrence solver's Aristo paper; the table and tuple solvers), the baselines' foundings (SQuAD; the span model; the decomposable attention model), the question pool's own sources, and one work entered twice in the work's bibliography under two year-letters.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -54251,7 +54666,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 95.3.1 — 94 of them). The raw
+3.3.1, and so on to 96.3.1 — 95 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -56445,10 +56860,31 @@ their four. J weighed a twenty-fourth
 time, not joined: the filter's
 verdicts are spent at construction,
 before any judged run exists.
+
+
+8. Paper 078 (Chapter 96) — the
+examination founded on failure: the
+country's earliest-dated member
+arrives seventy-eight papers in,
+carrying the founding partition of
+which the later filters are
+iterations, the third authorship
+mode, and a library whose coverage
+its own retrieval cannot spend. Its
+arithmetic closes entire — three
+partition tables sum, fourteen
+percentages recompute to the grain
+— and its headline is a null result
+printed as the finding. J weighed a
+twenty-fifth time, not joined: the
+partition's verdicts are spent at
+construction, and the entailment
+scorer consults evidence, never a
+reference answer.
 NEXT: the next restructuring pass
 falls due at Paper 090 or 920
 canonical concepts; questions stand
-open at Q347.
+open at Q351.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -60266,8 +60702,36 @@ check (#85, 95.1.6) finds no
 evidence of use without naming
 for any of the five.
 
-THE COUNT: 460 named researchers and six companies — 430
-across the 77 papers and Fringe F001; 38 named for the studies
+PAPER 078 — Peter Clark, Isaac
+Cowhey, Oren Etzioni, Tushar
+Khot, Ashish Sabharwal, Carissa
+Schoenick, Oyvind Tafjord (seven
+authors; all new to the book).
+The concept ledger stands at
+1.2.908-1.2.913 and the questions
+at Q348-Q351 for this chapter, no
+foundation is laid, and no held
+concept is revised by it. All
+seven stand new at 1.5.6,
+undrawn: no full name of any of
+the seven stood in the book
+before this filing, and no
+surname of any of the seven
+stands anywhere in it either —
+the book spent this work's
+Challenge Set as an instrument
+from Chapter 56 onward without
+holding its makers' names, the
+queue's road here having run
+through a citing chapter's
+bibliography rather than its
+prose. The author check (#86,
+96.1.6) finds no evidence of use
+without naming for any of the
+seven.
+
+THE COUNT: 467 named researchers and six companies — 437
+across the 78 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -60284,10 +60748,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 85 checks stand run
+S002 and the long tail of Study S005. 86 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076 and 077, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077 and 078, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -113098,6 +113562,676 @@ rank 642); and the book corpus
 (Zhu et al., 2015, rank 643). The
 walk's connection to this work
 remains inbound, from Chapter 56."""),
+    ("chapter", """# Chapter 96 — Paper 078: Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge (Clark et al.)
+
+Peter Clark, Isaac Cowhey, Oren
+Etzioni, Tushar Khot, Ashish
+Sabharwal, Carissa Schoenick and
+Oyvind Tafjord (Allen Institute
+for Artificial Intelligence),
+arXiv:1803.05457v1 — the only
+version, submitted 2018-03-14.
+A question set, a text corpus,
+and baselines, assembled to move
+question answering past retrieval:
+7,787 natural, grade-school
+science questions authored for
+human standardized tests,
+partitioned into a Challenge Set
+(2,590) and an Easy Set (5,197)
+by two solvers' joint failure;
+a companion corpus of 14M science
+sentences; and a battery of
+baselines, none of which scores
+significantly above random on
+the Challenge Set.
+
+THE DELTA. The examination
+country gains its thirteenth
+paper and its earliest-dated
+member, and with it the country's
+founding gesture, which the later
+filings all presuppose: before a
+set can be filtered, audited, or
+rebuilt against its solver, it
+must be gathered and partitioned.
+ARC's partition is by failure —
+two simple solvers run once over
+harvested human items, and the
+questions both miss become the
+challenge. The adversarial
+machinery filed later in this
+country (1.2.884) is this gesture
+iterated and learned; here it
+stands in its first form, one
+pass, no iteration, both halves
+published. The work also brings
+the third authorship mode — the
+harvested examination (1.2.909),
+items written for people and
+gathered, beside the hand-written
+and crowd-written sets already
+held — and the first examination
+that ships its own library, the
+companion corpus (1.2.911),
+whose measured failure to help
+is itself a finding: coverage
+without retrievability (1.2.912).
+The tie-credit rubric (1.2.910)
+is the small mechanism that makes
+a set defined by failure still
+scorable by the solvers who
+defined it. Chapter 56, which
+cites this work, spends the
+Challenge Set as a measuring
+instrument; this chapter is the
+instrument's construction record.
+
+Six concepts are coined at
+1.2.908-1.2.913; no held concept
+is revised. Five state machines
+are stated in the work. Four
+questions are filed (Q348-Q351)."""),
+    ("scroll", """State machines stated in the
+work (five):
+
+The failure-partition machine:
+run the retrieval solver and the
+co-occurrence solver over every
+question; a question enters the
+Challenge Set if and only if
+both answer it incorrectly, and
+the Easy Set otherwise; the
+train/dev/test partitions are
+then drawn within each set.
+
+The corpus-mining machine:
+instantiate roughly 100
+hand-written query templates
+over 80 science topics (the
+worked example: 360 terms under
+2 templates make 720 queries),
+run them through a search
+engine, collect the top
+documents, de-duplicate, strip
+markup, lists and tables, chunk
+into sentences, and augment
+with the AristoMini corpus —
+14M sentences out.
+
+The entailment answering
+machine: convert the question
+and one option into a
+fill-in-the-blank assertion;
+retrieve the top-8 premises for
+it (a premise must contain the
+answer choice; premises over
+300 characters, or containing
+negation or noise, are
+filtered); score each premise
+for entailment of the
+assertion; the option's score
+is the maximum over its
+premises; answer with the
+argmax option. (The DGEM
+variant builds a graph of
+OpenIE tuples in place of raw
+premises.)
+
+The span-overlap answering
+machine: retrieve sentences
+with the question (and option)
+as query, concatenate them
+into one paragraph, run the
+reading model to select a
+span, and answer with the
+option whose lemmatized
+non-stopword tokens overlap
+the span most.
+
+The tie-credit scoring machine:
+one point for naming the key;
+1/k points for a k-way tie
+that includes it; zero
+otherwise — applied uniformly
+over the test sets to produce
+the work's Table 6."""),
+    ("scroll", """The house check, run against
+the held text before
+integration: 37 of 37 harness
+declarations pass, with the
+hand checks beside them.
+
+What closes entire. Table 1,
+the partition table: every row,
+column and grand total
+recomputes exactly — the
+Challenge Set's 2,590 and the
+Easy Set's 5,197 sum to the
+printed 7,787 under every
+decomposition. Table 2, the
+grade table: both count columns
+close entire, and all fourteen
+printed percentages recompute
+from the counts to the printed
+grain with zero deviation (the
+percentage columns sum to 99.9
+and 100.0). Table 7, the
+appendix's source table: the
+twenty-one Challenge counts sum
+to 2,590 and the twenty-one
+Easy counts to 5,197, exactly;
+the largest supplier's two
+cells sum to 5,128, which is
+65.85% of the whole set. The
+corpus-mining example closes:
+360 terms under 2 templates
+make the printed 720 queries.
+
+Table 6, the results table,
+checked by hand: its Challenge
+column stands in ascending
+order as printed; no
+non-defining system exceeds
+the guess-all score of 25.02
+by more than the printed 95%
+confidence interval of ±2.5
+(the largest excess is the
+entailment model's +2.09), so
+the abstract's "none are able
+to significantly outperform a
+random baseline" holds on the
+work's own interval; one system
+falls below the interval's
+lower edge (the retrieval
+solver over the companion
+corpus, at 20.26), which is
+underperformance, not excess.
+
+The designed items. Section 1
+announces "two baseline neural
+models" and, in the same
+breath, "Three neural baseline
+models, DecompAttn, BiDAF, and
+DGEM" — both fragments stand
+verbatim in the held text, and
+the contradiction is filed as
+Q348. Footnote 3's list of
+question words absent from the
+corpus prints eleven tokens
+with one word, Quickgrow,
+standing twice (counted: 2);
+the 99.8% vocabulary claim
+survives either reading of the
+list — 6318/6329 recomputes to
+99.826% and 6319/6329 to
+99.842%, both printing as
+99.8 — and the discrepancy is
+filed as Q349. The bibliography
+carries 32 entries for 31
+distinct works: one paper
+stands entered twice, under
+2018a and 2018b.
+
+Attributed, not verified:
+Table 6's accuracies entire
+(the house ran no solver and
+no data), the corpus's 95%
+coverage figure and its 75%
+science-relevance figure (both
+rest on samples the work
+describes but does not print),
+and the knowledge-type and
+reasoning-type distributions,
+whose sizes stand only in
+figures (Q351). The tables
+arm of the pre-processor
+emptied Tables 4 and 5 entire
+and dropped Table 6's first
+two rows; every spent cell was
+read from the held text."""),
+    ("scroll", """Caveats, standing on the
+record beside the filing:
+
+The Easy Set's "generally
+between 55% and 65%" excludes
+two of the eight non-defining
+systems below the band — the
+table solver at 36.15 and the
+span model at 50.11 — and the
+defining pair above it, at
+74.48 and 77.82. The sentence
+describes the middle of the
+table, not its range.
+
+The introduction's "scoring up
+to 61%" on the Easy Set stands
+against Table 6's retrieval
+row at 62.55; which baselines
+the sentence governs is Q350.
+
+One described baseline has no
+printed score: the OpenIE
+variant of the entailment
+model is given a construction
+and a section, and no row in
+Table 6.
+
+The Challenge Set's difficulty
+is indexed to its two defining
+solvers, both of their era: the
+partition is a fact about 2018
+retrieval and co-occurrence,
+and the set's hardness for any
+later solver is an empirical
+question the work does not
+pretend to settle. Its grade
+profile, though, matches the
+Easy Set's nearly cell for
+cell — whatever the partition
+measures, it is not the human
+difficulty axis.
+
+The knowledge-type and
+reasoning-type classifications
+rest on a sample of 100
+questions and judgments the
+work itself calls subjective;
+the atlas is an impression,
+offered as one.
+
+The harvest's breadth is
+narrower than its source list:
+one supplier contributes
+65.85% of all questions, and
+about 43% of the set is the
+publicly releasable part of a
+single earlier competition's
+question pool."""),
+    ("scroll", """Open questions filed by this
+chapter:
+
+Q348, THE TWO OR THREE MODELS.
+Section 1's contribution list
+announces "two baseline neural
+models" and in the same breath
+lists "Three neural baseline
+models, DecompAttn, BiDAF, and
+DGEM"; the abstract also says
+three, and the methods sections
+describe three. Which count is
+the error — and does any
+printed number depend on the
+roster, or is the contradiction
+confined to the prose?
+
+Q349, THE DUPLICATED WORD.
+Footnote 3's list of question
+words absent from the corpus is
+headed "Only 11 question words"
+and prints eleven tokens, one
+of them — Quickgrow — twice:
+ten distinct words. The 99.8%
+vocabulary claim survives
+either reading. What is the
+exact numerator — and is the
+eleventh token a word the
+typesetting lost, or a word
+the list duplicated?
+
+Q350, THE SIXTY-ONE PERCENT.
+The introduction reports the
+baselines "scoring up to 61%"
+on the Easy Set, while Table 6
+prints the retrieval solver
+over the companion corpus at
+62.55. Under the reading that
+excludes the retrieval solvers,
+the maximum is 60.81, which
+rounds to the printed figure.
+Which baselines does the
+sentence govern?
+
+Q351, THE ATLAS'S SIZES. The
+knowledge-type and
+reasoning-type distributions
+are drawn from a hand
+classification of 100 sampled
+questions, under judgments the
+work itself calls subjective,
+and their category sizes stand
+only in the figures, never
+printed numerically. The
+examination's atlas cannot be
+recomputed from the printed
+record: what were the counts?
+
+NOVELTY BY AUTHOR (this
+chapter's increments, whole
+chapter carried by each author):
+Peter Clark: True +1, Unknown
++10. Isaac Cowhey: True +1,
+Unknown +10. Oren Etzioni: True
++1, Unknown +10. Tushar Khot:
+True +1, Unknown +10. Ashish
+Sabharwal: True +1, Unknown +10.
+Carissa Schoenick: True +1,
+Unknown +10. Oyvind Tafjord:
+True +1, Unknown +10."""),
+    ("scroll", """Author check #86 — Clark,
+Cowhey, Etzioni, Khot,
+Sabharwal, Schoenick, Tafjord:
+does the held text, the built
+tracker, Will's archive, or the
+open web tie any of the seven
+to phext, the exocortex, or
+Will's other work, used without
+naming? Four legs. (1) The
+held text (46,687 characters as
+scanned) contains none of
+phext, phextura, exocortex,
+mirrorborn, cyoa, sbor,
+bickford, scroll, coordinate.
+(2) The built tracker at Paper
+077's close contains no
+standing for any of the seven —
+not a full name, not a surname,
+not even as a citation: all
+seven are new to the book
+entire, and no returning vector
+exists to update. The queue's
+road to this work ran through
+a citing chapter's bibliography
+rather than its prose: the book
+has spent the Challenge Set as
+an instrument since Chapter 56
+without holding its makers'
+names anywhere. (3) Will's
+Twitter archive, searched
+entire as data: no author's
+name in any form, and not the
+work's name in either of its
+forms; the archive's ARC
+standings belong to the other
+ARC entire — the abstraction
+corpus and its prize — and to
+the word itself. (4) The open
+web, two searches (the seven
+authors with the work; the
+authors with phext, exocortex,
+mirrorborn): the surfaces are
+the work's own record and the
+authors' scholarly profiles.
+No tie anywhere. NO EVIDENCE."""),
+    ("section", """[synthesis]
+
+The examination country began,
+for this book, with its audits
+and its rebuilds; its founding
+act arrives last. Read backward
+from Paper 077, every device in
+the country is a variation on
+this work's two moves: gather
+questions written for people,
+and let solvers' failures draw
+the boundary of the interesting
+set. The adversarial filter
+iterates the second move against
+a growing pool; the failure
+partition is the second move at
+iteration zero — two fixed
+solvers, one pass, both halves
+kept. What the descendants added
+was machinery; what none of them
+changed was the premise, that a
+question's interest is measured
+by what fails on it.
+
+The country's epistemic floor
+also stands here. This work's
+headline is a null result —
+nothing beat chance — printed as
+the finding, over tables that
+close entire and percentages
+that recompute to the grain.
+The examination that found
+nothing is among the most
+carefully counted in the book;
+its authors published the
+partition that indicted their
+own baselines, the corpus that
+failed to rescue them, and the
+diagnosis of why.
+
+And the diagnosis travels.
+Coverage without retrievability
+is not only a fact about a
+science corpus: any body of
+record — this registry included
+— holds vastly more than it can
+spend, and the distance between
+holding a claim and being able
+to bring it to bear on the
+question in front of you is the
+distance this work measured at
+95% against chance. The
+tracker's own disciplines —
+statuses, receipts, the rule
+that a claim must be findable
+to be spent — are a
+retrievability layer built over
+a corpus, by a house that filed
+this paper seventy-eight papers
+in and recognized its own
+problem in the work's footnote-
+sized finding."""),
+    ("scroll", """Cluster placement: cluster AY
+(the examination country)
+EXTENDED — its thirteenth
+paper. The work's deliverable
+is a fixed table of problems
+and verdicts published as data:
+7,787 questions with keys,
+partitioned Challenge and Easy,
+each with train, dev and test
+splits — an examination under
+the standing definition, and
+the earliest-dated member of
+the country. The infrastructure
+alternative — that the work
+founds the examination's
+apparatus rather than sitting
+an examination — is weighed a
+tenth time under Chapter 84's
+restated condition and declined
+a tenth time: the corpus is a
+companion, gathered for the
+questions; the baselines are
+demonstrations, run to locate
+the table's difficulty; the
+center of mass is the table.
+
+Cluster J is weighed a
+twenty-fifth time and not
+joined. Two candidate verdicts
+stand in the work. The
+partition's filter verdicts are
+spent at construction, before
+any judged computation exists —
+Chapter 89's form, at the
+country's founding as at its
+latest rebuild. The entailment
+conversion (1.2.913) is the
+nearest approach in a new
+dress: its scores are spent
+inside the answering run, and
+its premises are retrieved from
+beyond the judged pair. But the
+standing condition wants a
+mechanism consulting a
+reference distinct from the
+judged object, for a verdict
+whose evidence lies beyond it,
+spent inside the computation.
+The premises are evidence for a
+candidate assertion, not a
+reference answer; no key is
+consulted anywhere in the run;
+and the entailment model is the
+examined itself, scoring its
+own candidate — not a judge of
+another's computation. The
+locus clause is met and the
+reference clause fails. The
+weighing testifies on Q288 as
+narrowed at Chapter 84; Q323,
+which names the crossing's
+exact shape, is untouched; the
+reference-answer judge (1.2.716)
+remains the cluster's only
+resident. The conversion also
+stands in Q334's neighborhood:
+it prices each option in its
+own pass, against its own
+retrieved evidence, never
+holding the options against
+each other — the shape Q334
+names in the paired
+examination's scorer, standing
+here at the head of the
+country's entailment line.
+
+The rest of the map, briefly.
+Cluster O: no question of
+origin is posed. Cluster AT:
+no depth is manufactured; the
+baselines' depth is borrowed
+entire from their home tasks.
+Cluster AV: no distribution is
+steered against another; the
+corpus is gathered, not guided.
+Cluster AX: no mathematics is
+crumbled. Cluster AZ: no
+capability claim is made for a
+named system — the work's claim
+is about a set, and about what
+the set's partition reveals.
+All held apart."""),
+    ("section", """References and provenance.
+The work: Peter Clark, Isaac
+Cowhey, Oren Etzioni, Tushar
+Khot, Ashish Sabharwal, Carissa
+Schoenick and Oyvind Tafjord,
+"Think you have Solved Question
+Answering? Try ARC, the AI2
+Reasoning Challenge",
+arXiv:1803.05457v1 — submitted
+2018-03-14, the only version,
+and so the version of record.
+Chapter 56's citation context
+was verified against it: the
+citing chapter's scrolls spend
+the 1,172 ARC-Challenge
+questions, which is v1's
+Challenge test cell exactly.
+Held texts: the arXiv HTML of
+v1 (183,111 bytes, sha256
+3dec820086bed296192820f3be4a4
+3f3a98db6500a466e70424205dc28
+b59fda), from which the reading
+text was extracted (46,690
+characters, sha256
+6bf55f96d16b453a06a59709f3dd7
+4ba08f27283552a0f1acd4d867696
+66250a); the arXiv abstract
+page held beside it (sha256
+20553393a64d781afb46b74a51377
+ef07b755ff8ca4b7154e7b519df0e
+d9de05). The queue record
+(rank 42) carried the key, the
+title, the seven authors, the
+year and the identifier, with
+cited_by_chapters [56]; it is
+completed at this filing with
+the version and the chapter.
+The work's own bibliography
+carries 32 entries for 31
+distinct works — one paper
+stands entered twice, under
+2018a and 2018b — and names,
+among others, the sources of
+three of its baselines and of
+part of its question pool.
+
+Frontier: the pre-processor's
+references and frontier legs
+return 0 on this bibliography
+(unnumbered author-year form);
+a fallback written fresh for
+the dialect parsed 32 headings,
+and every entry was classified
+by hand against the queue
+entire. All 32 are new to the
+queue; in citation order they
+would stand at ranks 644-675:
+Brachman (2005), the grand
+challenges report; Church and
+Hanks (1989), word association
+norms; Clark and Etzioni
+(2016), standardized tests as
+an AI driver; Clark et al.
+(2016), retrieval, statistics
+and structure combined — the
+defining co-occurrence solver's
+home; Davis (2016), writing
+questions easy for people and
+hard for computers; Fujita et
+al. (2014), the Todai Robot
+project; Gururangan et al.
+(2018), annotation artifacts —
+new also at Paper 077's
+frontier and still unwalked;
+Henaff et al. (2016), entity
+networks; Hermann et al.
+(2015), teaching machines to
+read; Jia and Liang (2017),
+adversarial examples for
+reading comprehension — new
+also at Paper 077's frontier;
+Joshi et al. (2017), TriviaQA;
+Kembhavi et al. (2017),
+textbook question answering;
+Khashabi et al. (2016), the
+table solver's home; Khashabi
+et al. (2018a) and (2018b),
+one work under two entries;
+Khot et al. (2017), the tuple
+solver's home; Khot et al.
+(2018), SciTail; NII (2017),
+the NTCIR proceedings; Parikh
+et al. (2016), the decomposable
+attention model; Rajpurkar et
+al. (2016), SQuAD; Richardson
+(2013), MCTest; Schoenick et
+al. (2017), moving beyond the
+Turing test; Seo et al.
+(2017a), query-reduction
+networks; Seo et al. (2014),
+diagram understanding; Seo et
+al. (2017b), the span model's
+home; Simonite (2018), the
+reading-comprehension press
+account; Strickland (2013),
+the Todai press account;
+Trischler et al. (2016),
+NewsQA; Welbl et al. (2017a),
+crowdsourced science questions
+— a source of part of the
+pool; Welbl et al. (2017b),
+WikiHop; Weston et al. (2015),
+towards AI-complete question
+answering; Weston et al.
+(2014), memory networks."""),
 ]
 
 def main():
