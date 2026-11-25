@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v86 (after Paper 072, 2026-11-25)
+# World-model narrative — v87 (after Paper 073, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3122,6 +3122,64 @@ the twelve authors return from
 Paper 070; five are new to the
 book. No restructuring falls
 due.
+
+Paper 073 — Hendrycks et al.,
+'Measuring Massive Multitask
+Language Understanding'
+(arXiv:2009.03300v3), filed as
+Chapter 91. The examination
+country gains its broadest table:
+fifty-seven subjects across the
+whole curriculum, 14,079 test
+questions, administered to models
+that never trained on it — a
+pretraining examination, whose
+scores census what pretraining
+put in. What it finds: a lopsided
+profile, capability jagged from
+69 percent to chance with the
+pedagogical order inverted; a
+chance floor, models up to
+thirteen billion parameters at
+random chance where narrower
+tables rose smoothly; an expert
+line no model reaches on any
+subject; an examined that cannot
+price its own answers; and a
+table that audits its own key
+against the examined's memory and
+certifies it unmemorized. Seven
+concepts (1.2.875-1.2.881); no
+held concept revised. Cluster AY
+extended to nine papers — the
+deliverable the union table, the
+domains of the country's
+single-domain tables become
+subjects among fifty-seven; the
+infrastructure founding weighed
+under Chapter 84's condition and
+declined a sixth time; cluster J
+weighed a twentieth time and not
+joined — the key is consulted at
+grading, the worked examples
+steer before the run, the
+confidence is read afterward, and
+no verdict is spent inside any
+judged computation. The house
+check recomputed the work's
+internal arithmetic: twenty-eight
+declarations, twenty-seven pass
+and one at tension, and
+twenty-four hand checks — the
+counting closing entire but for
+the work's own total, which
+claims four questions its splits
+cannot produce. One of the seven
+authors returns from Paper 065;
+six are new to the book. The
+filing crosses the 880-concept
+line: a restructuring falls due,
+and stands for its own pass.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -4406,6 +4464,11 @@ Paper 072 — Cobbe et al.,
 'Training Verifiers to Solve
 Math Word Problems',
 arXiv:2110.14168v2 — Chapter 90.
+
+Paper 073 — Hendrycks et al.,
+'Measuring Massive Multitask
+Language Understanding',
+arXiv:2009.03300v3 — Chapter 91.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -6501,6 +6564,34 @@ restructuring falls due: the
 count stands at 874 canonical
 concepts, short of the 880 line
 Pass #40 set.
+
+Paper 073 (Hendrycks et al.,
+Measuring Massive Multitask
+Language Understanding) entered
+seven concepts (1.2.875-1.2.881)
+and four questions (Q327-Q330),
+laid no foundation, and revised
+no held concept; its house check
+recomputed the work's internal
+arithmetic — twenty-eight
+declarations, twenty-seven pass
+and one at tension, and
+twenty-four hand checks, one of
+them the check working as
+designed against the work's own
+pages — and its author check
+found no evidence of use without
+naming; six of the seven authors
+are new to the book, and one
+returns from Paper 065, his
+vector drawn at this filing from
+that chapter's balance carried
+forward. Per author: True +1,
+Unknown +11. A restructuring
+falls due: the count stands at
+881 canonical concepts, across
+the 880 line Pass #40 set; the
+pass stands for its own brief.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -7807,7 +7898,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (874 canonical concepts after Paper 072)
+CLUSTERS (881 canonical concepts after Paper 073)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11239,6 +11330,83 @@ whose bibliography queued the
 paper, and to Chapter 88, which
 filed seven of its authors first.
 
+Standoff map for the extension of
+cluster AY — THE BREADTH
+EXAMINATION: THE WHOLE CURRICULUM
+IN ONE TABLE (Paper 073, Chapter
+91; its ninth paper). The
+extension is made on the country's
+own definition, past Chapters 83,
+84, 88, 89 and 90: the residents
+before it were a grader alone, a
+table audited, a coding set, a
+synthesis set, and a table whose
+key is worked; this one is the
+union table — the single domains
+of the residents before it become
+subjects among fifty-seven, in
+one fixed instrument of 14,079
+test questions, administered to
+models that never trained on it.
+What the ninth resident adds is
+the breadth examination
+(1.2.875), the pretraining
+examination (1.2.876), the
+lopsided profile (1.2.877), the
+chance floor (1.2.878), the expert
+line (1.2.879), the unknowing
+examined (1.2.880) and the
+contamination audit (1.2.881); no
+foundation is laid and no held
+concept is revised. The
+infrastructure founding deferred
+at Chapter 83 and declined at
+Chapters 84, 88, 89 and 90 was
+reweighed under its restated
+condition — a work whose center
+of mass is apparatus itself, no
+table of its own — and declined a
+sixth time: this work has a
+table, and nothing else; its
+apparatus is a prompt template
+and an argmax over four tokens. J
+weighed a twentieth time and not
+joined: the key is consulted at
+grading after the run, the worked
+examples steer before it, the
+confidence is read afterward by
+the examiners, and the audit's
+verdict is spent on the table's
+own standing — no verdict is
+spent inside any judged
+computation, and 1.2.716 remains
+its only resident (91.2.2). O:
+the pricing of judges; this work
+measures models against a line,
+and prices no judge. AZ: no
+family reports itself; models are
+examined, not chronicled. AX: no
+mathematics presented as strings.
+AV: nothing denoised, and the
+prompt conditions without guiding
+a sampling process. AT: no
+trajectory.
+Standoff map for the extension of
+cluster AY (1.2.875-1.2.881): the
+new concepts stand beside the
+country's single-domain tables —
+the worked examination (1.2.868)
+and the counted pick (1.2.855)
+among them — and against the
+decontamination pass (1.2.826),
+which guards a training set where
+this work's audit guards an
+examination; and they reach back
+to Chapter 56, whose bibliography
+queued the paper, and to Chapter
+83, which filed one of its
+authors first.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -13791,6 +13959,21 @@ twice in a single quoted tweet
 about a company's funding, neither
 in connection with phext, and the
 open web ties no author to phext.
+
+Paper 073 (Hendrycks et al.,
+Measuring Massive Multitask
+Language Understanding): no
+evidence found of use without
+naming — the held paper text is
+clean on all nine terms, the
+built tracker holds one of the
+seven full names before this
+chapter, Andy Zou, as a co-author
+of Paper 065 and checked there,
+and the other six nowhere at all,
+the Twitter archive holds none of
+the seven, and the open web ties
+no author to phext.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -36206,6 +36389,327 @@ no proof, arithmetic only — and
 the annotation is the mark of
 that choice inside every worked
 solution. (Paper 072, Chapter 90.)
+# 1.2.875 — the breadth examination
+
+One fixed table for the whole
+curriculum. Fifty-seven subjects
+— humanities, social sciences,
+STEM and other, in the work's own
+filing, which puts Virology and
+College Medicine under Other and
+Professional Law under Humanities
+— each a set of four-option
+multiple-choice questions drawn
+from the examinations the world
+already gives: school and college
+tests, advanced-placement and
+graduate admissions, professional
+licensing in law, medicine and
+accounting. Fourteen thousand
+seventy-nine test questions, at
+least a hundred to a subject,
+with a development set of five a
+subject and a validation set of
+1,540 besides; the fifty-seven
+chosen, the work says, because it
+is also the number of Atari
+games. Its delta against the
+examination country's held tables
+is the breadth itself. The
+country's other tables are single
+domains — a contest year's
+problems (1.2.702), an olympiad's,
+a coding set's, a word-problem
+set's (1.2.868) — each measuring
+one kind of knowing deeply. This
+one is the union: built to
+measure breadth and depth of
+understanding in a single
+instrument, so that one number
+per model prices the whole of
+what schooling certifies. The
+table's key is bare — the right
+letter and nothing else — and
+taken as ground truth entire,
+though its own arithmetic does
+not quite close: the printed
+total claims 15,908 questions and
+the printed splits sum to 15,904,
+a gap of four carried at 91.1.4.
+What an unaudited key is worth at
+this breadth is Q329. (Paper 073,
+Chapter 91.)
+# 1.2.876 — the pretraining examination
+
+An examination the examined never
+studies for. The breadth
+examination (1.2.875) is by
+design never trained on: its
+models are evaluated zero-shot
+and few-shot, the development
+set's five questions a subject
+spent as worked examples inside
+the prompt, the validation set
+spent on hyperparameters — and
+nothing fitted to the test's
+distribution at all. What the
+table therefore measures is not
+what fitting adds but what
+pretraining put in: the model's
+general reading of the internet,
+sat down to a school examination
+whose format is deliberately
+unlike the format of its
+acquisition. Its delta against
+the country's other tables is
+the refusal. The olympiad and
+contest tables grade whoever
+reports against them, trained or
+not; the worked examination
+(1.2.868) is built to be trained
+on, its key a teaching text. This
+one's scores read as a census of
+a corpus: where the knowledge is,
+the score rises; where the corpus
+never went, no amount of
+test-time cleverness substitutes,
+which is the chance floor's
+ground (1.2.878). The design has
+one named exception inside it:
+the fine-tuned models the work
+also reports are trained on other
+question-answering datasets and
+judged by transfer — and the
+three smallest are trained
+besides on the table's own
+development and validation
+questions, 1,825 of them, a
+second machine sharing the
+results table (91.1.2). (Paper
+073, Chapter 91.)
+# 1.2.877 — the lopsided profile
+
+Capability as a shape, not a
+level. On the breadth examination
+(1.2.875) the largest model runs
+from 69 percent on US Foreign
+Policy down to 26 percent on
+College Chemistry, with several
+subjects at random chance; the
+best transfer model reaches 82.5
+percent on Marketing and falls
+far below it elsewhere; and both
+stand below the expert line
+(1.2.879) on every one of the
+fifty-seven subjects. The profile
+is also inverted against the
+order humans learn in: College
+Medicine at 47.4 percent and
+College Mathematics at 35.0 stand
+above Elementary Mathematics at
+29.9 — the advanced subjects,
+which a student reaches last,
+answered better than the
+elementary one every student
+starts with — and nine of the ten
+lowest-accuracy tasks are STEM.
+Its delta is against the single
+aggregate the work headlines: the
+43.9 percent average is a mean
+over a range of forty-three
+points, and the mean is the least
+informative number in the work.
+The book has held capability as a
+profile before (1.2.4); this is
+the examination country's
+sharpest drawing of it, because
+the table's breadth makes the
+jaggedness impossible to average
+away — a model can be carried by
+its strong subjects in a narrow
+table, and cannot here. Whether
+the inversion is a signature of
+learning from text, where corpus
+frequency replaces curricular
+sequence, is Q330. (Paper 073,
+Chapter 91.)
+# 1.2.878 — the chance floor
+
+On this table, size below a
+threshold buys nothing. The
+few-shot models up to thirteen
+billion parameters score 25.9,
+24.9 and 26.0 percent against a
+random-chance floor of 25.0 —
+statistically indistinguishable
+from guessing — while the era's
+other benchmarks, the work's own
+opening figure shows, improved
+continuously from far smaller
+sizes. Only the largest model,
+at 175 billion, breaks away, to
+43.9. The floor is the breadth
+examination's difficulty
+signature, and its ground is the
+pretraining design (1.2.876):
+fifty-seven subjects' worth of
+knowledge must each be present in
+the weights before any of them
+can be read off, and below the
+scale at which a subject's
+knowledge arrives, its questions
+are coin flips. Its delta is
+against the smooth scaling the
+field had learned to expect: the
+same laboratory's curves on
+narrower tables rise from the
+smallest sizes, and here the
+curve is flat along the floor
+for two orders of magnitude and
+then steps. Whether the step is
+emergence in the model or
+aggregation in the table — each
+subject crossing its own
+threshold at its own scale, the
+sum reading as one break — the
+work does not price, printing
+only the aggregate; that pricing
+is Q327. (Paper 073, Chapter 91.)
+# 1.2.879 — the expert line
+
+The breadth examination's human
+yardsticks, two of them. The
+lower is measured: unspecialized
+crowd workers, answering without
+expertise, score 34.5 percent —
+above every model the work tests
+except the two largest, and a
+standing embarrassment to the
+chance floor (1.2.878). The upper
+is constructed: an expert-level
+accuracy of approximately 89.8
+percent, built subject by subject
+from the 95th-percentile accuracy
+of real test-takers on each
+subject's source examination —
+the work's worked example is
+medical licensing, at about 87
+percent — with educated guesses
+standing in where no source
+examination's statistics exist.
+Every model falls short of the
+line on every task, which makes
+the line the table's definition
+of mastery: not a score anyone
+achieved on this table, but the
+score the world's own certifying
+examinations say their best
+sitters achieve on theirs. Its
+delta is in the construction. The
+country's other tables carry
+their standards inside themselves
+— a key, a grader, a passing
+mark. This one's standard is
+imported from fifty-seven other
+instruments and averaged, and it
+is therefore an estimate wearing
+a measurement's clothes, a
+softness carried at 91.1.4: every
+comparison the field has since
+drawn against this line inherits
+it. (Paper 073, Chapter 91.)
+# 1.2.880 — the unknowing examined
+
+The examined does not know what
+it knows. Alongside accuracy, the
+breadth examination (1.2.875)
+measures the largest model's
+calibration — how far its average
+confidence in its answers stands
+from its accuracy — and files the
+gap as a result of the same rank
+as the scores. Zero-shot, the
+confidence is off by up to
+twenty-four percentage points;
+the root-mean-square calibration
+error is named per subject, 19.4
+percent on Elementary Mathematics
+zero-shot. Few-shot prompting
+narrows the gap without closing
+it — up to fourteen points remain
+— and the subjects where the
+model is more accurate are the
+subjects where it is better
+calibrated, the correlation
+running at r = 0.81 few-shot
+against r = 0.63 zero-shot: the
+knowing and the knowing-that-you-
+know arrive together, and both
+lag the answering. Its delta is
+against every other instrument in
+the country, which measures what
+the examined knows and stops.
+This one also prices the
+examined's self-knowledge, and
+finds the model least able to
+price its answers exactly where
+its answers are worst — the
+subjects at the chance floor
+(1.2.878) are answered with
+confidence the scores do not
+warrant. The work only measures
+the gap; whether any work spends
+a model's own confidence inside
+its computation, and whether the
+spending would survive the
+miscalibration it relies on, is
+Q328. (Paper 073, Chapter 91.)
+# 1.2.881 — the contamination audit
+
+The table audits its own key
+against the examined's memory.
+The breadth examination's
+questions were collected from
+public sources, so a model might
+have memorized them in
+pretraining and answer from
+recall rather than knowledge; the
+work's Appendix B.2 tests exactly
+that. For each task it computes
+the examined model's mean
+log-probability of the questions
+— how expected the questions
+themselves are — and correlates
+it with the task's accuracy.
+Memorization predicts a pairing:
+questions the model finds most
+predictable should be the ones it
+answers best. The correlation
+runs the other way — r = -0.43
+zero-shot, r = -0.56 few-shot —
+so the audit files the key as
+unmemorized, and the work further
+announces that the questions'
+sources will be published, so
+that future leakage can be
+detected against them. Its delta
+is against the book's held
+decontamination (1.2.826), which
+guards a training set: there the
+builders scrub their own corpus
+of a table's questions. Here the
+vector is the examined's memory,
+the instrument is the examiners',
+and the audit is run after the
+fact, on the scores themselves —
+an examination certifying its own
+cleanliness from the pattern of
+its results. The audit's bound is
+named at 91.1.2: it reads the
+questions only, and verbatim
+memorization only; a paraphrased
+leak is invisible to it. (Paper
+073, Chapter 91.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -42027,6 +42531,65 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 073 — the examiner of the
+whole curriculum. An examiner
+gathered every examination her
+world already gave — the school
+tests, the university tests, the
+licensing tests of the doctors
+and lawyers and accountants —
+and bound them into one great
+table of fifty-seven subjects,
+and she would not let her
+candidates study for it, for she
+did not want to know what
+cramming could put in them; she
+wanted to know what their general
+reading had. Her strongest
+candidate answered like a
+patchwork quilt: brilliant on
+foreign policy, no better than
+dice on chemistry, and better at
+college medicine than at the
+elementary sums every child
+learns first, as if he had read
+the textbooks and skipped the
+schoolroom. The smaller
+candidates might as well have
+rolled dice on every subject —
+up to a certain size, the table
+could not tell them from chance —
+and only the largest answered
+above it, and even he reached,
+on no subject, the line she had
+built for what an expert should
+score, a line she had assembled
+from the best sitters of the
+very examinations she had bound
+in. She found, too, that her
+candidates did not know when they
+were wrong: asked how sure they
+were, their sureness wandered as
+far as twenty-four points from
+their scores, and wandered worst
+where they knew least. Being a
+careful examiner, she checked her
+own questions against the
+candidates' memories, in case
+they had memorized her table
+beforehand, and found they had
+not — the questions they found
+easiest to say were not the ones
+they answered best. And when she
+counted her questions at the end,
+her total claimed four more than
+her piles contained, and she
+never found them, and the table
+went out into the world with the
+four missing, and everyone used
+it anyway. Seven concepts
+(1.2.875-1.2.881); Chapter 91.
 
 Paper 072 — the examiner who
 taught a judge. An examiner set
@@ -49744,6 +50307,50 @@ a slight underestimate. Home:
 90.1.2; concepts 1.2.868, 1.2.869,
 1.2.870, 1.2.871, 1.2.874.
 [stated]
+
+Paper 073's machines (Chapter 91):
+the prompted-examination machine
+[stated] — ASSEMBLE the prompt
+from the subject's name, five
+development examples with their
+answers, and the test question,
+SCORE the four answer tokens'
+probabilities, RETURN the argmax.
+Its named gaps: the model never
+writes an answer, its knowledge
+read off four tokens' relative
+probabilities; and the five
+examples are fixed per subject,
+no state adapting the prompt to
+the question. The
+fine-tune-and-transfer machine
+[stated] — FINETUNE on other
+question-answering datasets, or
+on those plus the table's own
+development and validation sets,
+EVALUATE on the test split
+untuned further, PREDICT by token
+overlap or a trained four-class
+head. Its named gaps: the three
+smallest train on 1,825 of the
+table's own questions, so
+transfer and fine-tuned claims
+share one results table; and no
+state asks which source data
+carried the transfer. The
+contamination-audit machine
+[stated] — COMPUTE each task's
+mean question log-probability
+under the examined model,
+CORRELATE against per-task
+accuracy, READ the sign. Its
+named gaps: the audit reads the
+questions only, never the answers
+or the choices' order; and it
+sees verbatim memorization only.
+Home: 91.1.2; concepts 1.2.875,
+1.2.876, 1.2.881.
+[stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -50163,8 +50770,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 072: 272 state machines
-are held (235 stated, 37 inferred).
+After Paper 073: 275 state machines
+are held (238 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -50620,7 +51227,11 @@ Jun, Kaiser, Plappert, Tworek,
 Hilton, Nakano, Hesse & Schulman,
 'Training Verifiers to Solve Math
 Word Problems', arXiv:2110.14168v2
-— Chapter 90.
+— Chapter 90. Hendrycks, Burns, Basart, Zou,
+Mazeika, Song & Steinhardt,
+'Measuring Massive Multitask
+Language Understanding',
+arXiv:2009.03300v3 — Chapter 91.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -50641,7 +51252,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 90.3.1 — 89 of them). The raw
+3.3.1, and so on to 91.3.1 — 90 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -52643,10 +53254,41 @@ named at Q323. Seven concepts
 (1.2.868-1.2.874), no foundation,
 four questions (Q323-Q326).
 
-NEXT: the next restructuring
-pass falls due at Paper 080 or
-880 canonical concepts; questions
-stand open at Q326.
+
+
+Paper 073 — Measuring Massive
+Multitask Language Understanding
+(Hendrycks et al.), filed as
+Chapter 91: cluster AY extended
+to nine papers — the examination
+country's broadest table, the
+whole curriculum in one
+instrument, administered to
+models that never trained on it;
+the infrastructure founding
+weighed under Chapter 84's
+restated condition and declined a
+sixth time; cluster J weighed a
+twentieth time and not joined,
+the weighing testifying on Q288
+as narrowed at Chapter 84 — the
+boundary holds at the locus: the
+key is consulted at grading, the
+worked examples steer before the
+run, and no verdict is spent
+inside any judged computation.
+Seven concepts (1.2.875-1.2.881),
+no foundation, four questions
+(Q327-Q330).
+
+NEXT: a restructuring pass falls
+due — the count stands at 881
+canonical concepts, across the
+880 line Pass #40 set — and
+stands for its own briefed pass;
+the next paper trigger stands at
+Paper 080; questions stand open
+at Q330.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -56231,8 +56873,56 @@ check (#80, 90.1.6) finds no
 evidence of use without naming
 for any of the twelve.
 
-THE COUNT: 442 named researchers and six companies — 411
-across the 72 papers and Fringe F001; 38 named for the studies
+PAPER 073 — Dan Hendrycks, Collin
+Burns, Steven Basart, Andy Zou,
+Mantas Mazeika, Dawn Song, Jacob
+Steinhardt (seven authors; six
+new to the book, one returning).
+The concept ledger stands at
+1.2.875-1.2.881 and the questions
+at Q327-Q330 for this chapter, no
+foundation is laid, and no held
+concept is revised by it. The six
+new — Hendrycks, Burns, Basart,
+Mazeika, Song, Steinhardt — stand
+at 1.5.6, new: no full name of any
+of them stood in the book before
+this filing — its Songs are Yue
+Song of Paper 042 and Yang Song
+of the diffusion bylines, neither
+of them Dawn Song, and its
+Hendrycks mentions are its
+bibliographies', of his other
+works. Andy Zou stands before at
+Paper 065 (Chapter 83), as one of
+that work's twenty-four named
+co-authors; this filing draws his
+vector in the standing form here,
+his Paper 065 balance drawn first
+on the standing basis and this
+filing's increments carried
+whole, on Paper 072's precedent:
+NOVELTY SCORE (first drawing
+2026-11-14; last updated
+2026-11-25): True 1, False 0,
+Unknown 22, Fiction 0 — his Paper
+065 balance (Unknown 11: the
+seven concepts and four questions
+of Chapter 83, standing Unknown
+on the drawing basis) carried
+forward whole, plus this filing's
+increments carried whole: True +1
+— the verified internal arithmetic
+(91.1.3); Unknown +11 — the seven
+new concepts standing attributed
+(1.2.875-1.2.881) and the four
+questions (Q327-Q330). The author
+check (#81, 91.1.6) finds no
+evidence of use without naming
+for any of the seven.
+
+THE COUNT: 448 named researchers and six companies — 418
+across the 73 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -56249,10 +56939,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 80 checks stand run
+S002 and the long tail of Study S005. 81 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071 and 072, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072 and 073, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -105291,6 +105981,674 @@ that author's MATH dataset, the
 queue's rank 37 his MMLU paper,
 and the two works share nothing
 but the surname), and twenty-nine
+new, would-be ranks 625 and
+onward; the walk's connection to
+this work remains inbound, from
+Chapter 56.
+# Chapter 91 — Paper 073: Measuring Massive Multitask Language Understanding (Hendrycks et al.)
+
+THE DELTA. Seven concepts
+(1.2.875-1.2.881), no foundation
+laid, no held concept revised, no
+word coined: CLUSTER AY EXTENDED —
+its ninth paper. The work is the
+examination country's broadest
+table: MMLU, fifty-seven subjects
+across the whole curriculum —
+humanities, social sciences, STEM
+and other — as four-option
+multiple-choice questions, 14,079
+of them in the test split, drawn
+from the examinations the world
+already gives (1.2.875). The
+table is administered as a
+pretraining examination (1.2.876):
+never trained on, read zero-shot
+and few-shot, so its scores census
+what pretraining put in. What it
+finds is filed around the table:
+the lopsided profile (1.2.877),
+capability jagged from 69 percent
+to chance with the pedagogical
+order inverted; the chance floor
+(1.2.878), models up to thirteen
+billion parameters at random
+chance where narrower tables rose
+smoothly; the expert line
+(1.2.879), a constructed 89.8
+percent no model reaches on any
+subject; the unknowing examined
+(1.2.880), confidence off by up
+to twenty-four points; and the
+contamination audit (1.2.881),
+the table certifying its own key
+unmemorized from the pattern of
+its scores. Cluster J weighed a
+twentieth time and not joined
+(91.2.2); the infrastructure
+founding declined a sixth time.
+One of the seven authors returns
+from Paper 065; six are new to
+the book. The filing carries the
+count to 881 canonical concepts,
+across the 880 line: a
+restructuring falls due, and
+stands for its own pass.
+# 91.1.2 — State machines
+
+M1, the prompted-examination
+machine: the work's Sections 3
+and 4 and Appendix B. ASSEMBLE
+the prompt — the subject's name,
+up to five development examples
+of the subject, each with its
+question, its four choices and
+its answer, then the test
+question; SCORE the four answer
+tokens' probabilities at the
+answer position; RETURN the
+highest. NAMED GAPS: the model
+never writes an answer — its
+knowledge is read off four
+tokens' relative probabilities,
+so a model that could answer in
+prose but misprices the tokens
+fails silently; and the five
+examples are fixed for every
+question of a subject — no state
+adapts the prompt to the question
+asked.
+M2, the fine-tune-and-transfer
+machine: the work's Section 4 and
+Appendix A. FINETUNE on other
+question-answering datasets
+(UnifiedQA), or on UnifiedQA's
+training data plus the table's
+own development and validation
+sets (RoBERTa, ALBERT, GPT-2);
+EVALUATE on the test split with
+no further tuning; PREDICT by
+highest token overlap with the
+model's text output (UnifiedQA)
+or by a trained four-class head
+(the three). NAMED GAPS: the
+three's recipe trains on 1,825
+of the table's own questions, so
+transfer claims and fine-tuned
+claims share one results table
+under one heading; and no state
+asks which source data carried
+the transfer.
+M3, the contamination-audit
+machine: the work's Appendix B.2.
+COMPUTE each task's mean question
+log-probability under the
+examined model; CORRELATE
+against per-task accuracy; READ
+the sign — memorization predicts
+predictable questions answered
+best, and the correlation runs
+negative. NAMED GAPS: the audit
+reads the questions only — the
+answers and the choices' order
+go unexamined; and it sees
+verbatim memorization only — a
+paraphrased leak is invisible to
+it.
+# 91.1.3 — The house check
+
+Twenty-eight declarations ran
+under the harness: twenty-seven
+pass, one stands at tension, none
+fail; twenty-four further checks
+were worked by hand
+(verify_tables.py), and all
+twenty-four pass — one of them
+the check working as designed
+against the work's own pages,
+carried at 91.1.4: the work's
+printed total does not equal the
+sum of its printed splits.
+
+The tension is Table 1's
+averages. The caption calls them
+weighted — by per-subject
+question counts the work does not
+print — and five of the nine rows
+sit beyond rounding grain of the
+unweighted mean of their four
+discipline cells, all within half
+a point: UnifiedQA off by 0.35,
+the largest GPT-3 by 0.27, the
+smallest few-shot GPT-3 by 0.45.
+The averages are filed as
+printed; they cannot be
+recomputed exactly from the
+paper, and the check says so
+rather than smoothing it.
+
+The counting otherwise closes
+entire. The splits: development
+285 — five questions a subject
+across fifty-seven subjects —
+validation 1,540, test 14,079;
+development and validation
+together 1,825, the fine-tuning
+set of Appendix A. The test mean
+is exact: 14,079 questions over
+57 subjects is 247 to a subject,
+and the stated minimum of a
+hundred a subject is consistent,
+5,700 against 14,079. Table 1
+closes against Appendix A.1
+cell-for-cell for the three
+models both print — fifteen
+numbers, RoBERTa, ALBERT and
+GPT-2, disciplines and averages
+agreeing entire. Table 2 closes:
+fifty-seven tasks, and its
+supercategories sum to the same
+fifty-seven — STEM 19, Humanities
+13, Social Sciences 12, Other 13.
+Appendix B closes: worked example
+figures run 14 to 70, fifty-seven
+of them, one to a task. The
+bibliography counts to
+thirty-two references. The
+abstract's margin closes: the
+largest model's 43.9 against the
+chance floor's 25.0 is the 18.9
+points the text calls almost
+twenty. And the designed negative
+stands as the check's sharpest
+finding: the work prints that it
+collected 15,908 questions in
+total, and its own splits — 285,
+1,540 and 14,079 — sum to 15,904.
+Four questions stand in the total
+and nowhere else; the work never
+reconciles them.
+# 91.1.4 — Caveats
+
+The work's total does not close.
+It prints 15,908 questions
+collected, and its splits sum to
+15,904 (91.1.3). Four questions
+stand in the total and in no
+split; the work offers no
+accounting for them, and every
+count a later work derives from
+the total inherits the gap. The
+filed counts in this chapter are
+the splits', which are the ones
+the work itemizes.
+
+Table 1's averages cannot be
+recomputed exactly. They are
+weighted by per-subject question
+counts the work nowhere prints;
+the check can only bound them —
+within half a point of the
+unweighted means, five rows
+beyond rounding grain. The filed
+averages are the work's, as
+printed.
+
+The per-task accuracies stand
+entire only as a figure. Figure 6
+plots all fifty-seven tasks for
+both leading models; the text
+names the extremes — 69 percent
+US Foreign Policy, 26 percent
+College Chemistry, 82.5 percent
+Marketing, the inverted trio of
+College Medicine 47.4, College
+Mathematics 35.0 and Elementary
+Mathematics 29.9 — and those are
+filed as printed. The remaining
+tasks' scores cannot be re-run
+from this desk.
+
+The expert line is a
+construction, not a measurement
+(1.2.879). Its 89.8 percent is
+assembled from other
+examinations' 95th-percentile
+sitters and, where no source
+examination exists, from the
+authors' educated guesses; every
+shortfall the field has since
+measured against this line
+inherits its softness.
+
+The model sizes are the work's
+own labels. Its smallest GPT-3 is
+printed at 2.7 billion parameters
+and its largest at 175 billion;
+the fine-tuned GPT-2 is 1,558
+million in the appendix and 1.5
+billion in the body. The figures
+are filed as printed, in the
+work's naming.
+
+The calibration headline is a
+maximum, not a typical value. Up
+to twenty-four points is the
+worst gap over subjects and
+settings; and the correlations
+the work draws between accuracy
+and calibration — r = 0.81
+few-shot, r = 0.63 zero-shot —
+run across subjects, not across
+questions.
+
+The contamination audit's
+negative is bounded (1.2.881).
+It tests verbatim memorization of
+the questions, and finds none;
+it does not test the answers, the
+choices' order, or paraphrase —
+a leak in any of those forms
+would pass it unseen.
+# 91.1.5 — Open questions, novelty
+
+Q327, THE FLOOR QUESTION. The
+chance floor (1.2.878) holds for
+two orders of magnitude of scale
+and then breaks between thirteen
+and 175 billion parameters, on a
+table where narrower tables rose
+smoothly from the smallest sizes.
+Is the break emergence in the
+model, or aggregation in the
+table — each of the fifty-seven
+subjects crossing its own
+threshold at its own scale, the
+sum of fifty-seven small steps
+reading as one? A per-subject
+census of accuracy against scale
+would price the two apart; the
+work prints only the aggregate,
+so the question stands open on
+its own instrument.
+
+Q328, THE KNOWING QUESTION. The
+examined's confidence misses its
+accuracy by up to twenty-four
+points (1.2.880), and the work
+measures the gap and stops. Does
+any filed work spend a model's
+own confidence inside its
+computation — to abstain, to
+retry, to select among its own
+answers — and would the spending
+survive the miscalibration it
+must rely on? It is Q323's
+question turned inward: there the
+unspent verdict is a judge's,
+here it would be the examined's
+own.
+
+Q329, THE KEY QUESTION. The
+breadth examination's key
+(1.2.875) is taken as ground
+truth entire, yet its printed
+total does not close against its
+splits (91.1.4), and no error
+rate for the key itself is
+measured anywhere in the work —
+where the worked examination's
+key carries a measured 1.7
+percent disagreement, found by
+hand audit (Chapter 90). What is
+this key's error rate, and does
+any work audit the country's
+broadest key the way Chapter 84
+audited a narrower one?
+
+Q330, THE ORDER QUESTION. The
+profile is pedagogically inverted
+(1.2.877): College Medicine above
+Elementary Mathematics, the
+advanced subjects answered better
+than the elementary ones every
+student starts with. Is the
+inversion a signature of learning
+from text — corpus frequency
+standing where curricular
+sequence stands for a human — and
+does it persist as models scale,
+or does scale restore the human
+order?
+
+NOVELTY BY AUTHOR — Dan
+Hendrycks: True +1 (the house
+check, 91.1.3), False +0, Unknown
++11 (the seven concepts
+1.2.875-1.2.881, and Q327-Q330),
+Fiction +0.
+NOVELTY BY AUTHOR — Collin Burns:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Steven
+Basart: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Andy Zou:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Mantas
+Mazeika: True +1, False +0,
+Unknown +11, Fiction +0.
+NOVELTY BY AUTHOR — Dawn Song:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Jacob
+Steinhardt: True +1, False +0,
+Unknown +11, Fiction +0.
+Six of the seven authors are new
+to the book; Andy Zou returns
+from Paper 065 (Chapter 83), and
+his vector is drawn at 1.5.6
+(91.1.6).
+# 91.1.6 — Author check #81
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 77,887 characters: no
+occurrence of phext, Phext,
+scrollspace, Mirrorborn,
+Exocortex, wbic16 or Bickford,
+and 'scroll' and 'coordinate'
+zero times each. (2) The built
+tracker was scanned for all seven
+names: six occur zero times — Dan
+Hendrycks, Collin Burns, Steven
+Basart, Mantas Mazeika, Dawn Song
+and Jacob Steinhardt stand
+nowhere in the book before this
+chapter. Andy Zou occurs four
+times, and every occurrence is a
+standing of Paper 065: he is a
+co-author of Paper 065 (Chapter
+83), checked in full there as
+check #73. The surnames' other
+hits are other people and other
+works — Hendrycks occurs five
+times, every one a bibliography
+or queue mention of his other
+works, the MATH dataset and APPS
+among them; Song occurs seven
+times, and they are Yue Song of
+Paper 042 and Yang Song of the
+diffusion bylines, neither of
+them Dawn Song; and the book's
+other Zou is Yuexian Zou of Paper
+039. Zou was checked again in
+full at this filing, on this
+work; his vector is drawn in this
+chapter's researchers entry, his
+Paper 065 balance drawn first on
+the standing basis and this
+filing's increments carried
+whole. (3) The Twitter archive
+(export of 2026-11-21) was
+searched entire, as data: none of
+the seven names occurs, and
+neither does the work's title.
+(4) The open web was searched
+twice — the authors with the
+work, and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper, its arXiv
+record, its ICLR 2021 notices and
+independent summaries of it; the
+second ties no author to phext —
+its hits are Will's own phext
+publicity, in which no author
+appears. No tie to phext or to
+Will found for any of the seven;
+no use of Will's work without
+naming found.
+# 91.2.1 — Synthesis: the whole curriculum, sat unprepared
+
+[synthesis] The work's move is to
+widen the examination until it
+covers the curriculum entire, and
+then to refuse the examined any
+preparation for it. A test built
+from the tests — school, college,
+the professions' own licensing —
+administered zero-shot and
+few-shot to models whose whole
+education was the open internet:
+what it returns is not a ranking
+of solvers but a map of what
+pretraining actually deposited,
+subject by subject. And the map
+is the finding. The deposits are
+lopsided (1.2.877), absent
+outright below a scale threshold
+(1.2.878), and everywhere short
+of the standard the certifying
+world sets its own best sitters
+(1.2.879) — breadth without
+mastery, in the work's own
+summary: some knowledge of many
+things, expertise in none.
+
+Read against the book, the
+chapter is the examination
+country completing its own shape.
+Its residents before this were
+single-domain tables and their
+instruments — a contest, an
+olympiad, a coding set, a
+word-problem set, a grader, an
+audit. This one contains their
+domains as subjects among
+fifty-seven, and it became, in
+the field beyond the book, the
+table other works report against
+as a matter of course: the common
+measure the country had been
+missing. It is also the country's
+most self-suspicious instrument.
+It prices its examined's
+self-knowledge alongside its
+knowledge and finds the second
+wanting (1.2.880); it audits its
+own key against the examined's
+memory and certifies itself clean
+from the pattern of its scores
+(1.2.881). Its loose threads are
+filed with it: a total that
+claims four questions its splits
+cannot produce (91.1.4), an
+expert line built from other
+examinations' percentiles, and
+the four questions it opens —
+Q327 on the floor's shape, Q328
+on the unspent self-verdict, Q329
+on the unaudited key, Q330 on the
+inverted order.
+# 91.2.2 — Cluster placement
+
+AY EXTENDED — the cluster's ninth
+paper. The extension is made on
+the country's own definition, as
+the eight before it were: a fixed
+table of problems and verdicts,
+published as data and judging
+every work that reports against
+it. This work's deliverable is
+exactly such an artifact, and the
+broadest the country holds:
+fifty-seven subjects in one
+instrument (1.2.875), where the
+residents before it were single
+domains — a table transcribed, a
+contest's two years, an olympiad
+bench, a grader alone, a table
+audited, a coding set, a
+synthesis set, and a table whose
+key is worked. What the ninth
+resident adds is the union table
+and its instruments: the
+pretraining examination
+(1.2.876), the lopsided profile
+(1.2.877), the chance floor
+(1.2.878), the expert line
+(1.2.879), the unknowing examined
+(1.2.880) and the contamination
+audit (1.2.881); no foundation is
+laid and no held concept is
+revised. The infrastructure
+founding deferred at Chapter 83
+and declined at Chapters 84, 88,
+89 and 90 was reweighed under its
+restated condition — a work whose
+center of mass is apparatus
+itself, no table of its own — and
+declined a sixth time: this work
+ships a dataset and code, but its
+center of mass is the table
+entire, and its apparatus is a
+prompt template and an argmax
+over four tokens; the condition
+is not met.
+
+Cluster J was weighed a twentieth
+time, at length, and not joined.
+The work holds four candidate
+spendings of verdicts, and each
+misses the standing condition — a
+mechanism consulting a reference
+distinct from the judged object,
+for a verdict whose evidence lies
+beyond it, spent inside the
+judged computation (62.2.2,
+68.2.2) — at a different clause.
+The scoring argmax consults no
+reference at all: the examined's
+own label probabilities grade the
+examined, spent at grading, after
+the run — the shape the boundary
+has declined since the country's
+founding papers. The few-shot
+prompt puts a reference in the
+room — five answered examples of
+the subject precede every
+question — but it is spent as
+steering before the run, not as a
+verdict inside it: 77.2.2's line,
+held again. The calibration
+reading (1.2.880) compares the
+model's confidence against its
+accuracy, but the comparison is
+the examiners' analysis,
+performed on the work afterward
+and spent in no computation at
+all. And the contamination audit
+(1.2.881) consults the examined's
+memory as its reference, but its
+verdict is spent on the table's
+own standing, not inside any
+judged run. The weighing
+testifies on Q288 as narrowed at
+Chapter 84: the boundary holds at
+the locus even when the reference
+sits inside the prompt and the
+verdict is the examined's own
+confidence — and Q323's shape,
+spend the running verdict inside
+a generation, is untouched by
+anything here. 1.2.716 remains
+cluster J's only resident.
+
+The rest of the map, briefly. O,
+the pricing of judges: held apart
+— this work measures models
+against a line; its calibration
+reading prices the examined's
+self-knowledge, not a judge. AT:
+no trajectory is travelled,
+recurred or contrasted. AV:
+nothing is denoised; the few-shot
+prompt conditions the examined
+but guides no sampling process.
+AX: no mathematics is presented
+as strings; the table's questions
+are prose. AZ: no family reports
+itself; several laboratories'
+models are examined, none
+chronicled.
+# 91.3.1 — References
+
+Dan Hendrycks, Collin Burns,
+Steven Basart, Andy Zou, Mantas
+Mazeika, Dawn Song & Jacob
+Steinhardt, 'Measuring Massive
+Multitask Language
+Understanding', arXiv:2009.03300v3
+(v1 submitted 2020-09-07; v2
+2020-09-21; v3 revised 2021-01-12)
+— the version of record, being
+the record's latest; published at
+ICLR 2021 — read entire: the
+arXiv HTML (228,585 bytes, sha256
+6d3c8591cdaf73f68c864c38ab9d9a5d
+5462a27b00f5aedc7723142e92b79efa),
+its extracted text the held paper
+text (77,887 characters, sha256
+00950f6d5a6296661940952caa4d6945
+351b70cadf48f539a570bb707ef84323),
+its tables extracted by the
+pre-processor's own tables arm —
+the first kept entire with its
+cells, the second read as text
+against the held text where its
+counts are spent (91.1.3). The
+queue record: rank 37 of the
+reference frontier, cited by
+Chapter 56's paper in its
+bibliography — the book's account
+of that bibliography (56.3.1)
+already names this work at this
+rank; the record's fields carried
+the title, the byline and the
+year, with its arXiv ID null,
+before this pass, and stand
+completed at the marking with the
+identified version. Imports: none
+the book holds as filed works —
+the work stands on the era's
+model families and on the source
+examinations its questions were
+drawn from, none filed here; and
+its examination's neighbours in
+the book are the tables of
+Chapters 70, 75, 76, 88, 89 and
+90 and the instruments of
+Chapters 83 and 84, none of which
+it cites — it predates most of
+them. The filing's frontier: the
+work's thirty-two references
+classified entire by the named
+fallback after the pre-processor's
+references leg returned none —
+the bibliography is unnumbered,
+author–year — three in-queue
+(ranks 38, 41 and 42 of the
+frontier; the second of them
+first flagged probable by the
+fallback and
+hand-verified entire as a true
+match, the queue record's title
+carrying its venue suffix, which
+held the token overlap under the
+gate — same first author, year
+and title head), and twenty-nine
 new, would-be ranks 625 and
 onward; the walk's connection to
 this work remains inbound, from

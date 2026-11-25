@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "60dfa58f06bf748bf06c310855271cf4e959f8015628d926e0799d174e711f75"
+EXPECTED_SHA = "dc950c44218d781db9310ef7ea9a77e9c5b886b803f791a666437229a9a9c879"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
