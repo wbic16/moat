@@ -37064,6 +37064,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/73.1.6 — Paper 055 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; thirty-two of the thirty-three names occur nowhere in the built tracker before this chapter, the thirty-third standing there only as Paper 042's author and kept apart; in Will's Twitter archive the names are absent and 'Ouro' stands only inside 'Ouroboros'; the thirty-three authors are new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/74.1.3 — Paper 056 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (forty-four checks, forty-four exact, none at tension, none failing: the latency factors; the TruthfulQA, StrategyQA, GSM8K and FACTOR deltas; the exception cells; the bucket arithmetic; the MPT-7B transfer; the cross-table restatement counts), the reference count and the Appendix C win-counts standing as named hand fallbacks [verified]
 - 1.1.1/1.1.1/74.1.6 — Paper 056 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the six names occurs in the built tracker before this chapter, the surname standing there only for Chuang Tzu and the method's name only as this book's own citations of the work; in Will's Twitter archive the names and 'DoLa' are absent; the six authors are new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/75.1.3 — Paper 057 house check: the paper's printed arithmetic recomputed from the held text and the held dataset by Emise on 2026-11-25, by declaration through the house pre-processor (one hundred thirty-seven checks, one hundred thirty-seven exact, none at tension, none failing: the artifact census against Table 2 and Table 9; the answer-type census; the micro-average recomputations of Table 4's headline rows; the caveat arithmetic of Tables 5 and 8 and the five-times claim), the parquet census and the reference count standing as named hand fallbacks [verified]
+- 1.1.1/1.1.1/75.1.6 — Paper 057 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; none of the fourteen names occurs in the built tracker before this chapter, their surnames standing there only for other people; in Will's Twitter archive the names and 'OlympiadBench' are absent; the fourteen authors are new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -37824,6 +37826,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.754 — 1.2.754 — the random-layer control [attributed]
 - 1.1.1/1.1.1/1.2.755 — 1.2.755 — the repetition cost of contrast [attributed]
 - 1.1.1/1.1.1/1.2.756 — 1.2.756 — the internal-knowledge ceiling [attributed]
+- 1.1.1/1.1.1/1.2.757 — 1.2.757 — OlympiadBench, the bilingual multimodal olympiad benchmark [attributed]
+- 1.1.1/1.1.1/1.2.758 — 1.2.758 — the progressive problem [attributed]
+- 1.1.1/1.1.1/1.2.759 — 1.2.759 — the five-type answer contract [attributed]
+- 1.1.1/1.1.1/1.2.760 — 1.2.760 — the automatic scoring pipeline [attributed]
+- 1.1.1/1.1.1/1.2.761 — 1.2.761 — the expert solution annotation [attributed]
+- 1.1.1/1.1.1/1.2.762 — 1.2.762 — the bilingual split [attributed]
+- 1.1.1/1.1.1/1.2.763 — 1.2.763 — the difficulty gradient [attributed]
+- 1.1.1/1.1.1/1.2.764 — 1.2.764 — leakage minimization by transcription [attributed]
+- 1.1.1/1.1.1/1.2.765 — 1.2.765 — embedding deduplication [attributed]
+- 1.1.1/1.1.1/1.2.766 — 1.2.766 — the subfield annotation [attributed]
+- 1.1.1/1.1.1/1.2.767 — 1.2.767 — the unavailable-response removal [attributed]
+- 1.1.1/1.1.1/1.2.768 — 1.2.768 — incorrect judging [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -38231,6 +38245,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/74.2.1 — 74.2.1 — The amateur, found inside [attributed]
 - 1.1.1/1.1.1/74.2.2 — 74.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/74.3.1 — 74.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/75.1.1 — Paper 057 delta: OlympiadBench (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun) -- a benchmark artifact of 8,476 olympiad-level problems in mathematics and physics, English and Chinese, every problem carrying its expert solution, graded by a shipped automatic scoring pipeline over a five-type answer contract -- twelve concepts (1.2.757-1.2.768), no revision of held concepts, no foundation laid, no word coined, cluster AY extended (its second paper: the answer key grown to a table with solutions, annotations and its own grader), cluster J weighed and not joined (the pipeline's verdicts are spent at grading, after the judged computation ends; 1.2.716 remains J's only resident mechanism), Restructuring Pass #35 falling due in this taking-in (768 canonical concepts crossing the 760 line set at Pass #34; five merges weighed and held apart, no splits, none retired; next due Paper 060 or 780), two claims by receipt (the recomputed artifact census and averages at 75.1.3; the author check at 75.1.6), queue rank 21 of the reference frontier, leg 18 of the network walk and its fourth pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/75.1.2 — 75.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/75.1.4 — 75.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/75.1.5 — 75.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/75.2.1 — 75.2.1 — The table that shows its work [attributed]
+- 1.1.1/1.1.1/75.2.2 — 75.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/75.3.1 — 75.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
