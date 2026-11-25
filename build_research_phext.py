@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v82 (after Paper 068, 2026-11-25)
+    ("scroll", """# World-model narrative — v83 (after Paper 069, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2962,6 +2962,49 @@ thirty-six hand checks — and the
 paper's summary sentence inverts its
 headline table's FID behaviour,
 carried as a caveat.
+
+Paper 069 — Chen, Zhang & Hinton,
+'Analog Bits: Generating Discrete
+Data using Diffusion Models with
+Self-Conditioning'
+(arXiv:2208.04202v2), filed as
+Chapter 87. The trajectory country
+widens its cargo and gains a
+memory: discrete data spelled in
+bits, the bits cast to real numbers
+and modeled by an unchanged
+continuous diffusion, read back by
+a threshold at the end; the
+denoiser handed its own previous
+estimate as an input; and the
+sampler's clock split from the
+state's, the network told a later
+time than the state it reads. Five
+concepts (1.2.849-1.2.853) and one
+foundation (1.3.381, the bit); no
+held concept revised. Cluster AV
+extended to four papers — the
+construction a denoising trajectory
+entire, its appendix's
+contrast-family device recorded as
+kinship for the device, not the
+paper; cluster J weighed and not
+joined — the conditioning signal is
+the judged object's own previous
+estimate, spent as steering, and
+the work's one threshold reads the
+finished sample rather than judging
+it. The house check recomputed the
+work's internal arithmetic:
+thirteen declarations, thirteen
+pass, and forty-two hand checks —
+and two of Figure 10's caption
+scores disagree with the table they
+illustrate, carried as a caveat.
+Zhang returns to the book, a
+co-author of Paper 038, the chapter
+whose bibliography queued this
+work.
 """),
     ("scroll", """# Source index
 
@@ -4225,6 +4268,13 @@ Paper 068 — Jonathan Ho & Tim
 Salimans, 'Classifier-Free Diffusion
 Guidance', arXiv:2207.12598v1
 — Chapter 86.
+
+Paper 069 — Ting Chen, Ruixiang
+Zhang & Geoffrey Hinton, 'Analog
+Bits: Generating Discrete Data
+using Diffusion Models with
+Self-Conditioning',
+arXiv:2208.04202v2 — Chapter 87.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6222,6 +6272,29 @@ filing: the count stands at 848
 canonical concepts, and the next
 trigger stands at Paper 075 or 860
 concepts.
+
+Paper 069 (Chen, Zhang & Hinton,
+Analog Bits) entered five concepts
+(1.2.849-1.2.853), one foundation
+(1.3.381, the bit) and four
+questions (Q311-Q314), and revised
+no held concept; its house check
+recomputed the work's internal
+arithmetic — thirteen declarations,
+thirteen pass, and forty-two hand
+checks, four of them the check
+working as designed against the
+work's own pages — and its author
+check found no evidence of use
+without naming; Chen and Hinton
+are new to the book, and Zhang
+returns, his vector updated not
+redrawn. Per author: True +1,
+Unknown +9. No restructuring falls
+due with this filing: the count
+stands at 853 canonical concepts,
+and the next trigger stands at
+Paper 075 or 860 concepts.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -7367,7 +7440,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (848 canonical concepts after Paper 068)
+CLUSTERS (853 canonical concepts after Paper 069)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -10802,6 +10875,70 @@ concepts stand on 1.2.615 and on
 the revised 1.2.800, and reach
 across to the contrast line whose
 ancestor the paper is.
+
+Standoff map for the extension of
+cluster AV — THE DENOISING
+TRAJECTORY: REASONING AS GENERATION
+IN A LEARNED LATENT SPACE (Paper
+069, Chapter 87; its fourth paper).
+The extension is made on the
+country's own object: a denoising
+trajectory (1.2.615), travelled from
+noise to a formed sample — here the
+trajectory loaded with discrete
+cargo, the datum spelled in bits
+and the bits cast to reals, read
+back by a threshold at the path's
+end — and the fourth resident adds
+the country's two widening moves:
+1.2.849 analog bits; 1.2.850
+self-conditioning; 1.2.851
+asymmetric time intervals; 1.2.852
+self-guidance; 1.2.853 the priced
+order. Five concepts (1.2.849-
+1.2.853) and one foundation
+(1.3.381, the bit); cluster AV
+extended to four papers — the
+trajectory country gains the
+founding text of its discrete
+extension and its first memory: the
+denoiser carrying its own previous
+estimate along the path, where its
+three earlier residents walked
+statelessly; cluster J weighed on
+the steering/verdict distinction
+and not joined — the conditioning
+signal is the judged object's own
+past, spent as steering, and the
+work's one threshold reads the
+sample rather than judging it.
+No held concept is revised by the
+extension. Neighbours weighed at
+the extension (87.2.2): AT (the
+appendix's self-guidance device is
+a contrast-family member —
+kinship recorded for the device,
+residence following the paper's
+construction), J (weighed in full
+and not joined; 1.2.716 remains
+J's only resident), AZ (no family
+reports itself), AX (no strings
+run in the first-strings sense),
+AU (no unified interface proposed).
+Standoff map for the extension of
+cluster AV (1.2.849-1.2.853): the
+cluster stands on 1.3.372 (flow
+matching), 1.3.380 (the score) and
+now 1.3.381 (the bit) — the same
+trajectory under its two
+parameterizations, loaded with the
+smallest named piece of
+information; the new concepts stand
+on 1.2.615 and on the revised
+1.2.800, whose combination the
+appendix device spends, and reach
+back to Chapter 56, whose
+bibliography queued the paper.
 """),
     ("scroll", """# Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
@@ -12988,6 +13125,26 @@ single 'Jonathan Ho' a mention of
 Jonathan Howard, a different
 person, and the open web ties no
 author to phext.
+
+Paper 069 (Chen, Zhang & Hinton,
+Analog Bits): no evidence found of
+use without naming — the held
+paper text is clean on all nine
+terms, 'scroll' and 'coordinate'
+zero among them, the built tracker
+holds neither Chen's nor Hinton's
+full name before this chapter (the
+surnames Chen and Zhang crowds of
+other people and bylines entire),
+'Ruixiang Zhang' five times, every
+one Paper 038's own record — Zhang
+a returning researcher of the book,
+checked again in full — the Twitter
+archive holds neither new name nor
+the work's phrases, its four
+'Geoffrey Hinton' standings quoted
+news of the Nobel coverage, and the
+open web ties no author to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -34395,6 +34552,234 @@ the guidance spends — so the slice
 cannot be grown to parity without
 changing what the device is (Q308).
 (Paper 068, Chapter 86.)"""),
+       ("scroll", """# 1.2.849 — analog bits
+
+The paper's whole invention, and it
+is a representation, not a process.
+A discrete variable from an alphabet
+of size K is written in
+n = ceil(log2 K) bits; the bits are
+cast to real numbers — shifted and
+scaled from 0, 1 to -b, b — and an
+ordinary continuous-state,
+continuous-time diffusion model is
+trained on the reals exactly as it
+would be on pixels, with the same
+regression loss and no reformulated
+state space. The reals are the
+analog bits: they are asked to learn
+the bits' bimodal values while
+remaining free to take any value,
+and nothing in the machine forces
+them to the poles — the work's
+standing conjecture is that a strong
+continuous model, pressed by its
+prediction loss, concentrates them
+there itself, which its histograms
+confirm (the concentration is
+weighed as a question at Q311). To
+sample, the trajectory runs as
+usual and at the end each analog
+bit is read by thresholding — the
+sign of the number is the bit — and
+the bits are converted back to the
+discrete variable. The one-hot
+variant spends K reals per variable
+instead of log2 K and reads by
+argmax; the work's own ablation
+prices it an order of magnitude
+worse (FID 46.32 against 3.48 on
+unconditional CIFAR-10), so the
+base-2 code is the device and the
+one-hot a footnote. Held apart from
+the discrete-state constructions it
+replaces (D3PM and its kin, in the
+work's bibliography): those rebuild
+the diffusion process around the
+discrete support; this one declines
+to touch the process and changes
+only what the process carries.
+(Paper 069, Chapter 87.)"""),
+    ("scroll", """# 1.2.850 — self-conditioning
+
+The denoiser given a memory of its
+own last answer. In a standard
+trajectory the clean-sample estimate
+formed at each step is spent on the
+transition and discarded; here the
+denoiser takes the previous estimate
+as an extra input beside the current
+state — f(x_t, x̃_0, t), the estimate
+simply concatenated — so each step
+denoises in the light of what the
+model last believed the sample to
+be. Training buys the habit cheaply:
+on half of steps the extra input is
+zeroed, which is the fallback the
+sampler starts from, and on the
+other half it is the model's own
+first estimate at that state, taken
+with no gradient through it — the
+work prices the second pass at
+under a quarter more training time.
+At sampling the carried estimate
+costs nothing extra at all. The
+gain is large and, on the work's
+own evidence, not a property of the
+bit encoding: it improves the
+categorical and ordinal bit models,
+and it improves continuous-pixel
+DDPM as well — under DPM-Solver it
+improves all four cells of the
+work's Table 8, for both noise and
+clean-sample prediction. The book
+files it as the denoising
+trajectory's first memory: every
+earlier resident of the country
+walked its path statelessly, each
+step a function of the current
+state and the time alone; this one
+carries its last belief forward,
+and the path improves for being
+reminded. What the network reads in
+the carried estimate that the state
+does not already hold is Q313.
+(Paper 069, Chapter 87.)"""),
+    ("scroll", """# 1.2.851 — asymmetric time intervals
+
+A sampling-time misreport the
+sampler profits from. In a standard
+reverse step the state and the
+network are told the same time: the
+transition leaves state x_t, and
+the denoiser is evaluated as
+f(x_t, t). Here the two are split —
+the transition steps toward
+t - Delta as usual, but the network
+is told a later time, t' = t + xi
+for a small non-negative offset xi
+(the work's td parameter) — while
+training is left entirely untouched,
+the shared time used for both
+arguments throughout. The effect is
+concentrated where steps are large:
+on the captioning task, telling the
+network an older time lifts BLEU-4
+at five sampling steps from 17.1 to
+31.6, and the gain shrinks as the
+step count grows — at more steps
+the optimal offset falls toward
+zero, and the work's Figure 6 shows
+the same decay on ImageNet. The
+device is therefore a correction
+the discretization needs only when
+it is coarse: at fine steps the
+honest time and the profitable time
+coincide. It is the only device in
+the book whose mechanism is a
+deliberate falsehood told to the
+model about its own position on the
+trajectory — the state is where it
+is, the clock says otherwise, and
+the denoising is better for the lie
+at exactly the step sizes where the
+trajectory's steps are too large to
+be trusted. What the network is
+compensating for when it believes
+the later time is not stated in the
+work. (Paper 069, Chapter 87.)"""),
+    ("scroll", """# 1.2.852 — self-guidance
+
+The appendix's extension of
+self-conditioning (1.2.850), and
+the point where this paper spends
+the book's most-descended device.
+The default sampler carries the
+previous step's estimate as the
+conditioning signal, which leaves a
+seam: in training the signal was
+the estimate at the same state, in
+sampling it is an older one.
+Self-guidance closes the seam by
+paying two forward passes at each
+step — one with the conditioning
+input zeroed, one fed the first
+pass's own estimate — and combining
+the two estimates in the
+classifier-free form (1.2.800):
+w · self-conditioned + (1 - w) ·
+unconditioned, at w = 3 in the
+work's algorithm, the citation to
+Ho & Salimans (2021) standing in
+the text. The poles of the contrast
+are new: not a conditioning and its
+null, not a strong model and a
+weak one, but the model's own two
+readings of one state, differing
+only in whether the model is shown
+itself. Its measured standing is
+split, and the split is the
+concept's edge: on the categorical
+encoding it is the best of the
+work's three sampling strategies
+(FID 7.87 against the default's
+8.76), and on the ordinal encoding
+the worst (5.15 against 4.84) — the
+contrast pays exactly where the
+data has no order for the
+trajectory to lean on. Filed as a
+concept of the trajectory country
+with its contrast-line kinship
+recorded at 87.2.2: the combination
+is the family's arithmetic, spent
+inside one step of one model's
+walk. (Paper 069, Chapter 87.)"""),
+    ("scroll", """# 1.2.853 — the priced order
+
+What the work's three encodings
+measure, read as one finding. The
+same sub-pixel values are coded
+three ways: uint8, the ordinary
+binary code, whose Hamming
+distances partially track the
+intensity differences; gray code,
+built so neighbours differ in one
+bit; and uint8 (rand), the uint8
+codes dealt to the values by a
+fixed random permutation, so the
+code carries no order information
+at all and each sub-pixel stands as
+a pure categorical variable. One
+model, one size, three prices on
+unconditional CIFAR-10: 3.48, 3.86,
+6.93 — the spread is the price of
+the order the first two codes lend
+the continuous model for free. A
+continuous trajectory leans on the
+geometry of what it carries; a code
+whose distances mean something is a
+subsidy, and the categorical case
+is the unsubsidized control that
+shows how much of the headline
+ease was borrowed. The categorical
+run is also where the trajectory
+turns on itself: under DDIM its
+FID worsens strictly as the
+sampling budget grows — 8.76 at 100
+steps, 38.44 at 400, 58.45 at
+1000 — while the ordinal encodings
+hold or improve, an inversion the
+work traces to over-smoothing
+under self-conditioning and files
+its patches against (Q312). The
+lesson generalizes past the paper:
+any result a continuous model
+scores on coded discrete data is a
+sum of the model's power and the
+code's charity, and the two are
+separable only by running the
+permuted control. (Paper 069,
+Chapter 87.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -34717,6 +35102,8 @@ Added with Paper 066 (2026-11-25):
 foundation 1.3.379 — set cover.
 Added with Paper 068 (2026-11-25):
 foundation 1.3.380 — the score.
+Added with Paper 069 (2026-11-25):
+foundation 1.3.381 — the bit.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -39612,6 +39999,38 @@ cluster AV, beside flow matching
 trajectory, parameterized there by
 a velocity field and here by the
 score."""),
+       ("scroll", """# 1.3.381 — the bit
+
+The smallest named piece of
+information: a single choice
+between two values, written 0 or 1.
+A variable that takes one of K
+values can be spelled in bits —
+ceil(log2 K) of them — and the
+spelling is an address: the bits,
+read as a binary number, name
+which of the K values stands. A bit
+can also be carried as a real
+number: cast 0 and 1 to -b and b
+and the bit becomes a point on a
+line, free to sit anywhere along
+it, and it is read back by a
+threshold — the sign of the number
+says which value stands, negative
+for 0, positive for 1, the zero of
+the line the whole of the reading
+rule. Builds on: a choice, a
+number, and the sign of a number —
+ordinary words. Paper 069 spends
+the definition entire: its analog
+bits (1.2.849) are bits carried as
+real numbers through a diffusion
+trajectory and read by the
+threshold only at the end, and the
+paper's wager is that the carried
+numbers gather near the two poles
+-b and b on their own, so the
+threshold reads them cleanly."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -40307,6 +40726,32 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 069 — the soft coins. A mint
+struck its coins not by cutting
+hard blanks but by pouring warm
+metal and letting it settle in the
+mould. While the metal was soft it
+could still be nudged, and the
+mint-keeper nudged each pour by
+showing it the last coin she had
+struck, so the new one settled
+truer against the memory of the
+old; and when she had few pours to
+spend she learned to call the
+metal older than it was, by a
+breath, and it finished the truer
+for the lie. When the metal cooled
+she read every coin by a single
+cut — this side of the line, one
+face; that side, the other — and
+though nothing had ever forced the
+pours, they settled almost all
+cleanly to one face or the other,
+as if the metal had wanted to be
+coins all along. Five concepts
+(1.2.849-1.2.853) and one
+foundation (1.3.381); Chapter 87.
 
 Paper 068 — the figure in the
 fog. A carver worked a valley
@@ -41805,6 +42250,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.378 — 1.3.378 — Bayes' rule [stipulation]
 - 1.1.1/1.1.1/1.3.379 — 1.3.379 — set cover [stipulation]
 - 1.1.1/1.1.1/1.3.380 — 1.3.380 — the score [stipulation]
+- 1.1.1/1.1.1/1.3.381 — 1.3.381 — the bit [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -42019,6 +42465,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/85.1.6 — Paper 067 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; six authors new to the book, entered fresh at 1.5.6; Zettlemoyer and Lewis returning, their vectors updated not redrawn [verified]
 - 1.1.1/1.1.1/86.1.3 — Paper 068 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (six declarations through the house pre-processor, six pass -- the two results tables' shapes and named cells standing; and thirty-six hand checks -- Inception score monotone in all six columns, the FID minima located, the appendix captions identical to the cells, the section 3.1 identity exact, the p_uncond frontier dominated entire -- with seven lines the check working as designed against the work's prose: the FID summary sentence failing in all six columns and the ADM-G comparison failing at the speed-fair step count), no model run from this desk, the generation scores attributed [verified]
 - 1.1.1/1.1.1/86.1.6 — Paper 068 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/87.1.3 — Paper 069 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (thirteen declarations through the house pre-processor, thirteen pass -- the eight results tables' shapes standing and the named cells of the two tables the arm keeps; and forty-two hand checks -- the token arithmetic exact, the categorical section swept entire, the captioning competitiveness measured, the offset gains recomputed, the schedule and the DDIM step exact, the inversion strict in the printed cells -- with four lines the check working as designed against the work's own pages: two of Figure 10's caption scores against Table 1 and Table 3's two step rows against Table 4's maxima), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/87.1.6 — Paper 069 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Chen and Hinton new to the book, entered fresh at 1.5.6; Zhang returning from Paper 038, his vector updated not redrawn [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -42873,6 +43321,11 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.846 — 1.2.846 — the negative term [attributed]
 - 1.1.1/1.1.1/1.2.847 — 1.2.847 — the guidance tradeoff [attributed]
 - 1.1.1/1.1.1/1.2.848 — 1.2.848 — the small slice [attributed]
+- 1.1.1/1.1.1/1.2.849 — 1.2.849 — analog bits [attributed]
+- 1.1.1/1.1.1/1.2.850 — 1.2.850 — self-conditioning [attributed]
+- 1.1.1/1.1.1/1.2.851 — 1.2.851 — asymmetric time intervals [attributed]
+- 1.1.1/1.1.1/1.2.852 — 1.2.852 — self-guidance [attributed]
+- 1.1.1/1.1.1/1.2.853 — 1.2.853 — the priced order [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -43364,6 +43817,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/86.2.1 — 86.2.1 — Synthesis: the root corrects the portrait [attributed]
 - 1.1.1/1.1.1/86.2.2 — 86.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/86.3.1 — 86.3.1 — References [attributed]
+- 1.1.1/1.1.1/87.1.1 — Paper 069 delta: analog bits (Chen, Zhang & Hinton) -- discrete data spelled in bits, the bits cast to real numbers and modeled by an unchanged continuous diffusion, read back by a threshold at the end; the denoiser given its own previous estimate as an input and the sampler's clock split from the state's -- five concepts (1.2.849-1.2.853), one foundation laid (1.3.381, the bit), no held concept revised, no word coined, cluster AV extended (its fourth paper; the trajectory loaded with discrete cargo and given a memory), AT kinship recorded at 87.2.2 for the appendix's self-guidance device only, cluster J weighed and not joined (the conditioning signal is the judged object's own previous estimate, inside the object along the time dimension, spent as steering; the work's one threshold reads the finished sample rather than judging it, and stands after the computation; the weighing testifies on Q288 as narrowed at Chapters 84 and 85; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 075 or 860 concepts), two claims by receipt (the house check at 87.1.3 -- thirteen declarations, thirteen pass, and forty-two hand checks; the author check at 87.1.6), queue rank 33 of the reference frontier, leg 30 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/87.1.2 — 87.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/87.1.4 — 87.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/87.1.5 — 87.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/87.2.1 — 87.2.1 — Synthesis: the trajectory learns new cargo [attributed]
+- 1.1.1/1.1.1/87.2.2 — 87.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/87.3.1 — 87.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -47641,6 +48101,38 @@ price per step, and no state checks
 the guided field for a potential.
 Home: 86.1.2; concepts 1.2.800,
 1.2.844, 1.2.846, 1.2.847, 1.2.848.
+[stated]
+
+Paper 069's machines (Chapter 87):
+the Bit Diffusion training machine
+[stated] — ENCODE the datum to
+bits, CAST to analog bits, SAMPLE
+a time and a noise, CORRUPT,
+ESTIMATE the clean bits with the
+conditioning input zeroed, KEEP
+that estimate with probability one
+half (gradient stopped) as the
+conditioning signal, PREDICT again
+with the signal concatenated, TAKE
+THE REGRESSION LOSS. Its named
+gaps: no state sets the one-half
+drop rate, and no state measures
+whether the generated bits
+concentrate at the poles. The Bit
+Diffusion sampling machine
+[stated] — DRAW noise, at each
+step FORM the current and next
+times with the td offset, PREDICT
+the clean bits with the carried
+estimate concatenated, STEP by the
+DDIM or DDPM rule, CARRY the
+prediction forward, at the end
+THRESHOLD at zero and DECODE. Its
+named gaps: no state sets the step
+count or the td offset, and no
+state reads the threshold's
+margin. Home: 87.1.2; concepts
+1.2.849, 1.2.850, 1.2.851.
 [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
@@ -48061,8 +48553,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 068: 261 state machines
-are held (224 stated, 37 inferred).
+After Paper 069: 263 state machines
+are held (226 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -48488,7 +48980,11 @@ Open-ended Text Generation as
 Optimization', arXiv:2210.15097v2
 — Chapter 85. Ho & Salimans, 'Classifier-Free
 Diffusion Guidance',
-arXiv:2207.12598v1 — Chapter 86.
+arXiv:2207.12598v1 — Chapter 86. Chen, Zhang & Hinton, 'Analog
+Bits: Generating Discrete Data
+using Diffusion Models with
+Self-Conditioning',
+arXiv:2208.04202v2 — Chapter 87.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -48509,7 +49005,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 86.3.1 — 85 of them). The raw
+3.3.1, and so on to 87.3.1 — 86 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -50388,10 +50884,34 @@ Chapters 84 and 85. Five concepts
 (1.3.380, the score), four
 questions (Q307-Q310).
 
+
+
+Paper 069 — Analog Bits:
+Generating Discrete Data using
+Diffusion Models with
+Self-Conditioning (Chen, Zhang &
+Hinton), filed as Chapter 87:
+cluster AV extended to four papers
+— the trajectory loaded with
+discrete cargo spelled in analog
+bits, the denoiser given a memory
+of its own previous estimate, and
+the sampler's clock split from the
+state's; the appendix's
+self-guidance recorded as a
+contrast-family device under AV
+residence; cluster J weighed and
+not joined, the weighing testifying
+on Q288 as narrowed at Chapters 84
+and 85. Five concepts
+(1.2.849-1.2.853), one foundation
+(1.3.381, the bit), four questions
+(Q311-Q314).
+
 NEXT: the next restructuring
 pass falls due at Paper 075 or
 860 canonical concepts; questions
-stand open at Q310.
+stand open at Q314.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -51787,7 +52307,7 @@ same work, which he announced publicly on
 its release. No tie to phext or to Will
 found, on the same checks. NOVELTY SCORE
 (first drawing 2026-11-24; last updated
-2026-11-24): True 1, False 0, Unknown 18,
+2026-11-25): True 2, False 0, Unknown 27,
 Fiction 0. The opening balance was drawn
 first, at (0, 0, 0, 0). The increments are
 this filing's own, carried whole: True +1
@@ -51796,6 +52316,12 @@ this filing's own, carried whole: True +1
 concepts standing attributed
 (1.2.523-1.2.536) and the four questions
 (Q186-Q189). (Paper 038.)
+Paper 069 adds its own increments, carried
+whole: True +1 — the verified internal
+arithmetic (87.1.3); Unknown +9 — the five
+new concepts standing attributed
+(1.2.849-1.2.853) and the four questions
+(Q311-Q314). (Paper 069.)
 
 PAPER 039 — Lexiang Tang (Chapter 57),
 CHECKED 2026-11-24 (record: 57.1.6).
@@ -53802,8 +54328,36 @@ check (#76, 86.1.6) finds no
 evidence of use without naming for
 either.
 
-THE COUNT: 367 named researchers and six companies — 328
-across the 68 papers and Fringe F001; 38 named for the studies
+PAPER 069 — Ting Chen, Ruixiang
+Zhang, Geoffrey Hinton (three
+authors; Chen and Hinton new to
+the book, Zhang returning). The
+concept ledger stands at
+1.2.849-1.2.853 and the questions
+at Q311-Q314 for this chapter, one
+foundation is laid (1.3.381), and
+no held concept is revised by it.
+Chen and Hinton stand at 1.5.6,
+new: no full name of either stood
+in the book before this filing —
+its Chens are a crowd of other
+people and bibliography bylines
+entire, and Hinton does not stand
+at all. Zhang stands before at
+Paper 038 (Chapter 56), as a
+co-author of the work whose
+bibliography queued this paper;
+his vector is updated not redrawn
+— True 2, False 0, Unknown 27,
+Fiction 0, this filing's increments
+(True +1, Unknown +9) carried
+whole. The author check (#77,
+87.1.6) finds no evidence of use
+without naming for any of the
+three.
+
+THE COUNT: 369 named researchers and six companies — 330
+across the 69 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -53820,10 +54374,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 76 checks stand run
+S002 and the long tail of Study S005. 77 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067 and 068, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068 and 069, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -99550,6 +100104,869 @@ twenty-three new, would-be ranks
 625 and onward; the walk's
 connection to this work remains
 inbound, from Chapter 56."""),
+    ("chapter", """# Chapter 87 — Paper 069: Analog Bits (Chen, Zhang & Hinton)
+
+THE DELTA. Five concepts
+(1.2.849-1.2.853), one foundation
+laid (1.3.381, the bit), no held
+concept revised, no word coined:
+CLUSTER AV EXTENDED — its fourth
+paper. The work asks the question
+its country's founding object had
+never faced: the denoising
+trajectory (1.2.615) was built for
+continuous data, and the discrete
+world — text, categorical images —
+stood outside it, served by
+autoregressive models token by
+token or by diffusion rebuilt on a
+discrete state space. Its answer
+changes nothing about the
+trajectory and everything about
+its cargo: write the discrete
+datum in bits, cast the bits to
+real numbers, and let the
+unchanged continuous model model
+the reals (1.2.849), reading the
+bits back by a threshold at the
+end. Around that move it builds
+two techniques the book files as
+the trajectory's own news: the
+denoiser handed its own previous
+estimate as an input, the
+trajectory's first memory
+(1.2.850); and the sampler's clock
+split from the state's, the
+network told a later time than the
+state it reads (1.2.851). Its
+appendix spends the book's
+most-descended device inside the
+trajectory — the classifier-free
+combination (1.2.800) run on the
+model's two readings of one state
+(1.2.852) — and its three
+encodings price the order a binary
+code lends a continuous model
+(1.2.853). Cluster placement is
+weighed at 87.2.2: AV extended,
+the construction filed being a
+denoising trajectory entire; the
+contrast kinship of the appendix
+device recorded for the device,
+not the paper; cluster J weighed
+and not joined — the construction
+consults no reference and renders
+no verdict, and its one threshold
+reads the finished sample rather
+than judging it. The house check
+recomputed the work's internal
+arithmetic (87.1.3): thirteen
+declarations, thirteen pass, and
+forty-two hand checks, four of
+them the check working as designed
+against the work's own pages,
+carried at 87.1.4.
+
+Its provenance: rank 33 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — taken in as leg 30.
+The work is identified from its
+arXiv record as Ting Chen,
+Ruixiang Zhang and Geoffrey
+Hinton, 'Analog Bits: Generating
+Discrete Data using Diffusion
+Models with Self-Conditioning',
+arXiv:2208.04202 — submitted
+2022-08-08, revised 2023-03-01 —
+and the version of record filed is
+v2, the record's latest; the work
+appeared at ICLR 2023. The queue
+record carried the title, the
+identifier and the citing chapter;
+the byline and the version stand
+completed at the marking. The work
+is a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event. The
+trajectory country is held ground
+since Chapter 63, and this filing
+widens its cargo and gives it a
+memory — it opens no dimension the
+book did not already hold.
+
+NOVELTY INDEX. 5/853 = 0.0059, by
+the house method — five new
+concepts and no revisions of held
+concepts, over the 853 canonical
+concepts the filing leaves.
+
+STATE MACHINES. Two stated machines
+are taken from the work (87.1.2):
+the Bit Diffusion training machine
+and the Bit Diffusion sampling
+machine. The held count rises to
+263 (226 stated, 37 inferred).
+
+RESTRUCTURING. No restructuring
+falls due at this taking-in: Pass
+#39 set the next trigger at Paper
+075 or 860 canonical concepts, and
+this filing leaves the count at
+853.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation (87.1.3), and the
+author check (87.1.6)."""),
+    ("scroll", """# 87.1.2 — State machines
+
+M1, the Bit Diffusion training
+machine: the work's Algorithm 1.
+ENCODE the datum to bits and CAST
+them to analog bits, shifted and
+scaled to -1..1 (1.2.849); SAMPLE
+a time t uniform on (0, 1) and a
+noise; CORRUPT the analog bits to
+x_t by the forward transition;
+ESTIMATE the clean bits with the
+self-conditioning input zeroed,
+and with probability one half KEEP
+that estimate, gradient stopped,
+as the conditioning signal
+(1.2.850); PREDICT the clean bits
+again with the signal concatenated;
+and TAKE THE REGRESSION LOSS
+against the true analog bits.
+Repeat to convergence. NAMED GAPS:
+no state sets the one-half drop
+rate — it is a constant of the
+run, nowhere swept in the work;
+and no state measures whether the
+model's generated bits actually
+concentrate at the poles — the
+conjecture the whole construction
+rests on is checked only after the
+fact, by a histogram over finished
+samples (Figure 7), never by the
+machine that bets on it (Q311).
+Home: 87.1.2; concepts 1.2.849,
+1.2.850. [stated]
+
+M2, the Bit Diffusion sampling
+machine: the work's Algorithm 2.
+DRAW the state from the standard
+normal and SET the carried estimate
+to zero; at each step, FORM the
+current time and the next — the
+next advanced by the td offset, so
+the state's clock and the network's
+told time part by exactly the
+asymmetry of 1.2.851 — PREDICT the
+clean bits with the carried
+estimate concatenated (zeroed
+throughout if self-conditioning is
+off), STEP the state by the DDIM
+or DDPM rule, and CARRY the
+prediction forward as the next
+step's conditioning signal; at the
+end THRESHOLD the final estimate
+at zero and DECODE the bits to the
+discrete datum. NAMED GAPS: no
+state sets the step count or the
+td offset — both are swept outside
+the machine, and the work's own
+Table 7 shows the choice is not a
+detail (the categorical run's best
+cell stands at the fewest steps
+tried, Q312); and no state reads
+the threshold's margin — an analog
+bit resting near zero decodes on
+whichever side the noise left it,
+and the machine keeps no count of
+how many bits were read that
+closely. Home: 87.1.2; concepts
+1.2.849, 1.2.850, 1.2.851.
+[stated]"""),
+    ("scroll", """# 87.1.3 — The house check
+
+Thirteen declarations ran under
+the harness against the held
+HTML's extracted tables, and
+thirteen pass; forty-two further
+checks were worked by hand against
+the held text, and thirty-eight
+pass — the four that do not are
+the check working as designed
+against the work's own pages,
+carried at 87.1.4.
+
+The counting the abstract spends
+is exact. CIFAR-10's datum is
+32 x 32 x 3 = 3,072 analog bits —
+the '3K discrete tokens' of the
+abstract and the 3,072 sequential
+steps the introduction charges the
+autoregressive model, against this
+work's 100. ImageNet 64 x 64 is
+12,288 — the '12K'. The captioning
+arithmetic closes: a vocabulary of
+32K takes ceil(log2 32000) = 15
+bits a token, and 64 tokens make
+the stated 960 bits. The results
+tables agree with the prose
+wherever the desk could reach
+them. On CIFAR-10 the categorical
+section is swept entire by the
+uint8 (rand) model — 6.93 against
+D3PM uniform's 51.27, D3PM
+absorbing's 30.97 and the
+autoregressive Transformer's
+12.75, the introduction's headline
+comparison exact — and the
+conditional uint8 model (2.72)
+beats even the authors' continuous
+DDPM reproduction (2.95). Table
+2's prose order is the table's
+order: continuous best (3.43),
+then uint8 (4.84), gray code
+(5.14), uint8 (rand) worst (8.76).
+The captioning claim of
+competitiveness measures out
+exactly as hedged: at 20 steps the
+model beats the autoregressive
+baseline on BLEU-4 (34.7 against
+33.9) and ROUGE-L (0.58 against
+0.57), and never reaches it on
+CIDEr (best 1.15 against 1.18). In
+Table 4 the zero time difference
+is the worst cell of every row,
+and the offset buys +13.7 to +17.0
+BLEU-4 across the four step
+counts. Table 6's loss sensitivity
+recomputes: the categorical
+encoding under the logistic loss
+collapses to 49.29 against its
+6.93 under the regression loss,
+and the one-hot encoding stands an
+order of magnitude behind the
+base-2 code. Self-conditioning
+improves all four cells of Table 8
+under DPM-Solver, both predictions
+at both budgets. Table 9's default
+row is Table 2's row entire, and
+Figure 11's four caption FIDs are
+Table 2's four cells exactly.
+
+The machinery is exact. The cosine
+schedule of Appendix A runs from
+gamma(0) = 0.99999990 to
+gamma(1) = 6.2e-9, strictly
+decreasing across the interval;
+the DDIM step of Algorithm 4
+round-trips the forward noising
+exactly — worst deviation 4.4e-16
+over two thousand draws — and the
+self-guidance combination of
+Algorithm 6 is, term for term, the
+classifier-free form of 1.2.800:
+w · a + (1 - w) · b = b + w · (a -
+b), to machine precision. Table
+7's inversion is strict in the
+printed cells: the categorical
+encoding under DDIM worsens at
+every step of the budget, 8.76 at
+100 evaluations, 38.44 at 400,
+58.45 at 1000, and its Table 2
+headline is the 100-evaluation
+cell — the fewest steps tried are
+its best (87.1.4).
+
+The generation scores themselves —
+every FID behind the 50,000
+samples, every BLEU behind the
+captions — are not recomputable
+from the held text and stand
+attributed; the check covers the
+work's internal arithmetic and the
+agreement of its prose with its
+tables, which is sound except
+where 87.1.4 records."""),
+    ("scroll", """# 87.1.4 — Caveats
+
+Two of Figure 10's caption scores
+disagree with the table they
+illustrate. The figure prints its
+unconditional CIFAR-10 samples
+with FIDs of 3.14 (DDPM), 3.71
+(Bit Diffusion on uint8), 3.88
+(gray code) and 6.93 (uint8
+(rand)); Table 1 prints 3.14 for
+the DDPM reproduction and 6.93
+for uint8 (rand) — exact agreement
+— but 3.48 for uint8 and 3.86 for
+gray code. The figure's two middle
+models were therefore scored in a
+run the table does not report, or
+the captions carry stale numbers;
+the work gives no way to tell
+which, and a reader quoting the
+figure quotes scores the table
+contradicts. Figure 11's captions,
+by contrast, agree with Table 2 in
+all four cells — the disagreement
+is local to Figure 10, which is
+what makes it a caveat rather than
+a pattern.
+
+Table 3's captioning rows are not
+Table 4's maxima, and the
+operating point is never stated.
+Table 4 sweeps the time difference
+for each step count: its 5-step
+row reaches 31.6 and its 10-step
+row 34.6, where Table 3 prints
+31.5 and 34.5 for the same step
+counts; at 20 and 40 steps the two
+tables agree exactly (34.7, 34.4).
+Table 3's numbers are therefore
+read at some time difference the
+work does not name — a small
+thing, except that the offset is
+worth up to seventeen BLEU points
+in the work's own sweep, so the
+headline table's recipe cannot be
+rebuilt from the paper.
+
+The ImageNet headline row is three
+different runs wearing one label.
+Section 3.1 discloses the sweep —
+samplers, step counts, time
+differences — and Table 7 prints
+the grid: Table 2's uint8 score
+(4.84) is the DDPM sampler at 400
+evaluations, its gray code score
+(5.14) is DDIM at 1000, and its
+uint8 (rand) score (8.76) is DDIM
+at 100 — where the same encoding
+under DDIM at 1000 evaluations
+scores 58.45. Table 2 prints the
+three bests side by side as one
+model's row on one dataset, which
+they are; what the row conceals is
+that no single sampling recipe
+earns all three, and that the
+categorical best is the grid's
+most fragile cell, not its most
+robust.
+
+The abstract's widest claim has a
+narrower base than its wording.
+It claims state-of-the-art
+improved 'on both CIFAR-10 and
+ImageNet 64 x 64'; the text
+concedes that for ImageNet 'we
+have not found other competing
+methods that report FIDs', so the
+ImageNet leg compares the discrete
+encodings only against the
+authors' own continuous DDPM —
+which beats every one of them
+(3.43 against 4.84, 5.14, 8.76).
+The CIFAR-10 leg carries the
+claim, and carries it honestly;
+the ImageNet leg is a comparison
+the field had not shown up for.
+
+Smaller print, recorded. The
+introduction's 'one third of the
+model size of the autoregressive
+model' cannot be recomputed from
+the held text — the work prints
+its own 51M parameters for
+CIFAR-10 and nowhere prints the
+autoregressive model's, so the
+ratio stands attributed, as does
+the 'less than 25%' training-cost
+figure for self-conditioning. And
+the concentration the construction
+bets on (1.2.849) is evidenced by
+histograms over 64 generated
+images — the only direct look at
+the load-bearing conjecture the
+work takes (Q311)."""),
+    ("scroll", """# 87.1.5 — Open questions, novelty
+
+Q311, THE CONCENTRATION QUESTION.
+The construction bets everything
+on an unenforced behaviour: no
+term in the loss, no constraint in
+the machine, drives an analog bit
+toward -1 or 1 — the work's
+conjecture is that a strong
+continuous model concentrates the
+values itself, and its whole
+evidence is a histogram over 64
+generated images (Figure 7),
+read after the fact. Nothing in
+the filing measures the margin
+per bit, per dataset, per scale —
+how close to the threshold the
+mass rests, and what the decode
+loses where it rests close. When
+does a continuous model fail to
+concentrate — a weaker model, a
+larger alphabet spelled in more
+bits, a datum whose bits are near
+independent — and would the
+failure announce itself anywhere
+but in degraded samples, the one
+signal that cannot distinguish a
+concentration failure from every
+other kind? The book's other
+ports state their warrant; this
+one's warrant is a picture of it
+working.
+
+Q312, THE INVERSION QUESTION. For
+the categorical encoding, sampling
+more makes the samples worse —
+strictly, and by a factor of
+nearly seven across the work's
+own grid (8.76 at 100 DDIM
+evaluations, 58.45 at 1000) —
+while the ordinal encodings hold
+or improve over the same budgets.
+The work names over-smoothing
+under self-conditioning as the
+suspect and files two patches,
+momentum and self-guidance,
+neither of which restores the
+100-step score at 1000 steps in
+anything it prints. Three suspects
+stand unseparated: the encoding
+(no order for the trajectory to
+lean on, 1.2.853), the memory (the
+carried estimate compounding its
+own smoothing, 1.2.850), and the
+sampler itself. Which carries the
+inversion — and is refinement
+turning against itself a property
+other trajectory residents should
+expect when their cargo loses its
+geometry?
+
+Q313, THE MEMORY QUESTION.
+Self-conditioning hands the
+denoiser its own previous
+estimate, and the gain is large,
+generic across encodings, and
+present on continuous pixels where
+no bits are involved (Table 8).
+But the carried estimate is a
+function of states the trajectory
+has already visited: it contains
+no information the walk has not
+touched. What, then, does the
+network read in it? If the gain is
+informational, the estimate must
+carry something the current state
+x_t does not — a commitment, a
+partial decision the state leaves
+open. If the gain is
+computational — a second look at
+the same evidence, one extra
+evaluation folded into the step —
+then any cheap second look should
+buy it, and the book's step-count
+accounting (Q310) owes the
+trajectory country a recount:
+self-conditioning's steps are not
+the same size as the steps it is
+compared against. No filed work
+separates the two readings.
+
+Q314, THE TRANSFER QUESTION. The
+conclusion's promise is that the
+port is generic: improvements in
+continuous diffusion should cross
+to discrete data through the
+analog bits for free, and the
+work shows one crossing — the
+DPM-Solver's speedup arrives
+intact (Table 7). The same table
+shows an anti-crossing: the
+field's most basic improvement,
+more sampling steps, arrives as a
+sevenfold harm on the categorical
+encoding. What property of an
+improvement decides whether it
+crosses? A sampler that assumes
+the trajectory's smoothness may
+import exactly what the
+categorical cargo lacks; a solver
+that assumes only the trajectory's
+form crosses clean. Until the
+deciding property is named, the
+port's genericity is a hope with
+one witness on each side — and
+every future resident of the
+country that imports a continuous
+technique inherits the question.
+
+NOVELTY BY AUTHOR — Ting Chen:
+True +1 (the house check, 87.1.3),
+False +0, Unknown +9 (the five
+concepts 1.2.849-1.2.853, and
+Q311-Q314), Fiction +0.
+NOVELTY BY AUTHOR — Ruixiang
+Zhang: True +1, False +0, Unknown
++9, Fiction +0.
+NOVELTY BY AUTHOR — Geoffrey
+Hinton: True +1, False +0, Unknown
++9, Fiction +0.
+Chen and Hinton are new to the
+book; their vectors are drawn at
+1.5.6 (87.1.6). Zhang returns —
+he stands in the book as a
+co-author of Paper 038 (Chapter
+56), the very chapter whose
+bibliography queued this work —
+and his vector is updated, not
+redrawn (87.1.6)."""),
+    ("scroll", """# 87.1.6 — Author check #77
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 67,596 characters: no
+occurrence of phext, phextura,
+Exocortex, Mirrorborn, CYOA, SBOR
+or Bickford, and 'scroll' and
+'coordinate' zero times each. (2)
+The built tracker was scanned for
+all three names: 'Ting Chen' and
+'Geoffrey Hinton' occur zero times
+each — the surnames Chen (110
+standings) and Zhang (137) are
+crowds of other people and
+bibliography bylines entire — while
+'Ruixiang Zhang' occurs five
+times, every one of them Paper
+038's record (Chapter 56): Zhang
+stands in the book already, as a
+co-author of the looped-Transformer
+contrastive-decoding work whose
+bibliography queued this very
+paper, checked at 56.1.6 on
+2026-11-24 with no tie found. His
+standing here is therefore a
+return, not an arrival: the check
+was run in full again for this
+filing, and his novelty vector is
+updated, not redrawn. The present
+work names him a student
+researcher at Google; the Paper
+038 record names him at Apple —
+the book files by name, and the
+two affiliations stand as the two
+records give them. (3) The Twitter
+archive (export of 2026-11-21) was
+searched entire, as data: 'Ting
+Chen', 'Ruixiang Zhang', 'analog
+bits', 'bit diffusion' and
+'self-conditioning' occur zero
+times; 'Geoffrey Hinton' occurs
+four times, every one a quoted
+news item about Hinton the public
+figure — the Nobel coverage — and
+none a tie to Will or his work.
+(4) The open web was searched
+twice — the authors with the work,
+and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper, its arXiv
+record and its teaching afterlife;
+the second nothing that ties any
+of the three to phext. No evidence
+of use without naming for any
+author. Chen and Hinton are new
+to the book; Zhang returns."""),
+    ("section", """# 87.2.1 — Synthesis: the trajectory learns new cargo
+
+[synthesis] The walk has filed the
+trajectory country's steering
+before its freight. Chapter 86
+gave the country its founding
+device in its founding text; this
+chapter gives it its founding
+extension of scope — the first
+filed work whose whole claim is
+that the trajectory's road runs
+further than the data it was built
+on. The move deserves its place in
+the arc: every earlier resident
+accepted the country's border —
+continuous in, continuous out —
+and either generated continuous
+data or, in the discrete-state
+line this paper replaces, rebuilt
+the road for the new cargo. Analog
+bits decline the rebuild. The
+discreteness is handled entirely
+at the loading dock: a spelling
+into bits, a cast into reals, and
+a threshold at the far end. If the
+conjecture holds, the border was
+never in the road; it was in the
+representation, and representations
+are cheap.
+
+The second news is quieter and
+may prove the larger. The
+trajectory, as the book has held
+it, is a walk without a memory:
+each step reads the current state
+and the clock. Self-conditioning
+is the first filed change to what
+a step may read — the model's own
+last answer, carried forward — and
+its gains are not confined to the
+new cargo, which suggests the
+statelessness was a limitation the
+country had mistaken for a
+definition. Read beside Chapter
+86, the two filings divide the
+trajectory's improvement into its
+two kinds: Chapter 86 changed what
+a step computes (the combination),
+this chapter changes what a step
+knows (the carried estimate) and
+what the walk may carry (anything
+a bit can spell). And the family's
+arithmetic follows the memory
+into the appendix, where the
+combination is spent on the
+model's two readings of itself —
+the contrast line's device,
+naturalized inside the trajectory
+that hosts it (1.2.852).
+
+The chapter's shadow is its Table
+7. The country's founding promise
+is refinement: walk longer, arrive
+truer. On the categorical cargo
+the promise inverts, strictly and
+sevenfold, and the work's own
+patches do not restore it. The
+book now holds, inside one
+chapter, the trajectory's widest
+extension and its first filed
+refusal — the same construction
+that frees the model from the
+discrete state space leaves it,
+on orderless data, preferring to
+stop early. Q312 stands where the
+promise broke."""),
+    ("scroll", """# 87.2.2 — Cluster placement
+
+AV EXTENDED — the cluster's fourth
+paper. The extension is made on
+the country's own test, as the
+three before it were: a denoising
+trajectory (1.2.615), travelled
+from noise to a formed sample —
+here the trajectory in its
+continuous-time form, a sampler's
+path from the standard normal to a
+formed datum, with the datum
+carried as analog bits and read by
+a threshold at the path's end
+(1.2.849) — and this resident adds
+what none of its three predecessors
+had: a cargo the country was not
+built for, and a memory carried
+along the path (1.2.850).
+Residence follows the construction
+filed, by the rule Chapters 80 and
+86 wrote between them: this
+paper's construction is the
+denoising trajectory entire — its
+training machine corrupts and
+denoises, its sampling machine
+walks the times and thresholds
+once, at the end — and nothing in
+it recomputes a state at growing
+depth or rests on a contrast.
+
+AT KINSHIP, WEIGHED AND RECORDED
+AS KINSHIP — for one device, not
+for the paper. The appendix's
+self-guidance (1.2.852) is a
+member of the contrast family by
+construction: two readings of one
+object, combined with the family's
+weights, the difference spent as
+the step's direction. But it is
+one extension in an appendix,
+offered against a pathology of
+the main construction, and the
+paper's residence follows its
+construction, not its appendix —
+as Chapter 86 recorded this
+device's own kinship the other
+way, holding the ancestor in AV
+with the line's descent noted. The
+line gains no shape from the
+appendix device — its shape is the
+seventh, standing since Chapter
+80 — and the descent is recorded
+in both directions at 1.2.852.
+
+J WEIGHED AND NOT JOINED — the
+walk's sixteenth weighing since
+the crossing at Chapter 71, on
+77.2.2's distinction as narrowed
+at Chapters 84 and 85. J's standing
+condition (62.2.2, 68.2.2): a
+mechanism consults a reference
+distinct from the judged object,
+for a verdict whose evidence lies
+beyond the judged object, spent
+inside the computation. The main
+construction consults no reference
+at all: the conditioning signal is
+the judged object's own previous
+estimate, the same sample at an
+earlier step of its own forming —
+inside the object along the time
+dimension, the locus clause's own
+excluded case — and it is spent as
+steering, biasing the next
+estimate, never as a verdict:
+nothing is scored against a
+standard, ranked, accepted or
+rejected. The one threshold in the
+work reads the finished sample's
+signs to recover its bits; it
+judges nothing, and it stands
+after the computation, not inside
+it. Self-guidance fails the same
+two clauses as its parent device
+did at Chapter 86 — its two poles
+are one model's readings of one
+state, and their combination moves
+the estimate rather than measuring
+it. The weighing testifies on Q288
+as narrowed: locus absent and
+verdict absent together, in a
+construction that never leaves its
+own trajectory. Q288 stands open.
+1.2.716 remains J's only resident.
+
+AZ HELD APART: no family reports
+itself — the models are the work's
+own U-Nets and Transformers, built
+for the experiments, not a family's
+account of itself. AX HELD APART:
+the captioning task generates text,
+but as bits on a trajectory — no
+strings are run in the first-strings
+sense, and the work's substance is
+the trajectory and its cargo, not
+the strings. AU HELD APART: the
+work gestures at generality — the
+analog-bit port is offered to other
+generative families by name — but
+proposes no unified interface; a
+representation rule over one model
+class is not a surface."""),
+    ("section", """# 87.3.1 — References
+
+Ting Chen, Ruixiang Zhang &
+Geoffrey Hinton, 'Analog Bits:
+Generating Discrete Data using
+Diffusion Models with
+Self-Conditioning',
+arXiv:2208.04202v2 (submitted
+2022-08-08; revised 2023-03-01) —
+the version of record, being the
+record's latest; the work appeared
+at ICLR 2023 — read entire: the
+arXiv HTML (397,821 bytes, sha256
+c4b1763c60fbdb91f0c8cd3b77489267fa
+a3bb3c413be8ad8d77d664ad07437e),
+its extracted text the held paper
+text (67,596 characters, sha256
+4b9552602a56f0902ee3cf29f3744fd1fb
+9908bcf8b533f5724455066b9ae615),
+its eight results tables extracted
+by the pre-processor's own tables
+arm, the arm's emptied cells on
+this dialect read against the held
+text where the numbers are spent
+(87.1.3). The queue record: rank
+33 of the reference frontier,
+cited by Chapter 56's paper
+(LoopCD) in its bibliography — the
+book's account of that bibliography
+(56.3.1) already names this work at
+this rank; the record's fields
+stand completed at the marking
+with the byline and the version of
+record, the queue record having
+carried the title and identifier.
+Imports: denoising diffusion
+probabilistic models (Ho et al.
+2020), the trajectory the work
+loads its cargo onto, and its own
+first author's earlier work; the
+score frame (Song et al. 2019,
+2020, 2021; 1.3.380) the preliminaries
+restate; the discrete-state rivals
+(Austin et al. 2021; Hoogeboom et
+al. 2021; Campbell et al. 2022),
+whose rebuilt state spaces the
+analog bit declines; and
+classifier-free guidance (Ho &
+Salimans 2021) — cited in the
+appendix and spent entire in the
+self-guidance device (1.2.852);
+that work stands in-queue at rank
+32 and was filed as Paper 068 one
+leg before this one, so the walk
+has now filed the citing work
+immediately after the cited. The
+filing's frontier: the work's
+sixty-five references classified
+entire by the named fallback after
+the pre-processor's references leg
+returned none — the bibliography
+is unnumbered, author–year — one
+in-queue (rank 32, Ho & Salimans
+2021, filed), three probable, all
+three hand-rejected as surname
+collisions (Ho et al. 2020 and Ho
+et al. 2022 against rank 32's Ho;
+Li et al. 2022, Diffusion-LM,
+against rank 31's Li, the
+contrastive-decoding work), and
+sixty-four new, would-be ranks 625
+and onward; the walk's connection
+to this work remains inbound, from
+Chapter 56."""),
 ]
 
 def main():
