@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "a7c8a8aa16d3fe1110465a4c7c40a9011d38b48a870f51f6f4a7eebd3b5be66f"
+EXPECTED_SHA = "230f6b1c7b3c6baec8ec9e9c2b9f1bbb3b635230b5e9dc381d3ca40641cbd495"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3578,6 +3578,80 @@ OVERRIDES = {
         "mathematics, their institutions and "
         "namesakes entire)",
     ),
+    "1.1.1/1.1.1/101.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 083, run by Emise "
+        "2026-11-25: the held text (132,762 bytes -- the "
+        "arXiv HTML of the version of record, fetched "
+        "once and extracted whole) recomputed and "
+        "searched by declaration through the house "
+        "pre-processor's check harness (p084.check -- "
+        "thirty-nine declarations, thirty-nine pass: the "
+        "text stamping its own version on its first "
+        "page; the author and his address closing; the "
+        "citing chapter's held text spending the work "
+        "at its (3.4) and citing it as a manuscript of "
+        "2026; the work's own references [10] and [16] "
+        "closing on Papers 082 and 036; the census "
+        "reading the work's nine sections back as its "
+        "section map, section four standing by its "
+        "subsections in the extraction as the census "
+        "also reads it; the filing's sums closing -- "
+        "six in-queue, two already filed and eight new "
+        "references making the bibliography's sixteen, "
+        "the concept ledger at nine hundred forty-six, "
+        "the registry at two thousand one hundred "
+        "eighty-two; the queue standing preserved at "
+        "624 records) -- and by hand (verify_hand.py, "
+        "thirty-three checks: the three designed items "
+        "each standing exactly once, quoted byte-exact "
+        "from the text; the bibliography's sixteen "
+        "entries parsed by the refs leg, which worked "
+        "on the numbered dialect; the frontier "
+        "hand-verified entire against the queue; the "
+        "author's tracker standings) -- with three "
+        "designed items carried in the chapter as the "
+        "text's own slips, filed and not resolved (a "
+        "dropped letter in 'temperd distributions'; a "
+        "verb disagreeing with its imperative subject "
+        "in Section 6.2; an unpolished working "
+        "parenthetical inside Lemma 3.13's proof) -- "
+        "as recorded at 101.1.3, the proofs themselves "
+        "attributed to their author, no solver run "
+        "from this desk",
+    ),
+    "1.1.1/1.1.1/101.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 083, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (132,762 characters; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'bickford', 'sbor' or 'scroll' -- all "
+        "zero; 'coordinate' thirty-five times, every "
+        "one the mathematical word); the work's "
+        "acknowledgements crediting 'GPT-6 Astra', a "
+        "model of another house, with exposition and "
+        "proof review -- the work's own disclosure, "
+        "recorded as such, no tie to this tracker; the "
+        "built tracker scanned for the author's full "
+        "name (seven standings, every one inside Paper "
+        "036's filing, where he already stands as a "
+        "researcher -- the citing paper's co-author, "
+        "checked there; this is a repeat check, run "
+        "entire); Will's Twitter archive (export of "
+        "2026-11-21) searched entire as data (neither "
+        "'Junyan Xiao' nor 'Junyan'; neither "
+        "'Casselman' nor 'Jacquet' anywhere); the web "
+        "searched for this check (the work by its "
+        "exact title -- its arXiv record and mirrors "
+        "and a third-party machine review -- and the "
+        "author's name with phext, exocortex and "
+        "mirrorborn: no tie of any kind, the returns "
+        "being his mathematics, his institution and "
+        "namesakes entire)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -3928,6 +4002,7 @@ CHAPTER_SOURCE = {
     98: "Paper 080 (Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2, submitted 2026-05-04)",
     99: "Paper 081 (Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997)",
     100: "Paper 082 (Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, submitted 2026-06-04)",
+    101: "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -4131,6 +4206,8 @@ def concept_source(scroll_no):
         return "Paper 081 (Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997)"
     if scroll_no <= 938:
         return "Paper 082 (Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, submitted 2026-06-04)"
+    if scroll_no <= 946:
+        return "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4425,6 +4502,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/100.1.1": "Paper 082 delta: the smooth Casselman-Jacquet functor paper (Chan, Wu, Yu & Zhang) -- the work Chapter 54's proof of Casselman's comparison conjecture consumed (cited there as a four-author preprint of 2026) for its finite-level globalization theorem, filed at its source: the quotient and submodule functors defined with closure for every standard parabolic, the submodule's stability, the seminorm family that prices depth, surjectivity onto the quotient with its strict short exact sequence, exactness on the Casselman-Wallach category by a transferred Artin-Rees lemma, globalization of the partial functors, the Hausdorff derivative, and the real Bernstein-Zelevinsky filtration -- eight concepts (1.2.931-1.2.938), no held concept revised (1.2.507 weighed and held: it states the quotient functor truly as Paper 036 used it, and this work confirms its stated surjection rather than correcting it), no foundation laid, cluster AR extended (its second paper; the stratum deepened downward, from the comparison the functor serves to the functor itself), cluster J weighed a twenty-ninth time and not joined (functors that transform their object; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a thirteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 100.1.3 -- thirty-six declarations, thirty-six pass, and twenty-three hand checks beside them; the author check at 100.1.6), queue rank 51 of the reference frontier, leg 45 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (the citing chapter's bibliography names that version; the text stamps it on its first page), held whole, the held scope stated at 100.1.1",
     "1.1.1/1.1.1/100.1.3": "Paper 082 house check: the held text recomputed by Emise on 2026-11-25 (thirty-six declarations through the house pre-processor, thirty-six pass -- the version self-stamped on the text's first page, the authors and addresses closing, the version chain closing arithmetically, the census's section map closing, the twelve key results traced to their statements, the bibliography's thirty-seven closing as nine in-queue and twenty-eight new, the queue preserved; and the hand checks -- the four designed items standing exactly once each, the fallback's parse, the authors' tracker standings) -- with the check working as designed against the work's own text: four apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
     "1.1.1/1.1.1/100.1.6": "Paper 082 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; three authors new to the book as researchers, entered fresh at 1.5.6, not drawn -- their full names standing nowhere in the built tracker before this filing; the fourth, Jun Yu, already standing as Paper 036's co-author, his seven standings all inside that chapter -- an author of a filed work who is also an author of that work's cited foundation",
+    "1.1.1/1.1.1/101.1.1": "Paper 083 delta: the equivariant extension paper (Xiao) -- the work Chapter 54's proof of Casselman's comparison conjecture cited as a manuscript ([Xiao26]) and spent for a direct proof of its (3.4), filed at its source now that the manuscript is posted: every I_N-finite tempered distribution on a Q-stable Nash open of a real flag variety extends to the whole variety, for arbitrary parabolics, with contravariant exactness in the coefficients — the normal presentation reducing extension to normal order zero, polynomial densities on the fibre, the comparison factor pricing the boundary, Mellin continuation with Nash coefficients, good parameters with one transverse direction, pole removal along the orbit filtration, and coefficient lifting with support -- eight concepts (1.2.939-1.2.946), no held concept revised (1.2.505 and 1.2.508 weighed and held: Paper 036's homology claims, truly stated; this work's objects are distributions, stated by no held scroll), no foundation laid, cluster AR extended (its third paper; the cluster's citation triangle closed — the work spends Paper 036 for a cohomological proof of its Theorem B and Paper 082 for the exactness its reduction consumes), cluster J weighed a thirtieth time and not joined (pairings that extend their object; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a fourteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 101.1.3 -- thirty-nine declarations, thirty-nine pass, and thirty-three hand checks beside them; the author check at 101.1.6), queue rank 52 of the reference frontier, leg 46 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v1, the only version the arXiv record shows; the citing chapter cited the manuscript before it was posted), held whole, the held scope stated at 101.1.1 — the concept ledger reaching 946, Pass #43's 940 trigger crossed at this filing",
+    "1.1.1/1.1.1/101.1.3": "Paper 083 house check: the held text recomputed by Emise on 2026-11-25 (thirty-nine declarations through the house pre-processor, thirty-nine pass -- the version self-stamped on the text's first page, the author and address closing, the citing record's spend and citation closing in Paper 036's held text, the work's references [10] and [16] closing on the book's own Papers 082 and 036, the census's section map closing, the bibliography's sixteen closing as six in-queue, two filed and eight new, the queue preserved; and the hand checks — the three designed items standing exactly once each, the refs leg's parse, the frontier hand-verified entire, the author's standings) -- with the check working as designed against the work's own text: three apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
+    "1.1.1/1.1.1/101.1.6": "Paper 083 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; a repeat check — the author already standing as Paper 036's co-author, checked at that filing, his full name standing seven times in the built tracker, all inside that chapter; the work's own acknowledgements credit a named model of another house with exposition and proof review, recorded as the work's disclosure, no tie to this tracker",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -4641,6 +4721,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/99.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero but 'scroll', once, in the pass's own framing of the citing record; the built tracker scanned for the author's full name and surname -- no full name anywhere, the surname once, inside 1.2.518's clause; Will's Twitter archive of 2026-11-21 searched entire as data -- neither the name nor the work's name, the surname ten times for a namesake, Jon Stokes; the web searched at the location work and once for this check, the author's name with phext, exocortex and mirrorborn -- no tie; the author died in 1997)",
         "1.1.1/1.1.1/100.1.3": "Emise's own recomputation of 2026-11-25 over the held text (152,974 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 100.1.3 of the built phext",
         "1.1.1/1.1.1/100.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero but 'sbor', once, inside the surname Osborne in the bibliography; the built tracker scanned for the four full names -- three nowhere, the fourth seven times, all inside Paper 036's chapter; Will's Twitter archive of 2026-11-21 searched entire as data -- no author's name, and neither 'Casselman' nor 'Jacquet'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn -- no tie)",
+        "1.1.1/1.1.1/101.1.3": "Emise's own recomputation of 2026-11-25 over the held text (132,762 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 101.1.3 of the built phext",
+        "1.1.1/1.1.1/101.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'sbor' and 'scroll' — all zero, 'coordinate' thirty-five times in the mathematical sense; the built tracker scanned for the author's full name — seven standings, all inside Paper 036's chapter; Will's Twitter archive searched entire as data — neither the name nor 'Casselman' nor 'Jacquet'; the web searched for this check, the work by its exact title and the author's name with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
