@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v75 (after Paper 061, 2026-11-25)
+# World-model narrative — v76 (after Paper 062, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2690,6 +2690,34 @@ fourteen declarations, fourteen
 exact — and two of its prose
 percentages fail against its own
 tables, carried as caveats.
+
+Paper 062 — Sanchez, Fan, Spangher,
+Levi, Ammanamanchi & Biderman, 'Stay
+on Topic with Classifier-Free
+Guidance' (arXiv:2306.17806v1),
+filed as Chapter 80. The contrast
+line's root, filed last of its
+members so far: one model under two
+conditionings, the prompt against
+its own absence, the difference
+amplified by γ — the classifier the
+method's name dismisses identified
+inside the model itself, by Bayes'
+rule. Eight concepts
+(1.2.800-1.2.807) and one foundation
+(1.3.378); cluster AT extended to
+sixteen papers through the contrast
+line, its seventh shape of
+reference, with AV kinship recorded;
+cluster J weighed and not joined —
+the combination steers, and renders
+no verdict. The paper's printed
+arithmetic was recomputed: eighteen
+declarations, eighteen pass — and
+its code table prints a third model
+size whose numbers are its second
+size's, duplicated, carried as a
+caveat.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3909,6 +3937,11 @@ Paper 061 — Shi et al., 'Trusting
 Your Evidence: Hallucinate Less with
 Context-aware Decoding',
 arXiv:2305.14739v1 — Chapter 79.
+
+Paper 062 — Sanchez et al., 'Stay on
+Topic with Classifier-Free
+Guidance', arXiv:2306.17806v1 —
+Chapter 80.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5758,6 +5791,20 @@ found no evidence of use without
 naming, all six authors new to the
 book. Per author: True +1, Unknown
 +13.
+
+Paper 062 (Sanchez, Fan, Spangher,
+Levi, Ammanamanchi & Biderman,
+classifier-free guidance) entered
+eight concepts (1.2.800-1.2.807),
+one foundation (1.3.378) and four
+questions (Q283-Q286); its house
+check recomputed the paper's
+printed arithmetic — eighteen
+declarations, eighteen pass — and
+its author check found no evidence
+of use without naming, all six
+authors new to the book. Per
+author: True +1, Unknown +12.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -6654,7 +6701,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (799 canonical concepts after Paper 061)
+CLUSTERS (807 canonical concepts after Paper 062)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9458,6 +9505,34 @@ Standoff map for the extension
 information); the extension stands on
 1.2.525 and 1.2.529.
 
+Paper 062 extends the cluster
+(Chapter 80): 1.2.800 classifier-free
+guidance; 1.2.801 the implicit
+classifier; 1.2.802 the negative
+prompt; 1.2.803 the dropped prefix;
+1.2.804 the doubling exchange;
+1.2.805 the validity–quality split;
+1.2.806 the zeroed tail; 1.2.807
+entropy without instruction. The
+cluster's sixteenth paper, and the
+contrast line's seventh shape of
+reference — its root: where the
+founding paper contrasts two states
+of one trajectory, CCD a damaged
+context, DoLa two depths, ALW one
+depth against itself and CAD two
+inputs of one model, this one
+contrasts two conditionings of one
+model — the prompt present against
+the prompt dropped — the shape the
+line's other members descend from,
+filed after them. Standoff map for
+the extension (1.2.800-1.2.807): one
+new foundation (1.3.378, Bayes'
+rule); the extension stands on
+1.2.525, 1.2.529 and 1.2.780, and
+records its AV kinship at 80.2.2.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -11847,6 +11922,25 @@ phrase in a writing-hints post), and
 the open web ties none of the six to
 phext. All six authors are new to
 the book.
+
+Paper 062 (Sanchez, Fan, Spangher,
+Levi, Ammanamanchi & Biderman,
+classifier-free guidance): no
+evidence found of use without
+naming — the held paper is clean on
+all nine terms, 'coordinate'
+included (none occurs), the built
+tracker holds none of the six names
+before this chapter (Sanchez's one
+hit is the frontier's record of
+this very paper), the Twitter
+archive holds none of the six, the
+first author's handle, the method's
+name or the paper's title (its two
+'Levi' hits are Levi-Civita), and
+the open web ties none of the six
+to phext. All six authors are new
+to the book.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -31399,6 +31493,210 @@ Every later use of the contrast on
 unvetted context inherits the premise
 unexamined (Q279). (Paper 061,
 Chapter 79.)
+# 1.2.800 — classifier-free guidance
+
+Ho & Salimans' diffusion device in its
+language-model construction (Sanchez
+et al., Paper 062): sample each token
+from a distribution built by running
+one model under two conditionings —
+the prompt c and a reference
+conditioning c̄, empty by default —
+and combining the two next-token
+logits as log P̂(w) = log P(w | c̄) +
+γ·(log P(w | c) − log P(w | c̄)). At
+γ = 1 the combination is plain
+conditional sampling; above 1, what
+the conditioning adds to a token is
+amplified and what the model would
+say without it is taxed. No
+classifier is trained and none is
+consulted: the model is its own
+classifier (1.2.801), read off the
+ratio of its two runs. The device is
+the contrast line's ancestor and its
+seventh shape of reference (80.2.2):
+every later member of the line
+contrasts states, depths or inputs of
+one run; this one contrasts
+conditionings. The book has presupposed
+it since Paper 038, where the
+canonical contrastive-decoding scroll
+(1.2.525) names it kin, and Chapter
+77 filed a concept inside it
+(1.2.780) a paper before the device
+itself arrived. Its strength is the
+guidance strength (1.2.529) under
+its native name γ. (Paper 062,
+Chapter 80.)
+# 1.2.801 — the implicit classifier
+
+The identity classifier-free guidance
+(1.2.800) spends: by Bayes' rule
+(1.3.378), the probability of a
+conditioning given a text is
+proportional to the probability of
+the text given the conditioning,
+divided by the text's unconditional
+probability — P(c | x) ∝ P(x | c) /
+P(x). A generative model that can
+score a text both ways therefore
+already contains the classifier that
+classifier guidance used to buy
+separately: raise the conditional to
+the power γ, divide out the
+unconditional raised to γ − 1, and
+the sampling distribution tilts by
+the classifier's own verdict,
+computed from the model's two runs
+and nothing else. 'Classifier-free'
+is a bookkeeping fact, not an
+absence — the classifier was not
+removed but identified, inside the
+model, as a ratio. (Paper 062,
+Chapter 80.)
+# 1.2.802 — the negative prompt
+
+Classifier-free guidance's reference
+conditioning (1.2.800) need not be
+empty: name a conditioning c̄ to move
+away from, and guidance becomes a
+difference between two named
+conditionings — toward the prompt,
+away from its counter-prompt, in one
+scalar γ. Sanchez et al. (Paper 062)
+spend the device on assistant
+prompts: the negative prompt is set
+to the model's DEFAULT system prompt,
+so the guided quantity is the
+difference the edited prompt makes
+against the default the deployment
+would otherwise have used — guidance
+measuring an edit, not a prompt. The
+same device, with the counter-prompt
+chosen adversarially or carelessly,
+steers away from whatever it names
+with the same indifference (Q286).
+(Paper 062, Chapter 80.)
+# 1.2.803 — the dropped prefix
+
+How an autoregressive language model
+supplies classifier-free guidance's
+unconditional branch (1.2.800)
+without any training: the conditioning
+is a prefix, and a finite context
+window makes a prefix a removable
+segment — drop it, and the same
+model runs unconditioned. Diffusion
+models must be trained with
+conditioning dropout to own the same
+branch; the language model owns it
+by construction, which is why the
+paper can report the device working
+out of the box. In the paper's
+benchmark implementation the branch
+is not even empty: it is seeded with
+the prompt's last token, for KV-cache
+efficiency — so the reference the
+contrast taxes is a one-token stub
+of the prompt, not its absence
+(Q283). (Paper 062, Chapter 80.)
+# 1.2.804 — the doubling exchange
+
+Sanchez et al.'s exchange rate
+between guidance and size (Paper
+062, Section 4): classifier-free
+guidance doubles a model's inference
+compute — two forward passes per
+token — so the paper prices it
+against the other way of spending a
+doubling, a model of twice the
+parameters at equal FLOPs. Across
+the nine tasks of its covariance
+analysis the exchange splits: five
+tasks statistically indistinguishable
+between the two spendings, two
+settled for guidance (LAMBADA,
+SciQ), two for size (WinoGrande,
+TriviaQA). The abstract quotes the
+rate flatly — 'improvements
+equivalent to a model with twice
+the parameter-count' — where the
+section's own test carries the
+split; the filing carries the
+section's version. What property of
+a task settles which side of the
+exchange it lands on stands open
+(Q284). (Paper 062, Chapter 80.)
+# 1.2.805 — the validity–quality split
+
+Under rising guidance strength,
+chain-of-thought generations keep
+their form while losing their truth
+(Sanchez et al., Paper 062): the
+outputs stay well-formed — the
+reasoning format holds, the answer
+slot is filled in the expected
+shape — as their accuracy falls,
+steeply past γ = 1.5 (the paper's
+GSM8K curve drops from 26.5% at
+γ = 1 toward single digits at
+γ = 2, its format intact). Adherence
+to a format and correctness of
+content are separate axes of a
+generation, and guidance moves them
+in opposite directions past a point:
+the scalar that buys prompt
+adherence cannot tell the prompt's
+shape from its substance, and pays
+for the one with the other. (Paper
+062, Chapter 80.)
+# 1.2.806 — the zeroed tail
+
+Classifier-free guidance can set a
+task's small nonzero success rate to
+exactly zero (Sanchez et al., Paper
+062, on HumanEval): problems the
+unguided model solves rarely — a low
+but nonzero pass rate over many
+samples — are solved never under
+guidance, so the method's pass@1
+gain inverts as the sample budget
+grows, pass@100 falling even where
+pass@1 rises. The mechanism is the
+device itself: sharpening the
+distribution toward the conditioning's
+mode spends the tail where the rare
+correct samples live. A guidance
+gain quoted at one sample is
+therefore a claim about the head of
+the distribution only; the tail's
+price is part of the method, not an
+accident of its settings (Q285).
+(Paper 062, Chapter 80.)
+# 1.2.807 — entropy without instruction
+
+Sanchez et al.'s separation of
+classifier-free guidance from
+instruction tuning (Paper 062,
+Section 5): on the P3 prompt suite,
+guidance lowers the model's mean
+token entropy from 5.4 to 4.7 — the
+level instruction-tuned models reach
+from vanilla's 5.4 — while sharing
+only about half of its top-p = 0.9
+vocabulary overlap with the
+instructed model's distribution. The
+same entropy, at a different
+distribution: guidance buys the
+instructed model's confidence
+without buying its answers, so it is
+not instruction tuning obtained
+cheaply, and entropy alone cannot
+certify that two decoding regimes
+agree — a scalar summary of a
+distribution is not the
+distribution. (Paper 062, Chapter 80.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -31715,6 +32013,8 @@ iteration.
 Added with Paper 061 (2026-11-25):
 foundation 1.3.377 — pointwise mutual
 information.
+Added with Paper 062 (2026-11-25):
+foundation 1.3.378 — Bayes' rule.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -36406,6 +36706,24 @@ probability, negative when b lowers
 it. Paper 061 spends it between a
 context and a candidate token
 (1.2.793).
+# 1.3.378 — Bayes' rule
+
+The identity P(a | b) = P(b | a)·
+P(a) / P(b): the probability of a
+given b, recovered from the
+probability of b given a, the prior
+standing of a, and the standing of
+b. In the proportional form the
+tracker spends — P(a | b) ∝ P(b |
+a)·P(a), the denominator a constant
+across candidates for a — it lets a
+model that scores one direction be
+read in the other. Paper 062 spends
+it between a conditioning and a
+text: P(c | x) ∝ P(x | c) / P(x)
+under a flat prior over conditionings,
+the identity that makes a generative
+model its own classifier (1.2.801).
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -37101,6 +37419,23 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 062 — the voice, doubled.
+A speaker says a sentence twice:
+once to the room he means to
+address, once to the empty room —
+and the filing's model answers with
+neither telling, but with the
+distance between them, widened by
+γ: what the room itself added,
+amplified; what he would have said
+to no one, taxed. The classifier
+the method is named for never
+enters; it was inside the speaker
+all along, the ratio of his two
+voices. Eight concepts
+(1.2.800-1.2.807) and one foundation
+(1.3.378); Chapter 80.
 
 Paper 061 — the witness, weighed.
 A witness is brought to the stand and
@@ -43877,6 +44212,35 @@ separates reading from compliance.
 Home: 79.1.2; concepts 1.2.791,
 1.2.792, 1.2.793, 1.2.794, 1.2.796,
 1.2.797. [stated]
+
+Paper 062's machines (Chapter 80):
+the classifier-free guidance
+decoding machine [stated] — at each
+token RUN the model twice, once on
+the conditioning prompt and once on
+the reference conditioning, COMBINE
+the logit streams as reference +
+γ·(conditional − reference), SAMPLE
+from the combined distribution. Its
+named gaps: no state sets γ, no
+state fixes the reference branch's
+seed, and no state measures whether
+adherence improved. The
+paired-preference study machine
+[stated] — ENUMERATE system prompts
+against user prompts, SAMPLE
+combinations, GENERATE a paired
+completion for each (γ = 1 against
+a γ drawn at random from 1 to 6),
+COLLECT blind human votes on two
+questions, AGGREGATE preference by
+γ. Its named gaps: most sampled
+pairs were never judged and the
+per-γ vote counts are unreported,
+and the random dose mixes the dose
+with the effect.
+Home: 80.1.2; concepts 1.2.800,
+1.2.802, 1.2.803. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -44296,8 +44660,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 061: 242 state machines
-are held (205 stated, 37 inferred).
+After Paper 062: 244 state machines
+are held (207 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -44692,7 +45056,9 @@ Algorithms', arXiv:2311.12424v3 —
 Chapter 78. Shi et al., 'Trusting Your Evidence:
 Hallucinate Less with Context-aware
 Decoding', arXiv:2305.14739v1 —
-Chapter 79.
+Chapter 79. Sanchez et al., 'Stay on Topic with
+Classifier-Free Guidance',
+arXiv:2306.17806v1 — Chapter 80.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -44713,7 +45079,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 79.3.1 — 78 of them). The raw
+3.3.1, and so on to 80.3.1 — 79 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -46414,10 +46780,28 @@ weighed and not joined. Nine concepts
 (1.2.791-1.2.799), one foundation
 (1.3.377), four questions (Q279-Q282).
 
+
+
+Paper 062 — Stay on Topic with
+Classifier-Free Guidance (Sanchez,
+Fan, Spangher, Levi, Ammanamanchi &
+Biderman), filed as Chapter 80:
+cluster AT extended to sixteen
+papers through the contrast line —
+one model under two conditionings,
+the prompt present against the
+prompt dropped, the line's seventh
+shape of reference and its root;
+AV kinship recorded; cluster J
+weighed and not joined. Eight
+concepts (1.2.800-1.2.807), one
+foundation (1.3.378), four
+questions (Q283-Q286).
+
 NEXT: the
 next restructuring pass falls due at
 Paper 065 or 820 canonical concepts;
-questions stand open at Q282.
+questions stand open at Q286.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -49620,8 +50004,52 @@ not there. The author check (#69,
 79.1.6) finds no evidence of use
 without naming for any of the six.
 
-THE COUNT: 316 named researchers and six companies — 277
-across the 61 papers and Fringe F001; 38 named for the studies
+PAPER 062 — Guillaume Sanchez,
+Honglu Fan, Alexander Spangher,
+Elad Levi, Pawan Sasanka
+Ammanamanchi, Stella Biderman (six
+authors; all six new to the book).
+The concept ledger stands at
+1.2.800-1.2.807 and the questions at
+Q283-Q286 for this chapter.
+Guillaume Sanchez stands at 1.5.6,
+new: his name's single occurrence
+in the book before this filing is
+the frontier's own record of this
+paper, and the archive holds
+neither his name nor his handle.
+Honglu Fan stands at 1.5.6, new;
+the book's other Fans are other
+people, and the archive holds no
+trace of him. Alexander Spangher
+stands at 1.5.6, new: a work of his
+rides in this chapter's own
+bibliography (Spangher et al.
+2023), but no work of his stood in
+the book before this filing. Elad
+Levi stands at 1.5.6, new: the
+archive's two 'Levi' hits are
+Levi-Civita, mathematics, and the
+book's Levis are the same
+mathematics. Pawan Sasanka
+Ammanamanchi stands at 1.5.6, new —
+and stands in the held version's
+byline entire, though the venue's
+form renders five authors without
+him (80.3.1). Stella Biderman
+stands at 1.5.6, new: her group's
+instruments and model records ride
+throughout this chapter's
+bibliography — the harness, Pythia,
+VQGAN-CLIP — but she herself is new
+to the book, and the archive holds
+no trace of her. The author check
+(#70, 80.1.6) finds no evidence of
+use without naming for any of the
+six.
+
+THE COUNT: 322 named researchers and six companies — 283
+across the 62 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -49638,10 +50066,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 69 checks stand run
+S002 and the long tail of Study S005. 70 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060 and 061, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061 and 062, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -89338,3 +89766,797 @@ not this list's degeneration paper.
 No queue record is touched by them;
 the walk's connection to this work is
 inbound, from Chapter 56.
+# Chapter 80 — Paper 062: Stay on Topic with Classifier-Free Guidance (Sanchez, Fan, Spangher, Levi, Ammanamanchi & Biderman)
+
+THE DELTA. Eight concepts
+(1.2.800-1.2.807), one foundation
+laid (1.3.378), no held concept
+revised, no word coined: CLUSTER AT
+EXTENDED — its sixteenth paper, and
+the contrast line's ancestor-device,
+filed sixth of its members and
+first in the world's chronology.
+The work is the EleutherAI-circle
+collaboration of 2023 that carried
+classifier-free guidance out of
+text-to-image diffusion into pure
+language modeling: one model run
+under two conditionings — the
+prompt, and the prompt dropped
+(1.2.803) or replaced by a chosen
+counter-prompt (1.2.802) — the two
+logit streams combined so that what
+the conditioning adds is amplified
+by γ and what the model says
+unconditioned is taxed (1.2.800).
+No classifier is bought: by Bayes'
+rule the model is its own
+(1.2.801).
+
+The book has lived inside this
+device for two chapters without
+filing it. The canonical
+contrastive-decoding scroll
+(1.2.525) has named it kin since
+Paper 038; Chapter 77 filed a
+concept inside it — the quality gap
+inside CFG (1.2.780) — and measured
+autoguidance against it; Chapter
+79's context-aware decoding prints
+its (1 + α) combination as a
+sibling form. What this filing adds
+is the device entire in its
+language-model construction, with
+the pieces the later members
+presuppose: the implicit classifier
+(1.2.801), the negative prompt
+(1.2.802), the dropped prefix
+(1.2.803), and the paper's own
+measurements of what the device is
+worth and what it costs — the
+doubling exchange (1.2.804), the
+validity–quality split (1.2.805),
+the zeroed tail (1.2.806), and
+entropy without instruction
+(1.2.807). Cluster placement is
+weighed at 80.2.2: AT extended
+through the contrast line, its
+seventh shape of reference; kinship
+to AV recorded as kinship, the
+device's native habitat being the
+denoising trajectory; cluster J
+weighed and not joined — the
+combination steers the token and
+renders no verdict. The house check
+recomputed the paper's printed
+arithmetic (80.1.3): eighteen
+declarations, eighteen pass — and
+the paper's code table prints a
+third model size whose numbers are
+its second size's, duplicated,
+carried at 80.1.4.
+
+Its provenance: rank 26 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — taken in as leg 23,
+the walk's tenth pre-processed
+pass. The queue record carried the
+identifier entire: arXiv:2306.17806,
+'Stay on topic with Classifier-Free
+Guidance' — held entire in its v1
+form (30 Jun 2023; the arXiv record
+carries no later version; the
+venue's form is ICML 2024, whose
+byline as rendered names five
+authors, a difference recorded at
+80.3.1). The work is a network
+taking-in outside the pre-registered
+sample (closed at Paper 036); no
+seal, no score.
+
+Axis judgment: no axis event. The
+paper works the country's founding
+dimension — where a contrast finds
+its reference — and answers it with
+the oldest answer the line owns:
+the same model, its conditioning
+removed. In the world's order that
+answer precedes every other member
+of the line; the dimension itself
+is the founding paper's, and an
+imported root is not a new axis.
+
+NOVELTY INDEX. 8/807 = 0.0099, by
+the house method — eight new
+concepts and no revisions, over
+the 807 canonical concepts the
+filing leaves.
+
+STATE MACHINES. Two stated machines
+are taken from the work (80.1.2):
+the classifier-free guidance
+decoding machine, and the
+paired-preference study machine of
+its assistant evaluation. The held
+count rises to 244 (207 stated, 37
+inferred).
+
+RESTRUCTURING. None falls due: Pass
+#37, run at Paper 060, set the next
+trigger at Paper 065 or 820
+canonical concepts, and this filing
+reaches neither.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's
+printed arithmetic (80.1.3), and
+the author check (80.1.6).
+# 80.1.2 — State machines
+
+M1, the classifier-free guidance
+decoding machine: the paper's
+inference machine (Sections 2.2 and
+3.1). At each token the machine runs
+the model TWICE — once on the
+conditioning prompt, once on the
+reference conditioning (the dropped
+prefix, or a chosen negative prompt)
+— COMBINES the two next-token logit
+streams as reference + γ·(conditional
+− reference), and SAMPLES from the
+combined distribution by the run's
+standing strategy. NAMED GAPS: no
+state sets γ — the guidance strength
+is chosen per task family outside
+the machine (near 1.0-1.5 on the
+benchmarks, 1.5 for code, up to 3 in
+the assistant study) and never
+adapted to the token; no state fixes
+the reference branch's seed — the
+benchmark implementation starts it
+at the prompt's last token, a
+KV-cache economy the theory does not
+mention (1.2.803); and no state
+measures whether adherence improved
+— the machine steers without a
+gauge, its doubled per-token cost
+priced only by the study at Section
+4, outside the machine. Home:
+80.1.2; concepts 1.2.800, 1.2.802,
+1.2.803. [stated]
+
+M2, the paired-preference study
+machine: the instrument of the
+paper's assistant evaluation
+(Section 3.4, Appendix G).
+ENUMERATE system prompts against
+user prompts (25 claimed against 46;
+the appendix lists 24 of the first —
+80.1.4), SAMPLE prompt combinations
+(1,740 stated), GENERATE a paired
+completion for each — one at γ = 1,
+one at a γ drawn at random from 1 to
+6 — COLLECT blind human votes on two
+questions (which completion follows
+the system prompt better; which is
+more relevant to the user's), and
+AGGREGATE preference by γ. NAMED
+GAPS: 611 votes stand over 1,740
+sampled pairs, so most pairs were
+never judged and the per-γ vote
+counts behind the γ = 3 peak (75%
+system-prompt preference) are not
+reported — the peak's denominator
+is not in the record; and because
+each pair's guided side carries a
+different random γ, the aggregate
+mixes the dose with the effect it
+measures. Home: 80.1.2; concepts
+1.2.800, 1.2.802. [stated]
+# 80.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+eighteen declarations through the
+pre-processor's harness (p062.check),
+eighteen PASS, no tension, no
+failure. The results themselves —
+generation runs over fifteen models
+on nine benchmarks and three further
+task families — are not rerunnable
+from this desk and stand attributed
+at 80.1.1; what stands verified here
+is every relation the paper prints
+among its numbers that its own
+tables can judge.
+
+The Section 4 analysis closes
+exactly. Its covariance table splits
+the nine tasks as the prose says:
+five statistically indistinguishable
+at p = .01 between guidance and a
+doubled model (HellaSwag .012, PiQA
+.030, ARC-c .216, BoolQ .345, ARC-e
+.355), and four significant, split
+two and two — LAMBADA (.000) and
+SciQ (.008) for guidance, WinoGrande
+(.003) and TriviaQA (.008) for size.
+The headline survives its grid:
+LAMBADA's LLaMA-7B rises 73.6 to
+81.3 under guidance, past the 77.9
+the paper attributes to PaLM-540B —
+the state-of-the-art claim's own
+arithmetic stands (the 77.9 itself
+is another group's number and
+stands attributed). Table 13's
+improvement column closes entire —
+137%, 189%, 189%, and the
+perplexity row's 123% read as the
+inverse ratio — and the
+machine-translation table moves as
+its prose says, Bloom's zero-shot
+gain at γ = 1.10 exactly undone at
+γ = 1.25. The confusion matrices'
+printed accuracies recompute
+exactly at γ = 1 (73) and γ = 1.25
+(86) under the scoring the paper's
+own account implies — the prompted
+language, or any code at all for
+the unspecified prompt; at the two
+higher strengths the matrices
+themselves sum short of the stated
+hundred samples, and those are
+carried as caveats (80.1.4), not
+failures of the arithmetic.
+
+Four counts were made by hand over
+the held text and its extracted
+tables, outside the harness, and
+are recorded as hand work. The win
+census of the Figure 2 grids,
+counted cell by cell over the 135
+paired cells: 101 wins for guidance,
+30 losses, 4 ties — six benchmarks
+swept or near-swept, WinoGrande
+lost in all fifteen cells, and
+TriviaQA net-negative, which the
+paper's exception list omits
+(80.1.4). The bibliography holds 85
+entries standing for 79 unique
+works, six pairs of them the same
+work cited twice. The two HumanEval
+appendix tables for the 2B and 6B
+models were compared entire and are
+identical, cell for cell. And the
+assistant study's prompt lists were
+counted in their appendix: 46 user
+prompts, exact against the claim;
+the system prompts list 24 against
+25 claimed (80.1.4).
+# 80.1.4 — Caveats
+
+The paper's third code model was
+never measured — or never printed.
+Table 2's CodeGen-6B column repeats
+the CodeGen-2B column in every cell,
+and the appendix's own tables for
+the two sizes (Tables 6 and 7) are
+identical tables in the held text,
+cell for cell. The HumanEval claims
+therefore stand on two model sizes,
+not three; the filing carries the
+350M and 2B numbers, and the 6B
+column as printed is the 2B column
+wearing its name.
+
+Section 3.1's exception list is
+incomplete against its own grid.
+'Except for ARC (challenge) and
+Winogrande, the boost of
+performances from CFG is nontrivial
+and consistent across models and
+tasks': the named exceptions are
+real — ARC-c splits eleven wins to
+four losses, and WinoGrande loses
+in all fifteen cells — but TriviaQA
+is net-negative in the same grid
+(six wins, seven losses, two ties,
+the losses concentrated in the
+largest models) and BoolQ declines
+for all four LLaMA models. A third
+exception stands in the paper's own
+numbers, unnamed in its prose.
+
+'Uniformly' fails in one cell.
+Section 3.3.2 claims that at low
+guidance (γ ≤ 1.5) CFG increases
+pass@1 uniformly; CodeGen-350M at
+temperature 0.2 and γ = 1.5 scores
+10.9% against its 11.0% unguided,
+and at temperature 0.8 the same
+strength only ties (7.9% against
+7.9%). The claim is true of the
+table's other low-γ cells; the
+universal word is not.
+
+The abstract's exchange rate is
+flatter than the paper's own test.
+'Bringing improvements equivalent
+to a model with twice the
+parameter-count' stands without
+qualification in the abstract;
+Section 4's FLOP-matched analysis
+splits its nine tasks five
+indistinguishable, two for guidance,
+two for size (80.1.3). The filing
+carries the section's version
+(1.2.804).
+
+The assistant study's census does
+not close. Section 3.4 claims 25
+system prompts and 46 user prompts
+sampled into 1,740 combinations;
+Appendix G lists the base system
+prompt and 23 variants — 24 as
+printed — and 25 × 46 is 1,150, not
+1,740, under either count of the
+system list. The user prompts
+number exactly 46 as claimed. The
+1,740 stands as printed, its
+derivation not in the record.
+
+Two confusion matrices sum short.
+Appendix D.2 states 100 samples per
+strength; the γ = 1.5 matrix sums
+to 99 and γ = 1.75 to 98, the short
+cells falling in the unspecified
+prompt's row. Their printed
+accuracies (81%, 77%) recompute
+exactly if the missing completions
+fell in that row's code columns;
+as printed, the matrices give 80
+and 75 (80.1.3).
+
+Small print, recorded and not
+load-bearing: the appendix's table
+numbers tangle — Section C.2 sends
+the reader to 'Table 11' for the
+covariance table captioned Table 4,
+while the translation tables also
+stand as Table 11; Section 5.3's
+defining equation prints its token
+index as w_T for w_t; Table 14's
+caption names GSM8K over a worked
+multiple-choice item from AQuA,
+whose source it spells 'Guancano';
+Section 3.4 once prints 'CGF
+sampling' for CFG sampling. And one
+version stands unread by design:
+the venue's form (ICML 2024)
+renders a five-author byline, the
+sixth author of the held version
+absent — the filing follows the
+arXiv v1 byline entire and records
+the difference at 80.3.1.
+# 80.1.5 — Open questions, novelty
+
+Q283, THE STUB QUESTION. The
+reference classifier-free guidance
+taxes is supposed to be the model
+with its conditioning removed —
+but the paper's benchmark
+implementation seeds the
+unconditional branch with the
+prompt's last token (1.2.803), so
+the taxed distribution is a
+one-token-conditioned stub of the
+prompt, not its absence. How much
+of the measured guidance is
+contrast against the prompt-free
+model, and how much against the
+stub? The seed is an implementation
+economy, chosen for the KV cache;
+whether the device's gains survive
+a truly empty reference — or partly
+are the stub's own contribution —
+is nowhere measured.
+
+Q284, THE EXCHANGE QUESTION. The
+doubling exchange (1.2.804) splits
+its nine tasks five indistinguishable,
+two for guidance, two for size.
+What property of a task settles its
+side? The split invites a reading —
+guidance wins where the task is
+bound by adherence to the prompt,
+size wins where it is bound by
+knowledge the prompt cannot supply
+(TriviaQA, the size-favoured task,
+is also the grid's net-negative for
+guidance, 80.1.4) — but nine tasks
+cannot carry the law. Does the
+reading survive a wider task set,
+and can a task's side be predicted
+before either doubling is spent?
+
+Q285, THE TAIL QUESTION. Guidance
+zeroes some tasks' small nonzero
+success rates outright (1.2.806):
+the tail where rare correct samples
+live is spent buying the head. Is
+the tail recoverable — by mixing
+guided and unguided samples, by
+annealing γ across the sample
+budget, by guiding the first tokens
+only — or is the zeroing the same
+fact as the sharpening, so that any
+recovery returns the head's gains
+with it? The paper reports the
+inversion between pass@1 and
+pass@100 and leaves the recovery
+unasked.
+
+Q286, THE AMPLIFIED-INSTRUCTION
+QUESTION. The paper's own
+limitations name the shadow: a
+device that amplifies adherence to
+a prompt amplifies adherence to any
+part of it, including instructions
+injected by a third party or set
+against the deployment's alignment —
+and the authors advocate standard
+risk benchmarks for the failure
+without running one. Does guidance
+multiply an injected instruction's
+success by the same factor it
+multiplies a benign instruction's
+adherence — is γ a volume knob on
+the whole prompt, the malicious
+part included — or does the
+amplification discriminate in ways
+the adherence numbers would show?
+The contrast line's trust question
+(Q279) asks the sibling question of
+context; this one asks it of the
+instruction itself.
+
+NOVELTY BY AUTHOR — Guillaume
+Sanchez: True +1 (the house check,
+80.1.3), False +0, Unknown +12 (the
+eight concepts 1.2.800-1.2.807, and
+Q283-Q286), Fiction +0.
+NOVELTY BY AUTHOR — Honglu Fan:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Alexander
+Spangher: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Elad Levi:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Pawan Sasanka
+Ammanamanchi: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Stella
+Biderman: True +1, False +0,
+Unknown +12, Fiction +0.
+All six authors are new to the book
+and their vectors are drawn fresh
+at 1.5.6 (80.1.6).
+# 80.1.6 — Author check #70
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper was scanned entire: no
+occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford — and no
+occurrence of 'coordinate' either.
+(2) The built tracker was scanned
+for all six names: Guillaume
+Sanchez occurs once, naming this
+very paper in the book's own
+frontier record of it — a queue
+entry, not a researcher entry;
+Alexander Spangher, Pawan Sasanka
+Ammanamanchi, Stella Biderman,
+Honglu Fan and Elad Levi occur zero
+times each. The surnames' other hits
+are other people — the book's Fans
+are the Fan–Svete–Lee line of
+Paper 043 and Ying Fan of Paper
+050, its Levis the Levi-Civita
+connection and the Levi
+decomposition, mathematics both —
+and the method's own name already
+stands in the book fourteen times
+over, from the papers that
+presuppose it, never from these
+authors. (3) The Twitter archive
+(export of 2026-11-21) was searched
+entire, as data — 77,512 texts,
+tweets and likes: all six names,
+the first author's handle
+BlancheMinerva, the method's name
+and the paper's title occur zero
+times. The word 'Levi' occurs
+twice, both times Levi-Civita — a
+liked post on curvature, and a
+concert post — never the author.
+(4) The open web was searched
+twice — the authors with the
+paper, and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper itself, its
+ICML 2024 form, its OpenAlex
+record and a news writeup; the
+second no tie at all, surfacing
+Will's own podcast record and
+unrelated exocortex material. No
+evidence of use without naming,
+for any of the six; all six are
+new to the book, and their vectors
+are drawn fresh at 1.5.6.
+# 80.2.1 — Synthesis: the ancestor, filed last
+
+[synthesis] Every member of the
+contrast line, as this book has
+filed it, had to find its reference
+somewhere it could afford: a second
+smaller model, bought; an earlier
+state of the same run, found free;
+a context, damaged; a shallower
+depth of the same stack; the same
+stack's whole depth against one of
+its layers; the same model with its
+evidence withheld. This paper's
+reference is the one all of those
+silently presuppose — the same
+model with its conditioning
+removed — and it is the line's
+root: Ho & Salimans' workshop paper
+is of 2021, before every other
+member's work, and the device
+reached the language-model country
+from diffusion, where it was born
+as a way of making a generative
+model act as its own classifier.
+The book files it sixth of the
+line's members and it is
+chronologically first; the walk's
+order is the queue's, not history's,
+and the map now says so.
+
+What the filing changes is the
+line's shape. The difference every
+later member amplifies turns out to
+have a simplest form: not two
+models, not two moments of one
+trajectory, not two depths — two
+conditionings of one model, the
+least machinery a contrast can
+have, a prefix kept or dropped.
+The later shapes are refinements of
+where to find the second side; the
+ancestor needed no finding, because
+its second side is the model's own
+default. And the ancestor carries
+the family's shadow in its earliest
+statement: the paper's limitations
+already name what guidance does to
+an instruction nobody vetted — it
+amplifies it — two years before
+the trust question was filed at
+Q279 for the line's other members.
+The root knew the flaw first. The
+book files the device and the
+warning as separate entries
+(1.2.800, Q286) so that the next
+paper to spend guidance on an
+unvetted prompt meets both named.
+# 80.2.2 — Cluster placement
+
+AT EXTENDED — its sixteenth paper,
+through the contrast line named at
+79.2.2. The line's shapes of
+reference now stand at seven over
+six chapter filings: two models
+(contrastive decoding proper, held
+as a concept at 1.2.525, its paper
+still queued at rank 31), two
+states of one trajectory (LoopCD),
+a damaged context (CCD), one depth
+against the whole stack (ALW), two
+depths of one stack (DoLa), one
+model under a withheld context
+(CAD) — and now one model under two
+conditionings (1.2.800), the shape
+the others descend from. The
+country's founding test is met in
+its purest form: the judged
+distribution is corrected by a
+reference the judged thing itself
+provides, here by nothing more
+than dropping its prefix (1.2.803).
+
+AV KINSHIP, WEIGHED AND RECORDED AS
+KINSHIP. The device's native
+habitat is the denoising trajectory:
+it was born guiding diffusion, and
+the book's AV shelf already spends
+it — Chapter 77's autoguidance
+filing lives there in part because
+its correction runs inside a CFG
+loop, and its concept of the
+quality gap (1.2.780) is a gap
+inside this very device. A joint
+filing was weighed. Residence
+follows the construction filed, not
+the device's birthplace: this
+paper's construction is the
+language-model port — its contrast
+runs over conditionings of an
+autoregressive model, its reference
+is a dropped prefix rather than a
+point on a trajectory, and its
+evidence is text benchmarks entire.
+Primary residence AT, in the
+contrast line; the AV kinship
+stands recorded here, the mirror of
+Chapter 77's filing, which holds
+AV with its AT kinship stated.
+
+J WEIGHED AND NOT JOINED — the
+walk's ninth weighing since the
+crossing at Chapter 71, and the
+third to turn on 77.2.2's
+distinction. J's standing condition
+(62.2.2, 68.2.2): a mechanism
+consults a reference distinct from
+the judged object, for a verdict
+whose evidence lies beyond the
+judged object, spent inside the
+computation. Classifier-free
+guidance fails it at both clauses.
+The reference is not distinct from
+the judged object: it is the judged
+object itself, the same weights
+under a lesser conditioning —
+inside the object along the
+conditioning dimension, as DoLa's
+was inside it along depth and
+CAD's along the input. And the
+combination's product is steering
+entire: the adjusted logits move
+the token choice; nothing is
+scored against a standard, nothing
+is thresholded, ranked, accepted or
+rejected, and no reward is paid on
+any measurement. The prompt is
+genuinely external, as CAD's
+context was — but guidance does not
+consult it for a verdict about the
+generation; it amplifies its
+influence arithmetically. 1.2.716
+remains J's only resident.
+# 80.3.1 — References
+
+Guillaume Sanchez, Honglu Fan,
+Alexander Spangher, Elad Levi,
+Pawan Sasanka Ammanamanchi & Stella
+Biderman, 'Stay on Topic with
+Classifier-Free Guidance',
+arXiv:2306.17806v1 [cs.CL]
+(submitted 30 Jun 2023; the arXiv
+record carries no later version;
+ICML 2024, PMLR 235 — whose
+proceedings form as rendered names
+five authors, Ammanamanchi absent,
+and gives the first author's
+affiliation as LightOn, the work
+done while at Hexaglobe) — the
+held text, read entire: the arXiv
+HTML form (465,443 bytes, sha256
+65c89befb6ad470e847b0605eef8a34b577
+513882f3ef5d0819d305277b10c17), its
+text layer held beside it (106,035
+bytes, sha256 d7b85978d826ee5f13be1
+3a9831fa076e3d6b917f337bc5d3acd65b
+ba23e87dc). The authors'
+affiliations as printed in the held
+version: Hexaglobe (Sanchez),
+University of Geneva (Fan),
+Information Sciences Institute,
+University of Southern California
+(Spangher), Sightful (Levi), IIIT
+Hyderabad (Ammanamanchi) and Booz
+Allen Hamilton (Biderman), with
+Sanchez, Fan and Biderman also of
+EleutherAI; the first three authors
+contributed equally. Appendix A
+records a spontaneous collaboration
+begun on the EleutherAI Discord:
+Sanchez the theory, code and
+preliminary experiments; Fan the
+Section 3.1 experiments and the
+compute; Spangher the primary
+writing and editing; Levi the
+chain-of-thought experiments;
+Ammanamanchi the translation
+experiments; Biderman the
+supervision. The queue record:
+rank 26 of the reference frontier,
+cited by Chapter 56's paper
+(LoopCD) in its bibliography — the
+citation that carried the work into
+the walk's queue at leg 1.
+Imports: classifier-free diffusion
+guidance itself (reference [37],
+Ho & Salimans — the queue's rank
+32 holds the same work in its
+arXiv form); contrastive decoding
+(1.2.525; reference [45], queue
+rank 31); context-aware decoding,
+filed as Paper 061 (reference
+[73], queue rank 25); the guidance
+strength (1.2.529); and the
+evaluation harness of Section 3.1
+(reference [33]) — EleutherAI's own
+instrument, co-authored by this
+paper's last author, so the
+benchmarks of the filing's central
+table were run on the group's own
+measure. The filing's frontier:
+eighty-five references, classified
+by hand entire — the
+pre-processor's references leg
+panicked on this bibliography (an
+en-dash at its truncation boundary
+in reference [8]) and the count and
+classification were made by held
+scripts over the held text. Six
+entries already stand in the queue:
+the ARC dataset at rank 42, GSM8K
+at rank 36 (cited twice, the
+list's own duplicate), Ho &
+Salimans at rank 32, contrastive
+decoding at rank 31, and
+context-aware decoding at rank 25,
+filed. Six duplicate pairs inside
+the list (GSM8K, VQGAN-CLIP, BERT
+in two forms, InstructGPT, latent
+diffusion, BLOOM in two forms)
+leave seventy-nine unique works, of
+which seventy-four are new
+(would-be ranks 625-698): the
+diffusion line the device descends
+from (DDPM, DDIM, GLIDE, latent
+diffusion, Imagen), the model
+records (GPT-2, GPT-3, LLaMA,
+Pythia, BLOOM, Falcon), the
+benchmark records (PIQA, WinoGrande,
+HellaSwag, HumanEval), and the
+group's own (Pythia, the harness,
+VQGAN-CLIP, Spangher et al. 2023).
+Surname collisions were rejected on
+inspection: three of the queue's
+mathematics records matched mangled
+fragments of this list's author
+lines in the pass's first crude
+classification and are other
+fields entire. No queue record is
+touched by them; the walk's
+connection to this work is inbound,
+from Chapter 56.
