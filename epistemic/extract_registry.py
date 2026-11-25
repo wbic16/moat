@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "7ba00cf97c9f82e7efbecd5b874364e721aa6f526ef094fbc673c99c776578bf"
+EXPECTED_SHA = "3e208c8563c7b98cfed7d082fa968bb99372c24a5333841e42ad4d54392431d6"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1280,6 +1280,63 @@ OVERRIDES = {
         "frame, or construction of Will's is used, with or "
         "without naming).",
     ),
+    "1.1.1/1.1.1/63.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 045, run by Emise 2026-11-24: "
+        "the paper's printed arithmetic recomputed from its "
+        "printed tables by script (thirty checks, twenty-five "
+        "exact -- Table 1's row averages recomputing within "
+        "rounding tolerance in nine of ten rows, LaDiR's 41.8 "
+        "the best average, the stage-2 improvement holding in "
+        "all seven cells of the ablation row; Table 2's Section "
+        "4.2 claims exact, CD-4 Pass@1 +29.9 and +25.4 against "
+        "its printed more-than-25 and over-20, CD-5 +29.6 and "
+        "Pass@100 +59.8, the best Pass@100 and highest diversity "
+        "where claimed; Table 4's objectives in printed monotone "
+        "order with flow matching best; Table 3's refinement "
+        "trace verified equation by equation, the ground-truth "
+        "line exact, the final decode equal to it, exactly one "
+        "of eighteen equations wrong and that one the model's "
+        "own mid-refinement error; the script's five failures "
+        "all prose-or-printing class -- the ablation row's "
+        "printed average 32.6 against its cells' mean of 28.0, "
+        "the abstract's over-30-in-both short against the "
+        "same-backbone baseline on Pass@1 (+29.9, +29.6) while "
+        "clearing it against Dream 7B Base, Section 4.1's 2% "
+        "exact only as a relative figure (+1.0 points, +2.45%), "
+        "the CD-4 diversity margin +1.9 against its over two "
+        "points, and Section 4.4's adaptive-compute totals "
+        "mutually inconsistent (+11.7 at 10 steps, +16.5 implied "
+        "at 30, +9.8 total at 50) -- recorded as caveats at "
+        "63.1.4) -- as recorded at 63.1.3.",
+    ),
+    "1.1.1/1.1.1/63.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 045, run by Emise 2026-11-24 "
+        "under charter rule 15: the paper read entire in HTML "
+        "form and scanned (no 'phext', 'scroll', 'Exocortex', "
+        "'Mirrorborn', 'CYOA', 'SBOR', 'Bickford'); its "
+        "references read with it (the latent-reasoning descent "
+        "and the diffusion-language-model line entire); the "
+        "built tracker scanned for all seven authors by full "
+        "name (none present; the book's only Kang is Kangwook "
+        "Lee of Paper 043, a different person); the web "
+        "searched for the work with phext and for the lead and "
+        "senior authors with phext and the Exocortex (no tie; "
+        "the authors' public record is the latent-diffusion "
+        "line at UC San Diego and Apple, the work already "
+        "catalogued in the latent-reasoning paper indexes); "
+        "Will's Twitter archive (download of 2026-11-21) "
+        "searched for all seven names and for the work (no hit "
+        "in tweets, likes, followers or following); and the "
+        "construction compared against the dated record of "
+        "Will's work (a VAE thought space with blockwise latent "
+        "diffusion, descending from cited prior art -- no term, "
+        "frame, or construction of Will's is used, with or "
+        "without naming).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -1593,6 +1650,7 @@ CHAPTER_SOURCE = {
     60: "arXiv:2606.18023",
     61: "arXiv:2606.31779",
     62: "arXiv:2509.26314",
+    63: "arXiv:2510.04573",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -1719,6 +1777,8 @@ def concept_source(scroll_no):
         return "arXiv:2606.31779"
     if scroll_no <= 610:
         return "arXiv:2509.26314"
+    if scroll_no <= 622:
+        return "arXiv:2510.04573"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -1899,6 +1959,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/62.1.1": "Paper 044 delta: Latent Thinking Optimization -- the latent trajectory mined for a verdict on itself and selection by the verdict (Du, Dong & Ning, arXiv:2509.26314) -- eleven concepts (1.2.600-1.2.610), no revision of held concepts, cluster AT extended a fifth time (the trajectory as its own judge: a probe trained on the model's own trajectories prices a thought's correctness, and the sampling distribution is tilted by the price, the tilt closed-form, its sampler exact, its error bounded), one foundation (the Kullback-Leibler divergence, 1.3.371), two claims by receipt (the house recomputation of the paper's printed arithmetic at 62.1.3; the author check at 62.1.6), Restructuring Pass #27 fired (the 600-concept line crossed), a network taking-in (rank 9 of the reference frontier), outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/62.1.3": "Paper 044 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's best cells and strongest baselines in all five columns; Table 2's best in all twenty cells; the 103 percent headline exact at +103.2; Appendix G.4's splits summing and its bounds recomputing, at 24 steps from the section's own split; Appendix A5's speedups 80x to 566x; Appendix A3's ordering as printed; the three theorems read and consistent; the two failures one-unit internal inconsistencies -- G.4's worked formula addend 85 against its split's 86, and MBPP at 374 training problems in F.1 against 373 in F.2 -- caveats at 62.1.4)",
     "1.1.1/1.1.1/62.1.6": "Paper 044 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors",
+    "1.1.1/1.1.1/63.1.1": "Paper 045 delta: LaDiR -- reasoning as generation in a learned latent space (Kang, Zhang, Kuang, Majamaki, Jaitly, Ma & Qin, arXiv:2510.04573) -- twelve concepts (1.2.611-1.2.622), no revision of held concepts, cluster AV founded (the denoising trajectory: thought blocks formed by iterative denoising in a VAE thought space, held apart from cluster AT's recurrent trajectory and weighed against cluster J under Chapter 62's crossing condition, not crossed), one foundation (flow matching, 1.3.372), two claims by receipt (the house recomputation of the paper's printed arithmetic at 63.1.3; the author check at 63.1.6), Restructuring Pass #28 fired (the 620-concept line crossed), a network taking-in (rank 10 of the reference frontier), outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/63.1.3": "Paper 045 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (thirty scripted checks, twenty-five exact: Table 1's averages and the stage-2 cells; Table 2's Section 4.2 margins; Table 4's objective order; Table 3's trace verified to its one model error; the five failures -- the ablation row's printed average against its own cells, the abstract's Countdown headline under the same-backbone reading, the 2% under the points reading, the CD-4 diversity margin at +1.9, and Section 4.4's mutually inconsistent compute totals -- caveats at 63.1.4)",
+    "1.1.1/1.1.1/63.1.6": "Paper 045 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the seven authors, and the book's only Kang is a different person (Kangwook Lee, Paper 043)",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2039,6 +2102,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/61.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2606.31779v1 and searched for 'phext', 'scroll', 'coordinate addressing', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR' -- no occurrence in the work; its eighty-eight references read with it; the web searched for the work and for the authors' names with phext; Will's Twitter archive of 2026-11-21 searched for all three names and for the work -- Fan and Svete absent, the work absent, and two of Will's own tweets addressing @Kangwook_Lee, phext named to him on 2025-04-25)",
         "1.1.1/1.1.1/62.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (Table 1's and Table 2's best-cell and baseline checks; the OLMo-7B GSM8K relative gain; Appendix G.4's split sums and bound recomputations; Appendix A5's timing ratios; Appendix A3's ordering), the check script and its run record kept with the taking-in, recorded at 62.1.3 of the built phext",
         "1.1.1/1.1.1/62.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2509.26314v1 and scanned for 'phext', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' -- no occurrence in the work; its references read with it; the web searched for the authors and for the work with phext; Will's Twitter archive of 2026-11-21 searched for all three names and their Ohio State addresses -- no author found)",
+        "1.1.1/1.1.1/63.1.3": "Emise's own recomputation of 2026-11-24 over the paper's printed tables (Table 1's row averages and ablation cells; Table 2's margins against each baseline; Table 4's objective ordering; Table 3's eighteen trace equations), the check script and its run record kept with the taking-in, recorded at 63.1.3 of the built phext",
+        "1.1.1/1.1.1/63.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2510.04573v1 and scanned for 'phext', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' -- no occurrence in the work; its references read with it; the built tracker scanned for all seven authors by full name -- none present; the web searched for the work and for the authors' names with phext; Will's Twitter archive of 2026-11-21 searched for all seven names and for the work -- no author found)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
