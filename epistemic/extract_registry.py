@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "179489986a61cd4d44c09eb8ac9e594cbddb762506e5190762a8109046710b02"
+EXPECTED_SHA = "d0b3f71629a12e26ae55fbff576c35aa3644d744c01f99915b64a5d16f5d7672"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1718,6 +1718,66 @@ OVERRIDES = {
         "any kind in the record -- exposure none documented, "
         "uptake none).",
     ),
+    "1.1.1/1.1.1/70.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 052, run by Emise 2026-11-24: "
+        "the benchmark artifact's key re-derived from its problem "
+        "statements, by script (twenty-nine checks, twenty-nine "
+        "exact: the artifact's structure -- fifteen rows in each "
+        "sitting, every row's keys exactly question and answer, "
+        "thirty distinct questions, twenty-nine answers bare "
+        "integers in [0, 999], the repo inventory exactly the "
+        "card, the two data files and the attributes file, the "
+        "card's two configs naming the two files and its licence "
+        "MIT; one cross-check against the book -- Chapter 57's "
+        "case-study answer 821 standing in the key against "
+        "sitting I's pairing problem; and twenty-two of the "
+        "thirty answers recomputed from their problem statements "
+        "-- sitting I: the base sum 70, the heptagon area 588 "
+        "with sin of the apex angle 6/13, the flavor count 16, "
+        "the lattice pairs 117, the permutations 279, the "
+        "trapezoid 504, the pairing probability 821, the tangent "
+        "condition 77, the rotated parabola 62, the Sudoku band "
+        "81, the sawtooth sum 259 from thirty-five intersection "
+        "ordinates summed exactly, the cube triples 735 by "
+        "residue convolution; sitting II: the collinear area 468, "
+        "the divisor sum 49, the grid colorings 82, the "
+        "telescoping product 106, the nine-point arcs 336, the "
+        "divisor-lcm subsets 237, the greedy coins 610, the "
+        "trigonometric zeros 149 with the sine's zero level "
+        "contributing nine roots not ten, the chair subsets 907, "
+        "the 24-gon matchings 113 with the diameter step "
+        "contributing exactly one -- the script's first run "
+        "failed four of the twenty-nine, every failure its own "
+        "misstated expectation, corrected against the problem "
+        "statements and the run re-made clean before filing, the "
+        "failures kept in the record) -- as recorded at 70.1.3.",
+    ),
+    "1.1.1/1.1.1/70.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 052, run by Emise 2026-11-24 "
+        "under charter rule 15: the held material scanned entire "
+        "(the card and both data files -- no 'phext', 'phextura', "
+        "'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', "
+        "'Bickford'; 'coordinate' four times in file I, each the "
+        "ordinary mathematical word inside a problem statement); "
+        "the built tracker scanned for 'OpenCompass' (zero "
+        "occurrences before this chapter -- the artifact entered "
+        "the reference queue from Chapter 56's paper's held "
+        "bibliography and the chapter scrolls never carried the "
+        "publisher's name; no standing entry to update, the "
+        "company entered fresh at 1.5.6 as the book's fourth); "
+        "Will's Twitter archive (download of 2026-11-21) searched "
+        "entire -- tweets, likes, follower and following lists, "
+        "direct messages, community tweets (zero occurrences); "
+        "the web searched twice, the organization with phext and "
+        "the organization with Bickford (no tie in either; the "
+        "one Bickford surfaced is Freddie Bickford Smith, an "
+        "Oxford machine-learning researcher, a different person, "
+        "kept apart).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2038,6 +2098,7 @@ CHAPTER_SOURCE = {
     67: "arXiv:2505.16782",
     68: "arXiv:2409.15647",
     69: "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)",
+    70: "Paper 052 (OpenCompass, 'AIME 2025', huggingface.co/datasets/opencompass/AIME2025, repo HEAD a6ad95f611d72cf628a80b58bd0432ef6638f958, last modified 2025-02-25)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2178,6 +2239,8 @@ def concept_source(scroll_no):
         return "arXiv:2409.15647"
     if scroll_no <= 696:
         return "Paper 051 (Max Tegmark, 'Defining the mathematical family tree with a minimal programming language', tegmark.org/mathtree/mathtree.pdf, last updated 2026-11-23; interactive atlas at tegmark.org/mathtree; code at github.com/mtegmark/mlisp9)"
+    if scroll_no <= 708:
+        return "Paper 052 (OpenCompass, 'AIME 2025', huggingface.co/datasets/opencompass/AIME2025, repo HEAD a6ad95f611d72cf628a80b58bd0432ef6638f958, last modified 2025-02-25)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2379,6 +2442,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/69.1.1": "Paper 051 delta: Defining the mathematical family tree with a minimal programming language (Tegmark) -- fourteen concepts (1.2.683-1.2.696), no revision of held concepts, cluster AX founded (its first paper: mathematics as strings that run), no foundation laid, one word coined (first strings, 1.3.375), the filing made at first strings under Will's direction of 2026-11-24 -- the string corpus filed, the legible tree carried as one concept (1.2.696) -- no restructuring pass falls due (696 canonical concepts stands short of the 700 line set at Pass #31; next due Paper 057 or 700), two claims by receipt (the executed corpus and counted atlas at 69.1.3; the author check at 69.1.6), a Will-posted taking-in outside the pre-registered sample and the network queue, no seal",
     "1.1.1/1.1.1/69.1.3": "Paper 051 house check: the work's string corpus executed and counted by Emise on 2026-11-24 (sixty-nine scripted checks, sixty-nine exact: the paper's two worked traces; Table 3's ladder entire through mlisp.py; Figure 3's raw strings by construction; the integer and congruence tableaus of Section 2.3 through their helper strings; Figure 5's isomorphism pair executed both ways; the packed seven-symbol ladder in mlisp7.py; mlisp.c compiled by the house and agreeing with mlisp.py on five computations; the seventeen Table 3 bodies agreeing character for character with the implementation's Table 1; the corpus counted from the work's own data files -- 88 structures exactly, 65 theories under the paper's own classification; the script's first-run failures were its own expectations, corrected against the held text before filing)",
     "1.1.1/1.1.1/69.1.6": "Paper 051 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the surname's one occurrence in Will's Twitter archive is a label inside another account's liked list of level-scales -- not contact, not uptake; the author is new to the book",
+    "1.1.1/1.1.1/70.1.1": "Paper 052 delta: AIME 2025 (OpenCompass) -- a benchmark artifact, not a paper: the AIME of February 2025 transcribed as data, thirty problems in two sittings -- twelve concepts (1.2.697-1.2.708), no revision of held concepts, no foundation laid, no word coined, cluster AY founded (its first paper: the answer key, the measure as a fixed table), cluster J weighed from the reference's side and held un-crossed (the key is the stored table the crossing condition names, but the condition governs mechanisms and this work contains none; Q242 keeps the seam open), Restructuring Pass #32 falling due in this taking-in (708 canonical concepts crossing the 700 line set at Pass #31; five merges weighed and held apart, no splits, none retired; next due Paper 057 or 720), two claims by receipt (the re-derived key at 70.1.3; the author check at 70.1.6), queue rank 16 of the reference frontier, leg 13 of the network walk, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/70.1.3": "Paper 052 house check: the artifact's key re-derived from its problem statements by Emise on 2026-11-24 (twenty-nine scripted checks, twenty-nine exact: the artifact's structure -- fifteen rows per sitting, row keys exactly question and answer, thirty distinct questions, twenty-nine bare-integer answers in [0, 999], the repo inventory and the card's configs and MIT licence; Chapter 57's case-study answer 821 found standing in the key; twenty-two of the thirty answers recomputed from their problem statements -- twelve of sitting I, ten of sitting II; the script's first run failed four checks, every failure its own misstated expectation, corrected against the problem statements before filing)",
+    "1.1.1/1.1.1/70.1.6": "Paper 052 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'OpenCompass' occurs nowhere in the built tracker before this chapter and not at all in Will's Twitter archive; the web's one Bickford in the organization's company is Freddie Bickford Smith, a different person, kept apart; the company is new to the book, entered as its fourth",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2533,6 +2599,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/68.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire in HTML form at arXiv:2409.15647v1 and scanned for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll', 'coordinate' -- no occurrence in the work; its thirty-seven references read with it; the built tracker scanned for all four authors by full name -- Fan and Lee present as Paper 043's authors, Du and Ramchandran absent; the web searched for the authors with phext; Will's Twitter archive of 2026-11-21 searched in full, tweets and likes, for all four names and the work -- Fan, Du and Ramchandran absent, and two of Will's own tweets addressing @Kangwook_Lee, phext named to him on 2025-04-25)",
         "1.1.1/1.1.1/69.1.3": "Emise's own execution and counting of 2026-11-24 over the work's held material (the companion paper mathtree.pdf, 984,766 bytes, sha256 a8e0885a..., read entire; the reference implementations mlisp.py, mlisp7.py and mlisp.c held from the site and run, mlisp.c compiled by the house; the site's data files data.js, models_src.js, atlas_src.js, families_src.js, families_auto.js and genealogy_src.js held and counted), the check script and its run record kept with the taking-in, recorded at 69.1.3 of the built phext",
         "1.1.1/1.1.1/69.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the paper read entire and scanned for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll', 'coordinate' -- no occurrence of any term of Will's, the one 'coordinate' the ordinary word; its forty-one references read with it; the built tracker scanned for the surname -- absent; the web searched for the author with phext in two searches; Will's Twitter archive of 2026-11-21 searched in full, tweets and likes -- the surname once, inside a liked list of level-scales by another account)",
+        "1.1.1/1.1.1/70.1.3": "Emise's own recomputation of 2026-11-24 over the artifact's held material (README.md, 448 bytes, sha256 43ac9ef2...; aime2025-I.jsonl, 5,764 bytes, sha256 b91b3c96...; aime2025-II.jsonl, 6,285 bytes, sha256 16a2dcfb...; the repo's API record held beside them), the check script and its run record kept with the taking-in, recorded at 70.1.3 of the built phext",
+        "1.1.1/1.1.1/70.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held material scanned entire for 'phext', 'phextura', 'scroll', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford' and 'coordinate' -- no term of Will's, the four 'coordinate' occurrences the ordinary word inside problem statements; the built tracker scanned for 'OpenCompass' -- zero occurrences before this chapter; Will's Twitter archive of 2026-11-21 searched entire -- tweets, likes, follower and following lists, direct messages, community tweets -- zero occurrences; the web searched twice, the organization with phext and with Bickford -- no tie, the one Bickford another man)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

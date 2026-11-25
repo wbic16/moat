@@ -33587,10 +33587,10 @@ against, and it still holds no worked example
 of its own making.
 
 After Paper 052 (2026-11-24), the book
-holds 1,659 entries — True 575 (449 by
+holds 1,659 entries — True 574 (448 by
 stipulation, 126 by verification),
-Unknown 1,075 (972 attributed, 60 by
-synthesis, 41 open, 2 by estimate),
+Unknown 1,076 (972 attributed, 60 by
+synthesis, 42 open, 2 by estimate),
 False 2, Fiction 7 — with 708 canonical
 concepts (1.2.1-1.2.708), 374
 foundations (1.3.1-1.3.374), 116 defined
@@ -34833,6 +34833,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/68.1.6 — Paper 050 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds two of Will's own tweets addressing the senior author (2024-09-27; 2025-04-25, phext named to him) -- exposure documented, uptake none; the book's Dus are Yaxin Du (Paper 042) and Hanwen Du (Paper 044), different people, recorded apart [verified]
 - 1.1.1/1.1.1/69.1.3 — Paper 051 house check: the work's string corpus executed and counted by Emise on 2026-11-24 (sixty-nine scripted checks, sixty-nine exact: the paper's two worked traces; Table 3's ladder entire through mlisp.py; Figure 3's raw strings by construction; the integer and congruence tableaus of Section 2.3 through their helper strings; Figure 5's isomorphism pair executed both ways; the packed seven-symbol ladder in mlisp7.py; mlisp.c compiled by the house and agreeing with mlisp.py on five computations; the seventeen Table 3 bodies agreeing character for character with the implementation's Table 1; the corpus counted from the work's own data files -- 88 structures exactly, 65 theories under the paper's own classification; the script's first-run failures were its own expectations, corrected against the held text before filing) [verified]
 - 1.1.1/1.1.1/69.1.6 — Paper 051 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the surname's one occurrence in Will's Twitter archive is a label inside another account's liked list of level-scales -- not contact, not uptake; the author is new to the book [verified]
+- 1.1.1/1.1.1/70.1.3 — Paper 052 house check: the artifact's key re-derived from its problem statements by Emise on 2026-11-24 (twenty-nine scripted checks, twenty-nine exact: the artifact's structure -- fifteen rows per sitting, row keys exactly question and answer, thirty distinct questions, twenty-nine bare-integer answers in [0, 999], the repo inventory and the card's configs and MIT licence; Chapter 57's case-study answer 821 found standing in the key; twenty-two of the thirty answers recomputed from their problem statements -- twelve of sitting I, ten of sitting II; the script's first run failed four checks, every failure its own misstated expectation, corrected against the problem statements before filing) [verified]
+- 1.1.1/1.1.1/70.1.6 — Paper 052 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'OpenCompass' occurs nowhere in the built tracker before this chapter and not at all in Will's Twitter archive; the web's one Bickford in the organization's company is Freddie Bickford Smith, a different person, kept apart; the company is new to the book, entered as its fourth [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -35535,6 +35537,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.694 — 1.2.694 — equivalence by saturation [attributed]
 - 1.1.1/1.1.1/1.2.695 — 1.2.695 — mLISP's packing [attributed]
 - 1.1.1/1.1.1/1.2.696 — 1.2.696 — the tree as a derived view [attributed]
+- 1.1.1/1.1.1/1.2.697 — 1.2.697 — the benchmark artifact [attributed]
+- 1.1.1/1.1.1/1.2.698 — 1.2.698 — the integer answer contract [attributed]
+- 1.1.1/1.1.1/1.2.699 — 1.2.699 — the answer key [attributed]
+- 1.1.1/1.1.1/1.2.700 — 1.2.700 — the exact-match verdict [attributed]
+- 1.1.1/1.1.1/1.2.701 — 1.2.701 — the two sittings [attributed]
+- 1.1.1/1.1.1/1.2.702 — 1.2.702 — the transcribed examination [attributed]
+- 1.1.1/1.1.1/1.2.703 — 1.2.703 — the measure's half-life [attributed]
+- 1.1.1/1.1.1/1.2.704 — 1.2.704 — the measure as training data [attributed]
+- 1.1.1/1.1.1/1.2.705 — 1.2.705 — the thirty-problem grain [attributed]
+- 1.1.1/1.1.1/1.2.706 — 1.2.706 — the bare row [attributed]
+- 1.1.1/1.1.1/1.2.707 — 1.2.707 — the sitting order [attributed]
+- 1.1.1/1.1.1/1.2.708 — 1.2.708 — the key's borrowed authority [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -35907,6 +35921,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/69.2.1 — 69.2.1 — The map compiled from the territory [attributed]
 - 1.1.1/1.1.1/69.2.2 — 69.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/69.3.1 — 69.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/70.1.1 — Paper 052 delta: AIME 2025 (OpenCompass) -- a benchmark artifact, not a paper: the AIME of February 2025 transcribed as data, thirty problems in two sittings -- twelve concepts (1.2.697-1.2.708), no revision of held concepts, no foundation laid, no word coined, cluster AY founded (its first paper: the answer key, the measure as a fixed table), cluster J weighed from the reference's side and held un-crossed (the key is the stored table the crossing condition names, but the condition governs mechanisms and this work contains none; Q242 keeps the seam open), Restructuring Pass #32 falling due in this taking-in (708 canonical concepts crossing the 700 line set at Pass #31; five merges weighed and held apart, no splits, none retired; next due Paper 057 or 720), two claims by receipt (the re-derived key at 70.1.3; the author check at 70.1.6), queue rank 16 of the reference frontier, leg 13 of the network walk, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/70.1.2 — 70.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/70.1.4 — 70.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/70.1.5 — 70.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/70.2.1 — 70.2.1 — The instrument filed [attributed]
+- 1.1.1/1.1.1/70.2.2 — 70.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/70.3.1 — 70.3.1 — References and imports [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
