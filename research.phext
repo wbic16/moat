@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v63 (after Paper 049, 2026-11-24)
+# World-model narrative — v64 (after Paper 050, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2183,6 +2183,50 @@ event. Restructuring Pass #30 fires at
 this filing: 670 concepts stands
 across the 660 line set at Pass #29,
 and Paper 057 is not reached.
+
+Paper 050 (Chapter 68, Looped
+Transformers for Length Generalization,
+read entire 2026-11-24) — CLUSTER AT
+EXTENDED, its tenth paper. Fan, Du,
+Ramchandran and Lee teach a looped
+Transformer an algorithm by withholding
+everything except when to stop and what
+done looks like: one decoder block, run
+a length-dependent number of times,
+graded only on its final answer after
+exactly the task's own step count — and
+the loop length-generalizes, holding
+parity past fifty digits from training
+under twenty. The paper is the Fan–Lee
+line's ancestor, filed after its
+descendant (LOTUS, Chapter 61), and it
+names the class its method serves:
+n-RASP-L, the tasks that are one
+learnable step iterated. The J condition
+is weighed at 68.2.2 and not crossed —
+the oracle rule reads the task's own
+step law, known before the run, and the
+maximum-confidence rule reads the run's
+own outputs; neither consults a
+reference beyond the judged object — and
+Q234 keeps the halting seam open. The
+house check stands at 68.1.3 (47 checks,
+44 exact, three tensions carried as
+caveats at 68.1.4, among them a worked
+example one digit longer than its own
+stated convention and an addition step
+count that disagrees with the paper's
+own proposition). Author check #58
+(68.1.6): no evidence found of use
+without naming; one exposure documented
+— Will's two tweets to Lee, standing
+since check #51, uptake none. Twelve
+concepts (1.2.671-1.2.682); one
+foundation (RASP-L, 1.3.374); NI 0.0176;
+no axis event. Restructuring Pass #31
+fires at this filing: 682 concepts
+stands across the 680 line set at Pass
+#30, and Paper 057 is not reached.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3258,6 +3302,24 @@ exactly; no rank skipped. The version
 filed is v1; v2 (1 November 2025) and
 v3 stand on the listing, noted at
 67.1.4.
+
+PAPER 050 (Chapter 68): Ying Fan, Yilun
+Du, Kannan Ramchandran and Kangwook Lee,
+'Looped Transformers for Length
+Generalization', arXiv:2409.15647v1, 24
+September 2024. Read entire (HTML,
+Sections 1-6, Appendices A-E and
+reference list), 2026-11-24. Network leg
+12: reference frontier rank 15 (cited by
+Chapter 56's paper); the queue record
+carried the title and the byline only,
+no identifier — the work was identified
+by them in one search, and the held
+text's byline agrees with the record
+exactly; no rank skipped. The version
+filed is v1; v2-v5 (v5, 12 May 2025) and
+the ICLR 2025 proceedings version stand
+on the listing, noted at 68.1.4.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4828,10 +4890,101 @@ foundation; one word coined
 running estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
 bookkeeping, not evidence.
+
+PAPER 050 (2026-11-24): Looped
+Transformers for Length Generalization
+(Fan et al.) taken in entire (HTML v1,
+Sections 1-6, Appendices A-E and
+reference list); cluster AT extended,
+its tenth paper — the trajectory
+schooled for length (1.2.671-1.2.682);
+twelve concepts; one foundation (RASP-L,
+1.3.374); the J crossing condition
+weighed at 68.2.2 and not crossed — the
+oracle rule reads the task's step law,
+known before the run, and the maximum-
+confidence rule reads the run's own
+outputs; Restructuring Pass #31 fired
+in-pass (682 canonical concepts, across
+the 680 line set at Pass #30); the house
+check stands at 68.1.3 (47 checks, 44
+exact; three tensions as caveats at
+68.1.4 — a worked example's length
+against its stated convention,
+Addition's step count between sections,
+a missing unit); author check #58, no
+evidence found of use without naming,
+one exposure documented (68.1.6); no
+word coined. The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
+
+- Pass #31 (2026-11-24; Paper 050
+filing; standing trigger — the
+680-concept line set at Pass #30): all
+682 canonical concepts reviewed. Merges:
+NONE — candidates weighed and held
+apart: 1.2.680 (input injection) into
+1.2.594 (the input-injected recurrence)
+— HELD APART: the general device,
+imported from Yang et al. and spent by
+works in several constructions, and
+LOTUS's one construction of it, a
+recurrence over a padded latent prefix;
+other works spend the device without the
+construction. 1.2.676 (the adaptive loop
+count) into 1.2.599 (inference-time
+budget adaptation) — HELD APART: a
+budget spent against a learned schedule
+over a fixed architecture's latent
+steps, and a count set by the task's own
+step law or read off the run's own
+confidence; the number's source differs,
+and the source is the concept. 1.2.678
+(maximum-confidence stopping) into
+1.2.653 (the convergence exit) — HELD
+APART: the exit stops online when
+successive states cease to move, a
+reading of the trajectory's motion; the
+stopping rule runs to a cap and
+retrospectively keeps the most confident
+output, a reading of confidence — and it
+succeeds on tasks where the trajectory
+never settles, where the exit's
+precondition is absent. 1.2.682
+(sequential compute) into 1.2.661 (the
+horizontal–vertical axis) — HELD APART:
+a sorting cut over a field, and a claim
+about what a device buys; the claim is
+evidence the cut must accommodate, not
+an instance of it. 1.2.672 (n-RASP-L)
+into 1.2.523 (the looped Transformer) —
+HELD APART: a property of problems and a
+machine that learns them; the class is
+stated without reference to the
+architecture, and classes outlive
+architectures. Splits: NONE. Retired:
+NONE. Area claims checked on this pass's
+own counts: the standoff companions at
+1.5.4 stand at 67; the machines tally at
+1.5.3 stands at 218 held (187 stated, 31
+inferred) after this filing. Registry
+proof step: RUN at this taking-in — the
+TLUF solver's check and preserve
+verdicts on this filing's registry, the
+house's instrument since Paper 043, kept
+with the pass's record; the Lean re-
+proofs of earlier passes stand as they
+were, under the exile. Action taken:
+cluster AT extended (addendum at 1.1.5);
+one foundation laid (1.3.374); no
+defined word. Next pass due at Paper 057
+or 700 canonical concepts, or on overlap
+revealed by a delta.
 
 - Pass #30 (2026-11-24; Paper 049
 filing; standing trigger — the
@@ -5266,7 +5419,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (670 canonical concepts after Paper 049)
+CLUSTERS (682 canonical concepts after Paper 050)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7876,6 +8029,41 @@ Standoff map for the extension
 the extension stands on 1.3.371,
 1.3.29 and 1.3.118.
 
+Paper 050 extends the cluster (Chapter
+68): 1.2.671 length generalization;
+1.2.672 n-RASP-L; 1.2.673 full-answer
+prediction; 1.2.674 step-dependent
+supervision; 1.2.675 supervision shared
+across depths; 1.2.676 the adaptive loop
+count; 1.2.677 the oracle step count;
+1.2.678 maximum-confidence stopping;
+1.2.679 emergent convergence of the
+loop; 1.2.680 input injection; 1.2.681
+the length-independent step; 1.2.682
+sequential compute. The cluster's tenth
+paper, and its training at its thinnest:
+where the founding papers read the
+trajectory, Paper 039 gated a contrast
+by its confidence, Paper 040
+manufactured the recurrence, Paper 042
+priced its loops, Paper 043 aligned its
+steps, Paper 044 priced its prefixes,
+Paper 046 constructed its steps, Paper
+047 distributed an outcome reward along
+its whole length and Paper 048
+pretrained the trajectory itself, this
+one teaches the trajectory an algorithm
+by grading only its final answer, at
+exactly the task's own step count — the
+earliest member of the Fan–Lee line in
+the field's order, filed after its own
+descendant. Standoff map for the
+extension (1.2.671-1.2.682): one new
+foundation laid in Section 3 — RASP-L
+(1.3.374), the frame's ground; the
+extension otherwise stands on 1.2.523
+and 1.2.524.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -9819,6 +10007,33 @@ apart at 67.1.6. The Twitter archive
 holds no occurrence of any of the ten
 names, of the work, or of its
 repository. Full record: 67.1.6.
+
+PAPER 050 (Chapter 68), checked
+2026-11-24 — NO EVIDENCE FOUND of use
+without naming; one exposure documented.
+Ying Fan, Yilun Du, Kannan Ramchandran
+and Kangwook Lee, the byline of the
+version filed. The work's public record
+is its arXiv line (2409.15647, v1 24
+September 2024; v5 12 May 2025), its
+place in the ICLR 2025 proceedings, its
+public code repository, and its authors'
+institutions (the University of
+Wisconsin-Madison; the Massachusetts
+Institute of Technology; UC Berkeley).
+Fan and Lee stand in the book already,
+as Paper 043's lead and senior authors;
+Du and Ramchandran are new to it. The
+book's other Dus are Yaxin Du (Paper
+042) and Hanwen Du (Paper 044),
+different people, recorded apart at
+68.1.6. The Twitter archive holds two of
+Will's tweets addressed to Lee — a wave
+in 2024, and phext named to him in 2025:
+exposure documented, uptake none — and
+no occurrence of Fan, Du, Ramchandran,
+the work, or its repository. Full
+record: 68.1.6.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -26194,6 +26409,256 @@ grip during the fact. Together they
 are the survey's price list for
 reasoning beyond language. Source:
 Paper 049 (Chapter 67).
+# 1.2.671 — length generalization
+
+Solving, to the same standard, inputs
+longer than any the training ever
+showed. The phenomenon is the paper's
+object and its measure: a model trained
+on lengths under 20 that still solves
+parity at 100 digits has it; one that
+fails at 21 does not, however well it
+does inside the trained range. The frame
+the paper inherits from Zhou et al.
+gives the phenomenon its edge: perfect
+length generalization is the signature
+of having learned the true algorithm
+rather than a length-bounded pattern —
+RASP-L programs length-generalize, and
+solutions that are not RASP-L do not.
+Filed from Paper 050, where the property
+is pursued by construction: an
+architecture whose depth follows the
+problem, trained so that what it learns
+is a step that does not mention length.
+# 1.2.672 — n-RASP-L
+
+The problem class Paper 050 defines (its
+Definition 3.1): a task has an n-RASP-L
+solution if its program decomposes into
+fixed pre- and post-processing around
+one RASP-L program P′ applied T(n)
+times, where T is a function of the
+input length n alone. The class is built
+to be the looped Transformer's native
+territory — what one pass cannot do, the
+iteration of a learnable step can.
+Proven members, with programs printed in
+the paper's Appendix A: parity at T(n) =
+n (shift and XOR), copy at T(n) = n
+(shift), addition at T(n) = n+1 (shifted
+XOR for the sum, AND for the carry).
+Stands on the foundation RASP-L
+(1.3.374); held apart from the looped
+Transformer itself (1.2.523) — the class
+is a property of problems, the
+architecture a machine that learns them,
+and classes outlive architectures.
+# 1.2.673 — full-answer prediction
+
+The prediction scheme Paper 050 trains
+and tests under, against next-token
+prediction: the input is the query
+alone, padded with EOS tokens to a fixed
+canvas, and the model emits the whole
+answer at once, after whatever internal
+processing it performs. Nothing is
+generated token by token, and no
+intermediate token is ever produced to
+be supervised. The scheme is what makes
+the looped model's inner life possible —
+the steps happen in embedding space,
+before any answer exists — and its
+fixed-depth form (the FAP baselines) is
+the control that separates the scheme
+from the loop: FAP alone does not
+length-generalize; FAP with a schooled
+loop does.
+# 1.2.674 — step-dependent supervision
+
+Paper 050's training rule: for each
+example, run the loop exactly T_i steps
+— the task's step law at that example's
+length — and take the loss only on the
+final answer produced after those steps.
+No intermediate state is supervised, no
+reasoning trace is given, no scratchpad
+is taught. The supervision is step-
+dependent in both directions: which
+depth is supervised varies across
+examples, and the only label beyond the
+input–output pair is the count itself.
+The rule is the deliberate opposite of
+step-aligned supervision (Paper 043),
+which spends a gold token on every step;
+this spends the gold once, at the end,
+and lets the loop invent the middle.
+# 1.2.675 — supervision shared across depths
+
+The mechanism (Paper 050, its Section
+4.2.2) that lets step-dependent
+supervision teach steps it never labels.
+Because the training set mixes lengths,
+the same block is supervised at many
+different final depths: an example whose
+law says T steps trains the block's
+behaviour at every earlier step as a
+prefix of its own run, and other
+examples — shorter ones — supervise
+those earlier depths directly, as their
+own final answers. Depth is multiplexed
+across the dataset, so a block that has
+only ever been graded on finished
+answers has nevertheless been graded at
+every depth the data contains. This, and
+not any intermediate signal, is the
+paper's account of how the intermediate
+steps get learned.
+# 1.2.676 — the adaptive loop count
+
+The number of iterations a looped model
+runs, chosen per input at inference
+rather than fixed when the architecture
+is drawn. In Paper 050 the count is set
+by the problem's own step law or read
+off the run by a stopping rule (1.2.677,
+1.2.678); the model's depth becomes a
+function of the input, not of the
+blueprint. The property is the paper's
+title claim and its explanation of the
+results: the tasks' difficulty grows
+with their length, so a machine whose
+compute grows with the problem can
+follow, and a fixed-depth machine —
+however deep — eventually cannot. Held
+apart from inference-time budget
+adaptation (1.2.599), where a budget is
+spent against a learned schedule: here
+the number comes from the task's law or
+the run's own confidence, not from a
+schedule.
+# 1.2.677 — the oracle step count
+
+Paper 050's first stopping rule: at
+inference, run the loop exactly the
+task's ground-truth step count T(n) for
+the input's length — the same law that
+supervised training, supplied from
+outside the run. It is named an oracle
+rule because the count comes from the
+problem's known structure, not from
+anything the model computes. Its role in
+the paper is as the upper-bound
+instrument: the headline length-
+generalization results are reported
+under it, and the second rule (1.2.678)
+is measured by how nearly it finds the
+steps this one is given. Weighed under
+the J condition at 68.2.2: a property of
+the task, known before the run,
+returning a count — not a reference
+consulted about the run, and not a
+verdict.
+# 1.2.678 — maximum-confidence stopping
+
+Paper 050's second stopping rule (its
+Equation 2): run the loop to a maximum
+step count, decode an output at every
+step, and keep the step whose decoded
+output the model itself scores most
+confident — the lowest average cross-
+entropy over the answer positions. The
+choice is retrospective, an argmax over
+the whole run's own outputs, and the
+paper reports it choosing near-perfect
+steps on all six tasks. Held apart from
+the convergence exit (1.2.653): that
+rule stops online when successive states
+cease to move — it reads the
+trajectory's motion; this one reads the
+outputs' confidence, and succeeds on
+tasks (Parity, Binary Sum) where the
+trajectory never settles. Weighed under
+the J condition at 68.2.2: the signal is
+drawn entirely from the judged object
+itself.
+# 1.2.679 — emergent convergence of the loop
+
+An observed property of Paper 050's
+trained loops, reported in its Section
+6.4: on four of the six tasks (Addition,
+Copy, Multiplication, Unique Set), the
+decoded output stabilizes after the
+solving step — accuracy saturates and
+the loss flattens — although training
+supervises only the answer at the exact
+step count and never asks for stability
+beyond it. The property is what makes
+overshooting the step count safe, and
+what the maximum-confidence rule rides
+on those tasks. Its absence is as
+informative as its presence: on Parity
+and Binary Sum the output does not
+settle, and the confidence rule still
+finds its step (Q234).
+# 1.2.680 — input injection
+
+The device, imported by Paper 050 from
+Yang et al.: the original input's
+embedding is added to the block's input
+at every loop step, so the problem
+itself is re-presented to every
+iteration instead of surviving only in
+the carried state. The paper's ablation
+removes it and degrades unevenly —
+heavily on some tasks, lightly on others
+(Q237) — which is the evidence that the
+loop's memory alone is not what carries
+the input through long runs. The same
+device is spent inside LOTUS's input-
+injected recurrence (1.2.594), in
+another construction; filed here as the
+general device, and the merge weighed
+and held apart at Restructuring Pass
+#31.
+# 1.2.681 — the length-independent step
+
+The unit Paper 050's training aims to
+teach: one RASP-L operation — shift-and-
+XOR for parity, shift for copy, shifted
+XOR with an AND carry for addition —
+that nowhere mentions the input's
+length, so a block that has learned it
+has learned something true at every
+length at once. The paper's wager can be
+stated in this concept's terms: length
+generalization is what learning the
+step, rather than the answers, looks
+like from outside. A model that
+memorizes answers length by length has
+nothing to carry past the training
+range; a model that has the step has the
+whole task, and the step count is the
+only thing left for the length to
+decide.
+# 1.2.682 — sequential compute
+
+Compute bought as more steps in
+sequence, against horizontal compute —
+more positions processed in parallel.
+Paper 050 draws the distinction to
+explain its pause-token result: pause
+tokens widen a fixed-depth model's
+single pass, adding horizontal compute,
+and fail on the n-RASP-L tasks where the
+looped model succeeds, because what
+those tasks demand is depth that grows
+with the problem, and only sequential
+compute grows. The distinction is a
+claim about what a device buys, filed
+apart from the horizontal–vertical axis
+(1.2.661), which is a sorting cut over a
+field: a cut sorts, this asserts.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -26408,6 +26873,18 @@ defined word in this section:
 de-linguistified (1.3.373), the
 survey's own name for reasoning with
 the words taken out.
+Paper 050 (2026-11-24) lays down one
+foundation: RASP-L (1.3.374), the
+learnable subset of RASP (Zhou et al.)
+that its problem class (1.2.672) is
+defined over — the paper's whole frame
+is inherited, and the frame's ground
+term did not stand in this section. It
+coins no defined word: its terms of art
+— n-RASP-L, full-answer prediction,
+step-dependent supervision — are carried
+as concepts of the work
+(1.2.672-1.2.674).
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -31009,6 +31486,30 @@ because the word is exact where
 paraphrase blurs: not reasoning
 without steps, but steps without
 words. Source: Paper 049.
+# 1.3.374 — RASP-L
+
+The learnable subset of RASP (Zhou et
+al. 2024), imported whole as the ground
+Paper 050's problem class stands on.
+RASP writes Transformer computations as
+programs over sequences — select
+operations that build attention patterns
+from predicates on keys and queries,
+aggregate operations that average the
+selected values. RASP-L restricts those
+programs to the operations a finite
+Transformer can actually learn from
+data: attention patterns drawn from a
+small set of comparisons, no arbitrary
+arithmetic on positions. Its standing
+claim, which Paper 050 inherits as its
+frame: the tasks a next-token-trained
+Transformer length-generalizes on are
+exactly the tasks with RASP-L solutions
+— the boundary of the subset is the
+boundary of single-pass learnability,
+and everything beyond it needs iteration
+(1.2.672) or another device.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -31704,6 +32205,21 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+The counts at the drawing of Paper 050
+(2026-11-24): the phext stands at 1,614
+entries — True 569 (447 by stipulation,
+122 by verification), Unknown 1,036 (933
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 682
+canonical concepts, 374 foundations, 115
+defined words, 218 state machines held
+(187 stated, 31 inferred), 242 named
+researchers and three companies, 58
+author checks, Q234-Q237 opened at this
+taking-in (questions stand open at
+Q237), and cluster AT extended
+(1.2.671-1.2.682).
 
 The counts at the drawing of Paper 049
 (2026-11-24): the phext stands at
@@ -37510,6 +38026,40 @@ the machine's own trace. The gap named
 for the machine: no stopping state,
 and no stated cadence. Home: 67.1.2;
 concept 1.2.660. [synthesis]
+
+M1 — the step-supervised loop machine
+(the work's Section 4.2). States: the
+carried embedding after each application
+of the single block, the input re-
+injected at every application; across
+the mixed-length dataset, the same block
+at every depth the lengths contain.
+Transitions: APPLY (the block runs once
+more); GRADE (at exactly the state the
+task's step law numbers, the decoded
+answer is compared to the target and the
+loss taken; every other state passes
+ungraded). The gap named for the
+machine: it has no failure state for its
+middle — no intermediate state is ever
+marked wrong. Home: 68.1.2; concepts
+1.2.674, 1.2.675, 1.2.680. [stated]
+
+M2 — the adaptive-halting machine (the
+work's Section 4.3). States: a run in
+progress at step t, holding the decoded
+outputs and confidences of every step so
+far. Transitions: RUN (apply the block
+again); READ (decode the current output
+and score its confidence); HALT (stop at
+the step the task's law names, supplied
+from outside; or, at the cap, keep the
+step of maximum confidence). The gap
+named for the machine: it has no state
+for 'no step was right' — the confidence
+rule returns the best of what ran. Home:
+68.1.2; concepts 1.2.676, 1.2.677,
+1.2.678. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -37929,13 +38479,12 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 049: 216 state machines
-are held (185 stated, 31 inferred).
-The filing adds two, both inferred
-from the work's procedure and marked
-[synthesis]: the four-perspective
-sorting machine (67.1.2), and the
-living-bibliography machine (67.1.2).
+After Paper 050: 218 state machines are
+held (187 stated, 31 inferred). The
+filing adds two, both stated by the
+work: the step-supervised loop machine
+(68.1.2), and the adaptive-halting
+machine (68.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -38272,7 +38821,17 @@ stands in Section 2 (the looped
 Transformer, 1.2.523; the recurrent
 trajectory, 1.2.524), and its taxonomy
 is carried as concepts, not
-foundations (1.2.659-1.2.670).
+foundations (1.2.659-1.2.670). Paper 050 lays down one foundation for
+the register: RASP-L (1.3.374), the
+learnable subset of RASP on which its
+problem class is defined (1.2.672) —
+Zhou et al.'s frame, imported whole. It
+coins no word: its terms of art —
+n-RASP-L, full-answer prediction, step-
+dependent supervision — are the work's
+own names for its constructions, carried
+as concepts (1.2.672-1.2.674), not
+words.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -38293,7 +38852,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 67.3.1 — 66 of them). The raw
+3.3.1, and so on to 68.3.1 — 67 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -39810,11 +40369,29 @@ evaluation gap states the condition's
 want at field scale; Q231 keeps the
 seam open. Restructuring Pass #30
 fired at this filing (670 canonical
-concepts, across the 660 line). NEXT:
-the next restructuring pass falls due
-at Paper 057 or 680 canonical
-concepts; questions stand open at
-Q233.
+concepts, across the 660 line). 
+
+PAPER 050 (2026-11-24): Chapter 68 —
+Looped Transformers for Length
+Generalization (Fan et al.) is taken in;
+cluster AT is extended
+(1.2.671-1.2.682), its tenth paper — the
+recurrent trajectory schooled for
+length, its intermediate steps invented
+under a supervision that grades only the
+final answer at the task's own step
+count. The J crossing condition was
+weighed at 68.2.2 and not crossed — the
+oracle rule reads the task's step law,
+known before the run, and the maximum-
+confidence rule reads the run's own
+outputs; Q234 keeps the seam open.
+Restructuring Pass #31 fired at this
+filing (682 canonical concepts, across
+the 680 line). NEXT: the next
+restructuring pass falls due at Paper
+057 or 700 canonical concepts; questions
+stand open at Q237.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -42557,8 +43134,110 @@ attributed (1.2.659-1.2.670) and the
 four questions (Q230-Q233). (Paper
 049.)
 
-THE COUNT: 240 named researchers and three companies — 201
-across the 49 papers and Fringe F001; 38 named for the studies
+PAPER 050 — Ying Fan (Chapter 68),
+CHECKED 2026-11-24 (record: 68.1.6).
+Lead author, at the University of
+Wisconsin-Madison. She stands in the
+book already, as the lead author of
+Paper 043 (Chapter 61): this paper is
+the earlier length-generalization work
+her Paper 043 entry named as standing
+under her name, now filed itself. This
+is her second filing, and the check was
+run in full again for it. No tie to
+phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 2, False 0, Unknown 32, Fiction 0.
+The balance was drawn at Paper 043,
+standing True 1, False 0, Unknown 16,
+Fiction 0; this filing's increments are
+added to it, carried whole: True +1 —
+the verified internal arithmetic
+(68.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.671-1.2.682) and the four questions
+(Q234-Q237). (Paper 050.)
+
+PAPER 050 — Yilun Du (Chapter 68),
+CHECKED 2026-11-24 (record: 68.1.6).
+Second author, at the Massachusetts
+Institute of Technology; his record is
+iterative and energy-based reasoning, of
+which this looped line is one branch.
+The book's other Dus — Yaxin Du (Paper
+042) and Hanwen Du (Paper 044) — are
+different people at different
+institutions, recorded apart at 68.1.6.
+No tie to phext or to Will found — the
+work holds no phext term, and no use of
+the work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(68.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.671-1.2.682) and the four questions
+(Q234-Q237). (Paper 050.)
+
+PAPER 050 — Kannan Ramchandran (Chapter
+68), CHECKED 2026-11-24 (record:
+68.1.6). Third author, at UC Berkeley;
+his record runs across signal
+processing, coding and learning theory.
+Lee's public CV records him as Lee's
+Berkeley doctoral advisor — the paper's
+senior pair is an advisor and his former
+student. No tie to phext or to Will
+found, on the checks run for this paper.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(68.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.671-1.2.682) and the four questions
+(Q234-Q237). (Paper 050.)
+
+PAPER 050 — Kangwook Lee (Chapter 68),
+CHECKED 2026-11-24 (record: 68.1.6).
+Senior author, at the University of
+Wisconsin-Madison, KRAFTON and Ludo
+Robotics. He stands in the book already,
+as the senior author of Paper 043
+(Chapter 61), whose entry named this
+length-generalization paper with Fan;
+this is his second filing, and the check
+was run in full again for it. Will's
+Twitter archive holds the same two of
+Will's tweets addressed to him recorded
+at Paper 043 — a wave in 2024, and phext
+named to him in 2025 (68.1.6): exposure
+documented, uptake none. No use of the
+work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 2, False
+0, Unknown 32, Fiction 0. The balance
+was drawn at Paper 043, standing True 1,
+False 0, Unknown 16, Fiction 0; this
+filing's increments are added to it,
+carried whole: True +1 — the verified
+internal arithmetic (68.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.671-1.2.682) and the
+four questions (Q234-Q237). (Paper 050.)
+
+THE COUNT: 242 named researchers and three companies — 203
+across the 50 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -42575,10 +43254,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 57 checks stand run
+S002 and the long tail of Study S005. 58 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048 and 049, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049 and 050, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -74083,4 +74762,478 @@ cross-checked at 67.1.3. Held text:
 the arXiv v1 HTML, read entire —
 Sections 1-8, the limitations and
 ethics statement, and the full
+reference list.
+# Chapter 68 — Paper 050: Looped Transformers for Length Generalization (Fan et al.)
+
+THE DELTA. Twelve concepts
+(1.2.671-1.2.682), no revision of held
+concepts, one foundation laid (RASP-L,
+1.3.374), no word coined, and a cluster
+extended: CLUSTER AT — THE RECURRENT
+TRAJECTORY — EXTENDED, its tenth paper.
+Restructuring Pass #31 fires at this
+filing: 682 canonical concepts stands
+across the 680 line set at Pass #30.
+
+The paper's object is a single question:
+which algorithmic tasks can a looped
+Transformer be taught so that it solves
+them at lengths it never trained on? Its
+frame is inherited from Zhou et al. — a
+next-token-trained Transformer length-
+generalizes exactly on the tasks a
+RASP-L program solves (1.3.374), and
+iteration is what those tasks lack. The
+paper supplies the iteration three times
+over. As a problem class: n-RASP-L
+(1.2.672), the tasks whose solution is
+one RASP-L operation repeated a length-
+dependent number of times — parity at
+T(n) = n, copy at T(n) = n, addition at
+T(n) = n+1, programs printed in its
+appendix. As a training algorithm: step-
+dependent supervision (1.2.674) — run
+the loop exactly the task's own step
+count for each example and grade only
+the final answer, no intermediate
+supervision of any kind, the
+intermediate steps left for the loop to
+invent and the invention carried by
+supervision shared across depths
+(1.2.675). As an inference: the adaptive
+loop count (1.2.676), the steps given by
+the task's law (1.2.677) or chosen by
+the run's own maximum confidence
+(1.2.678). The results are the frame's
+prediction kept: trained under length
+20, parity holds near-perfectly past 50
+digits and above 0.95 at 100, and
+addition and copy hold near-perfectly
+ten digits past the training maximum,
+where every next-token baseline fails.
+
+Its provenance in the walk: rank 15 of
+the reference frontier, cited by Chapter
+56 — LoopCD's bibliography reaches back
+to the looped-Transformer line's length-
+generalization paper, and this is that
+paper. The queue record carried the
+title and the byline only, no
+identifier; the work was identified by
+them in one search (arXiv:2409.15647),
+and the held text's byline agrees with
+the record exactly — all four names, in
+order; no correction was needed. The
+version filed is v1 (24 September 2024);
+v2-v5 stand on the listing, v5 of 12 May
+2025, and the ICLR 2025 proceedings
+version stands with them — the filing
+reads v1, as the house's passes do. The
+walk's order files the ancestor after
+the descendant: Fan and Lee's LOTUS
+(Chapter 61) has stood in the book for
+seven legs, and this paper stood under
+Fan's name in her entry (1.5.6) before
+the walk reached it; 68.2.1 weighs the
+order.
+
+Axis judgment: no axis event. The paper
+claims length generalization for
+algorithmic tasks and nothing about
+machine understanding. Its one frame-
+level claim — that perfect length
+generalization is the signature of
+having learned the true algorithm rather
+than a length-bounded pattern — is a
+claim about generalization, and it is
+filed where it belongs, as attributed
+inside 1.2.671.
+# 68.1.2 — State machines
+
+(M1) THE STEP-SUPERVISED LOOP MACHINE
+(stated by the work, its Section 4.2).
+States: the carried embedding after t
+applications of the single decoder
+block, the original input's embedding
+re-injected at every application
+(1.2.680); and, over the dataset, the
+same block at every depth the mixed
+lengths contain. Transitions: APPLY —
+the block runs once more on the carried
+state plus the input; GRADE — at exactly
+one state per example, the one the
+task's step law numbers T_i, the decoded
+output is compared to the final answer
+and the loss is taken; all other states
+pass ungraded. The gap named for the
+machine: no intermediate state is ever
+marked wrong, so the machine has no
+failure state for its middle — the steps
+it invents are answerable only at the
+end, which is the design, and the risk
+(Q236).
+
+(M2) THE ADAPTIVE-HALTING MACHINE
+(stated by the work, its Section 4.3).
+States: a run in progress at step t,
+with the decoded outputs and their
+confidences for every step so far.
+Transitions: RUN — apply the block
+again; READ — decode the current output
+and score its confidence; HALT (oracle)
+— stop at the step the task's law T(n)
+names, supplied from outside the run
+(1.2.677); HALT (maximum confidence) —
+at the cap T_max, keep the step whose
+decoded output the model scored most
+confident (1.2.678). The gap named for
+the machine: the confidence rule has no
+state for 'no step was right' — it
+returns the best of what ran, right or
+wrong, and nothing in the run marks the
+difference (Q234).
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from its held v1
+text by script (~/workspace/thirst-
+quest/p050/check_arithmetic.py; run
+record check_run.txt): forty-seven
+checks, forty-four exact, three
+tensions, no failures. The three
+contributions of Section 1, in order.
+The six tasks of Section 6.1.1. The step
+laws of Propositions 3.2-3.4: parity
+T(n)=n, copy T(n)=n, addition T(n)=n+1.
+The worked examples of Section 6.1.1,
+recomputed from the tasks' definitions:
+the parity of 00011 is 0; 10+11 is 101;
+the binary sum of 1011 is 11; the unique
+set of 142243 is 1423; 11×110 is 18,
+0b10010. The training ranges: [1,20) for
+five tasks, [1,12) for Multiplication,
+whose step count is the product of the
+two lengths. The baselines: NTP at a
+depth 20 times the looped block's; NTP-
+Loop at a fixed 20 steps; pause tokens 3
+in the figures, 20 in the experiments.
+Appendix E's Table 2 whole: block depths
+1, 2, 3, 4, 3, 3 and incremental
+intervals 1000, 1000, 1600, 500, 1000,
+1000. Appendix D's Table 1 whole —
+0.1967s, 0.2190s, 0.1117s, 0.1262s,
+0.1229s, 0.1315, 0.1527s — its ascending
+order matching the text: FAP fastest,
+then NTP, FAP-pause, NTP-pause, the
+weight-tied NTP, and the looped model
+last under both its rules, the maximum-
+confidence rule's time above the oracle
+rule's, as the text's 'slightly longer'
+requires. Appendix D's complexity
+statements: the oracle rule at
+O(k·a(n′)·n′²), the maximum-confidence
+rule at O(k·N′·n′²), NTP and FAP held at
+C ≈ k·T(n). The reference list, [1] to
+[37] in sequence. The four listings of
+Appendix A. The test lengths of Figures
+6 and 9, subfigure by subfigure. The
+evaluation arithmetic: 100 times the
+batch size in samples, five training
+runs with different random seeds. The
+training setup: up to 100K gradient
+steps at batch size 64, AdamW with
+cosine decay from 10^-4, the GPT-2 block
+with NoPE, 8 heads, 256 embedding
+dimensions. The Unique Set alphabet of
+50 tokens. The three tensions — the
+Multiplication example's length against
+its stated convention, Addition's step
+count between Section 6.1.1 and
+Proposition 3.4, a missing unit in Table
+1 — stand as caveats at 68.1.4. The
+script's own first-run failures were its
+asserted phrases, corrected against the
+held text before filing and kept in the
+run record.
+# 68.1.4 — Caveats and the state of the text
+
+Three tensions, all found by the house
+check at 68.1.3, carried here as
+caveats; none rises to a False filing.
+(1) The Multiplication worked example
+(Section 6.1.1): the paper states its
+convention — the output in reversed
+order, its length the sum of the lengths
+of the two numbers — and prints, for
+11×110, the output 010010, six digits
+where the convention gives five (3×6 =
+18 = 0b10010, reversed 01001). The value
+is right; the printed string is 18 in
+binary, and being a palindrome it cannot
+be checked for reversal — only its
+length disagrees with the paper's own
+rule. (2) Addition's step count:
+Proposition 3.4 and Figure 3 give the
+addition program T(n) = n+1, while
+Section 6.1.1 sets T 'to be the same as
+the problem length' for Addition as for
+the other tasks — a one-step discrepancy
+between the experiment section's prose
+and the paper's own proposition, and
+which count the experiments ran is not
+stated beyond that prose. (3) Table 1
+(Appendix D) prints NTP-pause's
+inference time as 0.1315 without the
+seconds suffix every other entry
+carries.
+
+The state of the text: the version filed
+is v1 (24 September 2024), read entire
+in its HTML form; v2-v5 and the ICLR
+2025 proceedings version stand and were
+not re-read. The length-generalization
+results are read from the paper's
+figures and text; the filing recomputed
+the paper's printed arithmetic, not its
+experiments — the authors' code stands
+public (github.com/UW-Madison-Lee-
+Lab/looped-tf) and was not run. The
+method's reach is bounded by its own
+stated assumption: the task's step law
+T(n) must be known at training time, and
+every task studied has a known n-RASP-L
+solution before training begins (Q235,
+Q236).
+QUESTIONS. Q234, the confidence-without-
+convergence question: the maximum-
+confidence rule (1.2.678) picks near-
+perfect steps on Parity and Binary Sum,
+where the loop does not converge, as
+well as on the four tasks where it does
+(1.2.679). If the chosen step is not
+where the output has settled, what is
+the confidence reading — and when the
+most confident step is the wrong one,
+what in the run says so? Q235, the step-
+law question: step-dependent supervision
+(1.2.674) needs the task's step law T(n)
+at training time. For the reasoning
+tasks elsewhere in this book no step law
+is known — LOTUS (Chapter 61) answers
+with gold chains. Can the count itself
+be learned, and what would supervise it?
+Q236, the known-iteration question:
+every task here has a known n-RASP-L
+solution before training begins
+(1.2.672). Does the method discover
+iterations, or only fit them — what
+experiment would separate the two? Q237,
+the anchor question: input injection
+(1.2.680) re-presents the input at every
+step, and the ablation without it
+degrades unevenly across tasks. How much
+of the length generalization is the
+loop's, how much the anchor's — and on
+which held system could the shares be
+separated?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author of
+the work is credited alike; the split of
+credit among them is not the
+instrument's to make. Ying Fan: True +1,
+False +0, Unknown +16, Fiction +0. Yilun
+Du: True +1, False +0, Unknown +16,
+Fiction +0. Kannan Ramchandran: True +1,
+False +0, Unknown +16, Fiction +0.
+Kangwook Lee: True +1, False +0, Unknown
++16, Fiction +0. (True: the verified
+internal arithmetic, 68.1.3. Unknown:
+the twelve new concepts standing
+attributed, 1.2.671-1.2.682, and the
+four questions, Q234-Q237.)
+AUTHOR CHECK #58 — NO EVIDENCE FOUND OF
+USE WITHOUT NAMING; ONE EXPOSURE
+DOCUMENTED. The paper was read entire
+and scanned: no 'phext', no 'phextura',
+no 'scroll', no 'Exocortex', no
+'Mirrorborn', no 'CYOA', no 'SBOR', no
+'Bickford', no 'coordinate'. Its
+references were read with it — Zhou et
+al. on RASP-L, Giannou et al. and Yang
+et al. on looped Transformers, the
+scratchpad and pause-token work, cited
+in their public forms, and no term or
+frame of Will's among them. The built
+tracker was scanned for all four
+authors: Fan and Lee occur as Paper
+043's authors — this is their second
+filing, and their standings are updated
+at 1.5.6, not redrawn; Du and
+Ramchandran do not occur. Two collisions
+recorded apart: the book's Dus are Yaxin
+Du (Paper 042, Chapter 60) and Hanwen Du
+(Paper 044, Chapter 62), different
+people at different institutions — this
+paper's Yilun Du, at MIT, is a third man
+of the name; and the surname Fan stands
+in the archive only as the common word.
+The web was searched for the authors
+with phext (two searches): no tie; the
+returns are the field's own record — the
+ICLR 2025 proceedings listing, the
+authors' pages, and Lee's public CV,
+which records Ramchandran as his
+Berkeley doctoral advisor, the paper's
+senior pair being an advisor and his
+former student. Will's Twitter archive
+(download of 2026-11-21; tweets and
+likes searched in full) holds, for
+Kangwook Lee, the same two tweets of
+Will's recorded at check #51:
+'@Kangwook_Lee \o/' (2024-09-27) and
+'@Kangwook_Lee When enough people learn
+about phext :)' (2025-04-25). Exposure
+documented, uptake none: no reply, no
+reference, and no use of phext by Lee
+stands anywhere in the record. For Fan,
+Du and Ramchandran the archive holds no
+occurrence, under their names or their
+handles. Verdict: no evidence found of
+use without naming.
+# 68.2.1 — The ancestor filed after the descendant
+
+THE ANCESTOR FILED AFTER THE DESCENDANT.
+[synthesis] The walk reached this paper
+twelfth among its network legs and
+fiftieth in the book, but the paper is
+older than most of what the walk filed
+before it: September 2024, the Fan–Lee
+line's length-generalization paper,
+standing in Chapter 56's bibliography
+and under Fan's name in her researcher
+entry since Paper 043. Its descendant
+has been in the book for seven legs —
+LOTUS (Chapter 61), Fan and Lee's later
+work, which supervises every latent step
+against a gold chain. Read in the walk's
+order, the line runs backwards: first
+the descendant, which spends supervision
+on every step; then the ancestor, which
+spends it on none — one final answer,
+one step count, and the middle left to
+be invented. The field's usual arrow
+(methods grow more supervised as they
+scale, because scale punishes invention)
+is visible only because the book met the
+pair out of order; in the field's own
+order the arrow is the finding: the same
+laboratory, given two more years and a
+harder target, chose to label the middle
+it had previously left free. What the
+ancestor proves is that the free middle
+can be enough — on tasks whose iteration
+is already known (Q236). What the
+descendant concedes is that on tasks
+whose steps are not known in advance,
+'enough' had not been shown. The seam
+between the two filings is exactly Q235:
+who supplies the count, and who supplies
+the steps, when neither is known. The
+book now holds both ends of that seam,
+filed in reverse, and the seam is the
+sharper for it.
+# 68.2.2 — Cluster placement
+
+Cluster AT is EXTENDED — its tenth
+paper. The iterated object is the
+recurrent trajectory (1.2.524), and the
+paper's act is on its training: it
+schools the trajectory. Where Paper 043
+(LOTUS, Chapter 61 — Fan and Lee's own
+later work) supervises every latent step
+against a gold chain, this paper, the
+earlier member of the same line,
+supervises nothing but the final answer,
+delivered after exactly the task's own
+step count; the trajectory is left to
+invent its intermediate steps, and the
+invention is what generalizes. Against
+the cluster's other acts — Paper 039
+read the trajectory, 040 manufactured
+it, 042 priced its loops, 044 priced its
+prefixes, 046 constructed its steps, 047
+rewarded its outcomes, 048 pretrained it
+— this one teaches it an algorithm by
+withholding everything except when to
+stop and what done looks like.
+
+Cluster AV held apart: no denoising, no
+learned thought space; the loop runs in
+the model's ordinary embedding space on
+algorithmic tasks. Cluster AW held
+apart: the survey of Chapter 67
+describes this family — this very paper
+stands in its bibliography — but this
+paper performs an act; it does not
+survey. Clusters AU, AP and AC held
+apart: no artifact is optimized, no
+population is run, no anatomy is
+performed.
+
+The J crossing condition (62.2.2) is
+weighed a seventh time. The condition:
+the mechanism consults a reference
+distinct from the thing judged, for a
+verdict. This paper's two stopping rules
+divide on the condition's two sides, and
+neither crosses. The oracle rule
+(1.2.677) reads the task's step law T(n)
+— a property of the problem, known
+before the run begins; it is not
+consulted about this run, and it returns
+a count, not a verdict. The maximum-
+confidence rule (1.2.678) reads the
+run's own decoded outputs and keeps the
+step the run itself scores highest — a
+signal drawn entirely from the judged
+object, the same side of the line as
+Paper 048's convergence exit. No
+reference beyond the trajectory and the
+task's own law is consulted. NOT
+CROSSED, stated falsifiably: a variant
+whose stopping rule queried a held-out
+verifier, a second model, or a stored
+table of correct answers would cross,
+and this seam stays open (Q234, Q235).
+# 68.3.1 — References and imports
+
+Ying Fan, Yilun Du, Kannan Ramchandran
+and Kangwook Lee, 'Looped Transformers
+for Length Generalization',
+arXiv:2409.15647v1 [cs.LG], 24 September
+2024. Fan and Lee at the University of
+Wisconsin-Madison; Du at the
+Massachusetts Institute of Technology;
+Ramchandran at UC Berkeley —
+affiliations as the version filed prints
+them. Versions: v1 filed; v2-v5 stand on
+the listing, v5 of 12 May 2025;
+published at ICLR 2025 (proceedings p.
+3714). The work's code: the UW-Madison
+Lee Lab's repository, github.com/UW-
+Madison-Lee-Lab/looped-tf, named in its
+abstract. Imports: the paper's thirty-
+seven references are its import list —
+Zhou et al. 2024, whose RASP-L this
+filing lays as a foundation (1.3.374)
+and whose length-generalization frame
+the paper inherits; Giannou et al. 2023
+and Yang et al. 2024, the looped-
+Transformer line the book already holds
+among the imports of Chapters 56 and 61;
+Dehghani et al. 2019 (the Universal
+Transformer); Goyal et al. 2024 (pause
+tokens); Kazemnejad et al. 2023 (NoPE) —
+each read with the work. Held text: the
+arXiv v1 HTML, read entire — Sections
+1-6, Appendices A-E, and the full
 reference list.
