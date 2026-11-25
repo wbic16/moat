@@ -41414,6 +41414,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/83.1.6 — Paper 065 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; twenty-three authors new to the book, entered fresh at 1.5.6; Stella Biderman returning from Paper 062, her vector updated not redrawn [verified]
 - 1.1.1/1.1.1/84.1.3 — Paper 066 house check: the work's claims recomputed by Emise on 2026-11-25 against the held artifact itself (the HumanEvalPlus dataset in the two states bracketing the version of record; thirty-five declarations through the house pre-processor, thirty-five pass -- Table 2's averages recomputed to the decimal from the artifact, the contract markers counted in all 164 rows against the printed 83, the defect arithmetic 5 + 10 + 3 = 18, the population 18 + 8 = 26, three of Table 3's printed percentages exact and the two commercial ones failing), the artifact census and the Table 3 analysis recorded as hand work, no model run from this desk [verified]
 - 1.1.1/1.1.1/84.1.6 — Paper 066 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all four authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/85.1.3 — Paper 067 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (seventeen declarations through the house pre-processor, seventeen pass -- the four headline ratios recomputed as means of the second table's per-row ratios at the printed precision, the tables' shapes and named cells standing; and ten hand checks -- the diversity identity over fifty-seven rows, the cross-table agreements, appendix C's identity exact, the wage verified as a negative), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/85.1.6 — Paper 067 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; six authors new to the book, entered fresh at 1.5.6; Zettlemoyer and Lewis returning, their vectors updated not redrawn [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -42255,6 +42257,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.833 — 1.2.833 — the distilled suite [attributed]
 - 1.1.1/1.1.1/1.2.834 — 1.2.834 — the fallible ground truth [attributed]
 - 1.1.1/1.1.1/1.2.835 — 1.2.835 — the insufficiency reversal [attributed]
+- 1.1.1/1.1.1/1.2.836 — 1.2.836 — the plausibility constraint [attributed]
+- 1.1.1/1.1.1/1.2.837 — 1.2.837 — the amateur [attributed]
+- 1.1.1/1.1.1/1.2.838 — 1.2.838 — the failure-mode mirror [attributed]
+- 1.1.1/1.1.1/1.2.839 — 1.2.839 — distinguishability [attributed]
+- 1.1.1/1.1.1/1.2.840 — 1.2.840 — the trained amateur [attributed]
+- 1.1.1/1.1.1/1.2.841 — 1.2.841 — the scale-gap law [attributed]
+- 1.1.1/1.1.1/1.2.842 — 1.2.842 — the less-informed listener [attributed]
+- 1.1.1/1.1.1/1.2.843 — 1.2.843 — the likelihood trap [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -42732,6 +42742,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/84.2.1 — 84.2.1 — Synthesis: the examination audits itself [attributed]
 - 1.1.1/1.1.1/84.2.2 — 84.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/84.3.1 — 84.3.1 — References [attributed]
+- 1.1.1/1.1.1/85.1.1 — Paper 067 delta: contrastive decoding, the founding paper (Li, Holtzman, Fried, Liang, Eisner, Hashimoto, Zettlemoyer & Lewis) -- the contrast line's ancestor filed after its descendants: a strong and a weak model of one family, the weak spent as a mirror of the strong's failure modes, the candidates gated by the plausibility constraint and scored by the unweighted log-ratio under beam search -- eight concepts (1.2.836-1.2.843), no foundation laid, one held concept revised (1.2.525, the weighted form imported from a descendant's lineage corrected to the founding unweighted rule under the constraint, dated and sourced at the scroll), no word coined, cluster AT extended through the contrast line (its nineteenth paper; the founding shape's first filing in its own right; the line's eighth chapter filing over seven shapes of reference), cluster J weighed and not joined (the reference a distinct second model and the spending inside the judged computation, but the score a preference among the judged object's own candidates, not a verdict of it; the weighing testifies on Q288 as narrowed at Chapter 84; 1.2.716 remains J's only resident mechanism), THE RESTRUCTURING TRIGGER REACHED (843 canonical concepts cross the 840 line set by Pass #38; the paper filed, the restructure standing for its own briefed pass; next trigger Paper 070), two claims by receipt (the house check at 85.1.3 -- seventeen declarations, seventeen pass, and ten hand checks; the author check at 85.1.6), queue rank 31 of the reference frontier, leg 28 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/85.1.2 — 85.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/85.1.4 — 85.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/85.1.5 — 85.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/85.2.1 — 85.2.1 — Synthesis: the ancestor corrects its descendants [attributed]
+- 1.1.1/1.1.1/85.2.2 — 85.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/85.3.1 — 85.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
