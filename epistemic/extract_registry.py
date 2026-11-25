@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "230f6b1c7b3c6baec8ec9e9c2b9f1bbb3b635230b5e9dc381d3ca40641cbd495"
+EXPECTED_SHA = "f36c9152c52ec6f2fad56d53641ee5c32fd95e61a1d03f941bc343155a4a9fb3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3652,6 +3652,88 @@ OVERRIDES = {
         "being his mathematics, his institution and "
         "namesakes entire)",
     ),
+    "1.1.1/1.1.1/102.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 084, run by Emise "
+        "2026-11-25: the held text (93,953 bytes -- the "
+        "arXiv HTML of the version of record, fetched "
+        "once and extracted whole) recomputed and "
+        "searched by declaration through the house "
+        "pre-processor's check harness (p085.check -- "
+        "forty-six declarations, forty-six pass: the "
+        "text stamping its own version on its first "
+        "page; the three authors and their addresses "
+        "closing; the citing chapter's held text "
+        "spending the work at its line 161 and citing "
+        "it in journal form, Represent. Theory 25 "
+        "(2021), 994-1020; the census reading the "
+        "work's five sections and two subsections back "
+        "as its section map; the filing's sums closing "
+        "-- nine in-queue and thirteen new references "
+        "making the bibliography's twenty-two, the "
+        "concept ledger at nine hundred fifty-three, "
+        "the registry at two thousand one hundred "
+        "ninety-eight; the queue standing preserved at "
+        "624 records, rank 53 still queued and cited "
+        "by Chapter 54 alone, rank 55 untouched) -- "
+        "and by hand (verify_hand.py, forty-nine "
+        "checks: the eight designed items each "
+        "standing exactly once, quoted byte-exact "
+        "from the text; the bibliography's twenty-two "
+        "entries parsed by the refs leg, which worked "
+        "on the numbered dialect; the frontier "
+        "hand-verified entire against the queue, the "
+        "tool's own classification corrected on six "
+        "of twenty-two; the authors' tracker "
+        "standings; the identification closing in the "
+        "held records entire) -- with eight designed "
+        "items carried in the chapter as the text's "
+        "own slips, filed and not resolved (seven "
+        "misprints -- 'complexfied', 'Schwarz' for "
+        "Schwartz, 'Buhat', 'nilpotnet', 'the fuctor', "
+        "'follows form', 'if follows that' -- and one "
+        "mis-pointed cross-reference, Section 5.2 "
+        "naming Theorem 5.2 for the closedness "
+        "theorem that stands as Theorem 5.4) -- as "
+        "recorded at 102.1.3, the proofs themselves "
+        "attributed to their authors, no solver run "
+        "from this desk",
+    ),
+    "1.1.1/1.1.1/102.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 084, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (93,953 characters; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'bickford', 'scroll' or 'coordinate' "
+        "-- all zero; 'sbor' once, inside 'Osborne', "
+        "the surname of reference [9]'s second "
+        "author); the built tracker scanned for the "
+        "authors' full names ('Ning Li' and 'Gang Liu' "
+        "nowhere -- both new to the book; 'Jun Yu' "
+        "twenty times, every standing inside his own "
+        "filings' records, Chapters 54, 100 and 101, "
+        "where he already stands as a researcher -- "
+        "Paper 036's co-author, checked at that filing "
+        "and again at Paper 083's; this is a repeat "
+        "check, run entire; the work standing three "
+        "times as 'Li-Liu-Yu'); Will's Twitter archive "
+        "searched entire as data (neither author's "
+        "name, nor 'Li-Liu-Yu', nor 'Casselman', nor "
+        "'comparison theorem' anywhere); the web "
+        "searched for this check (the work by its "
+        "exact title -- its arXiv record and PDF, Jun "
+        "Yu's curriculum vitae at the Beijing "
+        "International Center listing the work among "
+        "his publications, and his 2024 lecture "
+        "slides on the comparison conjecture -- and "
+        "the authors' names with phext, exocortex and "
+        "mirrorborn: no tie of any kind, the returns "
+        "being the work, the institutions and "
+        "namesakes entire)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -4003,6 +4085,7 @@ CHAPTER_SOURCE = {
     99: "Paper 081 (Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997)",
     100: "Paper 082 (Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, submitted 2026-06-04)",
     101: "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)",
+    102: "Paper 084 (Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, revised 2021-08-25)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -4208,6 +4291,8 @@ def concept_source(scroll_no):
         return "Paper 082 (Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, submitted 2026-06-04)"
     if scroll_no <= 946:
         return "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)"
+    if scroll_no <= 953:
+        return "Paper 084 (Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, revised 2021-08-25)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4505,6 +4590,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/101.1.1": "Paper 083 delta: the equivariant extension paper (Xiao) -- the work Chapter 54's proof of Casselman's comparison conjecture cited as a manuscript ([Xiao26]) and spent for a direct proof of its (3.4), filed at its source now that the manuscript is posted: every I_N-finite tempered distribution on a Q-stable Nash open of a real flag variety extends to the whole variety, for arbitrary parabolics, with contravariant exactness in the coefficients — the normal presentation reducing extension to normal order zero, polynomial densities on the fibre, the comparison factor pricing the boundary, Mellin continuation with Nash coefficients, good parameters with one transverse direction, pole removal along the orbit filtration, and coefficient lifting with support -- eight concepts (1.2.939-1.2.946), no held concept revised (1.2.505 and 1.2.508 weighed and held: Paper 036's homology claims, truly stated; this work's objects are distributions, stated by no held scroll), no foundation laid, cluster AR extended (its third paper; the cluster's citation triangle closed — the work spends Paper 036 for a cohomological proof of its Theorem B and Paper 082 for the exactness its reduction consumes), cluster J weighed a thirtieth time and not joined (pairings that extend their object; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a fourteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 101.1.3 -- thirty-nine declarations, thirty-nine pass, and thirty-three hand checks beside them; the author check at 101.1.6), queue rank 52 of the reference frontier, leg 46 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v1, the only version the arXiv record shows; the citing chapter cited the manuscript before it was posted), held whole, the held scope stated at 101.1.1 — the concept ledger reaching 946, Pass #43's 940 trigger crossed at this filing",
     "1.1.1/1.1.1/101.1.3": "Paper 083 house check: the held text recomputed by Emise on 2026-11-25 (thirty-nine declarations through the house pre-processor, thirty-nine pass -- the version self-stamped on the text's first page, the author and address closing, the citing record's spend and citation closing in Paper 036's held text, the work's references [10] and [16] closing on the book's own Papers 082 and 036, the census's section map closing, the bibliography's sixteen closing as six in-queue, two filed and eight new, the queue preserved; and the hand checks — the three designed items standing exactly once each, the refs leg's parse, the frontier hand-verified entire, the author's standings) -- with the check working as designed against the work's own text: three apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
     "1.1.1/1.1.1/101.1.6": "Paper 083 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; a repeat check — the author already standing as Paper 036's co-author, checked at that filing, his full name standing seven times in the built tracker, all inside that chapter; the work's own acknowledgements credit a named model of another house with exposition and proof review, recorded as the work's disclosure, no tie to this tracker",
+    "1.1.1/1.1.1/102.1.1": "Paper 084 delta: the comparison-theorem paper (Li, Liu & Yu) -- the work the queue carried only as a mention (rank 53, m:liu||2021, 'Liu et al.', 2021, cited by Chapter 54), identified on the held records entire as Chapter 54's bibliography entry [LLY21], spent in its body at line 161 for a direct proof by distributions, and filed at its source: Casselman's comparison theorem at the minimal parabolic, proved by tempered E-distributions alone with no completion taken -- the closedness theorem removing the closure bar beside it, the Casselman-Jacquet module as the locally nilpotent part, its exactness on the Bruhat sequences, its regular-density form on a cell, the transversal degree and Bruhat filtrations it descends, and the scalar comparison on a nilpotent homogeneous space -- seven concepts (1.2.947-1.2.953), no held concept revised (1.2.495, 1.2.504, 1.2.505, 1.2.507 and 1.2.508 weighed and held: each states its own paper's construction truly; this work's constructions are the ancestors those scrolls point to), no foundation laid, cluster AR extended (its fourth paper; the prior case Chapter 54's founding proof named in its first concept's closing clause, filed at last), cluster J weighed a thirty-first time and not joined (functors that transform their object, isomorphisms proved rather than consulted; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a fifteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 102.1.3 -- forty-six declarations, forty-six pass, and forty-nine hand checks beside them; the author check at 102.1.6), queue rank 53 of the reference frontier, leg 47 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v2, revised 2021-08-25; the citing chapter cites the journal form, Represent. Theory 25 (2021), 994-1020), held whole, the held scope stated at 102.1.1 -- the same work standing queued at rank 55 under its bibliography key, untouched, to resolve as this filing's duplicate when reached",
+    "1.1.1/1.1.1/102.1.3": "Paper 084 house check: the held text recomputed by Emise on 2026-11-25 (forty-six declarations through the house pre-processor, forty-six pass -- the version self-stamped on the text's first page, the authors and addresses closing, the identification closing in the citing chapter's held text (the mention's only Liu work, the bibliography's journal form, the body's spend at line 161), the census's section map closing, the bibliography's twenty-two closing as nine in-queue and thirteen new, the queue preserved with rank 53 queued and rank 55 untouched; and the hand checks -- the eight designed items standing exactly once each, the refs leg's parse, the frontier hand-verified entire, the authors' standings) -- with the check working as designed against the work's own text: eight apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
+    "1.1.1/1.1.1/102.1.6": "Paper 084 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; two authors new to the book as researchers (Ning Li and Gang Liu, their full names standing nowhere in the built tracker before this filing), entered fresh at 1.5.6, not drawn; the third, Jun Yu, already standing as Paper 036's co-author -- a repeat check, run entire -- an author of a filed work who is also an author of that work's cited foundation and of the prior case both of them cite",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -4723,6 +4811,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/100.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero but 'sbor', once, inside the surname Osborne in the bibliography; the built tracker scanned for the four full names -- three nowhere, the fourth seven times, all inside Paper 036's chapter; Will's Twitter archive of 2026-11-21 searched entire as data -- no author's name, and neither 'Casselman' nor 'Jacquet'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn -- no tie)",
         "1.1.1/1.1.1/101.1.3": "Emise's own recomputation of 2026-11-25 over the held text (132,762 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 101.1.3 of the built phext",
         "1.1.1/1.1.1/101.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'sbor' and 'scroll' — all zero, 'coordinate' thirty-five times in the mathematical sense; the built tracker scanned for the author's full name — seven standings, all inside Paper 036's chapter; Will's Twitter archive searched entire as data — neither the name nor 'Casselman' nor 'Jacquet'; the web searched for this check, the work by its exact title and the author's name with phext, exocortex and mirrorborn — no tie)",
+        "1.1.1/1.1.1/102.1.3": "Emise's own recomputation of 2026-11-25 over the held text (93,953 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 102.1.3 of the built phext",
+        "1.1.1/1.1.1/102.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'scroll' and 'coordinate' — all zero, 'sbor' once, inside the surname Osborne in the bibliography; the built tracker scanned for the three full names — 'Ning Li' and 'Gang Liu' nowhere, both new to the book; 'Jun Yu' twenty times, all inside his own filings' chapters, and the work three times as 'Li-Liu-Yu'; Will's Twitter archive searched entire as data — no author's name, and neither 'Casselman' nor 'comparison theorem'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
