@@ -53782,7 +53782,7 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/105.1.2 — 105.1.2 — The formal core: five stated machines [attributed]
 - 1.1.1/1.1.1/105.1.4 — 105.1.4 — Caveats [attributed]
 - 1.1.1/1.1.1/105.1.5 — 105.1.5 — Open questions left by Paper 087 [open]
-- 1.1.1/1.1.1/105.2.1 — 105.2.1 — Synthesis [attributed]
+- 1.1.1/1.1.1/105.2.1 — 105.2.1 — Synthesis: the substrate the cluster stands on, filed [synthesis] [synthesis]
 - 1.1.1/1.1.1/105.2.2 — 105.2.2 — Cluster placement: AR extended; J weighed a thirty-fourth time, not joined; no revision [attributed]
 - 1.1.1/1.1.1/105.3.1 — 105.3.1 — References (13) and the frontier [attributed]
 """),
