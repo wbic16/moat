@@ -30933,6 +30933,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.369 — Foundation: an explicit Runge-Kutta [stipulation]
 - 1.1.1/1.1.1/1.3.370 — Foundation: property-based testing. A [stipulation]
 - 1.1.1/1.1.1/1.3.371 — Foundation: the Kullback-Leibler [stipulation]
+- 1.1.1/1.1.1/1.3.372 — Foundation: flow matching. A way of [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -31099,6 +31100,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/61.1.6 — Paper 043 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Will's archive holds two of his tweets addressed to the senior author, phext named to him in 2025 -- exposure documented, uptake none [verified]
 - 1.1.1/1.1.1/62.1.3 — Paper 044 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (Table 1's best cells and strongest baselines in all five columns; Table 2's best in all twenty cells; the 103 percent headline exact at +103.2; Appendix G.4's splits summing and its bounds recomputing, at 24 steps from the section's own split; Appendix A5's speedups 80x to 566x; Appendix A3's ordering as printed; the three theorems read and consistent; the two failures one-unit internal inconsistencies -- G.4's worked formula addend 85 against its split's 86, and MBPP at 374 training problems in F.1 against 373 in F.2 -- caveats at 62.1.4) [verified]
 - 1.1.1/1.1.1/62.1.6 — Paper 044 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors [verified]
+- 1.1.1/1.1.1/63.1.3 — Paper 045 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (thirty scripted checks, twenty-five exact: Table 1's averages and the stage-2 cells; Table 2's Section 4.2 margins; Table 4's objective order; Table 3's trace verified to its one model error; the five failures -- the ablation row's printed average against its own cells, the abstract's Countdown headline under the same-backbone reading, the 2% under the points reading, the CD-4 diversity margin at +1.9, and Section 4.4's mutually inconsistent compute totals -- caveats at 63.1.4) [verified]
+- 1.1.1/1.1.1/63.1.6 — Paper 045 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the seven authors, and the book's only Kang is a different person (Kangwook Lee, Paper 043) [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -31713,6 +31716,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.608 — Concept: the generalist latent reward [attributed]
 - 1.1.1/1.1.1/1.2.609 — Concept: the selection ceiling. The [attributed]
 - 1.1.1/1.1.1/1.2.610 — Concept: latent-reward weighted voting. [attributed]
+- 1.1.1/1.1.1/1.2.611 — Concept: LaDiR (Latent Diffusion [attributed]
+- 1.1.1/1.1.1/1.2.612 — Concept: the learned latent thought [attributed]
+- 1.1.1/1.1.1/1.2.613 — Concept: the thought-token block. The [attributed]
+- 1.1.1/1.1.1/1.2.614 — Concept: block diffusion over thought [attributed]
+- 1.1.1/1.1.1/1.2.615 — Concept: the denoising trajectory. The [attributed]
+- 1.1.1/1.1.1/1.2.616 — Concept: self-correction along the [attributed]
+- 1.1.1/1.1.1/1.2.617 — Concept: rollout training through the [attributed]
+- 1.1.1/1.1.1/1.2.618 — Concept: predicted stopping. How LaDiR [attributed]
+- 1.1.1/1.1.1/1.2.619 — Concept: the repulsion field for [attributed]
+- 1.1.1/1.1.1/1.2.620 — Concept: noise scale as exploration. [attributed]
+- 1.1.1/1.1.1/1.2.621 — Concept: adaptive test-time compute by [attributed]
+- 1.1.1/1.1.1/1.2.622 — Concept: decodable latent blocks. A [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -32036,6 +32051,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/62.2.1 — 62.2.1 — The standoff [attributed]
 - 1.1.1/1.1.1/62.2.2 — 62.2.2 — Neighbouring claims, held apart [attributed]
 - 1.1.1/1.1.1/62.3.1 — 62.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/63.1.1 — Paper 045 delta: LaDiR -- reasoning as generation in a learned latent space (Kang, Zhang, Kuang, Majamaki, Jaitly, Ma & Qin, arXiv:2510.04573) -- twelve concepts (1.2.611-1.2.622), no revision of held concepts, cluster AV founded (the denoising trajectory: thought blocks formed by iterative denoising in a VAE thought space, held apart from cluster AT's recurrent trajectory and weighed against cluster J under Chapter 62's crossing condition, not crossed), one foundation (flow matching, 1.3.372), two claims by receipt (the house recomputation of the paper's printed arithmetic at 63.1.3; the author check at 63.1.6), Restructuring Pass #28 fired (the 620-concept line crossed), a network taking-in (rank 10 of the reference frontier), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/63.1.2 — THE WORK. Haoqiang Kang, Yizhe Zhang, [attributed]
+- 1.1.1/1.1.1/63.1.4 — CAVEATS ON THIS FILING. (i) Table 1's [attributed]
+- 1.1.1/1.1.1/63.1.5 — QUESTIONS OPENED AT THIS CHAPTER. Q214: [attributed]
+- 1.1.1/1.1.1/63.2.1 — 63.2.1 — The standoff [attributed]
+- 1.1.1/1.1.1/63.2.2 — NEIGHBOURING CLAIMS HELD APART. [attributed]
+- 1.1.1/1.1.1/63.3.1 — 63.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
