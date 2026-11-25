@@ -38400,6 +38400,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.374 — 1.3.374 — RASP-L [stipulation]
 - 1.1.1/1.1.1/1.3.375 — 1.3.375 — first strings [stipulation]
 - 1.1.1/1.1.1/1.3.376 — 1.3.376 — fixed-point iteration [stipulation]
+- 1.1.1/1.1.1/1.3.377 — 1.3.377 — pointwise mutual information [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -38598,6 +38599,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/77.1.6 — Paper 059 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no surname of the six occurs in the built tracker before this chapter; the archive holds one exposure -- Will's 2017 tweet linking Jaakko Lehtinen's demo post -- recorded as exposure, not contact; all six authors are new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/78.1.3 — Paper 060 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (ten declarations, ten pass -- the parameter ratio exactly 12 and the looped share 0.0833; Appendix B's parameter censuses 31 and 2,100; Section 5.4's solver-error relations 2.78 and 4.64), the results themselves named at 78.1.4 as figure-carried and not rerunnable from this desk, and the bibliography and OpenML counts recorded as hand work [verified]
 - 1.1.1/1.1.1/78.1.6 — Paper 060 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; three authors new to the book, entered fresh at 1.5.6; the fourth, Kangwook Lee, a returning author (Papers 043 and 050) whose documented contact -- Will's two tweets, the second naming phext -- stands as recorded since Paper 043, with no uptake [verified]
+- 1.1.1/1.1.1/79.1.3 — Paper 061 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (fourteen declarations, fourteen pass -- the factKB ratio 1.1432 exact against the abstract's 14.3%; the conflict ratios 1.5445 and 2.2857 exact against the printed 54.4% and 128%; the '2.9x' referents recomputed at 3.9271 and 1.9612; the independence coefficient identity exact), the results themselves named at 79.1.4 as not rerunnable from this desk, the two failing prose percentages and the unreferented multiplier carried as caveats there, and the win censuses and bibliography count recorded as hand work [verified]
+- 1.1.1/1.1.1/79.1.6 — Paper 061 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all six authors new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -39392,6 +39395,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.788 — 1.2.788 — the loop's simplicity bias [attributed]
 - 1.1.1/1.1.1/1.2.789 — 1.2.789 — monotone refinement of the iterate [attributed]
 - 1.1.1/1.1.1/1.2.790 — 1.2.790 — the iteration–layer exchange rate [attributed]
+- 1.1.1/1.1.1/1.2.791 — 1.2.791 — context-aware decoding [attributed]
+- 1.1.1/1.1.1/1.2.792 — 1.2.792 — the context-free prior [attributed]
+- 1.1.1/1.1.1/1.2.793 — 1.2.793 — the context–token PMI [attributed]
+- 1.1.1/1.1.1/1.2.794 — 1.2.794 — the adjustment level [attributed]
+- 1.1.1/1.1.1/1.2.795 — 1.2.795 — the independence cancellation [attributed]
+- 1.1.1/1.1.1/1.2.796 — 1.2.796 — the knowledge conflict [attributed]
+- 1.1.1/1.1.1/1.2.797 — 1.2.797 — the entity-swap test [attributed]
+- 1.1.1/1.1.1/1.2.798 — 1.2.798 — the memorization trap [attributed]
+- 1.1.1/1.1.1/1.2.799 — 1.2.799 — the trusted-context presumption [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -39827,6 +39839,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/78.2.1 — 78.2.1 — Synthesis: the ancestor, read whole [attributed]
 - 1.1.1/1.1.1/78.2.2 — 78.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/78.3.1 — 78.3.1 — References [attributed]
+- 1.1.1/1.1.1/79.1.1 — Paper 061 delta: context-aware decoding (Shi, Han, Lewis, Tsvetkov, Zettlemoyer & Yih) -- one model run twice per token, with its context and without it, the logit streams combined (1 + alpha) against alpha so the context's pointwise mutual information with the token is amplified and the prior, modelled as the withheld-context distribution, is taxed -- nine concepts (1.2.791-1.2.799), one foundation laid (1.3.377, pointwise mutual information), no held concept revised, no word coined, cluster AT extended (its fifteenth paper; the contrast line named a sub-country within it -- five chapter filings over six shapes of reference), cluster J weighed and not joined (the reference is the judged object itself under a withheld input, and the contrast steers rather than rendering a verdict; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 065 or 820 concepts), two claims by receipt (the printed arithmetic recomputed at 79.1.3 -- fourteen declarations, fourteen exact; the author check at 79.1.6), queue rank 25 of the reference frontier, leg 22 of the network walk and its ninth pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/79.1.2 — 79.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/79.1.4 — 79.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/79.1.5 — 79.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/79.2.1 — 79.2.1 — Synthesis: the reference, withheld [attributed]
+- 1.1.1/1.1.1/79.2.2 — 79.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/79.3.1 — 79.3.1 — References [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
