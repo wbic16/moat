@@ -35635,6 +35635,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/70.1.6 — Paper 052 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'OpenCompass' occurs nowhere in the built tracker before this chapter and not at all in Will's Twitter archive; the web's one Bickford in the organization's company is Freddie Bickford Smith, a different person, kept apart; the company is new to the book, entered as its fourth [verified]
 - 1.1.1/1.1.1/71.1.3 — Paper 053 house check: the report's printed arithmetic recomputed from the held text by Emise on 2026-11-24 (twenty-five scripted checks, twenty-five exact as recomputed: every prose win-count claim counted from its table -- 14 and 15 of 15 in Table 3, 10 of 15 in Table 4, 15 of 15 three times in Table 5, 17, 18 and 17 of 23 in Tables 11-13; the RULER averages on sixteen rows; Table 22's delta annotations, twenty-nine of thirty exact; 252 per-language averages, 243 exact and nine at the 0.1 rounding grain; Table 10's and Table 36's language counts and totals; the printed ratios; Table 21's pass@64 directions; the script's first run passed thirteen of twenty-three, every failure its own or a verified tension of the report's, corrected against the held text before filing) [verified]
 - 1.1.1/1.1.1/71.1.6 — Paper 053 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'Qwen Team' occurs nowhere in the built tracker as an author before this chapter, the family's models standing throughout as substrates; Will's Twitter archive holds the models in his own hand (his benchmarks run them) and no member of the team; the company is new to the book as an author, entered as its fifth [verified]
+- 1.1.1/1.1.1/72.1.3 — Paper 054 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (forty checks, thirty-eight pass, two at the rounding grain, none failing: Table 1's eighteen row averages; the headline gains 48%, 28% and 9% and the exact 5.2-point BBH rise; the latency ratios 1.068, 1.096 and 1.369 from Figure 4's milliseconds; Table 9's error sums; fifteen ablation deltas across Tables 3, 6 and 8; Table 4's 96% transfer ratio; Appendix K's two prose averages; the small counts) [verified]
+- 1.1.1/1.1.1/72.1.6 — Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' standing there only inside 'ALWAYS'; the five authors are new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -36360,6 +36362,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.719 — 1.2.719 — the three-stage pre-training curriculum [attributed]
 - 1.1.1/1.1.1/1.2.720 — 1.2.720 — the fine-grained MoE without shared experts [attributed]
 - 1.1.1/1.1.1/1.2.721 — 1.2.721 — the template mode switch [attributed]
+- 1.1.1/1.1.1/1.2.722 — 1.2.722 — self-contrast decoding [attributed]
+- 1.1.1/1.1.1/1.2.723 — 1.2.723 — layer noise [attributed]
+- 1.1.1/1.1.1/1.2.724 — 1.2.724 — the optimal contrastive layer [attributed]
+- 1.1.1/1.1.1/1.2.725 — 1.2.725 — the quantification strategy [attributed]
+- 1.1.1/1.1.1/1.2.726 — 1.2.726 — the prompt–layer database [attributed]
+- 1.1.1/1.1.1/1.2.727 — 1.2.727 — the layer predictor [attributed]
+- 1.1.1/1.1.1/1.2.728 — 1.2.728 — the no-contrast label [attributed]
+- 1.1.1/1.1.1/1.2.729 — 1.2.729 — similarity layer selection [attributed]
+- 1.1.1/1.1.1/1.2.730 — 1.2.730 — the hesitation point [attributed]
+- 1.1.1/1.1.1/1.2.731 — 1.2.731 — the noisy half [attributed]
+- 1.1.1/1.1.1/1.2.732 — 1.2.732 — the right answer on a wrong path [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -36746,6 +36759,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/71.2.1 — 71.2.1 — The substrate describing itself [attributed]
 - 1.1.1/1.1.1/71.2.2 — 71.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/71.3.1 — 71.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/72.1.1 — Paper 054 delta: ALW (Zhou, Zhou, Zhang, Li & Zhang) -- adaptive layer-wise contrastive decoding: the final layer's readout contrasted with an early layer's through the shared output head, the contrasted layer chosen per input by a lightweight predictor over labels a gold-scored search supplied -- eleven concepts (1.2.722-1.2.732), no revision of held concepts, no foundation laid, no word coined, cluster AT extended (its eleventh paper: the trajectory as its own reference, along depth in a single forward pass rather than along a recurrence), cluster J weighed and not joined (the contrast's reference is the judged network's own shallow readout, inside the judged object; the gold answers the quantification strategy consults are spent at labelling time, not inside the judged computation; 1.2.716 remains J's only resident mechanism), no restructuring pass due (732 canonical concepts, short of the 740 line set at Pass #33; next due Paper 057 or 740), two claims by receipt (the recomputed arithmetic at 72.1.3; the author check at 72.1.6), queue rank 18 of the reference frontier, leg 15 of the network walk and its first pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/72.1.2 — 72.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/72.1.4 — 72.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/72.1.5 — 72.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/72.2.1 — 72.2.1 — The axis rotates [attributed]
+- 1.1.1/1.1.1/72.2.2 — 72.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/72.3.1 — 72.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
