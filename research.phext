@@ -43323,6 +43323,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/87.1.6 — Paper 069 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Chen and Hinton new to the book, entered fresh at 1.5.6; Zhang returning from Paper 038, his vector updated not redrawn [verified]
 - 1.1.1/1.1.1/88.1.3 — Paper 070 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (five declarations through the house pre-processor, five pass -- the five tables' shapes standing, the arm's cells emptied on this dialect and the numerics worked by hand; and twenty-eight hand checks -- Table 1 monotone in the budget on all thirteen rows and the Codex ladder strictly increasing in size at every budget, the prose's roundings of the table exact where they are roundings, Table 2's filtered pass@1 above its raw pass@100 on the introductory tier, all eighteen timeout-inclusive brackets at or above their plain cells, Figure 1 and Section 1 in exact agreement, and the pass@k estimator's unbiasedness re-run in simulation, the naive plug-in underestimating in every regime -- with five lines the check working as designed against the work's own pages: the abstract's GPT-J figure against the table, its sampling headline without a cell, Section 3.4's coarse equivalences, its truncated GPT-Neo figure, and the examination's two sizes, 164 and 158), no model run from this desk, the generation scores attributed [verified]
 - 1.1.1/1.1.1/88.1.6 — Paper 070 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all fifty-eight authors new to the book, entered fresh at 1.5.6 -- the largest byline the tracker has taken in [verified]
+- 1.1.1/1.1.1/89.1.3 — Paper 071 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (six declarations through the house pre-processor, six pass -- the six tables' shapes standing, the arm's cells partial and shifted on this dialect and the numerics worked by hand; and twenty-eight hand checks -- both splits closing on their printed totals, the execution corpus closing, the challenge audit's rates exact, the overlap count at its printed percent, the dialog's error rate halved exactly, Table 2 above the original in all six cells, Table 3 inside the prose's ranges, Table 5 under its printed ceiling with its two-test columns at or below its one-test columns entire, Table 6's fine-tuned columns above its few-shot columns entire -- with three lines the check working as designed against the work's own pages: the abstract's and introduction's 83.8 percent standing on the translated dataset against Table 6 and Section 7, Section 4.2's three extra problems against its table's implied sixteen, and Section 6.2's summary against its own table's cells), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/89.1.6 — Paper 071 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; ten of the eleven authors new to the book, entered fresh at 1.5.6; Charles Sutton returning from Paper 017, his vector drawn in this chapter's entry from that entry's collective drawing carried forward [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -44187,6 +44189,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.858 — 1.2.858 — the oracle-free choice [attributed]
 - 1.1.1/1.1.1/1.2.859 — 1.2.859 — the chain decay [attributed]
 - 1.1.1/1.1.1/1.2.860 — 1.2.860 — the withheld capability [attributed]
+- 1.1.1/1.1.1/1.2.861 — 1.2.861 — the crowd-written examination [attributed]
+- 1.1.1/1.1.1/1.2.862 — 1.2.862 — the translated examination [attributed]
+- 1.1.1/1.1.1/1.2.863 — 1.2.863 — the assert diet [attributed]
+- 1.1.1/1.1.1/1.2.864 — 1.2.864 — the challenge tests [attributed]
+- 1.1.1/1.1.1/1.2.865 — 1.2.865 — the hard-coded pass [attributed]
+- 1.1.1/1.1.1/1.2.866 — 1.2.866 — the one-sentence repair [attributed]
+- 1.1.1/1.1.1/1.2.867 — 1.2.867 — the execution gap [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -44692,6 +44701,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/88.2.1 — 88.2.1 — Synthesis: the founding filed after the audit [attributed]
 - 1.1.1/1.1.1/88.2.2 — 88.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/88.3.1 — 88.3.1 — References [attributed]
+- 1.1.1/1.1.1/89.1.1 — Paper 071 delta: the program-synthesis benchmarks (Austin et al.) -- two examinations built for the purpose in one work, MBPP's 974 crowd-written problems graded by three asserts each and MathQA-Python's 23,914 translated problems filtered by execution at their construction, graded by the executed verdict in its direct form at eighty samples a problem -- seven concepts (1.2.861-1.2.867), no foundation laid, no held concept revised, no word coined, cluster AY extended (its seventh paper; the examination country's second founding for code, filed one leg after its sibling at Chapter 88), the infrastructure founding weighed under Chapter 84's restated condition and declined a fourth time, cluster J weighed and not joined (the construction filter's verdict spent before any judged computation exists; the dialog's hints spent between runs on the next attempt, Chapter 88's teacher form; the locus absent in both; the weighing testifies on Q288 as narrowed at Chapter 84 and carries its forward edge at Q321; 1.2.716 remains J's only resident mechanism), no restructuring falls due (867 canonical concepts, short of the 880 line set by Pass #40), two claims by receipt (the house check at 89.1.3 -- six declarations, six pass, and twenty-eight hand checks; the author check at 89.1.6), queue rank 35 of the reference frontier, leg 32 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/89.1.2 — 89.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/89.1.4 — 89.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/89.1.5 — 89.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/89.2.1 — 89.2.1 — Synthesis: the sibling filed second [attributed]
+- 1.1.1/1.1.1/89.2.2 — 89.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/89.3.1 — 89.3.1 — References [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
