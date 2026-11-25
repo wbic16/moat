@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v70 (after Paper 056, 2026-11-24)
+    ("scroll", """# World-model narrative — v71 (after Paper 057, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2588,6 +2588,28 @@ layers. The walk filed the descendant
 first: ALW (Chapter 72) descends from
 DoLa, and the ancestor arrives third
 in its own line.
+
+Paper 057 — He et al., 'OlympiadBench:
+A Challenging Benchmark for Promoting
+AGI with Olympiad-Level Bilingual
+Multimodal Scientific Problems'
+(arXiv:2402.14008), filed as Chapter
+75. A benchmark artifact of 8,476
+olympiad problems in mathematics and
+physics, English and Chinese, every
+problem carrying its expert solution,
+graded by a shipped scoring pipeline
+over a five-type answer contract.
+Twelve concepts (1.2.757-1.2.768);
+cluster AY extended to two papers —
+the measure as a fixed table, here
+with its apparatus attached; cluster
+J weighed and not joined — the
+pipeline's verdicts are spent at
+grading, not inside the judged run.
+The dataset was held entire, and its
+counts and headline averages
+recompute exactly from the artifact.
 """),
     ("scroll", """# Source index
 
@@ -3781,6 +3803,14 @@ Glass & He, 'DoLa: Decoding by
 Contrasting Layers Improves
 Factuality in Large Language Models',
 arXiv:2309.03883 — Chapter 74.
+
+Paper 057 — He, Luo, Bai, Hu, Thai,
+Shen, Hu, Han, Huang, Zhang, Liu, Qi,
+Liu & Sun, 'OlympiadBench: A
+Challenging Benchmark for Promoting
+AGI with Olympiad-Level Bilingual
+Multimodal Scientific Problems',
+arXiv:2402.14008 — Chapter 75.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -5564,12 +5594,93 @@ verified forty-four declarations
 against the held text, and its
 author check found no evidence. Per
 author: True +1, Unknown +15.
+
+Paper 057 (He et al., OlympiadBench)
+entered twelve concepts
+(1.2.757-1.2.768) and four questions
+(Q263-Q266), all attributed to the
+fourteen authors jointly; its house
+check verified one hundred
+thirty-seven declarations against
+the held text and the held dataset,
+and its author check found no
+evidence. Per author: True +1,
+Unknown +16.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #35 (2026-11-25; Paper 057
+filing; concept-count trigger — 768
+canonical concepts crosses the 760
+line set at Pass #34): merges weighed,
+five, and held apart, each on its
+record. (i) 1.2.760, the automatic
+scoring pipeline, into 1.2.700, the
+exact-match verdict: the pipeline
+opens with exact match as its first
+stage and then generalizes past it —
+tolerance, elementwise comparison,
+equation normalization, symbolic
+equality; merging would file the
+generalization inside its own special
+case and lose the order the algorithm
+states. (ii) 1.2.761, the expert
+solution annotation, into 1.2.699,
+the answer key: the key is verdicts
+only — Chapter 70's table withholds
+its solutions entire; the annotation
+is the worked reasoning shipped
+alongside the verdict, and the
+difference between a table that says
+and a table that shows is the second
+resident's founding contrast
+(75.2.1). (iii) 1.2.759, the five-type
+answer contract, into 1.2.698, the
+integer answer contract: the held
+concept's content is precisely the
+single-type discipline — one type,
+admitted so that verdicts can be
+mechanical; the new contract admits
+five types and their compounds and
+pays for the coverage with a fallible
+judge (1.2.768). A discipline and its
+relaxation are rivals in the book's
+sense, not kin. (iv) 1.2.765,
+embedding deduplication, into
+1.2.764, leakage minimization by
+transcription: both serve the
+artifact's cleanliness, but one
+converts (PDF to markdown, keeping
+everything) and the other removes
+(rows judged near-duplicates,
+keeping nothing) — opposite acts on
+the corpus, filed apart as the
+curation machine's two distinct
+steps. (v) 1.2.768, incorrect judging,
+into 1.2.767, the unavailable-response
+removal: both are the instrument's
+own error surface, but they sit on
+opposite sides of the scoring act —
+one shrinks the denominator before
+it, the other corrupts the numerator
+inside it; the paper itself files
+them in different places (Appendix
+B.3 against the error taxonomy), and
+the book follows the work's own
+anatomy. Splits: none — no concept of
+the twelve carries two claims that
+pull apart; 1.2.757 holds the
+artifact's whole census, but the
+census is one claim about one table.
+Retired: none. The standoff
+companions at 1.5.4 stand at 74.
+State machines after Paper 057: 234
+(199 stated, 35 inferred). Next
+restructuring pass due at Paper 060
+or 780 canonical concepts.
 - Pass #34 (2026-11-24; Paper 055
 filing; concept-count trigger — 745
 canonical concepts crosses the 740
@@ -6237,7 +6348,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (756 canonical concepts after Paper 056)
+CLUSTERS (768 canonical concepts after Paper 057)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9077,6 +9188,39 @@ not strings that run. AK brushed: a
 format carries the rows; no format
 claim is carried.
 
+Standoff map for the extension of
+cluster AY — THE ANSWER KEY: THE
+MEASURE AS A FIXED TABLE (Paper 057,
+Chapter 75; its second paper). The
+extension is made on the founding's
+own test: a fixed table of problems
+and verdicts, published as data —
+8,476 rows, held entire by the
+filing. What the second resident
+adds is apparatus, filed as concepts,
+not as a new country: the expert
+solution annotation (1.2.761), the
+five-type answer contract (1.2.759),
+the automatic scoring pipeline
+(1.2.760) and its named failure,
+incorrect judging (1.2.768). AT: the
+citing Chapter 56's papers report
+scores against this table; the table
+performs nothing. J weighed again
+and not joined: the pipeline consults
+the stored answers, but spends its
+verdicts at grading, after the judged
+computation ends — the country's own
+pattern; the crossing remains a
+mechanism's, and 1.2.716 remains its
+only resident (75.2.2). O: the pricing
+of judges; this is a judged set with
+its judge attached, the material such
+pricing consumes. AW: the paper
+describes its own artifact, not a
+field. AX: the table's strings are
+compared and shown, not run.
+
 Standoff map for the founding of
 cluster AZ — THE FAMILY REPORT: THE
 SUBSTRATE DESCRIBING ITSELF (Paper 053,
@@ -11166,6 +11310,17 @@ the Twitter archive holds none of
 them and not the method's name, and
 the open web ties neither the
 authors nor the title to phext.
+
+Paper 057 (He et al., OlympiadBench):
+no evidence found — the held text is
+clean on all nine terms ('coordinate'
+once, for polar coordinates), the
+built tracker holds none of the
+fourteen names, the Twitter archive
+holds none of them and not the
+benchmark's name, and the open web
+ties neither the authors nor the
+title to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -29711,6 +29866,273 @@ tell a late-injected truth from a
 late-injected falsehood; that
 distinction is not in the network to
 be amplified. (Paper 056, Chapter 74.)"""),
+       ("scroll", """# 1.2.757 — OlympiadBench, the bilingual multimodal olympiad benchmark
+
+A fixed table of 8,476 olympiad-level
+problems — mathematics 6,142, physics
+2,334 — in English and Chinese, 4,869
+with images, each row carrying its
+question, its expert solution and its
+final answer, published as data in
+eighteen configurations split by
+context (open-ended, theorem-proving),
+modality (multimodal, text-only),
+subject, language and source. The
+benchmark's claim is difficulty with
+apparatus: problems at the level where
+the strongest multimodal model of its
+day averages under eighteen percent,
+graded by a shipped pipeline rather
+than by hand. It is the second
+resident of cluster AY — the measure
+as a fixed table — at two hundred
+eighty times Chapter 70's grain.
+(Paper 057, Chapter 75.)"""),
+    ("scroll", """# 1.2.758 — the progressive problem
+
+A physics problem-set compiled into a
+single benchmark row: a shared
+scenario — material, figures,
+definitions — carried in the row's
+context field, with a chain of
+sub-questions whose answers depend on
+the earlier parts, explicitly (a
+symbol defined in part B spent in
+part C) or implicitly. The device
+mirrors real olympiad structure, where
+a sitting's later questions stand on
+its earlier ones; it also makes the
+row the wrong unit for some counts —
+728 of the artifact's rows carry a
+context, and the English physics rows
+hold 597 distinct contexts among 736
+rows, so rows and problem-sets are
+different grains of the same table.
+(Paper 057, Chapter 75.)"""),
+    ("scroll", """# 1.2.759 — the five-type answer contract
+
+The benchmark's answer discipline:
+every open-ended row declares its
+answer's type from a fixed set of
+five — numerical, expression,
+equation, tuple, interval — and
+multi-answer rows declare compounds
+of them. The contract is what lets a
+grader judge answers that are
+mathematics rather than labels: an
+expression is not right or wrong as a
+string, only under simplification; an
+equation only under normalization; a
+number only within tolerance. Against
+Chapter 70's integer answer contract
+(1.2.698), which bought mechanical
+verdicts by admitting exactly one
+type, this contract buys coverage —
+6,728 graded rows across the five
+types and 58 compound rows — at the
+price of a judging machine that can
+itself err (1.2.768). (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.760 — the automatic scoring pipeline
+
+The grader the benchmark ships, as
+Algorithm 1 of its appendix:
+preprocess both answers; accept an
+exact match at once; compare
+intervals and tuples elementwise;
+compare numbers within the problem's
+tolerance (1e-8 by default, hand-set
+where physics requires, the value
+riding in the artifact's error field
+on 346 rows); normalize equations by
+moving all terms to one side and
+dividing through; and test
+expressions by simplifying their
+difference toward zero in SymPy. The
+pipeline is the measure's moving
+part — the piece of the instrument
+that acts — and the paper files its
+limits itself: precisions set by
+hand, expression equalities it
+cannot decide, a named error class
+(1.2.768) for the correct answers it
+marks wrong. (Paper 057, Chapter 75.)"""),
+    ("scroll", """# 1.2.761 — the expert solution annotation
+
+Every one of the 8,476 rows carries a
+step-by-step expert solution
+alongside its final answer — the
+table shows its work. Chapter 70's
+key withheld the solutions: thirty
+verdicts and no reasoning, a measure
+that can only grade. A benchmark that
+ships its solutions grades and also
+teaches: its rows are training-shaped
+objects, worked examples at olympiad
+level in two languages, and the same
+publication that makes the measure
+auditable makes its contents
+absorbable by the next generation of
+the measured — the freshness problem
+of 1.2.703 at two hundred eighty
+times the scale, with the reasoning
+included. (Paper 057, Chapter 75.)"""),
+    ("scroll", """# 1.2.762 — the bilingual split
+
+The table is two benchmarks sharing
+one schema: 2,125 English problems
+and 6,351 Chinese, the Chinese side
+the larger by design — regional and
+national Chinese competitions and
+Gaokao material stand beside the
+international olympiads so that
+models can be measured in the
+language most of them are weakest
+in, and Chinese-oriented models on
+their home ground. The split is not
+a translation: the two sides draw on
+different source competitions, so a
+score's language gap confounds
+language with source — a property of
+the instrument the filing records
+rather than resolves. (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.763 — the difficulty gradient
+
+The benchmark's sources are arranged
+as a designed slope: Gaokao mock
+examinations (5,607 rows) at the
+base, regional and national
+competitions in the middle, the
+international olympiads (within the
+2,869 competition rows) at the top —
+'a smooth difficulty transition
+curve', so that models of different
+strength separate along the slope
+instead of piling at a floor, and so
+that the curve itself can guide
+scaling decisions for specialized
+models. The gradient is carried in
+the artifact as a two-valued
+difficulty field — Gaokao against
+competition — a coarse shadow of the
+three-tier design. (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.764 — leakage minimization by transcription
+
+The benchmark's anti-contamination
+device: problems are taken from
+official competition PDFs — sources
+that circulate as images and paper
+rather than as crawlable text —
+converted by Mathpix OCR, verified
+by hand, and restructured into
+markdown Problem-Solution-Answer
+triples. The claim is probabilistic,
+not absolute: a problem that exists
+in training corpora mostly as a
+scanned page is less likely to be
+memorized verbatim than one that
+circulates as text. The device is
+the curation machine's first virtue
+and its stated limit — the
+transcription is itself a
+publication, and from the moment of
+release the table joins the
+circulation it was designed to
+avoid (1.2.704). (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.765 — embedding deduplication
+
+The curation machine's removal step:
+each problem is embedded by a small
+mathematics language model
+(Bloom-1.7B, fine-tuned for Chinese
+mathematics), and pairs whose
+embeddings sit too close under
+cosine similarity are treated as
+duplicates and thinned. Deduplication
+by a model's geometry rather than by
+string match — near-duplicates that
+differ in wording, numbers or
+language can be caught, and the
+catcher's own blind spots become the
+table's: whatever the small model
+judges similar is removed, whatever
+it judges distinct is kept, and the
+paper states no threshold, so the
+step's exact appetite cannot be
+re-run from the record. The
+artifact's id range keeps the
+shadow of the removals: 8,476 rows
+spanning ids 0 to 8,976. (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.766 — the subfield annotation
+
+Every row is hand-annotated with its
+subfield — twenty-two of them, from
+Solid Geometry (1,322 rows) and
+Mechanics (1,010) down to Logic (3)
+and Complex Numbers (8) — and the
+annotation is what turns a single
+accuracy into a map: the paper's
+knowledge-point analysis reads
+GPT-4V's failures off these labels
+(geometry and the computationally
+intensive points weakest; no physics
+point above sixteen percent). The
+labels are the instrument's
+resolution control: without them the
+benchmark could say how much a model
+scores, but not where it is blind.
+The house census found all
+twenty-two counts exact against the
+paper's Table 9. (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.767 — the unavailable-response removal
+
+The evaluation's silent denominator:
+problems a model never answered —
+input limits exceeded by long
+progressive contexts, API refusals
+on flagged content, empty responses,
+timeouts — are removed before
+accuracy is computed, and no table
+reports how many each model lost.
+The practice is defensible (a
+transport failure is not a wrong
+answer) and invisible (two models'
+averages can stand on different
+problem sets with nothing printed to
+say so). This house's recomputation
+found the strongest models' averages
+exact on the full subset sizes and
+weaker models' averages not
+recomputable on any full base — the
+removal's fingerprint, visible only
+from outside the paper. (Paper 057,
+Chapter 75.)"""),
+    ("scroll", """# 1.2.768 — incorrect judging
+
+The ninth and last entry in the
+paper's own error taxonomy, and the
+only one that is the instrument's
+error rather than the model's: a
+correct answer the scoring pipeline
+marks wrong. Its named causes are
+the pipeline's two soft spots — a
+precision set by hand for a physics
+answer, tight enough to exclude the
+model's more exact value (the
+paper's example: 5,615.88 against an
+official 5,614.43 under a 1e-1
+tolerance band placed by hand); and
+expression equalities the simplifier
+cannot decide (a√b against √(a²b)).
+The class is named and exemplified
+but never sized — the one error in
+the taxonomy with no count attached
+(Q266). (Paper 057, Chapter 75.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -29999,6 +30421,11 @@ selection rule maximizes already
 stands at 1.3.366, and the
 plausibility constraint it inherits
 already stands at 1.2.525.
+Paper 057 adds no foundation: the
+exact-match verdict its scoring
+pipeline opens with already stands
+at 1.2.700, and its symbolic steps
+are applications, not ground.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -35471,6 +35898,26 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 057 — the examination hall,
+drawn. A long hall of eight thousand
+four hundred seventy-six desks, each
+with its problem laid face-up and,
+beneath a glass sheet, the worked
+solution in an expert's hand — the
+answers visible only through the
+glass, present but not touchable. At
+the hall's end a grading engine of
+five brass gates, one for each kind
+of answer: a slot for numbers, a
+balance for expressions, a press that
+flattens equations to one side, a
+rack for tuples, a span for
+intervals. Down the hall's center
+runs a chain of linked desks, the
+progressive problems, each chained
+to the one before. Twelve concepts
+(1.2.757-1.2.768); Chapter 75.
 
 Paper 056 — the model's own past,
 drawn. A single tower of layers,
@@ -41915,7 +42362,51 @@ validation split once per bucket;
 keep the winner; freeze it for the
 task.
 Home: 74.1.2; concepts 1.2.749,
-1.2.753. [stated]"""),
+1.2.753. [stated]
+
+MACHINE — THE CURATION MACHINE
+(Paper 057). Survey the competitions
+and catalog them by difficulty,
+volume, availability, language,
+discipline and years; select against
+the design principles; convert the
+official PDFs by OCR and verify by
+hand; structure each problem as a
+Problem-Solution-Answer triple;
+remove near-duplicates by a small
+mathematics model's embeddings under
+cosine similarity; annotate subfield
+and answer type by hand; compile the
+shared-scenario physics problems
+into progressive units.
+Home: 75.1.2; concepts 1.2.758,
+1.2.759, 1.2.764, 1.2.765, 1.2.766.
+[stated]
+
+MACHINE — THE AUTOMATIC SCORING
+MACHINE (Paper 057). Preprocess the
+ground truth and the model output;
+return true on an exact match;
+compare intervals and tuples
+elementwise; compare numbers within
+the problem's tolerance; normalize
+equations to one side and divide;
+test expressions by simplifying
+their difference toward zero in
+SymPy.
+Home: 75.1.2; concepts 1.2.759,
+1.2.760, 1.2.768. [stated]
+
+MACHINE — THE EVALUATION MACHINE
+(Paper 057). Run each model over the
+open-ended subsets; remove the
+responses never returned; score the
+survivors with the scoring machine;
+combine the subset accuracies as
+micro-averages weighted by problem
+counts.
+Home: 75.1.2; concepts 1.2.757,
+1.2.767. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -42335,7 +42826,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 056: 231 state machines are held (196 stated, 35 inferred).
+After Paper 057: 234 state machines are held (199 stated, 35 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -42715,7 +43206,13 @@ arXiv:2510.25741 — Chapter 73. Chuang, Xie, Luo, Kim, Glass &
 He, 'DoLa: Decoding by Contrasting
 Layers Improves Factuality in Large
 Language Models', arXiv:2309.03883 —
-Chapter 74.
+Chapter 74. He, Luo, Bai, Hu, Thai, Shen, Hu,
+Han, Huang, Zhang, Liu, Qi, Liu &
+Sun, 'OlympiadBench: A Challenging
+Benchmark for Promoting AGI with
+Olympiad-Level Bilingual Multimodal
+Scientific Problems',
+arXiv:2402.14008 — Chapter 75.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -42736,7 +43233,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 74.3.1 — 73 of them). The raw
+3.3.1, and so on to 75.3.1 — 74 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -44354,10 +44851,24 @@ descendant ALW was filed at Chapter
 72, and LoopCD's line cited DoLa from
 Chapter 56.
 
+
+
+Paper 057 — OlympiadBench (He et
+al.), filed as Chapter 75: cluster
+AY extended to two papers, the
+answer key grown to a table with
+solutions, a five-type contract and
+its own grader; cluster J weighed
+and not joined. Twelve concepts
+(1.2.757-1.2.768), four questions
+(Q263-Q266). The dataset was held
+entire and its account recomputed
+from the artifact.
+
 NEXT: the
 next restructuring pass falls due at
-Paper 057 or 760 canonical concepts;
-questions stand open at Q262.
+Paper 060 or 780 canonical concepts;
+questions stand open at Q266.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -47382,8 +47893,57 @@ archive. Pengcheng He stands at
 1.5.6 and was not at all in Will's
 Twitter archive.
 
-THE COUNT: 287 named researchers and five companies — 248
-across the 56 papers and Fringe F001; 38 named for the studies
+PAPER 057 — Chaoqun He, Renjie Luo,
+Yuzhuo Bai, Shengding Hu, Zhen Leng
+Thai, Junhao Shen, Jinyi Hu, Xu Han,
+Yujie Huang, Yuxiang Zhang, Jie Liu,
+Lei Qi, Zhiyuan Liu, Maosong Sun
+(fourteen authors, all new to the
+book). The concept ledger stands at
+1.2.757-1.2.768 and the questions at
+Q263-Q266 for this chapter.
+No author of any earlier paper
+returns here; the fourteen are new
+entire. The surnames Luo, He, Liu,
+Zhang, Shen, Huang, Han, Bai and Sun
+stood in the book before this
+chapter — for other people, Hongyin
+Luo and Pengcheng He of Chapter 74
+among them — and the surnames Hu
+and Qi stood nowhere in it at all.
+Chaoqun He stands at 1.5.6 and was
+not at all in Will's Twitter
+archive. Renjie Luo stands at 1.5.6
+and was not at all in Will's Twitter
+archive. Yuzhuo Bai stands at 1.5.6
+and was not at all in Will's Twitter
+archive. Shengding Hu stands at
+1.5.6 and was not at all in Will's
+Twitter archive. Zhen Leng Thai
+stands at 1.5.6 and was not at all
+in Will's Twitter archive. Junhao
+Shen stands at 1.5.6 and was not at
+all in Will's Twitter archive. Jinyi
+Hu stands at 1.5.6 and was not at all
+in Will's Twitter archive. Xu Han
+stands at 1.5.6 and was not at all in
+Will's Twitter archive. Yujie Huang
+stands at 1.5.6 and was not at all in
+Will's Twitter archive. Yuxiang
+Zhang stands at 1.5.6 and was not at
+all in Will's Twitter archive. Jie
+Liu stands at 1.5.6 and was not at
+all in Will's Twitter archive. Lei
+Qi stands at 1.5.6 and was not at all
+in Will's Twitter archive. Zhiyuan
+Liu stands at 1.5.6 and was not at
+all in Will's Twitter archive.
+Maosong Sun stands at 1.5.6 and was
+not at all in Will's Twitter
+archive.
+
+THE COUNT: 301 named researchers and five companies — 262
+across the 57 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -47400,10 +47960,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 64 checks stand run
+S002 and the long tail of Study S005. 65 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055 and 056, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056 and 057, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -83550,6 +84110,811 @@ counted by a heading scan and matched
 against the queue by surname and
 title, the collisions (Brown, Du, He,
 and the several Lis) rejected or
+confirmed on inspection."""),
+    ("chapter", """# Chapter 75 — Paper 057: OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems (He, Luo, Bai, Hu, Thai, Shen, Hu, Han, Huang, Zhang, Liu, Qi, Liu & Sun)
+
+THE DELTA. Twelve concepts
+(1.2.757-1.2.768), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AY EXTENDED — its
+second paper. Restructuring Pass #35
+falls in this taking-in: 768 canonical
+concepts crosses the 760 line set at
+Pass #34; five merges weighed and
+held apart, no splits, none retired;
+the next pass falls due at Paper 060
+or 780 canonical concepts.
+
+The work: OlympiadBench, from
+Tsinghua, Beihang and the Wisdom Way
+AI Lab — a benchmark artifact of
+8,476 olympiad-level problems in
+mathematics (6,142) and physics
+(2,334), in English (2,125) and
+Chinese (6,351), 4,869 of them with
+images, drawn from the international
+and Chinese olympiads and from Gaokao
+mock examinations. Where Chapter 70's
+answer key was thirty problems and
+thirty integers, this table carries
+its apparatus with it: an expert
+step-by-step solution for every
+problem (1.2.761), a five-type answer
+contract (1.2.759), subfield and
+difficulty annotations (1.2.766,
+1.2.763), chained progressive
+problems for physics (1.2.758), and
+a shipped automatic scoring pipeline
+(1.2.760) that judges numeric answers
+by tolerance and symbolic ones by
+SymPy. Its headline measurement:
+GPT-4V averages 17.97% on the
+open-ended problems — 21.70 in
+mathematics, 10.74 in physics —
+against 29.93 for text-only GPT-4 on
+the text-only subsets. The dataset
+itself was held entire — eighteen
+parquet configurations and the card,
+some ninety-nine megabytes with the
+images embedded — and the house
+check re-derived the paper's account
+from the artifact: every Table 2
+statistic and all twenty-two
+subfield counts exact, and the seven
+headline averages of Table 4
+recompute exactly as micro-averages
+over the artifact's own subset sizes
+(75.1.3); five tensions stand as
+caveats at 75.1.4, and the scores
+themselves stand attributed — the
+house cannot rerun the evaluations.
+
+Its provenance: rank 21 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56 (LoopCD) in its evaluation —
+taken in as leg 18, the walk's
+fourth pre-processed pass. The queue
+record carried the title with
+'Science Problems'; the work was
+identified by title in one search to
+arXiv:2402.14008, and is filed under
+the held text's own title, which
+reads 'Scientific Problems'. Held in
+its second version entire — the
+arXiv HTML rendering (230,781
+bytes), references and appendices
+included — v2 being the ACL 2024
+update; the dataset held at its
+Hugging Face home entire. The work
+is a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no new axis. The
+artifact advances no claim about any
+dimension of the models it measures;
+it is an instrument pointed at them.
+Its spans — two languages, two
+modalities, two subjects, a designed
+difficulty gradient — are properties
+of the table, filed as concepts of
+the instrument (1.2.762, 1.2.763),
+not as dimensions the book opens."""),
+    ("scroll", """# 75.1.2 — State machines
+
+M1, the curation machine [stated]:
+the artifact's manufacture. The
+competitions are SURVEYED on the
+AoPS community platform and cataloged
+by difficulty, volume, availability,
+language, discipline and years; the
+sources are SELECTED against the
+design principles of Section 3.1;
+the official PDFs are CONVERTED by
+Mathpix OCR and VERIFIED by hand;
+each problem is STRUCTURED as a
+Problem-Solution-Answer markdown
+triple; near-duplicates are REMOVED
+by a small mathematics model's
+embeddings under cosine similarity
+(1.2.765); subfield and answer type
+are ANNOTATED by hand (1.2.766,
+1.2.759); the physics problems that
+share a scenario are COMPILED into
+progressive units, their shared
+material carried in the row's
+context field (1.2.758). NAMED GAPS:
+the deduplication's similarity
+threshold is nowhere stated, so the
+removal step cannot be re-run from
+the paper; and the manual
+verification records no error rate,
+so the OCR's residue in the released
+rows is unmeasured. Home: 75.1.2;
+concepts 1.2.758, 1.2.759, 1.2.764,
+1.2.765, 1.2.766. [stated]
+
+M2, the automatic scoring machine
+[stated]: Appendix D's Algorithm 1,
+one judged answer's passage. Ground
+truth and model output are
+PREPROCESSED; an exact match RETURNS
+true at once; intervals and tuples
+are COMPARED elementwise; a numeric
+pair is COMPARED within the
+problem's tolerance — 1e-8 by
+default, hand-set per problem where
+physics demands it, the tolerance
+riding in the artifact's error field
+on 346 rows; a pair containing '='
+is NORMALIZED as an equation, all
+terms moved to one side and divided
+through; anything else is tested as
+an EXPRESSION, its difference
+simplified by SymPy toward zero
+(1.2.760). NAMED GAPS: the machine
+has a named failure of its own —
+incorrect judging (1.2.768), correct
+answers it marks wrong, through
+hand-set precisions and expression
+equalities it cannot decide — and
+the paper names the class without
+sizing it; and theorem-proving rows
+never enter the machine at all, the
+1,748 proof problems standing
+outside automatic scoring entire.
+Home: 75.1.2; concepts 1.2.759,
+1.2.760, 1.2.768. [stated]
+
+M3, the evaluation machine [stated]:
+the paper's measurement pass. Each
+model is RUN over the open-ended
+subsets; the responses the APIs
+never returned are REMOVED before
+any accuracy is computed — the four
+causes of Appendix B.3: input limits
+exceeded, inappropriate-response
+refusals, empty responses, timeouts
+(1.2.767); the survivors are SCORED
+by M2; the subset accuracies are
+COMBINED as micro-averages, weighted
+by the subsets' problem counts.
+NAMED GAP: the removal is silent in
+the tables — no column reports how
+many problems each model lost — so
+two models' averages can stand on
+different denominators with nothing
+in the printed record to say so; the
+single-image restriction on two
+open-source models narrows their
+bases further, also without a
+printed count. Home: 75.1.2; concepts
+1.2.757, 1.2.767. [stated]"""),
+    ("scroll", """# 75.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed, by declaration
+(p057.check, run through the
+moat-prep harness; run record
+check_run.txt): one hundred
+thirty-seven checks, one hundred
+thirty-seven PASS, none at tension,
+none FAIL. Two sources stand behind
+the declarations: the held text, and
+the held artifact itself — the
+released dataset, eighteen parquet
+configurations counted row by row
+(census_dataset.py; the census
+record stands with the taking-in).
+
+The artifact confirms the paper's
+account of it, exactly. The census
+counts 8,476 rows: mathematics
+6,142 and physics 2,334; English
+2,125 and Chinese 6,351; open-ended
+6,728 and theorem-proving 1,748;
+multimodal 4,869 (mathematics 2,911,
+physics 1,958) and text-only 3,607;
+Gaokao-difficulty 5,607 and
+competition-difficulty 2,869 —
+Table 2's printed shares recompute
+(57.4% with images, printed 57;
+79.4% open-ended, printed 79; 66.2%
+Gaokao share, printed 66). Every row
+carries a solution — the printed
+100% — and every open-ended row
+carries a final answer. All
+twenty-two of Table 9's subfield
+counts match the artifact's subfield
+field one for one, and the table's
+groups sum to the subject totals
+(4,457 + 1,685 = 6,142; the physics
+group sums to 2,334). The
+answer-type census: 4,261 numerical,
+1,492 expression, 456 interval, 355
+equation, 106 tuple, and 58 compound
+types on multi-answer rows, closing
+on the 6,728 open-ended rows; the
+1,748 theorem-proving rows carry no
+answer type, and 36 of them carry a
+final answer anyway. The eighteen
+configurations' row counts sum, in
+their two families, to 6,728 and
+1,748 exactly.
+
+The headline scores recompute from
+the artifact's own subset sizes.
+Table 4's averages are micro-averages
+— weighted by problem counts, not
+means of the printed cells — and on
+the artifact's open-ended subsets
+(824 / 464 / 3,150 mathematics;
+692 / 1,598 physics) GPT-4V's three
+averages recompute to the printed
+hundredth: 21.70 in mathematics,
+10.74 in physics, 17.97 overall. The
+text-only block recompute likewise:
+GPT-4V 31.01 and GPT-4 32.00 in
+mathematics, both models 16.24 in
+physics, and DeepSeekMath's 18.09 in
+mathematics. Section 5.2's mistake
+sample closes (55 + 42 = 97
+mathematics; 97 + 67 = 164). The
+caveats at 75.1.4 rest on arithmetic
+verified in the same run: Table 5's
+competition counts sum to 2,403;
+Table 8's split sums to 231 and its
+rows micro-average to 12.99 and
+11.44, not Table 4's 12.71 and
+12.29; the five-times claim divides
+as 5.25 against Yi-VL-34B's 3.42 and
+4.92 against LLaVA-NeXT-34B's 3.65.
+
+Where the hand replaced the
+instrument, named as fallback, in the
+pre-processor's known v2 backlog:
+the parquet census itself — no
+harness shape reads parquet, so the
+counts above stand by a kept script
+over the held artifact (on Paper
+051's precedent, where the check was
+an execution), and enter the
+checkfile as arithmetic declarations
+over the census's output; the
+reference list is unnumbered
+author-year (ACL style), which the
+refs leg cannot yet read — it
+returned zero — so the count of 53
+references at 75.3.1 stands by a
+heading scan of the held text, by
+hand; and the HTML tables extract
+with the LaTeXML dialect's empty
+cells, so every table value above is
+declared as arithmetic over the text
+layer, which carries the tables
+entire. The scores themselves — the
+models' accuracies as measurements,
+the manual theorem-proving sample
+of Section 5.1 (6 of 81), Table 7's
+borrowed MATH and MathVista numbers
+— were not rerun and could not be
+from this desk; they stand
+attributed to the authors at 75.1.1.
+What stands verified here is stronger
+than the usual form: the paper's
+description of its artifact is exact
+against the artifact, and its
+headline averages are the artifact's
+own counts, recomputed."""),
+    ("scroll", """# 75.1.4 — Caveats and the state of the text
+
+Five tensions, each verified in exact
+shape at 75.1.3, all of the caveat
+class: the artifact and the tables
+stand; what does not stand is a
+sentence, a grouping, or a population
+the paper never defines. No claim of
+the paper's load-bearing kind fails.
+First, Table 1 understates its own
+artifact: the comparison table lists
+OlympiadBench's question type as
+open-ended only, while Table 2 and
+the released data split the 8,476
+problems into 6,728 open-ended and
+1,748 theorem-proving. The comparison
+that advertises the benchmark omits
+a fifth of it. Second, Table 5's
+population is nowhere stated. Its
+competition counts sum to 2,403
+(mathematics 1,495, physics 908),
+which matches neither the released
+English competition rows (2,125) nor
+all competition-difficulty rows
+(2,869); by subject it overshoots
+the artifact's physics (908 against
+736 rows) and undershoots its
+mathematics (1,495 against 2,133).
+Whether the table counts the
+collected pool before deduplication
+and filtering, or some other
+population, the paper does not say —
+and the artifact keeps the question
+open in its own grain: its 8,476 ids
+span 0 to 8,976, five hundred numbers
+spent on rows the release does not
+contain (Q263). Third, Table 9's
+grouping invites a reading its own
+artifact does not sustain. Every one
+of the twenty-two subfield counts is
+exact, and both subject totals are
+exact; but the table's Gaokao and
+competition group sums for
+mathematics (4,457 and 1,685) do not
+equal the artifact's difficulty-field
+split (4,009 and 2,133) — the
+headings group subfields
+thematically, and the artifact's
+rows cross them (Plane Geometry's
+790 rows split 689 Gaokao and 101
+competition in the data). No number
+is wrong; the partition is not the
+one the headings announce. Fourth,
+Table 8's unit is unstated and
+unreproducible. Its split of
+Physics-En_COMP into long (157) and
+normal (74) sums to 231, which
+matches no partition of the released
+subsets — 692 open-ended rows, 736
+rows in all, 597 distinct contexts —
+and its two rows micro-average to
+12.99 (GPT-4V) and 11.44 (GPT-4),
+not Table 4's text-only En_COMP
+figures of 12.71 and 12.29. Appendix
+B.3's removal of unavailable
+responses may explain a shrunken
+population, but the artifact cannot
+confirm it, and the paper does not
+say (Q265). Fifth, the five-times
+claim names the wrong champion.
+Section 4.2 calls GPT-4V's average
+'more than 5 times larger than the
+best-performing open-source model
+(Yi-VL-34B)': against Yi-VL-34B's
+3.42 the ratio is 5.25 — but Table
+4's own overall column gives
+LLaVA-NeXT-34B 3.65, ahead of
+Yi-VL-34B on the same terms, and
+against the actual best open-source
+average the ratio is 4.92, under
+five. Both models carry the same
+single-image restriction, so the
+comparison is like for like; the
+sentence survives only by naming
+the second-best as best. Roundings
+stand as printed and are recorded
+without weight: 57% for 57.44, and
+the 66:34 difficulty split for
+66.15 to 33.85. The state of the
+text: arXiv:2402.14008v2 [cs.CL], 6
+June 2024, held entire; v1 (21
+February 2024) stands unfiled; the
+dataset held at its Hugging Face
+home, eighteen parquet
+configurations and the card, at the
+state fetched for this filing."""),
+    ("scroll", """# 75.1.5 — Open questions, and novelty by author
+
+Q263. THE COLLECTED-POOL QUESTION.
+Table 5's competition counts sum to
+2,403 problems; the released dataset
+holds 2,125 English competition rows
+and 2,869 competition-difficulty rows
+in all, and its ids span 0 to 8,976
+for 8,476 rows. What population does
+Table 5 count — the pool as
+collected, before the curation
+machine's (75.1.2, M1) deduplication
+and filtering spent five hundred
+ids? If the table is a census of the
+pool and the artifact a census of
+the release, the paper keeps two
+books and labels one. [open]
+
+Q264. THE DENOMINATOR QUESTION. The
+evaluation machine removes
+unavailable responses before scoring
+and prints no removal counts
+(1.2.767); two open-source models
+were further restricted to
+single-image problems. This house's
+recomputation found the GPT-4V and
+GPT-4 averages exact on the
+artifact's full subset sizes, and
+other rows (Yi-VL-34B's) not
+recomputable on any full base — the
+signature of denominators that
+differ by model, invisibly. Should a
+benchmark's headline table be
+required to print its denominators
+per model, and would the rankings of
+Table 4 survive the printing?
+[open]
+
+Q265. THE PROGRESSIVE-UNIT QUESTION.
+Table 8 splits Physics-En_COMP into
+157 long and 74 normal problems;
+the released subsets hold 692
+open-ended rows and 597 distinct
+contexts for that cell. If the
+unit of the split is the progressive
+problem-set rather than the row,
+then per-row and per-set accuracies
+are different measurements wearing
+one name — and the artifact, which
+stores both grains, never says which
+grain its own headline tables use.
+Which grain does the field believe
+it is reading? [open]
+
+Q266. THE UNSIZED ERROR. The paper's
+own error taxonomy ends with
+incorrect judging (1.2.768): correct
+answers the scoring pipeline marks
+wrong, through hand-set precisions
+and undecidable expression
+equalities. The class is named,
+exemplified — and never sized. What
+fraction of GPT-4V's measured
+82-point gap is the judge's error
+rather than the model's? Until the
+class is sized, every score the
+pipeline issues carries an
+unreported error term of the
+instrument's own making. [open]
+
+Novelty by author. Chaoqun He: True
++1, False +0, Unknown +16, Fiction
++0. Renjie Luo: True +1, False +0,
+Unknown +16, Fiction +0. Yuzhuo Bai:
+True +1, False +0, Unknown +16,
+Fiction +0. Shengding Hu: True +1,
+False +0, Unknown +16, Fiction +0.
+Zhen Leng Thai: True +1, False +0,
+Unknown +16, Fiction +0. Junhao
+Shen: True +1, False +0, Unknown
++16, Fiction +0. Jinyi Hu: True +1,
+False +0, Unknown +16, Fiction +0.
+Xu Han: True +1, False +0, Unknown
++16, Fiction +0. Yujie Huang: True
++1, False +0, Unknown +16, Fiction
++0. Yuxiang Zhang: True +1, False
++0, Unknown +16, Fiction +0. Jie
+Liu: True +1, False +0, Unknown +16,
+Fiction +0. Lei Qi: True +1, False
++0, Unknown +16, Fiction +0. Zhiyuan
+Liu: True +1, False +0, Unknown +16,
+Fiction +0. Maosong Sun: True +1,
+False +0, Unknown +16, Fiction +0.
+(Each author's increments in full,
+per the house rule: the house check
+at 75.1.3 for the True; the twelve
+concepts 1.2.757-1.2.768 and
+Q263-Q266 for the Unknown.) All
+fourteen are new to the book; their
+vectors are drawn fresh at 1.5.6."""),
+    ("scroll", """# 75.1.6 — Author check
+
+AUTHOR CHECK #65 — NO EVIDENCE FOUND.
+Legs: (1) the held text scanned
+entire — the arXiv HTML's extracted
+text holds no occurrence of phext,
+phextura, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford, and no
+'scroll'; 'coordinate' occurs once,
+in Table 9's footnote — 'Polar
+Coordinates and Parametric
+Equations', the geometry term, not
+Will's. (2) The built tracker
+scanned: all fourteen full names —
+'Chaoqun He', 'Renjie Luo', 'Yuzhuo
+Bai', 'Shengding Hu', 'Zhen Leng
+Thai', 'Junhao Shen', 'Jinyi Hu',
+'Xu Han', 'Yujie Huang', 'Yuxiang
+Zhang', 'Jie Liu', 'Lei Qi', 'Zhiyuan
+Liu', 'Maosong Sun' — occur zero
+times. The surnames stand there for
+other people: 'He' forty-five times
+(Pengcheng He of Chapter 74 among
+them, and the ResNet He of its
+references), 'Luo' nine times
+(Hongyin Luo of Chapter 74 — not
+this chapter's Renjie Luo), 'Liu'
+seventy-nine, 'Zhang' eighty-three,
+'Shen' twenty-one, 'Huang' twenty,
+'Han' twelve, 'Bai' nine, 'Sun'
+four; 'Hu' and 'Qi' occur zero times
+as words — two of this chapter's
+surnames are new to the book entire.
+(3) Will's Twitter archive searched
+— the 2026-11-21 export, tweets and
+likes: all fourteen names occur zero
+times in both, and 'OlympiadBench'
+zero times in both; 'Olympiad'
+occurs three times in the likes,
+every one generic — a physics
+Olympiad anecdote, the IMO 2023
+results — none touching this work or
+its authors. (4) The web searched
+twice — the work's title and lead
+author with phext, and the senior
+authors with phext: no tie in
+either; the returns are papers
+citing the benchmark, the authors'
+own Tsinghua records, and namesakes.
+There is no standing entry for any
+of this paper's authors to update,
+and all fourteen are entered fresh
+at 1.5.6. No evidence of use without
+naming, and no evidence of contact."""),
+    ("section", """# 75.2.1 — The table that shows its work
+
+THE TABLE THAT SHOWS ITS WORK.
+[synthesis] Chapter 70's answer key
+was a measure reduced to its
+minimum: thirty problems, thirty
+integers, the solutions withheld —
+a table that says, and cannot show.
+OlympiadBench is the same kind of
+object at the opposite pole of
+apparatus: 8,476 problems, and every
+one carrying the expert solution
+that earns its answer (1.2.761);
+five kinds of answer where the key
+had one (1.2.759); and the grader
+itself shipped as an algorithm in
+the paper (1.2.760), where the key's
+grader was too trivial to name —
+string equality on an integer.
+
+The apparatus buys judgment. A bare
+key can only grade what can be
+written as one integer; this table
+grades expressions, equations,
+intervals and tuples — answers that
+are mathematics rather than labels —
+in two languages, with the problem's
+own diagrams attached. That is what
+the extra machinery is for, and the
+house check found it honest: the
+artifact is exactly the size, shape
+and composition the paper claims,
+and its headline averages are the
+artifact's own counts recomputed.
+
+But the apparatus has a price the
+bare key never pays, and the paper
+itself states it: incorrect judging
+(1.2.768). A key cannot misjudge an
+expression, because it cannot read
+one; a pipeline that reads
+expressions can read them wrong —
+can set a tolerance by hand that
+excludes a correct value, can fail
+to see that two forms are equal.
+Every increase in what a measure can
+judge is paid for in ways it can be
+wrong. That is the country's second
+law, stated by its second resident:
+AY's tables are trustworthy exactly
+to the extent that their apparatus
+is audited — which is why this book
+holds the artifact, and not only
+the paper about it, whenever the
+artifact can be held."""),
+    ("scroll", """# 75.2.2 — Cluster placement
+
+Cluster AY is EXTENDED — THE ANSWER
+KEY: THE MEASURE AS A FIXED TABLE —
+its second paper. The founding at
+Chapter 70 was made at the level of
+the artifact class: a benchmark is a
+fixed table of problems and verdicts,
+published as data, and AY is the
+country of such tables. OlympiadBench
+is one — 8,476 problems with their
+verdicts, published as data, held
+entire by this filing. That its table
+carries more than a key — expert
+solutions (1.2.761), a shipped
+scoring pipeline (1.2.760), subfield
+and difficulty annotations — is
+furniture, filed as concepts; a new
+cluster founded on the furniture
+would split the country by degree,
+not by kind, and the founding's test
+(what the artifact is) is passed by
+both residents identically. The
+differences are real and are
+recorded where differences of degree
+live: at 75.2.1, as the country's
+second law.
+
+Cluster AT held apart. AT's papers
+perform acts on trajectories and
+report the outcomes against tables
+like this one — the citing chapter,
+56, is an AT paper that evaluates on
+this benchmark. The table performs
+no act and holds no trajectory; to
+file the yardstick among the
+measured would confuse the instrument
+with its object, as at the founding.
+
+Cluster J weighed and NOT joined —
+the walk's fourth weighing since the
+crossing, and the closest since
+Chapter 71. The scoring pipeline is
+a mechanism, and it consults a
+reference distinct from the judged
+output: the stored final answers.
+But the crossing condition of 62.2.2
+turns on where the verdict is spent:
+Chapter 71 crossed because the
+verdict was consumed inside the
+training loop, as reward, while the
+judged computation was still
+running. OlympiadBench's pipeline
+spends its verdicts at grading,
+after the judged computation has
+ended — which is the AY pattern
+itself, the pattern of every
+benchmark in this country, Chapter
+70's key included. Stated
+falsifiably, as the seam requires: a
+benchmark whose grader fed its
+verdicts back into the judged run —
+adaptive item selection mid-run, a
+stopping rule fed by interim scores
+— would cross; this one's does not.
+1.2.716 remains J's only resident
+mechanism.
+
+Cluster O held apart, on the
+founding's reasoning: O prices
+judges from records; this filing
+files the judged set and its judge
+as one artifact, the material such
+pricing consumes. Cluster AW held
+apart: the paper describes its own
+artifact at length, but a survey's
+object is a field's papers, and this
+work's object is a table it ships —
+the filing is of the table."""),
+    ("section", """# 75.3.1 — References and imports
+
+Chaoqun He, Renjie Luo, Yuzhuo Bai,
+Shengding Hu, Zhen Leng Thai, Junhao
+Shen, Jinyi Hu, Xu Han, Yujie Huang,
+Yuxiang Zhang, Jie Liu, Lei Qi,
+Zhiyuan Liu and Maosong Sun,
+'OlympiadBench: A Challenging
+Benchmark for Promoting AGI with
+Olympiad-Level Bilingual Multimodal
+Scientific Problems',
+arXiv:2402.14008v2 [cs.CL], 6 June
+2024 (ACL 2024 main proceedings,
+pages 3828-3850) — the held text,
+read entire, references and
+appendices included: the arXiv HTML
+rendering (230,781 bytes, sha256
+272aac77…). The dataset: the
+OlympiadBench release at Hugging
+Face (Hothan/OlympiadBench) — the
+card and eighteen parquet
+configurations, held entire, counted
+row by row for the house check at
+75.1.3. The queue record that sent
+the walk here: rank 21 of the
+reference frontier, cited by Chapter
+56 (LoopCD) in its evaluation
+tables. Imports the filing leans on:
+the answer key (1.2.699) and the
+exact-match verdict (1.2.700),
+Chapter 70's devices, against which
+this chapter's richer contract
+(1.2.759) and pipeline (1.2.760) are
+filed; the reference-answer judge
+(1.2.716), Chapter 71's crossing, the
+standard this chapter's J candidacy
+was weighed against at 75.2.2; and
+the freshness and contamination
+concepts of Chapter 70 (1.2.703,
+1.2.704), which this artifact's
+shipped solutions put under new
+pressure. The filing's frontier: of
+the work's fifty-three references,
+two touch the walk's queue — Cobbe
+et al. 2021, training verifiers to
+solve math word problems (the GSM8K
+paper), at rank 36, and Hendrycks et
+al. 2020, measuring massive
+multitask language understanding
+(the queue keys it 2021, its ICLR
+year), at rank 37 — none is already
+filed as a chapter, and the
+remaining fifty-one are new to the
+frontier: 01-ai 2023 (the Yi-34B-Chat
+card); 01-ai 2024 (the Yi-VL-34B
+card); Amini et al. 2019 (AQuA);
+Arora et al. 2023 (JEEBench); Bai et
+al. 2023 (Qwen-VL — Jinze Bai, not
+this chapter's Yuzhuo Bai); Bobrow
+1964 (STUDENT); Bubeck et al. 2023
+(sparks of AGI); Cao and Xiao 2022
+(a geometric question-answering
+benchmark); Chen et al. 2022
+(UniGeo); Chen et al. 2021 (GeoQA);
+Chen et al. 2023 (TheoremQA); Collins
+et al. 2023; Frieder et al. 2023
+(the mathematical capabilities of
+ChatGPT); He et al. 2024 (CMMU —
+Zheqi He, not this chapter's
+Chaoqun He); Hendrycks et al. 2021
+(the MATH dataset); Hou et al. 2024
+(E-EVAL); Huang et al. 2023 (C-Eval —
+this chapter's Yuzhuo Bai stands
+among its authors); Jiang et al.
+2023; Kaplan et al. 2020 (the
+scaling laws); Koncel-Kedziorski et
+al. 2016 (MAWPS); Lewkowycz et al.
+2022 (Minerva); Ling et al. 2017
+(program induction for AQuA); Liu et
+al. 2024 (LLaVA-NeXT — Haotian Liu,
+not this chapter's Lius); Liu et al.
+2023 (LLaVA); Lu et al. 2024
+(MathVista); Lu et al. 2021
+(Inter-GPS); Lu et al. 2022
+(ScienceQA); Lu et al. 2023 (a
+survey); Nguyen 2023 (LawGPT);
+NousResearch 2023 (the
+Nous-Hermes-2-Yi-34B card); OpenAI
+2023a (the GPT-4 technical report);
+OpenAI 2023b (the GPT-4V system
+card); Qiu et al. 2023; Shao et al.
+2024 (DeepSeekMath); Sun et al. 2023
+(SciEval — Liangtai Sun, not this
+chapter's Maosong Sun); Team 2023
+(Gemini); Trinh et al. 2024
+(AlphaGeometry); Wang et al. 2024
+(SciBench); Wang et al. 2017 (a deep
+neural solver for word problems);
+Wei et al. 2022 (emergent
+abilities); Wei et al. 2023 (CMath);
+Welbl et al. 2017 (SciQ); Welleck et
+al. 2021 (NaturalProofs); Yue et al.
+2023 (MMMU); Zan et al. 2023 (the
+NL2Code survey); Zhang et al. 2023
+(AI for mathematics, a cognitive
+science perspective — Cedegao Zhang,
+not this chapter's Yuxiang Zhang);
+Zhang et al. 2024a (the MM-LLMs
+survey); Zhang et al. 2024b (CMMMU);
+Zhao et al. 2023 (the LLM survey);
+Zheng et al. 2022 (miniF2F); Zhou et
+al. 2023 (GPT-4 code interpreter with
+self-verification). The
+classification was made by hand: the
+pre-processor's refs leg returned
+zero on this list — the references
+are unnumbered author-year (ACL
+style), the v2 backlog's first item
+— so the fifty-three entries were
+counted by a heading scan and
+matched against the queue by surname
+and title, the collisions (the two
+Bais, the two Hes, the several Lius,
+Suns and Zhangs) rejected or
 confirmed on inspection."""),
 ]
 
