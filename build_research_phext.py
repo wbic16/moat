@@ -49375,6 +49375,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/98.1.6 — Paper 080 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book as authors, entered fresh at 1.5.6, neither drawn -- no full name of either standing anywhere in the built tracker before this filing, their surnames standing twice each as the makers of the index the citing chapter borrowed, in its scroll and in its author-check verdict [verified]
 - 1.1.1/1.1.1/99.1.3 — Paper 081 house check: the held text recomputed by Emise on 2026-11-25 (thirty-three declarations through the house pre-processor, thirty-three pass -- the identity closing across publisher, catalogue and bibliography entry, the contents closing, the bibliography's span closing arithmetically, the fragments verbatim and in page order, the citing record's thresholds closing entire, the queue preserved; and the hand checks -- the surname's single standing in the tracker, the terms' absence, the extents' disagreement -- with the check working as designed against the work's own record: its records disagree on its length (cited at page 196, retailed at 200 pages, catalogued at 180) and its table names three classes where its borrowers run four), the book's body not held, everything beyond the held basis attributed [verified]
 - 1.1.1/1.1.1/99.1.6 — Paper 081 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the author new to the book as a researcher, entered fresh at 1.5.6, not drawn -- his full name standing nowhere in the built tracker before this filing, his surname exactly once, as the cited authority inside 1.2.518's borrowed clause; he died in January 1997, the year the book appeared [verified]
+- 1.1.1/1.1.1/100.1.3 — Paper 082 house check: the held text recomputed by Emise on 2026-11-25 (thirty-six declarations through the house pre-processor, thirty-six pass -- the version self-stamped on the text's first page, the authors and addresses closing, the version chain closing arithmetically, the census's section map closing, the twelve key results traced to their statements, the bibliography's thirty-seven closing as nine in-queue and twenty-eight new, the queue preserved; and the hand checks -- the four designed items standing exactly once each, the fallback's parse, the authors' tracker standings) -- with the check working as designed against the work's own text: four apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics [verified]
+- 1.1.1/1.1.1/100.1.6 — Paper 082 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; three authors new to the book as researchers, entered fresh at 1.5.6, not drawn -- their full names standing nowhere in the built tracker before this filing; the fourth, Jun Yu, already standing as Paper 036's co-author, his seven standings all inside that chapter -- an author of a filed work who is also an author of that work's cited foundation [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -50311,6 +50313,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.928 — 1.2.928 — use-inspired basic research [attributed]
 - 1.1.1/1.1.1/1.2.929 — 1.2.929 — the linear model [attributed]
 - 1.1.1/1.1.1/1.2.930 — 1.2.930 — the renewed compact [attributed]
+- 1.1.1/1.1.1/1.2.931 — 1.2.931 — The smooth Casselman-Jacquet functors [attributed]
+- 1.1.1/1.1.1/1.2.932 — 1.2.932 — Stability of the Casselman-Jacquet submodule [attributed]
+- 1.1.1/1.1.1/1.2.933 — 1.2.933 — The seminorm family on the Casselman-Jacquet quotient [attributed]
+- 1.1.1/1.1.1/1.2.934 — 1.2.934 — Surjectivity onto the Casselman-Jacquet quotient [attributed]
+- 1.1.1/1.1.1/1.2.935 — 1.2.935 — The Artin-Rees lemma for Casselman-Wallach representations [attributed]
+- 1.1.1/1.1.1/1.2.936 — 1.2.936 — Globalization of the partial Casselman-Jacquet functors [attributed]
+- 1.1.1/1.1.1/1.2.937 — 1.2.937 — Phi^- is Hausdorff [attributed]
+- 1.1.1/1.1.1/1.2.938 — 1.2.938 — The real Bernstein-Zelevinsky filtration [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -50893,6 +50903,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/99.2.1 — 99.2.1 — Synthesis: the source of the borrowed clause [synthesis] [synthesis]
 - 1.1.1/1.1.1/99.2.2 — 99.2.2 — Cluster placement: AS extended; J weighed a twenty-eighth time [attributed]
 - 1.1.1/1.1.1/99.3.1 — 99.3.1 — References and the frontier [attributed]
+- 1.1.1/1.1.1/100.1.1 — Paper 082 delta: the smooth Casselman-Jacquet functor paper (Chan, Wu, Yu & Zhang) -- the work Chapter 54's proof of Casselman's comparison conjecture consumed (cited there as a four-author preprint of 2026) for its finite-level globalization theorem, filed at its source: the quotient and submodule functors defined with closure for every standard parabolic, the submodule's stability, the seminorm family that prices depth, surjectivity onto the quotient with its strict short exact sequence, exactness on the Casselman-Wallach category by a transferred Artin-Rees lemma, globalization of the partial functors, the Hausdorff derivative, and the real Bernstein-Zelevinsky filtration -- eight concepts (1.2.931-1.2.938), no held concept revised (1.2.507 weighed and held: it states the quotient functor truly as Paper 036 used it, and this work confirms its stated surjection rather than correcting it), no foundation laid, cluster AR extended (its second paper; the stratum deepened downward, from the comparison the functor serves to the functor itself), cluster J weighed a twenty-ninth time and not joined (functors that transform their object; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a thirteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 100.1.3 -- thirty-six declarations, thirty-six pass, and twenty-three hand checks beside them; the author check at 100.1.6), queue rank 51 of the reference frontier, leg 45 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (the citing chapter's bibliography names that version; the text stamps it on its first page), held whole, the held scope stated at 100.1.1 [attributed]
+- 1.1.1/1.1.1/100.1.2 — 100.1.2 — The formal core: four stated machines [attributed]
+- 1.1.1/1.1.1/100.1.4 — 100.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/100.1.5 — 100.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/100.2.1 — 100.2.1 — Synthesis: the spent theorem, filed at its source [synthesis] [synthesis]
+- 1.1.1/1.1.1/100.2.2 — 100.2.2 — Cluster placement: AR extended; J weighed a twenty-ninth time [attributed]
+- 1.1.1/1.1.1/100.3.1 — 100.3.1 — References and the frontier [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
