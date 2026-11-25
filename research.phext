@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v76 (after Paper 062, 2026-11-25)
+# World-model narrative — v77 (after Paper 063, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2718,6 +2718,37 @@ its code table prints a third model
 size whose numbers are its second
 size's, duplicated, carried as a
 caveat.
+
+Paper 063 — O'Brien & Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language Models'
+(arXiv:2309.09117v2), filed as
+Chapter 81. The contrast line's
+founding shape in its second
+filing: two models, an expert and
+an amateur, the difference between
+them spent not on open text but on
+reasoning — the device stating its
+own law, that the contrast
+amplifies only what the expert has
+learned better, and falling silent
+where the gap is zero. Nine
+concepts (1.2.808-1.2.816), no
+foundation; cluster AT extended to
+seventeen papers through the
+contrast line, no new shape of
+reference; cluster J weighed and
+not joined — the ranking mode its
+nearest approach since the
+crossing, its evidence still
+inside the pair. The paper's
+printed arithmetic was recomputed:
+forty-seven declarations, forty-
+seven pass — and six of its
+printed summary numbers disagree
+with their own rows, the 'up to 8
+points' headline among them,
+carried as caveats.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3942,6 +3973,12 @@ Paper 062 — Sanchez et al., 'Stay on
 Topic with Classifier-Free
 Guidance', arXiv:2306.17806v1 —
 Chapter 80.
+
+Paper 063 — O'Brien & Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language
+Models', arXiv:2309.09117v2 —
+Chapter 81.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5805,6 +5842,21 @@ its author check found no evidence
 of use without naming, all six
 authors new to the book. Per
 author: True +1, Unknown +12.
+
+Paper 063 (O'Brien & Lewis,
+contrastive decoding for reasoning)
+entered nine concepts
+(1.2.808-1.2.816), no foundation
+and four questions (Q287-Q290);
+its house check recomputed the
+paper's printed arithmetic —
+forty-seven declarations,
+forty-seven pass — and its author
+check found no evidence of use
+without naming; O'Brien is new to
+the book, Lewis returns from Paper
+061. Per author: True +1,
+Unknown +13.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -6701,7 +6753,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (807 canonical concepts after Paper 062)
+CLUSTERS (816 canonical concepts after Paper 063)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9533,6 +9585,37 @@ rule); the extension stands on
 1.2.525, 1.2.529 and 1.2.780, and
 records its AV kinship at 80.2.2.
 
+Paper 063 extends the cluster
+(Chapter 81): 1.2.808 contrastive
+decoding for reasoning; 1.2.809
+the logit-space reformulation;
+1.2.810 the ratio form; 1.2.811
+the expert–amateur gap; 1.2.812
+the partially-trained amateur;
+1.2.813 the amateur as a prompt
+state; 1.2.814 contrastive ranking;
+1.2.815 the error trade; 1.2.816
+the copying reduction. The
+cluster's seventeenth paper,
+through the contrast line: the
+founding shape — two models — in
+its second filing, the concept
+imported at 1.2.525 now joined by
+a paper of its own, spent on
+reasoning rather than open-ended
+generation; no new shape of
+reference is added, the seven
+standing. Standoff map for the
+extension (1.2.808-1.2.816): no new
+foundation; the extension stands
+on 1.2.525 and the line's members
+filed at Chapters 74, 79 and 80,
+weighs cluster J at 81.2.2 — not
+joined, the ranking mode its
+nearest approach since the
+crossing — and states the line's
+law at 1.2.811.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -11941,6 +12024,26 @@ name or the paper's title (its two
 the open web ties none of the six
 to phext. All six authors are new
 to the book.
+
+Paper 063 (O'Brien & Lewis,
+contrastive decoding for
+reasoning): no evidence found of
+use without naming — the held
+paper is clean on all nine terms,
+'coordinate' included (none
+occurs), the built tracker holds
+O'Brien's name zero times before
+this chapter and Lewis's only from
+his own Paper 061 filing, the
+Twitter archive holds neither
+name, the word 'contrastive' nor
+the paper's title (its O'Brien
+hits are other people; its 'Lewis'
+hits are C.S. Lewis and Daniel
+Day-Lewis), and the open web ties
+neither author to phext. O'Brien
+is new to the book; Lewis returns
+from Paper 061.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -31697,6 +31800,268 @@ certify that two decoding regimes
 agree — a scalar summary of a
 distribution is not the
 distribution. (Paper 062, Chapter 80.)
+# 1.2.808 — contrastive decoding for reasoning
+
+Li et al.'s contrastive decoding
+(1.2.525) carried out of open-ended
+generation into reasoning (O'Brien &
+Lewis, Paper 063): under
+chain-of-thought prompting, the
+expert–amateur contrast improves on
+greedy decoding across the LLaMA
+family, on arithmetic generation
+and multiple-choice ranking alike.
+Generation had been split by custom
+— sampling for open text, greedy
+for reasoning, each risking the
+other's failure — and the paper's
+claim is that one decoding method
+serves both: the same contrast that
+kept open text from its degenerate
+modes keeps a reasoning chain from
+its abstract errors and its copying
+(1.2.816). The headline gains are
+real but smaller than printed:
+GSM8K rises 7.8 points at 30B where
+the paper claims 8.1 (81.1.4). The
+gains have a condition the
+generation work never had to state:
+the reasoning must be externalized
+first — without chain-of-thought
+the contrast finds no gap to spend
+(1.2.811). (Paper 063, Chapter 81.)
+# 1.2.809 — the logit-space reformulation
+
+O'Brien & Lewis's refactoring of
+contrastive decoding (Paper 063,
+Section 2.1): work directly in
+logit space, where the combined
+score of token i is s_CD =
+(1 + β)·s_e − β·s_a on the tokens
+the α-mask leaves valid, and
+−infinity outside them. The
+original formulation chose its
+knobs apart — the mask α and the
+amateur's intermediate temperature
+τ_a, the expert's temperature fixed
+at 1 — and the refactor collapses
+them into the two coefficients of
+one line: a single strength β for
+the amateur penalty, and the
+leading (1 + β) on the expert,
+which decouples the penalty's
+strength from the scale of the
+output logits and so keeps β
+orthogonal to the final sampling
+temperature. What the device costs
+to state is three lines of code,
+by the paper's own count. The
+reformulation matches DExperts'
+form, with the expert serving as
+both base prior and steering
+expert. (Paper 063, Chapter 81.)
+# 1.2.810 — the ratio form
+
+The probabilistic reading of the
+contrast (O'Brien & Lewis, Paper
+063, Section 2.2): after the
+softmax, and apart from the
+α-mask, the distribution contrastive
+decoding samples from is the
+expert's own distribution perturbed
+by its distinguishability from the
+amateur — p_CD proportional to
+p_e · (p_e / p_a)^β. The two ends
+of the strength are the two papers
+of the device: as β tends to 0 the
+penalty disappears and the expert
+stands untouched; as β tends to
+infinity the distribution collapses
+to the argmax of the ratio p_e/p_a,
+which is Li et al.'s original
+objective, recovered as the limit
+of the reformulation (1.2.809). A
+token is promoted exactly to the
+extent that the expert believes it
+and the amateur does not: the
+device's whole content is the
+ratio, and β is only its gain.
+(Paper 063, Chapter 81.)
+# 1.2.811 — the expert–amateur gap
+
+The paper's own account of when its
+device can work (O'Brien & Lewis,
+Paper 063, Sections 3.3 and 4.2):
+contrastive decoding amplifies
+skills the expert has learned
+better than the amateur, so it
+cannot help where the expert has
+learned nothing the amateur lacks.
+The gap is the device's fuel, and
+the paper exhibits its two zeros.
+On MATH both models stand near the
+floor and the contrast gains
+nothing; and with the chains of
+thought removed from the prompt,
+performance falls for both arms and
+the contrast again provides no
+consistent improvement — in the
+paper's words, too small a gap
+between expert and amateur to
+contrastively exploit. Every other
+member of the contrast line is, on
+this reading, a way of
+manufacturing a gap where a second
+model is unaffordable (81.2.1).
+No measure of the gap is given
+that would predict a task's gain
+before the runs are spent (Q287).
+(Paper 063, Chapter 81.)
+# 1.2.812 — the partially-trained amateur
+
+The amateur need not be finished
+to be useful — it must be
+unfinished (O'Brien & Lewis, Paper
+063, Table 33): checkpoints of a
+7B training run taken at 130B and
+300B tokens, a tenth and a quarter
+of the way through training,
+improve the 65B expert on GSM8K
+(57.0 and 56.8 against 51.0
+greedy), where the same run's
+finished 7B, at 1.3T tokens, harms
+it (49.9). Size cuts the same way:
+the headline amateur is 1.5B, and
+a fully-trained 7B is too strong
+to contrast against. The paper's
+reading is that the contrast with
+an early checkpoint isolates the
+behaviors training learns late —
+contrastive decoding as a
+first-order step along the
+training trajectory, taken at
+inference instead. The amateur's
+virtue is not weakness in general
+but a specific, ordered ignorance:
+everything the expert knows except
+what it learned last. (Paper 063,
+Chapter 81.)
+# 1.2.813 — the amateur as a prompt state
+
+The amateur need not be a second
+model at all (O'Brien & Lewis,
+Paper 063, Section 4.2): prompt the
+expert with few-shot responses
+collected from its own family's
+failures — incorrect chains,
+gathered beforehand — and the
+incapacitated expert serves as its
+own amateur. Negative prompting
+alone beats greedy at 65B (52.0
+against 51.0), though it improves
+less than a small separate amateur;
+and the two contrasts interfere —
+CD with a negative-prompt amateur
+scores 54.7, below CD alone at
+56.8. The construction is a
+cousin, not a twin, of classifier-
+free guidance's negative prompt
+(1.2.802): there a chosen
+counter-prompt conditions the same
+model as the reference branch;
+here wrong exemplars hobble the
+expert itself into the amateur's
+chair. What an amateur is, this
+filing settles, is a state of
+relative ignorance — a model, a
+checkpoint (1.2.812), or a prompt
+can each supply it. (Paper 063,
+Chapter 81.)
+# 1.2.814 — contrastive ranking
+
+The contrastive objective read out
+as a score (O'Brien & Lewis, Paper
+063, Section 3.5): on multiple-
+choice tasks nothing is generated —
+each candidate completion is scored
+by the CD objective, length-
+normalized after Touvron et al.,
+and the ranking is the answer.
+LLaMA-65B reaches 88.0 on HellaSwag
+at β = 1, above the scores the
+paper prints for LLaMA-2, GPT-3.5
+and PaLM 2-Large. The filing
+records the mode for what it does
+to the device: the signal that
+everywhere else in the contrast
+line steers a generation is here
+consumed as a verdict among given
+answers — the line's nearest
+approach to cluster J since the
+crossing (81.2.2). Its evidence,
+though, never leaves the pair: the
+score is the two models' own
+ratio (1.2.810), no standard
+outside them is consulted, and the
+benchmark's labels grade the
+ranking only afterwards, outside
+the computation. (Paper 063,
+Chapter 81.)
+# 1.2.815 — the error trade
+
+What the contrast buys, and what
+it pays (O'Brien & Lewis, Paper
+063, Table 15): in a hand census
+of a hundred GSM8K problems,
+counting each wrong answer by its
+primary failure, contrastive
+decoding doubles arithmetic errors
+(4 to 8) while missing steps fall
+(22 to 20) and semantic
+misunderstandings fall (24 to 21);
+the totals move 54 to 52. The
+device sharpens what the chain
+says, not what the chain computes
+— it trades slips of calculation
+for completeness of reasoning.
+The trade's other face stands in
+Table 24: on bare arithmetic
+expressions, where there is no
+reasoning to complete, the
+contrast only harms, slightly, at
+every scale. Whether the trade's
+rate is set by β — and whether
+the arithmetic side can be bought
+back without returning the
+semantic gains — stands open
+(Q289). (Paper 063, Chapter 81.)
+# 1.2.816 — the copying reduction
+
+The mechanism the paper can
+actually exhibit (O'Brien & Lewis,
+Paper 063, Section 4.1): across
+26,000 sampled generations on
+GSM8K, contrastive decoding's
+outputs match temperature
+sampling's in length (217.2
+against 215.2 characters on
+average) and in adherence to the
+few-shot template, which rules out
+the easy explanations of the gain
+— longer chains, better template
+manners, less degeneration. What
+does change, measured by the
+precision and recall of prompt
+tokens in the generations, is
+copying: CD systematically copies
+less of the question into its
+chain of thought. Surface copying
+supplies no new information to the
+problem, in the paper's phrase —
+the contrast taxes the tokens both
+models find easy, and parroting
+the prompt is the easiest mode
+there is. (Paper 063, Chapter 81.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -37419,6 +37784,24 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 063 — the weaker voice,
+kept. A strong singer sings the
+line; beside him a beginner sings
+it too, worse in the same places
+every beginner is worse — and the
+filing's model listens to neither,
+but to the distance between them:
+what the master has that the
+beginner lacks, widened by β; what
+both share, the easy phrases and
+the copied ones, taxed away. The
+reasoning sharpens exactly where
+the gap is real, and where both
+stand equally lost the distance is
+silence, and nothing is gained.
+Nine concepts (1.2.808-1.2.816);
+Chapter 81.
 
 Paper 062 — the voice, doubled.
 A speaker says a sentence twice:
@@ -44259,6 +44642,42 @@ and the random dose mixes the dose
 with the effect.
 Home: 80.1.2; concepts 1.2.800,
 1.2.802, 1.2.803. [stated]
+
+Paper 063's machines (Chapter 81):
+the contrastive decoding machine
+[stated] — at each token RUN the
+expert and the amateur, MASK by
+the expert's plausibility (the
+α-mask), COMBINE the logit streams
+as (1 + β)·expert − β·amateur,
+DECODE greedily or by sampling.
+Its named gaps: no state sets β or
+α, no state measures the
+expert–amateur gap it spends, and
+no state checks the arithmetic of
+what it generates. The contrastive
+ranking machine [stated] — SCORE
+each candidate completion by the
+contrastive objective,
+length-normalized, RANK the
+candidates, SELECT the highest.
+Its named gaps: no state
+calibrates β per task, and the
+machine cannot abstain or report
+its margin. The error-census
+machine [stated] — SAMPLE a
+hundred problems, CLASSIFY each
+arm's wrong answers by primary
+failure (arithmetic, missing step,
+semantic, degeneration), COUNT by
+category and arm. Its named gaps:
+the classification is manual and
+single-label with no agreement
+count, and the census reads errors
+only.
+Home: 81.1.2; concepts 1.2.808,
+1.2.809, 1.2.810, 1.2.811, 1.2.814,
+1.2.815. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -44678,8 +45097,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 062: 244 state machines
-are held (207 stated, 37 inferred).
+After Paper 063: 247 state machines
+are held (210 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -45076,7 +45495,10 @@ Hallucinate Less with Context-aware
 Decoding', arXiv:2305.14739v1 —
 Chapter 79. Sanchez et al., 'Stay on Topic with
 Classifier-Free Guidance',
-arXiv:2306.17806v1 — Chapter 80.
+arXiv:2306.17806v1 — Chapter 80. O'Brien & Lewis, 'Contrastive
+Decoding Improves Reasoning in
+Large Language Models',
+arXiv:2309.09117v2 — Chapter 81.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -45097,7 +45519,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 80.3.1 — 79 of them). The raw
+3.3.1, and so on to 81.3.1 — 80 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -46816,10 +47238,27 @@ concepts (1.2.800-1.2.807), one
 foundation (1.3.378), four
 questions (Q283-Q286).
 
+
+
+Paper 063 — Contrastive Decoding
+Improves Reasoning in Large
+Language Models (O'Brien & Lewis),
+filed as Chapter 81: cluster AT
+extended to seventeen papers
+through the contrast line — the
+founding shape, two models, in its
+second filing, spent on reasoning;
+cluster J weighed and not joined,
+the ranking mode its nearest
+approach since the crossing. Nine
+concepts (1.2.808-1.2.816), no
+foundation, four questions
+(Q287-Q290).
+
 NEXT: the
 next restructuring pass falls due at
 Paper 065 or 820 canonical concepts;
-questions stand open at Q286.
+questions stand open at Q290.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -50066,8 +50505,39 @@ no trace of her. The author check
 use without naming for any of the
 six.
 
-THE COUNT: 322 named researchers and six companies — 283
-across the 62 papers and Fringe F001; 38 named for the studies
+PAPER 063 — Sean O'Brien, Mike
+Lewis (two authors; O'Brien new to
+the book, Lewis returning). The
+concept ledger stands at
+1.2.808-1.2.816 and the questions
+at Q287-Q290 for this chapter.
+Sean O'Brien stands at 1.5.6, new:
+no trace of him stood in the book
+before this filing — his name
+occurs nowhere in it, under either
+apostrophe — and the archive holds
+neither his name nor the paper's.
+Mike Lewis stands at 1.5.6,
+updated, not redrawn: this is his
+second filing (Paper 061 before
+it), and the author check (#71,
+81.1.6) finds his record unchanged
+— no evidence of use without
+naming anywhere. He is also the
+queue's rank-31 co-author: Li et
+al. 2022, the device paper this
+chapter's work extends, has
+carried his name in the frontier
+record since the walk began, and
+Chapter 79's filing entered him as
+a researcher on a descendant of
+his own device. The author check
+(#71, 81.1.6) finds no evidence of
+use without naming for either of
+the two.
+
+THE COUNT: 323 named researchers and six companies — 284
+across the 63 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -50084,10 +50554,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 70 checks stand run
+S002 and the long tail of Study S005. 71 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061 and 062, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062 and 063, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -90578,3 +91048,811 @@ fields entire. No queue record is
 touched by them; the walk's
 connection to this work is inbound,
 from Chapter 56.
+# Chapter 81 — Paper 063: Contrastive Decoding Improves Reasoning in Large Language Models (O'Brien & Lewis)
+
+THE DELTA. Nine concepts
+(1.2.808-1.2.816), no foundation
+laid, no held concept revised, no
+word coined: CLUSTER AT EXTENDED —
+its seventeenth paper, through the
+contrast line, and the line's
+founding shape in its second
+filing. The work is O'Brien &
+Lewis's 2023 taking of contrastive
+decoding (1.2.525) out of the
+open-ended generation it was built
+for and onto reasoning: under
+chain-of-thought prompting the
+expert–amateur contrast improves
+greedy decoding across the LLaMA
+family (1.2.808), in a
+reformulation that works directly
+in logit space (1.2.809) and reads
+probabilistically as the expert's
+distribution perturbed by its own
+ratio against the amateur
+(1.2.810).
+
+The book has held this device as a
+concept since Paper 038 without
+filing any paper of it; Chapter 79
+filed a descendant that presupposes
+it, and Chapter 80 its diffusion
+cousin. What this filing adds is
+the device's reasoning construction
+entire, with the pieces the line's
+later members presuppose and this
+paper states first: the
+expert–amateur gap that is the
+device's fuel and its boundary
+(1.2.811), the partially-trained
+amateur (1.2.812), the amateur as a
+prompt state (1.2.813), the
+objective read out as a ranking
+score (1.2.814), and the paper's
+own measurements of the price — the
+error trade (1.2.815) and the
+copying reduction (1.2.816).
+Cluster placement is weighed at
+81.2.2: AT extended through the
+contrast line, no new shape of
+reference — the founding shape,
+two models, spent on a new domain;
+cluster J weighed and not joined —
+the generation mode steers entire,
+and the ranking mode, the line's
+nearest approach since the
+crossing, still consults nothing
+outside the pair. The house check
+recomputed the paper's printed
+arithmetic (81.1.3): forty-seven
+declarations, forty-seven pass —
+and six of the paper's printed
+summary numbers disagree with
+their own rows, carried at 81.1.4.
+
+Its provenance: rank 27 of the
+reference frontier built at leg 1
+of the network walk — cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — taken in as leg 24.
+The queue record carried the
+identifier only, its title and
+authors null; the paper is
+identified from its arXiv record
+as Sean O'Brien & Mike Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language
+Models', arXiv:2309.09117v2
+(submitted 17 Sep 2023, revised 29
+Sep 2023), and is filed under its
+own title, the queue record
+completed at the marking. The work
+is a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event. The
+paper works the country's founding
+dimension — where a contrast finds
+its reference — with the founding
+answer, a second and weaker model,
+and carries it into a domain the
+line had not entered. A new domain
+for an old answer is not a new
+axis; the dimension itself is the
+founding paper's, and that paper —
+Li et al. 2022, this work's own
+source and its second author's
+earlier paper — still stands
+queued at rank 31.
+
+NOVELTY INDEX. 9/816 = 0.0110, by
+the house method — nine new
+concepts and no revisions, over
+the 816 canonical concepts the
+filing leaves.
+
+STATE MACHINES. Three stated
+machines are taken from the work
+(81.1.2): the contrastive decoding
+machine, the contrastive ranking
+machine, and the error-census
+machine. The held count rises to
+247 (210 stated, 37 inferred).
+
+RESTRUCTURING. None falls due:
+Pass #37, run at Paper 060, set
+the next trigger at Paper 065 or
+820 canonical concepts, and this
+filing reaches neither — it
+stands four concepts short of the
+concept trigger.
+
+REGISTRY PROOF STEP. The TLUF
+solver (Will's ruling of 2026-11-24
+exiled Lean; the solver is the
+house's own instrument, built from
+first principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's
+printed arithmetic (81.1.3), and
+the author check (81.1.6).
+# 81.1.2 — State machines
+
+M1, the contrastive decoding
+machine: the paper's inference
+machine (Sections 2 and 3). At
+each token the machine runs TWO
+models — the expert and the
+amateur — MASKS the candidate set
+by the expert's own plausibility
+(the α-mask: tokens below a
+proportion of the expert's maximum
+probability are excluded), COMBINES
+the two logit streams as
+(1 + β)·expert − β·amateur
+(1.2.809), and DECODES — greedily
+for the reasoning runs, by sampling
+at temperature for the
+self-consistency runs. NAMED GAPS:
+no state sets β or α — both are
+fixed outside the machine (0.5 and
+0.1 across the paper's runs) though
+the paper's own sweeps show β = 1
+collapsing the largest expert below
+its greedy score (81.1.4); no state
+measures the expert–amateur gap
+the machine spends (1.2.811) — it
+contrasts as willingly where the
+gap is zero, on MATH and without
+chain-of-thought, as where the gap
+is wide; and no state checks the
+arithmetic of what it generates —
+the error trade (1.2.815) is
+measured by a separate census,
+outside the machine. Home: 81.1.2;
+concepts 1.2.808, 1.2.809, 1.2.810,
+1.2.811. [stated]
+
+M2, the contrastive ranking
+machine: the instrument of Section
+3.5. For each candidate completion
+of a multiple-choice item, SCORE
+the completion by the contrastive
+objective, length-normalized, RANK
+the candidates by score, and
+SELECT the highest. NAMED GAPS: no
+state calibrates β per task — the
+paper's ranking table peaks at
+different strengths by column
+(HellaSwag at β = 1, BoolQ at
+β = 0.5) and the machine carries
+one β for all; and the machine
+cannot abstain — it renders a
+choice among the given answers
+however flat the contrast runs,
+with no state that reports the
+margin it decided by. Home:
+81.1.2; concepts 1.2.810, 1.2.814.
+[stated]
+
+M3, the error-census machine: the
+instrument of Section 4.1's manual
+analysis. SAMPLE a hundred GSM8K
+problems, TAKE each arm's wrong
+answers, CLASSIFY every wrong
+answer by its primary failure —
+arithmetic error, missing step,
+semantic misunderstanding, or
+degeneration, the taxonomy after
+Wang et al. (2023a) with the fourth
+category added — and COUNT by
+category and arm. NAMED GAPS: the
+classification is manual and
+single-label — a chain that both
+skips a step and slips a sum is
+forced into one bin by its
+'primary' failure, and no second
+rater or agreement count stands in
+the record; and the census reads
+errors only, so the trade it
+measures (1.2.815) is a trade among
+failures — what the contrast does
+to answers that were previously
+right is outside its frame. Home:
+81.1.2; concept 1.2.815. [stated]
+# 81.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+forty-seven declarations through
+the pre-processor's harness
+(p063.check), forty-seven PASS, no
+tension, no failure. The
+declarations are two-term chains
+throughout, for a reason this pass
+established by probe: the harness's
+arith parser is positional — it
+evaluates a line's first binary
+operation and compares the result
+against the line's third and fourth
+numeric tokens, so a multi-term sum
+is checked against its own third
+operand, plus-or-minus its fourth,
+which is to say not checked.
+Controlled lines make it plain: the
+true '8 + 20 + 21 + 3 == 52' fails,
+and '1 + 2 + 100 == 103' passes for
+the wrong reason. Every sum below
+therefore stands as a chain of
+two-term steps, each partial sum
+declared in turn. The results
+themselves — generation runs over
+the LLaMA family on a dozen
+benchmarks — are not rerunnable
+from this desk and stand attributed
+at 81.1.1; what stands verified
+here is every relation the paper
+prints among its numbers that its
+own tables can judge.
+
+The cells are honest; the failures
+are all in the summarizing layer,
+and they are carried as caveats at
+81.1.4 rather than failures of the
+arithmetic. Table 12's β = 0 row
+closes exactly — its eight scores
+sum to 579.3 and the mean is the
+printed 72.4 — and Table 6's row
+averages close entire, the 7B
+greedy row at its printed 20.4 and
+the 65B majority-vote row at 64.3
+with MATH excluded, as the paper's
+own footnote prescribes. The clean
+deltas recompute as printed: the
+65B GSM8K gain of 5.8, the 30B
+AQuA gain of 6.0, the error
+census's sums of 54 and 52, the
+sampled-generation gain of 6.5,
+the FLAN-T5 gain of 1.0, the
+fully-trained amateur's harm of
+1.1. Section 4.1's FLOP note
+divides as a bare ratio — the 1.5B
+amateur against the 65.2B expert
+is 2.30% — while the printed 3.25%
+total is the paper's own estimate
+from its appendix and stands
+attributed.
+
+Four pieces of work were made by
+hand over the held text, outside
+the harness, and are recorded as
+hand work. The full recomputation
+record (p063/verify_tables.py)
+carries what the declarations do
+not: Table 9's averages (78.2 and
+74.3, exact), Table 24's harm at
+65B (−0.8), Table 30's pair
+(negative prompting +1.0 over
+greedy; CD with it 2.1 below CD
+alone), Table 33's checkpoint gain
+(+6.0), and Table 3's two ends —
+β = 0.25 the sweep's best at 57.7,
+β = 1 collapsed to 44.6, below the
+greedy 51.0 it was meant to
+improve. The bibliography holds 36
+references, parsed and classified
+by a held script (p063/
+refs_frontier.py) — the
+pre-processor's references leg
+returned 0 on this author–year
+list, its standing shape — with
+the probable tier verified by hand
+against title identity, all seven
+matches true. And the tables were
+read from the text layer entire,
+the held HTML's own table
+extraction being fragmentary at
+one to three rows apiece.
+# 81.1.4 — Caveats
+
+Table 12's averages overstate the
+contrast's ranking gains. The
+β = 0.5 row's eight scores mean
+73.475; the table prints Avg 74.9.
+The β = 1.0 row means 73.075; the
+table prints 74.5. The β = 0 row's
+average is exact (72.4), so the
+printed table widens the contrast's
+edge over its own baseline by
+roughly a point and a half in both
+guided rows. The boost survives
+recomputation — 73.5 and 73.1
+against 72.4 — smaller than
+printed, and the filing carries
+the recomputed means.
+
+Table 6's two GSM8K deltas
+overstate, and the paper's
+most-quoted number is one of them.
+At 13B the printed delta is +5.5;
+17.4 to 22.7 is +5.3. At 30B the
+printed delta is +8.1; 35.3 to
+43.1 is +7.8. Section 1's claim —
+improvement 'by up to 8 absolute
+percentage points' — traces to the
++8.1: the largest true delta in
+the table is 7.8, and the round
+number the claim rounds to is the
+one its own row does not support.
+Every other delta in the table
+recomputes as printed (81.1.3).
+
+Table 21's printed deltas are both
+wrong by 0.2, in opposite
+directions. OpenBookQA falls 60.0
+to 57.8, a drop of 2.2 printed as
+−2.4; TriviaQA falls 72.2 to 69.9,
+a drop of 2.3 printed as −2.1. The
+harm is real and stands; its
+printed size is exact in neither
+cell. The paper's own footnote
+further impeaches the TriviaQA
+key: of a hundred supposedly
+incorrect answers sampled from
+each arm, roughly half are in fact
+correct (46 with CD, 49 without),
+and the paper's extrapolated
+scores — 85.8 and 83.7 — preserve
+the ordering at a far higher
+level. The filing carries the
+measured drop and the impeachment
+together.
+
+Two greedy baselines stand
+unreconciled. Table 3 prints GSM8K
+greedy scores of 17.0 (13B) and
+35.2 (30B); Table 6 prints 17.4
+and 35.3 for the same quantities,
+and Table 30's greedy column
+follows Table 6. The tables are
+separate runs and the paper does
+not remark the difference; every
+delta in the filing is therefore
+carried against its own table's
+baseline, never across tables.
+
+The sweep's worst cell is silent
+in the prose. Table 3's 65B row
+runs 51.0, 57.7, 56.8, 44.6 across
+β = 0, 0.25, 0.5, 1: at full
+strength the contrast drives the
+largest expert below the greedy
+decoding it replaces, by 6.4
+points. The text warns generally
+that too high a β 'can harm
+performance'; the collapse itself
+— the ratio form's limit asserting
+itself (1.2.810) — is nowhere
+quoted. Q289 takes it up.
+
+The headline amateur cannot be
+rerun. The 1.5B model that serves
+as amateur in the paper's main
+results was trained on the LLaMA
+data by the group's own process;
+its architecture and training are
+public, its weights are not — the
+paper's reproducibility statement
+concedes the limit in terms. Every
+headline gain rides on that
+unpublished model. The legs that
+are fully public show smaller or
+negative effects: FLAN-T5 gains a
+point, and 7B amateurs help only
+partially trained (1.2.812). Q290
+takes it up.
+
+Small print, recorded and not
+load-bearing: Section 1 once
+prints 'Constrastive Decoding';
+Section 4.1's toy dataset is
+'1,0000' equations, as printed;
+the text layer's tables are
+numbered as the paper's appendix
+has them, several in-text pointers
+naming them by other numbers
+('Table 4.1' for Tables 18 and
+21). The held version is v2; the
+v1 of 17 Sep 2023 stands
+superseded on the same record and
+was not separately held.
+# 81.1.5 — Open questions, novelty
+
+Q287, THE GAP QUESTION. The paper's
+own law (1.2.811) says the contrast
+spends the expert–amateur gap, and
+its two zeros — MATH, and GSM8K
+without chain-of-thought — are
+offered as the gap's absence. But
+no quantity in the paper measures
+the gap before the runs: not the
+amateur's size (a finished 7B
+harms where its own early
+checkpoints help, 1.2.812), not
+the expert's score (65B gains most
+where it is already strongest).
+Are MATH's zero and the no-CoT
+zero the same zero — a task too
+hard for the expert — or two
+different ones, difficulty in the
+first and unexternalized reasoning
+in the second? A gap functional
+that predicted a task's gain, or
+its zero, before either arm is run
+would turn the line's founding
+device from an empirical finding
+into an instrument; nothing in the
+sixty-three papers filed measures
+one.
+
+Q288, THE RANKING QUESTION. In
+ranking mode (1.2.814) the contrast
+line's steering signal is read out
+and consumed as a score — the form
+of a verdict — yet its evidence
+never leaves the model pair. J's
+standing condition turns on a
+reference distinct from the judged
+object, consulted for a verdict
+whose evidence lies beyond it. Is
+the boundary, then, the spending —
+steering against verdict — or the
+evidence's source? If a contrast
+whose amateur was replaced by a
+scorer holding the reference
+answers crossed into J on the
+spot, the line's whole taxonomy
+turns on where a score's evidence
+lives, and the ranking mode is the
+experiment that would show it: the
+same objective, the same spending,
+one side's evidence swapped for
+the world's.
+
+Q289, THE TRADE QUESTION. The
+error trade (1.2.815) is measured
+at one strength, β = 0.5: arithmetic
+errors double while semantic and
+missing-step errors fall. Does the
+rate move with β? Table 3's sweep
+suggests the dose is not benign at
+its end — at β = 1 the 65B expert
+collapses below greedy entire
+(81.1.4) — but no error census
+stands at any other strength, so
+whether the collapse is the trade
+turning (arithmetic slips
+overwhelming completed reasoning)
+or a different failure — the ratio
+chasing tokens both models find
+strange — is unmeasured. And the
+trade's arithmetic side has never
+been priced for recovery: a
+verifier over the chain's sums
+would spend outside the contrast
+what the contrast saves inside it.
+
+Q290, THE UNPUBLISHED AMATEUR
+QUESTION. The headline results
+ride on a 1.5B amateur whose
+weights are not public (81.1.4);
+the paper's fully public legs —
+FLAN-T5, the 7B checkpoint series,
+negative prompting — show gains of
+a point, or harm. Is the headline
+effect a property of the device,
+or of that particular amateur —
+its data order, its exact distance
+below the expert (1.2.811)? The
+device is three lines of code and
+fully specified; its canonical
+demonstration is not reproducible
+as published. What the field has
+cited since is therefore the
+device's reputation at one remove:
+the ranking results, which any
+lab can rerun, stand; the
+reasoning gains stand on a model
+no one else can hold.
+
+NOVELTY BY AUTHOR — Sean O'Brien:
+True +1 (the house check, 81.1.3),
+False +0, Unknown +13 (the nine
+concepts 1.2.808-1.2.816, and
+Q287-Q290), Fiction +0.
+NOVELTY BY AUTHOR — Mike Lewis:
+True +1, False +0, Unknown +13,
+Fiction +0.
+O'Brien is new to the book and his
+vector is drawn fresh at 1.5.6
+(81.1.6); Lewis's vector, drawn at
+Paper 061, is updated, not redrawn.
+# 81.1.6 — Author check #71
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper was scanned entire: no
+occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford — and no
+occurrence of 'coordinate' either.
+(2) The built tracker was scanned
+for both names: Sean O'Brien
+occurs zero times, under either
+apostrophe; Mike Lewis occurs four
+times, every one of them this
+book's own Paper 061 filing — his
+chapter texts and researchers
+paragraph — and the surname's
+fourteen hits in all are those
+four, this paper's own bibliography
+bylines (Fan et al. 2018; Li et
+al. 2022, whose byline the queue's
+rank-31 record also carries), and
+Chapter 79's account of them.
+Neither name stood in the book as
+a researcher before Paper 061, and
+O'Brien's does not stand anywhere
+at all. (3) The Twitter archive
+(export of 2026-11-21) was
+searched entire, as data — 77,512
+texts, tweets and likes: 'Sean
+O'Brien', 'Mike Lewis', the word
+'contrastive' and the paper's
+title occur zero times. The
+archive's O'Brien hits are other
+people — a Lobrien, a Kiera
+O'Brien, Conan O'Brien, a Paul
+O'Brien — and its five 'Lewis'
+hits are C.S. Lewis, Daniel
+Day-Lewis and their like, never
+the author. (4) The open web was
+searched twice — the authors with
+the paper, and the authors with
+phext, Bickford and Exocortex: the
+first surfaces the paper itself,
+its arXiv record and the first
+author's talk slides; the second
+no tie at all, its name-hits being
+unrelated people entire — a Texas
+regatta's crew lists carry both
+names, other men in another world.
+No evidence of use without naming
+for either author. O'Brien is new
+to the book; Lewis returns, his
+record unchanged since Paper 061.
+# 81.2.1 — Synthesis: the gap is the device
+
+[synthesis] Every later member of
+the contrast line, as this book
+has filed it, is a way of finding
+the second side of a contrast
+somewhere cheaper than a second
+model: an earlier layer against
+the whole stack, one depth against
+another, the same model with its
+context damaged or withheld or its
+prefix dropped. This paper keeps
+the founding pair — a strong model
+and a weak one, bought outright —
+and changes instead what the
+contrast is spent on: not the
+perceived quality of open text but
+the correctness of a chain of
+thought. And in the new domain the
+device states its own mechanism as
+a law (1.2.811): the contrast
+amplifies what the expert has
+learned better than the amateur,
+and where there is no such thing —
+MATH, where both are lost; the
+unreasoned prompt, where the
+expert's knowledge never reaches
+the page — the gain is zero. Read
+backwards from this filing, the
+line's inventive history reverses
+its meaning. The later shapes are
+not refinements of the contrast;
+they are manufactures of the gap —
+each a device for producing, inside
+one model, the ordered ignorance
+that this paper simply purchases
+in a smaller model, or finds in an
+unfinished one (1.2.812), or
+imposes with a prompt (1.2.813).
+The paper also files the line's
+conscience in its smallest table:
+the contrast buys completed
+reasoning with arithmetic slips
+(1.2.815), and its own census is
+the instrument that shows the
+price. The founding shape turns
+out to have been the honest one —
+two models, a visible gap, a
+stated trade — and the line's
+later refinements are so many
+ways of hiding the
+amateur inside the expert and
+hoping the gap survives the
+hiding. Whether it does is Q287's
+question, and it is now the line's
+question entire.
+# 81.2.2 — Cluster placement
+
+AT EXTENDED — its seventeenth
+paper, through the contrast line
+named at 79.2.2. No new shape of
+reference is added: the founding
+shape, two models, stands filed a
+second time — first as the concept
+the book imported at 1.2.525 from
+another paper's bibliography, now
+in a paper of its own, spent on
+reasoning rather than open-ended
+generation. The line's shapes of
+reference remain seven: two models
+(contrastive decoding, 1.2.525 and
+this filing), two states of one
+trajectory (LoopCD), a damaged
+context (CCD), one depth against
+the whole stack (ALW), two depths
+of one stack (DoLa), one model
+under a withheld context (CAD),
+and one model under two
+conditionings (CFG). The country's
+founding test is met in its
+original form: the judged
+distribution is corrected by a
+reference outside itself — a
+second, weaker model, consulted at
+every token. No second residence
+was weighed: the construction is
+native to the country, born in
+language modeling and never a
+trajectory device.
+
+J WEIGHED AND NOT JOINED — the
+walk's tenth weighing since the
+crossing at Chapter 71. The
+generation mode fails 77.2.2's
+distinction as its siblings did:
+the combination steers the token
+and renders no verdict. The
+ranking mode (1.2.814) is the
+line's nearest approach since
+1.2.716 itself, and it is weighed
+in full. Two of the standing
+condition's clauses are met as
+they have never been met outside
+the crossing: the reference is
+genuinely distinct from the judged
+object — a second model, not the
+same weights under another depth
+or conditioning — and the signal
+is read out and consumed as a
+score, ranking given answers
+inside the computation. The third
+clause fails, and it is the clause
+the crossing turned on: the
+verdict's evidence must lie beyond
+the judged object. 1.2.716's judge
+consults a reference answer — the
+world's own record of what is
+correct. The ranking's evidence is
+the amateur's likelihoods, another
+model's opinion of the same
+tokens; nothing outside the pair
+is consulted, and the benchmark's
+labels enter only afterwards, to
+grade a ranking already rendered.
+A verdict in form, then, whose
+evidence is steering's evidence.
+The falsifiable edge stands at
+Q288: replace the amateur with a
+scorer holding reference answers
+and the same construction crosses
+on the spot. 1.2.716 remains J's
+only resident.
+# 81.3.1 — References
+
+Sean O'Brien & Mike Lewis,
+'Contrastive Decoding Improves
+Reasoning in Large Language
+Models', arXiv:2309.09117v2 [cs.CL]
+(submitted 17 Sep 2023; revised 29
+Sep 2023) — the held text, read
+entire: the arXiv HTML form
+(202,249 bytes, sha256
+1abf6511ab76df8e0be39755515e2b9371
+730066e4f1292239c89a9a662c912b),
+its text layer held beside it
+(43,220 bytes, sha256
+0b5b71910188c1077959730019d6246680
+9ded9129c16803134c144801fe418e).
+The authors' affiliations as
+printed in the held version:
+University of California, San
+Diego (O'Brien) and Meta AI
+(Lewis), the first author's work
+done as an AI resident at Meta.
+The queue record: rank 27 of the
+reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — the citation that
+carried the work into the walk's
+queue at leg 1; the record carried
+the identifier only, its title and
+authors null, and is completed
+from the arXiv record as the rank
+is marked filed. Imports:
+contrastive decoding itself
+(1.2.525; Li et al. 2022 — the
+second author's own earlier paper,
+the queue's rank 31); DoLa (Chuang
+et al. 2023, filed as Paper 056),
+named in the held text as
+concurrent work; chain-of-thought
+prompting (Wei et al. 2023);
+self-consistency (Wang et al.
+2023b); and the LLaMA record
+(Touvron et al. 2023), the family
+every headline run stands on. The
+filing's frontier: thirty-six
+references, classified by a held
+script over the held text — the
+pre-processor's references leg
+returned 0 on the unnumbered
+author–year list. Seven entries
+already stand in the queue: DoLa
+at rank 20, filed; Li et al. 2022
+at rank 31; GSM8K at rank 36; MMLU
+at rank 37; PIQA at rank 38;
+WinoGrande at rank 39; and ARC at
+rank 42 — the probable tier
+verified by hand against title
+identity, every match true, and
+the list's two most famous absences
+confirmed by direct search of the
+queue: chain-of-thought prompting
+and self-consistency are cited
+here and stand in no queue record.
+Twenty-nine are new (would-be
+ranks 625-653): the benchmark
+records (HellaSwag, MATH, TriviaQA,
+OpenBookQA, CommonsenseQA, SIQA,
+StrategyQA, BoolQ, AQuA, ASDiv,
+SVAMP), the model records (LLaMA,
+PaLM 2, the GPT-4 report, FLAN),
+the contrast's wider kin (DExperts,
+FUDGE, Contrastive Input Decoding,
+GRACE — the last an external
+step-level discriminator, the
+crossing's shape in another group's
+hands, named here and not filed),
+the sampling line (nucleus, top-k,
+typical), the reasoning-prompting
+records (the second Wang et al.
+2023, the Qiao et al. survey, Fu
+et al. 2023), ROSCOE, and the
+scaling-laws record of Kaplan et
+al. No queue record is touched by
+them; the walk's connection to
+this work is inbound, from Chapter
+56.
