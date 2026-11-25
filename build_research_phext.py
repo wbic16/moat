@@ -117863,7 +117863,7 @@ registry, which is itself use-inspired
 basic research about research, would
 find its own quadrant already named
 in the source it finally filed."""),
-    ("section", """# 99.2.2 — Cluster placement: AS extended; J weighed a twenty-eighth time
+    ("scroll", """# 99.2.2 — Cluster placement: AS extended; J weighed a twenty-eighth time
 
 CLUSTER AS IS EXTENDED — its third
 paper. The kinship is weighed, not

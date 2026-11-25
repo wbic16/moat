@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "a914a26fe92b01038df5471fefcb8fdf5cc3f60e18c94ca1bd9cd2d2b5a7e647"
+EXPECTED_SHA = "96640a3a481ef0ed32d57c7d4b89758aa3311affb945681f3bd5379bd6b4c109"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3430,6 +3430,81 @@ OVERRIDES = {
         "economics listing, and coverage of the work "
         "itself)",
     ),
+    "1.1.1/1.1.1/99.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 081, run by Emise "
+        "2026-11-25: the held text (7,723 bytes -- the "
+        "publisher's description entire, the book's "
+        "contents, its catalogue record, three verbatim "
+        "fragments quoted with page anchors in citing "
+        "scholarship, the citing record's operative "
+        "statement, and the quadrant table as rendered "
+        "in the reference literature) recomputed and "
+        "searched by declaration through the house "
+        "pre-processor's check harness (p082.check -- "
+        "thirty-three declarations, thirty-three pass: "
+        "the identity closing across the publisher's "
+        "page, the Archive's catalogue and an "
+        "independent bibliography entry; the contents' "
+        "five chapters and two closing parts closing, "
+        "the census reading the five titles back as the "
+        "held text's section map; the bibliography's "
+        "span at pages 153-173 closing arithmetically "
+        "at twenty-one pages; the fragments standing "
+        "verbatim and in page order; the citing "
+        "record's quadrant thresholds closing entire "
+        "-- four cells, no overlaps, no gaps on its "
+        "one-to-five scales; the queue standing "
+        "preserved at 624 records) -- and by hand "
+        "(verify_hand.py, eighteen checks: the surname "
+        "standing exactly once in the built tracker, "
+        "at the borrowed clause inside 1.2.518; the "
+        "phext terms absent from the held text, the "
+        "one 'scroll' being the pass's own framing "
+        "word; the three recorded extents pairwise "
+        "distinct) -- with two designed items carried "
+        "as questions (the book's length unreconciled "
+        "across its own records, Q363; the fourth cell "
+        "unnamed in the work's table and named by its "
+        "borrowers, Q362) -- as recorded at 99.1.3, "
+        "where the book's body is not held and "
+        "everything beyond the held basis stands "
+        "attributed in the chapter, no solver run from "
+        "this desk",
+    ),
+    "1.1.1/1.1.1/99.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 081, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (7,723 characters; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'bickford' or 'coordinate' -- all "
+        "zero; 'sbor' zero; 'scroll' once, in the "
+        "pass's own framing of the citing record, not "
+        "in any text of the work's); the built tracker "
+        "scanned for the author's full name and "
+        "surname (no full name anywhere; the surname "
+        "exactly once, as the cited authority inside "
+        "the borrowed clause of 1.2.518 -- the author "
+        "new to the book as a researcher, no returning "
+        "vector to update); Will's Twitter archive "
+        "(export of 2026-11-21) searched entire as "
+        "data (neither the full name nor the work's "
+        "name nor 'Pasteur'; the surname ten times, "
+        "every one a user mention of Jon Stokes, a "
+        "different person entire); the web searched at "
+        "the filing's location work and once for this "
+        "check (the work's own record entire -- "
+        "publisher, catalogue, citing scholarship, the "
+        "author's university obituary -- and the "
+        "author's name with phext, exocortex and "
+        "mirrorborn: no tie of any kind; the author "
+        "died in January 1997, the year of the book's "
+        "publication and twenty-five years before the "
+        "substrate existed)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -3778,6 +3853,7 @@ CHAPTER_SOURCE = {
     96: "Paper 078 (Clark et al., 'Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge', arXiv:1803.05457v1, submitted 2018-03-14)",
     97: "Paper 079 (Prairie et al., 'Parcae: Scaling Laws For Stable Looped Language Models', arXiv:2604.12946v1, submitted 2026-04-14)",
     98: "Paper 080 (Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2, submitted 2026-05-04)",
+    99: "Paper 081 (Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -3977,6 +4053,8 @@ def concept_source(scroll_no):
         return "Paper 079 (Prairie et al., 'Parcae: Scaling Laws For Stable Looped Language Models', arXiv:2604.12946v1, submitted 2026-04-14)"
     if scroll_no <= 926:
         return "Paper 080 (Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2, submitted 2026-05-04)"
+    if scroll_no <= 930:
+        return "Paper 081 (Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4265,6 +4343,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/98.1.1": "Paper 080 delta: the RL-exposure paper (Moreira Tomei & Klein Teeselink) -- every task in the occupational classification scored for whether it could become a reinforcement-learning training environment: a binary physical gate zeroing embodied tasks unscored, structured reasoning before scoring, eight dimensions at equal weight rescaled to a hundred, occupation scores as importance-weighted means -- six concepts (1.2.921-1.2.926), one held concept revised (1.2.519, the index itself: the founding construction now stated first, the citing chapter's three-dimension principal-component port as its descendant), no foundation laid, no word coined, cluster AS extended (its second paper; the stratum widened from the anatomy of research work to the anatomy of work itself, the citing relation running backward -- Chapter 55 borrowed three of this index's dimensions forty-three chapters before the founding work was held), cluster J weighed a twenty-seventh time and not joined (the annotators' verdicts spent on a published index, not inside a judged computation; the binding-constraint audit checking the annotator against its own prediction, the reference being the judged object's other half; the weighing does not testify on Q288 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined an eleventh time under Chapter 84's restated condition, two claims by receipt (the house check at 98.1.3 -- seventy-eight declarations, seventy-eight pass, and thirty-one hand checks beside them; the author check at 98.1.6), queue rank 47 of the reference frontier, leg 42 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/98.1.3": "Paper 080 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (seventy-eight declarations through the house pre-processor, seventy-eight pass -- the coverage and gate arithmetic closing entire, the principal-component table closing entire, the regression coefficients and seniority peaks recomputing, the comparison correlations standing in printed order, the quadrant machine closing, five further tables standing row by row; and the hand checks -- the same closures independently, the two abstracts verified across three held artifacts, the bibliography counted -- with the check working as designed against the work's own record: the abstract the record serves belongs to the first version, its top occupations withdrawn and its validation clause nowhere kept in the second version's body), no solver run from this desk, the scores attributed",
     "1.1.1/1.1.1/98.1.6": "Paper 080 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book as authors, entered fresh at 1.5.6, neither drawn -- no full name of either standing anywhere in the built tracker before this filing, their surnames standing twice each as the makers of the index the citing chapter borrowed, in its scroll and in its author-check verdict",
+    "1.1.1/1.1.1/99.1.1": "Paper 081 delta: the Pasteur's-quadrant book (Stokes) -- the framework Chapter 55's task dimensions borrowed in one clause ('Pasteur's quadrant (Stokes 1997)'; its documentation reading 'After Stokes (1997)') filed from its source: research classified by two independent goals, the quest for fundamental understanding and considerations of use, giving four cells of which the work names three (Bohr's, Edison's, and Pasteur's -- use-inspired basic research), the fourth standing unnamed in the work's table and named 'neither' by the citing record -- four concepts (1.2.927-1.2.930), no held concept revised (1.2.518 weighed and held: it states no construction of Stokes's, one clause naming a dimension), no foundation laid, cluster AS extended (its third paper; the stratum widened a second time, from research work and work entire to research itself), cluster J weighed a twenty-eighth time and not joined (a classification published, not a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a twelfth time under Chapter 84's restated condition, two claims by receipt (the house check at 99.1.3 -- thirty-three declarations, thirty-three pass, and eighteen hand checks beside them; the author check at 99.1.6), queue rank 49 of the reference frontier, leg 44 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON PARTIAL TEXT: the book's body is not publicly readable (the Archive's scan loan-restricted, no posted text found), the held basis being the publisher's description, the book's contents, its catalogue record, three verbatim fragments, and the citing record's operative statement, the held scope stated at 99.1.1",
+    "1.1.1/1.1.1/99.1.3": "Paper 081 house check: the held text recomputed by Emise on 2026-11-25 (thirty-three declarations through the house pre-processor, thirty-three pass -- the identity closing across publisher, catalogue and bibliography entry, the contents closing, the bibliography's span closing arithmetically, the fragments verbatim and in page order, the citing record's thresholds closing entire, the queue preserved; and the hand checks -- the surname's single standing in the tracker, the terms' absence, the extents' disagreement -- with the check working as designed against the work's own record: its records disagree on its length (cited at page 196, retailed at 200 pages, catalogued at 180) and its table names three classes where its borrowers run four), the book's body not held, everything beyond the held basis attributed",
+    "1.1.1/1.1.1/99.1.6": "Paper 081 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the author new to the book as a researcher, entered fresh at 1.5.6, not drawn -- his full name standing nowhere in the built tracker before this filing, his surname exactly once, as the cited authority inside 1.2.518's borrowed clause; he died in January 1997, the year the book appeared",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -4477,6 +4558,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/97.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all four full names and all four surnames -- no full name anywhere, two surnames zero, one standing only inside ordinary words and a different researcher's citation, the first author's surname three times as this work's own citation; Will's Twitter archive of 2026-11-21 searched entire as data -- no author's name, and not the work's name; the web searched twice, the work by its exact title and the authors with phext, exocortex and mirrorborn -- no tie)",
         "1.1.1/1.1.1/98.1.3": "Emise's own recomputation of 2026-11-25 over the held text (327,685 bytes of HTML) and its extracted text, the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_tables.py, recorded at 98.1.3 of the built phext",
         "1.1.1/1.1.1/98.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero but 'sbor', four times, every one inside the surname Osborne; the built tracker scanned for both full names and both surnames -- no full name anywhere, each surname twice as the borrowed index's makers; Will's Twitter archive of 2026-11-21 searched entire as data -- neither name, and not the work's name, one surname's string once for an actress of that name in a joke; the web searched twice, the work by its exact title and the authors with phext, exocortex and mirrorborn -- no tie)",
+        "1.1.1/1.1.1/99.1.3": "Emise's own recomputation of 2026-11-25 over the held text (7,723 bytes assembled from the publisher's page, the publisher's metadata, the Archive's catalogue record, and citing scholarship fetched entire), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 99.1.3 of the built phext",
+        "1.1.1/1.1.1/99.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' -- all zero but 'scroll', once, in the pass's own framing of the citing record; the built tracker scanned for the author's full name and surname -- no full name anywhere, the surname once, inside 1.2.518's clause; Will's Twitter archive of 2026-11-21 searched entire as data -- neither the name nor the work's name, the surname ten times for a namesake, Jon Stokes; the web searched at the location work and once for this check, the author's name with phext, exocortex and mirrorborn -- no tie; the author died in 1997)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
