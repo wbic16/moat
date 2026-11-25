@@ -31938,6 +31938,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/63.1.6 — Paper 045 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the seven authors, and the book's only Kang is a different person (Kangwook Lee, Paper 043) [verified]
 - 1.1.1/1.1.1/64.1.3 — Paper 046 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (one hundred and one scripted checks, ninety-five exact: Table 1's averages in sixteen of eighteen rows and all ten gain annotations; Section 5.3's scale claims and the adapter's MultiArith gain; Table 2's averages and all eight ablation drops; Table 6's layer rows; Appendix F's thirty-four trace annotations, thirty-three exact; the six failures -- Table 1's 3B Soft-Thinking average 44.5 against its cells' mean of 46.1, its 8B SoftCoT average 46.1 against 49.4, Section 5.3's SemCoT figures 73.5 and 6.6 against Table 1's 52.5 and 32.7, its 'nearly double' at a factor of 1.66, and the baseline's own Appendix F annotation evaluating to 21.8 against its printed 2 -- caveats at 64.1.4) [verified]
 - 1.1.1/1.1.1/64.1.6 — Paper 046 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors or the work, and Weihao Liu stands in the book already as Paper 038's lead author — this is his second filing [verified]
+- 1.1.1/1.1.1/65.1.3 — Paper 047 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (eighty scripted checks, seventy-six exact: Table 2's sixteen row averages and every printed gain; the Table 3, Table 5 and Table 9 identities; Table 10's GSNR directions; Table 1's GRPO row and relative cost; Appendix A.9's exhibited computations; the four failures -- Appendix A.6's two-loop prose delta against its own table, Table 1's RLTT row against its own total, the 10.0% headline against both its bases, and Appendix A.3's variation claim on MBPP -- caveats at 65.1.4) [verified]
+- 1.1.1/1.1.1/65.1.6 — Paper 047 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three names or the work; the book's Williamses are two other people, and the queue record's third name is not an author of the version filed [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -32576,6 +32578,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.632 — Concept: difficulty-adaptive latent [attributed]
 - 1.1.1/1.1.1/1.2.633 — Concept: the embedding-bridge [attributed]
 - 1.1.1/1.1.1/1.2.634 — Concept: latent tokens at test time. [attributed]
+- 1.1.1/1.1.1/1.2.635 — Concept: RLTT (Reward Latent Thought [attributed]
+- 1.1.1/1.1.1/1.2.636 — Concept: the latent thought [attributed]
+- 1.1.1/1.1.1/1.2.637 — Concept: trajectory-level credit [attributed]
+- 1.1.1/1.1.1/1.2.638 — Concept: terminal-only credit [attributed]
+- 1.1.1/1.1.1/1.2.639 — Concept: loop weighting. Paper 047's [attributed]
+- 1.1.1/1.1.1/1.2.640 — Concept: exit-probability weighting. [attributed]
+- 1.1.1/1.1.1/1.2.641 — Concept: token-efficient reasoning [attributed]
+- 1.1.1/1.1.1/1.2.642 — Concept: uncertainty-cost dominance [attributed]
+- 1.1.1/1.1.1/1.2.643 — Concept: gradient signal-to-noise at [attributed]
+- 1.1.1/1.1.1/1.2.644 — Concept: early-loop competence. Paper [attributed]
+- 1.1.1/1.1.1/1.2.645 — Concept: decode-budget robustness. [attributed]
+- 1.1.1/1.1.1/1.2.646 — Concept: controlled confidence. Paper [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -32913,6 +32927,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/64.2.1 — 64.2.1 — The standoff [attributed]
 - 1.1.1/1.1.1/64.2.2 — NEIGHBOURING CLAIMS HELD APART. [attributed]
 - 1.1.1/1.1.1/64.3.1 — 64.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/65.1.1 — Paper 047 delta: RLTT -- outcome reward distributed across the whole latent thought trajectory (Williams & Tureci, arXiv:2602.10520) -- twelve concepts (1.2.635-1.2.646), no revision of held concepts, cluster AT extended (its eighth paper; the trajectory trained by reward, its second training-time member after Paper 043 and its first reinforcement-learning one), no foundation, no word coined, the J crossing condition of 62.2.2 weighed at 65.2.2 and not crossed (the reward inspects the emitted answer, never a latent state; the trajectory is credited as one object), Restructuring Pass #29 fired (the 640-concept line crossed), two claims by receipt (the house recomputation of the paper's printed arithmetic at 65.1.3; the author check at 65.1.6), a network taking-in (rank 12 of the reference frontier; the queue record named a third author the v1 byline does not carry -- the filing follows the held text), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/65.1.2 — THE WORK. Jonathan Williams and Esin [attributed]
+- 1.1.1/1.1.1/65.1.4 — CAVEATS. (i) Appendix A.6's prose [attributed]
+- 1.1.1/1.1.1/65.1.5 — QUESTIONS. Q222, the credit-truth [attributed]
+- 1.1.1/1.1.1/65.2.1 — 65.2.1 — The standoff [attributed]
+- 1.1.1/1.1.1/65.2.2 — NEIGHBOURING CLAIMS HELD APART. [attributed]
+- 1.1.1/1.1.1/65.3.1 — 65.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
