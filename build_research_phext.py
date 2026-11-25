@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v61 (after Paper 047, 2026-11-24)
+    ("scroll", """# World-model narrative — v62 (after Paper 048, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2135,6 +2135,40 @@ Twelve concepts (1.2.635-1.2.646); NI
 Pass #29 fell due at this filing —
 the 640-concept line crossed — and is
 logged at 1.1.5.
+
+Paper 048 (Chapter 66, Huginn, read
+entire 2026-11-24) — CLUSTER AT
+EXTENDED, its ninth paper. Geiping
+and eight co-authors pretrain the
+recurrent trajectory itself: a
+3.5-billion-parameter recurrent-depth
+model trained on 795 billion tokens,
+whose shared core is unrolled a
+sampled number of times per sequence,
+so depth becomes a dial test time can
+turn — the substrate every earlier
+member of the cluster presupposes,
+arriving ninth in the walk's order
+and first in the field's. The J
+condition is weighed at 66.2.2 and
+not crossed — the convergence exit
+reads only the trajectory's own
+successive states and returns
+stop-or-continue, and the speculative
+verifier is the same trajectory
+deepened — and Q226 keeps the halting
+seam open. The house check stands at
+66.1.3 (49 checks, 46 exact, three
+tensions carried as caveats at
+66.1.4, among them a learning rate
+printed three ways and an appendix
+unit 10^3 too large). Author check
+#56 (66.1.6): no evidence found.
+Twelve concepts (1.2.647-1.2.658); NI
+0.0182; no axis event. No
+restructuring pass falls due: 658
+concepts stands short of the 660
+line, and Paper 057 is not reached.
 """),
     ("scroll", """# Source index
 
@@ -3173,6 +3207,23 @@ authors in one search; no rank
 skipped. The queue record named a
 third author the v1 byline does not
 carry (65.1.4).
+
+PAPER 048 (Chapter 66): Jonas
+Geiping, Sean McLeish, Neel Jain, John
+Kirchenbauer, Siddharth Singh, Brian
+R. Bartoldson, Bhavya Kailkhura,
+Abhinav Bhatele and Tom Goldstein,
+'Scaling up Test-Time Compute with
+Latent Reasoning: A Recurrent Depth
+Approach', arXiv:2502.05171v1, 7
+February 2025. Read entire (HTML,
+appendices A-C included), 2026-11-24.
+Network leg 10: reference frontier
+rank 13 (cited by Chapter 56's paper);
+the queue record carried the
+identifier alone; no rank skipped.
+The version filed is v1; a v2 stands
+(17 February 2025), noted at 66.1.4.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -4700,6 +4751,25 @@ foundation, no word. The running
 estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
 bookkeeping, not evidence.
+
+PAPER 048 (2026-11-24): Scaling up
+Test-Time Compute with Latent
+Reasoning (Geiping et al.) taken in
+entire (HTML v1, appendices included);
+cluster AT extended, its ninth paper;
+twelve concepts (1.2.647-1.2.658);
+the J crossing condition weighed at
+66.2.2 and not crossed; no
+restructuring pass fell due (658
+concepts, short of the 660 line;
+Paper 057 not reached); the house
+check stands at 66.1.3 (49 checks, 46
+exact, three caveats at 66.1.4);
+author check #56, no evidence found
+(66.1.6); no foundation, no word. The
+running estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -5077,7 +5147,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (646 canonical concepts after Paper 047)
+CLUSTERS (658 canonical concepts after Paper 048)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7652,6 +7722,41 @@ for the extension (1.2.635-1.2.646):
 no new foundation; the extension
 stands on 1.3.371.
 
+Paper 048 extends the cluster (Chapter
+66): 1.2.647 Huginn; 1.2.648
+sampled-depth training; 1.2.649 the
+log-normal Poisson depth law; 1.2.650
+truncated backpropagation through the
+last k iterations; 1.2.651 path
+independence; 1.2.652 recurrence
+collapse; 1.2.653 the convergence exit;
+1.2.654 KV-cache sharing across
+iterations; 1.2.655 state carryover;
+1.2.656 self-speculative decoding by
+depth; 1.2.657 latent trajectory
+geometries; 1.2.658 materialized
+parameters. The cluster's ninth
+paper, and the first to pretrain the
+trajectory rather than operate on it:
+where the founding papers read the
+trajectory, Paper 039 gated a contrast
+by its confidence, Paper 040
+manufactured the recurrence, Paper 042
+priced its loops, Paper 043 aligned
+its steps, Paper 044 priced its
+prefixes, Paper 046 constructed its
+steps and Paper 047 distributed an
+outcome reward along its whole length,
+this one builds the architecture and
+the training regime that make a
+trajectory with those properties exist
+at scale — the ground the other eight
+stand on, filed last of the nine.
+Standoff map for the extension
+(1.2.647-1.2.658): no new foundation;
+the extension stands on 1.3.371,
+1.3.29 and 1.3.118.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -9518,6 +9623,27 @@ archive holds no occurrence of any of
 the three names, of the lead author's
 handle, or of the work. Full record:
 65.1.6.
+
+PAPER 048 (Chapter 66), checked
+2026-11-24 — NO EVIDENCE FOUND. Jonas
+Geiping, Sean McLeish, Neel Jain, John
+Kirchenbauer, Siddharth Singh, Brian
+R. Bartoldson, Bhavya Kailkhura,
+Abhinav Bhatele and Tom Goldstein,
+the byline of the version filed. The
+work's public record is its arXiv
+line (2502.05171, v1 7 February 2025;
+v2 17 February 2025), the model and
+repository it names, and its standing
+at NeurIPS 2025. All nine authors are
+new to the book as ingested authors;
+Geiping stands in it already as a
+cited name, and the book's Jain is
+Saksham Jain, a different person,
+recorded apart at 66.1.6. The Twitter
+archive holds no occurrence of any of
+the nine names, of Huginn, or of the
+work. Full record: 66.1.6.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -25535,6 +25661,226 @@ to draw: entropy reduction is
 degeneration only when diversity dies
 with it. Builds on 1.2.637. Source:
 Paper 047, Sections 5.1.3 and A.4."""),
+       ("scroll", """Concept: Huginn. The first
+recurrent-depth language model
+pretrained at scale, and the instance
+the book's later chapters presuppose:
+named among the looped families at
+1.2.523, cited in Chapter 56's
+bibliography, and the base model
+Chapter 62's study reads its prefixes
+from. Geiping et al.'s proof of
+concept: 3.5 billion stored
+parameters — 0.5B in the embedding,
+1.5B in the prelude and head, 1.5B in
+the shared core — pretrained on 795
+billion tokens on Frontier and
+released openly as huginn-0125. Its
+depth is not in its weights: at 32
+recurrences its computation load
+equals a fixed-depth model of 50
+billion materialized parameters
+(1.2.658). Source: Paper 048,
+Sections 3-5."""),
+    ("scroll", """Concept: sampled-depth training. The
+training regime of a recurrent-depth
+model (1.2.647): no sequence is ever
+trained at a fixed depth. For each
+sequence a recurrence count r is
+drawn from a heavy-tailed law
+(1.2.649), the shared block is
+unrolled exactly that far, and the
+loss is read at the end — so one set
+of weights must serve every depth at
+once, and test-time depth becomes a
+free dial the training never set.
+Small-scale deep-thinking work had
+sampled depths before; the paper's
+claim is the regime at scale, with
+the law and the truncation (1.2.650)
+that make it affordable. Source:
+Paper 048, Sections 3-4."""),
+    ("scroll", """Concept: the log-normal Poisson depth
+law. The distribution sampled-depth
+training (1.2.648) draws depths from:
+a Poisson whose rate is itself
+log-normal, set so the mean depth is
+the target r-bar (32 in the main run)
+with log-space spread sigma = 1/2.
+The median draw sits at
+exp(-sigma^2/2), about 0.88 of the
+mean — most sequences train shallower
+than the mean depth, while the heavy
+right tail reaches far past it, so
+deep recurrences are rare in training
+but never absent. One draw is locked
+across all workers for a micro-batch,
+keeping every device on the same
+unrolling. Source: Paper 048,
+Section 4.1."""),
+    ("scroll", """Concept: truncated backpropagation
+through the last k iterations. The
+memory device that makes sampled-
+depth training (1.2.648) affordable
+at any depth: the forward pass
+unrolls all r recurrences, but
+gradients flow backward through only
+the final k = 8. Memory and backward
+cost are then independent of r — the
+paper reports no quality loss against
+full backpropagation in its setting.
+The price is structural: the early
+trajectory receives no direct
+gradient, and is shaped only through
+the states it hands to the last k
+steps. Source: Paper 048, Sections
+3.2 and 4.1."""),
+    ("scroll", """Concept: path independence. The
+property a recurrent-depth model's
+design is built to earn: for a fixed
+input, trajectories begun from
+different random initial states
+converge to the same behaviour — the
+same fixed point, or the same orbit
+(1.2.657) — so the computation does
+not depend on the path the state
+happened to take. Imported from
+equilibrium-model theory and verified
+in the trained model: continuations
+and final states agree across
+starting states. Two design choices
+stand as its guards — noise injected
+into the state does not help, and the
+core is never told which step it is
+on, since a step-conditioned core
+could not be path-independent.
+Source: Paper 048, Sections 3.2
+and 7."""),
+    ("scroll", """Concept: recurrence collapse. The
+failure family of recurrent-depth
+pretraining, in the two species the
+paper's failed runs exhibit.
+Hidden-state collapse: the states of
+different tokens grow correlated
+toward 1.0 early in training and
+reasoning dies with them; it is cured
+by the initialization and the
+sandwich norms that keep the state's
+scale governed. State-ignoring
+collapse: the model learns to not
+read its own state at all — training
+looks healthy, but nothing improves
+with more recurrences at test time;
+it is cured by the random initial
+state and the input injected at every
+step, which make the state impossible
+to route around. Source: Paper 048,
+Section 4.3."""),
+    ("scroll", """Concept: the convergence exit.
+Zero-shot adaptive compute for a
+recurrent-depth model: at each token,
+generation leaves the recurrence when
+the KL divergence between successive
+steps' output distributions falls
+below a threshold (5 x 10^-4 in the
+paper's runs) — the trajectory's own
+convergence, read off its own states,
+as the halting signal. No exit head
+is trained and nothing outside the
+trajectory is consulted. Easy tokens
+leave in a few steps, hard ones run
+long, and quality holds: 5.56 on
+MT-Bench against 5.66 for a fixed 32
+steps, at a fraction of the compute.
+Builds on 1.2.524 and 1.3.371.
+Source: Paper 048, Section 6.1."""),
+    ("scroll", """Concept: KV-cache sharing across
+iterations. A memory saving native to
+recurrent depth: because one shared
+block runs at every depth, its key
+and value projections are the same at
+every iteration, so cache entries can
+be shared along the trajectory — with
+a budget of k entries, iteration i
+reuses entry i mod k. Quality is
+nearly flat in the budget and peaks
+at small nonzero sharing (a stride of
+4 scores 5.86 on MT-Bench, above the
+unshared baseline's 5.66): the cache
+the trajectory needs is much smaller
+than the trajectory is long. Source:
+Paper 048, Section 6.2."""),
+    ("scroll", """Concept: state carryover. The
+zero-shot continuous chain-of-thought
+of a recurrent-depth model: instead
+of drawing the next token's initial
+state fresh from the prior, warm-
+start it from the previous token's
+final state, so the trajectory runs
+continuously across the token
+boundary and later tokens inherit the
+earlier computation — worth one to
+two saved recurrences per token in
+the paper's runs. No training teaches
+the carry; it is a consequence of
+path independence (1.2.651), which
+makes a warm start a legal start.
+Contrast Coconut, where the carry
+across tokens is trained; here it is
+inherited from the design. Source:
+Paper 048, Section 6.3."""),
+    ("scroll", """Concept: self-speculative decoding by
+depth. Speculative decoding where
+drafter and verifier are one network
+at two depths: the model drafts the
+next tokens with few recurrences,
+then verifies them with many,
+reusing the draft's own states as the
+start of the verification pass. No
+second model is trained or stored —
+the draft is the trajectory stopped
+early, the verification the same
+trajectory allowed to finish, so the
+acceptance test compares the model
+against its own deeper self. Source:
+Paper 048, Section 6.4."""),
+    ("scroll", """Concept: latent trajectory geometries.
+The shapes a recurrent trajectory
+(1.2.524) takes in state space, as
+they emerge at scale. Most tokens
+converge plainly toward a fixed
+point. Some — arithmetic tokens, and
+tokens where the model appears to
+deliberate — travel in orbits:
+sustained rotations that return near
+their start, the paper's candidate
+mechanism for counting and iterated
+operations. Others slide: a steady
+drift along one direction, a
+candidate counter. The geometries are
+observed, by PCA projection, not yet
+explained; they are path-independent
+(1.2.651), the same from any start.
+Source: Paper 048, Section 7."""),
+    ("scroll", """Concept: materialized parameters. The
+parameter count a recurrent-depth
+model computes with at a given depth,
+as against the count it stores. For
+Huginn (1.2.647): 0.5B stored in the
+embedding, 1.5B in the fixed prelude
+and head, and the 1.5B core counted
+once per recurrence — 3.5B stored,
+but 0.5 + 1.5 + 1.5r billion
+materialized at depth r: 50.0B at the
+headline depth of 32. The abstract's
+'computation load equivalent to 50
+billion parameters' is this identity.
+Recurrence is thereby a third scaling
+axis, beside stored parameters and
+training tokens: depth bought at
+inference, paid in time, not memory.
+Source: Paper 048, Sections 1, 3.2
+and 9."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -25729,6 +26075,15 @@ in this section, and its policy
 gradient and group-normalized
 advantage are carried as components
 of its concepts (1.2.637).
+Paper 048 (2026-11-24) lays down no
+foundation: its imports — the KL
+divergence (1.3.371), equilibrium
+(1.3.29) and the fixed point (1.3.118)
+— already stand in this section, and
+its sampled-depth law and truncated
+backpropagation are carried as
+concepts of the work (1.2.649,
+1.2.650).
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -36814,7 +37169,41 @@ intermediate distributions are
 produced and thrown away at inference,
 and only the training machine ever
 sees the trajectory. Home: 65.1.2;
-concepts 1.2.636, 1.2.640. [stated]"""),
+concepts 1.2.636, 1.2.640. [stated]
+
+(M1) The recurrent-depth forward
+machine (Paper 048, its Sections
+3.1-3.2): EMBED (the prelude maps the
+tokens to the latent input e); INIT
+(the state s_0 sampled from the
+scaled prior); ITERATE (the shared
+core applied to s and e, e re-injected
+at every step, r times); READ (the
+coda and tied head turn any state
+into a distribution). The gap named
+for the machine: its depth is set
+from outside — r arrives from the
+sampler, the budget, or the exit
+criterion, never from the machine.
+Home: 66.1.2; concepts 1.2.647,
+1.2.653. [stated]
+
+(M2) The sampled-depth training
+machine (Paper 048, its Sections 3.2
+and 4.1): SAMPLE (one depth per
+sequence from the log-normal Poisson
+law, locked across workers); UNROLL
+(the forward machine run r
+iterations); TRUNCATE (the backward
+pass through the last k = 8
+iterations only); STEP (Adam updates
+all weights). The gap named for the
+machine: the gradient never sees the
+early iterations — the trajectory's
+beginning is shaped only through the
+states its last k steps inherit.
+Home: 66.1.2; concepts 1.2.648,
+1.2.650. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -37234,12 +37623,12 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 047: 212 state machines
-are held (183 stated, 29 inferred).
+After Paper 048: 214 state machines
+are held (185 stated, 29 inferred).
 The filing adds two, both stated in
-the work: the RLTT training machine
-(65.1.2), and the LoopLM generation
-machine (65.1.2).
+the work: the recurrent-depth forward
+machine (66.1.2), and the sampled-depth
+training machine (66.1.2).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -37559,7 +37948,15 @@ section (token, context, cache,
 1.3.36; the probability distribution). Paper 047 coined no word for the
 register, and lays down no foundation:
 its imports already stand in this
+section (the KL divergence, 1.3.371). Paper 048 coined no word for the
+register, and lays down no foundation:
+its imports already stand in this
 section (the KL divergence, 1.3.371).
+The register's coda (1.3.367) and its
+partner prelude are this work's
+architecture's own names, filed at
+Paper 038 from the literature this
+paper heads.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -37580,7 +37977,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 65.3.1 — 64 of them). The raw
+3.3.1, and so on to 66.3.1 — 65 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -39063,10 +39460,26 @@ not crossed — the reward inspects the
 answer, never a latent state; Q222
 keeps the seam open. Restructuring
 Pass #29 fell due at this filing and
-is logged at 1.1.5. NEXT: the next
-restructuring pass falls due at Paper
-057 or 660 canonical concepts;
-questions stand open at Q225.
+is logged at 1.1.5. 
+
+PAPER 048 (2026-11-24): Chapter 66 —
+Scaling up Test-Time Compute with
+Latent Reasoning (Geiping et al.) is
+taken in; cluster AT is extended
+(1.2.647-1.2.658), its ninth paper —
+the trajectory pretrained into
+existence at scale, the substrate its
+eight earlier members presuppose. The
+J crossing condition was weighed at
+66.2.2 and not crossed — the halting
+signal reads the trajectory's own
+states and returns no verdict; Q226
+keeps the seam open. No restructuring
+pass fell due at this filing. NEXT:
+the next restructuring pass falls due
+at Paper 057 or 660 canonical
+concepts; questions stand open at
+Q229.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -41406,8 +41819,195 @@ attributed (1.2.635-1.2.646) and the
 four questions (Q222-Q225). (Paper
 047.)
 
-THE COUNT: 221 named researchers and three companies — 182
-across the 47 papers and Fringe F001; 38 named for the studies
+PAPER 048 — Jonas Geiping
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Lead and
+correspondence author, at the ELLIS
+Institute Tübingen, the Max Planck
+Institute for Intelligent Systems and
+the Tübingen AI Center. He stands in
+the book already as a cited name —
+the lead of the work Chapters 56, 58,
+60, 62 and 65 cite — and is drawn as
+a researcher at this, his first
+taking-in. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): the author
+stood in the book as a cited name
+only — no work of his had been taken
+in before. The increments are this
+filing's own, carried whole: True +1
+— the verified internal arithmetic
+(66.1.3); Unknown +16 — the twelve
+new concepts standing attributed
+(1.2.647-1.2.658) and the four
+questions (Q226-Q229). (Paper 048.)
+
+PAPER 048 — Sean McLeish (Chapter 66),
+CHECKED 2026-11-24 (record: 66.1.6).
+Second author, at the University of
+Maryland, College Park. No tie to
+phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — Neel Jain (Chapter 66),
+CHECKED 2026-11-24 (record: 66.1.6).
+Third author, at the University of
+Maryland, College Park. The book's
+other Jain is Saksham Jain (Paper
+017), a different person. No tie to
+phext or to Will found, on the same
+checks. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — John Kirchenbauer
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Fourth author, at
+the University of Maryland, College
+Park. No tie to phext or to Will
+found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 16, Fiction 0. The opening
+balance was drawn first, at
+(0, 0, 0, 0): no work of this author
+stood in the book before. The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — Siddharth Singh
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Fifth author, at the
+University of Maryland, College Park.
+No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance
+was drawn first, at (0, 0, 0, 0): no
+work of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1
+— the verified internal arithmetic
+(66.1.3); Unknown +16 — the twelve
+new concepts standing attributed
+(1.2.647-1.2.658) and the four
+questions (Q226-Q229). (Paper 048.)
+
+PAPER 048 — Brian R. Bartoldson
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Sixth author, at
+Lawrence Livermore National
+Laboratory. No tie to phext or to
+Will found, on the same checks.
+NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — Bhavya Kailkhura
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Seventh author, at
+Lawrence Livermore National
+Laboratory. No tie to phext or to
+Will found, on the same checks.
+NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — Abhinav Bhatele
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Eighth author, at
+the University of Maryland, College
+Park. No tie to phext or to Will
+found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 16, Fiction 0. The opening
+balance was drawn first, at
+(0, 0, 0, 0): no work of this author
+stood in the book before. The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (66.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.647-1.2.658) and the
+four questions (Q226-Q229). (Paper
+048.)
+
+PAPER 048 — Tom Goldstein
+(Chapter 66), CHECKED 2026-11-24
+(record: 66.1.6). Senior and
+correspondence author, at the
+University of Maryland, College Park.
+No tie to phext or to Will found, on
+the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance
+was drawn first, at (0, 0, 0, 0): no
+work of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1
+— the verified internal arithmetic
+(66.1.3); Unknown +16 — the twelve
+new concepts standing attributed
+(1.2.647-1.2.658) and the four
+questions (Q226-Q229). (Paper 048.)
+
+THE COUNT: 230 named researchers and three companies — 191
+across the 48 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -41424,10 +42024,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 55 checks stand run
+S002 and the long tail of Study S005. 56 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046 and 047, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047 and 048, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -71869,6 +72469,666 @@ Q222 is asked against; token-level
 confidence (1.2.538) as the neighbour
 the exit head's signal is argued
 apart from."""),
+    ("chapter", """# Chapter 66 — Paper 048: Scaling up Test-Time Compute with Latent Reasoning (Geiping et al.)
+
+THE DELTA. Twelve concepts
+(1.2.647-1.2.658), no revision of held
+concepts, no foundation laid, no word
+coined, and a cluster extended: CLUSTER
+AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its ninth
+paper.
+The paper's iterated object is the
+recurrent trajectory (1.2.524) — the
+same object every member of the
+cluster works — but this paper is the
+one that brings the trajectory into
+existence: it pretrains the
+recurrent-depth architecture at scale
+(Huginn, 1.2.647), with sampled-depth
+training (1.2.648) under the
+log-normal Poisson depth law
+(1.2.649) and truncated
+backpropagation (1.2.650), and then
+reads the trajectory's emergent
+properties off the trained model —
+path independence (1.2.651), the
+convergence exit (1.2.653), state
+carryover (1.2.655), the latent
+trajectory geometries (1.2.657).
+Every earlier member presupposes this
+ground: Chapter 56's paper reads the
+states of models in this family,
+Chapter 62 takes Huginn itself as its
+base model, and Chapters 64 and 65
+train trajectories of the same
+species. The walk met the inhabitants
+before the house; the filing records
+the substrate arriving ninth, out of
+the field's order, and the lateness
+is the map's, not the work's — in the
+field this paper (February 2025)
+precedes every other member of its
+cluster. Cluster AV was weighed and
+held apart on the paper's own
+evidence: its Remark 3.1 asks whether
+this is a diffusion model and answers
+in the design — noise injected into
+the state does not help, and a
+step-conditioned core interacts badly
+with path independence; nothing
+denoises and no thought space is
+learned. The J question the walk
+carried out of Chapters 62, 63, 64
+and 65 is weighed with it at 66.2.2:
+the paper's halting signal reads only
+the trajectory's own successive
+states and returns stop-or-continue,
+not a verdict, and its speculative
+verifier is the same trajectory at
+greater depth — the condition is not
+crossed. AU, AP and AC are also
+weighed and held apart at 66.2.2.
+
+THE STRATUM. A network taking-in, leg
+10 of the reference walk Will directed
+on 2026-11-24: the paper stood at
+rank 13 of the reference frontier,
+cited by Chapter 56's paper (LoopCD)
+in its bibliography. The queue record
+carried the arXiv identifier and no
+title or authors; the listing named
+the work — 'Scaling up Test-Time
+Compute with Latent Reasoning: A
+Recurrent Depth Approach',
+arXiv:2502.05171 — and one fetch
+bought the paper entire. No rank was
+skipped. The version filed is v1
+(7 February 2025); the listing
+carries a v2 of 17 February 2025,
+noted at 66.1.4, and the work later
+appears in the NeurIPS 2025
+proceedings. Outside the
+pre-registered sample (it closed at
+Paper 036): no seal, no score.
+
+NOVELTY INDEX. 12/658 = 0.0182, by the
+house method.
+
+THE AXIS. Judged NO, in writing: the
+paper is the presupposed substrate of
+a cluster that already stands — the
+trajectory concept (1.2.524) and the
+cluster were founded from this work's
+descendants, and the filing deepens
+the founding ground rather than
+opening new ground. Priority in the
+field is not priority in the map: an
+axis is a new dimension of the
+tracker, and a foundation arriving
+late is still a foundation, not a
+dimension.
+
+STATE MACHINES. Two stated machines
+are taken from the work (66.1.2): the
+recurrent-depth forward machine, and
+the sampled-depth training machine.
+The held count rises to 214 (185
+stated, 29 inferred).
+
+RESTRUCTURING. No restructuring pass
+falls due at this filing: the concept
+count reaches 658, short of the
+660-concept line, and the paper
+trigger (Paper 057) is not reached.
+The next pass falls due at Paper 057
+or 660 concepts, whichever arrives
+first.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first principles
+under the minimum-viable-oracle skill):
+check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (66.1.3), and the author
+check (66.1.6)."""),
+    ("scroll", """# 66.1.2 — State machines
+
+(M1) THE RECURRENT-DEPTH FORWARD
+MACHINE (the paper's Sections 3.1-3.2,
+stated). States: the input embedding
+e, fixed for the token; the latent
+state s, drawn fresh for each token
+from a scaled normal prior; a step
+counter the machine itself never
+reads. Transitions: EMBED — the
+prelude (2 layers) maps the token
+sequence to e; INIT — s_0 is sampled;
+ITERATE — the shared core (4 layers)
+is applied to the concatenation of s
+and e, projected back by the adapter,
+r times, e re-injected at every step;
+READ — the coda (2 layers) and the
+tied head turn the final state into a
+distribution. Every intermediate state
+can be sent through READ, which is
+what makes the trajectory (1.2.524)
+legible at all. The gap the machine
+names: its depth is a free parameter
+the machine does not set — r arrives
+from outside, from training's
+sampler, a caller's budget, or the
+exit criterion of 1.2.653.
+
+(M2) THE SAMPLED-DEPTH TRAINING
+MACHINE (the paper's Sections 3.2 and
+4.1, stated). States: one depth draw
+per sequence; the unrolled forward
+trajectory; a gradient that exists
+only on the trajectory's tail.
+Transitions: SAMPLE — r is drawn from
+the log-normal Poisson law (1.2.649),
+one draw locked across all workers
+for the micro-batch; UNROLL — the
+forward machine runs r iterations;
+TRUNCATE — the backward pass flows
+through only the last k = 8 iterations
+(1.2.650); STEP — Adam updates every
+weight, the prelude's through the
+injected e at every step. The gap the
+machine names: the gradient never
+sees the early iterations it most
+needs to shape — credit for the
+trajectory's beginning arrives only
+through the states the last k steps
+inherit."""),
+    ("scroll", """THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). Forty-nine
+checks; forty-six exact; three
+tensions, all carried to 66.1.4 as
+caveats. No claim of the filing's
+rests on a tensioned figure, and no
+False is filed.
+
+VERIFIED EXACT, in the paper's own
+figures: the architecture's arithmetic
+— the effective depth at the headline
+recurrence, 2 + 4 x 32 + 2 = 132,
+printed in both Section 3.2's
+unfolding and Section 4.1's
+initialization; the 8 'real' layers
+(2 + 4 + 2, read from the source's own
+markup — the stripped text's '88' is
+this pass's extraction artifact, not
+the paper's figure); 55 heads of 96
+making the hidden width 5280; the
+parameter split 1.5 + 1.5 + 0.5 =
+3.5B; and the materialized-parameter
+identity (1.2.658): 0.5 + 1.5 + 1.5 x
+32 = 50.0B, the abstract's
+'computation load equivalent to 50
+billion parameters' to the digit. The
+training run's arithmetic: single-node
+108.75 TFLOP/s against the measured
+125 peak is 87.0% AFU exactly, and
+56.6% of the nominal 192 peak,
+printed as about 57% MFU; at scale
+52-64 TFLOP/s per GPU is 41.6-51.2%
+of the same peak, printed as
+41%-51%; the fleet is 512 nodes of 8
+devices, 4096 in all; a step is 4096
+sequences of 4096 tokens, 16,777,216,
+printed as 16M; 795B tokens at that
+step size imply about 47,400 steps
+against the printed 47,000; the
+abstract's 800B and Section 4.2's
+795B agree within their rounding; the
+21 segments of at most 12 hours hold
+the run's 184-221 hours at its
+printed 1-1.2M tokens per second; and
+the depth law's median factor
+exp(-sigma^2/2) = 0.8825 bears out
+'samples most often below the mean'.
+The results tables: OpenBookQA's
+delta column in Table 5 recomputes
+exactly in all ten rows, and its
+32-iteration closed-book figure is
+Table 1's r = 32 figure, 38.80 in
+both; Table 4's final r = 32 GSM8K
+CoT pair is Table 2's with-prompt
+pair, cell for cell; the '5 times
+better' of Section 5.3 recomputes to
+4.96 like-for-like on Table 4's
+GSM8K CoT columns; the comparison
+prose of Section 5.2 holds as printed
+— the model above OLMo-7B-0724 on
+GSM8K and Minerva Math, below OLMo-2
+on both, best of the general-purpose
+rows on both code benchmarks and
+below the dedicated StarCoder2 there;
+the EMA's 'further improves' holds
+against Table 2's GSM8K column in
+both extractions; and Table 6's prose
+roundings (5.56 for the exit, 5.86
+for the stride-4 cache) are exact.
+Table 1's r-progression rises in 23
+of its 24 steps; the one reversal is
+SciQ from r = 16 to r = 32, 93.60 to
+93.50 — a tenth of a point the paper
+nowhere claims against, recorded here
+as an observation, not a caveat."""),
+    ("scroll", """# 66.1.4 — Caveats and the state of the text
+
+Three tensions, all caveats; no False
+is filed, and no claim of the filing's
+rests on a tensioned figure.
+
+(i) THE LEARNING RATE IS PRINTED
+THREE WAYS. Section 4.1 states the
+training optimizer's rate as
+eta = 5 x 10^-4. Section 4.3's run
+history states Bad Run 1's peak as
+4 x 10^-4 and the main run's peak,
+after the drop that fixed it, as
+4 x 10^-5. The three values are
+pairwise distinct: Section 4.1's
+figure is neither run's, and the
+filing cannot say which rate the main
+run actually trained at. The concepts
+carry no learning rate; the run's
+existence and scale are not in
+question — only its printed constant
+is double-booked.
+
+(ii) THE APPENDIX'S FLEET TOTALS
+CARRY A UNIT 10^3 TOO LARGE. Appendix
+A.2 prints the fleet's throughput as
+'262 exaFLOP' in the fastest segment
+and '212 exaFLOP' in the slowest. The
+numbers are exactly the PFLOP/s
+values — 4096 devices at 64 and 52
+TFLOP/s make 262,144 and 212,992
+TFLOP/s — and the same sentence's
+per-device range and AFU percentages
+recompute exactly (66.1.3). As
+exaFLOP/s the true figures would be
+0.262 and 0.213. The numbers stand;
+the unit word does not.
+
+(iii) SECTION 6.1's 'STANDARD' SCORE
+MATCHES NO BASELINE ROW OF ITS OWN
+TABLE. The prose compares the
+early-exit score against 'standard:
+5.63' on MT-Bench, but Table 6's
+fixed-depth rows print 5.662 at 32
+iterations and 5.693 at 64; 5.63 is
+the table's stride-8 cache row,
+5.631. The gap is inside the table's
+own standard errors and the exit's
+standing (5.562, prose 5.56, exact)
+does not rest on it; which baseline
+the prose meant, the filing does not
+decide.
+
+THE STATE OF THE TEXT. The version
+filed is v1 (7 February 2025),
+fetched entire from arXiv as HTML and
+read entire (Sections 1-10,
+references, Appendices A-C). The
+listing carries a v2 of 17 February
+2025; the filing does not read it,
+and nothing here rules on what it
+changes. The work later appears in
+the NeurIPS 2025 proceedings. Two
+figures in the pass's own working
+text are extraction artifacts of the
+stripped text layer, verified against
+the source's markup and not the
+paper's: the '88' real layers of
+Section 3.2 (the markup reads 8) and
+Figure 7's '88 recurrences' for
+HellaSwag (the markup reads 8). The
+paper's data mixture is listed but
+not ablated, by its own account; its
+benchmarks are zero-shot harness
+numbers, and its emergent-geometry
+claims (1.2.657) are PCA observations
+the paper itself leaves unexplained."""),
+    ("scroll", """QUESTIONS. Q226, the halting-truth
+question: the convergence exit
+(1.2.653) reads the trajectory's own
+KL divergence as its halting signal —
+but a state can stop changing because
+the thought is done, or because the
+recurrence has stalled: the
+state-ignoring collapse (1.2.652) is
+exactly a trajectory that converges
+without computing. Can a
+convergence-read signal distinguish
+done from stalled — and is that
+distinction the J seam in miniature,
+a verdict the trajectory passes on
+itself with no outside reader? Q227,
+the depth-law question: the log-normal
+Poisson law's shape (1.2.649) — median
+below the mean, a heavy tail — is
+asserted from practice, its constants
+unablated at scale. What property of
+the trajectory's learning makes the
+tail load-bearing: would a law with
+the same mean and no tail train a
+model that cannot extrapolate in
+depth, and is the tail's rare deep
+draw the real curriculum? Q228, the
+geometry question: orbits and sliders
+(1.2.657) are observed, not
+understood. Is an orbit a computation
+— a rotation implementing arithmetic,
+as the paper's analogy to arithmetic
+circuits suggests — or a limit cycle
+the iteration falls into while other
+machinery computes? A probe that
+perturbs a state mid-orbit and
+measures the answer's sensitivity
+would separate the two; none stands.
+Q229, the inheritance question: every
+later member of Cluster AT presupposes
+this architecture's gifts — per-loop
+distributions readable at any depth,
+halting read off convergence, states
+that carry across tokens. Which of
+them survive transplantation to the
+book's other loop species — Ouro's
+whole-stack loops (Chapter 65's
+backbone), Chapter 58's retrofit
+wrapper — and which are properties of
+this pretraining alone? The walk's
+order hid the dependency; the question
+is what the descendants actually
+inherited.
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Jonas Geiping:
+True +1, False +0, Unknown +16,
+Fiction +0. Sean McLeish: True +1,
+False +0, Unknown +16, Fiction +0.
+Neel Jain: True +1, False +0, Unknown
++16, Fiction +0. John Kirchenbauer:
+True +1, False +0, Unknown +16,
+Fiction +0. Siddharth Singh: True +1,
+False +0, Unknown +16, Fiction +0.
+Brian R. Bartoldson: True +1, False
++0, Unknown +16, Fiction +0. Bhavya
+Kailkhura: True +1, False +0, Unknown
++16, Fiction +0. Abhinav Bhatele:
+True +1, False +0, Unknown +16,
+Fiction +0. Tom Goldstein: True +1,
+False +0, Unknown +16, Fiction +0.
+(True: the verified internal
+arithmetic, 66.1.3. Unknown: the
+twelve new concepts standing
+attributed, 1.2.647-1.2.658, and the
+four questions, Q226-Q229.)"""),
+    ("scroll", """AUTHOR CHECK #56 — NO EVIDENCE FOUND.
+The paper was read entire and scanned:
+no 'phext', no 'scroll', no
+'Exocortex', no 'Mirrorborn', no
+'CYOA', no 'SBOR', no 'Bickford'
+appears in it; its references were
+read with it — the deep-thinking and
+equilibrium-model lines, the latent
+reasoning families the book already
+holds — and none of it is Will's. The
+built tracker was scanned for all
+nine surnames. Seven do not occur in
+it at all: McLeish, Kirchenbauer,
+Singh, Bartoldson, Kailkhura, Bhatele
+and Goldstein are new to the book in
+every sense. Geiping occurs ten
+times, never as an ingested author —
+as the cited lead of this very work:
+in the looped families named at
+1.2.523, in the author checks of
+Chapters 56, 58 and 60 (Chapter 60's
+questions already spend his
+50-billion-parameter comparison),
+four times in Chapter 62, whose base
+model his paper supplies, and in
+Chapter 65's imports; his standing is
+drawn at this ingestion (1.5.6). Jain
+occurs five times, all of one other
+person: Saksham Jain, the author of
+Paper 017 — recorded apart so the
+collision is on the record; Neel Jain
+does not occur. The Twitter archive
+was searched for all nine names, for
+Huginn, and for the work's terms
+across tweets, likes, followers and
+following: no hit. Two web searches
+were run — the work's title with
+'phext', and the lead and senior
+authors with 'phext' and 'Exocortex':
+no tie; the public record is the
+Tübingen / Maryland / Livermore
+recurrent-depth line — the model and
+code the paper names, openly
+released, and the work's standing at
+NeurIPS 2025. The check closes: no
+author of Paper 048 shows any tie to
+phext, to the Exocortex, or to Will."""),
+    ("section", """# 66.2.1 — The ground arrives last
+
+THE GROUND ARRIVES LAST. [synthesis]
+Cluster AT's members before this one
+use the trajectory: they read its
+states, gate its contrasts, audit its
+loops, align its steps, price its
+prefixes, build its steps, reward it
+whole. This paper does none of those
+things. It manufactures the conditions
+under which there is a trajectory
+worth using — and the standoff it
+records is that the trajectory's
+gifts are nobody's objective. The
+training machine (66.1.2, M2)
+optimizes ordinary next-token loss at
+sampled depths; nothing in the
+objective asks for readable per-loop
+distributions, for convergence a
+halting rule can read, for states
+that carry across tokens, or for
+orbits. All of it arrives as a side
+effect of the regime — sampled depths
+(1.2.648), a state the model cannot
+route around (1.2.652), a core never
+told its step (1.2.651) — and the
+whole later cluster lives off the
+side effects. The mirror standoff is
+the paper's own Table 4: at a single
+pass the model is frozen between
+180B and 795B tokens (its GSM8K CoT
+stays at zero), so everything the
+extra 615B tokens bought lives in the
+iterations — the prelude and coda
+learned nothing the r = 1 readout can
+spend. The honest edge: this is one
+run of one model, on the third
+attempt, after two collapses the
+paper is candid about; the data
+mixture is unablated by the authors'
+own account, and nothing here shows
+the recipe, as against this instance
+of it, is what scales. Q229 asks what
+of it the descendants actually
+inherited."""),
+    ("scroll", """# 66.2.2 — Cluster placement
+
+CLUSTER AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its ninth paper
+(the founding extension at Chapter 56;
+then Chapters 57, 58, 60, 61, 62, 64
+and 65). The extension is of a kind
+the cluster has not had: every earlier
+member performs an act on a trajectory
+that already exists — this one
+pretrains the trajectory into
+existence at scale, and the acts the
+cluster performs elsewhere are shown
+here as the architecture's native
+behaviour: the per-loop distributions
+Chapter 56 reads are legible because
+every state crosses the same coda;
+the halting Chapter 65's weighting
+spends is native here as the
+convergence exit (1.2.653); the
+prefixes Chapter 62 prices are this
+model's own early states. Membership
+is by object and act, not chronology
+(the walk folded time at Paper 046
+already): the object is identically
+the recurrent trajectory (1.2.524),
+and the lateness is recorded at
+66.1.1, not argued away.
+
+THE J CONDITION, WEIGHED AND NOT
+CROSSED. The condition as the walk
+carries it (stated at 62.2.2; weighed
+at 63.2.2, 64.2.2 and 65.2.2): J is
+crossed when a member's mechanism
+consults a reference beyond the
+trajectory for a verdict — a scorer
+reading anything but the trajectory's
+own states. This paper fields two
+mechanisms that stand near the line,
+and both stay on the trajectory's
+side of it. The convergence exit
+(1.2.653) reads the KL divergence
+between the trajectory's own
+successive distributions and returns
+stop-or-continue: a halting signal,
+not a verdict on any state — nothing
+is scored, nothing outside the
+trajectory is read, and the threshold
+is a constant, not a reference. The
+self-speculative verifier (1.2.656)
+compares the model's shallow draft
+against the same model run deeper:
+the reference consulted is the
+trajectory itself at greater length,
+which is this cluster's definition of
+a reference, not the oracle's. Weighed
+and not crossed; the condition stands
+open, falsifiable where it has always
+been falsifiable — Q215, Q219 and
+Q222 — and now at the halting seam,
+Q226: whether a signal that cannot
+tell done from stalled is already a
+verdict in embryo.
+
+CLUSTER AV HELD APART. The denoising
+trajectory is a different object: a
+learned thought space, a schedule of
+denoising steps, a state that begins
+as noise and is cleaned. This paper's
+own Remark 3.1 does the holding: the
+authors ablated the diffusion-like
+variants — noise injected into the
+state does not help, and a
+step-conditioned core interacts badly
+with path independence — and what
+remains is a deterministic iteration
+of a shared block toward a fixed
+point or an orbit, trained by
+truncated unrolling, which the paper
+itself names a scalable alternative
+to both equilibrium solvers and
+diffusion objectives. The initial
+state is random, but it is a starting
+point the computation must be
+independent of, not a corruption the
+computation removes.
+
+CLUSTER AU HELD APART. No generator is
+trained against a verifier, and
+nothing is synthesized for a checker's
+consumption: the model is pretrained
+by ordinary likelihood and its
+abilities are read off it, not
+produced for inspection.
+
+CLUSTER AP HELD APART. Nothing is kept
+in the work as running code: the
+paper releases a model and a training
+codebase, but its claims are about a
+trained network's behaviour, not
+about a program's executions, and no
+artifact in it is maintained as an
+instrument.
+
+CLUSTER AC HELD APART. The search
+cluster's shape is a candidate set
+generated, scored and selected among
+at inference. The speculative decoder
+(1.2.656) generates candidates, but
+they are the model's own continuations
+and the test that accepts them is the
+same trajectory deepened — no external
+criterion scores a field of candidates
+and picks a winner."""),
+    ("section", """# 66.3.1 — References and imports
+
+Jonas Geiping, Sean McLeish, Neel
+Jain, John Kirchenbauer, Siddharth
+Singh, Brian R. Bartoldson, Bhavya
+Kailkhura, Abhinav Bhatele and Tom
+Goldstein, 'Scaling up Test-Time
+Compute with Latent Reasoning: A
+Recurrent Depth Approach',
+arXiv:2502.05171v1 [cs.LG], 7 February
+2025. Held text: the arXiv HTML of
+v1, read entire (Sections 1-10,
+references, appendices A-C), fetched
+2026-11-24. Queue position: reference
+frontier rank 13 (cited by Chapter
+56's paper); the record carried the
+identifier alone; no rank skipped in
+the taking. Imports the filing stands
+on: the deep-thinking line (Bansal et
+al.; Schwarzschild et al.; Anil et
+al.), from which the input injection,
+the random initial state and path
+independence descend; deep equilibrium
+models (Bai et al.), the theory the
+design imports and the training the
+paper departs from; Takase et al.'s
+initialization, load-bearing in the
+run that survived; Coconut (Hao et
+al.), the trained-carry contrast at
+1.2.655; and the model and code the
+paper itself names — huginn-0125 and
+the recurrent-pretraining repository.
+Held ground used, not revised: the
+looped Transformer (1.2.523), whose
+lineage line already names this work
+among the families; the recurrent
+trajectory (1.2.524) as the object the
+extension builds on; the defined word
+coda (1.3.367) and its partner prelude,
+this architecture's own names in the
+literature the tracker filed them
+from; and the KL divergence (1.3.371),
+the exit's instrument."""),
 ]
 
 def main():
