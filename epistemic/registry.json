@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "6b60aa21ffc90069d5b09044092e988db71127ba1af2cdfb10194af1d18b05d7",
+ "phext_sha256": "7cc43b495d8e1df7be35f75664284b3882b1236ffb2e1fe62050ac3d7fbb229b",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -16814,10 +16814,10 @@
   {
    "id": 2102,
    "coordinate": "1.1.1/1.1.1/96.2.1",
-   "claim": "[synthesis]",
+   "claim": "96.2.1 — Synthesis: the examination founded on failure",
    "status": "Unknown",
-   "basis": "synthesis",
-   "evidence": "the scroll itself, labelled [synthesis] in its heading"
+   "basis": "attributed",
+   "evidence": "Paper 078 (Clark et al., 'Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge', arXiv:1803.05457v1, submitted 2018-03-14)"
   },
   {
    "id": 2103,
@@ -16830,7 +16830,7 @@
   {
    "id": 2104,
    "coordinate": "1.1.1/1.1.1/96.3.1",
-   "claim": "References and provenance.",
+   "claim": "96.3.1 — References",
    "status": "Unknown",
    "basis": "attributed",
    "evidence": "Paper 078 (Clark et al., 'Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge', arXiv:1803.05457v1, submitted 2018-03-14)"

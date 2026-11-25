@@ -47614,6 +47614,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/94.1.6 — Paper 076 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; four authors new to the book, entered fresh at 1.5.6; one returning from Papers 070 and 072, his vector drawn in this chapter's researchers entry from his Paper 072 balance carried forward on the standing basis [verified]
 - 1.1.1/1.1.1/95.1.3 — Paper 077 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (forty-four declarations through the house pre-processor, forty-four pass -- the construction counts and split sums, the 11.9-point ending-only slip, the results table's overall column as its parts' mean with the source-weighted closings beside it, the caption's two gap claims, the frozen-encoder ablation's test-fold 4.3, the transfer twelve by derivation, the billion hours at 114,155 years, the load-bearing sentences present; and twenty-six hand checks -- the results table's rows read cell-for-cell against the held text where the tables arm dropped or shifted them, the split-mean closings with the one designed residual, the example figure's prediction shares, the designed negative's two halves -- with the check working as designed against the work's own pages: the appendix's five endings against the four-way task it calls the same, one table cell a tenth below its split mean, and the filtering figure's caption against its own section's text), no model run from this desk, the scores attributed [verified]
 - 1.1.1/1.1.1/95.1.6 — Paper 077 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; one author new to the book, entered fresh at 1.5.6; four returning -- Zellers and Bisk from Paper 074, Holtzman from Paper 067, Choi from Papers 074 and 075 -- their vectors drawn or updated in this chapter's researchers entry on the standing basis [verified]
+- 1.1.1/1.1.1/96.1.3 — Paper 078 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (thirty-seven declarations through the house pre-processor, thirty-seven pass -- the partition table closing entire under every decomposition, the grade counts closing with all fourteen percentages recomputing to the grain, the appendix source counts closing on both sets, the corpus-mining example, the vocabulary ratios under both readings of the footnote's list, the designed fragments present verbatim and the duplicated word counted twice, the tables arm's shapes; and the hand checks -- the results table's ordering, its confidence band read one-sided as the claim requires, the Easy band's exceptions, the bibliography's duplicated entry -- with the check working as designed against the work's own pages: the contributions list counting its neural models as two and naming three), no solver run from this desk, the scores attributed [verified]
+- 1.1.1/1.1.1/96.1.6 — Paper 078 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all seven authors new to the book, entered fresh at 1.5.6, none drawn -- no full name and no surname of any of the seven standing anywhere in the built tracker before this filing, the queue's road here having run through Chapter 56's bibliography rather than its prose [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -48527,6 +48529,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.905 — 1.2.905 — the context-free control [attributed]
 - 1.1.1/1.1.1/1.2.906 — 1.2.906 — adversarial transfer [attributed]
 - 1.1.1/1.1.1/1.2.907 — 1.2.907 — the generated negative [attributed]
+- 1.1.1/1.1.1/1.2.908 — 1.2.908 — the failure partition [attributed]
+- 1.1.1/1.1.1/1.2.909 — 1.2.909 — the harvested examination [attributed]
+- 1.1.1/1.1.1/1.2.910 — 1.2.910 — the tie-credit rubric [attributed]
+- 1.1.1/1.1.1/1.2.911 — 1.2.911 — the companion corpus [attributed]
+- 1.1.1/1.1.1/1.2.912 — 1.2.912 — coverage without retrievability [attributed]
+- 1.1.1/1.1.1/1.2.913 — 1.2.913 — the entailment conversion [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -49081,6 +49089,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/95.2.1 — 95.2.1 — Synthesis: the examination rebuilt against its solver [attributed]
 - 1.1.1/1.1.1/95.2.2 — 95.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/95.3.1 — 95.3.1 — References [attributed]
+- 1.1.1/1.1.1/96.1.1 — Paper 078 delta: the ARC paper (Clark et al.) -- the examination founded on failure: 7,787 grade-school science questions harvested from human standardized tests, partitioned by two simple solvers' joint failure into a Challenge Set and an Easy Set, published with a companion corpus of 14M science sentences no baseline can spend well enough to beat chance on the Challenge Set -- six concepts (1.2.908-1.2.913), no held concept revised, no foundation laid, no word coined, cluster AY extended (its thirteenth paper and its earliest-dated member; the founding partition of which the country's later adversarial filters are iterations; the third authorship mode, the harvested examination, beside the hand-written and crowd-written sets), the infrastructure founding weighed under Chapter 84's restated condition and declined a tenth time, cluster J weighed a twenty-fifth time and not joined (the partition's verdicts spent at construction, before any judged computation exists; the entailment conversion's scores spent inside the answering run but consulting retrieved evidence, never a reference answer, the examined scoring its own candidate; the weighing testifies on Q288 as narrowed at Chapter 84 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), no restructuring due (913 canonical concepts; Pass #42 set the next trigger at Paper 090 or 920 concepts), two claims by receipt (the house check at 96.1.3 -- thirty-seven declarations, thirty-seven pass, and the hand checks beside them; the author check at 96.1.6), queue rank 42 of the reference frontier, leg 39 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/96.1.2 — State machines stated in the [attributed]
+- 1.1.1/1.1.1/96.1.4 — Caveats, standing on the [attributed]
+- 1.1.1/1.1.1/96.1.5 — Open questions filed by this [open]
+- 1.1.1/1.1.1/96.2.1 — 96.2.1 — Synthesis: the examination founded on failure [attributed]
+- 1.1.1/1.1.1/96.2.2 — Cluster placement: cluster AY [attributed]
+- 1.1.1/1.1.1/96.3.1 — 96.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
