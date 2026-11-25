@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "96640a3a481ef0ed32d57c7d4b89758aa3311affb945681f3bd5379bd6b4c109",
+ "phext_sha256": "66ba7e6ce742863706520c979fb8fa6db72b169ab6f067548cec2529cc271f20",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -17173,7 +17173,7 @@
   },
   {
    "id": 2147,
-   "coordinate": "1.1.1/1.1.1/99.3.1",
+   "coordinate": "1.1.1/1.1.1/99.2.2",
    "claim": "99.2.2 — Cluster placement: AS extended; J weighed a twenty-eighth time",
    "status": "Unknown",
    "basis": "attributed",
@@ -17181,7 +17181,7 @@
   },
   {
    "id": 2148,
-   "coordinate": "1.1.1/1.1.1/99.4.1",
+   "coordinate": "1.1.1/1.1.1/99.3.1",
    "claim": "99.3.1 — References and the frontier",
    "status": "Unknown",
    "basis": "attributed",
