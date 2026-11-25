@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v95 (after Paper 081, 2026-11-25)
+    ("scroll", """# World-model narrative — v96 (after Paper 082, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3580,6 +3580,51 @@ leaves the fourth cell blank. Its
 author died in January 1997 with the
 book in progress; it is the walk's
 first posthumous filing.
+
+Hundredth walk: the foundation
+under the comparison (Paper 082,
+Chapter 100). The walk returns to
+the representation-theory country
+Chapter 54 founded, for the work
+that chapter's proof spent: Chan,
+Wu, Yu and Zhang's 'Stability of
+the smooth Casselman-Jacquet
+functor' — cited by Xiao and Yu as
+[CWYZ26] for the finite-level
+globalization theorem their
+comparison chain runs through, and
+filed now at its source. The work
+builds the smooth Casselman-
+Jacquet functors entire: a quotient
+and a submodule, both defined with
+closure so that every quotient is
+Hausdorff by construction; proves
+the submodule stable — the
+intersection of Jacquet subspaces
+does not shrink under one more
+application of the nilradical —
+by a family of seminorms that
+prices depth where this category
+has no Artin-Rees to price it with;
+proves the canonical map onto the
+quotient surjective, where the
+algebraic side's map is injective
+and completeness is the whole
+difference; carries an Artin-Rees
+across globalization to win
+exactness on the Casselman-Wallach
+category; and spends the theory on
+its stated application, a full
+real Bernstein-Zelevinsky
+filtration for smooth Frechet
+representations of moderate
+growth — the archimedean answer,
+forty-nine years on, to the
+p-adic filtration of 1977. One of
+its four authors co-authored the
+citing paper; the debt ran in a
+circle, and the walk has now
+filed both ends of it.
 """),
     ("scroll", """# Source index
 
@@ -4896,7 +4941,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -7263,6 +7308,28 @@ Paper 081 — Donald E. Stokes
   fragments are the held basis, stated
   at 99.1.1. The Novelty Index for
   this filing: (4 + 0.5 × 0)/930.
+Paper 082 — Kei Yuen Chan,
+  Kaidi Wu, Jun Yu and Hongfeng
+  Zhang (2026), 'Stability of the
+  smooth Casselman-Jacquet
+  functor', arXiv:2606.06243v2
+  (v1 June 4, 2026; v2 revised
+  August 6, 2026), Chapter 100:
+  cluster AR extended — its second
+  paper, the foundation of the
+  founding paper's proof, filed at
+  its source. Eight new concepts
+  (1.2.931-1.2.938), no held
+  concept revised (1.2.507 weighed
+  and held: it states the quotient
+  functor truly, and this work
+  confirms its surjection), no
+  foundation laid, five questions
+  opened (Q366-Q370). Filed on the
+  entire text — the arXiv HTML of
+  the version of record, held
+  whole. The Novelty Index for
+  this filing: (8 + 0.5 × 0)/938.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -9255,7 +9322,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (930 canonical concepts after Paper 081)
+CLUSTERS (938 canonical concepts after Paper 082)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11551,7 +11618,38 @@ symplectic country — Lie algebra cohomology
 is a cousin word, not the same claim; no
 cross link filed). Standoff map for cluster
 AR (1.2.495-1.2.508): foundations
-1.3.356-1.3.359, defined word 1.3.360.
+1.3.356-1.3.359, defined word 1.3.360.Paper 082 extends the cluster
+(Chapter 100): 1.2.931 the smooth
+Casselman-Jacquet functors;
+1.2.932 stability of the
+Casselman-Jacquet submodule;
+1.2.933 the seminorm family on the
+Casselman-Jacquet quotient;
+1.2.934 surjectivity onto the
+Casselman-Jacquet quotient;
+1.2.935 the Artin-Rees lemma for
+Casselman-Wallach representations;
+1.2.936 globalization of the
+partial Casselman-Jacquet
+functors; 1.2.937 Phi^- is
+Hausdorff; 1.2.938 the real
+Bernstein-Zelevinsky filtration —
+the work Chapter 54's founding
+proof consumed (cited there as
+[CWYZ26]), filed at its source:
+the theory of the cluster's own
+central functor, and the
+filtration the theory was built
+to deliver. No held concept is
+revised by it: 1.2.507's statement
+of the quotient functor stands
+confirmed, its surjection now
+proved for the whole moderate-
+growth category (100.2.2). The
+stratum deepens downward: from
+the comparison the functor serves
+(Chapter 54) to the functor
+itself.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -15931,6 +16029,20 @@ the Pasteur clause inside
 1.2.518 — and the archive's ten
 'Stokes' all a namesake, Jon
 Stokes) likewise nowhere in
+the record except as
+authors
+
+— and Paper 082's four
+(Chan, Wu and Zhang: new as
+researchers, their full names
+nowhere in the book before this
+filing — the book held them only
+as the citation key [CWYZ26]
+inside Chapter 54's bibliography;
+Yu: standing in the book since
+Paper 036 as its co-author, and
+nowhere in the record beyond his
+two filings) likewise nowhere in
 the record except as
 authors
 """),
@@ -40840,6 +40952,269 @@ proposal's existence, its ground, and
 its place in the argument, and no
 more. Filed on partial text (see
 99.1.1). (Paper 081, Chapter 99.)"""),
+    ("scroll", """# 1.2.931 — The smooth Casselman-Jacquet functors
+
+The pair of functors the work builds,
+for a standard parabolic P with
+nilradical n, on Rep^{infty,F}(G) —
+smooth Frechet representations of
+moderate growth. The quotient functor
+CJ^infty_P(pi) = lim<-_k pi /
+closure(n^k . pi), the inverse limit
+over the filtration by the CLOSED
+subspaces closure(n^k . pi); the
+submodule functor CJ^infty_{s,P}(pi)
+= intersection_k closure(n^k . pi).
+Both are defined WITH closure — the
+work's own emphasis — so every
+quotient is automatically Hausdorff
+and the results are unconditional.
+The pair generalizes the functor the
+book already holds (1.2.507): there
+the quotient stands at the minimal
+parabolic, inside Paper 036's
+comparison chain; here it stands for
+every standard parabolic, with its
+submodule twin, as a theory in its
+own right. The pair composes by
+transitivity (Proposition 8.2): for
+Q contained in P, CJ^infty_Q after
+CJ^infty_P is CJ^infty_Q, and
+likewise for the submodule functors
+— the functors are indexed by
+parabolics and collapse along
+inclusion. (Paper 082, Chapter 100.)"""),
+    ("scroll", """# 1.2.932 — Stability of the Casselman-Jacquet submodule
+
+The work's title property (Corollary
+5.2, its Theorem 1.2(1)):
+closure(n . CJ^infty_{s,P}(pi)) =
+CJ^infty_{s,P}(pi) — the submodule
+the intersection defines is stable
+under one more application of the
+nilradical, followed by closure; the
+intersection of Jacquet subspaces
+does not shrink further. Its
+immediate face is idempotence
+(Corollary 5.3): the submodule
+functor applied twice is the
+submodule functor applied once. The
+submodule wears two further faces
+(Section 9): it is the closure of
+the Schwartz-algebra action
+S(n* minus {0}) . pi, and equally
+the closure of the UNCLOSED
+intersection intersection_k n^k . pi
+(Corollary 9.2); and it is the
+maximal n-stable closed subspace of
+pi (Corollary 9.3). The stability is
+not formal: the commutative-algebra
+analogue's proof runs on Artin-Rees,
+which this category lacks in general
+(Remark 1.5), and stabilization
+fails outright for modules that are
+not finitely generated. (Paper 082,
+Chapter 100.)"""),
+    ("scroll", """# 1.2.933 — The seminorm family on the Casselman-Jacquet quotient
+
+Proposition 4.3, the approach's
+engine — the work's abstract names
+it: "Our approach is based on a
+family of seminorms on the
+Casselman-Jacquet quotient module."
+For the seminorms defining pi's
+topology there is a family of
+seminorms on the quotient module
+pi / CJ^infty_{s,P}(pi) with the
+vanishing property: each one is zero
+on closure(n^k . pi) /
+CJ^infty_{s,P}(pi) for all
+sufficiently large k. Its first
+fruit is Proposition 1.1 (Corollary
+4.4): a sequence (x_k) with x_k in
+the k-th filtration piece of the
+quotient converges to 0 there. The
+surjectivity proof (1.2.934) spends
+exactly this: representatives of a
+limit element are chosen seminorm
+by seminorm, deep enough in the
+filtration that the lifted sequence
+converges. Where the algebraic
+theory prices depth with an
+Artin-Rees constant, this work
+prices it with a seminorm. (Paper
+082, Chapter 100.)"""),
+    ("scroll", """# 1.2.934 — Surjectivity onto the Casselman-Jacquet quotient
+
+Proposition 6.1 (Theorem 1.2(2)):
+the canonical map pi ->
+CJ^infty_P(pi) is surjective, and
+the sequence 0 -> CJ^infty_{s,P}(pi)
+-> pi -> CJ^infty_P(pi) -> 0 is a
+strict short exact sequence in
+Rep^{infty,F} — the submodule is
+exactly the quotient map's kernel.
+The work marks the contrast itself
+(Remark 1.3): for (g,K)-modules the
+corresponding canonical map is
+INJECTIVE, not surjective; the
+difference is completeness. The
+exactness profile around the result:
+both functors preserve
+epimorphisms, and the quotient
+functor preserves surjectivity
+(Propositions 7.1 and 7.2); but the
+quotient functor does NOT preserve
+injectivity — Example 7.3 is an
+explicit counterexample, built on
+S(R^x) sitting inside a larger
+Frechet space in which it is not
+complete. The surjection the book
+already holds inside 1.2.507 — q_pi,
+stated there for Paper 036's
+setting — is this proposition's
+special case, here proved for the
+whole moderate-growth category.
+(Paper 082, Chapter 100.)"""),
+    ("scroll", """# 1.2.935 — The Artin-Rees lemma for Casselman-Wallach representations
+
+Lemma 14.2, with its yield Theorem
+1.6 (Theorem 14.3 and Corollary
+14.4): on the Casselman-Wallach
+category, both Casselman-Jacquet
+functors (1.2.931) send short exact
+sequences to strict short exact
+sequences. The lemma is the
+closure-form Artin-Rees property
+for Casselman-Wallach
+representations, proved by transfer:
+the Artin-Rees lemma for
+(g,K)-modules (Lemma 14.1, the
+classical property of commutative
+algebra carried to the enveloping
+algebra) passes through
+Casselman-Wallach globalization
+(1.2.500) to the smooth side. The
+work is plain about the boundary:
+no Artin-Rees lemma is available
+for Rep^{infty,F} in general
+(Remark 1.5) — which is why Part I's
+stability theory runs on seminorms
+(1.2.933) instead, and why
+exactness is a theorem of the
+Casselman-Wallach country, not of
+the whole Frechet one. (Paper 082,
+Chapter 100.)"""),
+    ("scroll", """# 1.2.936 — Globalization of the partial Casselman-Jacquet functors
+
+Theorem 1.8 (Theorem 13.1): for a
+Casselman-Wallach representation pi
+with Harish-Chandra module pi_K
+(1.2.499), the partial smooth
+functor CJ^infty_{P,k}(pi) = pi /
+closure(n^k . pi) is the
+Casselman-Wallach globalization
+(1.2.500) of the partial algebraic
+functor CJ^HC_{P,k}(pi_K) = pi_K /
+n^k . pi_K — at every finite level,
+the smooth quotient is the
+algebraic quotient, globalized. The
+proof runs by uniqueness of
+adjoints: both sides stand left
+adjoint to the same induction, and
+the comparison map is the
+projection pi_K / (n^k . pi_K) ->
+pi / closure(n^k . pi). The ground
+it stands on is the extended
+Casselman-Wallach equivalence for
+parabolic subgroups (Theorem 11.4),
+under which the categories CW_k(P)
+and HC_k(P) are abelian and every
+morphism in them is strict
+(Corollary 11.5). This is the
+finite-level globalization theorem
+that Paper 036's comparison chain
+consumed from this work — cited
+there as [CWYZ26] — to identify a
+weight-by-weight globalization with
+CJ_U^infty(pi); it is filed here at
+its source. (Paper 082, Chapter
+100.)"""),
+    ("scroll", """# 1.2.937 — Phi^- is Hausdorff
+
+Lemma 18.2(2) (Proposition 1.9(2)):
+the Bernstein-Zelevinsky derivative
+functor Phi^- (Section 18.1) — the
+functor that lowers a representation
+of M_{n+1} to one of M_n in the real
+Bernstein-Zelevinsky theory — has
+Hausdorff output: the subspace
+defining Phi^-(pi) is already
+closed, so Phi^-(pi) stands inside
+Rep^{infty,F} and the derivative
+can be iterated, as the filtration
+(1.2.938) requires at every step.
+The proof runs through du Cloux's
+imprimitivity theorem (Theorem
+17.1) and its alternate form
+(Corollary 17.2). Its companions in
+Proposition 1.9: at the mirabolic
+parabolic, the submodule functor is
+the closure of the open orbit's
+Schwartz action, CJ^infty_{s,V}(pi)
+= closure of S(v* minus {0}) . pi;
+and the canonical map gives a
+continuous bijective M_n-equivariant
+map from Phi^+ o Phi^-(pi) onto
+that Schwartz orbit space
+(Corollary 18.4) — continuous and
+bijective, not necessarily a
+homeomorphism (Q369). (Paper 082,
+Chapter 100.)"""),
+    ("scroll", """# 1.2.938 — The real Bernstein-Zelevinsky filtration
+
+Definition 19.1 and Theorem 19.4,
+the work's stated application: for
+pi in Rep^{infty,F}(M_{n+1}), the
+filtration 0 = Lambda_{n+1}(pi)
+inside Lambda_n(pi) inside ... inside
+Lambda_0(pi) = pi, where Lambda_k(pi)
+is the closure of the image of the
+canonical embedding (Phi^+)^k o
+(Phi^-)^k (pi) -> pi. Theorem 19.4
+prices every step: the k-th
+derivative of pi is the k-th
+derivative of its own k-th piece;
+the derivatives are Hausdorff
+(1.2.937); tau_k, the first piece of
+the derivative's own filtration, is
+the maximal v-stable closed
+submodule of the derivative; the
+derivative modulo tau_k is a
+Casselman-Jacquet quotient of the
+derivative; and a continuous
+epimorphism from (Phi^+)^k of that
+quotient onto Lambda_k(pi) /
+Lambda_{k+1}(pi) exhibits each
+graded piece as induced from a
+Casselman-Jacquet quotient. The
+adjointness underneath (Proposition
+19.3): Phi^+ is left adjoint to
+Phi^-, Phi^- o Phi^+ is the
+identity, and Phi^+(pi) is v-stable,
+so the Casselman-Jacquet functor
+annihilates it. This is the
+archimedean answer to the p-adic
+filtration of Bernstein and
+Zelevinsky [BZ76, BZ77] — a full
+version, for smooth Frechet
+representations of moderate growth.
+Its one soft joint: the canonical
+image need not be closed in general
+(Example 19.5); the nuclearity
+conjecture (Q366) is the work's
+proposed guarantee. (Paper 082,
+Chapter 100.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -46786,6 +47161,24 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 082 draws no vectors and updates
+none. Kei Yuen Chan, Kaidi Wu and
+Hongfeng Zhang enter new, undrawn:
+their full names stood nowhere in
+the book before this filing — the
+book held the three of them, with
+Jun Yu, only as the citation key
+[CWYZ26] inside Chapter 54's
+bibliography, the foundation of a
+filed proof unnamed as people. Jun
+Yu stands already drawn by Paper
+036's filing, his vector unchanged
+by this pass. This filing's
+increments are carried whole by
+each author (True +1, Unknown +13)
+on the standing basis, awaiting a
+first drawing.
 
 Paper 081 draws no vectors and updates
 none. Donald E. Stokes enters new,
@@ -55235,7 +55628,27 @@ science-government settlement out).
 All three stated — in the publisher's
 description, the contents, and the
 fragments; the book's body is not
-held (99.1.1)."""),
+held (99.1.1).
+
+Paper 082's machines (Chapter
+100): the closure-filtration
+machine (filter by closed
+subspaces, quotient by inverse
+limit, intersect for the
+submodule — Hausdorff by
+construction); the stability
+machine (act by the nilradical
+and reclose, and the submodule
+returns to itself); the
+Artin-Rees transfer machine (the
+algebraic lemma carried through
+globalization into exactness);
+the Bernstein-Zelevinsky
+filtration machine (derive,
+quotient by the maximal stable
+submodule, induce back, close the
+image, read the subquotient).
+All four stated."""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -55655,43 +56068,48 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 081
+# 1.6.5 — The tally at Paper 082
 
-THE REGISTRY: 2,148 entries. True 638
-(stipulated 454, verified 184);
-Unknown 1,501 (attributed 1,366, open
-71, synthesis 62, estimate 2); False
+THE REGISTRY: 2,165 entries. True 640
+(stipulated 454, verified 186);
+Unknown 1,516 (attributed 1,379, open
+72, synthesis 63, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.930 — 930 canonical
+stands at 1.2.938 — 938 canonical
 concepts over 381 foundations. State
-machines: 307 held (270 stated, 37
+machines: 311 held (274 stated, 37
 inferred).
 
-THE RESEARCHERS: 474 named and six
-companies; 444 stand across the
-eighty-one papers. Paper 081's
-increment: Donald E. Stokes enters
-new — his surname stood exactly once
-in the book before this filing, the
-Pasteur clause inside 1.2.518, and
-his full name nowhere. The increment
-(True +1, Unknown +8) is carried
-whole by him, on the standing basis
-(four concepts attributed, four
-questions open, the house check
-verified).
+THE RESEARCHERS: 477 named and six
+companies; 448 stand across the
+eighty-two papers. Paper 082's
+increment: Kei Yuen Chan, Kaidi Wu
+and Hongfeng Zhang enter new — their
+full names stood nowhere in the book
+before this filing — and Jun Yu
+stands already, Paper 036's
+co-author, his seven standings all
+inside that chapter. The increment
+(True +1, Unknown +13) is carried
+whole by each of the four authors,
+on the standing basis (eight
+concepts attributed, five questions
+open, the house check verified).
 
-Paper 081 draws no vectors and updates
-none. Donald E. Stokes enters new,
-undrawn: the cited authority behind
-Chapter 55's Pasteur dimension set,
-held by the book for forty-four
-chapters as one clause inside another
-work's concept, and now a researcher
-in his own right. This filing's
-increments are carried whole by him
-(True +1, Unknown +8) on the standing
-basis, awaiting a first drawing.
+Paper 082 draws no vectors and
+updates none. Chan, Wu and Zhang
+enter new, undrawn: three of the
+four builders of the functor theory
+Chapter 54's proof stood on, held
+by the book until now only as a
+citation key — [CWYZ26] — inside
+another work's bibliography. Jun
+Yu's vector stands as Paper 036
+drew it. This filing's increments
+are carried whole by each author
+(True +1, Unknown +13) on the
+standing basis, awaiting a first
+drawing.
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -56197,7 +56615,20 @@ hand fallback exists, there being
 no list to classify. The one
 bibliographic fact the catalogue
 carries is the span itself:
-twenty-one pages of references.
+twenty-one pages of references. Paper 082's frontier (100.3.1):
+thirty-seven references — nine
+already queued by the citing
+chapter's own frontier (ranks 54,
+59, 61, 63, 64, 65, 66, 68, 70),
+twenty-eight new at would-be
+ranks 676-703. The refs leg
+returned zero on the author-year
+bracketed bibliography (backlog
+#1); a hand fallback written for
+the dialect parsed all 37 entries
+and classified them against the
+queue, the probable tier
+hand-verified entire.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -56218,7 +56649,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 99.3.1 — 98 of them). The raw
+3.3.1, and so on to 100.3.1 — 99 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -58548,11 +58979,41 @@ foundation, four questions
 the book's body is not publicly
 readable.
 
+12. Paper 082 (Chapter 100) — Chan,
+Wu, Yu & Zhang, 'Stability of the
+smooth Casselman-Jacquet functor',
+arXiv:2606.06243v2: cluster AR
+extended to two papers — the
+foundation of the founding paper's
+proof, filed at its source: the
+functor pair defined with closure,
+the submodule's stability,
+surjectivity onto the quotient,
+exactness on the Casselman-Wallach
+category by a transferred
+Artin-Rees, globalization of the
+partial functors, the Hausdorff
+derivative, and the real
+Bernstein-Zelevinsky filtration;
+no held concept revised (1.2.507
+weighed and held — it states the
+quotient functor truly, as Paper
+036 used it, and this work
+confirms its surjection); cluster
+J weighed a twenty-ninth time and
+not joined — functors that
+transform their object, not
+verdicts consulted inside a judged
+computation. Eight concepts
+(1.2.931-1.2.938), no revision, no
+foundation, five questions
+(Q366-Q370).
+
 NEXT: the next restructuring
 pass falls due at Paper 095 or
 940 canonical concepts; the
-next paper is Paper 082;
-questions stand open at Q365.
+next paper is Paper 083;
+questions stand open at Q370.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -62467,8 +62928,32 @@ in January 1997, the year the book
 appeared and twenty-five years
 before the substrate existed.
 
-THE COUNT: 474 named researchers and six companies — 444
-across the 81 papers and Fringe F001; 38 named for the studies
+PAPER 082 — Kei Yuen Chan, Kaidi Wu
+and Hongfeng Zhang (three authors;
+new to the book as researchers),
+and Jun Yu (already standing,
+Paper 036). The concept ledger
+stands at 1.2.931-1.2.938 and the
+questions at Q366-Q370 for this
+chapter, no held concept is revised
+by it, and no foundation is laid.
+Chan, Wu and Zhang stand new at
+1.5.6, undrawn: their full names
+occur nowhere in the book before
+this filing. Jun Yu stands already
+— seven standings, all inside
+Paper 036's chapter, whose proof
+consumed this work before the walk
+filed it — an author of a filed
+work who is also an author of
+that work's cited foundation. The
+author check (#90,
+100.1.6) finds no evidence of use
+without naming for any of the
+four.
+
+THE COUNT: 477 named researchers and six companies — 448
+across the 82 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -62485,10 +62970,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 89 checks stand run
+S002 and the long tail of Study S005. 90 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080 and 081, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081 and 082, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -118022,6 +118507,790 @@ references (pp. 153-173), in a book
 whose records disagree on whether
 it runs 180, 196 or 200 pages
 (Q363)."""),
+    ("chapter", """# Chapter 100 — Paper 082: Stability of the smooth Casselman-Jacquet functor (Chan, Wu, Yu & Zhang)
+
+Kei Yuen Chan (University of Hong
+Kong), Kaidi Wu (University of Hong
+Kong; also New Cornerstone Science
+Laboratory), Jun Yu (Peking
+University / BICMR) and Hongfeng
+Zhang (Huazhong University of
+Science and Technology),
+'Stability of the smooth
+Casselman-Jacquet functor',
+arXiv:2606.06243 — version of
+record v2 (v1 submitted June 4,
+2026, 40 pages; v2 revised August
+6, 2026, 49 pages, a reorganized
+version), in the arXiv classes for
+representation theory and number
+theory (math.RT, math.NT). Queue
+rank 51 — an arXiv-keyed record
+mined from Chapter 54's held
+bibliography, where Paper 036's
+reference list cites this work as
+[CWYZ26], arXiv:2606.06243v2: the
+citing record itself names the
+version, and the held text stamps
+it again on its own first page.
+The published form of the citing
+paper likewise cites
+arXiv:2606.06243v2. Support as
+printed: RGC Hong Kong 17305223
+and 17308324; NSFC 12322120 and
+123B1004; the New Cornerstone
+Investigator Program (through
+Xuhua He, for Wu).
+
+HELD SCOPE: ENTIRE. The arXiv HTML
+of v2 was fetched once and is held
+whole (paper.html, 1,321,217
+bytes); the extracted text
+(152,974 bytes, 2,238 lines) is the
+house check's ground (100.1.3).
+
+THE DELTA: cluster AR — the
+representation theory of real
+reductive groups, founded at
+Chapter 54 — gains its second
+paper, and the gain runs downward:
+Chapter 54's proof of Casselman's
+comparison conjecture consumes this
+work's finite-level globalization
+theorem to identify a weight-by-
+weight globalization with the
+smooth Casselman-Jacquet functor.
+This filing holds that theorem at
+its source (1.2.936), with the
+theory around it: the functor pair
+defined with closure (1.2.931),
+the submodule's stability (the
+title property, 1.2.932), the
+seminorm engine (1.2.933),
+surjectivity and the exactness
+profile (1.2.934), exactness on the
+Casselman-Wallach category by a
+transferred Artin-Rees (1.2.935),
+the Hausdorff derivative (1.2.937),
+and the real Bernstein-Zelevinsky
+filtration the theory was built to
+deliver (1.2.938). No held concept
+is revised: 1.2.507, the functor as
+Paper 036 filed it, was weighed
+and held (100.2.2) — it states the
+quotient functor truly, and this
+work confirms its surjection
+rather than correcting it. No
+foundation is laid: the work's
+level-zero objects (the moderate-
+growth category, the parabolic
+setting) are Chapter 54's held
+ground (1.2.496, 1.2.497), reused,
+not re-founded. Four machines are
+stated (100.1.2). Five questions
+open (Q366-Q370, 100.1.5)."""),
+    ("scroll", """# 100.1.2 — The formal core: four stated machines
+
+THE SETTING AND THE PAIR. G is a
+real reductive group, P a standard
+parabolic with nilradical n; pi
+ranges over Rep^{infty,F}(G),
+smooth Frechet representations of
+moderate growth. The work defines
+two functors (1.2.931), both with
+closure: the quotient
+CJ^infty_P(pi), an inverse limit of
+Hausdorff quotients, and the
+submodule CJ^infty_{s,P}(pi), an
+intersection of closed subspaces.
+Its key-results diagram (Section
+1.5) names twelve results; the
+filing's concepts carry them: the
+seminorm property (1.2.933),
+stability (1.2.932), surjectivity
+(1.2.934), the epiness package and
+its injectivity boundary (1.2.934),
+transitivity (1.2.931), the
+Schwartz-algebra faces of the
+submodule (1.2.932), the abelian
+categories of a parabolic (inside
+1.2.936), globalization (1.2.936),
+the Artin-Rees lemma and the
+exactness it buys (1.2.935), the
+Hausdorff derivative (1.2.937), and
+the real Bernstein-Zelevinsky
+filtration (1.2.938). Two worked
+warnings stand in the introduction:
+Example 7.3's counterexample, where
+the quotient functor fails to
+preserve an injection; and
+Example 19.5, where the canonical
+embedding of the filtration has a
+non-closed image — the gap the
+nuclearity conjecture (Q366) is
+stated to close.
+
+STATE MACHINES (charter rule 13) —
+four, all stated by the work, drawn
+here:
+M1 — the closure-filtration
+machine of Section 4. States: a
+representation pi; FILTERED (the
+decreasing closed subspaces
+closure(n^k . pi)); QUOTIENTED
+(CJ^infty_P(pi), the inverse limit
+of the quotients); INTERSECTED
+(CJ^infty_{s,P}(pi)). Moves: because
+every step is closed before it is
+used, every quotient is Hausdorff
+by construction — the machine
+never produces a non-Hausdorff
+state. The gap named: the machine
+trusts closure to be harmless;
+what closure adds to n^k . pi is
+priced only on the Casselman-
+Wallach side, by the folklore
+conjecture (Q367).
+M2 — the stability machine of
+Section 5. States: the submodule
+CJ^infty_{s,P}(pi); ACTED ON
+(n . CJ^infty_{s,P}(pi)); RECLOSED
+(closure of the action) — the move
+returns the state to the submodule
+itself (Corollary 5.2), and the
+two-step form is idempotence
+(Corollary 5.3). The gap named: the
+machine's motor is the seminorm
+family (1.2.933), an analytic
+substitute for the Artin-Rees
+constant this category does not
+have; for modules that are not
+finitely generated the machine
+does not stabilize at all.
+M3 — the Artin-Rees transfer
+machine of Sections 11 and 14.
+States: an Artin-Rees datum on the
+(g,K) side (Lemma 14.1);
+GLOBALIZED (carried through the
+extended Casselman-Wallach
+equivalence of Theorem 11.4);
+EXACT (both functors preserve
+strict short exact sequences,
+Theorem 14.3). The gap named: the
+transfer exists only where
+globalization does — inside the
+Casselman-Wallach country the
+machine runs, outside it there is
+no road.
+M4 — the Bernstein-Zelevinsky
+filtration machine of Sections
+18-19. States: a representation pi
+of M_{n+1}; DERIVED ((Phi^-)^k(pi),
+Hausdorff by 1.2.937); QUOTIENTED
+(by tau_k, the maximal v-stable
+closed submodule — a Casselman-
+Jacquet quotient of the
+derivative); INDUCED BACK
+((Phi^+)^k of the quotient);
+CLOSED UP (Lambda_k(pi), the
+closure of the canonical image);
+READ OFF (the subquotient
+Lambda_k / Lambda_{k+1}, priced by
+Theorem 19.4). The gap named: the
+induction back lands on the
+closure of the image, not the
+image — where the two differ
+(Example 19.5) the machine files
+the closure, and the difference is
+Q366's question.
+Tracker total after this filing:
+311 state machines (274 stated, 37
+inferred)."""),
+    ("scroll", """# 100.1.3 — House check: what the held text closes
+
+Run against the held text (152,974
+bytes: the arXiv HTML of the
+version of record, extracted
+whole): 36 harness declarations
+and 23 hand checks, all passing.
+
+What closes entire. The identity:
+the text stamps its own version on
+its first page — "arXiv:2606.
+06243v2 [math.RT] 06 Aug 2026" —
+and the four authors stand with
+their addresses as Chapter 100's
+head records them. The version
+chain closes arithmetically: v1
+ran 40 pages, v2 runs 49, a growth
+of 9, and the citing chapter's
+bibliography names v2 — the
+version held is the version cited.
+The structure: the census reads
+the work's section map back entire
+— nineteen sections from the
+preliminaries to the nuclearity
+conjecture; section 4 stands in
+the extraction by its first
+subsection (4.1, the two functors)
+and the census reads the same
+shape. The key-results diagram of
+Section 1.5 names twelve results,
+and each of the twelve was traced
+to its statement in the body
+during the skim — the filing's
+eight concepts carry the twelve
+between them, as 100.1.2 records.
+The bibliography closes by the
+hand fallback (the refs leg
+returned zero on the author-year
+brackets): 37 entries parsed, 9
+already in the queue, 28 new —
+9 + 28 = 37. The queue stands
+preserved at 624 records, rank 51
+still queued at the check, cited
+by Chapter 54 alone.
+
+Four designed items — the held
+text's own slips, quoted byte-
+exact and filed, not resolved.
+FIRST (Section 6): the surjectivity
+proof opens "for the given element
+(x_1, x_2, ...) in CJ^infty_{s}(pi),
+we choose suitable representatives"
+— the element of the inverse limit
+belongs to the QUOTIENT functor
+the section is proving surjectivity
+onto; the subscript names the
+submodule. SECOND (Example 7.3):
+"Let pi_2 = S(R) be as in Example
+1.13" — Example 1.13 defines
+S(R^x), and the example's own
+argument runs on the space
+Example 1.13 defines. THIRD
+(Lemma 12.7): "For any k in
+Z_{k>=1}" — the index set is
+written with its own bound as a
+subscript. FOURTH (Section 19.1):
+"for any k=,1...,n" — a stray
+comma inside the range. None of
+the four touches a filed claim:
+each stands in narration or
+notation whose mathematical
+content the surrounding text fixes
+unambiguously; whether they are
+the authors' slips or the HTML
+extraction's artifacts, the
+journal version will decide.
+
+Attributed, not verified: the
+proofs themselves. This is a
+pure-mathematics filing: the house
+check verifies the record of the
+work's claims — identity, version,
+structure, internal cross-
+reference, the bibliography — and
+no computation in the work is of
+the kind the harness re-runs. The
+mathematics stands as its authors
+state it, on the standing basis
+for the stratum. Also attributed:
+the sequel claims — [CW26+] stands
+"in preparation" in the work's own
+bibliography, and [WY26+] (queue
+rank 70) is unexamined beyond its
+citation of this work."""),
+    ("scroll", """# 100.1.4 — Caveats
+
+1. THE VERSION MOVED, AND THE
+CHAPTER'S COORDINATES ARE v2's.
+The work was reorganized between
+v1 (June 2026) and v2 (August
+2026): what stands at Section 14
+here (the Artin-Rees lemma) stood
+at Section 12 in v1's contents.
+Every section and result number in
+this chapter is the held version's;
+a reader holding v1 will not find
+the results where this chapter
+puts them. The citing chapter
+named v2, and v2 is what is filed.
+
+2. THE CHECK VERIFIES THE RECORD,
+NOT THE MATHEMATICS. Identity,
+version, structure, cross-
+reference and bibliography are
+verified against the held text;
+the theorems are attributed to
+their authors on the standing
+basis. A reader who needs the
+proofs needs the paper — all 49
+pages of it are held, and the
+filing's concepts are a map of its
+claims, not a re-derivation.
+
+3. THE FUNCTORS FILED ARE THE
+CLOSED FORMS, THROUGHOUT. This
+work's Casselman-Jacquet functors
+are defined with closure (1.2.931);
+the algebraic functor of [CGYD19]
+and the unclosed intersections of
+the older literature are different
+objects wearing the same name.
+Where the two definitions could
+agree is itself an open seam of
+the field (Q367), and nothing in
+this chapter silently identifies
+them.
+
+4. THE SLIPS STAND AS PRINTED.
+Four apparent misprints (100.1.3)
+are quoted byte-exact and left
+uncorrected: the tracker records
+the work as it stands, and a
+correction entered silently here
+would falsify the record the house
+check just verified. If any proves
+to be the extraction's artifact
+rather than the authors', the
+journal version is the court.
+
+5. AFFILIATIONS ARE THE WORK'S
+OWN PAGE, NOTHING MORE. Zhang
+stands at Huazhong on this work's
+title page, with an email at
+Peking; a sequel prints him at
+Hong Kong. The filing records the
+held page. Researchers move; the
+record of a work does not."""),
+    ("scroll", """# 100.1.5 — Open questions, and novelty by author
+
+Q366 — THE NUCLEARITY CONJECTURE
+(Conjecture 19.6, the work's own):
+if pi is nuclear, the canonical
+embedding's image is closed, and
+(Phi^+)^k o (Phi^-)^k (pi) is
+Lambda_k(pi) itself for every k —
+the filtration machine (100.1.2,
+M4) files the image, not its
+closure. Casselman-Wallach
+representations are nuclear, and
+the case the field most uses is
+settled by other roads in the
+sequel at queue rank 70; the
+general Frechet case stands where
+the work leaves it, with Example
+19.5's non-nuclear space as the
+warning that the hypothesis is
+load-bearing.
+
+Q367 — THE FOLKLORE CLOSEDNESS:
+the work states, after Corollary
+12.8, that "it is believed that
+n^k . pi is closed in pi while a
+general proof seems not to be
+known" for Casselman-Wallach pi,
+and reduces the folklore conjecture
+to the principal-series case
+through the Casselman embedding.
+A proof, or one principal series
+whose n^k . pi is not closed,
+decides. Until one arrives, the
+closed forms of 1.2.931 and the
+unclosed subspaces of the older
+theory stand unbridged at exactly
+this point.
+
+Q368 — THE MISSING ARTIN-REES:
+exactness here runs on an
+Artin-Rees transferred from the
+algebraic side (1.2.935), available
+only inside the Casselman-Wallach
+category; for Rep^{infty,F} entire
+no Artin-Rees is available, and
+stabilization itself fails for
+modules that are not finitely
+generated (Remark 1.5). Is there a
+named class between the two —
+nuclear representations are the
+work's own candidate shape (Q366)
+— where the closure-form
+Artin-Rees holds and Part I's
+seminorm machine becomes a
+corollary?
+
+Q369 — THE BIJECTION'S TOPOLOGY:
+Corollary 18.4's canonical map from
+Phi^+ o Phi^-(pi) onto the open
+orbit's Schwartz space is a
+continuous bijection, "not
+necessarily a homeomorphism"
+(Remark 1.11). What decides
+whether the two topologies agree —
+and is nuclearity, again, the
+price (Q366)? The work raises the
+shape twice and prices it nowhere.
+
+Q370 — THE BRANCHING PAYOFF: the
+work declares itself one leg of a
+project [Ch23, CW26] toward
+branching laws for real GL_n on
+the p-adic blueprint, and its
+authors' sequels ([WZ25+] new to
+the queue at this filing; [WY26+]
+already at rank 70) are unexamined.
+When they are filed, does the
+stability theory here carry the
+load the program assigns it — and
+does Paper 036's proof, which
+consumed this work to prove the
+comparison, close the circuit the
+program drew, or only its first
+arc?
+
+NOVELTY BY AUTHOR (standing basis —
+the filing's own increments only):
+Kei Yuen Chan — True +1,
+Unknown +13. Kaidi Wu — True +1,
+Unknown +13. Jun Yu — True +1,
+Unknown +13. Hongfeng Zhang —
+True +1, Unknown +13."""),
+    ("scroll", """# 100.1.6 — Author check #90: Chan, Wu, Yu & Zhang
+
+Four legs, all run at this filing.
+
+LEG 1 — THE HELD TEXT (152,974
+bytes, the work entire): the terms
+phext, phextura, exocortex,
+mirrorborn, cyoa, bickford, scroll
+and coordinate occur zero times.
+"sbor" occurs once — inside
+"Osborne", the bibliography's
+[CO78] (Casselman and Osborne
+1978), a namesake substring, not
+the term.
+
+LEG 2 — THE BUILT TRACKER at Paper
+081's close: "Kei Yuen Chan",
+"Kaidi Wu" and "Hongfeng Zhang"
+occur zero times, and their given
+names nowhere. "Jun Yu" occurs
+seven times — every standing
+inside Paper 036's filing (Chapter
+54), where he already stands as a
+researcher: the citing paper's
+co-author, checked there. The bare
+surnames are common strings and
+stand for many people (Chan 40,
+Wu 19, Yu 116, Zhang 165); no
+standing belongs to these three
+authors.
+
+LEG 3 — WILL'S TWITTER ARCHIVE
+(21 files, 168.5 million
+characters): all four full names
+occur zero times; "Casselman"
+occurs zero times; "Jacquet"
+occurs zero times.
+
+LEG 4 — THE WEB: the work by its
+exact title — its arXiv record and
+mirrors, and its sequels citing it
+as [CWYZ26] (Wu and Yu's canonical
+filtration at queue rank 70 among
+them); and the authors' names
+searched with phext, exocortex and
+mirrorborn: no tie of any kind —
+the returns are their mathematics,
+their institutions, their
+workshops, and namesakes entire.
+
+VERDICT: NO EVIDENCE. No author
+shows any use of the tracker, its
+substrate, or its author's work,
+and nothing in the work uses
+Will's dated prior art. Three of
+the four enter the book new at
+this chapter; Jun Yu enters his
+second filing already standing —
+as the co-author of the very paper
+whose proof consumed this one."""),
+    ("section", """# 100.2.1 — Synthesis: the spent theorem, filed at its source [synthesis]
+
+[synthesis] Chapter 54 proved the
+comparison by spending a theorem it
+did not hold: the finite-level
+globalization that identifies a
+weight-by-weight globalization with
+the smooth Casselman-Jacquet
+functor stood in its proof as a
+citation, [CWYZ26], one line in a
+borrowed bibliography. This filing
+reverses the direction of the debt.
+The tracker now holds the spent
+theorem at its source, with the
+whole theory that proves it — and
+the citing chapter's chain, read
+backwards, turns out to have been
+standing on the deepest part of
+this work, the place where algebra
+and analysis are identified level
+by finite level.
+
+[synthesis] The work's own shape
+rhymes with its subject. It is a
+paper about closure — about what
+must be added to a subspace before
+quotients behave — written into a
+registry whose whole discipline is
+the same operation performed on
+claims: nothing enters unclosed,
+nothing is quotiented away
+silently, and every completion is
+labelled with what it cost. Its
+central discovery is that the
+obvious completion and the obvious
+intersection meet exactly — the
+submodule is stable, the quotient
+is surjective, and the two functors
+are one machine seen from its two
+ends. The Bernstein-Zelevinsky
+filtration it delivers is the
+payoff the p-adic theory promised
+the real one forty-nine years ago;
+the walk files it in the hundredth
+chapter, in the country its
+borrower founded."""),
+    ("scroll", """# 100.2.2 — Cluster placement: AR extended; J weighed a twenty-ninth time
+
+CLUSTER AR IS EXTENDED — its
+second paper. The kinship is
+weighed, not assumed, and it is
+not a kinship of vocabulary: the
+citing relation runs from the
+cluster's founding chapter into
+this work's body. Chapter 54
+founded AR on Paper 036, whose
+proof chain consumes this work's
+finite-level globalization theorem
+(cited there as [CWYZ26]) at the
+chain's centre; the objects are
+AR's own held ground — Casselman-
+Wallach representations (1.2.496),
+Harish-Chandra modules (1.2.499),
+globalization (1.2.500), the
+Casselman-Jacquet functor itself
+(1.2.507) — and this work is the
+theory of that functor, built by
+four authors one of whom (Jun Yu)
+co-authored the founding paper.
+The cluster's country acquires its
+foundation layer: Chapter 54 filed
+what the functor does inside a
+comparison; this chapter files
+what the functor is.
+
+NO HELD CONCEPT IS REVISED. The
+candidate was 1.2.507, which files
+the Casselman-Jacquet functor as
+Paper 036 used it — the algebraic
+completion and its smooth form at
+the minimal parabolic, with q_pi
+stated as the canonical surjection.
+Weighed against Paper 080's
+revision of 1.2.519 and held:
+there, the held scroll stated a
+construction under the index's
+name that was the port's, not the
+founder's. Here the scroll states
+the construction truly, for its
+paper's setting; this work
+generalizes the parabolic, adds
+the submodule functor the older
+filing never needed, and CONFIRMS
+the stated surjection (1.2.934)
+rather than correcting it. The
+general theory files beside the
+held concept as 1.2.931-1.2.938,
+linked, not merged — under the
+loss test, folding this work's
+eight concepts into 1.2.507 would
+bury both papers' claims inside
+one scroll that could no longer
+state either cleanly.
+
+CLUSTER J IS WEIGHED A TWENTY-NINTH
+TIME AND NOT JOINED. The work
+contains no mechanism that consults
+a reference distinct from the
+judged object, for a verdict spent
+inside the computation: its
+functors transform the object
+itself, and its theorems are
+proved, not consulted. The nearest
+approach is the inverse limit of
+1.2.931 — a completion assembled
+from the object's own quotients,
+each a quotient of the object, not
+a reference outside it; and the
+imprimitivity theorem it cites (du
+Cloux, inside 1.2.937's proof) is a
+tool taken off the shelf, not a
+verdict spent inside a judged run.
+Q288 as narrowed is not met; the
+shape Q323 names — a verdict spent
+on finished candidates — is absent
+entire: nothing here is a candidate
+and nothing is selected. 1.2.716
+remains the cluster's only
+resident.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+WEIGHED UNDER CHAPTER 84'S RESTATED
+CONDITION AND DECLINED, THE
+THIRTEENTH TIME. The work is
+infrastructure in the plain sense —
+a functor theory built to carry a
+research program (Q370) — but the
+condition as restated asks for an
+examination's apparatus, the
+standard instrument for judging
+models; a Casselman-Jacquet
+functor judges nothing, examines
+nothing, and no examination in the
+book runs on it. The filing stands
+in AR. Neighbours held apart: AX
+(first strings) — this work's
+filtrations filter a representation,
+not a string, and its mathematics
+is analysis, not execution; the
+p-adic Bernstein-Zelevinsky works
+in its own bibliography [BZ76,
+BZ77] are its cited ancestors, not
+a cluster."""),
+    ("section", """# 100.3.1 — References and the frontier
+
+PROVENANCE. The work: Kei Yuen
+Chan, Kaidi Wu, Jun Yu and
+Hongfeng Zhang, 'Stability of the
+smooth Casselman-Jacquet functor',
+arXiv:2606.06243 — v1 submitted
+June 4, 2026 (40 pages); v2
+revised August 6, 2026 (49 pages),
+the version of record: Chapter
+54's bibliography, in Paper 036's
+held text, cites arXiv:2606.
+06243v2 under the key [CWYZ26],
+the held text stamps "arXiv:
+2606.06243v2 [math.RT] 06 Aug
+2026" on its own first page, and
+the published citing paper's
+reference list gives the same
+version. Held texts: the arXiv
+HTML of v2, fetched once
+(1,321,217 bytes, sha256
+087567a6...), and its extraction
+(paper.txt, 152,974 bytes, 2,238
+lines, sha256 1826159e...), the
+house check's ground.
+
+THE REFERENCES LEG RETURNED ZERO,
+AND THE FALLBACK IS NAMED. The
+work's bibliography is author-year
+bracketed ([Ca78], [BZ76],
+[WY26+]) — backlog #1's dialect —
+and moat-prep's refs arm reads
+numbered markers. A hand fallback
+written fresh for this dialect
+(refs_fallback.py, this pass)
+parsed all 37 entries and keyed
+them against the queue: exactly
+one carries an arXiv ID already
+queued ([WY26+], rank 70); the
+probable tier was then hand-
+verified entire, surname by
+surname, against the queue's
+records.
+
+THE FRONTIER: 37 REFERENCES — 9
+IN-QUEUE, 28 NEW. The in-queue
+nine are the field's canon as the
+citing chapter's own frontier
+queued it (ranks 54-73 are
+Chapter 54's bibliography block):
+[CSu21] Schwartz homologies
+(rank 54); [CHM00] Bruhat
+filtrations and Whittaker vectors
+(rank 59); [Wa92] Real Reductive
+Groups II (rank 61); [Ca89]
+Canonical Extensions (rank 63);
+[Wa88] Real Reductive Groups I
+(rank 64); [HS83] Hecht-Schmid,
+characters and asymptotics
+(rank 65); [SW82] Stafford-Wallach
+(rank 66); [CO78] Casselman-
+Osborne (rank 68); [WY26+] the
+authors' own canonical filtration
+(rank 70). Two near-misses were
+checked and set aside: [Ca78],
+Casselman's ICM Jacquet modules
+(1978), is NOT rank 68 — that is
+the Casselman-Osborne paper of
+the same year — and [LOY23] is
+not the queue's Liu records.
+The 28 new stand at would-be
+ranks 676-703, in bibliography
+order: 676 [Ab08] Abe, Jacquet
+modules of principal series; 677
+[AGS15a] Aizenbud-Gourevitch-Sahi,
+derivatives for GL(n,R); 678
+[AGS15b] twisted homology of the
+mirabolic nilradical; 679 [BK14]
+Bernstein-Krotz, smooth Frechet
+globalizations; 680 [BGKKS25+]
+Bernstein et al., norms on
+Harish-Chandra modules
+(arXiv:2510.09370); 681 [BW00]
+Borel-Wallach; 682 [BZ76] and 683
+[BZ77] Bernstein-Zelevinsky, the
+p-adic founding papers this work
+answers; 684 [Ca78] Casselman,
+Jacquet modules for real reductive
+groups; 685 [CM82] Casselman-
+Milicic, asymptotic behavior; 686
+[Ch21], 687 [CS21], 688 [Ch23],
+689 [Ch23+] (arXiv:2212.05919),
+690 [CW26], 691 [CW26+] (in
+preparation) — Chan's branching-
+law series, the program this work
+serves (Q370); 692 [CP25+]
+(arXiv:2503.00886) algorithms for
+Jacquet modules; 693 [CGYD19]
+Chen-Gaitsgory-Yom Din, on the
+Casselman-Jacquet functor — the
+algebraic treatment this work's
+closed forms stand beside
+(100.1.4); 694 [dCl91] du Cloux,
+whose imprimitivity theorem
+1.2.937's proof spends; 695 [Ei95]
+Eisenbud; 696 [McC67] McConnell,
+the intersection theorem behind
+the algebraic Artin-Rees; 697
+[Ka93] Kashiwara; 698 [KV95]
+Knapp-Vogan; 699 [LOY23] Liu-
+Oshima-Yu, Spin(N,1) restriction —
+Jun Yu's own earlier work; 700
+[Sc99] Schneiders, quasi-abelian
+categories; 701 [Tr06] Treves;
+702 [Wa72] Warner; 703 [WZ25+]
+Wu-Zhang, archimedean Bernstein-
+Zelevinsky theory (arXiv:2509.
+08719). The frontier's shape is
+the filing's shape in miniature:
+a borrowed canon, already half
+queued by the borrower, and a
+living program at its growing
+edge."""),
 ]
 
 def main():
