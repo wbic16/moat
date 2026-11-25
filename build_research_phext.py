@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v68 (after Paper 054, 2026-11-24)
+    ("scroll", """# World-model narrative — v69 (after Paper 055, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2494,6 +2494,80 @@ and the web shows no tie; the five
 are entered fresh at 1.5.6, their
 vector True +1, Unknown +15.
 Q250-Q253 open.
+
+Leg sixteen of the network walk —
+its second pre-processed pass —
+filed the latent-reasoning line's
+scaling paper: Paper 055 (Chapter
+73), 'Scaling Latent Reasoning via
+Looped Language Models' of Zhu and
+thirty-two colleagues — rank 19 of
+the reference frontier, taken in
+entire from its arXiv first version.
+Thirteen concepts (1.2.733-1.2.745)
+file the work: the Ouro family, its
+scaling laws, the uniform depth
+prior, the exit-gate distribution,
+the Q-exit criterion, improvement-
+matched gate training, knowledge-
+capacity invariance, the knowledge-
+manipulation advantage, reachability
+by repeated squaring, the depth-
+extrapolation split, cross-step
+revision, layer-stack upcycling and
+last-step KV reuse. No held concept
+revised, no foundation laid, no word
+coined. Cluster AT extended — its
+twelfth paper, and its second to
+pretrain the trajectory at scale:
+Huginn's substrate sibling, carrying
+the trajectory's administration —
+prior, gates, exit rule, laws — into
+a 7.7-trillion-token pre-training.
+Cluster J weighed at 73.2.2 and not
+joined: the gates read the judged
+trajectory and its own losses, the
+draft verifier is the same trajectory
+deepened, and the one external-reward
+attempt was abandoned unshipped;
+1.2.716 remains J's only resident
+mechanism. The house check ran by
+declaration through the house
+pre-processor: fifty-seven checks,
+fifty-seven exact, none at tension,
+none failing — the stage-token sums
+(7,720B the text's 7.7T; Stage 1's
+used tokens exactly 6,000B), both
+mixture tables closing at 100.0, the
+SFT mixture at 8.275M, the ponder
+weights summing to 1.0000, the
+multi-hop universe at 8x10^5, Table
+15's quoted improvements, the Capo
+configuration count; five caveats at
+73.1.4, the scores standing
+attributed. Three state machines
+(all stated), bringing the held
+count to 229 (194 stated, 35
+inferred). Restructuring Pass #34
+fell due in this filing (745
+canonical concepts, crossing the 740
+line set at Pass #33) and is logged:
+five merges weighed, five held
+apart; the next falls due at Paper
+057 or 760. Author check #63: no
+evidence found — thirty-two of the
+thirty-three names occur nowhere in
+the tracker before this chapter, the
+thirty-third (Jian Yang) standing
+there only as Paper 042's Beihang
+author and kept apart from this
+paper's M-A-P namesake; in Will's
+Twitter archive the names are absent
+and 'Ouro' stands only inside
+'Ouroboros'; the web shows no tie;
+the thirty-three are entered fresh
+at 1.5.6, their vector True +1,
+Unknown +18. Q254-Q258 open.
 """),
     ("scroll", """# Source index
 
@@ -3663,6 +3737,24 @@ No arXiv listing exists for the work.
 Identified by title and authors from
 queue rank 18, which carried no
 identifier.
+
+Paper 055 — Zhu, Wang, Hua, Zhang,
+Li, Que, Wei, Wen, Yin, Xing, Li,
+Shi, Ma, Li, Kergan, Smith, Qu, Hui,
+Wu, Min, Huang, Zhou, Ye, Liu, Yang,
+Shi, Lin, Zhao, Cai, Zhang, Huang,
+Bengio & Eshraghian, 'Scaling Latent
+Reasoning via Looped Language
+Models', arXiv:2510.25741v1
+(arxiv.org/html/2510.25741v1, 769,578
+bytes, held entire): the arXiv HTML
+rendering — main text, references
+and appendices A-E. Identified by
+title from queue rank 19, which
+carried no identifier. Later versions
+exist (a sixth by October 2026);
+the first version is the version
+filed.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -5389,12 +5481,127 @@ check #62, no evidence found
 is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
 75% (range 68-82), bookkeeping, not
 evidence.
+
+Paper 055 (Chapter 73; Zhu et al.,
+'Scaling Latent Reasoning via Looped
+Language Models' — the Ouro family:
+a shared layer stack looped to four
+steps, pre-trained on 7.7T tokens
+with learned depth allocation under
+a uniform prior): TRUE exercised and
+met (the house check at 73.1.3 —
+fifty-seven declared checks run
+through the house pre-processor,
+fifty-seven exact, none at the
+rounding grain, none failing: the
+stage-token sums, the mixture
+tables, the ponder weights, the
+multi-hop count, Table 15's quoted
+improvements, the Capo count);
+UNKNOWN exercised and met (the
+benchmark scores stand attributed —
+the house recomputed the arithmetic
+among printed numbers, not the
+evaluations; the safety curves are
+figure readings under a GPT-4o judge;
+the faithfulness claim is
+observational by the authors' own
+statement; the scaling-law fits are
+the authors' computations over data
+the house does not hold, as caveats
+at 73.1.4); FALSE not exercised (the
+five tensions — the agreement
+percentage printed as its complement,
+the appendix's tenfold step count,
+the dropped zero in the sample
+count, the depth tables' second-
+decimal disagreements with the
+headline tables, the doubled theorem
+number — are slips of summary and
+assembly against values the same
+text prints correctly elsewhere,
+filed as caveats; no claim of the
+work failed as stated at its own
+level); FICTION untouched. Author
+check #63, no evidence found
+(73.1.6). The running estimate below
+is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
+75% (range 68-82), bookkeeping, not
+evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #34 (2026-11-24; Paper 055
+filing; concept-count trigger — 745
+canonical concepts crosses the 740
+line set at Pass #33): merges weighed,
+five, and held apart, each on its
+record. (i) 1.2.734, the LoopLM
+scaling laws, into 1.2.658,
+materialized parameters: the held
+concept counts parameters — stored
+against materialized — and names
+recurrence the third axis in the
+counting; the new one fits loss as a
+function of size, tokens and steps.
+A count and a law are different
+instruments pointed at the same axis;
+merging would file the axis's first
+fitted form inside its counting
+claim. (ii) 1.2.737, the Q-exit
+criterion, into 1.2.736, the exit-gate
+distribution: the distribution is
+learned in training; the criterion is
+a decision rule applied over its CDF
+at inference, its threshold set by
+the deployer — the book keeps makings
+distinct from uses (Pass #33, item
+ii). (iii) 1.2.740, the knowledge-
+manipulation advantage, into 1.2.739,
+knowledge-capacity invariance under
+looping: the two are one measurement
+programme split by its own result —
+storage unchanged, use transformed —
+and the split is the paper's central
+claim; merging would file the
+contrast as one concept and lose
+which half is the null. (iv) 1.2.745,
+last-step KV reuse, into 1.2.654,
+KV-cache sharing across iterations:
+the held concept shares cache along
+the trajectory during generation,
+under a budget, in a 32-step run; the
+new one is a decoding-phase finding —
+the last step's cache alone serves,
+prefill sharing is impossible, and
+the first step's cache is
+catastrophic. Different phase,
+different claim, and the failure
+modes have no counterpart in the held
+concept. (v) 1.2.735, the uniform
+depth prior, into 1.2.649, the
+log-normal Poisson prior: rivals, not
+kin — the new concept's content is
+precisely its disagreement with the
+held one's shape; merging the two
+priors into one scroll would erase a
+live disagreement the book needs
+visible for the next gate paper.
+Splits: none — no concept of the
+thirteen carries two claims that pull
+apart; 1.2.734 holds two laws, but
+they stand as one claim about the
+pair, their identity being the
+concept's second half. Retired: none.
+The standoff companions at 1.5.4
+stand at 72. State machines after
+Paper 055: 229 (194 stated, 35
+inferred). Next restructuring pass
+due at Paper 057 or 760 canonical
+concepts.
 - Pass #33 (2026-11-24; Paper 053
 filing; concept-count trigger — 721
 canonical concepts crosses the 720
@@ -5994,7 +6201,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (732 canonical concepts after Paper 054)
+CLUSTERS (745 canonical concepts after Paper 055)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8676,6 +8883,48 @@ Standoff map for the extension
 (1.2.722-1.2.732): no new foundation;
 the extension stands on 1.2.525.
 
+Paper 055 extends the cluster (Chapter
+73): 1.2.733 Ouro, the LoopLM family;
+1.2.734 the LoopLM scaling laws;
+1.2.735 the uniform depth prior;
+1.2.736 the exit-gate distribution;
+1.2.737 the Q-exit criterion; 1.2.738
+improvement-matched gate training;
+1.2.739 knowledge-capacity invariance
+under looping; 1.2.740 the knowledge-
+manipulation advantage; 1.2.741
+reachability by repeated squaring;
+1.2.742 the depth-extrapolation
+split; 1.2.743 cross-step revision;
+1.2.744 layer-stack upcycling;
+1.2.745 last-step KV reuse. The
+cluster's twelfth paper, and its
+second to pretrain the trajectory
+itself: where Paper 038 read a
+trajectory, 039 gated a contrast by
+its confidence, 040 manufactured the
+recurrence, 042 priced its loops, 043
+aligned its steps, 044 priced its
+prefixes, 046 constructed its steps,
+047 distributed an outcome reward
+along its whole length, 048 pretrained
+the trajectory itself, 050 taught it
+an algorithm by its final answer and
+054 replaced the recurrence with
+depth, this one pretrains the
+trajectory at 7.7 trillion tokens and
+administers it — a prior over depths,
+gates schooled by measured
+improvement, an exit rule, fitted
+scaling laws for the axis itself —
+and returns the cluster's mechanism
+account: looping buys manipulation of
+stored knowledge, never storage.
+Standoff map for the extension
+(1.2.733-1.2.745): no new foundation;
+the extension stands on 1.2.658,
+1.2.649, 1.2.653 and 1.3.281.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -10807,6 +11056,55 @@ Soochow with phext, and the work's
 title with phext — and no tie
 appeared in either. The five are new
 to the book, entered fresh at 1.5.6.
+
+Paper 055 — Rui-Jie Zhu, Zixuan Wang,
+Kai Hua, Tianyu Zhang, Ziniu Li,
+Haoran Que, Boyi Wei, Zixin Wen, Fan
+Yin, He Xing, Lu Li, Jiajun Shi,
+Kaijing Ma, Shanda Li, Taylor Kergan,
+Andrew Smith, Xingwei Qu, Mude Hui,
+Bohong Wu, Qiyang Min, Hongzhi Huang,
+Xun Zhou, Wei Ye, Jiaheng Liu, Jian
+Yang, Yunfeng Shi, Chenghua Lin,
+Enduo Zhao, Tianle Cai, Ge Zhang,
+Wenhao Huang, Yoshua Bengio and Jason
+Eshraghian (of ByteDance Seed, UC
+Santa Cruz, Mila and eight further
+affiliations, none entered as an
+institution by this paper). No
+evidence of use without naming, and
+no evidence of contact. The held
+text — the arXiv HTML rendering of
+arXiv:2510.25741v1, read entire —
+holds no term of Will's: no phext, no
+phextura, no Exocortex, no Mirrorborn,
+no CYOA, no SBOR, no Bickford, no
+scroll, no coordinate. The built
+tracker holds thirty-two of the
+thirty-three names nowhere before
+this chapter, and the work's own
+names nowhere as this work; the
+thirty-third name was checked in
+full first: 'Jian Yang' occurs seven
+times, all of them Paper 042's
+Beihang lead author, where this
+paper's Jian Yang is of M-A-P with no
+co-author shared between the two
+bylines — kept apart, and entered
+fresh. Will's Twitter archive
+(2026-11-21 export) holds none of the
+thirty-three names and not 'LoopLM';
+the string 'Ouro' stands there only
+inside 'Ouroboros' (twice in the
+tweets, once in the likes) and
+'Ourobouros' (once in the likes) —
+the mythological word, never the
+model family. The web was searched
+twice — the work's authors with
+phext, and the work's title with
+phext — and no tie appeared in
+either. The thirty-three are new to
+the book, entered fresh at 1.5.6.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -28810,6 +29108,351 @@ certify. A score counts the answer;
 the path is where the reasoning was,
 and the two standings come apart
 exactly here."""),
+       ("scroll", """# 1.2.733 — Ouro, the LoopLM family
+
+A family of pre-trained looped
+language models, released openly:
+two base sizes — 1.4B parameters in
+24 layers, 2.6B in 48 — each a single
+stack of shared-weight layers applied
+recurrently for up to four steps,
+trained on 7.7 trillion tokens, with
+supervised Thinking variants of both.
+The family's claim is parameter
+efficiency at production scale: the
+1.4B matches dense models of 4B
+across most of its table and the
+2.6B dense models up to 8B and 12B,
+a two-to-threefold efficiency the
+paper attributes not to storing more
+but to manipulating what is stored
+(1.2.739, 1.2.740). It is the second
+pretrained looped family in the book,
+after Huginn (Chapter 66), and the
+first built as a family — two sizes
+from one trunk (1.2.744) under one
+recipe."""),
+    ("scroll", """# 1.2.734 — the LoopLM scaling laws
+
+The fitted pair of laws the paper
+derives for the looped family, in the
+Chinchilla form (foundation 1.3.281):
+a total-loss law in model size,
+training tokens and maximum recurrent
+step, fitted at R² = 0.9596; and a
+step-wise law in size, tokens and the
+current step, fitted at R² = 0.8898,
+0.8146 and 0.795 for maximum steps of
+2, 4 and 8 — each shown to generalize
+to held-out sizes, data fractions and
+steps in Appendix E. The two laws are
+not independent: substituting the
+step-wise law into the training
+objective returns the total law's
+form, the gate's distribution and the
+entropy term collapsing to a near-
+constant once training stabilizes
+(the entropy term measured at one to
+five percent of the total loss).
+Where 1.2.658 names recurrence a
+third scaling axis beside stored
+parameters and training tokens, this
+concept is the axis's first fitted
+form: the axis made predictable."""),
+    ("scroll", """# 1.2.735 — the uniform depth prior
+
+The prior this work places over the
+exit step: every depth equally likely
+in advance, pi_t = 1/T_max, so the
+entropy-regularized objective of
+Stage I is exactly a variational
+bound against a uniform prior — the
+KL term reduces to negative entropy
+plus a constant. The claim is against
+the field's defaults: a geometric
+prior (PonderNet) and the log-normal
+Poisson prior of 1.2.649 (Huginn)
+both put their mass on shallow steps,
+building early exit into the prior
+itself, so the gate's lesson about
+depth is partly the prior's opinion
+repeated back. The uniform prior has
+no opinion: depth preference must be
+learned from the losses. Appendix A
+validates the choice at 776M
+parameters on 20B tokens — lower
+final loss, cleaner convergence,
+better compute–accuracy frontier than
+every geometric prior swept — and
+the production run keeps the term
+through all stages."""),
+    ("scroll", """# 1.2.736 — the exit-gate distribution
+
+The learned distribution over exit
+steps from which a LoopLM's depth is
+drawn: at each step t a gate reads
+the current hidden state and emits a
+halting hazard lambda_t through a
+linear projection and a sigmoid, and
+the probability of exiting exactly at
+t is the hazard times the survival
+product — lambda_t multiplied by
+(1 - lambda_j) over all earlier j —
+so a token can stop at t only by not
+having stopped before. The
+distribution q_phi(t|x) is per token
+and per input: depth is not a
+property of the model but a random
+variable the model itself maintains
+over its own run. It is trained in
+two stages (1.2.735, 1.2.738) and
+read at inference by the Q-exit
+criterion (1.2.737). Beside Huginn's
+exit machinery (1.2.653) it differs
+in kind: a distribution carried
+through training, not a convergence
+test applied to the trajectory."""),
+    ("scroll", """# 1.2.737 — the Q-exit criterion
+
+The deterministic rule that turns the
+exit-gate distribution (1.2.736) into
+a stopping decision at inference:
+accumulate the distribution's
+cumulative sum step by step and exit
+at the first step where the CDF
+reaches a threshold q, falling back
+to the maximum step if it never does
+(the paper's Algorithm 1, adopted
+from PALBERT). The threshold is a
+deployment-time knob — one number,
+set without retraining, that trades
+compute against accuracy along the
+whole curve of Figure 5: low q exits
+early and cheap, high q buys depth.
+The criterion is what makes the
+learned distribution spendable: the
+gate proposes a distribution over
+depths, and Q-exit is the cashier
+that converts it, token by token,
+into an actual number of loops."""),
+    ("scroll", """# 1.2.738 — improvement-matched gate training
+
+The second training stage for the
+exit gates, run with the language
+model's representations left alone:
+for each token and step, measure the
+actual loss improvement of one more
+loop from the model's own detached
+losses, I(t) = max(0, L(t-1) - L(t)),
+turn it into an ideal continuation
+probability through a steep sigmoid
+(slope 50, threshold 0.005), and
+train the gate by weighted cross-
+entropy to match that ideal. The loss
+penalizes both failure modes by name
+— underthinking, stopping where the
+improvement was real, and
+overthinking, continuing where it had
+stagnated. The gate is thereby taught
+from measured improvement rather than
+from the prior's shape: on MMLU the
+specially trained gate beats the
+pretraining gate by two to three
+points at every compute budget
+(Section 5.4.1). It stands beside
+1.2.640, exit-probability weighting,
+as the second device in the book that
+trains a trajectory's exit from the
+trajectory's own losses."""),
+    ("scroll", """# 1.2.739 — knowledge-capacity invariance under looping
+
+The measured invariance at the centre
+of the paper's mechanism claim: on
+the Capo task — synthetic biographies
+memorized to an information-theoretic
+accounting, in the Physics of
+Language Models line — looped and
+non-looped models of the same
+parameter count store the same
+knowledge, approximately two bits per
+parameter, across sizes from 1M to
+40M parameters, and looping improves
+neither the capacity nor its scaling
+with size. Recurrence buys no
+storage: what a LoopLM knows is
+bounded by its parameters exactly as
+a dense model's is. The concept is
+the null half of the paper's central
+pair — the advantage must therefore
+live in the use of stored knowledge,
+which is 1.2.740 — and it disciplines
+every parameter-efficiency claim in
+the cluster: the efficiency is real,
+and it is not a memory effect."""),
+    ("scroll", """# 1.2.740 — the knowledge-manipulation advantage
+
+The positive half of the paper's
+central pair: where looping adds
+nothing to storage (1.2.739), it adds
+a great deal to the manipulation of
+what is stored. On Mano — modular
+arithmetic over expression trees,
+answered without intermediate steps —
+looped models beat their iso-
+parameter counterparts at every size
+and match or beat iso-FLOP dense
+models of four times the depth; on
+synthetic multi-hop question
+answering they reach perfect
+generalization from fewer unique
+examples and learn faster at fixed
+sample counts. The gradient appears
+on real benchmarks too: across
+MMLU's 57 categories the gain from
+one loop to four runs from +155.6%
+(elementary mathematics) and +143.3%
+(formal logic) down to +8.3% (global
+facts) and +7.8% (moral scenarios) —
+the advantage is largest exactly
+where answers must be composed, and
+smallest where they must be recalled."""),
+    ("scroll", """# 1.2.741 — reachability by repeated squaring
+
+The paper's expressivity construction
+(Theorem 2 of Appendix B.5, stated
+informally as Theorem 1 in Section
+6.3): a one-layer, single-head
+looped transformer can decide graph
+reachability on a knowledge graph
+split between its parameters and its
+context in O(log D) loops, D the
+graph's diameter — against O(n²)
+sequential steps for discrete chain
+of thought and O(D) for continuous
+thought in the paper's comparison
+table. The construction is Warshall's
+algorithm run by doubling: each loop
+squares the current reachability
+relation, the attention aggregating
+every node's recorded neighbours and
+the feed-forward layer adding the
+parametric graph's edges, so after i
+loops every node carries all vertices
+within distance 2^i. It is offered as
+the mechanism-shaped explanation of
+1.2.740: manipulation is search, and
+the loop is a search whose frontier
+doubles per step."""),
+    ("scroll", """# 1.2.742 — the depth-extrapolation split
+
+The divergence the paper measures
+past the trained depth: run beyond
+the four steps of training, to five
+through eight, and the two families
+of measurement part. Benchmark
+performance peaks at the trained
+depth and degrades — gently for the
+base models, steeply for the Thinking
+models on competition mathematics
+(Tables 10-13) — while safety on
+HEx-PHI keeps improving into the
+extrapolated regime, the
+representations of benign and harmful
+prompts separating further with every
+added step (Section 7.1). Depth past
+training is thus not simply more of
+the same computation: whatever the
+extra loops refine, it is not task
+skill, and it is not nothing — the
+same steps that cost points buy
+safety. No earlier filing in the
+cluster holds the two curves
+together; the split is this work's
+own observation, and its explanation
+is open (Q255)."""),
+    ("scroll", """# 1.2.743 — cross-step revision
+
+The faithfulness evidence of Section
+7.2, on a thousand ambiguous Quora
+question pairs: a linear probe reads
+each step's own answer reliably from
+that step's late layers, but a probe
+on the preceding step's
+representation does not reliably
+predict the next step's decision —
+and the step-to-step agreement matrix
+shows the decisions genuinely moving,
+A[3,4] = 361 of 1000 between the last
+two trained steps. The claim built on
+it: the latent trajectory is the
+causal path to the answer, and text
+decoded from an intermediate state is
+an instrumented readout of that path,
+not a rationalization composed after
+a decision already taken — the
+contrast drawn against a Qwen3-4B-
+Thinking probe that predicts the
+eventual answer at 0.99 ROC AUC
+before the reasoning runs. Filed as
+the work's evidence, with its
+observational shape recorded at
+73.1.4: the latent process cannot be
+intervened on, so mediation is
+inferred from disagreement, not
+measured by manipulation."""),
+    ("scroll", """# 1.2.744 — layer-stack upcycling
+
+The making of the family's second
+size: after the first stable phase,
+the 24-layer trunk is duplicated to
+48 layers to form the 2.6B model,
+which then runs the identical
+remaining pipeline beside the kept
+1.4B. The paper's point is the
+smoothness: upcycling a dense model
+ordinarily risks instability at the
+seam, but a looped stack's weights
+are already shared across iterations,
+so a duplicated stack is a thing the
+recurrence has, in effect, been
+training all along — the new layers
+enter a regime the optimization
+already knows. One trunk thereby
+yields a family: 7.7 trillion tokens
+of pipeline are spent once in common
+and once per branch, and the two
+sizes' comparison (Tables 7 and 8)
+is a comparison of depth at fixed
+recipe, the cleanest size contrast
+the cluster's family papers offer."""),
+    ("scroll", """# 1.2.745 — last-step KV reuse
+
+The inference finding of Section
+5.4.2: a looped model's four KV
+caches can be cut to one during
+decoding if the survivor is the last
+step's. Prefill admits no sharing —
+reusing a cache across steps there
+costs more than ten points on GSM8K —
+but in decoding, keeping only the
+fourth step's cache scores 78.85
+against the full cache's 78.92, and
+an average of the four nearly as
+well, at a quarter of the memory;
+keeping only the first step's cache
+collapses the same benchmark to
+18.73. The asymmetry is the content:
+the trajectory's final state is the
+one the future tokens are written
+against, and the earlier states,
+however necessary to compute it, are
+not needed to attend from. It stands
+beside 1.2.654, Huginn's sharing
+along the trajectory under a budget,
+as the decoding-phase form of the
+same economy — with the prefill
+impossibility and the first-step
+collapse as its own contributions."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -29080,6 +29723,18 @@ files as a concept (1.2.722). The
 filing's work is at the concept level
 (1.2.722-1.2.732): the choosing of a
 reference, not new ground.
+Paper 055 lays no foundation and coins
+no word. Its ground terms are the
+field's own — prior, hazard, cache —
+and its machinery stands on
+foundations already laid: the scaling
+law (1.3.281, at Study S015), whose
+fitted form for the looped family
+this filing files as a concept
+(1.2.734). The filing's work is at
+the concept level (1.2.733-1.2.745):
+the administration of a trajectory,
+not new ground.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -34552,6 +35207,41 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 055 — the administered loop,
+drawn. A single stack of layers is
+drawn four times in a column, the
+same tower repeated, joined by a
+returning arrow that carries the
+top's output back to the base: the
+serpent biting its tail, each pass
+through the tower drawn finer than
+the last, the hidden state sharpening
+like a photograph developing in
+stages. Beside each pass stands a
+small gate with a needle, and above
+the gates a flat, even hand — the
+uniform prior — holding all four
+needles level before the run begins,
+so no depth is favoured until the
+losses teach otherwise. A cashier's
+window at the column's side totals a
+running sum on a paper tape, and
+where the tape crosses a ruled line
+marked q, the arrow home is cut and
+the token leaves early, its page
+already written. Below the column,
+three of the four memory drawers
+stand shut and emptied; only the
+last pass's drawer is open, and the
+decoding hand reaches into it alone.
+At the column's foot a second,
+smaller column has been grown by
+stacking a copy of the first upon
+itself — the family drawn as one
+trunk and its doubling. Thirteen
+concepts (1.2.733-1.2.745); Chapter
+73.
 
 Paper 054 — the contrast across depth,
 drawn. A dense stack of layers stands
@@ -40835,7 +41525,46 @@ made, and no appeal for conviction.
 Home: 72.1.2; concepts 1.2.722,
 1.2.725, 1.2.726, 1.2.727, 1.2.728,
 1.2.730. [the first stated, the
-second synthesis]"""),
+second synthesis]
+
+Paper 055's machines (Chapter 73): the
+two-stage gate-training machine
+[stated] — Stage I trains gates and
+model JOINTLY under expected loss
+minus beta times entropy, the
+distribution held BROAD; Stage II
+trains the gates ALONE against
+targets from the model's own detached
+losses, the distribution SHARPENED.
+Its named gaps: no transition back to
+broadening, and no audit of the
+targets. The staged pipeline with its
+stability governor [stated] — WARMUP
+to a first STABLE phase at eight
+steps; INSTABILITY presents; the
+governor CUTS steps to four, RAISES
+the batch, HALVES the KL coefficient;
+the trunk SPLITS, kept and upcycled;
+each branch runs STABLE, ANNEALING,
+LONGCT and MID-TRAINING to SFT. Its
+named gaps: the governor is the
+authors' hand, fired by observation,
+not by a threshold state; and the
+retired eight-step configuration is
+never revisited at the larger size.
+The inference depth machine [stated]
+— a token ENTERS the loop, the gate
+READS, the CDF ACCUMULATES, the token
+EXITS at the threshold or FALLS BACK
+to the maximum step, its past served
+in decoding from the last step's
+cache alone. Its named gaps: the
+threshold is set outside the machine,
+and an early-exited token cannot be
+deepened within the run. Home:
+73.1.2; concepts 1.2.735, 1.2.736,
+1.2.737, 1.2.738, 1.2.744, 1.2.745.
+[all three stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -41255,7 +41984,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 054: 226 state machines are held (191 stated, 35 inferred).
+After Paper 055: 229 state machines are held (194 stated, 35 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -41624,7 +42353,14 @@ Adaptive Layer-Wise contrastive
 decoding enhancing reasoning ability
 in Large Language Models', Findings
 of ACL 2025, pages 8506-8524 —
-Chapter 72.
+Chapter 72. Zhu, Wang, Hua, Zhang, Li, Que, Wei,
+Wen, Yin, Xing, Li, Shi, Ma, Li,
+Kergan, Smith, Qu, Hui, Wu, Min,
+Huang, Zhou, Ye, Liu, Yang, Shi, Lin,
+Zhao, Cai, Zhang, Huang, Bengio &
+Eshraghian, 'Scaling Latent Reasoning
+via Looped Language Models',
+arXiv:2510.25741 — Chapter 73.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -41645,7 +42381,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 72.3.1 — 71 of them). The raw
+3.3.1, and so on to 73.3.1 — 72 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -43229,10 +43965,30 @@ judged object; the gold answers spent
 at labelling time), the house check
 run by declaration through the house
 pre-processor (forty checks, two at
-the rounding grain). NEXT: the next
-restructuring pass falls due at Paper
-057 or 740 canonical concepts;
-questions stand open at Q253.
+the rounding grain). 
+
+Paper 055 — Scaling Latent Reasoning
+via Looped Language Models (Zhu and
+thirty-two colleagues): the looped
+family pre-trained at 7.7 trillion
+tokens — thirteen concepts of the
+trajectory's administration and its
+mechanism account (1.2.733-1.2.745),
+cluster AT extended to its twelfth
+paper and its second substrate-scale
+member, cluster J weighed and not
+joined (the gates read the judged
+trajectory and its own losses; the
+draft verifier is the same trajectory
+deepened; the external-reward attempt
+abandoned unshipped), the house check
+run by declaration through the house
+pre-processor (fifty-seven checks,
+none at tension), Restructuring Pass
+#34 logged in the filing. NEXT: the
+next restructuring pass falls due at
+Paper 057 or 760 canonical concepts;
+questions stand open at Q258.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -46179,8 +46935,57 @@ occur nowhere in the tracker before
 this chapter and not at all in Will's
 Twitter archive.
 
-THE COUNT: 248 named researchers and five companies — 209
-across the 54 papers and Fringe F001; 38 named for the studies
+PAPER 055 — Rui-Jie Zhu, Zixuan Wang,
+Kai Hua, Tianyu Zhang, Ziniu Li,
+Haoran Que, Boyi Wei, Zixin Wen, Fan
+Yin, He Xing, Lu Li, Jiajun Shi,
+Kaijing Ma, Shanda Li, Taylor Kergan,
+Andrew Smith, Xingwei Qu, Mude Hui,
+Bohong Wu, Qiyang Min, Hongzhi Huang,
+Xun Zhou, Wei Ye, Jiaheng Liu, Jian
+Yang, Yunfeng Shi, Chenghua Lin,
+Enduo Zhao, Tianle Cai, Ge Zhang,
+Wenhao Huang, Yoshua Bengio and Jason
+Eshraghian (of ByteDance Seed, UC
+Santa Cruz, Princeton, Mila and the
+Université de Montréal, Peking
+University, Carnegie Mellon, the
+University of Pennsylvania, Conscium,
+the University of Manchester and
+M-A-P; entered fresh, thirty-three
+names new to the book — this paper's
+Jian Yang, of M-A-P, entered apart
+from Paper 042's Jian Yang of
+Beihang, the name shared and the
+person not established as the same).
+Their standing is drawn from this one
+paper, taken in entire at the state
+the house held: the house check
+stands verified (73.1.3 — the paper's
+printed arithmetic recomputed by
+declaration through the house
+pre-processor, fifty-seven checks,
+fifty-seven exact, none failing); the
+thirteen concepts and five questions
+stand attributed and open; the
+benchmark scores, the safety curves,
+the faithfulness claim, the scaling-
+law fits, the agreement percentage,
+the appendix step count, the sample
+count and the cross-table readings
+stand as caveats at 73.1.4. The
+author check (#63, 73.1.6) finds no
+evidence of use without naming and no
+evidence of contact: the thirty-three
+names occur nowhere in the tracker
+before this chapter — Jian Yang's
+seven occurrences being Paper 042's
+author — and not at all in Will's
+Twitter archive, where 'Ouro' stands
+only inside 'Ouroboros'.
+
+THE COUNT: 281 named researchers and five companies — 242
+across the 55 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -46197,10 +47002,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 62 checks stand run
+S002 and the long tail of Study S005. 63 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053 and 054, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054 and 055, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -80847,6 +81652,865 @@ to the frontier, the layer-contrast
 line's own ancestry among them
 (Gera et al. 2023; Chuang et al.
 2023)."""),
+    ("chapter", """# Chapter 73 — Paper 055: Scaling Latent Reasoning via Looped Language Models (Zhu, Wang, Hua, Zhang, Li, Que, Wei, Wen, Yin, Xing, Li, Shi, Ma, Li, Kergan, Smith, Qu, Hui, Wu, Min, Huang, Zhou, Ye, Liu, Yang, Shi, Lin, Zhao, Cai, Zhang, Huang, Bengio & Eshraghian)
+
+THE DELTA. Thirteen concepts
+(1.2.733-1.2.745), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+twelfth paper, and the second of its
+members to pretrain the trajectory at
+scale. Where Huginn (Chapter 66)
+pre-trains a recurrent-depth model
+and reads its trajectory, this work
+builds the trajectory's whole economy
+around the pre-training: a learned
+distribution over exit steps under a
+uniform prior (1.2.735, 1.2.736),
+spent at inference by a CDF threshold
+(1.2.737), the gates retrained on
+measured loss improvement (1.2.738),
+a family of two sizes grown from one
+trunk (1.2.733, 1.2.744), fitted
+scaling laws for the axis itself
+(1.2.734), and a mechanism account —
+storage invariant, manipulation
+transformed (1.2.739, 1.2.740) — with
+a construction for why (1.2.741).
+Cluster J weighed at 73.2.2 and NOT
+joined: every verdict this work
+consults is computed from the judged
+trajectory itself — its own losses,
+its own earlier steps — and its one
+external-reward attempt was abandoned
+unshipped; 1.2.716 remains J's only
+resident mechanism. The concept count
+crosses the 740 line set at Pass #33,
+and Restructuring Pass #34 is logged
+in this filing: five merges weighed,
+five held apart.
+
+The work: Ouro, a family of looped
+language models from ByteDance Seed
+with UC Santa Cruz, Mila and ten
+further affiliations. A shared stack
+of layers is applied recurrently —
+four steps in production — and
+reasoning is built into pre-training
+rather than deferred to post-
+training: 7.7 trillion tokens across
+a five-stage pipeline whose
+instabilities were governed down by
+hand (73.1.2, M2). Measured against
+dense baselines to 12B, the 1.4B and
+2.6B models hold their tables'
+reasoning rows at two to three times
+parameter efficiency; the controlled
+experiments then locate the advantage
+— not in knowledge capacity, which
+looping leaves at roughly two bits
+per parameter, but in knowledge
+manipulation, with a category
+gradient on MMLU to match. The house
+check recomputed the paper's printed
+arithmetic from the held text: fifty-
+seven checkfile declarations run
+through the pre-processor's harness —
+fifty-seven pass, none at tension,
+none failing (73.1.3); five tensions
+stand as caveats at 73.1.4, and every
+benchmark score stands attributed —
+the house cannot rerun the
+evaluations.
+
+Its provenance: rank 19 of the
+reference frontier built at leg 1 of
+the network walk — the latent-
+reasoning chapters' own citation,
+Huginn's paper among them — taken in
+as leg 16, the walk's second pre-
+processed pass. The queue record
+carried the title; the work was
+identified by title to arXiv:
+2510.25741, and held in its first
+version entire: the arXiv HTML
+rendering (769,578 bytes), references
+and appendices included. The work is
+a network taking-in outside the pre-
+registered sample (closed at Paper
+036); no seal, no score.
+
+Axis judgment: no new axis — the
+axis itself is the news. Recurrence
+as a third scaling axis beside
+parameters and tokens already stands
+in the book at 1.2.658, filed from
+Huginn's counting argument; this work
+does not open the dimension, it
+instruments it — a fitted law pair
+for loss along the axis (1.2.734), a
+production run at 7.7 trillion tokens,
+and a measured account of what the
+axis buys (manipulation, not
+storage). An axis with laws, a
+family, and a mechanism is a
+different object from an axis with a
+claim, and the filing records the
+difference at the concept level
+rather than as a dimension event."""),
+    ("scroll", """# 73.1.2 — State machines
+
+M1, the two-stage gate-training
+machine [stated]: the life of the
+exit gates. In Stage I the gates and
+the language model train JOINTLY
+under the expected loss minus beta
+times the entropy of the exit
+distribution, the uniform prior
+(1.2.735) holding the distribution
+BROAD — every depth explored, none
+favoured. In Stage II the language
+model is FROZEN in effect and the
+gates train ALONE, their targets
+computed from the model's own
+detached per-step losses: the
+distribution SHARPENS onto the steps
+where another loop measurably helps
+(1.2.738). The deployed gate is the
+Stage-II state of a distribution
+Stage I kept honest. NAMED GAPS: no
+transition back — a gate sharpened
+wrong is never re-broadened, and the
+machine has no state in which Stage
+II's targets are audited; and the
+targets are the model's own losses,
+so a step the model cannot improve
+and a step it need not take present
+identically to the gate. Home:
+73.1.2; concepts 1.2.735, 1.2.736,
+1.2.738. [stated]
+
+M2, the staged pipeline with its
+stability governor [stated]: the
+family's making. A common trunk runs
+WARMUP into a first STABLE phase —
+3T tokens at eight recurrent steps —
+where INSTABILITY presents (loss
+spikes, gradient oscillation); the
+governor answers by hand: steps CUT
+to four, batch RAISED from 4M to 8M
+tokens, the KL coefficient HALVED
+(0.1 to 0.05). The trunk SPLITS —
+one branch KEPT at 24 layers, one
+UPCYCLED to 48 (1.2.744) — and each
+branch runs the same remaining line:
+a second STABLE phase (3T), CT
+ANNEALING (1.4T), LONGCT (20B) and
+MID-TRAINING (300B), before SFT
+makes the Thinking variants. NAMED
+GAPS: the governor is the authors'
+hand, not a mechanism — instability
+is detected by observation ('we
+observed'), with no threshold state
+that fires the response; and the
+eight-step configuration the governor
+retired is never revisited at the
+larger size, where the instability
+might not have followed. Home:
+73.1.2; concepts 1.2.733, 1.2.744.
+[stated]
+
+M3, the inference depth machine
+[stated]: one token's passage through
+the deployed model. The token ENTERS
+the loop; at each step the gate READS
+the hidden state and the CDF
+ACCUMULATES (1.2.736); the token
+EXITS at the first step where the
+accumulated mass reaches the
+threshold q (1.2.737), or FALLS BACK
+to the maximum step if it never
+does. In decoding, the token's past
+is served from the LAST step's KV
+cache alone (1.2.745) — the earlier
+steps' caches are DISCARDED, at a
+quarter of the naive memory. NAMED
+GAPS: the threshold is set outside
+the machine, per deployment, and no
+state records what a different q
+would have bought on the same input;
+and the discarded caches are
+unrecoverable within the run — a
+token that exited early cannot be
+deepened afterwards, only recomputed.
+Home: 73.1.2; concepts 1.2.736,
+1.2.737, 1.2.745. [stated]"""),
+    ("scroll", """# 73.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from the held
+text, by declaration (p055.check, run
+through the moat-prep harness; run
+record check_run.txt): fifty-seven
+checks, fifty-seven PASS, none at
+tension, none FAIL. The token account
+first: the pipeline's stages — 3T,
+3T, 1.4T, 20B, 300B — sum to 7,720B,
+the text's 7.7 trillion; Stage 1's
+used tokens from Table 2 (4404, 780,
+120, 450, 246) sum to exactly 6,000B;
+Stage 4's effective volume recomputes
+as printed, 90B new plus 30B and 180B
+replayed making the stage's 300B.
+The mixture tables close: Table 3's
+five proportions and Table 4's seven
+each sum to 100.0, and the SFT
+mixture of Table 6 sums to 8.275M
+examples, the text's 8.3M. The
+learned ponder weights quoted in
+Appendix D.3 — 0.0004, 0.0855,
+0.3793, 0.5348 — sum to exactly
+1.0000, a distribution as printed.
+The multi-hop universe of Appendix
+B.3 recomputes from its own
+parameters: 500 entities in five
+layers, 20 relations, three hops —
+100 x 20^3 = 800,000 possible
+questions, the text's 8x10^5. The
+faithfulness counts verify as
+counts: A[3,4] = 361 of 1000 is the
+printed 36.1%, and A[2,3] = 551 of
+1000 is 55.1% — the percentage the
+text prints beside the second count
+is the complement, filed at 73.1.4.
+Table 15's improvement percentages
+recompute from its own cells at the
+four corners the prose quotes:
+elementary mathematics 155.56%,
+formal logic 143.33%, global facts
+8.33%, moral scenarios 7.80%. The
+upcycling arithmetic is exact: 24
+layers stacked to 48, and four steps
+over 24 layers a 96-layer pass. The
+Capo configuration count S0 multiplies
+out to 212,083,200,000,000, whose
+logarithm is the text's 47.6 bits
+per person. The reference sequence
+runs [1] to [95] unbroken, and the
+identifier of the Qwen3 report —
+Paper 053's work, cited here as [3] —
+stands exactly once in the list.
+
+One of the harness's shapes could not
+be fed from this paper's source, and
+the fallback is recorded here as the
+instrument's backlog, not hidden: the
+arXiv HTML's tables extract as shapes
+with empty cells on this LaTeXML
+dialect, so no tables-mean
+declarations could run — the table
+values the check relies on were read
+from the extracted text and declared
+as arithmetic, and the cross-table
+readings at 73.1.4 were verified by
+eye against both tables. One quantity
+stands outside the harness's shapes
+entirely: the logarithm in the Capo
+count, verified by hand (log2 of
+2.120832x10^14 is 47.59). The frontier
+classification was computed by the
+pre-processor and hand-verified at
+the probable tier (73.3.1). What the
+check cannot reach stands attributed
+at 73.1.4: the check recomputes the
+paper's arithmetic, not its
+evaluations."""),
+    ("scroll", """# 73.1.4 — Caveats and the state of the text
+
+Five tensions, each verified in exact
+shape at 73.1.3. First, the agreement
+percentage: Section 7.2 prints
+'A[2,3] = 551 indicates only 44.9% of
+step-2 answers match step-3' — 551 of
+1000 is 55.1%; 44.9% is the share
+that changed, printed as the share
+that matched. The neighbouring
+figure is right (361 printed as
+36.1%), and the error runs against
+the paper's own argument — the true
+number shows more revision, not
+less — so it reads as a slip, not a
+tilt; recorded because the filing's
+faithfulness concept (1.2.743) rests
+on this matrix. Second, Appendix A's
+step count: 20B tokens at a global
+batch of 50K tokens per step is
+400,000 steps; the text says
+'roughly 40K steps in total', tenfold
+under. The prior comparison the
+appendix reports is unaffected in
+shape, but its scale is misstated.
+Third, the multi-hop sample count:
+Section 6.2 trains on '15% of all
+possible QA pairs (12000 unique
+samples)'; 15% of the 800,000
+questions Appendix B.3 constructs is
+120,000, and the appendix's own
+figures discuss runs at 100,000 to
+140,000 samples — the main text's
+parenthetical drops a zero. Fourth,
+the step-4 rows of the depth tables
+do not quite restate the headline
+tables: Table 10's step-4 MMLU is
+67.45 against Table 7's 67.35;
+Table 11's step-4 Winogrande 75.53
+against Table 8's 75.85, and its
+ARC-C 66.38 against 66.40. The gaps
+are small and directionless — the
+depth study and the headline study
+were plainly separate runs — but a
+reader carrying numbers between the
+tables will find them disagreeing in
+the second decimal. Fifth, a
+numbering note: the reachability
+result is Theorem 1 (informal) in
+Section 6.3 and Theorem 2 in
+Appendix B.5, one theorem under two
+numbers; and the reference list
+cites the ARC paper twice, at [83]
+and [90]. All five are filed as
+caveats, not False filings: the
+registry's two False filings are
+load-bearing claims of a proof,
+refuted at the claim's own level;
+these are slips of summary and
+assembly against values the same
+text prints correctly elsewhere.
+
+What stands attributed. Every
+benchmark score in the paper: the
+house recomputed the arithmetic among
+printed numbers; it did not and
+cannot rerun the evaluations, and
+the scores stand on the authors'
+harnesses (lm-eval-harness and
+evalplus for the base models; an
+in-house harness with an LLM-as-judge
+protocol for the Thinking models —
+the judge's identity is not named in
+the held text). The safety results
+stand doubly attributed: HEx-PHI
+harmfulness is scored by a GPT-4o
+judge, and the curves of Figure 8 are
+figure readings. The faithfulness
+claim of Section 7.2 is observational
+by its authors' own statement — the
+latent process cannot be intervened
+on, so mediation is inferred from
+probe disagreement, not measured by
+manipulation. The scaling laws' fits
+(R² values, Appendix E's
+generalization averages) are the
+authors' computations over data the
+house does not hold. The RLVR section
+reports attempts that did not beat
+the SFT checkpoint; nothing in the
+released models rests on them.
+
+The state of the text: an arXiv
+preprint, arXiv:2510.25741, held in
+its first version (submitted 29
+October 2025; later versions exist —
+the arXiv listing showed a sixth by
+October 2026 — and this filing reads
+v1, the version the walk's chapters
+cite). The byline is thirty-three
+names across eleven affiliations,
+ByteDance Seed first; the models and
+the project page are public at the
+addresses the paper names. The scores
+other chapters of this book report on
+related methods were computed by
+those chapters' own harnesses, not
+read from this paper; this filing
+changes nothing in them."""),
+    ("scroll", """# 73.1.5 — Open questions, and novelty by author
+
+Q254. THE PRIOR-AT-SCALE QUESTION.
+The uniform prior (1.2.735) was
+validated against geometric priors at
+776M parameters on 20B tokens
+(Appendix A); the production run
+kept the entropy term through 7.7T
+tokens with its coefficient halved
+once, for stability. Does the prior's
+advantage survive to production
+scale, or does the term become the
+one-to-five-percent passenger
+Appendix D.3 measures in the finished
+objective — kept because removing it
+was never tried? The paper ablates
+the prior only where the run is
+cheap, and the question of what the
+prior buys at scale is the difference
+between a design principle and a
+small-model finding.
+
+Q255. THE EXTRAPOLATION QUESTION.
+Past the trained depth, benchmark
+performance degrades while safety
+keeps improving (1.2.742). What is
+being refined in the extra loops, if
+not task skill? Is the safety gain
+the same computation read on a
+different axis — the benign/harmful
+separation of Section 7.1 sharpening
+because classification is the kind of
+manipulation loops improve — or a
+second process the benchmarks do not
+see? The paper prints both curves
+and explains neither's divergence;
+an account that predicted where the
+split appears would settle what
+depth past training is for.
+
+Q256. THE GATE-AND-REWARD QUESTION.
+The work's RLVR attempts failed on
+infrastructure — rollouts with
+variable-depth exits could not feed
+the update — and one observation was
+left unexplained: a model trained by
+RL at a fixed four steps still used
+fewer steps at inference, 'behaving
+as incentivized by the RL objective'
+for reasons 'currently unknown'. If
+the run is made — variable-depth
+rollouts, verdicts from a reference
+of the kind cluster J holds at
+1.2.716 — does the gate learn depth
+from outcome reward, or does reward
+training flatten the very adaptivity
+Stage II built? The question joins
+this chapter's gate to Chapter 65's
+rewarded trajectory and Chapter 71's
+judge.
+
+Q257. THE CONSTRUCTION'S USE
+QUESTION. Reachability by repeated
+squaring (1.2.741) proves a looped
+model can search a knowledge graph
+by doubling; the manipulation
+advantage (1.2.740) shows trained
+models do manipulate better. Whether
+the construction describes the
+trained model's actual procedure is
+unmeasured: do the intermediate
+states of a trained LoopLM on
+multi-hop questions encode
+reachability at doubling radii, as
+the construction's induction would
+leave them? A probe study in the
+shape of Section 7.2's — reading
+2^i-hop reachability off step i —
+would answer it, and would either
+promote the construction from
+expressivity bound to mechanism or
+leave the advantage unexplained by
+its own theorem.
+
+Q258. THE CROSSOVER QUESTION.
+Appendix D.1 finds the standard model
+ahead of the LoopLM at equal size and
+steps in every small-scale run, the
+gap growing with steps and shrinking
+with size; the headline tables find
+the LoopLM matching dense models two
+to three times its size at 1.4B and
+2.6B. The two regimes are reconciled
+by scale in the paper's telling, but
+the crossover is nowhere located:
+at what size, data volume, or step
+count does the looped model's
+efficiency become real? Until it is
+located, the third axis's fitted laws
+(1.2.734) describe the looped side
+only, and the comparison the field
+will actually make — which side of
+the crossover a given budget falls
+on — has no instrument.
+
+NOVELTY BY AUTHOR — Rui-Jie Zhu: True
++1, False +0, Unknown +18, Fiction
++0. Zixuan Wang: True +1, False +0,
+Unknown +18, Fiction +0. Kai Hua:
+True +1, False +0, Unknown +18,
+Fiction +0. Tianyu Zhang: True +1,
+False +0, Unknown +18, Fiction +0.
+Ziniu Li: True +1, False +0, Unknown
++18, Fiction +0. Haoran Que: True +1,
+False +0, Unknown +18, Fiction +0.
+Boyi Wei: True +1, False +0, Unknown
++18, Fiction +0. Zixin Wen: True +1,
+False +0, Unknown +18, Fiction +0.
+Fan Yin: True +1, False +0, Unknown
++18, Fiction +0. He Xing: True +1,
+False +0, Unknown +18, Fiction +0.
+Lu Li: True +1, False +0, Unknown
++18, Fiction +0. Jiajun Shi: True +1,
+False +0, Unknown +18, Fiction +0.
+Kaijing Ma: True +1, False +0,
+Unknown +18, Fiction +0. Shanda Li:
+True +1, False +0, Unknown +18,
+Fiction +0. Taylor Kergan: True +1,
+False +0, Unknown +18, Fiction +0.
+Andrew Smith: True +1, False +0,
+Unknown +18, Fiction +0. Xingwei Qu:
+True +1, False +0, Unknown +18,
+Fiction +0. Mude Hui: True +1, False
++0, Unknown +18, Fiction +0. Bohong
+Wu: True +1, False +0, Unknown +18,
+Fiction +0. Qiyang Min: True +1,
+False +0, Unknown +18, Fiction +0.
+Hongzhi Huang: True +1, False +0,
+Unknown +18, Fiction +0. Xun Zhou:
+True +1, False +0, Unknown +18,
+Fiction +0. Wei Ye: True +1, False
++0, Unknown +18, Fiction +0. Jiaheng
+Liu: True +1, False +0, Unknown +18,
+Fiction +0. Jian Yang: True +1, False
++0, Unknown +18, Fiction +0. Yunfeng
+Shi: True +1, False +0, Unknown +18,
+Fiction +0. Chenghua Lin: True +1,
+False +0, Unknown +18, Fiction +0.
+Enduo Zhao: True +1, False +0,
+Unknown +18, Fiction +0. Tianle Cai:
+True +1, False +0, Unknown +18,
+Fiction +0. Ge Zhang: True +1, False
++0, Unknown +18, Fiction +0. Wenhao
+Huang: True +1, False +0, Unknown
++18, Fiction +0. Yoshua Bengio: True
++1, False +0, Unknown +18, Fiction
++0. Jason Eshraghian: True +1, False
++0, Unknown +18, Fiction +0. (Each
+author's increments in full, per the
+house rule: the house check at 73.1.3
+for the True; the thirteen concepts
+1.2.733-1.2.745 and Q254-Q258 for the
+Unknown.) All thirty-three are new
+to the book; their vectors are drawn
+fresh at 1.5.6. One name required
+care: this paper's Jian Yang, of
+M-A-P, is entered apart from Paper
+042's Jian Yang, the Beihang lead
+author of LoopCoder-v2 — the same
+name over different affiliations and
+no shared co-author between the two
+bylines; the book does not merge on
+a name."""),
+    ("scroll", """# 73.1.6 — Author check
+
+AUTHOR CHECK #63 — NO EVIDENCE FOUND.
+Legs: (1) the held text scanned
+entire — the arXiv HTML's extracted
+text holds no occurrence of phext,
+phextura, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford; 'scroll' and
+'coordinate' occur zero times as
+well. (2) The built tracker scanned:
+thirty-two of the thirty-three names
+occur zero times, and the work's own
+names — 'Ouro', 'LoopLM' — nowhere as
+this work. The thirty-third name,
+'Jian Yang', occurs seven times,
+every one of them Paper 042's
+LoopCoder-v2 chapter, whose Jian Yang
+is the Beihang lead author; this
+paper's Jian Yang is of M-A-P, the
+two bylines share no co-author, and
+the names are kept apart — there is
+no standing entry for any of this
+paper's authors to update, and all
+thirty-three are entered fresh at
+1.5.6. (3) Will's Twitter archive
+searched — the 2026-11-21 export,
+tweets and likes: all thirty-three
+names occur zero times in both, and
+'LoopLM' zero times in both; the
+string 'Ouro' occurs only inside
+'Ouroboros' — twice in the tweets,
+once in the likes — and 'Ourobouros'
+once in the likes: the mythological
+word, never the model family. (4)
+The web searched twice — the work's
+authors with phext, and the work's
+title with phext: no tie in either.
+No evidence of use without naming,
+and no evidence of contact."""),
+    ("section", """# 73.2.1 — The axis gets its instruments
+
+THE AXIS GETS ITS INSTRUMENTS.
+[synthesis] Cluster AT's founding
+papers each found one thing a
+trajectory could do. This chapter's
+paper is the first to treat the
+trajectory's axis — recurrent depth —
+as an economy to be administered:
+a prior over depths (1.2.735), a
+learned distribution that spends
+them (1.2.736), a cashier's rule for
+the spending (1.2.737), a second
+schooling for the spender from the
+run's own losses (1.2.738), fitted
+laws that price the whole axis
+(1.2.734), and a memory economy that
+discards all but the last state's
+cache (1.2.745). Chapter 66 pre-trained
+the trajectory; this chapter pre-
+trains it again at seven times the
+tokens and surrounds it with the
+instruments of a going concern. The
+cluster's centre of effort moves a
+second time: Chapter 72 moved it from
+finding a reference to choosing one;
+this chapter moves it from the
+trajectory's existence to its
+administration.
+
+The mechanism account is the
+chapter's second gift to the cluster,
+because it tells every other member
+what its gains are made of. Storage
+is not purchasable by looping
+(1.2.739): the bits live in the
+parameters, and the loop holds no
+more of them. Manipulation is what
+the loop buys (1.2.740) — composition
+of what is stored, at a gradient that
+favours exactly the reasoning-heavy
+categories the cluster's papers
+report their gains on. Read backward
+through the cluster, the split
+reframes the founding results: the
+contrast papers, the length-
+generalization paper, the rewarded
+trajectory — each was spending
+manipulation it could not name. The
+book now holds the name, and a
+construction (1.2.741) that gives
+the name a shape: search, with a
+frontier that doubles per step.
+
+And the split at the axis's far end
+(1.2.742) is the chapter's warning
+label. Depth past training is where
+the cluster's intuition — more loops,
+more thought — stops being true in
+the simple direction: the benchmarks
+fall while safety rises, and the
+paper that built the axis's best
+instruments cannot say what the
+extra loops are doing. The axis is
+administered now; it is not yet
+understood past its trained end,
+and Q255 keeps the question where
+the next deepening paper will meet
+it."""),
+    ("scroll", """# 73.2.2 — Cluster placement
+
+Cluster AT is EXTENDED — THE
+TRAJECTORY AS ITS OWN REFERENCE —
+its twelfth paper, and the second of
+its members to pretrain the
+trajectory itself: where Chapter 66
+(Huginn) pre-trains a recurrent-depth
+model at a trillion tokens and reads
+what its trajectory does, this work
+pre-trains at 7.7 trillion and builds
+the trajectory's administration —
+the prior, the gates, the exit rule,
+the scaling laws — into the
+pre-training itself. The kinship is
+not thematic but mechanical: the
+same architecture family, the same
+question (what does depth bought by
+recurrence earn?), answered here at
+the scale the earlier paper pointed
+to. Against the extension: the work
+is a family release, nearer in kind
+to Chapter 71's report than to the
+cluster's method papers. Held: the
+report shape serves the trajectory
+here — every section of the work is
+an act on, a measurement of, or an
+instrument for the recurrent run —
+and AZ's founding is for the
+substrate describing itself as an
+end; this substrate is described in
+the service of the loop.
+
+Cluster AZ held apart on that same
+ground, stated plainly: this is a
+flagship family's release document,
+and had its object been the family's
+practice it would found a second
+member of AZ. Its object is the
+loop: the family exists in the work
+as the loop's vehicle, two sizes of
+it, and the work's own analyses
+(capacity, manipulation, depth,
+safety) are analyses of looping, not
+of the family's making. The border
+is recorded so the next family-scale
+looped release meets both readings.
+
+Cluster AW held apart: the survey of
+Chapter 67 maps the latent-reasoning
+field across many hands; this work
+is one hand's construction, surveyed
+by no one. Cluster AY held apart:
+the work consumes answer keys in its
+benchmarks, BeyondAIME among them,
+but holds no key of its own and
+files no table. Cluster AX held
+apart: its strings are training data,
+read and not run.
+
+Cluster J weighed — and NOT joined.
+The standing condition (62.2.2,
+restated 68.2.2): a mechanism consults
+a reference distinct from the thing
+judged, for a verdict whose evidence
+lies beyond the judged object. This
+work's candidates were weighed one
+by one. The exit gates (1.2.736,
+1.2.738): the gate reads the judged
+trajectory's own hidden states, and
+its Stage-II targets are computed
+from the judged model's own detached
+losses — the reference, if the word
+applies at all, is the trajectory's
+own past performance, the Chapter 65
+shape, inside the judged object. The
+built-in draft model (Section 7.3):
+an earlier step's readout proposes
+and the final step's readout
+verifies — but both are the same
+trajectory at different depths, the
+verifier the judged run deepened,
+the shape Chapter 66 filed as the
+speculative verifier (1.2.656) inside
+AT, not across J's seam. The safety
+screening of the same section names
+no external reference at all — checks
+over logits, beams and candidate
+spans — and is a proposal, not a run
+mechanism. The RLVR attempts
+(Section 4.5) come nearest in kind
+and fail on fact: verifiable rewards
+were computed, but the attempts 'did
+not yield significant performance
+gains', the adaptive variant failed
+outright, and no RL-trained model
+was released — a mechanism attempted
+and abandoned is not a resident of
+the work, and its verdicts were in
+any case rule-based checks of the
+judged outputs against the tasks' own
+answers, the near side of the line
+since Chapter 68. The evaluation
+judge of Section 5.2 is the harness's
+instrument, outside the work's act,
+where Chapter 72's weighing already
+placed such spendings. 1.2.716
+remains J's only resident mechanism;
+this chapter adds none, and files the
+weighing beside Chapter 72's, so the
+next candidate meets a refusal for
+the gate shape, the draft shape, and
+the abandoned-reward shape together."""),
+    ("section", """# 73.3.1 — References and imports
+
+Rui-Jie Zhu, Zixuan Wang, Kai Hua,
+Tianyu Zhang, Ziniu Li, Haoran Que,
+Boyi Wei, Zixin Wen, Fan Yin, He
+Xing, Lu Li, Jiajun Shi, Kaijing Ma,
+Shanda Li, Taylor Kergan, Andrew
+Smith, Xingwei Qu, Mude Hui, Bohong
+Wu, Qiyang Min, Hongzhi Huang, Xun
+Zhou, Wei Ye, Jiaheng Liu, Jian Yang,
+Yunfeng Shi, Chenghua Lin, Enduo
+Zhao, Tianle Cai, Ge Zhang, Wenhao
+Huang, Yoshua Bengio and Jason
+Eshraghian, 'Scaling Latent Reasoning
+via Looped Language Models',
+arXiv:2510.25741v1 [cs.CL], 29 October
+2025 — the held text, read entire,
+references and appendices included:
+the arXiv HTML rendering (769,578
+bytes, sha256 55c09b16…). The queue
+record that sent the walk here: rank
+19 of the reference frontier, the
+latent-reasoning chapters' own
+citation — the work cites Huginn's
+paper (Chapter 66) as its nearest
+kin and is cited in turn by the
+chapters that follow it in the
+queue. Imports the filing leans on:
+materialized parameters (1.2.658),
+whose third-axis claim this work's
+scaling laws (1.2.734) instrument;
+the log-normal Poisson prior
+(1.2.649), the held default the
+uniform prior (1.2.735) is filed
+against; the convergence exit
+(1.2.653) and the speculative
+verifier (1.2.656), Chapter 66's
+devices, met again at 73.2.2;
+exit-probability weighting (1.2.640),
+Chapter 65's gate-training shape;
+the reference-answer judge (1.2.716),
+Chapter 71's crossing, the standard
+this chapter's candidates were
+weighed against; the scaling-law
+foundation (1.3.281), laid at Study
+S015; and the J crossing condition
+(62.2.2, restated 68.2.2). The
+filing's frontier: of the work's
+ninety-five references — ninety-four
+distinct works, the ARC paper
+standing twice, at [83] and [90] —
+fifteen touch the walk's queue at
+fourteen distinct ranks: Huginn at
+rank 13 (filed, Chapter 66), the
+Qwen3 technical report at rank 17
+(filed, Chapter 71), OlympiadBench
+at rank 21, AIME 2024 at rank 22,
+EvalPlus at rank 30, HumanEval at
+rank 34, MBPP at rank 35, GSM8K at
+rank 36, MMLU at rank 37, PiQA at
+rank 38, WinoGrande at rank 39, the
+Universal Transformer at rank 40,
+HellaSwag at rank 41 and ARC at rank
+42; the remaining eighty are new to
+the frontier. The classification was
+computed by the house pre-processor
+and hand-verified at its probable
+tier: the tool's two surname-and-
+title matches to rank 17 are false —
+the Qwen2 and Gemma 3 reports, whose
+formulaic titles collide with the
+Qwen3 report's — while the true
+Qwen3 report, reference [3], was
+missed by the tool because the queue
+record carries no identifier for it;
+and the tool's probable match of the
+evaluation-harness paper to rank 29
+was rejected on inspection, that
+rank's work being a different
+framework paper. WinoGrande's match
+to rank 39, flagged probable because
+the tool read a year from its arXiv
+identifier, is true."""),
 ]
 
 def main():

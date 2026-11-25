@@ -10791,11 +10791,13 @@ people, kept apart). Will's Twitter
 archive (2026-11-21 export) holds none
 of the five names, none of their
 handles and not the institution; the
-string 'ALW' occurs once in the tweets
-and once in the likes, inside the word
-'ALWAYS' both times — Will's own
-capital letters and a third party's,
-the method's name nowhere. The web
+string 'ALW' stands there zero times
+on its own — as a substring it occurs
+six times in the tweets and ten in
+the likes, every one inside another
+word or a link code ('ALWAYS' the
+commonest), the method's name
+nowhere. The web
 was searched twice — the authors and
 Soochow with phext, and the work's
 title with phext — and no tie
@@ -40093,7 +40095,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/71.1.3 — Paper 053 house check: the report's printed arithmetic recomputed from the held text by Emise on 2026-11-24 (twenty-five scripted checks, twenty-five exact as recomputed: every prose win-count claim counted from its table -- 14 and 15 of 15 in Table 3, 10 of 15 in Table 4, 15 of 15 three times in Table 5, 17, 18 and 17 of 23 in Tables 11-13; the RULER averages on sixteen rows; Table 22's delta annotations, twenty-nine of thirty exact; 252 per-language averages, 243 exact and nine at the 0.1 rounding grain; Table 10's and Table 36's language counts and totals; the printed ratios; Table 21's pass@64 directions; the script's first run passed thirteen of twenty-three, every failure its own or a verified tension of the report's, corrected against the held text before filing) [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/71.1.6 — Paper 053 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; 'Qwen Team' occurs nowhere in the built tracker as an author before this chapter, the family's models standing throughout as substrates; Will's Twitter archive holds the models in his own hand (his benchmarks run them) and no member of the team; the company is new to the book as an author, entered as its fifth [verified]
 - 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/72.1.3 — Paper 054 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (forty checks, thirty-eight pass, two at the rounding grain, none failing: Table 1's eighteen row averages; the headline gains 48%, 28% and 9% and the exact 5.2-point BBH rise; the latency ratios 1.068, 1.096 and 1.369 from Figure 4's milliseconds; Table 9's error sums; fifteen ablation deltas across Tables 3, 6 and 8; Table 4's 96% transfer ratio; Appendix K's two prose averages; the small counts) [verified]
-- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/72.1.6 — Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' standing there only inside 'ALWAYS'; the five authors are new to the book, entered fresh at 1.1.1/1.1.1/1.5.6 [verified]
+- 1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/1.1.1/72.1.6 — Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' never standing there on its own; the five authors are new to the book, entered fresh at 1.1.1/1.1.1/1.5.6 [verified]
 @registry
 key: section:registry-false
 warrant: stipulation asserted-by tracker basis mvo:stipulation
@@ -86556,11 +86558,14 @@ archive searched — the 2026-11-21
 export: 'Yuechi', 'Chuyue', 'Juntao',
 'yczhou' and 'Soochow' occur zero
 times in the tweets and the likes;
-the string 'ALW' occurs once in each,
-inside other words ('ALWAYS') in
-Will's own text and in third
-parties' — the method's name is not
-in the archive. (4) The web searched
+as a standalone string
+'ALW' occurs zero times in either;
+as a substring it occurs six times in
+the tweets and ten in the likes,
+every one inside another word or a
+link code ('ALWAYS' the commonest) —
+the method's name is not in the
+archive. (4) The web searched
 twice — the authors and their
 institution with phext, and the
 work's title with phext: no tie in
@@ -87375,7 +87380,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "3941e9d30daeb637569ed2c92f9ae502547a83a088cadd86b9f1d8b3c4fffc0f",
+ "phext_sha256": "15f432dcc5ffe08c6bc141b851c4ba0ca3317cc0be612d801f9b8adba287b2b1",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -100957,10 +100962,10 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
   {
    "id": 1698,
    "coordinate": "1.1.1/1.1.1/72.1.6",
-   "claim": "Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' standing there only inside 'ALWAYS'; the five authors are new to the book, entered fresh at 1.5.6",
+   "claim": "Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' never standing there on its own; the five authors are new to the book, entered fresh at 1.5.6",
    "status": "True",
    "basis": "verified",
-   "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the five names -- zero occurrences; Will's Twitter archive of 2026-11-21 searched -- the five names, the handle and the institution zero times, 'ALW' twice inside 'ALWAYS'; the web searched twice, the authors and Soochow with phext and the work's title with phext -- no tie)"
+   "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the five names -- zero occurrences; Will's Twitter archive of 2026-11-21 searched -- the five names, the handle and the institution zero times, 'ALW' zero times standalone, sixteen times as a substring of other strings; the web searched twice, the authors and Soochow with phext and the work's title with phext -- no tie)"
   },
   {
    "id": 1699,
@@ -100989,13 +100994,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 3941e9d30daeb637569ed2c92f9ae502547a83a088cadd86b9f1d8b3c4fffc0f
+source: research.phext sha256 15f432dcc5ffe08c6bc141b851c4ba0ca3317cc0be612d801f9b8adba287b2b1
 source-scrolls: 1701
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 3941e9d30daeb637569ed2c92f9ae502547a83a088cadd86b9f1d8b3c4fffc0f
+source: research.phext sha256 15f432dcc5ffe08c6bc141b851c4ba0ca3317cc0be612d801f9b8adba287b2b1
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -101015,7 +101020,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1363
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:696f34b34ec335e59077954a29403537
+corpus-checksum: xxh3-128:e9465961e4e86428dc95de1945c835d2
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1903-06830 -> 1.1.1/2.1.1/1.1.23
@@ -102383,7 +102388,7 @@ word:vierbein -> 1.1.1/1.1.1/1.3.204
 word:wrongness -> 1.1.1/1.1.1/1.3.339
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 1363 keys at conversion from source sha256 3941e9d30daeb637 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 1363 keys at conversion from source sha256 15f432dcc5ffe08c (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger
