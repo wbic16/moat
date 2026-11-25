@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c"
+EXPECTED_SHA = "cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2387,7 +2387,7 @@ OVERRIDES = {
         "zip verified byte-for-byte against the Zenodo "
         "record's own stated md5 before any count was taken: "
         "1,805,987 bytes, md5 1edd09dc16ff3deda2f77b9efddd670; "
-        "the record's version v0.4.0 and date 2023-12-04; the "
+        "the record's version (v0.4, the full string standing in the chapter prose) and date 2023-12-04; the "
         "README's 'over 60 standard academic benchmarks' "
         "against 67 task directories, and its 'hundreds of "
         "subtasks and variants' against 1,459 distinct task "
@@ -3373,7 +3373,7 @@ def override_evidence(coord):
         "1.1.1/1.1.1/81.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for both names -- O'Brien zero under either apostrophe, Lewis four, all of them Paper 061's own filing; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, both names, the word 'contrastive' and the paper's title zero in tweets and likes, the O'Brien hits being other people and the five 'Lewis' hits C.S. Lewis, Daniel Day-Lewis and their like; the web searched twice, the authors with the paper and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/82.1.3": "Emise's own recomputation of 2026-11-25 over the held paper (arXiv:2506.18233v3, HTML form, 271,935 bytes, sha256 1a317a3c...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), every arith declaration a two-term chain, recorded at 82.1.3 of the built phext",
         "1.1.1/1.1.1/82.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for all nine names -- each zero, the book's Tianyus and Hanwen being other people and 'Duan' and 'Banerjee' absent entire; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, all nine names, the paper's title and 'virtual logic depth' zero in tweets and likes; the web searched twice, the authors with the paper and with phext, Bickford and Exocortex -- no tie)",
-        "1.1.1/1.1.1/83.1.3": "Emise's own recomputation of 2026-11-25 over the held deposit (Zenodo v0.4.0, zip 1,805,987 bytes, md5 1edd09dc... as the record states, sha256 a0cbd6cd...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), the code files held by their hashes, recorded at 83.1.3 of the built phext",
+        "1.1.1/1.1.1/83.1.3": "Emise's own recomputation of 2026-11-25 over the held deposit (the Zenodo deposit of 2023-12-04, zip 1,805,987 bytes, md5 1edd09dc... as the record states, sha256 a0cbd6cd...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), the code files held by their hashes, recorded at 83.1.3 of the built phext",
         "1.1.1/1.1.1/83.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held deposit scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- the last two only in their ordinary field senses, the SCROLLS benchmark and coordinate structure; the built tracker scanned for all twenty-four names -- twenty-three zero, Biderman standing from Paper 062; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, all twenty-four names and the title zero in tweets and likes; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",

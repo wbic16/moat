@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "20d4b90f97a0b4854618d0f5d41a352d2c7ddb734c9cc2bb72054274b604740c",
+ "phext_sha256": "cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -15137,7 +15137,7 @@
    "claim": "Paper 065 house check: the work's claims recomputed by Emise on 2026-11-25 against the held deposit itself (the Zenodo v0.4.0 zip verified by the record's own md5; twenty-nine declarations through the house pre-processor, twenty-nine pass -- the README's size claims against 67 task directories and 1,459 task names, the tree census closing at 2,442 files, the interface's three requests and the acc_norm line in the code held by hash, GSM8K present and AIME, HumanEval, MBPP and OlympiadBench absent among the 1,501 task files), the artifact census recorded as hand work, no model run from this desk",
    "status": "True",
    "basis": "verified",
-   "evidence": "Emise's own recomputation of 2026-11-25 over the held deposit (Zenodo v0.4.0, zip 1,805,987 bytes, md5 1edd09dc... as the record states, sha256 a0cbd6cd...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), the code files held by their hashes, recorded at 83.1.3 of the built phext"
+   "evidence": "Emise's own recomputation of 2026-11-25 over the held deposit (the Zenodo deposit of 2023-12-04, zip 1,805,987 bytes, md5 1edd09dc... as the record states, sha256 a0cbd6cd...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), the code files held by their hashes, recorded at 83.1.3 of the built phext"
   },
   {
    "id": 1893,
