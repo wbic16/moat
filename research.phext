@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v102 (after Paper 088, 2026-11-25)
+# World-model narrative — v103 (after Paper 089, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3825,6 +3825,52 @@ files as twelve concepts
 revised. The concept ledger reaches
 996. Cluster AR stands at eight
 papers.
+
+Hundred-and-seventh walk: the
+Bruhat filtration at its source
+(Paper 089, Chapter 107). The
+queue's rank 59 was a work record
+mined from Chapter 54's bibliography
+— 'W. Casselman, H. Hecht, D.
+Milicic', a title carrying the
+proceedings tail, its form standing
+in the citing chapter's own list as
+[CHM00] and spent by three filed
+chapters. The held records named it:
+Casselman, Hecht and Milicic's
+'Bruhat filtrations and Whittaker
+vectors for real groups', in The
+Mathematical Legacy of Harish-Chandra,
+Proc. Sympos. Pure Math. 68 (2000),
+pp. 151-190 — the work Chapter 54
+spends for its comparison proof's
+foundation and its Borel-lemma
+facts, Paper 083 summarizes in its
+introduction, and Paper 086 spends
+for the filtration and its Theorem
+5.12. The filing holds the cluster's
+founding construction at its source:
+the relative Schwartz space and its
+tempered dual, the transversal
+degree, the stratification machine
+and its graded object, the Bruhat
+filtration of the smooth principal
+series, the graded pieces over a
+cell, the twisted-regular vanishing
+engine and its dual, the dimension
+theorem for Whittaker vectors, the
+restriction to the open cell, the
+holomorphic sheaf and the Jacquet
+continuation, and the Whittaker
+functor with its exactness and
+multiplicity one. The theory files
+as eleven concepts
+(1.2.997-1.2.1007); no held concept
+is revised. The concept ledger
+reaches 1,007 — the 1,000 line is
+crossed, at the Bruhat filtration
+itself. Cluster AR stands at nine
+papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5140,7 +5186,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7658,6 +7704,30 @@ concepts (1.2.985-1.2.996), no
 revision, no foundation, five
 questions (Q394-Q398), five machines.
 The concept ledger reaches 996.
+Paper 089 — W. Casselman, H. Hecht
+and D. Milicic (2000), 'Bruhat
+filtrations and Whittaker vectors
+for real groups', in The Mathematical
+Legacy of Harish-Chandra, Proc.
+Sympos. Pure Math., vol. 68, Amer.
+Math. Soc., pp. 151-190 — identified
+from the queue's rank-59 work record
+(w:casselman|2000), the form Chapter
+54's bibliography cites as [CHM00],
+its body spending it for the
+comparison proof's foundation and
+for Borel-lemma facts at its Section
+2, Paper 083's introduction spending
+it in one sentence as its [8], and
+Paper 086's text spending it for the
+Bruhat filtration and its Theorem
+5.12; filed as Chapter 107, cluster
+AR's ninth paper. Eleven concepts
+(1.2.997-1.2.1007), no revision, no
+foundation, four questions
+(Q399-Q402), six machines. The
+concept ledger reaches 1,007 — the
+1,000 line crossed.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -10332,7 +10402,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (996 canonical concepts after Paper 088)
+CLUSTERS (1007 canonical concepts after Paper 089)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12827,7 +12897,43 @@ beneath the Nash substrate (Chapter
 105) stands the theory that says which
 space a module may live on, and to
 which of those spaces a form on it can
-reach.
+reach.Paper 089 extends the cluster (Chapter
+107): 1.2.997 the relative Schwartz
+space and tempered distributions;
+1.2.998 tempered distributions
+supported on a submanifold, and the
+transversal degree; 1.2.999 the
+stratification filtration and its
+graded object; 1.2.1000 the Bruhat
+filtration of the smooth principal
+series; 1.2.1001 the graded pieces
+over a Bruhat cell; 1.2.1002 the
+twisted regular representation and
+its homology; 1.2.1003 the dual
+vanishing and the one-dimensional
+Whittaker homology; 1.2.1004 Whittaker
+vectors for smooth principal series;
+1.2.1005 the restriction isomorphism
+to the open cell; 1.2.1006 the sheaf
+of Whittaker vectors and the
+holomorphic continuation of Jacquet
+integrals; 1.2.1007 the Whittaker
+functor and its exactness — the
+filtration theory the cluster's
+comparison theorems are built on,
+filed at its source: the work Chapter
+54's bibliography carries as [CHM00]
+and its body spends twice, Paper
+083's introduction summarizes in one
+sentence, and Paper 086 spends for
+the filtration and its Theorem 5.12.
+The cluster's descent reaches its
+floor: beneath the completions
+(Chapter 106) and the substrate
+(Chapter 105) stands the filtration
+itself, and the ledger's thousandth
+concept is the construction the
+whole cluster descends from.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -17302,6 +17408,26 @@ the held citing text prints it — and
 the author's full name nowhere at
 all). Check #96: NO EVIDENCE
 (106.1.6).
+
+— and Paper 089's none (William
+Casselman, Henryk Hecht and Dragan
+Milicic: three new names to the book
+in full, no prior standing to check
+against beyond the archive and the
+web; the work itself stood in the
+book before its filing — as queue
+rank 59 out of Chapter 54's
+bibliography, as the reference [8]
+inside Chapter 101, as the third
+member of the founding chapter's
+Borel-lemma trio, and its authors'
+surnames carried inside the
+cluster's concept names — the
+Casselman-Jacquet functor, the
+Casselman-Wallach norms, Hecht-
+Schmid — while their full names
+stood nowhere at all). Check #97:
+NO EVIDENCE (107.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -44532,6 +44658,405 @@ strict antidominance. What the
 explicit form of that class is, the
 work leaves as its Question 10.1
 (Q394). (Paper 088, Chapter 106.)
+# 1.2.997 — The relative Schwartz space and tempered distributions
+
+The work's ground floor (Section 2).
+For a smooth manifold U and a locally
+convex space E, the Schwartz space
+S(U, E) is the space of smooth
+E-valued sections on U which vanish,
+with all of their derivatives, on the
+closed complement Z of U — the
+relative form of the Schwartz space,
+carrying the topology of uniform
+convergence of all derivatives. Lemma
+2.2: if U is subanalytic in a compact
+analytic manifold X, S(U, E) is a
+nuclear Frechet space when E is. Its
+strong dual is the space of tempered
+E-distributions on U — distributions
+whose wave-front behaviour at the
+boundary is controlled by the flatness
+condition, temperedness being, as the
+work remarks after [20], a local
+property. The point case is Borel's
+theorem (Example 2.3): for U a point
+of R^n the sequence 0 -> S(R^n) ->
+C^infty(S^n) -> C[[X_1, ..., X_n]] ->
+0 is exact, the Taylor series map at
+the point surjective — flatness at one
+point already exhausts the formal
+power series. Everything the work
+builds — the filtrations of 1.2.998
+and 1.2.999, the Bruhat filtration of
+1.2.1000 — is a filtration of this
+space or of its dual, by order of
+vanishing along a closed set.
+(Paper 089, Chapter 107.)
+# 1.2.998 — Tempered distributions supported on a submanifold, and the transversal degree
+
+The work's second construction
+(Section 2). For Y a closed subanalytic
+submanifold of the ambient manifold X,
+T(Y, E) is the space of tempered
+E-distributions on X supported on Y —
+defined first on a subanalytic
+neighbourhood U of Y in X, and
+independent of the choice: Lemmas
+2.5-2.6 show the natural maps between
+the candidates are isomorphisms,
+because a tempered distribution
+supported on Y is determined near Y.
+The space carries the filtration
+F_p T(Y, E) by transversal degree —
+the order of the normal derivatives
+needed to write the distribution,
+defined by duality against the flat
+sections of 1.2.997: F_p is the
+annihilator of the sections flat to
+order p+1 along Y. Lemma 2.7 and
+Proposition 2.8: the filtration is
+exhaustive, T(Y, E) the union of its
+steps; Lemma 2.10: each step is a
+filtered right module over the ring
+Diff(E) of E-valued differential
+operators. The model case (2.11) makes
+it concrete: for Y = {x_n = 0} in R^n,
+F_p T(Y) is exactly {T : x_n^{p+1} T =
+0}, and T(Y) is the direct sum over i
+of the i-th normal derivatives of
+F_0 T(Y) — a distribution supported on
+a hyperplane is a sum of layers, each
+a distribution on the hyperplane
+differentiated transversally. The
+transversal degree is the local
+invariant the Bruhat filtration
+(1.2.1000) globalizes along the cells.
+(Paper 089, Chapter 107.)
+# 1.2.999 — The stratification filtration and its graded object
+
+The work's general machine (Section
+3). Let X carry a finite stratification
+by locally closed subanalytic
+submanifolds, Z_p the union of the
+strata of dimension less than p, and
+C_p^infty(E) the smooth E-valued
+sections flat on Z_p. The filtration
+so defined has a graded object the
+work computes entire: Theorem 3.1 —
+the graded module of C^infty(E) is
+the direct sum over p of the duals of
+the spaces T(Z_p - Z_{p-1}, E) of
+1.2.998, the tempered distributions
+supported on the open stratum piece,
+with the transversal-degree filtration
+on each; the short exact sequences
+0 -> C_{p+1} -> C_p -> T(stratum)' ->
+0 are the machine's steps. Theorem
+3.4 is the orbit form, the one the
+rest of the work spends: when a group
+N acts on X with finitely many
+orbits, the graded object is the sum
+over the orbits O of J(O, E), the
+duals of the T(O, E). Lemma 3.5 adds
+the symmetry the later chapters need:
+under a compact group of symmetries
+the transversal-degree pieces of each
+T(O, E) are invariant subspaces, so
+the graded pieces decompose under the
+symmetry. A filtration is only as good
+as its graded object; this one is
+exact, and 1.2.1000 is its
+specialization to the flag variety.
+(Paper 089, Chapter 107.)
+# 1.2.1000 — The Bruhat filtration of the smooth principal series
+
+The work's title construction
+(Section 4), and the ledger's
+thousandth concept. Let G be a real
+reductive group, P = MAN a minimal
+parabolic, X = P\G the flag variety,
+and the Bruhat cells C(w), w in the
+Weyl group W, the orbits of N on X.
+Let Z_p be the union of the cells of
+dimension less than p, and
+C_p^infty(sigma) the space of the
+smooth principal series Ind^infty
+(sigma) consisting of sections flat
+on Z_p — flatness in the sense of
+1.2.997, vanishing with all
+derivatives along the smaller cells.
+Theorem 4.1: the filtration is a
+filtration by closed G-submodules,
+and its graded module is the direct
+sum over p and over w in W(p), the
+elements of Bruhat length p, of
+J(w, sigma) — the dual of the space
+T(C(w), E_w) of tempered distributions
+supported on the cell C(w), with its
+transversal-degree filtration of
+1.2.998. This is the founding form of
+the Bruhat filtration: the smooth
+Bruhat filtration (J_a) of Paper 036
+(1.2.505), the transversal-degree
+refinement of Paper 084 (1.2.952) and
+the distribution-valued filtration of
+Paper 086 (1.2.963) each descend from
+the construction filed here, at the
+source the citing chapters name.
+(Paper 089, Chapter 107.)
+# 1.2.1001 — The graded pieces over a Bruhat cell
+
+The work's computation of what a
+single cell contributes (Section 4).
+Fix a Bruhat cell C(w), identified
+with an open subset of N, and write
+E_w for the fibre of the induced
+bundle at the cell's base point.
+Lemma 4.2: the tempered distributions
+supported on the cell are a tensor
+product, T(C(w), E) = T(N cap U^w)
+tensor E_w^*, the cell's own
+distribution space against the dual
+fibre. Lemma 4.3 refines it by the
+transversal degree of 1.2.998: the
+p-th graded piece is Gr_p T(C(w), E)
+= L_p(w) tensor_{R(C(w))} S(C(w))'
+tensor E_w^*, a U(p)-module
+isomorphism, where L_p(w) is the
+space of polynomial densities of
+transversal degree p along the cell
+and R(C(w)) the ring of regular
+functions on it. Lemma 4.4 closes the
+form: L_p(w) itself carries a finite
+filtration, N-equivariant, whose
+graded pieces are copies of R(C(w))
+— so each cell's contribution is
+built, finitely many layers deep,
+from the cell's own function ring and
+its Schwartz dual. The vanishing
+theorems of 1.2.1002 are proved on
+exactly these pieces: the homology
+of a graded piece is the homology of
+a tensor product over the cell.
+(Paper 089, Chapter 107.)
+# 1.2.1002 — The twisted regular representation and its homology
+
+The work's vanishing engine (Section
+5). Let U be a unipotent group, eta a
+character of its Lie algebra n, and
+S(U\N) the Schwartz space of the
+quotient, carrying the regular
+representation twisted by eta — the
+local model, over one Bruhat cell,
+of the principal series' graded
+pieces of 1.2.1001. Theorem 5.6: the
+Lie algebra homology H_p(n, S(U\N)
+tensor C_eta) is finite-dimensional
+for every p; it vanishes for p
+greater than dim U; and it vanishes
+for every p if Re eta is nonzero, or
+if eta does not vanish on the centre
+u of n. The proof is an induction on
+dim N through the centre: for a
+central one-dimensional subalgebra c,
+Proposition 5.4 gives the exact
+sequence 0 -> S(U\N) -> S(U\N) ->
+S(V\N) -> 0, V the quotient by the
+corresponding subgroup, whence
+H_p(c, S(U\N)) is S(V\N) at p = 0 and
+zero else — in the abelian case by
+the Fourier transform, which turns
+the twisted action into multiplication
+and the homology into a fibre; in
+general by Hochschild-Serre and
+downward induction. The theorem is
+the reason Whittaker vectors live
+only on the open cell (1.2.1005): on
+every smaller cell the character
+restricts nontrivially to a central
+direction, and this engine kills the
+piece. (Paper 089, Chapter 107.)
+# 1.2.1003 — The dual vanishing and the one-dimensional Whittaker homology
+
+The work's second half of the engine
+(Section 5). Theorem 5.12 is the
+cohomology dual of 1.2.1002, obtained
+from it by the duality of Lemma 5.11:
+the twisted cohomology H^p(n, S(U\N)'
+tensor C_eta) is finite-dimensional,
+vanishes above dim U, and vanishes
+entire when Re eta is nonzero or eta
+does not vanish on the centre. On the
+open cell the homology does not
+vanish but is as small as possible:
+Proposition 5.13 — for Re eta = 0,
+H_0(n, S(N) tensor C_eta) is
+one-dimensional, the isomorphism
+induced by the tempered distribution
+f |-> integral over N of f(n)
+psi(n)^{-1} dn, psi the character of
+N integrating eta. Corollary 5.14
+draws the functional itself:
+H^0(n, S(N)' tensor C_eta) is
+one-dimensional, spanned by the
+Jacquet integral f |-> integral of
+f(n) psi(n) dn. The one-dimensionality
+is the local form of multiplicity
+one: before any representation is
+chosen, the open cell already carries
+exactly one Whittaker functional, and
+the holomorphic family of 1.2.1006 is
+this functional varying with the
+inducing parameter. (Paper 089,
+Chapter 107.)
+# 1.2.1004 — Whittaker vectors for smooth principal series
+
+The work's first main theorem
+(Section 6). Let eta be a
+nondegenerate character of N and
+sigma an irreducible finite-dimensional
+representation of MA, and consider the
+Whittaker vectors of the smooth
+principal series: the eta-coinvariant
+functionals on the dual,
+H_0(n, Ind^infty(sigma)' tensor
+C_eta). Theorem 6.1: the space is
+zero if eta is not purely imaginary,
+and of dimension exactly dim_C(sigma)
+if eta is purely imaginary. Theorem
+6.2 is its cohomological form: for
+purely imaginary eta the higher
+cohomology H^p(n, Ind^infty(sigma)'
+tensor C_eta) vanishes for p > 0,
+and H^0 is the space of 6.1. The
+proof is the book's machinery working
+as designed: the Bruhat filtration of
+1.2.1000 reduces the computation to
+the graded pieces of 1.2.1001; the
+engine of 1.2.1002 and its dual
+1.2.1003 kill every piece but the
+open cell's; and on the open cell the
+one-dimensional homology of 1.2.1003,
+tensored with the fibre of sigma,
+gives the count. Kostant's algebraic
+theorem counted |W| Whittaker
+functionals for Harish-Chandra
+modules; the smooth category counts
+one per fibre dimension — the
+difference is the growth condition,
+and it is this theorem the citing
+cluster spends, through Paper 086's
+summary, as the determination of the
+Whittaker model's dimension.
+(Paper 089, Chapter 107.)
+# 1.2.1005 — The restriction isomorphism to the open cell
+
+The work's support theorem (Section
+6). The open Bruhat cell C(w_0), w_0
+the long Weyl element, is an open
+dense copy of N inside the flag
+variety X, and restriction of sections
+to it is the map the introduction's
+SL(2, R) model case studies by hand.
+Lemma 6.3: restriction to C(w_0)
+induces isomorphisms on all of the
+twisted n-cohomology of the dual
+principal series, H^p(n, Ind^infty
+(sigma)' tensor C_eta) at every p.
+In particular a Whittaker vector is
+determined by its restriction to the
+open cell, and the support corollary
+the work draws: the support of a
+nontrivial Whittaker vector is all of
+X — the functional that the Jacquet
+integral defines on the open cell
+extends across every smaller cell,
+and is nowhere supported on a proper
+closed subset. The proof is the
+filtration read backwards: Lemmas 6.5
+and 6.7 show that on each non-open
+cell C(w) the character eta restricts
+nontrivially to n cap n^w, the
+conjugate nilpotent algebra the cell
+carries, so the dual vanishing of
+1.2.1003 (its clause (iii)) kills
+every graded piece off the open cell,
+and the spectral sequence of the
+filtration collapses to the open
+cell's term. (Paper 089, Chapter 107.)
+# 1.2.1006 — The sheaf of Whittaker vectors and the holomorphic continuation of Jacquet integrals
+
+The work's analytic destination
+(Section 7, with Appendix B). Let the
+inducing parameter vary: sigma_lambda
+for lambda in a^*, the complexified
+dual of the split torus's Lie algebra,
+and let W_eta(sigma) be the sheaf
+over a^* whose stalk at lambda is the
+space of Whittaker vectors of
+1.2.1004. Theorem 7.1: W_eta(sigma)
+is a free module over the ring of
+holomorphic functions on a^*, of rank
+dim_C(sigma); the isomorphism Phi of
+the theorem identifies it with H
+tensor E_0^*, H the space of germs of
+holomorphic functions — the technical
+heart being Lemma 7.4, that
+n-cohomology commutes with the
+passage to germs, proved through the
+holomorphic-function machinery of
+Appendix B. Theorem 7.2 spends it:
+the Jacquet integral, the integral
+over N of a section against psi,
+convergent on the cone C_rho and
+defining there the Whittaker
+functional, extends to a holomorphic
+map on all of a^* — the continuation
+Wallach's [29] had proved by Lie
+algebra cohomology, here obtained
+from the Bruhat filtration, and the
+form in which the citing cluster's
+Jacquet integrals are holomorphic
+rather than merely convergent.
+(Paper 089, Chapter 107.)
+# 1.2.1007 — The Whittaker functor and its exactness
+
+The work's closing construction
+(Sections 8-9). For a smooth
+representation V of moderate growth,
+the Whittaker functor is Psi_eta(V) =
+H_0(n, V tensor C_eta), coinvariants
+under the twisted action; Lemma 8.1:
+its left derived functors are the
+H_p(n, V tensor C_eta). Theorem 8.2
+is the functor's charter on the
+category M^infty(G) of smooth
+representations of moderate growth
+and finite length: Psi_eta is nonzero
+if and only if Re eta = 0; it is
+finite-dimensional on every object;
+and it is exact — the proof by the
+acyclic-embedding criterion of Lemma
+8.4 (every object embeds in a smooth
+principal series, which is
+Psi_eta-acyclic with finite
+Psi_eta, by 1.2.1004) in the form of
+Proposition 8.5. Corollary 8.3: for V
+in the category, the Whittaker
+vectors of V are counted by Psi_eta
+of its dual. Sections 9 specializes:
+for G linear and quasisplit, Theorems
+9.1 and 9.2 give multiplicity one —
+Psi_eta(V) is zero- or
+one-dimensional for irreducible V,
+the work's destination: the
+uniqueness of Whittaker models, the
+question its introduction says the
+category M^infty(G) itself was born
+from, settled for the smooth category
+by a filtration. (Paper 089,
+Chapter 107.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -50353,6 +50878,30 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 089 draws no vectors and updates
+none. William Casselman, Henryk Hecht
+and Dragan Milicic enter undrawn,
+awaiting a first drawing of their own.
+The book holds them first as the
+authors of the filtration the
+comparison cluster is built on —
+their construction spent by the
+founding chapter for its proof's
+foundation fifty-three chapters
+before their own chapter arrived,
+their theorem numbered inside Paper
+086's remarks, their names carried as
+initials in three chapters'
+bibliographies while the work waited
+at the queue's rank 59, and the
+ledger's thousandth concept turning
+out to be the construction itself.
+This filing's increments are carried
+whole by each author (True +1,
+Unknown +15) on the standing basis,
+awaiting a first drawing of the new
+shape.
 
 Paper 088 draws no vectors and updates
 none. David A. Vogan Jr. enters
@@ -59140,6 +59689,48 @@ the invariant forms on cohomological
 induction computed as invariant real
 classes, and a unitary representation
 built by completing one).
+
+Paper 089's machines (Chapter 107):
+the stratification machine (a
+manifold with a finite subanalytic
+stratification and a coefficient
+space, filtered by flatness along
+the unions of smaller strata, its
+graded object computed entire as the
+sum of the strata's tempered-
+distribution duals with their
+transversal filtrations); the Bruhat
+machine (that machine on the flag
+variety under N — the cells the
+strata, the principal series the
+sections, the graded pieces the
+J(w, sigma)); the twisted-regular
+vanishing engine (a unipotent group
+and a character, the Fourier
+transform in the abelian case and
+downward induction through the
+centre, returning the homology
+tables — finite, bounded, and zero
+off the purely imaginary,
+central-trivial characters); the
+cohomological extension machine (the
+filtration's spectral sequence with
+every off-open-cell piece killed by
+the engine, collapsing to the open
+cell — the restriction isomorphism
+and the dimension theorems); the
+holomorphic family machine (the
+inducing parameter freed over a^*,
+cohomology commuting with germs, the
+sheaf of Whittaker vectors free of
+rank dim sigma, the Jacquet integral
+holomorphic entire); the Whittaker
+functor machine (any moderate-growth
+finite-length representation embedded
+in a principal series, the functor
+read off exact and finite, and
+multiplicity one for linear
+quasisplit groups).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -59559,43 +60150,46 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 088
+# 1.6.5 — The tally at Paper 089
 
-THE REGISTRY: 2,277 entries. True 652
-(stipulated 454, verified 198);
-Unknown 1,616 (attributed 1,467, open
-78, synthesis 69, estimate 2); False
+THE REGISTRY: 2,297 entries. True 654
+(stipulated 454, verified 200);
+Unknown 1,634 (attributed 1,483, open
+79, synthesis 70, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.996 — 996 canonical
+stands at 1.2.1007 — 1,007 canonical
 concepts over 381 foundations. State
-machines: 340 held (303 stated, 37
+machines: 346 held (309 stated, 37
 inferred).
 
-THE RESEARCHERS: 485 named and six
-companies; 457 stand across the
-eighty-eight papers. Paper 088's
-increment: one new name — David A.
-Vogan Jr. enters with this filing, the
-author of the globalization theory the
-comparison cluster presupposes, his
-work standing in the book before him
+THE RESEARCHERS: 488 named and six
+companies; 460 stand across the
+eighty-nine papers. Paper 089's
+increment: three new names — William
+Casselman, Henryk Hecht and Dragan
+Milicic enter with this filing, the
+authors of the Bruhat filtration the
+comparison cluster is built on, their
+work standing in the book before them
 as a queue record out of the founding
 chapter's bibliography, as the
-nineteenth reference inside Paper
-084's chapter, and his name thanked in
-the founding paper's acknowledgements.
-The increment (True +1, Unknown +17)
-is carried whole by the author, on the
-standing basis (twelve concepts
-attributed, five questions open, the
-house check verified).
+eighth reference inside Paper 083's
+chapter, and as the third member of
+the founding chapter's Borel-lemma
+trio. The increments (True +1,
+Unknown +15) are carried whole by
+each author, on the standing basis
+(eleven concepts attributed, four
+questions open, the house check
+verified).
 
-Paper 088 draws no vectors and updates
-none. Vogan enters undrawn, awaiting a
-first drawing of his own. This
-filing's increment is carried whole by
-the author (True +1, Unknown +17) on
-the standing basis, awaiting a first
+Paper 089 draws no vectors and updates
+none. Casselman, Hecht and Milicic
+enter undrawn, awaiting a first
+drawing of their own. This filing's
+increments are carried whole by each
+author (True +1, Unknown +15) on the
+standing basis, awaiting a first
 drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -60255,7 +60849,57 @@ frontier stands hand-built entire:
 every reference read from the held
 text and probed against the queue by
 title and by author-and-year, with
-three near-misses recorded at 106.3.1.
+three near-misses recorded at 106.3.1. Paper 089's frontier (107.3.1):
+thirty references — three already
+queued (rank 63 — Casselman's
+Canonical extensions of Harish-Chandra
+modules, this bibliography's own [9];
+rank 1 — Jacquet and Langlands'
+Automorphic forms on GL(2), its [19],
+the queue's deferred head; and rank
+311 — Grothendieck's Produits
+tensoriels topologiques, its [14],
+a title the queue carries a second
+time at rank 271), none already
+filed, seven already standing at the
+walk's would-be frontier from
+Papers 086, 087 and 088 (Jacquet's
+Fonctions de Whittaker at 658,
+Kostant's Whittaker vectors at 663,
+Schwartz's Theorie des distributions
+at 666, Wallach's asymptotic
+expansions at 667, du Cloux at 672,
+Bourbaki's topological vector spaces
+at 680 in its English dress — the
+French original is this
+bibliography's [4] — and Bruhat's
+induced representations at 683),
+and twenty new at would-be ranks
+702-721 (Borel's Linear algebraic
+groups, Bourbaki's two treatises,
+Bozicevic, Cartan-Eilenberg,
+Casselman's letter and the
+Casselman-Milicic coefficients,
+Casselman-Shalika, Grothendieck's
+espaces (F) et (DF), Harish-Chandra's
+three — the constant term, the
+Maass-Selberg relations, and the
+handwritten Whittaker-integral
+notes — Kashiwara, Matumoto's
+C^{-infty}-Whittaker vectors,
+Schaefer, Shalika, To's thesis, Van
+den Dries-Miller, Wallach's
+cohomology proof, and Warner's
+Harmonic analysis I). The refs leg
+yielded all thirty outright from the
+numbered bibliography; the frontier
+tool returned 0 in-queue / 0
+probable / 30 new on noisy
+citation-fragment keys, and the
+frontier was hand-verified entire
+against the queue and against the
+would-be frontier the earlier
+chapters record.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -60276,7 +60920,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 106.3.1 — 105 of them). The raw
+3.3.1, and so on to 107.3.1 — 106 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -62937,11 +63581,60 @@ chapter, and the concept ledger
 reaches 996 — four short of the 1,000
 line.
 
-NEXT: the next restructuring pass
-falls due at Paper 110 or 1000
-canonical concepts; the next paper is
-Paper 089; questions stand open at
-Q398.
+19. Paper 089 (Chapter 107) — W.
+Casselman, H. Hecht and D. Milicic,
+'Bruhat filtrations and Whittaker
+vectors for real groups', in The
+Mathematical Legacy of Harish-Chandra,
+Proc. Sympos. Pure Math. 68 (2000),
+pp. 151-190: cluster AR extended to
+nine papers — the work Chapter 54's
+bibliography carries as [CHM00] and
+its body spends for the comparison
+proof's foundation and its
+Borel-lemma facts, Paper 083's
+introduction summarizes in one
+sentence, and Paper 086 spends for
+the filtration and its Theorem 5.12,
+filed at its source: the relative
+Schwartz space and the transversal
+degree, the stratification machine,
+the Bruhat filtration of the smooth
+principal series, the graded pieces
+over a cell, the vanishing engine
+and its dual, the Whittaker
+dimension theorem, the open-cell
+restriction, the holomorphic sheaf
+and the Jacquet continuation, and
+the Whittaker functor with
+multiplicity one; no held concept
+revised (1.2.505, 1.2.508, 1.2.952
+and 1.2.963 weighed and held — each
+states its own paper's construction
+truly; the founding form is filed
+here, not read back into the
+descendants); cluster J weighed a
+thirty-sixth time and not joined —
+constructions and computations, no
+verdict consulted inside a judged
+computation. Eleven concepts
+(1.2.997-1.2.1007), no revision, no
+foundation, four questions
+(Q399-Q402). The version of record
+is the published version itself,
+held from the first author's own
+page, and the concept ledger reaches
+1,007 — the 1,000 line is crossed,
+at the Bruhat filtration itself
+(1.2.1000).
+
+NEXT: Restructuring Pass #47 stands
+due before Paper 090 — the
+1,000-concept line is crossed by
+this filing (the Paper 110 line
+stands beyond it); the next paper
+is Paper 090; questions stand open
+at Q402.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -66913,8 +67606,10 @@ them). The author, carried whole: True
 +1, Unknown +17 (twelve concepts, five
 questions).
 
-THE COUNT: 485 named researchers and six companies — 457
-across the 88 papers and Fringe F001; 38 named for the studies
+PAPER 089 — William Casselman, Henryk Hecht and Dragan Milicic (three authors; all new to the book by full name — the surnames stood in the book before this filing only inside the cluster's citations and concept names: Casselman 250 times, Hecht 32, the Milicic surname 15 across its two spellings). Each author, carried whole: True +1, Unknown +15 (eleven concepts, four questions).
+
+THE COUNT: 488 named researchers and six companies — 458
+across the 89 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -66931,10 +67626,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 96 checks stand run
+S002 and the long tail of Study S005. 97 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087 and 088, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088 and 089, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -128188,3 +128883,886 @@ member of Chapter 54's founding spend
 falls due at Paper 110 or 1,000
 canonical concepts; this filing lands
 the concept ledger at 996, four short.
+# Chapter 107 — Paper 089: Bruhat filtrations and Whittaker vectors for real groups (Casselman, Hecht and Milicic)
+
+W. Casselman (Department of
+Mathematics, University of British
+Columbia, Vancouver), H. Hecht
+(Department of Mathematics, University
+of Utah, Salt Lake City) and D.
+Milicic (Department of Mathematics,
+University of Utah, Salt Lake City),
+'Bruhat filtrations and Whittaker
+vectors for real groups', in The
+Mathematical Legacy of Harish-Chandra
+(Proceedings of the AMS-IMS-SIAM Joint
+Summer Research Conference, Baltimore,
+MD, 1998), Proc. Sympos. Pure Math.,
+vol. 68, Amer. Math. Soc., Providence,
+RI, 2000, pp. 151-190 — the version of
+record is the published version
+itself, held from the first author's
+own UBC papers page, the proceedings
+text entire: forty pages, the
+chapter's length (190-151+1), its
+title page carrying the dedication
+'We dedicate this paper to his
+memory', the 1991 Mathematics Subject
+Classification 'Primary 22E46,
+Secondary 11F70' and the copyright of
+the American Mathematical Society,
+2000; its contents — nine sections,
+two appendices and the references —
+match the citing records' form. No
+arXiv form of the work exists; the
+queue record's null identifier stands
+correct. Queue rank 59 — a work
+record, key w:casselman|2000|bruhat
+filtrations and whittaker vectors for
+real groups the mathematical legacy of
+harish chandra baltimore md 1998 proc,
+its title carrying the proceedings
+tail and its authors standing as 'W.
+Casselman, H. Hecht, D. Milicic',
+mined from Chapter 54's ground: the
+citing chapter's bibliography carries
+the work as [CHM00] in the proceedings
+form entire, and its body spends it
+twice — at its Section 1, where the
+comparison proof of Li-Liu-Yu is
+'building on [CHM00]', and at its
+Borel-lemma facts, '[CHM00, Section
+2]', the third member of the trio
+with [AG08] and [CS21]. Paper 083's
+introduction spends the work in one
+sentence entire — 'Casselman-Hecht-
+Milicic developed the Bruhat
+filtration for Schwartz sections and
+tempered distributions and applied it
+to Whittaker functionals and the
+holomorphic continuation of Jacquet
+integrals [8]' — and Paper 086's text
+spends it for the Bruhat filtration
+itself and for its Theorem 5.12
+(Remark 3.8). HELD SCOPE: ENTIRE —
+the author's PDF fetched once
+(430,023 bytes, sha256 0dc32b8b...),
+its extraction held whole (139,805
+bytes, 2,118 lines, sha256
+aceebf16...), read entire: nine
+sections, two appendices and the
+references. The delta of this filing:
+eleven concepts (1.2.997-1.2.1007),
+four questions (Q399-Q402), six
+stated machines, no foundation, no
+revision (107.2.2) — and the concept
+ledger reaches 1,007: the 1,000 line
+is crossed, at this filing's fourth
+concept, the Bruhat filtration
+itself.
+# 107.1.2 — The formal core: filtrations, vanishing, and the Whittaker functor
+
+Six stated machines.
+
+M1 THE STRATIFICATION MACHINE
+(Sections 2-3). Input: a smooth
+manifold with a finite subanalytic
+stratification, a coefficient space
+E. The machine first builds the
+relative Schwartz space S(U, E) —
+sections flat on the closed complement
+— and its dual, the tempered
+distributions (1.2.997); then the
+spaces T(Y, E) of tempered
+distributions supported on a stratum,
+filtered by transversal degree
+(1.2.998); then the filtration of
+C^infty(E) by flatness along the
+Z_p, the unions of strata of smaller
+dimension. Output: the graded object,
+computed entire by Theorems 3.1 and
+3.4 — the sum over strata (orbits) of
+the duals of the T(Y, E), each with
+its transversal filtration (1.2.999).
+The machine is exact: every short
+exact sequence it produces is the
+input of the next chapter's spectral
+sequence.
+
+M2 THE BRUHAT MACHINE (Section 4).
+The stratification machine specialized
+to the flag variety X = P\G under N:
+the strata are the Bruhat cells, the
+filtration is flatness along the
+unions of smaller cells, and the
+output is the Bruhat filtration of
+the smooth principal series with its
+graded pieces J(w, sigma) (1.2.1000),
+each cell's piece computed as a
+tensor product over the cell by
+Lemmas 4.2-4.4 (1.2.1001).
+
+M3 THE TWISTED-REGULAR VANISHING
+ENGINE (Section 5). Input: a
+unipotent group, a character eta, the
+twisted regular representation on a
+Schwartz quotient space. The engine
+runs the Fourier transform in the
+abelian case and inducts downward on
+dim N through central one-dimensional
+subalgebras, the Hochschild-Serre
+spectral sequence carrying each step
+(Proposition 5.4). Output: the
+homology and cohomology tables of
+Theorems 5.6 and 5.12 — finite,
+bounded by dim U, and zero unless
+eta is central-trivial and purely
+imaginary in real part (1.2.1002,
+1.2.1003) — and, on the open cell,
+the single surviving functional,
+the Jacquet integral (1.2.1003).
+
+M4 THE COHOMOLOGICAL EXTENSION
+MACHINE (Sections 1 and 6). Input:
+the graded pieces of M2 and the
+tables of M3. The machine assembles
+the filtration's spectral sequence:
+every piece off the open cell dies by
+M3, because the character restricts
+nontrivially to the cell's conjugate
+nilpotent algebra; the sequence
+collapses to the open cell. Output:
+the restriction isomorphism of Lemma
+6.3 and the dimension theorems 6.1
+and 6.2 (1.2.1004, 1.2.1005) — the
+introduction's SL(2, R) argument,
+where the extension across the point
+at infinity is checked by hand
+against the residues at eta = 0,
+grown to all real groups.
+
+M5 THE HOLOMORPHIC FAMILY MACHINE
+(Section 7 and Appendix B). Input:
+the principal series with its
+inducing parameter lambda free in
+a^*. The machine forms the sheaf of
+Whittaker vectors over a^*, proves
+cohomology commutes with germs
+(Lemma 7.4, on Appendix B's theory of
+holomorphic vector-valued functions),
+and outputs Theorem 7.1 — the sheaf
+is free of rank dim sigma — and
+Theorem 7.2, the Jacquet integral's
+holomorphic continuation to all of
+a^* (1.2.1006).
+
+M6 THE WHITTAKER FUNCTOR MACHINE
+(Sections 8-9). Input: any object of
+M^infty(G), the smooth representations
+of moderate growth and finite length.
+The machine embeds the object in a
+principal series (Lemma 8.4's
+criterion), where M4 has already
+computed the functor, and outputs
+Theorem 8.2 — Psi_eta exact,
+finite-dimensional, nonzero exactly
+at Re eta = 0 — and, for linear
+quasisplit groups, Theorems 9.1 and
+9.2: multiplicity one (1.2.1007).
+# 107.1.3 — House check: what the held text closes
+
+Run against the held text (139,805
+bytes: the published proceedings
+version, fetched once from the first
+author's own UBC papers page and
+extracted whole with pdftotext
+-layout), the citing chapter's held
+text, Paper 083's held text, Paper
+086's held text, and the queue: 51
+harness declarations and 40 hand
+checks, all passing.
+
+What closes entire. The identity: the
+text stamps its own form — the title
+'Bruhat filtrations and Whittaker
+vectors for real groups' above the
+three authors' names in full, the
+running head 'Proceedings of Symposia
+in Pure Mathematics, Volume 68,
+2000', the dedication to
+Harish-Chandra's memory, the
+classification 'Primary 22E46,
+Secondary 11F70', the copyright of
+the American Mathematical Society,
+and at the text's end the three
+authors' addresses and emails —
+cass@math.ubc.ca, hecht@math.utah.edu,
+milicic@math.utah.edu. The version
+closes against the citing records:
+Chapter 54's bibliography cites the
+proceedings chapter of 2000, pp.
+151-190, and the held text is forty
+pages — the chapter's length entire —
+with the contents the chapter prints:
+nine sections, Appendices A and B,
+and the references, each head
+standing in the flattened text. No
+arXiv form exists; the queue record's
+null identifier stands correct. The
+citations close in the record: the
+citing chapter's body spends the work
+at the two places its scrolls record
+— the direct proof 'building on
+[CHM00]' and the Borel-lemma facts at
+'[CHM00, Section 2]' — and both stand
+in the held citing text; Paper 083's
+introduction spends it in the
+sentence its chapter quotes, its
+bibliography carrying the work as
+[8]; Paper 086's text spends
+'[CHM00, Theorem 5.12]' at its Remark
+3.8, and Theorem 5.12 stands in the
+held text at its number, the dual
+vanishing theorem. The structure
+closes: the theorems the chapter
+files stand at their numbers — Lemma
+2.2, Lemma 2.6, Proposition 2.8,
+Theorem 3.1, Theorem 3.4, Theorem
+4.1, Lemma 4.3, Proposition 5.4,
+Theorem 5.6, Theorem 5.12,
+Proposition 5.13, Corollary 5.14,
+Theorems 6.1 and 6.2, Lemma 6.3,
+Theorems 7.1 and 7.2, Theorem 8.2,
+Corollary 8.3, Theorems 9.1 and 9.2,
+Lemma A.1, Lemma B.1 — each declared
+against the held text and found. The
+bibliography closes: thirty numbered
+references, each found once in the
+hand checks, in the printed order.
+Eight designed items stand in the
+check, quoted byte-exact and filed
+unresolved: Section 1.1 'we define
+define the smooth principal series',
+the doubled verb standing once;
+Section 1's 'which as so far been
+only weakly exploited', 'has' printed
+'as'; Section 2's 'temperedness is a
+a local property', the article
+doubled; Section 1.5's 'In the eight
+section', for 'eighth'; Section 3's
+graded formula printing
+(F_{p+1} C^infty(X)) for (E) twice,
+in the annihilator expression for
+(Gr_p C^infty(E))'; Section 7's
+'psi-covartiant', against
+'psi-covariant' in the same passage;
+Appendix A's 'T a strict morphism if
+and only if', the 'is' missing; and
+Appendix A's proof of Lemma A.1,
+'im T is closed in W', W for the
+space F the lemma names. None touches
+a filed claim. The frontier closes
+with a correction of the tool: the
+references leg yielded all thirty
+entries outright (a numbered
+bibliography), the frontier tool
+returned 0 in-queue / 0 probable /
+30 new on noisy citation-fragment
+keys, and hand-verification entire —
+against the queue by title and
+author-and-year, and against the
+walk's own would-be frontier as the
+earlier chapters record it — corrected
+the count to 3 in-queue, 7 already
+standing at would-be ranks from
+Papers 086, 087 and 088, and 20 new
+(107.3.1). Beyond the record of the
+claims, the proofs themselves stand
+attributed: this is a
+pure-mathematics filing, and the
+check verifies identity, version,
+structure, cross-reference,
+bibliography and the citation chain,
+not the mathematics.
+# 107.1.4 — Caveats
+
+The version. The book holds the
+published version itself, from the
+first author's own page — the
+proceedings text as the volume
+prints it, its copyright page and
+classification standing in the
+extraction. No second copy was
+fetched to compare against: the
+identification closes instead on the
+citing records, which cite this
+chapter at these pages in this
+volume, and on the text's own
+stamps. A printing variant elsewhere
+would not be seen from here; none is
+suspected — the citing chain is
+three chapters deep and every spend
+lands at its number in the held text.
+
+The extraction. The PDF's mathematics
+extracts imperfectly: integrals print
+as a stray letter, the orthogonal
+sign and the infinity sign ride as
+separate glyphs, and French titles in
+the bibliography carry their accents
+as combining marks. The chapter's
+claims are therefore filed from the
+theorems' statements as the
+extraction gives them, with the
+formulas' shapes checked against
+their uses in the citing chapters;
+a glyph-level reading of any single
+display is the held PDF's business,
+not this filing's.
+
+The mathematics. As at every
+pure-mathematics filing, the proofs
+stand attributed to the work; the
+house check (107.1.3) verifies the
+record — identity, version, structure,
+cross-reference, bibliography, the
+citation chain — and not the proofs.
+The theorems' consequences the book
+already spends (the Bruhat filtration
+in Papers 036, 083, 084 and 086) were
+verified at their spends, in their
+own chapters.
+
+The unpublished neighbours. Two of
+the work's thirty references are
+unpublished objects — Harish-Chandra's
+handwritten notes on the Whittaker
+integral [17] and the first author's
+1982 letter to Harish-Chandra [8] —
+and one was 'to appear' at printing
+[5]. The filing records them as the
+bibliography prints them; Q400
+carries what the work leaves open
+about the unpublished pair, Q401
+about the third.
+# 107.1.5 — Open questions left by Paper 089
+
+Q399. The work's own promise, in its
+introduction: 'The theory of the
+Bruhat filtration, in particular,
+deserves a fuller treatment. It might
+serve, in fact, as the cornerstone of
+a reasonably elegant exposition of
+the subject from its beginnings. We
+hope to return to these ideas in a
+subsequent paper.' Did the return
+appear — an exposition of the theory
+of Whittaker vectors from its
+beginnings, built on this filtration?
+The citing cluster spends the
+filtration's consequences in four
+chapters and nowhere names a sequel.
+Decisive evidence: a subsequent
+paper by any of the three authors
+taking up the Bruhat filtration as
+its cornerstone, or the authors'
+bibliographies showing none. Filed
+as the work's standing promise,
+against 1.2.1000.
+
+Q400. The bibliography leans twice on
+objects no reader can consult:
+reference [17], 'Harish-Chandra, On
+the theory of the Whittaker integral.
+Handwritten notes. Unpublished' — no
+date, no repository named — and
+reference [8], 'W. Casselman, Letter
+to Harish-Chandra, November 1982'.
+The work's subject is the theory
+Harish-Chandra founded; its
+dedication is to his memory; and two
+of its sources stand outside the
+public record entire. What do the
+notes contain, and where are they
+kept? Decisive evidence: the notes
+themselves, or a catalogue record of
+them (the Harish-Chandra papers are
+held in archives; a shelf record
+would close the location half).
+Filed against 1.2.1006: the
+holomorphic continuation the work
+proves is the theory the notes'
+title names.
+
+Q401. Reference [5] stands in the
+bibliography as 'Mladen Bozicevic, A
+property of Lie group orbits. To
+appear in Journal of Lie Theory' —
+the orbit-subanalyticity the third
+section's machinery quietly needs,
+cited ahead of its publication. Did
+it appear, and in the form cited?
+Decisive evidence: the published
+paper, or the journal's record
+showing none under that title.
+Filed against 1.2.999: the
+stratification machine's strata are
+orbits, and the citation is the
+work's own pointer to where their
+tameness is proved.
+
+Q402. Every main theorem of the work
+assumes eta nondegenerate — a
+character of N nontrivial on each
+simple root space — or, at the
+functor's level, a general character
+whose real part vanishes. The
+introduction's model case shows what
+the excluded side looks like: at
+eta = 0 the SL(2, R) functional is
+meromorphic in s with poles, its
+residues the derivatives of the
+delta function at the identity —
+a theory of residues, not of
+holomorphic families. What is
+Psi_eta for degenerate eta on
+M^infty(G) — is there an exact
+functor, a finite dimension, a
+multiplicity statement, when eta
+vanishes on some simple root space?
+The partial Whittaker models the
+question names are outside this
+work entire. Decisive evidence: an
+extension of Theorem 8.2 to
+degenerate characters, or a
+counterexample to exactness there.
+Filed against 1.2.1007.
+
+Novelty increments for this filing
+(charter rule 9): William Casselman —
+True +1, Unknown +15 (eleven
+concepts, four questions); Henryk
+Hecht — True +1, Unknown +15 (eleven
+concepts, four questions); Dragan
+Milicic — True +1, Unknown +15
+(eleven concepts, four questions).
+# 107.1.6 — Author check #97: Casselman, Hecht and Milicic against the record
+
+Four legs, run before integration.
+(1) The held text itself: the surnames
+stand throughout the mathematics, and
+the system's vocabulary — phext,
+phextura, exocortex, mirrorborn,
+cyoa, sbor, bickford, scroll — occurs
+nowhere in it; the word 'coordinate'
+occurs four times, each in its
+ordinary mathematical sense (three
+times 'coordinate chart', once 'the
+first coordinate' of a character).
+(2) The tracker as built before this
+filing: none of the three full names
+— William Casselman, Henryk Hecht,
+Dragan Milicic in either spelling —
+occurs anywhere. The surnames stand
+only inside the cluster this work
+founds: 'Casselman' 250 times (the
+Casselman-Jacquet functor and its
+stability, Casselman's comparison
+theorem, the Casselman-Wallach
+representations, Casselman-Osborne,
+and this work's own citations as
+[CHM00] and [Cas89]); 'Hecht' 32
+times (Hecht-Schmid, Hecht-Taylor,
+and the work's citations); the
+Milicic surname 15 times across its
+two spellings (Casselman-Milicic,
+and the work's citations). The work's
+full title as a contiguous string
+occurs nowhere; its parts stand as
+the cluster's vocabulary — 'Bruhat
+filtrations' eight times, 'Whittaker
+vectors for real groups' three.
+(3) Will's Twitter archive, searched
+entire (21 files, 168,563,526
+characters): no standing of any of
+the three surnames, in either
+spelling of the third, and none of
+the title fragment.
+(4) The web: a search on the three
+surnames against the system's terms
+returned the authors' mathematical
+records only — a seminar page, the
+authors' papers at their universities,
+the proceedings volume itself — and
+no tie of any kind to the system.
+Verdict: NO EVIDENCE. All three
+authors are new to the book as
+researcher entries; the book has
+spent this work's name, in its short
+form CHM, since the founding chapter
+— and held none of its makers' full
+names until this filing.
+# 107.2.1 — Synthesis: the filtration at its source [synthesis]
+
+[synthesis] Read whole, the work is
+the ancestor the comparison cluster
+has been spending without holding:
+the Bruhat filtration itself, built
+once, in the smooth category, with
+its graded object computed and its
+cohomology engine attached. The
+cluster's chapters each took a piece
+of it downstream — Paper 036's smooth
+filtration (J_a) and its closedness
+package, Paper 084's transversal
+refinement, Paper 086's
+distribution-valued sibling, Paper
+083's one-sentence summary in its
+introduction — and this filing holds
+the construction they refine, at the
+source all four name. Three of the
+work's choices shape everything
+downstream. The filtration is by
+flatness, not by support: a section
+is deep in the filtration when it
+vanishes to infinite order along the
+smaller cells, and that single choice
+is what makes the graded pieces
+duals of distribution spaces — the
+move that lets analysis, not just
+algebra, into the graded object. The
+vanishing is proved where it is
+cheap: on one cell, for the twisted
+regular representation, by a Fourier
+transform and an induction through
+the centre — and then transported,
+unchanged, along the filtration to
+every representation the functor can
+reach. And the destination is a
+functor, not a number: multiplicity
+one falls out of exactness, and
+exactness falls out of the principal
+series computation, so the uniqueness
+of Whittaker models — the question
+the introduction says the category
+itself was born from — is settled by
+the same filtration that defines the
+objects. The ledger's thousandth
+concept is this work's title
+construction; the walk could not
+have planned the landing better if
+it had chosen the order.
+# 107.2.2 — Cluster placement: AR extended; J weighed and not joined; no revision
+
+Cluster AR, extended to nine papers.
+The kinship is consumption and
+ground, both on the record: three
+filed chapters spend this work —
+Chapter 54 by number twice (its
+comparison proof building on it, its
+Borel-lemma facts taken from its
+Section 2), Chapter 101 in its
+introduction's own summary sentence,
+Chapter 104 for the filtration itself
+and for its Theorem 5.12 — and the
+ground is construction: the filtrations
+the cluster files at 1.2.505, 1.2.952
+and 1.2.963 are this work's
+construction refined, specialized and
+made distribution-valued. The cluster
+is the comparison theory of the
+Casselman-Jacquet functor; this work
+is the filtration theory that
+comparison is built on, filed at its
+source.
+
+Cluster J, weighed a thirty-sixth
+time and not joined. The work
+constructs and computes: its machines
+take a representation or a Schwartz
+space as input and return proved
+outputs — a graded object, a homology
+table, a dimension. No mechanism in
+it consults a reference distinct from
+the judged object for a verdict spent
+inside the computation; the Jacquet
+integral is a functional the work
+constructs, not a judge it consults,
+and the dimension theorems are
+theorems, proved from the filtration,
+not verdicts referred out. Against
+Q323's shape — a verdict spent inside
+the judged run — nothing here spends
+one. The standing condition of
+62.2.2/68.2.2 is not met.
+
+The infrastructure-founding
+alternative, weighed under Chapter
+84's restated condition and declined
+a twentieth time: the work founds a
+construction inside its field, spent
+by the field's own later papers; it
+is not an apparatus the book's other
+subjects are examined by.
+
+No held concept is revised. Weighed:
+1.2.505 (Paper 036's smooth Bruhat
+filtration (J_a)) states the founding
+chapter's own construction truly —
+the descendant filtration on its
+principal series, with its Corollary
+1.5 closedness package; this work's
+is the ancestor construction on the
+minimal flag variety, filed at
+1.2.1000, and the held scroll states
+the descendant, not this work under
+another name. 1.2.508 states Paper
+036's orbit comparison truly, its own
+theorem. 1.2.952 states Paper 084's
+refinement truly — and itself names
+this work as the refined source,
+'its reference [8]', its two
+refinements stated as refinements;
+the founding form is filed here, not
+read back into the refinement.
+1.2.963 states Paper 086's
+distribution-valued filtration truly,
+itself the sibling of 1.2.505. The
+Paper 080 ground — a held scroll
+stating another work's construction
+under the founder's name — is absent
+in each.
+# 107.3.1 — References (30) and the frontier
+
+[1] A. Borel, Linear Algebraic
+Groups, 2nd ed., Springer, New York,
+1991.
+[2] N. Bourbaki, Varietes
+differentielles et analytiques,
+Hermann, Paris, 1967.
+[3] N. Bourbaki, Groupes et algebres
+de Lie, Hermann, Paris, 1968.
+[4] N. Bourbaki, Espaces vectoriels
+topologiques, Masson, Paris, 1981 —
+the French original of the treatise
+Paper 088's frontier placed at
+would-be rank 680 in its English
+translation.
+[5] M. Bozicevic, A property of Lie
+group orbits, to appear in Journal
+of Lie Theory — Q401 is filed
+against it.
+[6] F. Bruhat, Sur les
+representations induites des groupes
+de Lie, Bull. Soc. Math. France 84
+(1956), 97-205 — already standing at
+would-be rank 683, from Paper 088's
+frontier, where it is Vogan's [4].
+[7] H. Cartan and S. Eilenberg,
+Homological Algebra, Princeton
+University Press, 1956.
+[8] W. Casselman, Letter to
+Harish-Chandra, November 1982 —
+unpublished; Q400.
+[9] W. Casselman, Canonical
+extensions of Harish-Chandra modules
+to representations of G, Can. J.
+Math. 41 (1989), 385-438 — in-queue
+at rank 63.
+[10] W. Casselman and D. Milicic,
+Asymptotic behavior of matrix
+coefficients of reductive groups,
+Trans. Amer. Math. Soc. 273 (1982).
+[11] W. Casselman and J. Shalika,
+The unramified principal series of
+p-adic groups II, Compositio Math.
+41 (1980), 207-231.
+[12] F. du Cloux, Sur les
+representations differentiables des
+groupes de Lie algebriques, Ann.
+Inst. Fourier 41 (1991) — already
+standing at would-be rank 672, from
+Paper 087's frontier.
+[13] A. Grothendieck, Sur les
+espaces (F) et (DF), Summa Brasil.
+Math. 3 (1954), 57-123.
+[14] A. Grothendieck, Produits
+tensoriels topologiques et espaces
+nucleaires, Mem. Amer. Math. Soc.
+16 (1955) — in-queue at rank 311.
+[15] Harish-Chandra, Harmonic
+analysis on semisimple Lie groups,
+Bull. Amer. Math. Soc. 81 (1975) —
+the theory of the constant term.
+[16] Harish-Chandra, Harmonic
+analysis on real reductive groups
+III, J. Funct. Anal. 23 (1976) —
+the Maass-Selberg relations.
+[17] Harish-Chandra, On the theory
+of the Whittaker integral,
+handwritten notes, unpublished —
+Q400.
+[18] H. Jacquet, Fonctions de
+Whittaker associees aux groupes de
+Chevalley, Seminaire Bourbaki 1967 —
+already standing at would-be rank
+658, from Paper 086's frontier.
+[19] H. Jacquet and R. P. Langlands,
+Automorphic Forms on GL(2), Lecture
+Notes in Math. 114, Springer, 1970 —
+in-queue at rank 1, deferred for
+want of a public text.
+[20] M. Kashiwara, The
+Riemann-Hilbert problem for holonomic
+systems, Publ. Res. Inst. Math. Sci.
+20 (1984), 319-365.
+[21] B. Kostant, On Whittaker
+vectors and representation theory,
+Invent. Math. 48 (1978), 101-184 —
+already standing at would-be rank
+663, from Paper 086's frontier; the
+algebraic multiplicity theorem the
+introduction contrasts with 6.1.
+[22] H. Matumoto, C^{-infty}-Whittaker
+vectors for complex semisimple Lie
+groups, preprint, Nagoya University,
+1990 — a different work from the
+same author's Whittaker modules
+paper of the same year, standing at
+would-be rank 665 from Paper 086's
+frontier.
+[23] H. H. Schaefer, Topological
+Vector Spaces, Macmillan, New York,
+1966.
+[24] L. Schwartz, Theorie des
+distributions, Hermann, Paris, 1966
+— already standing at would-be rank
+666, from Paper 086's frontier,
+where it is Abe's [Sch66]; the
+queue's rank 307 carries the 1957
+first tome of the earlier edition, a
+different record.
+[25] J. A. Shalika, The multiplicity
+one theorem for GL(n), Ann. of Math.
+100 (1974), 171-193.
+[26] T.-M. To, Asymptotic expansions
+of matrix coefficients of Whittaker
+vectors at irregular singularities,
+Ph.D. thesis, Harvard, 1995.
+[27] L. Van den Dries and C. Miller,
+Geometric categories and o-minimal
+structures, Duke Math. J. 84 (1996),
+201-225.
+[28] N. R. Wallach, Asymptotic
+expansions of generalized matrix
+entries of representations of real
+reductive groups (1983) — already
+standing at would-be rank 667, from
+Paper 086's frontier.
+[29] N. R. Wallach, Lie algebra
+cohomology and holomorphic
+continuation of generalized Jacquet
+integrals (1988) — Theorem 7.2's
+result 'by a different method', as
+the work itself records.
+[30] G. Warner, Harmonic Analysis on
+Semi-simple Lie Groups I, Springer,
+Berlin, 1972 — the queue's rank 197
+is the same author's Foundations of
+differentiable manifolds (1983), a
+different work.
+
+The frontier, hand-verified entire
+(the references leg yielded all
+thirty from the numbered
+bibliography; the frontier tool
+returned 0 in-queue / 0 probable /
+30 new on noisy citation-fragment
+keys, and the correction is the
+instrument, as at Papers 083 and
+084): thirty references — three
+already queued, Casselman's
+Canonical extensions at rank 63,
+this bibliography's own [9];
+Jacquet and Langlands' Automorphic
+forms on GL(2) at rank 1, its [19],
+the deferred head of the queue; and
+Grothendieck's Produits tensoriels
+at rank 311, its [14] — the queue
+carries that title a second time at
+rank 271, dated 1966, a
+double-carrying of the ranks 53/55
+species, recorded here and left as
+it stands; none already filed;
+seven already standing at the walk's
+would-be frontier from earlier
+chapters — Jacquet's Fonctions de
+Whittaker (658, Paper 086), Kostant's
+Whittaker vectors (663, Paper 086),
+Schwartz's Theorie des distributions
+(666, Paper 086), Wallach's
+asymptotic expansions (667, Paper
+086), du Cloux (672, Paper 087),
+Bourbaki's topological vector spaces
+in its English dress (680, Paper
+088; the French original is this
+bibliography's [4]), and Bruhat's
+induced representations (683, Paper
+088); and twenty new at would-be
+ranks 702 to 721, in the
+bibliography's order: Borel's Linear
+algebraic groups (702); Bourbaki's
+Varietes differentielles (703) and
+his Groupes et algebres de Lie
+(704); Bozicevic's orbit paper
+(705), Q401's object; Cartan and
+Eilenberg's Homological algebra
+(706); Casselman's letter to
+Harish-Chandra (707) and the
+Casselman-Milicic matrix
+coefficients (708); Casselman and
+Shalika's unramified principal
+series (709); Grothendieck's espaces
+(F) et (DF) (710); Harish-Chandra's
+constant term (711), his
+Maass-Selberg relations (712), and
+his handwritten Whittaker-integral
+notes (713), Q400's object;
+Kashiwara's Riemann-Hilbert (714);
+Matumoto's C^{-infty}-Whittaker
+vectors (715); Schaefer's
+Topological vector spaces (716);
+Shalika's multiplicity one (717);
+To's thesis (718); Van den Dries and
+Miller's o-minimal structures (719);
+Wallach's cohomology proof of the
+Jacquet continuation (720); and
+Warner's Harmonic analysis I (721).
+Near-misses checked and set aside on
+the record: the queue's rank 294 is
+Bruhat's 1961 distributions paper,
+not [6]'s induced representations of
+1956, which stands at 683 already;
+the queue's Bourbaki records at
+ranks 152 and 496 are the General
+topology and the Commutative
+algebra, not [2], [3] or [4];
+Schwartz at rank 307 is the 1957
+first tome, not the 1966 refondue;
+Warner at rank 197 is the 1983
+Foundations, not [30]; Eilenberg at
+rank 269 is the Eilenberg-Kelly
+Closed categories, not [7]; and the
+Harish-Chandra name-node at rank 2
+carries no title, so [15], [16] and
+[17]'s kinship to it cannot be
+resolved on the records — each
+stands new on its own title.
+NEXT: Paper 090 stands at queue
+rank 60 — Hecht and Taylor (1998),
+'A remark on Casselman's comparison
+theorem', this work's own
+neighbourhood in the cluster — but
+this filing crosses the 1,000-concept
+line, so Restructuring Pass #47
+stands due before it.
