@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v80 (after Paper 066, 2026-11-25)
+    ("scroll", """# World-model narrative — v81 (after Paper 067, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2881,6 +2881,51 @@ thirty-five pass — and the
 paper's prose disagrees with its
 tables and its artifact in four
 places, carried as caveats.
+
+Paper 067 — Li, Holtzman, Fried,
+Liang, Eisner, Hashimoto,
+Zettlemoyer & Lewis, 'Contrastive
+Decoding: Open-ended Text
+Generation as Optimization'
+(arXiv:2210.15097v2), filed as
+Chapter 85. The contrast line's
+founding ancestor, filed after its
+descendants: a strong model and a
+weak one of the same family, the
+weak spent as a mirror of the
+strong's failure modes, the choice
+gated by the plausibility
+constraint and scored by the
+unweighted log-ratio under beam
+search. Eight concepts
+(1.2.836-1.2.843), no foundation,
+and one held concept revised —
+1.2.525, whose weighted form the
+book imported from a descendant's
+lineage, corrected to the founding
+rule; cluster AT extended through
+the contrast line to nineteen
+papers — the founding shape's
+first filing, the line's eighth;
+cluster J weighed and not joined —
+the reference distinct and the
+spending inside the judged
+computation, but the score a
+preference among the judged
+object's own candidates, not a
+verdict of it, and the weighing
+testifies on Q288. The house
+check recomputed the work's
+internal arithmetic entire:
+seventeen declarations, seventeen
+pass, and ten hand checks — and
+the ablation appendix prints one
+row twice, carried as a caveat.
+The filing crosses 840 canonical
+concepts: the restructuring
+trigger set by Pass #38 is
+reached, and the restructure
+stands for its own pass.
 """),
     ("scroll", """# Source index
 
@@ -4130,6 +4175,15 @@ ChatGPT really correct? Rigorous
 evaluation of large language
 models for code generation',
 arXiv:2305.01210v3 — Chapter 84.
+
+Paper 067 — Xiang Lisa Li, Ari
+Holtzman, Daniel Fried, Percy
+Liang, Jason Eisner, Tatsunori
+Hashimoto, Luke Zettlemoyer &
+Mike Lewis, 'Contrastive Decoding:
+Open-ended Text Generation as
+Optimization', arXiv:2210.15097v2
+— Chapter 85.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -6067,6 +6121,34 @@ author: True +1, Unknown +12. No
 restructuring falls due; the next
 trigger stands at Paper 070 or
 840 canonical concepts.
+
+Paper 067 (Li, Holtzman, Fried,
+Liang, Eisner, Hashimoto,
+Zettlemoyer & Lewis, Contrastive
+Decoding) entered eight concepts
+(1.2.836-1.2.843) and four
+questions (Q303-Q306), and revised
+one held concept in place (1.2.525:
+the weighted form corrected to the
+founding unweighted rule under the
+plausibility constraint, dated and
+sourced at the scroll); its house
+check recomputed the work's
+internal arithmetic — seventeen
+declarations, seventeen pass, and
+ten hand checks — and its author
+check found no evidence of use
+without naming; six of its authors
+are new to the book and two
+return. Per author: True +1,
+Unknown +12. THE RESTRUCTURING
+TRIGGER IS REACHED with this
+filing: 843 canonical concepts
+cross the 840 line set by Pass
+#38; the paper is filed and the
+restructure stands for its own
+pass. The next trigger stands at
+Paper 070.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -7075,7 +7157,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (835 canonical concepts after Paper 066)
+CLUSTERS (843 canonical concepts after Paper 067)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9968,6 +10050,44 @@ joined, the work's verdicts spent
 at grading — and states the split
 at 1.2.819.
 
+Paper 067 extends the cluster
+(Chapter 85): 1.2.836 the
+plausibility constraint; 1.2.837
+the amateur; 1.2.838 the
+failure-mode mirror; 1.2.839
+distinguishability; 1.2.840 the
+trained amateur; 1.2.841 the
+scale-gap law; 1.2.842 the
+less-informed listener; 1.2.843
+the likelihood trap. The cluster's
+nineteenth paper, through the
+contrast line: the founding shape
+— two models — in its first filing
+in its own right, the concept
+imported at 1.2.525 now joined by
+its founding paper and revised by
+it (the weighted form corrected to
+the unweighted log-ratio under the
+plausibility constraint); the line
+complete at eight chapter filings
+over seven shapes of reference,
+the shape this filing makes
+resident the one the sub-country's
+naming already counted. Standoff
+map for the extension
+(1.2.836-1.2.843): no new
+foundation; the extension stands
+on the revised 1.2.525 and the
+line's members filed at Chapters
+56, 57, 72, 74, 79, 80 and 81,
+weighs cluster J at 85.2.2 — not
+joined, the score a preference
+among the judged object's own
+candidates rather than a verdict
+of it — and states the premise at
+1.2.838 and the boundary at
+1.2.841.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -12556,6 +12676,28 @@ holds none of the names, the
 title nor 'EvalPlus' itself, and
 the open web ties no author to
 phext.
+
+Paper 067 (Li, Holtzman, Fried,
+Liang, Eisner, Hashimoto,
+Zettlemoyer & Lewis, Contrastive
+Decoding): no evidence found of
+use without naming — the held
+paper text is clean on all nine
+terms, 'scroll' occurring four
+times, every one inside the
+work's generated examples in the
+art sense, and 'coordinate' zero
+times, the built tracker holds
+none of the six new authors' full
+names before this chapter (the
+surnames are crowds of other
+people and bylines; Zettlemoyer
+and Lewis stand as returning
+authors), the Twitter archive
+holds none of the eight names nor
+the phrase 'contrastive decoding'
+itself, and the open web ties no
+author to phext.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -25801,27 +25943,51 @@ single network (1.2.530), and the store
 LoopCD (1.2.526) draws its reference from.
 Source: Paper 038."""),
     ("scroll", """Concept: contrastive decoding. A decoding
-rule (Li et al. 2023): take a strong
-predictor's distribution and a weaker,
-aligned reference's, and move the choice
-away from the reference — in logit form,
-z' = z_s + w(z_s - z_w) — so what the
-strong predictor knows that the weak one
-does not is amplified. The reference must
-be aligned: the same vocabulary, the same
-task, the same kinds of errors made more
-strongly. The known ways of getting one
-all cost something: a second, smaller
-model; a perturbed prompt (context-aware
-decoding); an intermediate layer of the
-same dense model (DoLa). Kin in diffusion
-models: classifier-free guidance and
+rule (Li et al. 2022; ACL 2023): score
+each candidate next token by the
+difference of the log-probabilities a
+strong predictor (the expert) and a
+weaker, aligned reference (the amateur,
+1.2.837) assign it, and search — beam
+search in the founding paper — for the
+continuation that maximizes the
+difference, subject to the plausibility
+constraint (1.2.836): only tokens the
+expert itself finds plausible may
+compete, so the subtraction is gated by
+the expert's confidence, not leashed by
+a strength. The founding form carries
+no strength coefficient — the
+difference's weight is one. The weighted
+form z' = z_s + w(z_s - z_w), under
+which this concept was first filed, is
+the descendants' generalization —
+LoopCD (1.2.526), context-aware
+decoding, DoLa and classifier-free
+guidance each carry a strength — read
+back into the ancestor by its lineage,
+the reasoning namesake of Chapter 81
+among them; the text is corrected here
+from the founding paper (Paper 067,
+Chapter 85, 2026-11-25). The reference
+must be aligned: the same vocabulary,
+the same task, the same kinds of errors
+made more strongly (1.2.838). The known
+ways of getting one all cost something:
+a second, smaller model; a trained copy
+of the expert's own degeneration
+(1.2.840); a perturbed prompt
+(context-aware decoding); an
+intermediate layer of the same dense
+model (DoLa). Kin in diffusion models:
+classifier-free guidance and
 autoguidance, which contrast a model
 against a degraded version of itself.
 Paper 038's move is to find the pair
-inside one recurrent trajectory (1.2.526).
-Source: Paper 038 (the lineage as the
-paper states it)."""),
+inside one recurrent trajectory
+(1.2.526). Source: Paper 067 (the
+founding text); the lineage as Paper
+038 states it."""),
     ("scroll", """Concept: LoopCD. Paper 038's method:
 contrastive decoding (1.2.525) whose weak
 and strong predictors are two states of
@@ -33412,6 +33578,299 @@ the problems; only the depth of
 the examination moved, and the
 verdict of the field moved with
 it. (Paper 066, Chapter 84.)"""),
+       ("scroll", """# 1.2.836 — the plausibility constraint
+
+The gate the founding contrast runs
+behind. Before any token is scored,
+the candidate set is cut to V_head:
+the tokens the expert itself finds
+plausible, p_exp(x) at least alpha
+times the expert's best token's
+probability, with alpha 0.1
+throughout the founding paper. The
+set is adaptive — when the expert is
+sure, one token survives, and the
+contrast falls silent exactly where
+it would do harm: the paper's own
+example has the amateur and the
+expert agree on a wrong token at
+0.99 each, and the constraint, not
+the difference, is what keeps the
+method from amplifying the shared
+error. Remove the gate and the
+ungated objective's argmax is a
+string no model would write — the
+paper's NetMessage token, contrast
+10.6 at probability 3e-9 — and the
+method collapses entire: diversity
+1.0, MAUVE 0.01, coherence 0.23,
+perplexity 2x10^5 (its Table 4). The
+constraint is therefore not a
+guard-rail on the method but half
+of it: the expert judges its own
+confidence first, and only inside
+that judgement may the amateur be
+subtracted. No descendant filed in
+this book carries the gate — each
+replaced it with a strength on the
+difference (Q303). (Paper 067,
+Chapter 85.)"""),
+    ("scroll", """# 1.2.837 — the amateur
+
+The weak pole of the founding
+contrast, as a designed object. The
+amateur is the smallest model of
+the expert's own family — OPT-125M
+against OPT-13B, GPT-2 small
+against GPT-2 XL — sharing the
+expert's tokenizer, and weakened
+along three axes the paper names:
+scale, temperature (tau, its
+sampling softened or sharpened),
+and context (its window cut, in the
+extreme to zero). The design
+requirement is alignment of failure
+(1.2.838): the amateur must make
+the expert's mistakes, more often.
+It need not be of the family —
+across families it works where the
+tokenizer is shared (the paper's
+appendix pairs a GPT-J expert with
+a GPT-2 small amateur) — and it
+need not be a language model at
+all: the paper's floor cases are a
+uniform distribution, which reduces
+the method to plain search, and a
+trigram model, whose errors stop
+rhyming with the expert's and whose
+texts score worst of the amateurs
+tried (MAUVE 0.73). The descendants
+filed in this book manufacture
+their weak poles inside one model —
+a layer, a withheld context, a
+dropped prompt; the founding paper
+buys its pole as a second model,
+and pays for it in a second run
+(1.2.843). (Paper 067, Chapter 85.)"""),
+    ("scroll", """# 1.2.838 — the failure-mode mirror
+
+The founding paper's premise, stated
+as its first move: the failure modes
+of open-ended generation — repetition,
+incoherence, topic drift — are the
+same under a small model as under a
+large one, only more prevalent. The
+small model is therefore a mirror in
+which the large model's weaknesses
+appear enlarged, and the difference
+of the two log-probabilities reads
+the expert's quality off the mirror:
+what the expert knows that the
+amateur does not is what survives
+the subtraction. The paper's
+appendix prices the premise on one
+passage three ways: scored by
+likelihood alone, a repetitive
+continuation beats the human
+reference (-0.79 against -3.20 per
+token); scored by the contrast, the
+reference wins (0.62 against 0.21).
+The premise is also the method's
+boundary: where the two models'
+failures stop rhyming — a trigram
+amateur, or a task whose modes are
+both good (Q306) — the mirror shows
+nothing and the subtraction has
+nothing to spend. Every contrast
+filed in this book spends this
+premise; the founding paper is the
+one that states it. (Paper 067,
+Chapter 85.)"""),
+    ("scroll", """# 1.2.839 — distinguishability
+
+What the founding objective actually
+maximizes, by its own appendix's
+algebra. The contrastive score's
+argmax over continuations is the
+continuation maximizing the
+pointwise mutual information between
+the text and the indicator that its
+author was the expert (1.3.377): the
+text most evidently written by the
+expert rather than the amateur. The
+objective does not measure quality;
+it measures provenance — quality
+enters only because, and only
+while, the expert's provenance is
+worth having. The identity is the
+family's root certificate: with a
+uniform amateur the objective is
+maximum probability; with an n-gram
+amateur, soft blocking of repeated
+phrases; with the same model at cut
+context, mutual-information decoding
+— the older methods fall out as
+special cases of whose authorship
+is being maximized against whom.
+Where expertise and distinguish-
+ability part — a context that makes
+a falsehood the expert's signature,
+as Chapter 79's planted context did
+inside one model — the objective
+follows distinguishability (Q305).
+The book first filed this identity
+at Chapter 79, for context-aware
+decoding; the founding paper had
+proved it in 2022, for two models.
+(Paper 067, Chapter 85.)"""),
+    ("scroll", """# 1.2.840 — the trained amateur
+
+The founding paper's own bridge from
+two models toward one. Its last
+appendix trains the weak pole
+instead of borrowing it: take
+prompts, beam-search the expert on
+them and harvest the degeneration
+the search produces, then
+prefix-tune a small model — a soft
+prompt of length ten — on the
+harvest, and install the tuned
+model as the amateur (beamprefix).
+The weak pole is then made of the
+expert's own worst behaviour, so
+its failures rhyme with the
+expert's by construction rather
+than by family resemblance.
+Against nucleus sampling the
+trained amateur wins as the
+borrowed one does (the appendix's
+preference table reprints the main
+table's rows for its contrast); set
+against the off-the-shelf amateur
+in the appendix's full tables, its
+rows are mixed — coherence higher,
+MAUVE lower — and the paper does
+not remark the trade (Q304). The
+one-model shapes filed later in
+this book — a layer read against
+the final layer, a context withheld
+from itself — are this move carried
+inside a single network: the weak
+pole manufactured from the strong
+one's own behaviour, no second
+model bought. The book filed those
+descendants first; the ancestor's
+version stands here. (Paper 067,
+Chapter 85.)"""),
+    ("scroll", """# 1.2.841 — the scale-gap law
+
+The founding paper's empirical law
+of the pair: within a family, the
+wider the gap between expert and
+amateur, the better the contrast's
+text — its figures sweep the OPT
+and GPT-2 families and the quality
+rises as the amateur shrinks toward
+the family's floor. The law has
+three edges, all printed. The
+diagonal degenerates: one model at
+both poles leaves no difference to
+spend, and the method returns its
+own distribution. The inversion is
+worse than either pole alone: an
+amateur larger than its expert
+subtracts knowledge. And the floor
+is set by rhyme, not size: the
+trigram amateur, weakest of all,
+gives the worst texts (MAUVE 0.73),
+because its errors no longer
+highlight the expert's (1.2.838).
+Chapter 81's namesake states the
+same law for reasoning — the
+contrast amplifies only what the
+expert has learned better, and
+falls silent where the gap is
+zero (1.2.811) — and the founding
+paper's limitations section states
+its boundary form: where both
+models' modes are already good, as
+in its summarization tests, the
+gap carries nothing and the method
+loses to its own uniform amateur,
+which is to say to plain beam
+search. (Paper 067, Chapter 85.)"""),
+    ("scroll", """# 1.2.842 — the less-informed listener
+
+The founding paper's second reading
+of its own arithmetic, drawn from
+pragmatics. The expert is cast as a
+knowledgeable speaker and the
+amateur as a less-informed listener,
+and the score's two terms buy two
+different goods: upweighting the
+expert's probability buys fluency
+and relevance — text the speaker
+stands behind — while downweighting
+the amateur's buys informativeness,
+text the listener could not have
+predicted for themselves. A
+continuation both models find
+obvious is fluent and worthless; a
+continuation only the expert finds
+probable is the informative one, and
+the contrast is the arithmetic of
+that distinction. The paper reaches
+for Grice, Horn and Levinson to say
+so, and the reading is not
+decoration: it is the same identity
+as 1.2.839 read from the other side
+— what distinguishes the expert's
+authorship is exactly what the less
+informed could not have said. The
+descendants filed in this book kept
+the arithmetic and dropped both of
+the ancestor's readings, this one
+and distinguishability; the
+questions they open stand at Q305.
+(Paper 067, Chapter 85.)"""),
+    ("scroll", """# 1.2.843 — the likelihood trap
+
+The problem the founding paper
+exists to escape, stated as a trap
+with two jaws. For open-ended text,
+the most probable continuation is
+degenerate — short, repetitive,
+tedious: the paper's appendix
+counts 71 percent repeated 4-grams
+in greedy GPT-2 XL text, 40 percent
+in GPT-3's — yet sampling from the
+same distribution, the field's
+escape, drifts: incoherent,
+off-topic, its human-judged
+coherence barely past half. Between
+the jaws there is no decoding of
+the single distribution that serves:
+maximization walks into repetition
+and sampling walks off the topic,
+because the distribution itself
+ranks the degenerate text first
+(1.2.838). The contrast is the
+paper's way out — a second
+distribution, spent as a mirror, so
+the choice is made by a difference
+neither jaw governs. The price is
+printed in its appendix: two models
+run at every token, one 256-token
+continuation in eight seconds on
+one accelerator, batch one. Every
+contrast filed in this book lives
+in the space this trap defines; the
+trap, and the admission that a
+single model's distribution cannot
+be decoded into good open text by
+any rule applied to it alone, are
+the founding paper's first gift to
+the line. (Paper 067, Chapter 85.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -39286,6 +39745,41 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 067 — the elder and the
+child. A town had two storytellers
+who performed as a pair: an elder
+whose tales everyone trusted, and
+a small child who told the same
+stories badly — forgetting the
+thread, repeating the refrain,
+wandering off the path. The town
+learned to judge the pair's tales
+by a rule nobody had taught them:
+do not ask whether the elder's
+telling is fine in itself, for the
+elder alone could fall into the
+careful teller's dullness, choosing
+always the safest next word until
+the tale repeated itself to sleep.
+Ask instead what the elder says
+that the child could not have
+said. Where the two tellings part,
+the tale is alive; where they
+agree, nothing has been told that
+the simplest listener did not
+already know. But the town kept
+one safeguard: the elder was
+compared only on the words the
+elder herself thought worth
+saying — for on the child's
+wildest guesses the difference
+between them ran largest of all,
+and a tale chosen by that
+difference alone would be the
+strangest in the town, not the
+best. Eight concepts
+(1.2.836-1.2.843); Chapter 85.
 
 Paper 066 — the key that was
 wrong. A school trusted its
@@ -46452,7 +46946,42 @@ whose value no currency names is
 dropped without record.
 Home: 84.1.2; concepts 1.2.828,
 1.2.829, 1.2.830, 1.2.831, 1.2.832,
-1.2.833, 1.2.834. [stated]"""),
+1.2.833, 1.2.834. [stated]
+
+Paper 067's machines (Chapter 85):
+the contrastive decoding machine
+[stated] — RUN both models on the
+prefix, FILTER the vocabulary by
+the plausibility constraint, SCORE
+the survivors by the difference of
+log-probabilities, BEAM-SEARCH the
+continuation. Its named gaps: no
+state sets alpha or the amateur's
+temperature, and no state tests
+the failure-mode rhyme the premise
+needs. The paired-preference
+machine [stated] — PAIR two
+methods' continuations per prompt,
+COLLECT blind Turker votes on
+fluency and coherence, AGGREGATE
+the preference shares, behind a
+qualification funnel of sixty
+seated and about twenty passed.
+Its named gaps: the shares stand
+without denominators, and its wage
+arithmetic does not recompute. The
+beamprefix machine [stated] —
+SAMPLE prompts, BEAM-SEARCH the
+expert and HARVEST its
+degeneration, PREFIX-TUNE a small
+model on the harvest, INSTALL it
+as the amateur. Its named gaps: no
+state measures the manufactured
+rhyme, and the harvest is one
+search width's degeneration.
+Home: 85.1.2; concepts 1.2.836,
+1.2.837, 1.2.838, 1.2.840, 1.2.841.
+[stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -46872,8 +47401,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 066: 256 state machines
-are held (219 stated, 37 inferred).
+After Paper 067: 259 state machines
+are held (222 stated, 37 inferred).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -47292,7 +47821,12 @@ code generated by ChatGPT really
 correct? Rigorous evaluation of
 large language models for code
 generation', arXiv:2305.01210v3
-— Chapter 84.
+— Chapter 84. Li, Holtzman, Fried, Liang,
+Eisner, Hashimoto, Zettlemoyer &
+Lewis, 'Contrastive Decoding:
+Open-ended Text Generation as
+Optimization', arXiv:2210.15097v2
+— Chapter 85.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -47313,7 +47847,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 84.3.1 — 83 of them). The raw
+3.3.1, and so on to 85.3.1 — 84 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -49120,12 +49654,38 @@ cover), four questions
 (Q299-Q302). No restructuring
 falls due at this taking-in.
 
+
+
+Paper 067 — Contrastive Decoding:
+Open-ended Text Generation as
+Optimization (Li, Holtzman, Fried,
+Liang, Eisner, Hashimoto,
+Zettlemoyer & Lewis), filed as
+Chapter 85: cluster AT extended
+through the contrast line to
+nineteen papers — the founding
+shape's first filing in its own
+right, the line complete at eight
+chapter filings; the founding
+concept 1.2.525 revised in place,
+its weighted form corrected to
+the ancestor's unweighted rule
+under the plausibility constraint;
+cluster J weighed and not joined,
+the weighing testifying on Q288
+as narrowed at Chapter 84. Eight
+concepts (1.2.836-1.2.843), no
+foundation, four questions
+(Q303-Q306).
+
 NEXT: the
-next restructuring pass falls due
-at Paper 070 or 840 canonical
-concepts — the lines set by Pass
-#38, run with Paper 065's filing;
-questions stand open at Q302.
+restructuring pass falls due —
+843 canonical concepts cross the
+840 line set by Pass #38, and the
+restructure runs as its own pass;
+the next paper trigger stands at
+Paper 070; questions stand open
+at Q306.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -52487,8 +53047,36 @@ the book. The author check (#74,
 without naming for any of the
 four.
 
-THE COUNT: 359 named researchers and six companies — 320
-across the 66 papers and Fringe F001; 38 named for the studies
+PAPER 067 — Xiang Lisa Li, Ari
+Holtzman, Daniel Fried, Percy
+Liang, Jason Eisner, Tatsunori
+Hashimoto, Luke Zettlemoyer, Mike
+Lewis (eight authors; six new to
+the book, Zettlemoyer and Lewis
+returning). The concept ledger
+stands at 1.2.836-1.2.843 and the
+questions at Q303-Q306 for this
+chapter, and one held concept,
+1.2.525, is revised by it. Six
+stand at 1.5.6, new: no full name
+of any of them stood in the book
+before this filing — its Lis,
+Frieds, Liangs, Eisners and
+Hashimotos are crowds of other
+people and bibliography bylines
+entire, and Holtzman stands once,
+named as a co-author in an earlier
+chapter's author check.
+Zettlemoyer stands before at
+Paper 061 and Lewis at Papers 061
+and 063, their vectors updated not
+redrawn. The author check (#75,
+85.1.6) finds no evidence of use
+without naming for any of the
+eight.
+
+THE COUNT: 365 named researchers and six companies — 326
+across the 67 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -52505,10 +53093,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 74 checks stand run
+S002 and the long tail of Study S005. 75 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065 and 066, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066 and 067, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -96622,6 +97210,762 @@ filing's own base tables, and
 the walk's connection to this
 work remains inbound, from
 Chapter 56."""),
+    ("chapter", """# 85.1.1 — The work
+
+Xiang Lisa Li, Ari Holtzman, Daniel
+Fried, Percy Liang, Jason Eisner,
+Tatsunori Hashimoto, Luke
+Zettlemoyer and Mike Lewis,
+'Contrastive Decoding: Open-ended
+Text Generation as Optimization'
+— arXiv:2210.15097, filed here in
+its second version (2023-07-10),
+the work's ACL 2023 form. The
+founding paper of the contrast
+line, and the walk files it last
+of the line's members: its
+descendants stand at Chapters 57,
+72, 74, 79, 80 and 81, its concept
+was imported at 1.2.525 from a
+descendant's lineage statement, and
+the sub-country it opens was named
+at 79.2.2 from its descendants'
+shapes. This chapter reads the
+ancestor's own text against that
+record, and the record does not
+survive the reading entire: the
+chapter's first finding is a
+correction to the book itself,
+carried at 85.2.1 and executed at
+1.2.525.
+
+The work's problem is 1.2.843: for
+open-ended generation, a single
+model's distribution cannot be
+decoded into good text — its most
+probable continuations degenerate
+into repetition, and its samples
+drift. Its answer is a second,
+weaker model of the same family,
+the amateur (1.2.837), spent as a
+mirror of the expert's failure
+modes (1.2.838): at each step the
+candidate tokens are first gated by
+the plausibility constraint
+(1.2.836) — only tokens the expert
+rates within a factor alpha, 0.1,
+of its best may compete — and the
+survivors are scored by the
+difference of the two models'
+log-probabilities, the unweighted
+log-ratio, and beam search (width
+five) maximizes the score over
+256-token continuations of 32-word
+prompts. The experts are OPT-13B
+and GPT-2 XL, with OPT-6.7B in the
+appendix; the amateurs OPT-125M
+and GPT-2 small. The paper gives
+its objective two readings — the
+pragmatic one of the less-informed
+listener (1.2.842) and the
+appendix's identity, distinguish-
+ability (1.2.839) — and surrounds
+the method with weakenings of the
+amateur (scale, temperature,
+context), a trained amateur
+(1.2.840), and a stated boundary:
+where both models are already good,
+as in its summarization tests, the
+contrast has nothing to subtract
+and the method fails (1.2.841).
+
+Its evidence is automatic metrics
+(diversity, MAUVE, coherence,
+perplexity) over three Wikipedia
+domains and story generation, and
+human preference judgments on
+Amazon Mechanical Turk. On its
+tables the method beats greedy
+search, nucleus, top-k and typical
+sampling on nearly every cell at
+both scales; its ablations price
+each part — remove the constraint
+and the method collapses, shrink
+the amateur and it improves, train
+the amateur and it holds. The code
+stands at the address the paper
+names, under the first author's
+account."""),
+    ("scroll", """# 85.1.2 — State machines
+
+M1, the contrastive decoding
+machine: the generation pass (the
+work's sections 3 and 4). For each
+position, RUN the expert and RUN
+the amateur on the prefix; FILTER
+the vocabulary by the plausibility
+constraint (1.2.836), keeping the
+tokens within alpha of the expert's
+best; SCORE each survivor by the
+difference of the two
+log-probabilities; and BEAM-SEARCH
+— width five — the continuation
+that maximizes the accumulated
+score, for 256 tokens. NAMED GAPS:
+no state sets alpha or the
+amateur's temperature — both are
+constants of the run, chosen by
+sweep, and the paper's own texts
+disagree on the temperature's
+robust interval (85.1.4); and no
+state tests the machine's premise,
+that the amateur's failures rhyme
+with the expert's (1.2.838) — a
+pair whose failures do not rhyme
+runs the machine entire and is
+found out only in the output's
+scores. Home: 85.1.2; concepts
+1.2.836, 1.2.837, 1.2.838, 1.2.841.
+[stated]
+
+M2, the paired-preference machine:
+the human evaluation (the work's
+section 6.2 and appendix G). PAIR
+the continuations of two methods
+on one prompt; COLLECT blind
+preference votes from qualified
+Turkers on fluency and on
+coherence; AGGREGATE the votes as
+preference shares per pair and
+domain. Its qualification funnel
+is a state of the machine: sixty
+workers sat the pre-qualification
+and about twenty passed. NAMED
+GAPS: the shares are printed
+without their denominators — no
+per-cell judgment count stands in
+the work, so the shares' grain is
+unknowable from the text; and the
+machine's wage arithmetic does not
+recompute from its own printed
+numbers (85.1.4). Home: 85.1.2; no
+concept of its own. [stated]
+
+M3, the beamprefix machine: the
+training of an amateur (the work's
+appendix M). SAMPLE prompts from
+the domain; BEAM-SEARCH the expert
+on each and HARVEST the degenerate
+continuations; PREFIX-TUNE a small
+model — a soft prompt of length
+ten — on the harvest; INSTALL the
+tuned model as the amateur of M1.
+NAMED GAPS: no state measures
+whether the tuned amateur's
+failures match the expert's better
+than the borrowed sibling's do —
+the rhyme the machine exists to
+manufacture is nowhere scored, and
+its appendix rows against the
+borrowed amateur are mixed
+(1.2.840, Q304); and the harvest is
+the expert's degeneration under one
+search width, so the amateur is
+trained against the failures of
+beam search specifically, a
+narrower mirror than the premise
+wants. Home: 85.1.2; concepts
+1.2.840, 1.2.837. [stated]"""),
+    ("scroll", """# 85.1.3 — The house check
+
+Seventeen declarations ran under
+the harness against the held text
+and its extracted tables, and
+seventeen pass; ten further checks
+were worked by hand against the
+held text, and ten pass — one of
+the ten by verifying a negative,
+carried at 85.1.4.
+
+The work's four headline ratios
+recompute. Section 6.2 prints that
+its method is preferred to nucleus
+sampling 2.6 times as often on
+coherence and 1.4 times on fluency,
+and to typical sampling 6.4 and 3.5
+times. As means of the per-row
+ratios of its own Table 2, the four
+recompute to 2.64, 1.42, 6.43 and
+3.55 — the printed values at their
+printed precision. Table 2's
+twenty-four preference triples each
+sum to one within 0.002, and its
+GPT-2 XL nucleus rows, reprinted in
+the beamprefix appendix as that
+appendix's contrast, are the same
+numbers in both places.
+
+The tables agree with each other
+where they overlap. Table 1's
+contrastive rows are the appendix's
+full tables' rows in all eighteen
+values; the diversity column of the
+three appendix tables is the
+product of its rep columns'
+complements in all fifty-seven
+rows, worst deviation 0.005, the
+grain of the printed two decimals;
+and the ablation appendix's 'full
+CD' row is its main table's 1.5B
+search row, cell for cell.
+
+The appendices' arithmetic holds.
+Appendix A's rankings are as the
+text claims — likelihood scores the
+repetitive continuation first,
+contrastive scoring the human
+reference first, on the printed
+per-token values. Its NetMessage
+token's printed contrast of 10.6
+recomputes to 10.53 from the
+printed probabilities, inside the
+rounding envelope those printings
+allow. Appendix C's identity — the
+objective as pointwise mutual
+information with the expert's
+authorship (1.2.839) — is exact as
+algebra, verified symbolically to
+1.8e-15 over two thousand random
+draws, its argmax coinciding with
+the contrast's over five hundred
+candidates. And appendix G's wage
+was verified as a negative: the
+printed 18 dollars an hour follows
+from neither of the appendix's own
+printed times (85.1.4).
+
+The generation scores themselves —
+every MAUVE, diversity, coherence
+and perplexity figure — are not
+recomputable from the held text and
+stand attributed; the check covers
+the work's internal arithmetic,
+which is sound wherever the desk
+could reach it, except where
+85.1.4 records."""),
+    ("scroll", """# 85.1.4 — Caveats
+
+The ablation appendix's last table
+prints one row twice. Its Context
+Ablation row and its V_head
+Ablation row are identical in all
+nine cells — and the V_head row so
+printed contradicts the main text's
+own ablation table, where removing
+the constraint collapses the method
+(MAUVE 0.01, perplexity 2x10^5)
+while the appendix's row stands at
+MAUVE 0.93. One of the two ablation
+rows was never printed from its own
+run: the appendix's evidence for
+the constraint's necessity is a
+copy of its neighbour, and the
+necessity rests on the main table
+alone — which is, to the work's
+credit, unambiguous there (85.1.3).
+
+The human evaluation's wage does
+not recompute. Appendix G prints
+4.5 dollars per task, an average
+completion of 14 minutes, an
+assigned 20 minutes, and a rate of
+18 dollars an hour. At 14 minutes
+the rate is 19.29; at the assigned
+20 it is 13.50. Neither printed
+time yields the printed rate. The
+same appendix leaves the preference
+shares without denominators — no
+judgment count per cell — so the
+headline ratios of 85.1.3 recompute
+as ratios of shares whose grain
+cannot be assessed from the work.
+
+The cross-family claim outruns its
+table. Appendix H reports a GPT-J
+expert with a GPT-2 small amateur
+at MAUVE 0.93, 'better than GPT-2
+XL's CD results' — naming no
+domain; the main table prints GPT-2
+XL's contrast at 0.94, 0.92 and
+0.94 across its three domains, so
+the appendix's figure exceeds one
+of the three. The claim stands as
+printed, attributed, and flagged.
+
+Smaller print, recorded. Table 1's
+caption names three scales — 1.5B,
+6.7B and 13B — while its body
+prints two; the 6.7B rows stand in
+the appendix's full tables, where
+the house check found them in
+agreement. The temperature's robust
+interval is printed two ways: the
+text gives tau in [0.5, 1.5] as
+attaining good performance, its
+figure caption and the appendix
+[0.5, 1.0] as robust. And the
+work's own boundary stands as a
+caveat on its generality: on
+summarization its amateur loses to
+a uniform amateur — the method
+underperforms plain beam search
+where both models are already good
+(1.2.841) — a limit the descendants
+inherited as a law (Chapter 81)
+more often than as a warning."""),
+    ("scroll", """# 85.1.5 — Open questions, novelty
+
+Q303, THE CONSTRAINT QUESTION. The
+ancestor gates its contrast by the
+expert's confidence (1.2.836): only
+plausible tokens compete, and the
+difference's weight is one. Every
+descendant filed in this book
+dropped the gate and carries a
+strength instead — a leash on the
+step where the ancestor put a fence
+at the door. The two protections
+are not the same shape: the gate
+can silence the contrast entire at
+a position (one survivor), which no
+strength short of zero can do; the
+leash can grade the step, which the
+gate cannot. Is there a measurement
+on which the gated form beats the
+leashed form — a text class where
+the shared-error positions the gate
+exists for are common enough to
+price — or was the constraint
+scaffolding the family needed only
+until the leash was learned? No
+filed work runs the two forms
+against each other; the ancestor's
+own ablation prices the gate
+against nothing, not against a
+strength.
+
+Q304, THE TRAINED-AMATEUR QUESTION.
+Beamprefix manufactures the weak
+pole from the expert's own
+degeneration (1.2.840); the
+one-model descendants find theirs
+inside the network — a layer, a
+withheld context. Are these the
+same move at different scales: the
+weak pole in each case made of the
+strong one's own behaviour rather
+than borrowed from a smaller
+sibling? The ancestor's appendix
+holds the comparison its text never
+makes — the trained amateur's rows
+against the borrowed one's are
+mixed, coherence up and MAUVE down
+— so a second question rides on the
+first: what property of a task
+decides which weak pole it wants,
+the manufactured rhyme or the
+family resemblance?
+
+Q305, THE DISTINGUISHABILITY
+QUESTION. The ancestor's appendix
+proves its objective maximizes
+distinguishability — text most
+evidently the expert's (1.2.839) —
+not quality; the two coincide only
+while expertise is what
+distinguishes. Chapter 79 found a
+case where they part inside one
+model: a planted falsehood in the
+context is what distinguishes, and
+the contrast repeats it as
+fidelity. Where do they part for
+the two-model ancestor — what text
+is most evidently the expert's and
+least worth reading? The work's
+second reading (1.2.842) assumes
+the parting away: the informative
+is defined as what the less
+informed could not say, which is
+the parting's benign form. A
+measurement that separates the two
+quantities on the ancestor's own
+setup — distinguishability scored
+against human quality, cell by
+cell — is unrun in the work and in
+the line.
+
+Q306, THE RHYME QUESTION. The
+ancestor states its boundary
+plainly: where both models' modes
+are good — its summarization tests
+— the contrast fails, its BART
+amateur losing to a uniform
+amateur, which is plain beam
+search. The whole family spends
+the failure-mode mirror (1.2.838),
+and the boundary says the mirror
+can be empty. What property of a
+task, or of a model pair, decides
+whether the amateur's failures
+rhyme with the expert's? The paper
+offers instances on both sides —
+open text rhymes, summarization
+does not, the trigram's errors do
+not — and no instrument: the rhyme
+is everywhere assumed by the
+method and nowhere measured by it.
+A rhyme measure, run before the
+contrast, would be the family's
+first admission test.
+
+NOVELTY BY AUTHOR — Xiang Lisa Li:
+True +1 (the house check, 85.1.3),
+False +0, Unknown +12 (the eight
+concepts 1.2.836-1.2.843, and
+Q303-Q306), Fiction +0.
+NOVELTY BY AUTHOR — Ari Holtzman:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Daniel Fried:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Percy Liang:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Jason Eisner:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Tatsunori
+Hashimoto: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Luke
+Zettlemoyer: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Mike Lewis:
+True +1, False +0, Unknown +12,
+Fiction +0.
+Six of the eight are new to the
+book; Zettlemoyer returns (filed
+before at Paper 061) and Lewis
+returns (Papers 061 and 063). All
+eight vectors are drawn at 1.5.6
+(85.1.6)."""),
+    ("scroll", """# 85.1.6 — Author check #75
+
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned entire
+— 100,015 characters: no occurrence
+of phext, phextura, Exocortex,
+Mirrorborn, CYOA, SBOR or Bickford,
+and 'coordinate' zero times; the
+check's remaining ordinary-word
+term, 'scroll', occurs four times,
+every one inside the work's own
+appendix of generated examples,
+where a sampled continuation speaks
+of a scroll painting — the art
+sense, in model-generated text the
+work prints as evidence, not the
+authors' word for anything of
+Will's. (2) The built tracker was
+scanned for all eight names: the
+full names of Li, Holtzman, Fried,
+Liang, Eisner and Hashimoto occur
+zero times each — the surnames are
+crowds of other people (Fried
+inside Friedrich and Friedmann,
+Liang a crowd of other Liangs, one
+Hashimoto a fiction of Paper 022,
+Holtzman once, named as a
+co-author of the HellaSwag work in
+an earlier chapter's author check)
+— while Zettlemoyer (three times)
+and Lewis (ten times) stand as
+returning authors, filed at Papers
+061 and 063. (3) The Twitter
+archive (export of 2026-11-21) was
+searched entire, as data: all eight
+names and the phrase 'contrastive
+decoding' itself occur zero times.
+(4) The open web was searched
+twice — the authors with the work,
+and the authors with phext,
+Bickford and Exocortex: the first
+surfaces the paper, its arXiv
+record and its ACL proceedings
+form; the second nothing that ties
+any author to phext. No evidence
+of use without naming for any of
+the eight. Six are new to the book;
+two return."""),
+    ("section", """# 85.2.1 — Synthesis: the ancestor corrects its descendants
+
+[synthesis] The walk has filed this
+family backwards — descendants
+first, the ancestor last — and the
+book's record of the family was
+written, unavoidably, in the
+descendants' dialect. Reading the
+founding text against that record,
+four of its claims need the
+ancestor's correction, and the
+chapter's first finding is the
+largest of them. The concept at
+1.2.525, imported from Paper 038's
+lineage statement, gives the method
+a weighted form — z' = z_s + w(z_s
+- z_w) — with a strength to tune.
+The founding paper has no such
+form and no such knob: its score is
+the unweighted difference of
+log-probabilities, weight exactly
+one, and its protection is not a
+leash on the step but the
+plausibility gate (1.2.836). The
+weighted form is the descendants'
+generalization — the reasoning
+namesake's own abstract describes
+the ancestor's method as 'a
+weighted difference in likelihood'
+— read back into the ancestor by
+its lineage, and filed here as the
+ancestor for three years of the
+book's life. The concept is revised
+in place with this chapter, dated
+and sourced; what the held scroll
+had right — the alignment
+requirement, the kin — stands.
+
+The second correction is about what
+the family dropped. Every filed
+descendant replaced the gate with a
+strength, and none remarks the
+exchange; the ancestor's ablation
+says the gate is load-bearing —
+without it the method does not
+degrade, it collapses (MAUVE 0.01,
+perplexity 2x10^5) — because the
+ungated difference's argmax is
+text no one would write (1.2.839).
+The descendants' leashes work, on
+their evidence; but the book's
+record now shows the exchange was
+made silently, and Q303 asks what
+it cost.
+
+The third is a root certificate
+reassigned. The book filed the
+pointwise-mutual-information
+identity at Chapter 79, as
+context-aware decoding's frame; the
+ancestor's appendix proves it in
+2022 for two models, with the
+older methods — maximum probability,
+n-gram blocking, mutual-information
+decoding — falling out as its
+special cases (1.2.839). The
+family's PMI thread starts here.
+
+And the fourth is a direction of
+travel reversed. The one-model
+shapes — DoLa's layer, CAD's
+withheld context, CFG's dropped
+prompt — read, in their chapters,
+as the family's escape from buying
+a second model. The ancestor's last
+appendix shows the escape was
+already its own idea: beamprefix
+trains the weak pole out of the
+expert's own degeneration (1.2.840),
+manufacturing inside a second,
+small network the rhyme the
+one-model shapes later manufactured
+inside one. The descendants did not
+invent the inward turn; they
+completed it. What the ancestor
+kept and the line let go is its two
+readings of itself — the
+less-informed listener (1.2.842)
+and distinguishability (1.2.839) —
+an account of what the arithmetic
+means, which the descendants,
+intent on the arithmetic, nowhere
+replace. Q305 stands where the
+readings were dropped."""),
+    ("scroll", """# 85.2.2 — Cluster placement
+
+AT EXTENDED through the contrast
+line — the cluster's nineteenth
+paper, the line's eighth chapter
+filing, and the founding shape's
+first filing in its own right. The
+contrast sub-country was named at
+79.2.2 over six shapes of reference,
+counting this paper's two models
+among them before the paper itself
+was held; the shapes stand at seven
+with Chapter 80's, and this filing
+adds no new shape — it makes the
+counted shape resident. The line's
+arc now reads whole: two models
+(this chapter), two states of one
+trajectory (Chapter 56), a damaged
+context (57), one depth against
+itself (72), two depths (74), two
+inputs of one model (79), two
+conditionings of one model (80),
+and the founding shape spent on
+reasoning (81) — filed in every
+order except the order of
+invention, the ancestor last. The
+extension stands on the revised
+1.2.525, and the revision is the
+extension's own first act: the
+line's founding concept now states
+the founding rule.
+
+J WEIGHED AND NOT JOINED — the
+walk's fourteenth weighing since
+the crossing at Chapter 71, and the
+first since that crossing to hold
+two of the standing condition's
+clauses entire. The reference is
+distinct from the judged object as
+few in this book are: a second
+model, separately trained, whose
+distribution the judged model never
+sees as input. And the spending is
+inside the judged computation —
+the contrast is not a grade applied
+afterwards but the search objective
+itself, spent at every token of the
+generation it steers. What it lacks
+is the condition's remaining
+clause: a verdict. The score ranks
+the judged object's own candidates
+against each other; it renders no
+judgement of the object against
+evidence beyond it — the amateur's
+probabilities are evidence about
+the amateur, spent as a direction
+of travel, and the quantity the
+score maximizes is, by the work's
+own appendix, distinguishability
+(1.2.839): a property of the pair,
+not a finding about the text. The
+crossing's one resident (1.2.716)
+consults its reference for a
+verdict on the judged answer; this
+machine consults its reference for
+a preference among the judged
+continuations, and prefers without
+judging. The filing therefore
+testifies on Q288 as Chapter 84
+narrowed it: the locus carries the
+boundary's weight, but it does not
+carry it alone — the spending must
+also be a verdict of the object,
+and steering inside the computation
+is still steering. Q288 stands
+open, narrower again. 1.2.716
+remains J's only resident.
+
+AV HELD APART, with the kinship
+recorded: the guidance family of
+Chapter 80 descends from this
+paper's move, and the kinship was
+recorded there from the descendant
+side; nothing in this work is
+denoised, and its models generate
+text directly. AZ HELD APART: no
+family reports itself — two model
+families are used, none is the
+work's subject. AX HELD APART: no
+strings are run; the work's
+substance is distributions, not
+code. AU HELD APART: no unified
+interface is proposed; the method
+is a decoding rule, not a surface."""),
+    ("section", """# 85.3.1 — References
+
+Xiang Lisa Li, Ari Holtzman, Daniel
+Fried, Percy Liang, Jason Eisner,
+Tatsunori Hashimoto, Luke
+Zettlemoyer & Mike Lewis,
+'Contrastive Decoding: Open-ended
+Text Generation as Optimization',
+arXiv:2210.15097v2 (submitted
+2022-10-27, last revised
+2023-07-10) — the version of
+record, being the work's ACL 2023
+form (Proceedings of ACL 2023,
+volume 1, pages 12286-12312) —
+read entire: the arXiv HTML
+(365,394 bytes, sha256 ae46fae384
+87aafd86f6d9f234fda602a8226bf9bc
+533e7e4f8b6484a662abcb), its
+extracted text the held paper
+text (100,015 characters, sha256
+db6dd8677b0753d19556e78a04affa8a
+4aa84cf3cc6e2e840dcda7c6bff8a16f), its twenty-five
+tables extracted by the
+pre-processor's own tables arm,
+the merged-cell tables read
+against the text where the
+extraction shifts cells (85.1.3).
+The queue record: rank 31 of the
+reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography — the book's account
+of that bibliography (56.3.1)
+already names this work at this
+rank; the record's fields stand
+completed at the marking with the
+arXiv ID and the version of
+record, the queue record having
+carried no identifier. Imports:
+mutual-information decoding and the
+MMI objective (Li et al. 2016),
+the identity's one-model ancestor
+(1.2.839); nucleus sampling
+(Holtzman et al. 2020), the second
+author's own earlier work, here a
+baseline; SimCTG (Su et al. 2022),
+the trained contrast of the work's
+related-work; GPT-3 (Brown et al.
+2020), whose degeneration the
+appendix counts; and the two model
+families themselves, OPT (Zhang et
+al. 2022) and GPT-2 (Radford et
+al. 2019). The filing's frontier:
+the work's twenty-nine references
+classified entire by the named
+fallback after the pre-processor's
+references leg returned none — the
+bibliography is unnumbered,
+author–year — none in-queue, none
+probable (the two surname
+collisions the classifier raised
+were hand-checked entire and
+rejected: a representation-theory
+paper of 2021 under N. Li's name,
+and a filed latent-thoughts work
+under a different Liu), and
+twenty-nine new, would-be ranks
+625 and onward; the walk's
+connection to this work remains
+inbound, from Chapter 56."""),
 ]
 
 def main():
