@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v98 (after Paper 084, 2026-11-25)
+# World-model narrative — v99 (after Paper 085, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3677,6 +3677,38 @@ time at rank 55, under its bibliography
 key; when the walk reaches it, it will
 resolve as this filing's duplicate.
 Cluster AR stands at four papers.
+
+Hundred-and-third walk: the homology
+the comparison stood on (Paper 085,
+Chapter 103). The queue's rank 54 was a
+bibliography record — a title and two
+initials, mined from Chapter 54's
+ground. The held records named it:
+Chen & Sun's 'Schwartz homologies of
+representations of almost linear Nash
+groups' (arXiv:1901.00730v2; J. Funct.
+Anal. 280 (2021), Paper No. 108817) —
+the work Chapter 54's body spends once,
+for Borel's lemma beneath its orbit
+filtration, and whose own longest proof
+runs on the same lemma. The filing
+holds the cluster's homological
+substrate at its source: Schwartz
+homology as the derived coinvariants
+of the moderate-growth category, the
+identity that starts it, the Shapiro
+lemma that computes it, the automatic
+extensions that spend it — and, in the
+version of record, a correction: two
+of its results were wrong in print for
+five years, and the reader who caught
+them, thanked in its acknowledgements,
+is the citing chapter's own co-author.
+The theory files as eight concepts
+(1.2.954-1.2.961); no held concept is
+revised. The concept ledger reaches
+961, across Pass #44's 960 line.
+Cluster AR stands at five papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -4992,7 +5024,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7423,6 +7455,27 @@ Paper 084 — Ning Li, Gang
   stands queued at rank 55
   under its bibliography key,
   untouched.
+Paper 085 — Yangyang
+  Chen & Binyong Sun (2021;
+  v2 2026), 'Schwartz
+  homologies of representations
+  of almost linear Nash
+  groups', arXiv:1901.00730v2
+  — identified from the
+  queue's rank-54 bibliography
+  record (w:chen|2021), the
+  form Chapter 54's
+  bibliography cites as [CS21]
+  and its body spends for
+  Borel's lemma; filed as
+  Chapter 103, cluster AR's
+  fifth paper. Eight concepts
+  (1.2.954-1.2.961), no
+  revision, no foundation,
+  four questions (Q380-Q383),
+  five machines. The concept
+  ledger reaches 961, across
+  Pass #44's 960 line.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9674,7 +9727,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (953 canonical concepts after Paper 084)
+CLUSTERS (961 canonical concepts after Paper 085)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12051,7 +12104,34 @@ its base: beneath the comparison
 (Chapter 54), the functor (Chapter
 100) and the distributions (Chapter
 101) stands the proof that first spent
-them all on the comparison itself.
+them all on the comparison itself.Paper 085 extends the cluster (Chapter
+103): 1.2.954 Schwartz homology;
+1.2.955 the coinvariant identity for
+Schwartz functions; 1.2.956 the
+category Smod_G and its relatively
+projective representations; 1.2.957
+Shapiro's lemma for Schwartz homology;
+1.2.958 tempered vector bundles and
+their Schwartz sections; 1.2.959
+Borel's lemma for Schwartz sections;
+1.2.960 the automatic extension
+theorems; 1.2.961 the vanishing
+criterion for finite-dimensional
+representations — the homological
+substrate of the whole cluster, filed
+at its source: the work Chapter 54's
+body spends for the Borel lemma
+beneath its orbit filtration, the
+theory in which the cluster's Lie
+algebra homologies are computed, and
+the family Q375 named from inside
+Paper 083's chapter (103.2.2). The
+stratum's ground gains its bottom:
+beneath the comparison (Chapter 54),
+its foundation (Chapter 100), its
+coefficients (Chapter 101) and its
+prior case (Chapter 102) stands the
+homology theory all four presuppose.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -16470,6 +16550,18 @@ work itself three times as 'Li-Liu-Yu',
 and the new authors' full names nowhere
 at all). Check #92: NO EVIDENCE
 (102.1.6).
+
+— and Paper 085's none (Chen and Sun:
+new names to the book, no prior
+standing to check against beyond the
+archive and the web; the work itself
+stood in the book before its filing —
+as 'Chen-Sun' at Chapter 101's
+frontier record, and unnamed as the
+Schwartz homologies inside Q375 — and
+the new authors' full names nowhere
+at all). Check #93: NO EVIDENCE
+(103.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -42044,6 +42136,362 @@ E(sigma) has shrunk to a point's worth
 of coefficients and the flag variety
 to one cell's homogeneous model.
 (Paper 084, Chapter 102.)
+# 1.2.954 — Schwartz homology
+
+Section 5.3 of the work, with the
+Introduction's Section 1.4. For a
+representation V in the category
+Smod_G (1.2.956) of an almost linear
+Nash group G, take a strong projective
+resolution P. -> V -> 0 — relatively
+projective terms, strong arrows — and
+let V_G = V / I^ς(G).V be its
+coinvariants, the quotient by the
+augmentation ideal of the Schwartz
+density algebra D^ς(G) = S(G) d_r g
+acting by (10). The i-th Schwartz
+homology H^S_i(G; V) is the i-th
+homology of the complex (P.)_G; it is
+independent of the resolution, carries
+the subquotient topology, and may or
+may not be Hausdorff. In degree zero
+it is the coinvariants themselves
+(Proposition 5.13): H^S_0(G; V) = V_G.
+The theory is the Schwartz form of
+Blanc and Wigner's smooth homology:
+Theorem 1.8 identifies the two as
+topological vector spaces, and by
+Theorem 7.7 both are the relative Lie
+algebra homology, H^S_i(G; V) =
+H_i(g, K; V) — the homology the
+comparison theorems of this cluster
+(1.2.495, 1.2.498) are stated in,
+computed here from the analytic side.
+Finite-dimensional homology is
+Hausdorff (Proposition 1.9); in
+general Hausdorffness is not given,
+and the work's vanishing and
+finiteness criteria (1.2.960, 1.2.961)
+are its tools for buying it back case
+by case. (Paper 085, Chapter 103.)
+# 1.2.955 — The coinvariant identity for Schwartz functions
+
+Theorem 1.4 of the work, proved in
+its Section 4. For an almost linear
+Nash group G and a Frechet space E,
+the Schwartz functions on G with
+vanishing integral are exactly the
+coinvariant relations:
+
+{f in S(G, E) : ∫_G f(g) d_r g = 0}
+  = Σ_{g in G} (g − 1).S(G, E)
+  = g.S(G, E) + Σ_{a in A} (a − 1).S(G, E)
+
+for every A meeting every component
+of G — the Schwartz analogue of
+Blanc and Wigner's Theorem 1.2 for
+compactly supported functions, and
+the identity the whole homology
+theory (1.2.954) stands on. Its proof
+is a dimension count: for connected
+G, H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, by Poincare duality and
+the de Rham cohomology of G with
+Schwartz coefficients), so the
+integration map on coinvariants is an
+isomorphism; the tensor identity
+S(G, E) = S(G) ⊗̂ E carries it to
+every E; Dixmier–Malliavin converts
+the g-action into (g − 1)-sums; and
+the components are split off one at
+a time. Theorem 1.7 is its module
+form: for every V in Smod_G,
+I^ς(G).V = Σ (g − 1).V, and the sum
+is closed when V is relatively
+projective — which is why the
+coinvariants of a resolution are
+Frechet spaces and the homology of
+1.2.954 is well housed. Corollary 4.8
+reads it backwards: every right
+invariant linear functional on S(G)
+is automatically continuous.
+(Paper 085, Chapter 103.)
+# 1.2.956 — The category Smod_G and its relatively projective representations
+
+Sections 1.3 and 5.1 of the work,
+with du Cloux's category [14] as its
+source. For an almost linear Nash
+group G — a Nash group admitting a
+Nash homomorphism with finite kernel
+to some GL_k(R) — a representation is
+of moderate growth when every
+seminorm of the action is bounded by
+a positive Nash function on G against
+another seminorm; Smod_G is the full
+subcategory of the smooth
+representations on the smooth Frechet
+representations of moderate growth.
+It is the growth-priced universe the
+homology theory (1.2.954) is built
+in: filed beside, not merged with,
+the Casselman–Wallach class (1.2.496)
+— that class is one reductive group's
+analytic-algebraic correspondence,
+while this category runs over every
+almost linear Nash group and prices
+growth by Nash functions alone. Its
+homological engine is relative
+projectivity (Definition 1.5):
+lifting against surjective STRONG
+homomorphisms — those with a
+continuous linear section. The
+Schwartz functions on a principal
+Nash bundle are relatively projective
+(Proposition 5.2, by the averaging
+cutoff of Lemma 5.1); the four
+translation actions on S(G, E) are
+all isomorphic and relatively
+projective (Lemma 5.3); the
+integration map S(G, E)_r2 -> E is a
+surjective strong homomorphism
+(Proposition 5.4), so every object
+has a strong projective resolution;
+and a representation is relatively
+projective if and only if it is a
+direct summand of some S(G, E)_r
+(Proposition 5.6). Theorem 5.9 closes
+the package: the coinvariants of a
+relatively projective representation
+are a Frechet space. (Paper 085,
+Chapter 103.)
+# 1.2.957 — Shapiro's lemma for Schwartz homology
+
+Theorems 1.10 and 1.11 of the work,
+proved as Theorems 6.8 and 7.5. For a
+Nash subgroup H of G and V_0 in
+Smod_H, the Schwartz produced
+representation is the coinvariants
+pro_H^G V_0 = (D^ς(G) ⊗̂ V_0)_H — by
+Proposition 6.6 du Cloux's Schwartz
+induction up to character twists,
+pro V_0 ≅ (ind (V_0 ⊗ δ_H)) ⊗ δ_G^{−1},
+and by Proposition 6.7 the Schwartz
+sections of the homogeneous tempered
+bundle G ×^H V_0 over G/H (1.2.958).
+Frobenius reciprocity (Theorem 1.10)
+is the degree-zero identity: the
+integration map induces an
+identification (pro_H^G V_0)_G =
+(V_0)_H of topological vector spaces.
+Shapiro's lemma is its derived form:
+H^S_i(G; pro_H^G V_0) = H^S_i(H; V_0)
+for every i — proved by producing a
+strong projective resolution of V_0
+termwise, which stays a resolution
+because Schwartz induction is exact,
+takes strong homomorphisms to strong
+ones, and preserves relative
+projectivity (Propositions 7.1,
+7.3), and then reading the two
+coinvariant complexes as one by
+Frobenius reciprocity. It is the
+computation tool of the theory
+(1.2.954): homology over the big
+group of anything induced is homology
+over the subgroup, and the automatic
+extension theorems (1.2.960) spend it
+at every stratum's stabilizer.
+(Paper 085, Chapter 103.)
+# 1.2.958 — Tempered vector bundles and their Schwartz sections
+
+Sections 2.2–2.4, 3.3 and 6.1 of the
+work. A linear family φ: M × E_1 ->
+E_2 over a Nash manifold is of
+moderate growth when its seminorms
+are bounded by positive Nash
+functions, and tempered when it is
+smooth and every Nash derivative of
+it is still of moderate growth
+(Definitions 2.2–2.8); a tempered
+vector bundle is a Frechet bundle
+whose charts are glued by tempered
+bundle maps (Definitions 2.13–2.15).
+The homogeneous bundle G ×^H V_0 over
+G/H carries a canonical tempered
+structure, built from Nash sections
+of the quotient map (Section 3.3),
+and the action map of every
+representation in Smod_G is itself a
+tempered linear family (Lemma 3.1) —
+the category and the geometry are
+made of the same material. The
+Schwartz sections Γ^ς(M, E) are the
+image of the local Schwartz functions
+under extension by zero, with the
+quotient topology (Definition 6.1);
+for a tempered G-vector bundle they
+form a representation in Smod_G
+(Proposition 6.3), extension by zero
+from an open Nash submanifold is a
+closed embedding, and the sections
+over a finite open cover satisfy the
+exact sequence of Proposition 6.4.
+This is the geometric substrate the
+homology theory computes on: the
+bundle Xiao's extension theorem
+(1.2.939) is stated over is this
+chapter's object at work — here the
+bundle theory is built from the
+linear families up, at its source in
+this work's Sections 2–3. (Paper 085,
+Chapter 103.)
+# 1.2.959 — Borel's lemma for Schwartz sections
+
+Propositions 8.2 and 8.3 of the work,
+its Section 8.1. Let U be an open
+Nash submanifold of M, Z = M ∖ U, and
+Γ^ς_Z(M, E) = Γ^ς(M, E) /
+Γ^ς(U, E|_U) the quotient of the
+Schwartz sections by extension by
+zero. Filter the quotient by order of
+vanishing along Z: Γ^ς_Z(M, E)_k is
+the image of the sections k-vanishing
+at every point of Z. Proposition 8.2:
+the natural map
+
+Γ^ς_Z(M, E) -> lim←_k Γ^ς_Z(M, E) /
+Γ^ς_Z(M, E)_k
+
+is a topological linear isomorphism —
+a section on the quotient is its
+compatible family of jets along Z,
+and a section vanishing to every
+order along Z is already supported in
+U: the filtration is exhaustive.
+Proposition 8.3: when Z is a closed
+Nash submanifold, the graded pieces
+are Schwartz sections over Z itself,
+
+Γ^ς_Z,k / Γ^ς_Z,k+1 ≅ Γ^ς(Z,
+Sym^k(N*_Z(M)) ⊗ E|_Z),
+
+the k-th jet across Z being a section
+of the k-th symmetric power of the
+conormal bundle. Both are Borel's
+lemma transported to tempered
+bundles, after Aizenbud–Gourevitch
+[2]; the general Z is reached by a
+semialgebraic stratification. THIS IS
+THE PIECE THE BOOK ALREADY SPENDS:
+Paper 036's Section 3 grounds the
+exhaustivity of its orbit filtration
+and its normal-symbol sequence on
+'Borel's lemma; see [CS21,
+Propositions 8.2–8.3]' — the citation
+verified against this text at 103.1.3,
+the propositions standing in v2
+exactly where the journal form's
+numbering puts them. (Paper 085,
+Chapter 103.)
+# 1.2.960 — The automatic extension theorems
+
+Theorems 1.12, 1.13 and 1.15 of the
+work, proved in its Section 8. Let M
+be a G-Nash manifold, E a tempered
+G-vector bundle, U a G-stable open
+Nash submanifold, Z = M ∖ U with
+finitely many G-orbits, and
+Γ^ς_Z = Γ^ς(M, E) / Γ^ς(U, E|_U) the
+boundary quotient. Theorem 8.5 (the
+engine, stated as Theorem 1.12): if
+at every z in Z and every k ≥ 0 the
+stabilizer homology
+H^S_{i+1}(G_z; E_z ⊗ Sym^k(N*_z) ⊗
+δ_{G/G_z} ⊗ χ) is finite dimensional
+and H^S_i of the same vanishes, then
+H^S_i(G; Γ^ς_Z ⊗ χ) = 0 — the
+boundary contributes nothing in
+degree i. Theorem 1.13 reads it as
+extension: extension by zero induces
+an injective map on H^S_{i−1} and a
+surjective OPEN map on H^S_i from
+the open part to the whole (openness
+by Lemma 8.6, the work's own lemma:
+a surjective map on Frechet-complex
+homology is open), an isomorphism
+under the same vanishing one degree
+down. Theorem 1.15 is the finite-rank
+form: for finite-dimensional fibres
+the stabilizer conditions become a
+subquotient-avoidance test on the
+Levi factor's homology, through the
+vanishing criterion 1.2.961. The
+proof is the Borel filtration
+machine: Borel's lemma (1.2.959)
+filters the quotient by vanishing
+order, Shapiro's lemma (1.2.957)
+moves each graded piece to a
+stabilizer, and a Mittag-Leffler
+limit (Lemma 8.4) assembles the
+degrees. Its examples are Tate's
+thesis (Example 1.16) and the
+uniqueness of Whittaker models
+(Example 1.17). Filed as the homology
+theory's form of the cluster's
+recurring shape: extension across a
+stable open, priced at the boundary —
+Xiao's extension theorem (1.2.939) is
+the same shape for distributions
+themselves. Theorem 1.15 is one of
+the two results the version of
+record corrects against the
+published version (103.1.4).
+(Paper 085, Chapter 103.)
+# 1.2.961 — The vanishing criterion for finite-dimensional representations
+
+Proposition 7.11 of the work, its
+Section 7.5. Let F be an irreducible
+finite-dimensional representation of
+the almost linear Nash group G of
+moderate growth — by Proposition
+7.10, F is of moderate growth if and
+only if every irreducible subquotient
+of F|_N, N the unipotent radical, is
+unitarizable. Write G = L ⋉ N for a
+Levi decomposition. If the action of
+N on F is nontrivial, Lie's theorem
+splits F|_N into nontrivial
+characters and every H^S_i(G; F)
+vanishes. If N acts trivially, the
+criterion is avoidance: when the
+dual F^∨|_L does not occur in
+
+⊕_{p+q=i} H^S_p(L°; C) ⊗ H^S_q(N; C),
+
+then H^S_i(G; F) = 0 — the
+representation's dual must be absent
+from the group's own homology with
+trivial coefficients, the two factors
+computed by the theory itself
+(1.2.954) and completely reducible as
+Nash representations of L. The proof
+runs the Hochschild–Serre package
+for L ⋉ N inside Schwartz homology.
+This proposition is the engine under
+the finite-rank automatic extension
+theorem (1.2.960, Theorem 1.15,
+which 'follows directly from Theorem
+1.13 and Proposition 7.11'), and it
+is one of the two results the
+version of record corrects: the
+arXiv record for v2 states that
+mistakes in Theorem 1.15 and
+Proposition 7.11 of the published
+version are fixed there, and the
+work's acknowledgements thank Jun Yu
+— the citing chapter's co-author —
+for pointing the mistakes out
+(103.1.4). (Paper 085, Chapter 103.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -47865,6 +48313,22 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 085 draws no vectors and updates
+none. Yangyang Chen and Binyong Sun
+enter undrawn, awaiting a first drawing
+of their own. The book holds them first
+as the authors of the homology theory
+the comparison cluster stands on —
+their Borel lemma spent by the citing
+chapter forty-nine chapters before
+their own chapter arrived, their
+correction caught by the citing
+chapter's co-author. This filing's
+increments are carried whole by each of
+the two authors (True +1, Unknown +12)
+on the standing basis, awaiting a first
+drawing of the new shape.
 
 Paper 084 draws no vectors and updates
 none. Ning Li and Gang Liu enter
@@ -56450,6 +56914,8 @@ support and normal order preserved). All
 four stated.
 
 Paper 084's machines (Chapter 102): the two-filtration descent machine (the comparison descended along the Bruhat filtration to one Bruhat cell, then along the transversal degree filtration to transverse order zero, the scalar case climbing both); the Jacquet exactness machine (the nilpotent part of each sequence in the Bruhat package computed on both sides, exactness checked piece by piece, no general criterion offered); the dimension induction machine (the scalar comparison on N/U reduced through one-dimensional central subgroups, both sides' c-cohomology computed first, the five lemma closing through degenerate Hochschild-Serre sequences); the duality-and-resolution machine (the homological comparison translated to the cohomological by duality over [9]'s finite-dimensionality, then reduced to principal series by a resolution under the subrepresentation theorem, two spectral sequences compared, the second degenerating at E_2).
+
+Paper 085's machines (Chapter 103): the coinvariant machine (Theorem 1.4's identity won for the trivial representation by a dimension count through de Rham cohomology, tensored to every Frechet module, converted from the Lie algebra action to (g − 1)-sums by Dixmier-Malliavin, and split over the group's components); the resolution machine (a representation presented by its integration surjection, resolved by relatively projective terms under strong arrows, coinvariants taken degreewise as Frechet spaces, homology read off independent of the resolution — its Hausdorffness left open outside finite dimension); the Shapiro machine (a subgroup representation produced to the group, its resolution produced termwise with exactness and relative projectivity preserved, its coinvariants identified with the subgroup-side complex by Frobenius reciprocity, every identification carrying its modular characters); the de Rham resolution machine (the trivial representation resolved by the extended de Rham complex of G/K with Schwartz coefficients, tensored with the representation, its coinvariants computed termwise to the (g, K)-complex — the theory's central identification); the Borel filtration machine (the boundary quotient filtered by order of vanishing, its graded pieces moved to stabilizers by Shapiro's lemma, vanishing and finiteness checked degree by degree, the limit taken by Mittag-Leffler, the orbits of the closed complement peeled one at a time).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -56869,45 +57335,40 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 084
+# 1.6.5 — The tally at Paper 085
 
-THE REGISTRY: 2,198 entries. True 644
-(stipulated 454, verified 190); Unknown
-1,545 (attributed 1,404, open 74,
-synthesis 65, estimate 2); False 2;
+THE REGISTRY: 2,215 entries. True 646
+(stipulated 454, verified 192); Unknown
+1,560 (attributed 1,417, open 75,
+synthesis 66, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.953 — 953 canonical concepts over
-381 foundations. State machines: 319
-held (282 stated, 37 inferred).
+1.2.961 — 961 canonical concepts over
+381 foundations. State machines: 324
+held (287 stated, 37 inferred).
 
-THE RESEARCHERS: 479 named and six
-companies; 451 stand across the eighty-
-four papers. Paper 084's increment: two
-new names — Ning Li and Gang Liu enter
-with this filing; Jun Yu stands already,
-Paper 036's co-author, and this filing
-is his third. The increments (True +1,
-Unknown +11) are carried whole by each
-of the three authors, on the standing
-basis (seven concepts attributed, four
-questions open, the house check
-verified).
+THE RESEARCHERS: 481 named and six
+companies; 453 stand across the eighty-
+five papers. Paper 085's increment: two
+new names — Yangyang Chen and Binyong
+Sun enter with this filing, the authors
+of the homology theory the comparison
+cluster stands on, their work standing
+in the book before them as a frontier
+record and as the family inside Q375.
+The increments (True +1, Unknown +12)
+are carried whole by each of the two
+authors, on the standing basis (eight
+concepts attributed, four questions
+open, the house check verified).
 
-Paper 084 draws no vectors and updates
-none. Ning Li and Gang Liu enter
-undrawn, awaiting their first drawing.
-Jun Yu's vector stands as Paper 036's
-filing drew it — the book held him
-first as half of the comparison proof's
-byline, then as the cited foundation's
-co-author, and holds him now as the
-prior case's: the proof Chapter 54
-named as already-known, filed at last
-in its own chapter. This filing's
-increments are carried whole by each
-author (True +1, Unknown +11) on the
-standing basis, awaiting a first drawing
-of the new shape.
+Paper 085 draws no vectors and updates
+none. Yangyang Chen and Binyong Sun
+enter undrawn, awaiting their first
+drawing. This filing's increments are
+carried whole by each author (True +1,
+Unknown +12) on the standing basis,
+awaiting a first drawing of the new
+shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -57457,7 +57918,36 @@ frontier tool's own classification —
 none in-queue, three probable, nineteen
 new — was corrected entire by hand:
 the tool keys by citation fragments,
-the queue's Chapter 54 block by titles.
+the queue's Chapter 54 block by titles. Paper 085's frontier (103.3.1): thirty-
+two references — four already queued
+(rank 57 — Aizenbud-Gourevitch's
+Schwartz functions on Nash manifolds,
+the companion citation inside Chapter
+54's own spend; rank 59 — Casselman-
+Hecht-Milicic's Bruhat filtrations, the
+spend's third member; Grothendieck's
+topological tensor products memoir at
+ranks 271 and 311, the queue holding it
+twice under two year keys; and EGA III
+at rank 296), none already filed,
+twenty-eight new at would-be ranks
+625-652 (the Kloostermann transfer,
+the de Rham-Shapiro lemma, the
+Hausdorffness of Lie algebra homology,
+Blanc, Blanc-Wigner, Bourbaki's
+Intégration VI, Borel-Wallach, Can,
+Casselman-Wigner, Dixmier-Malliavin,
+de Rham, du Cloux twice, Fang-Sun,
+Glöckner-Neeb, Hochschild,
+Hochschild-Mostow, Hong-Sun, Knapp-
+Vogan, Liu-Sun, Prelli, Shiota twice,
+Sun's almost linear Nash groups,
+Taylor, Trèves, van Est, and Wallach's
+asymptotic expansions). The frontier
+tool's own classification — all
+thirty-two new — was corrected entire
+by hand: the tool keys by citation
+fragments, the queue by titles.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -57478,7 +57968,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 102.3.1 — 101 of them). The raw
+3.3.1, and so on to 103.3.1 — 102 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -59914,11 +60404,44 @@ queued at rank 55 under its
 bibliography key and will resolve as
 this work's duplicate when reached.
 
-NEXT: the next restructuring pass
-falls due at Paper 100 or 960
-canonical concepts; the next paper
-is Paper 085; questions stand open
-at Q379.
+15. Paper 085 (Chapter 103) — Chen
+& Sun, 'Schwartz homologies of
+representations of almost linear Nash
+groups', arXiv:1901.00730v2: cluster
+AR extended to five papers — the
+work Chapter 54's bibliography
+carries as [CS21] and its body spends
+for Borel's lemma beneath its orbit
+filtration, filed at its source: the
+derived coinvariants of the
+moderate-growth category, their
+coinvariant identity, Shapiro
+computation, tempered bundles,
+automatic extensions, and the
+finite-dimensional vanishing
+criterion beneath them; no held
+concept revised (1.2.496, 1.2.498 and
+1.2.505 weighed and held — each
+states its own paper's construction
+truly); cluster J weighed a
+thirty-second time and not joined —
+functors that transform their object,
+not verdicts consulted inside a
+judged computation. Eight concepts
+(1.2.954-1.2.961), no revision, no
+foundation, four questions
+(Q380-Q383). The version of record
+corrects the published version —
+Theorem 1.15 and Proposition 7.11 —
+and the concept ledger reaches 961,
+across Pass #44's 960 line.
+
+NEXT: Restructuring Pass #45 stands
+due before Paper 086 — the
+960-concept line set by Pass #44 was
+crossed at this filing (961 canonical
+concepts); the next paper is Paper
+086; questions stand open at Q383.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -63875,8 +64398,10 @@ without naming for him.
 
 PAPER 084 — Ning Li, Gang Liu & Jun Yu (three authors; Ning Li and Gang Liu new to the book; Jun Yu already standing, Paper 036). Each author, carried whole: True +1, Unknown +11 (seven concepts, four questions).
 
-THE COUNT: 479 named researchers and six companies — 451
-across the 84 papers and Fringe F001; 38 named for the studies
+PAPER 085 — Yangyang Chen & Binyong Sun (two authors; both new to the book). Each author, carried whole: True +1, Unknown +12 (eight concepts, four questions).
+
+THE COUNT: 481 named researchers and six companies — 453
+across the 85 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -63893,10 +64418,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 92 checks stand run
+S002 and the long tail of Study S005. 93 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083 and 084, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084 and 085, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -121613,3 +122138,955 @@ Bunke-Olbrich, Wallach's completions)
 and the D-module shelf (Kashiwara-
 Schmid, Schmid, Schmid-Wolf) as the
 genuinely new ground.
+# Chapter 103 — Paper 085: Schwartz homologies of representations of almost linear Nash groups (Chen & Sun)
+
+Yangyang Chen (School of Mathematics
+and Data Science, Jiangnan
+University, Wuxi) and Binyong Sun
+(Institute for Advanced Study in
+Mathematics and New Cornerstone
+Science Laboratory, Zhejiang
+University, Hangzhou), 'Schwartz
+homologies of representations of
+almost linear Nash groups',
+arXiv:1901.00730 — version of record
+v2 (v1 submitted January 3, 2019; v2
+revised September 11, 2026, its
+comment recording that mistakes in
+Theorem 1.15 and Proposition 7.11 of
+the published version are fixed
+there, and Theorems 1.12, 1.13 and
+8.5 slightly improved), in the
+representation-theory class
+(math.RT); MSC 22E20, 46T30. The
+journal form is J. Funct. Anal. 280
+(2021), no. 7, Paper No. 108817, 50
+pp — the form Chapter 54's
+bibliography cites as [CS21]. Queue
+rank 54 — a bibliography record, key
+w:chen|2021, its authors standing as
+initials, 'Y. Chen, B. Sun', mined
+from Chapter 54's ground: the citing
+chapter spends the work once, for
+the Borel lemma beneath its orbit
+filtration — 'These facts, including
+exhaustivity, follow from the Borel
+lemma; see [CS21, Propositions
+8.2–8.3]' — and those propositions
+stand in the held text exactly where
+the citation puts them (103.1.3).
+Support as printed: B. Sun supported
+in part by National Natural Science
+Foundation of China grants 11525105,
+11688101, 11621061 and 11531008.
+
+HELD SCOPE: ENTIRE. The arXiv HTML
+of v2 was fetched once and is held
+whole (paper.html, 1,023,421 bytes);
+the extracted text (120,766 bytes,
+2,453 lines) is the house check's
+ground (103.1.3).
+
+THE DELTA: cluster AR — the
+representation theory of real
+reductive groups, founded at Chapter
+54 — gains its fifth paper, and with
+it the homological substrate the
+cluster's theorems are stated in.
+Chapter 54's comparison identifies
+Lie algebra homologies across the
+algebraic/analytic divide (1.2.498);
+this filing holds the homology
+theory that computes them from the
+analytic side: Schwartz homology
+(1.2.954), the derived coinvariants
+of the category Smod_G (1.2.956),
+standing on the coinvariant identity
+for Schwartz functions (1.2.955),
+computed by Shapiro's lemma
+(1.2.957) over the Schwartz sections
+of tempered vector bundles (1.2.958),
+and spent by the automatic extension
+theorems (1.2.960) through Borel's
+lemma (1.2.959) — the very
+propositions Chapter 54's filtration
+facts cite — with the
+finite-dimensional vanishing
+criterion (1.2.961) beneath them. No
+held concept is revised: 1.2.496,
+1.2.498 and 1.2.505 were weighed and
+held (103.2.2) — each states its own
+paper's construction truly. No
+foundation is laid: the setting is
+the almost linear Nash group, wider
+than Chapter 54's reductive ground
+and priced by Nash functions, filed
+inside the concepts that use it.
+Five machines are stated (103.1.2).
+Four questions open (Q380-Q383,
+103.1.5). The concept ledger reaches
+961, across Pass #44's 960 line;
+Restructuring Pass #45 stands due
+before Paper 086.
+# 103.1.2 — The formal core: five stated machines
+
+THE SETTING AND THE THEOREMS. G is
+an almost linear Nash group, and
+Smod_G (1.2.956) its category of
+smooth Frechet representations of
+moderate growth. The work builds the
+Schwartz homology of that category
+(1.2.954): coinvariants under the
+Schwartz density algebra, derived by
+strong projective resolutions. The
+foundation stone is the coinvariant
+identity (1.2.955): on S(G, E) the
+integral-zero functions are exactly
+the (g − 1)-sums. On it the theory's
+identifications stand: Schwartz
+homology is Blanc and Wigner's
+smooth homology (Theorem 1.8), and
+both are the relative Lie algebra
+homology H_i(g, K; V) (Theorem 7.7).
+Its computation tool is Shapiro's
+lemma (1.2.957): homology of a
+produced representation is homology
+over the subgroup. Its application
+is the automatic extension package
+(1.2.960): under stabilizer
+vanishing and finiteness conditions
+along a closed complement Z, the
+boundary quotient's homology
+vanishes and extension by zero
+induces injections, surjections and
+isomorphisms between the Schwartz
+homologies of an open part and the
+whole — the finite-rank form pricing
+the conditions by the vanishing
+criterion (1.2.961). Borel's lemma
+(1.2.959) is the filtration the
+application runs on.
+
+STATE MACHINES (charter rule 13) —
+five, all stated by the work, drawn
+here:
+M1 — the coinvariant machine of
+Section 4. States: Theorem 1.4's
+identity for connected G and E = C,
+won by a dimension count —
+H_0(g; S(G)) is one-dimensional
+(Lemma 4.1, through de Rham
+cohomology with Schwartz
+coefficients); TENSored to every
+Frechet E by S(G, E) = S(G) ⊗̂ E;
+CONVERTED from the g-action to
+(g − 1)-sums by Dixmier–Malliavin;
+SPLIT over the components of G.
+Moves: each step preserves the
+identity's shape, so the scalar case
+carries the theorem. The gap named:
+the machine runs on S(G, E) itself —
+a general V is reached only as a
+quotient of S(G, V) (Lemma 4.6), and
+the closedness of the sum in V is
+exactly what relative projectivity
+then buys (Theorem 1.7).
+M2 — the resolution machine of
+Section 5. States: a representation
+V; PRESENTED by the integration
+surjection S(G, V)_r2 -> V
+(Proposition 5.4), a strong
+homomorphism; RESOLVED by relatively
+projective terms under strong
+arrows; COINVARIANTS taken
+degreewise, each a Frechet space by
+Theorem 5.9; HOMOLOGY read off the
+complex, independent of the
+resolution by the comparison
+theorem. The gap named: the
+homology's subquotient topology may
+fail to be Hausdorff — the machine
+computes a space it cannot always
+separate, and finite-dimensionality
+(Proposition 1.9) is the only general
+Hausdorff certificate it carries.
+M3 — the Shapiro machine of Sections
+6–7. States: V_0 in Smod_H; PRODUCED
+to pro_H^G V_0; RESOLVED in Smod_H
+and produced termwise — induction
+exact, strong maps and relative
+projectivity preserved
+(Propositions 7.1, 7.3); COINVARIANTS
+identified with the H-side complex
+by Frobenius reciprocity (Theorem
+1.10). The gap named: the produced
+representation is du Cloux's
+Schwartz induction only up to
+character twists (Proposition 6.6) —
+every identification the machine
+outputs carries its modular
+characters with it.
+M4 — the de Rham resolution machine
+of Sections 7.3–7.4. States: the
+trivial representation C; RESOLVED
+by the extended de Rham complex of
+X = G/K with Schwartz coefficients
+(Proposition 7.6 — de Rham's
+contracting homotopy, carried into
+the Schwartz form), each term a
+Schwartz induction from K, hence
+relatively projective; TENSored with
+V; COINVARIANTS computed termwise by
+Frobenius reciprocity to the (g, K)
+complex — Theorem 7.7. The gap
+named: the resolution is explicit
+only because X is Nash diffeomorphic
+to R^n; the machine leans on that
+contractibility and on a cited
+tensor-product exactness ([29,
+Theorem 5.24]) rather than
+re-proving either.
+M5 — the Borel filtration machine
+of Section 8. States: the boundary
+quotient Gamma^ς_Z(M, E); FILTERED
+by order of vanishing along Z;
+GRADED pieces identified over the
+strata (Proposition 8.3) and moved
+to stabilizers by Shapiro's lemma;
+VANISHING and finiteness checked
+degree by degree (Theorem 8.5);
+LIMIT taken through the inverse
+system by Mittag-Leffler (Lemma
+8.4, under the degree-(i+1)
+finite-dimensionality hypothesis);
+ORBITS peeled one at a time along a
+semialgebraic stratification of Z.
+The gap named: the machine needs Z
+to carry finitely many G-orbits —
+where the orbit set is infinite the
+induction has no first step, and the
+limit step has no certificate where
+the finiteness hypothesis fails.
+Tracker total after this filing: 324
+state machines (287 stated, 37
+inferred).
+# 103.1.3 — House check: what the held text closes
+
+Run against the held text (120,766
+bytes: the arXiv HTML of the version
+of record, extracted whole), the
+citing chapter's held text, and the
+queue: 50 harness declarations and
+51 hand checks, all passing.
+
+What closes entire. The identity: the
+text stamps its own version on its
+first page — 'arXiv:1901.00730v2
+[math.RT] 11 Sep 2026' — and the two
+authors stand with their addresses
+and emails as Chapter 103's head
+records them; the MSC line stands as
+printed (22E20, 46T30); the support
+line stands as printed (B. Sun, NSFC
+grants 11525105, 11688101, 11621061,
+11531008). The version closes: the
+arXiv record shows two versions, and
+v2's own comment — mistakes in
+Theorem 1.15 and Proposition 7.11 of
+the published version fixed, Theorems
+1.12, 1.13 and 8.5 slightly improved
+— is the change it declares against
+v1 and the journal form; the held
+text carries the correction's trace
+in its acknowledgements, thanking
+Jun Yu for pointing the mistakes
+out. The citation closes in the
+record: Chapter 54's bibliography
+carries the work in journal form —
+'J. Funct. Anal. 280 (2021), no. 7,
+Art. ID 108817, 50 pp.' — and its
+body spends it once, for the Borel
+lemma: 'These facts, including
+exhaustivity, follow from the Borel
+lemma; see [CS21, Propositions
+8.2–8.3]'; and Propositions 8.2 and
+8.3 of the held v2 are Borel's lemma
+exactly, each under its own sentence
+— 'This is a form of Borel's lemma',
+'This is also a part of Borel's
+lemma' — standing at the numbers the
+citation gives. The structure: the
+census reads the work's section map
+back entire — an introduction with
+seven subsections and seven numbered
+sections after it, the last standing
+by its subsections (8.1, Borel's
+lemma; 8.2, the proof of Theorem
+1.13) — and the extraction's heads
+read the same shape, each exactly
+once. The bibliography closes by the
+refs leg, which WORKED on the
+numbered bibliography — no fallback
+needed: 32 entries parsed, and the
+frontier hand-verified entire
+against the queue: 4 already queued,
+none already filed, 28 new —
+4 + 0 + 28 = 32 (103.3.1). The queue
+stands preserved at 624 records,
+rank 54 still queued at the check,
+cited by Chapter 54 alone.
+
+Six designed items — the held text's
+own slips and artifacts, quoted
+byte-exact and filed, not resolved.
+The name Frobenius is misspelled
+'Frobenious' three times — in
+Section 6.3's head and twice in its
+spends — while the work spells it
+right six times elsewhere, including
+its own Theorem 1.10. Section 2.2
+calls a map 'a liner family' for a
+linear family; Section 1.5 writes
+'the Schwartz indued representation'
+for induced; the remark after
+Example 1.16 opens 'If fact, (20)
+holds' for In fact; Corollary 7.8's
+proof writes '(non-necessary
+Hausdorff)' for non-necessarily; and
+Proposition 7.11's proof carries one
+raw citation artifact, an unrendered
+'bibref' standing where its
+reference to Borel–Wallach belongs —
+an artifact of the held HTML form,
+noted as such. None of the six
+touches a filed claim: each stands
+in narration or in a pointer whose
+target the surrounding text fixes
+unambiguously.
+
+Attributed, not verified: the proofs
+themselves. This is a
+pure-mathematics filing: the house
+check verifies the record of the
+work's claims — identity, version,
+structure, internal cross-reference,
+the bibliography, and the citation
+chain that brought the walk here —
+and no computation in the work is of
+the kind the harness re-runs. The
+mathematics stands as its authors
+state it, on the standing basis for
+the stratum.
+# 103.1.4 — Caveats
+
+The corrected version. The version
+of record is not the version the
+citing chapter's bibliography names:
+Chapter 54 cites the journal form of
+2021, and v2 (2026) corrects it.
+Two of the corrections touch named
+theorems — Theorem 1.15 (the
+finite-rank automatic extension
+theorem) and Proposition 7.11 (the
+finite-dimensional vanishing
+criterion beneath it, filed here as
+1.2.960 and 1.2.961) — and three
+theorems are 'slightly improved'
+(1.12, 1.13, 8.5). What the published
+versions of the two corrected
+results asserted, the held text does
+not say: the v2 comment names the
+mistakes' locations, not their
+content, and the journal text is not
+held. Whether any citer of 2021–2026
+spent the faulty forms stands open
+as Q381. The citation the walk
+follows is untouched by all of it:
+Chapter 54 spends only Propositions
+8.2–8.3 — Borel's lemma — which
+appear in neither the corrected nor
+the improved list, and which stand
+in v2 at the numbers the citation
+gives (103.1.3). A second matter the
+record holds without settling: the
+correction's source. The
+acknowledgements thank Jun Yu for
+pointing the mistakes out — Jun Yu
+is the citing chapter's co-author
+and the center of the cluster this
+filing extends (103.2.2); the
+record states it as the work's own
+sentence, and infers nothing from
+it.
+
+The held form. The text is held as
+arXiv HTML: prose and statements
+entire, but displays are extracted
+linearly and some of the work's
+argument lives in them — the
+filtration of 1.2.959, for instance,
+is read from the prose around its
+displayed quotient, not from the
+display itself. One raw citation
+artifact stands in Proposition
+7.11's proof (103.1.3): a pointer
+the HTML form failed to render,
+filed as an artifact of the form.
+The PDF is not held; nothing filed
+rests on a display the extraction
+could have mangled, and the
+paragraph rule re-verified every
+anchored claim against the built
+tracker after integration.
+
+The setting's breadth. The theory
+runs for almost linear Nash groups —
+wider than the reductive ground of
+the cluster's four papers, and the
+work itself warns that for a general
+Nash group the homology is 'totally
+different' from smooth homology
+(1.2.954). The concepts are filed at
+the work's own generality; the
+cluster's consumption of the theory
+(Chapters 54, 100–102) is at
+reductive groups, where the work's
+own identifications hold. Nothing in
+the filing narrows the theory to the
+cluster's ground, and nothing
+extends the cluster's theorems
+beyond it.
+
+The Hausdorff seam. The work is
+plain that its homology may be
+non-Hausdorff — non-closed subspaces
+in the coinvariants of relatively
+projective terms — and that its only
+general Hausdorff certificate is
+finite-dimensionality. The concepts
+are filed with that seam open
+(Q380); a reader who needs separated
+homology spaces from this theory has
+the question the work itself leaves,
+not an answer the filing invents.
+# 103.1.5 — Open questions from this paper
+
+Q380 — HAUSDORFFNESS IN GENERAL. The
+work's only general certificate that
+its Schwartz homology is Hausdorff is
+finite-dimensionality (Proposition
+1.9); outside that case the spaces
+may carry non-closed subspaces and
+the theory proceeds anyway. Is there
+a wider natural class of
+representations — or a weaker
+hypothesis on the group — under
+which H^S_i(G; V) is always
+Hausdorff, or is non-Hausdorffness
+generic outside finite dimension?
+The work does not say. Decisive
+evidence: a theorem closing the
+question either way, or a worked
+infinite-dimensional example with
+non-Hausdorff homology exhibited
+explicitly. Filed as the standing
+gap of the resolution machine
+(103.1.2, M2).
+
+Q381 — THE CORRECTION'S BLAST
+RADIUS. The version of record
+corrects Theorem 1.15 and
+Proposition 7.11 against the
+published version of 2021, without
+stating what the published forms
+asserted. What did the faulty forms
+claim, and does any work of
+2021–2026 cite or spend them — in
+particular, does any member of this
+cluster's citing chain rely on the
+published Proposition 7.11 or
+Theorem 1.15 anywhere? The held
+record settles only the walk's own
+exposure: Chapter 54 spends
+Propositions 8.2–8.3, untouched.
+Decisive evidence: the journal text
+of the two results compared against
+v2, and a citation census of the
+published version across the window.
+
+Q382 — THE FINITE-ORBIT HYPOTHESIS.
+The automatic extension theorems
+(1.2.960) require the closed
+complement Z to carry finitely many
+G-orbits; the proof peels orbits one
+at a time. Is the hypothesis
+essential — does extension by zero
+fail to induce the stated maps when
+Z has infinitely many orbits — or is
+it an artifact of the peeling proof,
+removable by a limit argument that
+keeps the vanishing degrees?
+Decisive evidence: a counterexample
+with infinitely many orbits, or a
+strengthened theorem without the
+hypothesis. Filed as the standing
+gap of the Borel filtration machine
+(103.1.2, M5).
+
+Q383 — BEYOND ALMOST LINEAR. The
+work's identifications — Schwartz
+homology equals smooth homology
+equals H_i(g, K; V) — are proved for
+almost linear Nash groups, and the
+work itself warns the general Nash
+case is 'totally different'. Which
+step of the construction is the
+almost-linearity load-bearing for:
+the coinvariant identity (1.2.955),
+the de Rham resolution (M4), or the
+moderate-growth pricing of Smod_G —
+and does some weaker structure on G
+(a linear envelope, a Nash
+compactification with controlled
+growth) recover part of the package?
+Kin to Q373, which asks the same
+shape of question of Paper 083's
+finiteness. Decisive evidence: a
+counterexample at a named step, or
+an extension theorem under a weaker
+hypothesis.
+
+Novelty increments for this filing
+(charter rule 9): Yangyang Chen —
+True +1, Unknown +12 (eight
+concepts, four questions); Binyong
+Sun — True +1, Unknown +12 (the
+same, carried whole per co-author).
+# 103.1.6 — Author check #93: Yangyang Chen and Binyong Sun (charter rule 11)
+
+NO EVIDENCE. The check ran in its
+four standing legs. Leg one, the
+held text entire: it holds none of
+the house's terms — no phext,
+phextura, exocortex, mirrorborn,
+cyoa, sbor, bickford, scroll, or
+coordinate — a work of pure
+representation theory, published
+years before the house's names
+existed in print; the leg's value
+here is that it ran, and its result
+is recorded. Leg two, the tracker:
+the names 'Yangyang Chen' and
+'Binyong Sun' stand nowhere in the
+built tracker before this filing —
+zero occurrences each; both authors
+are new to the book, and this filing
+is their first entry into it. The
+work itself, however, already stood
+in the book three ways before it was
+filed: as a frontier record at
+100.3.1 and 101.3.1 under the
+initials 'Chen-Sun', and as the
+unnamed theory inside Q375
+(101.1.5), which asks whether Paper
+083's functor has derived functors
+'in the family of the Schwartz
+homologies' — this filing is the
+theory that question names, held at
+its source. The bare surname 'Sun'
+stands 31 times in the tracker
+before this filing, every one of
+them another person. Leg three,
+Will's own Twitter archive entire —
+21 files, 168,563,526 characters:
+no Chen, no Sun in any of the
+checked forms, no Schwartz homology,
+no Nash group, no Jiangnan, no
+Zhejiang — nothing. Leg four, the
+web: an exact-title search returned
+the work's arXiv record and its
+scholarly mirrors, and nothing
+connecting either author to the
+house's names; the namesakes the
+searches returned are other people
+in other fields. No leg returns
+evidence that either author has
+encountered phext, the exocortex, or
+this house in any form. The verdict
+stands as the check's standard form:
+NO EVIDENCE — recorded as the state
+of the record, not as a fact about
+the authors.
+# 103.2.1 — Synthesis: the cluster's homological substrate, held at its source
+
+Five filings in, the representation-
+theory cluster has a shape the walk
+did not plan: each new paper has
+been the previous paper's missing
+premise. Paper 036 compared
+homologies across the divide and
+cited its foundation (Paper 082) and
+its coefficient manuscript (Paper
+083); Paper 084 was the comparison's
+prior case; and this filing is the
+theory all four presuppose — the
+derived coinvariants of the analytic
+category, with its own foundations
+laid in the open: the identity that
+starts it (1.2.955), the resolutions
+that define it (1.2.956), the lemma
+that computes it (1.2.957), and the
+extension theorems that spend it
+(1.2.960). The walk came here by
+citation, not by topic: Chapter 54's
+text spends exactly two propositions
+of this work — Borel's lemma — and
+those two propositions turned out to
+be the hinge of the work's longest
+proof, the filtration under its
+automatic extensions. A citation
+chain is a reading order the field
+wrote itself; the cluster is what
+that order looks like when it is
+followed to the bottom.
+
+Three testimonies the filing
+records. First, Q375's: Paper 083
+asked whether its functor has
+derived functors 'in the family of
+the Schwartz homologies the work
+cites' — this filing holds the cited
+theory at its source, and the
+question's family is now a filed
+construction (1.2.954). The evidence
+is filed; Q375 stays open — it asks
+about the functor's derived theory,
+not about Schwartz homology's
+existence, and nothing here settles
+it (the P060 pattern). Second, the
+correction's: the cluster's central
+figure appears inside this work's
+acknowledgements as the reader who
+caught its two mistakes — the
+network the walk is tracing is not
+only a citation graph but a working
+community that audits itself, and
+the version of record is its audit
+made public. Third, the shape's:
+extension across a stable open,
+priced at the boundary, has now been
+filed three times in the cluster —
+for tempered distributions (Paper
+083), for Schwartz sections (this
+filing), and implicitly under
+Chapter 54's filtration facts, which
+cite this work for exactly the
+exhaustivity that makes the shape
+run. The cluster's deepest shared
+construction is not any single
+theorem but that shape, and this
+filing is where the shape is proved
+in its greatest generality.
+
+The filing also crosses the book's
+restructure line: 961 canonical
+concepts, against Pass #44's 960.
+The walk files and stops here, as it
+did at each prior crossing; the
+restructure is its own pass.
+# 103.2.2 — Cluster placement: AR extended; J weighed a thirty-second time, not joined; no revision
+
+Cluster AR — the representation
+theory of real reductive groups,
+founded at Chapter 54 (Paper 036,
+Xiao and Yu) — is EXTENDED, its
+fifth paper. The placement is
+weighed on two grounds, both from
+the work's own facts. Consumption:
+the founding paper spends this work
+in its body, for the Borel lemma
+beneath its orbit filtration's
+normal-symbol sequence — the
+cluster's first paper already runs
+on this work's machinery, and the
+citing chain (036 cites it; 082 and
+083 cite 036 and each other; 084 is
+036's cited prior case) makes this
+filing the figure's fifth side, the
+substrate beneath the closed
+triangle. Ground: the work's
+category Smod_G, its moderate
+growth, its (g, K)-homology
+identification and its Whittaker
+example are the founding paper's own
+ground — real groups, Frechet
+representations, homology against
+the compact subgroup — at wider
+generality (almost linear Nash
+groups rather than reductive ones).
+The width is recorded, not smoothed
+(103.1.4): the cluster gains a
+member whose theory strictly
+contains the ground its other four
+papers share.
+
+Cluster J is weighed a thirty-second
+time and not joined. The theory's
+functors transform their judged
+object — homology is a derived
+construction on the representation
+itself, and every identification the
+work proves (Shapiro's lemma,
+Theorem 7.7) equates two computations
+of the same object, spending no
+verdict on it. The automatic
+extension criterion comes nearest in
+shape: a stabilizer's homology is
+checked and the verdict spent on
+whether the open part's homology
+extends — but the checked homology
+is the object's own local data at
+the boundary, computed by the theory
+itself, not a reference consulted
+from beyond the judged computation;
+the locus is inside, the reference
+clause fails, as at Chapter 84's
+narrowing and against Q323's named
+shape. The infrastructure-founding
+alternative is declined a sixteenth
+time under Chapter 84's restated
+condition: the work founds a theory
+the cluster consumes, stated and
+consumed as mathematics, not as
+apparatus.
+
+No revision in place. Three held
+concepts were weighed entire:
+1.2.496 (the Casselman–Wallach
+representation class) states Paper
+036's class truly — this work's
+Smod_G is a different category,
+priced by Nash functions rather than
+by embedding in a Casselman–Wallach
+representation, and the work never
+claims the two coincide; 1.2.498
+(Lie algebra homology) states the
+Chevalley–Eilenberg object of Paper
+036's nilradical truly — this work's
+Theorem 7.7 identifies ITS homology
+with H_i(g, K; V), a theorem about
+its own construction, filed inside
+1.2.954 rather than restated over
+Paper 036's scroll; 1.2.505 (the
+smooth Bruhat filtration) states
+Paper 036's filtration truly — the
+Borel-lemma facts beneath it are
+cited BY Paper 036's text TO this
+work, which is a citation, not a
+restatement, and 1.2.959 files the
+cited propositions at their source
+without touching the citing scroll.
+The Paper 080 ground — a held scroll
+stating another work's construction
+as its own paper's — is absent in
+all three.
+# 103.3.1 — References (32) and the frontier
+
+[1] A. Aizenbud and D. Gourevitch,
+Schwartz functions on Nash manifolds
+(2008) — in-queue at rank 57.
+[2] A. Aizenbud and D. Gourevitch,
+Smooth transfer of Kloostermann
+integrals, the Archimedean case
+(2016).
+[3] A. Aizenbud and D. Gourevitch,
+The de Rham theorem and Shapiro
+lemma for Schwartz functions on Nash
+manifolds (2010).
+[4] A. Aizenbud, D. Gourevitch,
+B. Kroetz and G. Liu, Hausdorffness
+for Lie algebra homology of Schwartz
+spaces (2016).
+[5] P. Blanc, (Co)homologie
+différentiable et changement de
+groupes (1985).
+[6] P. Blanc and D. Wigner, Homology
+of Lie groups and Poincaré duality
+(1983).
+[7] N. Bourbaki, Intégration,
+Chapitre VI (1959).
+[8] A. Borel and N. Wallach,
+Continuous cohomology, discrete
+subgroups, and representations of
+reductive groups (1980).
+[9] M. B. Can, Toroidal affine Nash
+groups (2016).
+[10] W. Casselman, H. Hecht and
+D. Miličić, Bruhat filtrations and
+Whittaker vectors for real groups
+(2000) — in-queue at rank 59.
+[11] W. Casselman and D. Wigner,
+Continuous cohomology and a
+conjecture of Serre's (1974).
+[12] J. Dixmier and P. Malliavin,
+Factorisations de fonctions et de
+vecteurs indéfiniment
+différentiables (1978).
+[13] G. de Rham, La théorie des
+formes différentielles extérieures
+et l'homologie des variétés
+différentiables (1961).
+[14] F. du Cloux, Sur les
+représentations différentiables des
+groupes de Lie algébriques (1991).
+[15] F. du Cloux, Représentations
+tempérées des groupes de Lie
+nilpotents (1989).
+[16] Y. Fang and B. Sun, Chevalley's
+theorem for affine Nash groups
+(2016).
+[17] H. Glöckner and K.-H. Neeb,
+Infinite-dimensional Lie groups
+(2006).
+[18] A. Grothendieck, Produits
+tensoriels topologiques et espaces
+nucléaires (1955) — in-queue at
+ranks 271 and 311.
+[19] A. Grothendieck, Éléments de
+géométrie algébrique III, Étude
+cohomologique des faisceaux
+cohérents I (1961) — in-queue at
+rank 296.
+[20] G. Hochschild, Relative
+homological algebra (1956).
+[21] G. Hochschild and G. Mostow,
+Cohomology of Lie groups (1962).
+[22] J. Hong and B. Sun, Generalized
+semi-invariant distributions on
+p-adic spaces (2015).
+[23] A. Knapp and D. Vogan,
+Cohomological induction and unitary
+representations (1995).
+[24] Y. Liu and B. Sun, Uniqueness of
+Fourier–Jacobi models, the
+Archimedean case (2013).
+[25] L. Prelli, De Rham theorem for
+Schwartz functions on Nash manifolds
+(2013).
+[26] M. Shiota, Nash manifolds
+(1987).
+[27] M. Shiota, Nash functions and
+manifolds (1996).
+[28] B. Sun, Almost linear Nash
+groups (2015).
+[29] J. L. Taylor, Notes on locally
+convex topological vector spaces
+(1995).
+[30] F. Trèves, Topological vector
+spaces, distributions and kernels
+(1967).
+[31] W. T. van Est, On the algebraic
+cohomology concepts in Lie groups II
+(1955).
+[32] N. Wallach, Asymptotic
+expansions of generalized matrix
+entries of representations of real
+reductive groups (1983).
+
+FRONTIER. This chapter's bibliography
+holds 32 works. Four stand queued
+already: [1] at rank 57 — the
+companion citation inside Chapter
+54's own spend, queued beside this
+work since Chapter 54 was filed;
+[10] at rank 59 — the third member
+of the same spend; [18] at ranks 271
+and 311 — the queue holds
+Grothendieck's memoir twice, keyed
+1966 and 1954 for the memoir of
+1955, both records mined from
+Chapter 51's ground; and [19] at
+rank 296, the queue's record for EGA
+III standing undivided where this
+work cites its first part. None of
+the 32 stands filed already. The
+remaining 28 stand at would-be ranks
+625-652, in bibliography order:
+Smooth transfer of Kloostermann
+integrals (625), the de Rham theorem
+and Shapiro lemma for Schwartz
+functions (626), Hausdorffness for
+Lie algebra homology of Schwartz
+spaces (627), Blanc's differentiable
+(co)homology (628), Blanc and
+Wigner's homology of Lie groups
+(629), Bourbaki's Intégration VI
+(630), Borel and Wallach's
+Continuous cohomology (631),
+toroidal affine Nash groups (632),
+continuous cohomology and a
+conjecture of Serre's (633), the
+Dixmier–Malliavin factorisations
+(634), de Rham's differential forms
+(635), du Cloux's differentiable
+representations (636), du Cloux's
+tempered representations (637),
+Chevalley's theorem for affine Nash
+groups (638), infinite-dimensional
+Lie groups (639), relative
+homological algebra (640), the
+cohomology of Lie groups (641),
+generalized semi-invariant
+distributions (642), cohomological
+induction and unitary
+representations (643), uniqueness of
+Fourier–Jacobi models (644),
+Prelli's de Rham theorem (645), Nash
+manifolds (646), Nash functions and
+manifolds (647), almost linear Nash
+groups (648), Taylor's notes on
+locally convex spaces (649),
+Trèves's topological vector spaces
+(650), van Est's algebraic
+cohomology (651) and Wallach's
+asymptotic expansions (652). The
+near-misses, set aside on the
+record: Bourbaki's [7] is Intégration
+VI — the queue's Bourbaki records
+are General Topology (rank 152) and
+Commutative Algebra (rank 496),
+other volumes; EGA II stands at rank
+295 beside EGA III; rank 66 is
+Stafford and Wallach (1982), not
+Wallach's solo chapter [32]; and
+Sun's [28] shares its title's tail
+with this work's own title and
+stands nowhere in the queue as a
+record of its own. The frontier tool
+classified all 32 as new; hand
+verification against the queue —
+every reference probed by title and
+by author-and-year — corrected the
+classification to 4 in-queue, 0
+already filed, 28 new. Two of the
+new works are by this work's own
+authors ([16], [24], [28] — three,
+counting Sun's solo paper), and one
+of the in-queue works, [1], is the
+very lemma-source Chapter 54's spend
+names first.
+
+NEXT. The path continues at rank 55
+— the record Chapter 54's
+bibliography also carries under its
+key for Li, Liu and Yu's comparison
+paper (w:li|2021): the same work
+filed as Paper 084 at rank 53,
+standing queued a second time under
+its bibliography key. It will resolve
+as that filing's duplicate when
+reached. Restructuring Pass #45
+stands due before Paper 086 — the
+960-concept line set by Pass #44 was
+crossed at this filing (961
+canonical concepts).
