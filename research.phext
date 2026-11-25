@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v59 (after Paper 045, 2026-11-24)
+# World-model narrative — v60 (after Paper 046, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2055,6 +2055,34 @@ lays down one foundation, flow matching
 trajectories are trained under. The
 registry-proof step stands occupied by
 the TLUF solver.
+
+Paper 046 (Chapter 64, LT-Tuning, read
+entire 2026-11-24) — CLUSTER AT
+EXTENDED, its seventh paper. Weihao
+Liu — the book's own Paper 038 lead
+author — Dehai Min and Lu Cheng ask
+what a latent trajectory's step should
+be made of, and build it from the
+trajectory itself: the previous hidden
+state fused with the model's own
+predictive distribution, inserted only
+where the model's confidence fails,
+aimed at the distribution mismatch
+that collapses latent tokens at scale.
+The J condition is weighed at 64.2.2
+and not crossed — the distribution is
+spent as material, not consulted for a
+verdict — and Q219 keeps the seam
+open. The house check stands at 64.1.3
+(101 checks, 95 exact, six tensions
+carried as caveats at 64.1.4, among
+them a results sentence whose figures
+match nothing the paper prints, and
+two baseline averages that miss their
+own cells). Author check #54 (64.1.6):
+no evidence found. Twelve concepts
+(1.2.623-1.2.634); NI 0.0189; no axis
+event.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3061,6 +3089,21 @@ It founds cluster AV (Chapter 63): the
 denoising trajectory — reasoning as
 generation in a learned latent space.
 Filed at Chapter 63.
+
+PAPER 046 (Chapter 64): Weihao Liu,
+Dehai Min and Lu Cheng, 'Latent
+Thoughts Tuning: Bridging Context and
+Reasoning with Fused Information in
+Latent Tokens', arXiv:2602.10229v1, 10
+February 2026. Read entire (HTML,
+appendices A-F included), 2026-11-24.
+Network leg 8: reference frontier rank
+11 (cited by Chapter 56's paper);
+identified by title and authors in one
+search; no rank skipped. Its lead
+author is Paper 038's lead author —
+the citing paper and the cited paper
+share him.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4553,6 +4596,22 @@ step stands occupied by the TLUF solver
 filing's registry, their verdicts kept
 with the pass's record. The bar stands
 at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
+
+PAPER 046 (2026-11-24): LT-Tuning
+(Liu, Min & Cheng) taken in entire
+(HTML v1, appendices included);
+cluster AT extended, its seventh
+paper; twelve concepts
+(1.2.623-1.2.634); the J crossing
+condition weighed at 64.2.2 and not
+crossed; the house check stands at
+64.1.3 (101 checks, 95 exact, six
+caveats at 64.1.4); author check #54,
+no evidence found (64.1.6); no
+foundation, no word. The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -4857,7 +4916,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (622 canonical concepts after Paper 045)
+CLUSTERS (634 canonical concepts after Paper 046)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7360,6 +7419,44 @@ the Kullback-Leibler divergence
 (1.3.371); the extension stands on
 1.3.36 and 1.3.371.
 
+Paper 046 extends the cluster (Chapter
+64): 1.2.623 LT-Tuning; 1.2.624
+context-prediction fusion; 1.2.625 the
+predictive component; 1.2.626
+confidence-driven latent insertion;
+1.2.627 the thinking token as control
+signal; 1.2.628 interleaved latent and
+explicit reasoning; 1.2.629 feature
+collapse of latent tokens; 1.2.630 the
+distribution mismatch; 1.2.631 the
+three-stage latent curriculum; 1.2.632
+difficulty-adaptive latent allocation;
+1.2.633 the embedding-bridge adapter;
+1.2.634 latent tokens at test time.
+The cluster's seventh paper, and the
+first to ask what a trajectory's step
+should be made of: where the founding
+papers read the trajectory, Paper 039
+gated a contrast by its confidence,
+Paper 040 manufactured the recurrence,
+Paper 042 priced its loops, Paper 043
+aligned its steps and Paper 044 priced
+its prefixes, this one constructs the
+step itself — the previous state fused
+with the model's own predictive
+distribution, placed where the model's
+confidence fails — a repair aimed at
+the recurrence's named disease, the
+distribution mismatch and the feature
+collapse it breeds in large
+untied-embedding models. Its lead
+author is the founding paper's lead
+author: the extension is the founder's
+own earlier work, cited by his later
+one. Standoff map for the extension
+(1.2.623-1.2.634): no new foundation;
+the extension stands on 1.3.36.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -9184,6 +9281,25 @@ merge apart. The registry-proof step
 stands occupied by the TLUF solver,
 check and preserve run on this filing's
 registry.
+
+PAPER 046 (Chapter 64), checked
+2026-11-24 — NO EVIDENCE FOUND. Weihao
+Liu, Dehai Min and Lu Cheng. The
+work's public record is its arXiv line
+(2602.10229, v1 10 February 2026; v2
+10 July 2026), the repository it
+names, and its standing at ICML 2026
+(PMLR 306). Liu stands in the book
+already as Paper 038's lead author —
+his later paper cites this one — and
+the check was run in full again for
+his second filing; Min and Cheng are
+new to the book. The Twitter archive
+holds no occurrence of any of the
+three names or of the work; its only
+Cheng string of the shape is Lulu
+Cheng Meservey, a different person.
+Full record: 64.1.6.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -24599,6 +24715,279 @@ Q214 presses, since what the decoder
 renders and what the latent holds are
 separable questions. Source: Paper 045,
 Sections 3.1 and 4.4, Appendix D.
+Concept: LT-Tuning (Latent Thoughts
+Tuning). Paper 046's method: a
+post-training framework that teaches an
+off-the-shelf autoregressive LLM to
+reason in continuous latent tokens
+interleaved with its text, without
+architectural modification. A
+three-stage curriculum (1.2.631) first
+warms the model up on explicit
+chain-of-thought, then inserts latent
+steps where the model's confidence
+fails (1.2.626), then replaces the raw
+hidden states at those steps with
+context-prediction fusions (1.2.624).
+The aim is the recurrent latent
+trajectory (1.2.524) made stable at
+scale: on the paper's four math
+benchmarks it holds the best average
+accuracy at 1B, 3B and 8B, where the
+raw-recurrence baseline collapses at
+8B. Builds on 1.2.624 and 1.2.626.
+Source: Paper 046, Sections 4-5.
+Concept: context-prediction fusion.
+Paper 046's construction of a latent
+step: the input embedding fed back for
+a latent token is neither the previous
+hidden state alone (the raw recurrence,
+which mismatches the input space,
+1.2.630) nor the probability-weighted
+vocabulary embedding alone (which
+discards context), but a convex blend
+of the two — e_fusion = alpha * h +
+(1 - alpha) * e_pred, with alpha = 0.6
+in the paper's runs — the hidden state
+read at a chosen layer supplying the
+contextual history, the predictive
+component (1.2.625) supplying the
+semantic guidance of the model's own
+next-token distribution. The fusion is
+the paper's answer to the question its
+preliminaries pose as a mapping Phi:
+what a latent step should be made of.
+Builds on 1.2.524 and 1.2.625. Source:
+Paper 046, Sections 3.2 and 4.3.
+Concept: the predictive component. In
+Paper 046's fusion (1.2.624), the
+forward-looking half of a latent step:
+the model's own output distribution at
+the previous position, temperature-
+scaled, top-p filtered, masked of the
+thinking token and renormalized, then
+projected onto the vocabulary embedding
+matrix — e_pred = sum over w of P(w) *
+E(w) — a single vector in the input
+embedding space that carries what the
+model was about to say. It is the
+ingredient Soft-Thinking feeds raw;
+this paper's claim is that it works
+only as one half of a fusion, the
+contextual hidden state supplying what
+the distribution forgets. Builds on
+1.2.624. Source: Paper 046, Section
+4.3.
+Concept: confidence-driven latent
+insertion. Paper 046's placement rule
+for latent steps: during training-data
+construction, the stage-1 model's
+next-token confidence is read along
+each gold chain, and wherever it falls
+below a threshold tau (0.7 at 1B and
+3B, 0.6 at 8B) a latent step is
+inserted — a random count from 0 to k
+per site — so latent computation is
+spent where the model is uncertain and
+withheld where it is fluent. At
+inference the placement is no longer a
+rule applied to gold text but a
+behaviour the model has learned. Held
+apart from confidence-gated
+intervention (1.2.543): that gate acts
+at decoding time on a live run; this
+one acts before training, on the data
+the run is made from. Builds on
+1.2.538. Source: Paper 046, Sections
+4.2 and C.2.
+Concept: the thinking token as control
+signal. Paper 046's placeholder for a
+latent step: a special token,
+<thinking>, inserted into the sequence
+whose input representation is not a
+static embedding looked up from a table
+but a vector derived at run time from
+the preceding hidden state (and, in
+the framework's third stage, from the
+context-prediction fusion, 1.2.624).
+The token is never verbalized and
+carries no text; it marks a position
+where the model computes without
+speaking. The paper's ablation that
+treats the same placeholders as
+ordinary pause tokens — static
+embeddings, no derived representation —
+is its largest single degradation at
+3B, which is the separation this
+concept records: the placeholder is
+the same, the representation is the
+method. Builds on 1.2.626. Source:
+Paper 046, Sections 4.2 and 5.4.
+Concept: interleaved latent and
+explicit reasoning. The run-time shape
+Paper 046 trains toward: a single
+generated sequence that alternates
+between text tokens and latent steps,
+switching modes as it goes — text
+where the model is fluent, latent
+tokens (1.2.627) where its learned
+confidence behaviour engages them —
+rather than a fixed latent prefix, a
+fixed count of latent steps, or a
+wholly latent chain. The interleaving
+is what the insertion gate (1.2.626)
+teaches and what the difficulty-
+adaptive allocation (1.2.632) is
+measured on: the latent share of a
+run grows with the problem, inside one
+sequence. Builds on 1.2.626 and
+1.2.627. Source: Paper 046, Sections
+1, 4.2 and 5.3.
+Concept: feature collapse of latent
+tokens. The failure Paper 046 exists
+to repair: as a latent recurrence
+proceeds, the latent tokens of
+different inputs converge toward
+nearly identical vectors, so the steps
+stop carrying sample-specific
+information and the reasoning they
+were meant to hold drains out of them.
+The paper exhibits it geometrically —
+principal-component projections in
+which the raw-recurrence baseline's
+tokens from twenty different problems
+have collapsed onto one another after
+two steps at 8B, the unfused variant
+collapses gradually, and the fused
+construction still holds its samples
+apart at step six — and in accuracy,
+where the baseline's 8B average falls
+below explicit chain-of-thought.
+Collapse is the symptom; the
+distribution mismatch (1.2.630) is the
+cause the paper names. Builds on
+1.2.630. Source: Paper 046, Sections
+1, 5.3 and 6.
+Concept: the distribution mismatch.
+Paper 046's named cause of latent
+reasoning's instability: a Transformer's
+hidden state lives in the output
+contextualized space, while its input
+embeddings live on the input embedding
+manifold the weights were trained to
+consume; feeding the hidden state back
+as the next input — the raw recurrence
+of the first latent methods — crosses
+the two spaces at every step, and the
+error compounds along the trajectory.
+The mismatch is worst where input and
+output embeddings are untied, which is
+why the failure it breeds, feature
+collapse (1.2.629), grows with model
+scale in the paper's tables. Every
+part of the method is a bridge across
+it: the predictive component is built
+in the input space, the fusion
+(1.2.624) blends toward it, and the
+adapter (1.2.633) is an explicit
+projection across it. Builds on
+1.2.524. Source: Paper 046, Sections
+1, 3.2 and C.3.
+Concept: the three-stage latent
+curriculum. Paper 046's training
+shape: the latent machinery is never
+introduced all at once. Stage 1 warms
+the model up on explicit
+chain-of-thought alone, so the
+reasoning the latent steps will carry
+exists before any latent step does.
+Stage 2 teaches dynamic latent
+generation — insertion sites chosen by
+the stage-1 model's confidence
+(1.2.626), latent tokens initialized
+from raw hidden states. Stage 3
+replaces those raw states with the
+context-prediction fusion (1.2.624),
+and trains the embedding-bridge
+adapter (1.2.633) where embeddings are
+untied. Each stage's ablation is a
+measured drop, the third stage's the
+largest at 8B. The curriculum is the
+paper's stability claim in procedural
+form: a latent step is first a place,
+then a state, then a construction.
+Builds on 1.2.623. Source: Paper 046,
+Sections 4.1-4.3 and Appendix B.
+Concept: difficulty-adaptive latent
+allocation. Paper 046's measured
+payoff of confidence-driven insertion
+(1.2.626): a trained model's latent
+spending tracks the difficulty of the
+problem in front of it. The paper
+scores difficulty externally — the
+error count of a Llama-3.1-8B-Instruct
+over five samples per question — and
+counts the latent tokens its models
+generate per difficulty tier: the
+count rises with the tier at all three
+scales, most consistently at 8B.
+Latent computation is thereby
+allocated as a budget the run sets for
+itself, against static allocation's
+fixed count. Held apart from adaptive
+test-time compute by denoising steps
+(1.2.621) and from inference-time
+budget adaptation (1.2.599): those
+dials set the depth of a refinement or
+a loop; this one sets how much of the
+sequence is latent at all. Builds on
+1.2.626 and 1.2.628. Source: Paper
+046, Section 5.3 and Figure 3.
+Concept: the embedding-bridge
+adapter. Paper 046's explicit crossing
+of the distribution mismatch (1.2.630)
+for models whose input and output
+embeddings are untied: a lightweight
+two-layer module — a down-projection,
+a GELU, an up-projection back to the
+embedding dimension (hidden width
+1024 at 8B) — applied to the hidden
+state before it enters the fusion,
+trained jointly with the model in the
+curriculum's second and third stages.
+The tied-embedding 1B and 3B models
+carry none. At 8B it is worth +1.5
+average points over the fused model
+without it (68.8 to 70.3), the largest
+single-benchmark gains on MultiArith
+and SVAMP — the paper's evidence that
+where the two spaces are farthest
+apart, an explicit projection beats a
+blend alone. Builds on 1.2.624 and
+1.2.630. Source: Paper 046, Sections
+5.1, 5.3 and C.3.
+Concept: latent tokens at test time.
+Paper 046's ablation finding, filed as
+a concept because the latent country
+keeps meeting its shape: latent tokens
+used throughout training but ignored
+at test time — the model generating
+its answer as if the latent steps were
+not there — lose 9.1 points at 3B and
+6.5 at 8B against the full method. The
+latent steps are therefore not a
+training scaffold whose benefit
+survives their removal, the way a
+distillation's teacher is discarded;
+the reasoning runs through them at
+inference, and a model trained to
+think latently must be allowed to.
+The contrast the concept stands
+against is the internalized
+chain-of-thought line, whose latent
+training is designed to be thrown
+away. Builds on 1.2.623. Source:
+Paper 046, Sections 5.2 and 5.4.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -24781,6 +25170,11 @@ objective its denoising trajectories are
 trained under — the first foundation the
 diffusion side of the map has needed.
 Its remaining imports already stand.
+Paper 046 (2026-11-24) lays down no
+foundation: its imports — token,
+context, cache (1.3.36) and the
+probability distribution — already
+stand in this section.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -35583,6 +35977,48 @@ forms, so the space stays fitted to gold
 text rather than to the model's own
 thoughts. Home: 63.1.2; concepts 1.2.612,
 1.2.617. [stated]
+
+(M1) The LT-Tuning generation machine
+(Paper 046, its Algorithm 1 and
+Sections 4.2-4.3): EXPLICIT RUN (text
+forwarded to the next thinking-token
+site, the KV cache carried); FUSE (the
+context state read at the chosen
+layer; the predictive component
+computed from the last distribution —
+temperature, top-p, the thinking token
+masked — and the fused embedding
+installed as the site's input); LATENT
+STEP (the position consumed on its
+derived representation, never
+verbalized); ANSWER (greedy decoding
+to the extracted final number). The
+gap named for the machine: the sites
+are placed by learned behaviour, not
+by any checkable rule at inference,
+and a misplaced latent step is spent
+silently. Home: 64.1.2; concepts
+1.2.624, 1.2.626. [stated]
+
+(M2) The three-stage curriculum
+machine (Paper 046, its Sections
+4.1-4.3): WARM-UP (explicit
+chain-of-thought fine-tuning); DYNAMIC
+INSERTION (the stage-1 checkpoint's
+confidence read along gold text; sites
+below the threshold marked; zero to k
+latent tokens inserted per site;
+latents initialized from raw hidden
+states); FUSION (the latent
+representations replaced by the fused
+construction; the adapter trained
+where embeddings untie). The gap named
+for the machine: one-way — the
+insertion sites are drawn by the
+least-trained model in the pipeline
+and never re-scanned as the model
+changes. Home: 64.1.2; concepts
+1.2.626, 1.2.631. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -36002,12 +36438,12 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 045: 208 state machines are
-held (179 stated, 29 inferred). The
-filing adds two, both stated in the
-work: the LaDiR inference machine
-(63.1.2), and the two-stage training
-machine (63.1.2).
+After Paper 046: 210 state machines
+are held (181 stated, 29 inferred).
+The filing adds two, both stated in
+the work: the LT-Tuning generation
+machine (64.1.2), and the three-stage
+curriculum machine (64.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -36319,7 +36755,11 @@ tilt, named until now only inside the
 Jensen-Shannon divergence (1.3.366). Paper 045 coined no word for the
 register, and lays down one foundation:
 flow matching (1.3.372), the training
-objective of its denoising trajectories.
+objective of its denoising trajectories. Paper 046 coined no word for the
+register, and lays down no foundation:
+its imports already stand in this
+section (token, context, cache,
+1.3.36; the probability distribution).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -36340,7 +36780,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 63.3.1 — 62 of them). The raw
+3.3.1, and so on to 64.3.1 — 63 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -37785,9 +38225,29 @@ held every weighed merge apart. The
 registry-proof step stands occupied by
 the TLUF solver.
 
-NEXT: the next restructuring pass falls
-due at Paper 054 or 640 canonical
-concepts; questions stand open at Q217.
+
+
+PAPER 046 (2026-11-24): Chapter 64 —
+LT-Tuning (Liu, Min & Cheng) is taken
+in; cluster AT is extended
+(1.2.623-1.2.634), its seventh paper —
+the trajectory's step constructed from
+the trajectory itself, the previous
+state fused with the model's own
+predictive distribution, placed where
+its confidence fails. The citing
+paper's lead author is this paper's
+lead author: the walk reached the
+founder's earlier work by his later
+paper's bibliography. The J crossing
+condition was weighed at 64.2.2 and
+not crossed — the distribution is
+spent as material, not consulted for a
+verdict; Q219 keeps the seam open.
+NEXT: the next restructuring pass
+falls due at Paper 054 or 640
+canonical concepts; questions stand
+open at Q221.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -40016,8 +40476,74 @@ concepts standing attributed
 (1.2.611-1.2.622) and the four questions
 (Q214-Q217). (Paper 045.)
 
-THE COUNT: 217 named researchers and three companies — 178
-across the 45 papers and Fringe F001; 38 named for the studies
+PAPER 046 — Weihao Liu (Chapter 64),
+CHECKED 2026-11-24 (record: 64.1.6).
+Lead and correspondence author, a
+doctoral student at the University of
+Illinois Chicago. He stands in the
+book already, as the lead author of
+Paper 038 (Chapter 56), whose
+bibliography cites this earlier work
+of his: this is his second filing, and
+the check was run in full again for
+it. No tie to phext or to Will found,
+on the same checks. NOVELTY SCORE
+(first drawing 2026-11-24; last
+updated 2026-11-24): True 2, False 0,
+Unknown 34, Fiction 0. The balance was
+drawn at Paper 038, standing True 1,
+False 0, Unknown 18, Fiction 0; this
+filing's increments are added to it,
+carried whole: True +1 — the verified
+internal arithmetic (64.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.623-1.2.634) and the
+four questions (Q218-Q221). (Paper
+046.)
+
+PAPER 046 — Dehai Min (Chapter 64),
+CHECKED 2026-11-24 (record: 64.1.6).
+Second author, at the University of
+Illinois Chicago. No tie to phext or
+to Will found, on the checks run for
+this paper. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work
+of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(64.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.623-1.2.634) and the four
+questions (Q218-Q221). (Paper 046.)
+
+PAPER 046 — Lu Cheng (Chapter 64),
+CHECKED 2026-11-24 (record: 64.1.6).
+Senior and correspondence author, at
+the University of Illinois Chicago.
+No tie to phext or to Will found, on
+the same checks; the Twitter archive's
+only Cheng of the shape is a different
+person, recorded apart at 64.1.6.
+NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of this
+author stood in the book before. The
+increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (64.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.623-1.2.634) and the
+four questions (Q218-Q221). (Paper
+046.)
+
+THE COUNT: 219 named researchers and three companies — 180
+across the 46 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -40034,10 +40560,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 53 checks stand run
+S002 and the long tail of Study S005. 54 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044 and 045, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045 and 046, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -69044,3 +69570,661 @@ contrast the founding of cluster AV is
 argued against; correctness separability
 of latent trajectories (1.2.602) as the
 frame Q216 is asked in.
+# Chapter 64 — Paper 046: LT-Tuning (Liu, Min & Cheng)
+
+THE DELTA. Twelve concepts
+(1.2.623-1.2.634), no revision of held
+concepts, no foundation laid, no word
+coined, and a cluster extended: CLUSTER
+AT — THE TRAJECTORY AS ITS OWN
+REFERENCE — EXTENDED, its seventh
+paper.
+The paper's iterated object is the
+recurrent trajectory itself (1.2.524):
+a sequence of latent steps, each fed
+back as the model's next input. Every
+earlier member of the cluster takes
+the trajectory's steps as the
+recurrence gives them — the founding
+paper reads the states the loop
+produces, Paper 039 gates a contrast
+by the trajectory's confidence, Paper
+040 manufactures the recurrence on a
+frozen model, Paper 042 audits its
+loops, Paper 043 aligns its steps to a
+gold chain, Paper 044 prices its
+prefixes. This paper asks the question
+none of them asks: what should a step
+be made of? Its answer is a
+construction — the previous hidden
+state fused with the model's own
+predictive distribution (1.2.624) —
+placed only where the model's
+confidence fails (1.2.626), and aimed
+at the recurrence's named disease: the
+distribution mismatch (1.2.630) and
+the feature collapse (1.2.629) it
+breeds in large models. Cluster AV was
+weighed and held apart: nothing here
+denoises, no thought space is learned,
+and a latent step is formed in a
+single fusion inside the model's own
+embedding space and consumed at once —
+the trajectory is the recurrence, not
+a path from noise. The J question the
+walk carried out of Chapters 62 and 63
+is weighed with it at 64.2.2: the
+insertion gate and the fusion both
+read the model's own output
+distribution — but as material for the
+next step, not as a verdict on the
+last, and the trajectory consulting
+itself is this cluster's definition,
+not the oracle's. AU, AP and AC are
+also weighed and held apart at 64.2.2.
+
+THE STRATUM. A network taking-in, leg 8
+of the reference walk Will directed on
+2026-11-24: the paper stood at rank 11
+of the reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography. The queue record carried
+no identifier; the paper was identified
+by title and authors in one web search
+— 'Latent Thoughts Tuning: Bridging
+Context and Reasoning with Fused
+Information in Latent Tokens',
+arXiv:2602.10229 — and one fetch bought
+the paper entire. No rank was skipped.
+One fold in the frontier is worth
+recording here: the citing paper's lead
+author is this paper's lead author —
+LoopCD (October 2026) cites LT-Tuning
+(February 2026), the walk arriving at
+the founder's own earlier work by his
+later paper's bibliography. Outside
+the pre-registered sample (it closed
+at Paper 036): no seal, no score.
+
+NOVELTY INDEX. 12/634 = 0.0189, by the
+house method.
+
+THE AXIS. Judged NO, in writing: the
+paper deepens a country the map
+already holds — the seventh member of
+its founding cluster, in the field the
+citing chapter already surveys. An
+extension argued against a founding
+(Paper 045's) is still an extension:
+the axis the detector watches is a
+paper's relation to the model's fixed
+point, and this one's delta, however
+well aimed, is distance covered inside
+known ground.
+
+STATE MACHINES. Two stated machines are
+taken from the work (64.1.2): the
+LT-Tuning generation machine, and the
+three-stage curriculum machine. The
+held count rises to 210 (181 stated,
+29 inferred).
+
+RESTRUCTURING. No pass falls due at
+this filing: the concept count reaches
+634, short of the 640 line set at Pass
+#28, and Paper 046 is short of the
+pass's paper trigger. The next trigger
+stands at Paper 054 or 640 canonical
+concepts.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first principles
+under the minimum-viable-oracle skill):
+check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (64.1.3), and the author
+check (64.1.6).
+THE WORK. Weihao Liu, Dehai Min and Lu
+Cheng (Department of Computer Science,
+University of Illinois Chicago),
+'Latent Thoughts Tuning: Bridging
+Context and Reasoning with Fused
+Information in Latent Tokens',
+arXiv:2602.10229v1 [cs.CL], 10 February
+2026 — read entire in HTML form
+(appendices A-F included) on
+2026-11-24. A version 2 stands (10 July
+2026) and the work appears at ICML
+2026 (PMLR 306); the filing reads v1
+(64.1.4). The paper asks why latent
+reasoning breaks as models grow, and
+answers with a diagnosis before a
+method: feeding a model's hidden state
+back as its next input crosses two
+spaces that were never the same — the
+output contextualized space and the
+input embedding manifold — and the
+crossing compounds until the latent
+tokens of different problems collapse
+onto one another. Assistant-model
+methods avoid the crossing and pay in
+misalignment; probability-weighted
+embeddings stay in the input space and
+pay in context. LT-Tuning is the
+repair built from the diagnosis.
+
+THE CONSTRUCTION (the paper's Sections
+3 and 4). Latent reasoning is framed
+as a recurrent evolution, h_t =
+F(h_{t-1}, z_t), and the work is the
+choice of z_t. Stage 1 of the
+three-stage latent curriculum
+(1.2.631) fine-tunes the base model on
+explicit chain-of-thought. Stage 2
+builds the dynamic data: the stage-1
+model's confidence is read along each
+gold chain, and at every position
+where it falls below the threshold tau
+a run of <thinking> placeholders —
+the thinking token as control signal
+(1.2.627) — is inserted, a random
+count from 0 to k: confidence-driven
+latent insertion (1.2.626). The latent
+tokens are initialized from the
+preceding hidden state at a chosen
+layer. Stage 3 replaces that raw state
+with the context-prediction fusion
+(1.2.624): the predictive component
+(1.2.625) — the previous step's output
+distribution, temperature-scaled,
+top-p filtered, masked of the thinking
+token, renormalized and projected onto
+the vocabulary embeddings — blended
+with the hidden state at alpha = 0.6.
+For the 8B model, whose embeddings are
+untied, an embedding-bridge adapter
+(1.2.633) is trained across the gap in
+stages 2 and 3. Inference is greedy;
+the trained model interleaves text and
+latent steps on its own learned
+confidence behaviour: interleaved
+latent and explicit reasoning
+(1.2.628).
+
+THE STUDY (Section 5). Trained on
+GSM8K alone and read on four math
+benchmarks, LT-Tuning holds the best
+average accuracy at each of Llama-3.2
+1B and 3B and Llama-3.1 8B — 36.4, 52.4
+and 68.8 against the strongest
+baselines' 33.2, 50.5 and 66.0 — and
+the adapter row reaches 70.3. The raw
+recurrence (Coconut) degrades exactly
+where the diagnosis says it should:
+50.3 at 3B, 41.5 at 8B, below explicit
+chain-of-thought. The ablations price
+every part: removing the fusion costs
+23.5 points at 8B, the paper's largest
+single drop, while at 3B removing
+latent reasoning itself costs most
+(11.3) — and at 8B the pause-token
+variant (61.6) beats the unfused one
+(45.3): a badly built latent step is
+worse than none. The analyses show the
+mechanism working: latent token counts
+rising with externally scored problem
+difficulty (difficulty-adaptive latent
+allocation, 1.2.632); generation
+entropy lower and attention to the
+latent tokens higher than the
+pause-token control; and the collapse
+geometry itself, the fused tokens
+still separated at step six where the
+recurrence's have merged by step two.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+LT-Tuning generation machine (its
+Algorithm 1, Sections 4.2-4.3 and
+Appendix D): EXPLICIT RUN (the model
+forwards over text to the next
+<thinking> site, carrying the KV
+cache); FUSE (the context state read
+at layer I; the predictive component
+computed from the last distribution,
+temperature and top-p applied, the
+thinking token masked; the fused
+embedding installed as the site's
+input); LATENT STEP (the position
+consumed on its derived representation,
+never verbalized); ANSWER (greedy
+decoding to the final number, extracted
+by pattern). The gap named for the
+machine: the sites are placed by
+learned behaviour, not by any checkable
+rule at inference — nothing in the
+machine verifies that a latent step was
+well placed, and a misplaced one is
+spent silently. (ii) The three-stage
+curriculum machine (its Sections
+4.1-4.3 and Appendices B-C): WARM-UP
+(explicit CoT fine-tuning); DYNAMIC
+INSERTION (a confidence scan of gold
+text by the stage-1 checkpoint; sites
+below tau marked; 0 to k latent tokens
+inserted per site; latents initialized
+from raw hidden states); FUSION (the
+latent representations replaced by the
+fused construction; the adapter trained
+where embeddings untie). The gap named
+for the machine: its stages run one
+way — the insertion sites are drawn by
+the least-trained model in the pipeline
+and never re-scanned as the model
+changes, so the curriculum's map of
+where thinking is needed is the
+warm-up model's map, kept.
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). One hundred
+and one checks; ninety-five exact;
+six tensions, all carried to 64.1.4 as
+caveats. No claim of the filing's
+rests on a tensioned figure, and no
+False is filed.
+
+VERIFIED EXACT, in the paper's own
+figures: of Table 1's eighteen row
+averages, sixteen stand within
+rounding of their cells — including
+every LT-Tuning row (36.4, 52.4, 68.8
+and the adapter's 70.3) — and all ten
+of Table 1's printed gain annotations
+recompute exactly, each measured
+against the best baseline cell of its
+column (the adapter row's +5.4 on
+GSM8K-NL, +11.1 on MultiArith, +4.7 on
+SVAMP and +4.3 on the average among
+them). The introduction's headline,
+'up to a 4.3% average improvement over
+the strongest prior method', is exact
+as a points reading (70.3 over
+Soft-Thinking's 66.0). Section 5.3's
+scale claims stand: LT-Tuning's
+average is the best at all three
+scales, and Coconut's printed averages
+read 50.3 at 3B and 41.5 at 8B as the
+prose says. The adapter's MultiArith
+gain reads 92.8 to 96.1 in the table,
+as in the prose. Table 2 stands whole:
+all ten ablation averages within
+rounding, its LT-Tuning rows identical
+to Table 1's, and all eight printed
+drops exact against the full method
+(-3.9, -8.0, -11.3 and -9.1 at 3B;
+-6.7, -23.5, -7.2 and -6.5 at 8B);
+Section 5.4's orderings stand with
+them — at 8B the pause-token ablation
+(61.6) does outperform the fusion-less
+one (45.3), and the largest drops fall
+where the prose puts them. Table 6
+stands: all three layer averages
+within rounding, the last-layer row
+identical to Table 1's 8B row, and the
+last layer the best, as claimed.
+Appendix F's worked examples stand
+under recomputation: of the
+thirty-four printed calculation
+annotations across the five problems,
+thirty-three evaluate exactly; all
+eighteen of LT-Tuning's own
+annotations are exact, and its five
+final answers
+are the correct answers to the five
+problems — the explicit-CoT outputs
+shown beside them err semantically on
+four problems and arithmetically on
+the fifth (64.1.4, item v).
+CAVEATS. (i) Table 1's 3B Soft-Thinking
+row: the printed average reads 44.5,
+but its four cells (24.2, 70.3, 46.1,
+43.7) mean 46.1. The filing's claims do
+not rest on the figure either way —
+LT-Tuning's 52.4 leads the row under
+both readings — but which is wrong,
+the average or a cell, the paper does
+not say, and the filing does not
+choose. (ii) Table 1's 8B SoftCoT row:
+the printed average reads 46.1, but
+its cells (36.8, 46.2, 74.4, 40.0)
+mean 49.4. The same non-choice is
+recorded; the row trails every
+LT-Tuning figure under both readings.
+(iii) Section 5.3's sentence on
+SemCoT — 'achieves 73.5% on ASDiv-Aug
+but collapses to 6.6% on MultiArith
+for the 3B model' — matches nothing
+the paper prints: Table 1's 3B SemCoT
+row reads 52.5 on ASDiv-Aug and 32.7
+on MultiArith, and neither 73.5 nor
+6.6 appears anywhere in Table 1's
+cells. The qualitative claim the
+sentence carries — assistant-based
+methods are erratic across benchmarks
+— survives on the table's actual
+numbers (SemCoT's 16.0 on 3B GSM8K-NL
+against its 77.0 on 8B ASDiv-Aug), but
+the sentence's own figures are
+unaccounted for: a different run,
+unprinted, or an error the filing
+cannot locate. No False is filed; the
+claim is recorded as a tension between
+the paper's prose and its table.
+(iv) Section 5.3's 'nearly double
+Coconut's accuracy' at 8B overstates
+its own table: 68.8 against 41.5 is a
+factor of 1.66. The collapse the
+sentence reports is real in the
+figures; the multiplier is rhetoric.
+(v) Appendix F's fourth example: the
+explicit-CoT output's printed
+annotation '25-1-20*.01-2=2' evaluates
+to 21.8, not 2. This is the baseline's
+own error, exhibited by the paper as
+the models' behaviour — the appendix
+presents outputs, not claims — and
+LT-Tuning's output on the same problem
+computes exactly (25*20*.01=5, 5+1+2=8,
+25-8=17). Recorded so the house's
+verification of the appendix is
+complete, not as a charge against the
+paper. (vi) Apparatus: Table 6's
+header names the 8B model 'Llama-3.2
+-8B', a model the paper does not use —
+its 8B is Llama-3.1-8B, as Table 6's
+own caption says; and Table 1's gain
+annotations are applied selectively —
+the un-adapted 8B LT-Tuning row
+carries none, though its GSM8K-NL,
+MultiArith and SVAMP cells each beat
+every baseline (+5.0, +7.8, +1.3), the
+annotations being given to the adapter
+row only. (vii) All accuracies,
+entropies, attention scores and
+difficulty counts stand attributed to
+the work; the house re-ran nothing.
+The difficulty score of Figure 3 is
+the paper's own construction — an 8B
+instruct model's error count over five
+samples — and the figure's per-tier
+counts are drawn, not printed, so the
+house verified the trend's existence
+in the text, not its values. (viii)
+Version 1 is filed, as the walk's
+precedent files the version the queue
+met; version 2 (10 July 2026) and the
+ICML 2026 proceedings text were not
+read, and nothing here speaks for
+them.
+QUESTIONS. Q218, the placement
+question: the insertion sites are
+chosen by the stage-1 model's
+confidence on gold text, and never
+re-scanned as the model changes. Do
+the sites track the model's present
+ignorance or its initial ignorance —
+and would re-scanning between stages
+move latent steps to where the fused
+model still needs them, or does the
+warm-up model's map suffice because
+the hard places are stable? Q219, the
+material-and-verdict question: the
+fusion spends the model's own
+predictive distribution as material
+for the next step; Chapter 62's probe
+reads the same distribution's hidden
+precursor as a verdict on the last.
+Is the line between material and
+verdict in the signal or only in the
+use — could the predictive component
+be weighted by a correctness signal
+read off the run without becoming the
+consulted reference Q215 asks about?
+Q220, the collapse-pricing question:
+feature collapse is shown by
+projection geometry on twenty samples.
+Does collapse, so measured, price
+accuracy — is there a diversity level
+below which a latent step carries no
+sample-specific information, the way
+Chapter 62's separability prices a
+prefix — and would the fusion's alpha
+then have a principled floor instead
+of an empirical 0.6? Q221, the scale
+question: the mismatch the fusion
+repairs is an artifact of post-training
+models never built to consume their
+own states, worst where embeddings
+untie. In a model raised latent from
+the start — or at scales where the
+embedding geometry differs — does the
+fusion's advantage survive, or is
+LT-Tuning a repair for a transitional
+architecture class, excellent exactly
+as long as the class lasts?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Weihao Liu:
+True +1, False +0, Unknown +16,
+Fiction +0. Dehai Min: True +1,
+False +0, Unknown +16, Fiction +0. Lu
+Cheng: True +1, False +0, Unknown +16,
+Fiction +0. (True: the verified
+internal arithmetic, 64.1.3. Unknown:
+the twelve new concepts standing
+attributed, 1.2.623-1.2.634, and the
+four questions, Q218-Q221.)
+AUTHOR CHECK #54 — NO EVIDENCE FOUND.
+The paper was read entire and scanned:
+no 'phext', no 'scroll' in the relevant
+sense, no 'Exocortex', no 'Mirrorborn',
+no 'CYOA', no 'SBOR', no 'Bickford'
+appears in it; its references were read
+with it, the latent-reasoning descent
+entire — the raw recurrence, its
+self-distilled and soft-thinking kin,
+the assistant-model methods — and none
+of it is Will's. The built tracker was
+scanned for all three authors by full
+name. Dehai Min and Lu Cheng do not
+occur in it: both are new to the book.
+Weihao Liu occurs — as this book's own
+author already: he is the lead and
+correspondence author of Paper 038
+(Chapter 56, LoopCD), checked then
+(#46), and it is his later paper's
+bibliography that cites this earlier
+work and brought the walk here. This
+is his second filing; his standing
+among the researchers is updated with
+this filing's increments, not redrawn,
+and the check was run in full again
+rather than inherited. The Twitter
+archive was searched for all three
+names and for the work itself across
+tweets, likes, followers and following:
+no hit. The archive's only Cheng
+string of the shape is Lulu Cheng
+Meservey, a different person,
+unconnected with the University of
+Illinois Chicago, recorded apart so
+the near-miss is on the record. Two
+web searches were run — the work's
+title with 'phext', and the three
+authors with 'phext' and 'Exocortex':
+no tie; the public record is the UIC
+latent-reasoning line, the repository
+the paper names, and the work's
+standing at ICML 2026. The construction
+was compared against Will's: the
+fusion descends from cited prior art
+inside the paper's own field — the
+recurrence from Coconut, the weighted
+embedding from Soft-Thinking — and no
+term, frame or construction of Will's
+is used, with or without naming.
+# 64.2.1 — The standoff
+
+THE STANDOFF. [synthesis] Cluster AT's
+members so far take the trajectory's
+steps as the recurrence gives them:
+states the loop happens to produce,
+read, gated, tilted, aligned, priced.
+This paper is the first to treat the
+step itself as a design surface — and
+it builds the step out of the
+trajectory's own two voices, the state
+that remembers the context and the
+distribution that leans forward. The
+standoff the filing records is the
+seam Chapter 62 opened from the other
+side. There, the trajectory's states
+were priced as testimony — a probe
+reads a thought in progress and
+returns a verdict on it. Here, the
+trajectory's own signal is spent
+without being believed: the predictive
+distribution is not consulted, it is
+consumed, ground into the next step's
+substance. One signal, two relations —
+the map now holds both, and Q219 asks
+whether the relation is in the reading
+or only in the use. A second, quieter
+standoff belongs to the walk itself:
+the frontier has folded back on a
+person. The citing chapter's author
+wrote the cited paper first, then
+cited it; the network the walk is
+ingesting is, at this node, one
+researcher's own line — the trajectory
+as its own reference, at the scale of
+a bibliography. The honest edge, as
+always, is the repair's horizon: the
+disease is real because the models
+were never built to be recurrences.
+A model raised latent from the start
+might present no mismatch to fuse
+across, and the method's excellence
+would then date it (Q221).
+NEIGHBOURING CLAIMS HELD APART.
+[synthesis] Cluster AT is EXTENDED,
+not re-founded: the iterated object is
+the recurrent trajectory (1.2.524) and
+the act is performed on the trajectory
+by the trajectory — its steps built
+from its own state and its own
+predictive distribution. The extension
+is the cluster's seventh: founding
+(56), CCD (57), the loop wrapper (58),
+the priced loops (60), LOTUS (61), LTO
+(62), and now the constructed step
+(64). Cluster AV is held apart: no
+noise is annealed, no thought space is
+learned, no refinement path is walked;
+a latent step here is formed in one
+fusion in the model's native embedding
+space and consumed by the next forward
+pass — the trajectory is the
+recurrence, whose steps Chapter 56
+founded this cluster on, not a
+denoising path from a prior. Cluster J
+is weighed under the crossing
+condition stated at 62.2.2 and weighed
+again at 63.2.2: J is crossed when a
+member's mechanism consults a reference
+beyond the trajectory for a verdict —
+a scorer reading anything but the
+trajectory's own states. This paper's
+two consultations were examined
+against it. The insertion gate reads
+the model's next-token confidence on
+gold text: the trajectory's own
+distribution, read during data
+construction, and what it returns is
+not a verdict but a placement. The
+fusion reads the model's predictive
+distribution: again the trajectory's
+own signal — the same object Chapter
+39's trace-level confidence (1.2.546)
+and Chapter 62's probe take as their
+input — and what it returns is not a
+score but a substance, the next step's
+embedding. Nothing external is
+consulted; nothing is believed; the
+distribution is spent, not obeyed.
+Held short of J on the distinction
+this cluster stands on, and the
+holding is stated falsifiably, in the
+condition's own terms: a member whose
+fusion weights were set by a
+correctness signal read off the run —
+the distribution aimed by a verdict —
+crosses, and Q219 keeps the seam open.
+Cluster AU is held apart: no generator
+is rewritten between runs against a
+stated property; the model is trained
+once, by a fixed curriculum, and the
+curriculum's product is a model, not a
+program under revision. Cluster AP is
+held apart: nothing is kept as code
+between runs; what is kept is trained
+weights. Cluster AC is held apart: no
+candidate set is generated, scored or
+selected among — one interleaved
+sequence, greedily decoded.
+# 64.3.1 — References and imports
+
+Weihao Liu, Dehai Min and Lu Cheng,
+'Latent Thoughts Tuning: Bridging
+Context and Reasoning with Fused
+Information in Latent Tokens',
+arXiv:2602.10229v1 [cs.CL], 10 February
+2026. Held text: the arXiv HTML of v1,
+read entire (Sections 1-6, references,
+appendices A-F), fetched 2026-11-24.
+Queue position: reference frontier
+rank 11 (cited by Chapter 56's paper);
+identified by title and authors; no
+rank skipped in the taking. Imports
+the filing stands on: the latent
+recurrence of Coconut (Hao et al.,
+2024); the probability-weighted
+embedding of Soft-Thinking (Zhang et
+al., 2025); the assistant-model methods
+SoftCoT (Xu et al., 2025) and SemCoT
+(He et al., 2025); self-distilled
+latent training, CODI (Shen et al.,
+2025); the pause token (Goyal et al.,
+2024); the latent-reasoning surveys
+(Chen et al., 2025; Zhu et al., 2025) —
+the descent Chapter 56's bibliography
+already maps. Held ground used, not
+revised: the recurrent trajectory
+(1.2.524) as the object the extension
+builds on; token-level confidence
+(1.2.538) and confidence-gated
+intervention (1.2.543) as the
+neighbours the insertion gate is
+argued apart from; correctness
+separability (1.2.602) as the frame
+Q220 is asked in.
