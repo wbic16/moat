@@ -113963,10 +113963,10 @@ mirrorborn): the surfaces are
 the work's own record and the
 authors' scholarly profiles.
 No tie anywhere. NO EVIDENCE."""),
-    ("section", """[synthesis]
+    ("section", """# 96.2.1 — Synthesis: the examination founded on failure
 
-The examination country began,
-for this book, with its audits
+[synthesis] The examination country
+began, for this book, with its audits
 and its rebuilds; its founding
 act arrives last. Read backward
 from Paper 077, every device in
@@ -114117,7 +114117,9 @@ named system — the work's claim
 is about a set, and about what
 the set's partition reveals.
 All held apart."""),
-    ("section", """References and provenance.
+    ("section", """# 96.3.1 — References
+
+References and provenance.
 The work: Peter Clark, Isaac
 Cowhey, Oren Etzioni, Tushar
 Khot, Ashish Sabharwal, Carissa
