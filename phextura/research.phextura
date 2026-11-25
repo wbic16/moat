@@ -7626,6 +7626,231 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #46 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 984 canonical concepts cross
+the 980 line set by Pass #45, crossed
+at Paper 087's filing): merges
+weighed, five, and held apart, each on
+its record.
+(i) 1.1.1/1.1.1/1.2.962, the generalized Jacquet
+modules, into 1.1.1/1.1.1/1.2.949, the
+Casselman-Jacquet module (the locally
+nilpotent part) — the nearest pair
+this pass has weighed: one name in
+two seats. Held apart. The newer
+scroll's spaces live inside the duals
+— J^eta_0(V) in the continuous dual
+V', J^eta_*(V) in the algebraic dual
+of the K-finite part — as generalized
+eigenvectors for a character eta of
+n_0: (X - eta(X))^k x = 0; and at
+eta = 0 the Frechet variant is
+Casselman's Jacquet module J*(V)
+itself, by Wallach's automatic
+continuity — a quotient-side object
+reached through the dual. The held
+scroll selects within a module
+itself: U^[n'] = {v : n'^k v = 0},
+untwisted, an algebraic subobject
+with its tensor behaviour (Lemma
+3.2), left exact and not right exact
+in general — and the object the
+orbit comparison (1.1.1/1.1.1/1.2.508) spends
+under the notation D^[u] without
+pausing to define. The book itself
+keeps the two apart by a theorem:
+the dual transport (1.1.1/1.1.1/1.2.970)
+identifies the newer scroll's second
+variant as the held construction
+carried across duality, Gamma_eta of
+J(V)* — a transport proved, not a
+definition shared. Filing the dual
+eigenvectors inside the subobject
+would lose the character, the two
+duals and the Wallach identification;
+filing the subobject inside them
+would lose the tensor lemma and the
+spend.
+(ii) 1.1.1/1.1.1/1.2.963, the Bruhat filtration
+by support, into 1.1.1/1.1.1/1.2.505, the smooth
+Bruhat filtration: the newer scroll
+names the kinship itself — the
+distribution-valued sibling of the
+held filtration, the same Bruhat
+order run on the induced
+representation itself. Held apart.
+The held filtration's steps are
+smooth sections flat along the closed
+unions Z_j — vanishing with all
+derivatives — closed (q, L)-submodules
+whose quotients carry Corollary 1.5's
+closedness package: closed
+differentials, Casselman-Wallach
+homology, u^k M closed in M. The
+newer filtration's steps are
+distributions supported on the closed
+unions, inside I(sigma, lambda)
+itself; its quotients are not
+homology carriers but the orbitwise
+model spaces (1.1.1/1.1.1/1.2.964), priced by the
+nonvanishing criterion (1.1.1/1.1.1/1.2.967) and
+identified with twisted inductions
+(1.1.1/1.1.1/1.2.969). Flatness against support:
+dual conditions on dual objects. A
+third standing of the shape, the
+filtration of 1.1.1/1.1.1/1.2.508 on the dual J',
+feeds the generalized-invariant
+comparison, not the Jacquet-module
+description — three filtrations,
+three outputs.
+(iii) 1.1.1/1.1.1/1.2.966, the deformation and
+pole removal, into 1.1.1/1.1.1/1.2.945, pole
+removal along the orbit filtration:
+the source arriving after the move it
+taught — the held scroll's own text
+states that it follows Abe's Lemmas
+4.5-4.6 for minimal Q into the
+general case. Held apart. The held
+scroll deforms along lambda_0 +
+tau nu_0, with nu_0 = dDelta_0, one
+direction transverse to every bad
+hyperplane at once — bought by the
+comparison factor (1.1.1/1.1.1/1.2.942),
+machinery the newer scroll does not
+have; its Laurent coefficients are
+I_N-finite tempered distributions
+supported on the union of strictly
+smaller orbits, already extended by
+the induction hypothesis of an
+extension theorem, and the output is
+existence at the bad parameter, with
+no pairing there (Q371). The newer
+scroll deforms along lambda + t rho
+at a minimal parabolic; its
+coefficients lie one Bruhat step
+down, in I_{i-1}(lambda); the
+deformation respects the equations —
+Ex = 0 implies Ex_t = 0 — and its
+holomorphicity at t = 0 is bought
+under the criterion's three
+conditions (1.1.1/1.1.1/1.2.967). Same move,
+different filtrations, different
+transverse directions, different
+theorems bought.
+(iv) 1.1.1/1.1.1/1.2.983, the filtration of
+supported generalized sections, into
+1.1.1/1.1.1/1.2.959, Borel's lemma for Schwartz
+sections: one Borel lemma standing
+on the theory's two sides — and the
+held scroll names its source,
+'after Aizenbud-Gourevitch'. Held
+apart. The held scroll filters the
+quotient of the Schwartz sections by
+extension by zero, by order of
+vanishing along Z: its exhaustivity
+is an inverse-limit isomorphism
+(Proposition 8.2), and its graded
+pieces are Schwartz sections over Z
+of the symmetric powers of the
+conormal bundle (Proposition 8.3),
+for a general closed Z by
+stratification; it is the piece
+Paper 036's Section 3 spends for its
+orbit filtration's exhaustivity. The
+newer scroll filters the supported
+generalized sections by transversal
+degree: its Lemma 5.5.3 is a
+surjectivity — the i-th transversal
+derivative maps onto the Schwartz
+sections of S^i(CN) — a claim the
+held scroll nowhere makes; and its
+graded pieces are generalized
+sections on Z twisted by the density
+bundles D_M|_Z and D_Z*, where the
+held scroll's carry no density twist;
+it is the exact pair Chapter 54
+spends (Lemma 5.5.3 and Corollary
+5.5.4). Two citing chains, two sides
+of one duality: filing the dual side
+inside the section side would
+collapse the chain the book exists
+to track.
+(v) 1.1.1/1.1.1/1.2.973, the polynomial-density
+characterization, into 1.1.1/1.1.1/1.2.951, the
+regular-density form of the cell's
+Jacquet module: the
+annihilation-to-density identity in
+two regimes — the shape Pass #45
+weighed as its (iv), standing here
+with its third sibling (1.1.1/1.1.1/1.2.941).
+Held apart. The held scroll: on the
+nilpotent homogeneous space N/U, a
+distribution killed by n^k, untwisted,
+is a regular function of bounded
+degree times the invariant density —
+polynomial and regular function
+coinciding there — the general
+coefficients reached by a composition
+series; it is the bottom of Paper
+084's proof, the identity the
+exactness of 1.1.1/1.1.1/1.2.950 computes from
+and the scalar comparison (1.1.1/1.1.1/1.2.953)
+is stated about. The newer scroll:
+on a general connected nilpotent Lie
+group N, with a character eta, a
+tempered L-distribution annihilated
+by some power (Ker eta)^k is a
+polynomial density, (P(N) eta^{-1}
+tensor V') delta, valued in an
+arbitrary Frechet dual V' — and its
+Corollary A.5 adds the descent,
+membership in D^0(U, L) inherited
+through the annihilation, a claim
+the held scroll nowhere makes. Its
+work is to be the local fact under
+the orbitwise model (1.1.1/1.1.1/1.2.964), at the
+generality the cells need. Different
+groups — N against N/U — twisted
+against untwisted annihilation,
+polynomials against regular
+functions, and a descent corollary
+standing on one side only.
+Splits: none — no concept of the
+twenty-three (1.1.1/1.1.1/1.2.962-1.1.1/1.1.1/1.2.984)
+carries two claims that pull apart;
+the compound ones hold one claim
+each — 1.1.1/1.1.1/1.2.962's two variants are one
+condition standing in two duals
+(Remark 2.2: the condition is one
+condition), and their theories'
+divergence is carried by the dual
+transport (1.1.1/1.1.1/1.2.970), not hidden
+inside the definition; 1.1.1/1.1.1/1.2.974's
+affine and glued definitions are two
+constructions of one space;
+1.1.1/1.1.1/1.2.980's two flabbiness statements
+are consequences drawn at once from
+the characterization, not a second
+claim; 1.1.1/1.1.1/1.2.983's lemma and corollary
+are one devissage — the derivatives'
+surjectivity and the filtration it
+stratifies. The split of 1.1.1/1.1.1/1.2.884,
+declined at Passes #43, #44 and #45,
+was re-weighed and stands declined:
+the filter's text has not changed
+since Paper 077 and nothing in
+Papers 086-087 touches it — no new
+evidence reopens it. Retired: none.
+The standoff companions at 1.1.1/1.1.1/1.5.4
+stand at 104. State machines stand
+at 335 (298 stated, 37 inferred),
+unchanged — no taking-in. Registry
+entries 2,256 before and after; the
+pass's trace is this record and the
+path entry at 1.5.5. Next
+restructuring pass due at Paper 110
+or 1000 canonical concepts.
 - Pass #45 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 961 canonical concepts cross
@@ -67522,11 +67747,48 @@ journal article, and the concept
 ledger reaches 984 — across the 980
 line.
 
-NEXT: Restructuring Pass #46 stands
-due before Paper 088, the 980-concept
-line crossed by Paper 087's filing;
-the next paper is Paper 088;
-questions stand open at Q393.
+
+
+Restructuring Pass #46 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 984 canonical
+concepts cross the 980 line set by
+Pass #45, at Paper 087's filing. Five
+merges weighed and held apart, each on
+its record at 1.1.1/1.1.1/1.1.5: the generalized
+Jacquet modules in the duals against
+the Casselman-Jacquet module as the
+locally nilpotent part of the module
+itself — the nearest pair the pass
+weighed, one name in two seats, kept
+apart by a transport theorem; the
+Bruhat filtration by support against
+the smooth Bruhat filtration —
+flatness against support, dual
+conditions on dual objects; the
+deformation and pole removal against
+the pole removal along the orbit
+filtration that follows it — the
+source arriving after the move it
+taught; the filtration of supported
+generalized sections against Borel's
+lemma for Schwartz sections — one
+Borel lemma on the theory's two
+sides, under two citing chains; the
+polynomial-density characterization
+against the regular-density form —
+the annihilation-to-density identity
+in two regimes. Splits: none.
+Retired: none. The registry stands
+at 2,256 entries and 984 concepts,
+unchanged in standing; the pass's
+trace is its record and this entry.
+
+NEXT: the next restructuring pass
+falls due at Paper 110 or 1000
+canonical concepts; the next paper is
+Paper 088; questions stand open at
+Q393.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -135438,7 +135700,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "7089866babab93038845465493d7ef803b7c9a22bc76fd1e84bf06ecdf9c4a73",
+ "phext_sha256": "5e27fce1e9dd1edc1eb7ccbd712f334a813c412d4e5ddbad8e0538e24aa3ef8f",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -153492,11 +153754,11 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: phextura absorption of Paper 087 (Aizenbud & Gourevitch, 'Schwartz functions on Nash manifolds' [arXiv:0704.2891v3], 2026-11-25) over the live post-086 shadow (2236 body scrolls)
-transaction: 20 inserts, 13 replaces, 0 removes (Body) + bibliography insert + registry redraw
+source: phextura absorption of Restructuring Pass #46 (standalone restructure, no paper absorbed, 2026-11-25) over the live post-087 shadow (2256 body scrolls)
+transaction: 0 inserts, 2 replaces, 0 removes (Body) + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 5e27fce1e9dd1edc1eb7ccbd712f334a813c412d4e5ddbad8e0538e24aa3ef8f
+source: research.phext sha256 3223e4a4d66a134dba2b23b38ce5773e05fde2515ee7da5010c9511a81e7a5ec
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -153516,7 +153778,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1687
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:28ee428324baf0e80a8d78b6a3cbf677
+corpus-checksum: xxh3-128:26e9583b245abe6a3900d9b03c1f9a44
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-0704-2891 -> 1.1.1/2.1.1/1.1.104
@@ -155489,5 +155751,8 @@ minted: 14 keys at Paper 086 absorption (bibentry:paper-086, concept:1-2-962-the
 aliases: none
 tombstones: none
 minted: 13 keys at Paper 087 absorption (bibentry:arxiv-0704-2891, concept:1-2-974-schwartz-functions-on-a-nash-manifold, concept:1-2-975-tempered-functions-on-a-nash-manifold, concept:1-2-976-generalized-schwartz-functions, concept:1-2-977-the-restricted-topology, concept:1-2-978-nash-differential-operators, ...)
+aliases: none
+tombstones: none
+minted: 0 keys at Restructuring Pass #46 (standalone restructure; no paper absorbed; the pass record and the path entry carried as Body replaces)
 aliases: none
 tombstones: none

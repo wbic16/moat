@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v101 (after Paper 087, 2026-11-25)
+# World-model narrative — v102 (after Paper 088, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3786,6 +3786,45 @@ no held concept is revised. The
 concept ledger reaches 984, crossing
 the 980 line. Cluster AR stands at
 seven papers.
+
+Hundred-and-sixth walk: the
+globalization theory (Paper 088,
+Chapter 106). The queue's rank 58 was
+a work record mined from Chapter 54's
+bibliography — 'D. A. Vogan', a title
+carrying extraction noise, its LNM
+form standing in the citing chapter's
+own list and as Paper 084's nineteenth
+reference. The held records named it:
+David A. Vogan Jr.'s 'Unitary
+representations and complex analysis',
+in Representation Theory and Complex
+Analysis, Lecture Notes in Math. 1931
+(2008), pp. 259-344 — the work Chapter
+54 spends as [Vog08] for the broader
+comparison problem, at its Conjecture
+10.3, the conjecture Q180 stands open
+on. The filing holds the cluster's
+theory of completions at its source:
+the four canonical globalizations and
+the unitarity problem they serve, the
+Casselman-Wallach canonicity of the
+norms, the sequence-space forms of the
+globalizations, induction in the
+compact picture, the measurable flag
+varieties, the maximal Hausdorff
+quotient, cohomological induction in
+its maximal and minimal forms, the
+dominance transfer theorem, Serre
+duality for Dolbeault cohomology, and
+invariant Hermitian forms read as
+cohomology classes on the product with
+the opposite manifold. The theory
+files as twelve concepts
+(1.2.985-1.2.996); no held concept is
+revised. The concept ledger reaches
+996. Cluster AR stands at eight
+papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5101,7 +5140,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7601,6 +7640,24 @@ Paper 087 — Avraham
   (Q389-Q393), five
   machines. The concept
   ledger reaches 984.
+Paper 088 — David A. Vogan Jr. (2008),
+'Unitary representations and complex
+analysis', in Representation Theory
+and Complex Analysis, Lecture Notes in
+Math. 1931, Springer, pp. 259-344 —
+identified from the queue's rank-58
+work record (w:vogan|2008), the form
+Chapter 54's bibliography cites as
+[Vog08], its Conjecture 10.3 spent by
+that chapter's body for the broader
+comparison problem and standing under
+its Q180, and carried as Paper 084's
+reference [19]; filed as Chapter 106,
+cluster AR's eighth paper. Twelve
+concepts (1.2.985-1.2.996), no
+revision, no foundation, five
+questions (Q394-Q398), five machines.
+The concept ledger reaches 996.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -10275,7 +10332,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (984 canonical concepts after Paper 087)
+CLUSTERS (996 canonical concepts after Paper 088)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -12739,7 +12796,38 @@ shape: beneath the Jacquet-module
 floor (Chapter 104) stands the
 substrate itself — the spaces, the
 topology and the devissage every
-chapter since the founding presupposes.
+chapter since the founding presupposes.Paper 088 extends the cluster (Chapter
+106): 1.2.985 the four canonical
+globalizations; 1.2.986 the unitarity
+problem; 1.2.987 Casselman-Wallach
+norm canonicity; 1.2.988 the
+sequence-space globalizations; 1.2.989
+real parabolic induction in the
+compact picture; 1.2.990 the
+measurable complex partial flag
+variety; 1.2.991 the maximal Hausdorff
+quotient; 1.2.992 cohomological
+parabolic induction, the maximal form;
+1.2.993 the dominance transfer
+theorem; 1.2.994 Serre duality for
+Dolbeault cohomology; 1.2.995
+cohomological induction with compact
+supports, the minimal form; 1.2.996
+invariant Hermitian forms as
+cohomology classes — the theory of
+completions the cluster's comparison
+theorems presuppose, filed at its
+source: the work Chapter 54's
+bibliography carries as [Vog08] and
+its body spends for the broader
+comparison problem for canonical
+globalizations, at Conjecture 10.3.
+The cluster's descent continues:
+beneath the Nash substrate (Chapter
+105) stands the theory that says which
+space a module may live on, and to
+which of those spaces a form on it can
+reach.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -17199,6 +17287,21 @@ later chapter's preliminaries — and
 the authors' full names nowhere at
 all). Check #95: NO EVIDENCE
 (105.1.6).
+
+— and Paper 088's none (David A. Vogan
+Jr.: a new name to the book in full,
+no prior standing to check against
+beyond the archive and the web; the
+work itself stood in the book before
+its filing — as queue rank 58 out of
+Chapter 54's bibliography, as the
+reference [19] inside Chapter 102, and
+its author's name thanked in the
+founding paper's acknowledgements as
+the held citing text prints it — and
+the author's full name nowhere at
+all). Check #96: NO EVIDENCE
+(106.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -44005,6 +44108,430 @@ tube is an object of the theory's
 own category, and the reductions
 spent on it never leave Nash
 geometry. (Paper 087, Chapter 105.)
+# 1.2.985 — The four canonical globalizations
+
+The theory's frame (Theorem 1.5,
+summarizing Casselman, Wallach and
+Schmid). Let V_K be an irreducible
+admissible Harish-Chandra module. It
+carries four canonical completions,
+nested: the analytic or minimal
+globalization V^omega, the smooth
+globalization V^infty, a Hilbert space
+globalization V, the distribution
+globalization V^-infty, and the
+hyperfunction or maximal globalization
+V^-omega, each depending only on the
+infinitesimal equivalence class of
+V_K, never on the Hilbert space chosen
+to build it. The chain's engine is the
+theorem's last clause: an invariant
+Hermitian form on V_K extends uniquely
+to continuous forms on V^omega and on
+V^infty, and — unless V_K is
+finite-dimensional — admits no
+continuous extension to V^-infty or to
+V^-omega. Which globalization a
+representation is realized on is
+therefore not a bookkeeping choice:
+the forms the unitarity problem
+(1.2.986) asks for live at the chain's
+small end, and the work's whole
+apparatus is built to construct
+representations at the ends where
+forms can and cannot reach. The
+assertions about forms are proved as
+Theorem 9.16 (1.2.996). (Paper 088,
+Chapter 106.)
+# 1.2.986 — The unitarity problem
+
+The problem the work is organized to
+attack (Problem 1.2 and (1.2)). Given
+an irreducible admissible
+representation of a real reductive
+group — admissible in the sense of
+Definition 4.12, its K-types
+finite-dimensional and finitely
+occurring — decide whether it is
+unitarizable. The work splits the
+question in two at the outset: (A)
+existence — does the representation
+carry a non-zero invariant Hermitian
+form at all; (B) definiteness — is
+such a form positive definite. The two
+parts have different machinery: (A) is
+a self-duality condition (Theorem
+9.16(6): an irreducible X^K admits a
+non-zero invariant form exactly when
+it is equivalent to its Hermitian
+dual), while (B) is the analytic
+question the Dolbeault constructions
+of Sections 7-9 are built to answer in
+families. The problem is posed against
+the two duals of Definition 1.3: the
+admissible dual, the infinitesimal
+equivalence classes of irreducible
+admissible representations,
+classifiable by the work of
+Harish-Chandra, Knapp and Zuckerman;
+and the unitary dual, the classes
+carrying a unitary structure, standing
+inside the admissible dual by
+Harish-Chandra's theorem. The gap
+between the two duals is the problem.
+(Paper 088, Chapter 106.)
+# 1.2.987 — Casselman-Wallach norm canonicity
+
+The technical heart of the
+globalization theory (Theorem 4.17). A
+Hilbert space globalization X of a
+Harish-Chandra module determines, for
+each K-type mu, a norm on the
+mu-isotypic part, and the family of
+these norms (4.16) measures the growth
+of K-finite vectors; the smooth and
+analytic vectors are then cut out by
+growth conditions against the family.
+The theorem: the family is canonical
+up to polynomial factors in |mu| — the
+dimension-weighted size of the K-type
+— so any two Hilbert globalizations
+give the same smooth globalization and
+the same analytic vectors, and the
+comparison (4.16)(f) between a
+vector's Hilbert norm and its isotypic
+norms is a theorem about the module,
+not about the choice. It is this
+canonicity that makes the four
+globalizations of 1.2.985 canonical
+rather than constructed, and it is
+what the sequence-space descriptions
+of 1.2.988 silently spend: rapidly or
+exponentially decreasing is
+well-defined only because the
+measuring norms are. The result is
+Casselman's and Wallach's; the work
+states it as the load-bearing fact of
+its Section 4. (Paper 088, Chapter
+106.)
+# 1.2.988 — The sequence-space globalizations
+
+The four canonical globalizations read
+off a K-type expansion (Section 4).
+Fix a Hilbert globalization X with
+orthonormal basis of K-finite vectors
+indexed by K-types mu. Then (Theorem
+4.18, Definition 4.19) the smooth
+globalization X^infty is the space of
+rapidly decreasing sequences —
+coefficients decaying faster than
+every polynomial in |mu| — a nuclear
+Frechet space; (Theorem 4.20 (Schmid),
+Definition 4.21) the minimal or
+analytic globalization X^omega is the
+exponentially decreasing sequences;
+(Definition 4.22) the distribution
+globalization X^-infty is the slowly
+increasing sequences, polynomially
+bounded; (Definition 4.23) the maximal
+or hyperfunction globalization
+X^-omega allows subexponential growth.
+The full chain (4.24) runs X^K inside
+X^omega inside X^infty inside X^-infty
+inside X^-omega inside X^-K, six
+growth conditions on one sequence
+space. The worked example of Section 3
+is SL(2,R) on the disc, where the
+chain is read off Taylor coefficients
+directly: exponentially decaying,
+rapidly decreasing, square-summable,
+polynomially bounded, subexponential.
+Every later construction in the work —
+induction, cohomology, forms — is
+stated in these growth terms. (Paper
+088, Chapter 106.)
+# 1.2.989 — Real parabolic induction in the compact picture
+
+Induction made concrete (Section 5). A
+real parabolic is a parabolic
+subalgebra p of g that is the
+complexification of its real points
+(Definition 5.1); its Levi factor is
+not chosen arbitrarily but by the
+Cartan involution, L = P cap theta P
+(5.2), and Proposition 5.3 packages
+the geometry: G = KP, and K x (l_0 cap
+s_0) x U -> G is a diffeomorphism
+interpolating the Iwasawa and Cartan
+decompositions. Inducing a
+representation of L in the compact
+picture realizes it on functions on K,
+and the Hilbert globalization is the
+L^2 sections over K (Proposition
+5.11). The point of the picture is
+(5.15): the four canonical
+globalizations of the induced
+representation are the four regularity
+classes of those functions — analytic,
+smooth, distribution and hyperfunction
+functions on K with values in the
+corresponding globalization of the
+inducing data — so globalization and
+induction commute in a form one can
+compute with. The example carried is
+U(p,q): an isotropic r-plane gives
+Levi GL(r,C) x U(p-r,q-r) (5.4).
+(Paper 088, Chapter 106.)
+# 1.2.990 — The measurable complex partial flag variety
+
+The geometric stage of cohomological
+induction (Section 6). Complexify G to
+G_C and take a parabolic subalgebra q
+with quotient X = G_C/Q_C, a complex
+partial flag variety (Definitions
+6.1-6.2). Wolf's theorem (Theorem
+6.3): G has finitely many orbits on X,
+and the open orbits are complex
+homogeneous spaces for G. The
+subalgebra q is nice when q cap q-bar
+is a Levi subalgebra, and very nice
+when it is also theta-stable
+(Definition 6.5); for very nice q the
+open orbit is the measurable space X_0
+= G/L, and its compact core Z = K/(L
+cap K) meets every component of the
+open orbit exactly once (Proposition
+6.6). Measurability is a real
+condition, not a formality: on the
+Grassmannian of m-planes in C^n,
+GL(n,R)'s orbits are indexed by r =
+dim(F cap F-bar), and for n/2 < m < n
+the open orbit is not measurable — q
+cap q-bar has a nil radical of
+dimension 2(n-m)(2m-n) (6.8). At the
+boundary n = 2m the open orbit is the
+space of complex structures on R^2m,
+with isotropy GL(m,C) and compact core
+O(2m)/U(m) (Proposition 6.9); for
+U(p,q) every open orbit is measurable,
+indexed by signature sequences
+(Proposition 6.11). (Paper 088,
+Chapter 106.)
+# 1.2.991 — The maximal Hausdorff quotient
+
+The quotient that makes Dolbeault
+cohomology a representation
+(Proposition 7.19). Dolbeault
+cohomology H^{p,q}(X,V), formed
+naively as kernel modulo image of
+d-bar, need not be Hausdorff: the
+image of d-bar need not be closed, and
+a non-Hausdorff locally convex space
+carries no reasonable representation
+theory. The work therefore defines
+H_top^{p,q} as kernel modulo the
+closure of the image — the maximal
+Hausdorff quotient of the naive
+cohomology — and it is H_top, not H,
+that carries the smooth representation
+of G. Every theorem of Sections 7-9 is
+stated for the top form: Wong's
+theorem (1.2.992) is precisely that
+for maximal coefficients the d-bar has
+closed range, so the quotient is
+unnecessary there; Bratten's theorem
+(1.2.995) is the same closedness on
+the compactly supported side; and
+Serre duality (1.2.994) is a duality
+of top spaces. The concept is small
+and the whole analytic weight of the
+theory passes through it: closed range
+is the difference between a cohomology
+group and a representation. (Paper
+088, Chapter 106.)
+# 1.2.992 — Cohomological parabolic induction, the maximal form
+
+The construction of representations in
+Dolbeault cohomology (Section 7).
+Plain holomorphic sections fail: for
+U(1,1) on the disc the section spaces
+are irreducible only off the
+antidominant range, and for U(2,1)
+they vanish unless antidominant, when
+they are finite-dimensional
+(Propositions 7.2 and 7.4). The
+derived construction replaces sections
+by cohomology. An equivariant
+holomorphic bundle over X = G/L is the
+same as a (q,L)-representation
+(Definition 7.14, Proposition 7.15:
+sections are functions on G satisfying
+the Cauchy-Riemann equations
+(rho(Z)f)(g) = Z.f(g) for Z in q), and
+Kostant's proposition (7.17)
+identifies its Dolbeault cohomology
+with Lie algebra cohomology H^q(q, L;
+C^infty(G,V)). Wong's theorem (Theorem
+7.21): when V is the maximal
+globalization of an admissible
+(q,L)-module, d-bar has closed range
+and every H^{p,q}(X,V) is admissible
+and the maximal globalization of its
+Harish-Chandra module. Cohomological
+parabolic induction is this functor —
+parabolic induction carried out by a
+derived functor on a complex flag
+variety instead of by functions on a
+real one (1.2.989). (Paper 088,
+Chapter 106.)
+# 1.2.993 — The dominance transfer theorem
+
+The Borel-Weil theorem for noncompact
+groups (Theorem 7.27, summarizing the
+author's 1984 work through Wong). Let
+V be a maximal globalization over X =
+G/L with infinitesimal character
+lambda_L, s = dim_C Z the dimension of
+the compact core. Call lambda_L +
+rho(u) weakly dominant when
+<alpha^vee, lambda> is never a
+strictly negative real number for
+coroots alpha^vee in u, strictly
+dominant when it is always positive or
+non-real (Definition 7.26). Under weak
+dominance: H^{n,q} vanishes unless q =
+s; if L = L_max then H^{n,s} is
+irreducible or zero; and whether the
+Harish-Chandra module of H^{n,s} is
+Hermitian, and whether it is
+unitarizable, transfer from V — the
+properties pass from the Levi factor's
+representation to the induced one.
+Under strict dominance both transfers
+are if and only if. The infinitesimal
+characters shift by the half-sum of
+roots in u: H^{0,q} has lambda_L -
+rho(u), H^{n,q} has lambda_L + rho(u)
+(Proposition 7.25). Theorem 7.28
+restates Borel-Weil in top degree as
+the compact case: H^{n,n}(K/T, L_mu)
+answers to dominant mu. The dual
+statement, for minimal globalizations
+and compact supports, is Corollary
+8.15 (1.2.995). (Paper 088, Chapter
+106.)
+# 1.2.994 — Serre duality for Dolbeault cohomology
+
+The duality that exchanges the
+theory's two ends (Theorem 8.13). For
+X = G/L of complex dimension n and V a
+globalization coefficient bundle, the
+continuous dual of the maximal
+Hausdorff cohomology is compactly
+supported cohomology of the dual
+coefficients: (H_top^{p,q}(X,V))* is
+H_{c,top}^{n-p,n-q}(X, V*). The
+proof's infrastructure is Section 8's
+functional analysis: the four
+globalizations are reflexive, being
+nuclear or duals of nuclear Frechet
+spaces (Proposition 8.7, through
+Montel spaces); duals of subspaces and
+quotients behave as needed
+(Proposition 8.8); the Banach
+closed-range theorem (8.11) converts
+closed range into dual closed range;
+and Proposition 8.12 identifies the
+dual of a cohomology space with the
+cohomology of the transpose complex
+under those hypotheses. Serre's
+original formula (1.6) for an open X
+in C^n — H(X)' as compactly supported
+forms modulo d-bar — is the local
+ancestor, and Theorem 1.7 its first
+duality. The theorem's work in the
+theory is directional: applied to
+Wong's maximal construction it
+produces Bratten's minimal one
+(1.2.995) without a second
+construction. (Paper 088, Chapter
+106.)
+# 1.2.995 — Cohomological induction with compact supports, the minimal form
+
+The minimal globalization built
+geometrically (Corollary 8.14,
+Bratten's theorem in Dolbeault form).
+Dualize Wong's theorem through Serre
+duality (1.2.994): when V is the
+minimal globalization of an admissible
+(q,L)-module, the compactly supported
+d-bar has closed range, and each
+H_c^{p,q}(X,V) is admissible and the
+minimal globalization of its
+Harish-Chandra module. Corollary 8.15
+is the transfer theorem dualized:
+under weak antidominance of lambda_L -
+rho(u), H_c^{0,q} vanishes unless q =
+r, the codimension of the compact core
+Z in X; for L = L_max the surviving
+group is irreducible or zero;
+Hermitian-ness and unitarity transfer
+from V, and under strict antidominance
+they transfer if and only if. The work
+notes the bookkeeping closes:
+Borel-Weil is Corollary 8.15 at r = 0,
+the compact core the whole space. The
+minimal form is the one the unitarity
+construction spends (Corollary 9.20,
+at 1.2.996): the forms of Section 9
+are continuous on minimal and smooth
+globalizations, so a geometric
+construction of unitary
+representations must land at the
+chain's small end — and this corollary
+is the landing. (Paper 088, Chapter
+106.)
+# 1.2.996 — Invariant Hermitian forms as cohomology classes
+
+The work's destination (Section 9). A
+Hermitian form on a representation is
+a special map between representations,
+and maps between function spaces are
+kernels: the Schwartz kernel theorem
+(Theorem 9.3) and Grothendieck's
+tensor product theorem (9.8) turn the
+space of continuous maps between
+globalizations into a globalization of
+a tensor product (Lemma 9.9, Corollary
+9.10). Theorem 9.16 then settles the
+algebra: invariant Hermitian pairings
+on X^K are the (g,K)-maps X ->
+(X^herm)^-K; the continuous pairings
+on X^omega and on X^infty are the
+G-maps into (X^herm)^-omega and
+(X^herm)^-infty; restriction between
+the three is an isomorphism — proving
+Theorem 1.5's extension claims
+(1.2.985). Corollary 9.18 geometrizes
+it: the Hermitian pairings on the
+compactly supported cohomology
+X^{p,omega} are the Dolbeault classes
+H^{(n,n),(p,p)}(Y x Y^op, F^-omega),
+the invariant forms among them the
+G^Delta-invariant real classes, and
+the form itself is the integral
+(9.19)(g) of the class against the
+representatives. Corollary 9.20 draws
+the consequence: under weak
+antidominance H_c^{0,r}(X, V^omega)
+carries a natural continuous positive
+definite invariant form, and
+completing it is a unitary
+representation of G — non-zero under
+strict antidominance. What the
+explicit form of that class is, the
+work leaves as its Question 10.1
+(Q394). (Paper 088, Chapter 106.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -49826,6 +50353,27 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 088 draws no vectors and updates
+none. David A. Vogan Jr. enters
+undrawn, awaiting a first drawing of
+his own. The book holds him first as
+the author of the theory of
+completions the comparison cluster
+presupposes — his Conjecture 10.3
+named by the founding chapter as the
+broader comparison problem fifty-two
+chapters before his own chapter
+arrived, his name carried as initials
+in two chapters' bibliographies while
+the work waited at the queue's rank
+58, his earlier book with Knapp
+standing behind the conjecture's cited
+form. This filing's increment is
+carried whole by the author (True +1,
+Unknown +17) on the standing basis,
+awaiting a first drawing of the new
+shape.
 
 Paper 087 draws no vectors and updates
 none. Avraham Aizenbud and Dmitry
@@ -58530,6 +59078,47 @@ Paper 085's machines (Chapter 103): the coinvariant machine (Theorem 1.4's ident
 Paper 086's machines (Chapter 104): the Bruhat filtration machine (the induced representation filtered by support on the closed Bruhat cell unions, restricted injectively to tempered distributions on each open cell, and modeled by normal derivatives of polynomial densities — an inclusion at this stage, equality waiting on Section 4); the analytic-continuation machine (a model element paired against the induced sections over the cell, the integral convergent for Re lambda large, continued meromorphically with its poles priced by the Knapp-Stein intertwining operators, and deformed along lambda + t rho with its equations preserved); the pole-removal machine (a meromorphic deformation's Laurent coefficients read off one filtration step down, each deformed holomorphically by induction on the cell, subtracted to drop the pole order, induction on the order closing at a holomorphic deformation); the twisting machine (a module twisted by w, localized at the shifted root vectors e_j - eta(e_j) along the ideal-chain ordering, and tensored with the bimodule S_{w, eta} — its canonicity a proved theorem, not a form); the dual-transport machine (the untwisted Jacquet module dualized over its h-finite part, its eta-torsion extracted, the composite identified with J^eta_* and the filtration transported quotient by quotient — proved by reduction to the nondegenerate case through the parabolic of eta's support); the Whittaker counting machine (the quotients' Whittaker spaces computed on the model as pure tensors, the exact sequences split by infinitesimal-character separation, and the dimensions summed over the admissible Weyl elements, collapsing to a Weyl count times one dimension at finite-dimensional sigma).
 
 Paper 087's machines (Chapter 105): the boundedness test (a smooth section tested against every Nash differential operator, the infinite test reduced by a closed affine embedding to its algebraic operators, on which the classical Schwartz space is recovered); the extension-by-zero machine (a Schwartz section on an open semi-algebraic set extended by zero across its boundary, the division lemma spending two powers of the boundary function per derivative, the arising sections exactly those flat on the complement — its inverse's continuity borrowed from the open mapping theorem, as the work itself records); the partition-of-unity machine (a finite semi-algebraic cover refined to a basic cover, tempered functions summing to one and multiplying Schwartz sections into the cover's pieces — finite covers only, the restricted topology admitting no other kind); the tubular extension machine (a Schwartz or tempered function on a closed submanifold extended through the product case, the normal-bundle case and localization, its jets at a chosen point preserved); the devissage machine (the generalized sections supported on a closed submanifold filtered by transversal degree, each factor read on the submanifold itself with polynomial normal coefficients — the Borel lemma of the theory, run on a chosen closed set because the space provides no closures).
+
+Paper 088's machines (Chapter 106):
+the globalization chain (a
+Harish-Chandra module completed four
+ways by growth — analytic, smooth,
+distribution, hyperfunction — each
+completion depending only on the
+infinitesimal class, its canonicity
+bought by the Casselman-Wallach
+theorem that the measuring norms agree
+up to polynomial factors); the
+compact-picture induction machine (a
+Levi representation, its Levi chosen
+by the Cartan involution, induced and
+realized on functions on the compact
+group, the four globalizations read
+off as four regularity classes of
+those functions); the maximal
+cohomological induction machine (an
+admissible (q,L)-module realized in
+Dolbeault cohomology over a complex
+flag variety, the Hausdorff quotient
+taken first because raw cohomology
+need not be Hausdorff, Wong's closed
+range making every output the maximal
+globalization of its module); the
+minimal dual machine (the same
+construction with compact supports,
+Serre duality turning the maximal
+theory into the minimal one, Bratten's
+closed range on the compactly
+supported complex); the Hermitian-form
+machine (a form read as a map to the
+Hermitian dual, maps read as kernels
+by the Schwartz kernel theorem,
+kernels as cohomology classes on the
+product with the opposite manifold —
+the invariant forms on cohomological
+induction computed as invariant real
+classes, and a unitary representation
+built by completing one).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -58949,45 +59538,43 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 087
+# 1.6.5 — The tally at Paper 088
 
-THE REGISTRY: 2,256 entries. True 650
-(stipulated 454, verified 196); Unknown
-1,597 (attributed 1,450, open 77,
-synthesis 68, estimate 2); False 2;
-Fiction 7. The concept ledger stands at
-1.2.984 — 984 canonical concepts over
-381 foundations. State machines: 335
-held (298 stated, 37 inferred).
+THE REGISTRY: 2,277 entries. True 652
+(stipulated 454, verified 198);
+Unknown 1,616 (attributed 1,467, open
+78, synthesis 69, estimate 2); False
+2; Fiction 7. The concept ledger
+stands at 1.2.996 — 996 canonical
+concepts over 381 foundations. State
+machines: 340 held (303 stated, 37
+inferred).
 
-THE RESEARCHERS: 484 named and six
-companies; 456 stand across the
-eighty-seven papers. Paper 087's
-increment: two new names — Avraham
-Aizenbud and Dmitry Gourevitch enter
-with this filing, the authors of the
-function theory the comparison
-cluster's ground presupposes, their
-work standing in the book before them
+THE RESEARCHERS: 485 named and six
+companies; 457 stand across the
+eighty-eight papers. Paper 088's
+increment: one new name — David A.
+Vogan Jr. enters with this filing, the
+author of the globalization theory the
+comparison cluster presupposes, his
+work standing in the book before him
 as a queue record out of the founding
-chapter's bibliography, as the second
-reference inside Paper 083's chapter,
-and as the first reference inside
-Paper 085's, its preliminaries resting
-on their definitions. The increments
-(each: True +1, Unknown +16) are
-carried whole by each author, on the
-standing basis (eleven concepts
+chapter's bibliography, as the
+nineteenth reference inside Paper
+084's chapter, and his name thanked in
+the founding paper's acknowledgements.
+The increment (True +1, Unknown +17)
+is carried whole by the author, on the
+standing basis (twelve concepts
 attributed, five questions open, the
 house check verified).
 
-Paper 087 draws no vectors and updates
-none. Aizenbud and Gourevitch enter
-undrawn, awaiting their first
-drawings. This filing's increments
-are carried whole by the authors
-(each: True +1, Unknown +16) on the
-standing basis, awaiting a first
+Paper 088 draws no vectors and updates
+none. Vogan enters undrawn, awaiting a
+first drawing of his own. This
+filing's increment is carried whole by
+the author (True +1, Unknown +17) on
+the standing basis, awaiting a first
 drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -59622,7 +60209,32 @@ hand-built entire: every reference
 read from the held text and probed
 against the queue by title and by
 author-and-year, with two near-misses
-recorded at 105.3.1.
+recorded at 105.3.1. Paper 088's frontier (106.3.1):
+twenty-four references — two already
+queued (rank 63 — Casselman's
+Canonical extensions of Harish-Chandra
+modules, this bibliography's own
+[Cas89]; and rank 285 — Weil's Sur
+certains groupes d'operateurs
+unitaires of 1964, its [Wei64]), none
+already filed, twenty-two new at
+would-be ranks 680-701 (Bourbaki's
+Topological vector spaces, Bratten's
+two papers, Bruhat, Borel-Wallach,
+Harish-Chandra's fifth paper,
+Helgason, Howe's two, Knapp's
+overview, Kostant, Knapp-Vogan's
+Cohomological induction,
+Knapp-Zuckerman, Schmid, Serre's two,
+Treves, Tirao-Wolf, the author's own
+two books of 1984 and 1987, Wolf, and
+Wong). The refs leg returned 0 on the
+alpha-keyed bibliography, so the
+frontier stands hand-built entire:
+every reference read from the held
+text and probed against the queue by
+title and by author-and-year, with
+three near-misses recorded at 106.3.1.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -59643,7 +60255,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 105.3.1 — 104 of them). The raw
+3.3.1, and so on to 106.3.1 — 105 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -62259,11 +62871,56 @@ at 2,256 entries and 984 concepts,
 unchanged in standing; the pass's
 trace is its record and this entry.
 
+18. Paper 088 (Chapter 106) — David A.
+Vogan Jr., 'Unitary representations
+and complex analysis', in
+Representation Theory and Complex
+Analysis, Lecture Notes in Math. 1931
+(2008), pp. 259-344: cluster AR
+extended to eight papers — the work
+Chapter 54's bibliography carries as
+[Vog08] and its body spends for the
+broader comparison problem for
+canonical globalizations, at its
+Conjecture 10.3, and the work Paper
+084's bibliography carries as its
+reference [19], filed at its source:
+the four canonical globalizations, the
+unitarity problem, the
+Casselman-Wallach canonicity of the
+norms, the sequence-space
+globalizations, induction in the
+compact picture, the measurable flag
+varieties, the maximal Hausdorff
+quotient, cohomological induction
+maximal and minimal, the dominance
+transfers, Serre duality, and
+Hermitian forms as cohomology classes;
+no held concept revised (1.2.500,
+1.2.496 and 1.2.499 weighed and held —
+each states its own paper's
+construction truly; the general
+theories are filed here, not read back
+into the scrolls that spend them);
+cluster J weighed a thirty-fifth time
+and not joined — constructions and a
+self-duality test of the judged object
+itself, not verdicts consulted inside
+a judged computation. Twelve concepts
+(1.2.985-1.2.996), no revision, no
+foundation, five questions
+(Q394-Q398). The version of record is
+the author's final version of 2
+January 2008, the text of the LNM 1931
+chapter, and the concept ledger
+reaches 996 — four short of the 1,000
+line.
+
 NEXT: the next restructuring pass
 falls due at Paper 110 or 1000
 canonical concepts; the next paper is
-Paper 088; questions stand open at
-Q393.
+Paper 089; questions stand open at
+Q398.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -66226,8 +66883,17 @@ PAPER 086 — Noriyuki Abe (one author; new to the book by full name — the sur
 
 PAPER 087 — Avraham Aizenbud and Dmitry Gourevitch (two authors; both new to the book by full name — the surnames stood in the book before this filing only inside this work's own citations). Each author, carried whole: True +1, Unknown +16 (eleven concepts, five questions).
 
-THE COUNT: 484 named researchers and six companies — 456
-across the 87 papers and Fringe F001; 38 named for the studies
+PAPER 088 — David A. Vogan Jr. (one
+author; new to the book by full name —
+the surname stood in the book before
+this filing only inside this work's
+own citations and the cluster built on
+them). The author, carried whole: True
++1, Unknown +17 (twelve concepts, five
+questions).
+
+THE COUNT: 485 named researchers and six companies — 457
+across the 88 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -66244,10 +66910,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 95 checks stand run
+S002 and the long tail of Study S005. 96 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086 and 087, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087 and 088, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -126619,3 +127285,885 @@ filing lands the concept ledger at
 984, across the 980 line Pass #45
 set, so the walk files here and
 stops.
+# Chapter 106 — Paper 088: Unitary representations and complex analysis (Vogan)
+
+David A. Vogan Jr. (Department of
+Mathematics, Massachusetts Institute
+of Technology, Cambridge,
+Massachusetts), 'Unitary
+representations and complex analysis',
+in Representation Theory and Complex
+Analysis, Lecture Notes in Math. 1931,
+Springer, Berlin, 2008, pp. 259-344 —
+the version of record is the author's
+final version of 2 January 2008, held
+from the author's own MIT papers page,
+where the author describes it in his
+own words: the version of that date,
+86 pages, its minor revisions from 16
+September 2004 including an additional
+reference for Conjecture 10.3, the
+manuscript reset in LaTeX by Andrea
+D'Agnolo, the volume's editor.
+Eighty-six pages is the published
+chapter's length entire (344-259+1),
+and its contents — ten sections and
+references, their titles as the
+contents page prints them — match the
+published chapter's. The first page
+carries the author's MIT address and
+email, dav@math.mit.edu, the footnote
+'Supported in part by NSF grant
+DMS-9721441' and 'Mathematics Subject
+Classification: Primary 22E46'. Queue
+rank 58 — a work record, key
+w:vogan|2008, its title carrying
+extraction noise ('Jr.,' leading it,
+the volume's title doubled into it)
+and its author standing as 'D. A.
+Vogan', mined from Chapter 54's
+ground: the citing chapter's
+bibliography carries the work as
+[Vog08] in the LNM form entire, and
+its body spends it once, by number —
+'The broader comparison problem for
+canonical globalizations is discussed
+in [Vog08, Conjecture 10.3]; see also
+the historical discussion in [LLY21,
+Introduction]' — and the citing
+chapter's question Q180 stands open on
+the full generality of that
+conjecture. Paper 084's bibliography
+carries the work as its reference [19]
+in the same LNM form; Paper 036's
+acknowledgements thank the author by
+name, as the held citing text prints
+it. HELD SCOPE: ENTIRE — the author's
+PDF fetched once (506,558 bytes,
+sha256 5ba68e39...), its extraction
+held whole (218,697 bytes, 4,229
+lines, sha256 39ee62df...), read
+entire: ten sections and the
+references. The delta of this filing:
+twelve concepts (1.2.985-1.2.996),
+five questions (Q394-Q398), five
+stated machines, no foundation, no
+revision (106.2.2) — and the concept
+ledger reaches 996, short of the 1,000
+line.
+# 106.1.2 — The formal core: five stated machines
+
+THE SETTING AND THE THEOREMS. A
+representation is a continuous action
+on a complete locally convex space
+(Definition 1.1), and the work's
+question is the unitarity problem
+(1.2.986): which admissible
+representations carry an invariant
+Hermitian form, and when is it
+positive definite. The flexibility of
+the definition forces the theory of
+globalization: one Harish-Chandra
+module, four canonical completions
+(1.2.985), measured by norms canonical
+up to polynomial factors (1.2.987) and
+read off K-type expansions as growth
+conditions on sequences (1.2.988).
+Real parabolic induction is realized
+in the compact picture (1.2.989),
+where globalization becomes regularity
+of functions on K. The complex
+geometry enters with the measurable
+flag varieties (1.2.990): over X = G/L
+the Dolbeault complex, quotiented to
+Hausdorffness (1.2.991), carries
+cohomological parabolic induction —
+maximal by Wong's theorem (1.2.992),
+minimal by Bratten's, through compact
+supports and Serre duality (1.2.994,
+1.2.995) — and the dominance
+conditions govern vanishing and the
+transfer of unitarity from the Levi
+factor (1.2.993). Section 9 closes the
+arc: forms are maps, maps are kernels,
+kernels are cohomology classes on Y x
+Y^op, and a unitary representation is
+built by completing one (1.2.996).
+Five stated state machines are drawn
+out.
+
+M1, THE GLOBALIZATION CHAIN (Sections
+1 and 4). State: an admissible
+Harish-Chandra module X^K.
+Transitions: complete by growth
+against the canonical norm family —
+exponentially decreasing to X^omega,
+rapidly decreasing to X^infty, slowly
+increasing to X^-infty, subexponential
+to X^-omega (1.2.988). Output: the
+chain of Theorem 1.5, each term
+depending only on the infinitesimal
+class. Named gap: the chain's
+canonicity is entirely Theorem 4.17's
+— the norms are chosen from a Hilbert
+globalization and agree only up to
+polynomial factors in |mu|; the
+machine has no norm-free input, and
+the SL(2,R) example of Section 3,
+where the growth is read off Taylor
+coefficients directly, is the only
+place the choice is invisible.
+
+M2, COMPACT-PICTURE INDUCTION (Section
+5). State: an admissible
+representation of a Levi factor L, the
+Levi chosen by the Cartan involution
+as L = P cap theta P. Transition:
+induce and realize on functions on K;
+the Hilbert globalization is the L^2
+sections (Proposition 5.11), and the
+four globalizations are the four
+regularity classes of (5.15). Output:
+an induced representation whose
+analytic content is function
+regularity on a compact group. Named
+gap: the machine's Levi is theta's
+choice — a different Cartan involution
+conjugates the picture, and the work's
+structure package (Proposition 5.3) is
+what makes the choice harmless; the
+machine does not run on a parabolic
+whose Levi is picked by hand.
+
+M3, COHOMOLOGICAL INDUCTION, MAXIMAL
+(Section 7). State: an admissible
+(q,L)-module V in its maximal
+globalization, over a very nice q.
+Transition: form the Dolbeault complex
+over X = G/L, take cohomology through
+the maximal Hausdorff quotient
+(1.2.991). Output: admissible
+representations, each the maximal
+globalization of its Harish-Chandra
+module (Theorem 7.21). Named gap: the
+machine is a derived functor because
+the underived one fails — plain
+sections vanish or collapse in the
+ranges that matter (Propositions 7.2
+and 7.4) — and its closed range is
+Wong's theorem, cited, its proof
+elsewhere; the work states the machine
+and spends it.
+
+M4, THE MINIMAL DUAL MACHINE (Section
+8). State: an admissible (q,L)-module
+V in its minimal globalization.
+Transition: form the compactly
+supported Dolbeault complex and take
+H_c, Serre duality (Theorem 8.13)
+exchanging it with M3's output.
+Output: admissible representations,
+each the minimal globalization of its
+module (Corollary 8.14). Named gap:
+the duality runs on the functional
+analysis of Section 8 — reflexivity
+and nuclearity (Proposition 8.7), the
+dual-of-cohomology identification
+(Proposition 8.12), the Banach
+closed-range theorem — and where those
+hypotheses fail the machine's output
+is a cohomology space, not yet a
+globalization.
+
+M5, THE HERMITIAN-FORM MACHINE
+(Section 9). State: a Harish-Chandra
+module X^K, or a (q,L)-module E over Y
+= G/L. Transition: read a form as a
+map to the Hermitian dual (Theorem
+9.16), a map as a kernel (Theorems 9.3
+and 9.8), a kernel as a cohomology
+class on the product with the opposite
+manifold (Corollary 9.18). Output: the
+invariant forms on cohomological
+induction as the G^Delta-invariant
+real classes in H^{(n,n),(p,p)}(Y x
+Y^op, F^-omega), and at Corollary 9.20
+a unitary representation, completed
+from H_c^{0,r}. Named gap: the machine
+identifies the distinguished class but
+does not write it down — the class of
+Corollary 9.20 has no explicit
+representative in the work, which is
+its Question 10.1 (Q394); the
+distinguished line of forms on V^omega
+is only L^Delta-invariant, so it
+defines no subbundle off the diagonal.
+# 106.1.3 — House check: what the held text closes
+
+Run against the held text (218,697
+bytes: the author's final version of 2
+January 2008, fetched once from his
+MIT papers page and extracted whole
+with pdftotext -layout), the citing
+chapter's held text, Paper 084's held
+text, and the queue: 50 harness
+declarations and 32 hand checks, all
+passing.
+
+What closes entire. The identity: the
+text stamps its own form on its first
+page — the title 'Unitary
+Representations and Complex Analysis'
+above the author's name in full,
+'David A. Vogan, Jr', with his MIT
+affiliation, his email
+dav@math.mit.edu, the NSF grant
+DMS-9721441 and the classification
+22E46 as Chapter 106's head records
+them. The version closes against the
+citing records: the two bibliographies
+that cite the work cite the LNM
+chapter of 2008, pp. 259-344, and the
+held text is 86 pages — the chapter's
+length entire — with the contents the
+chapter prints, ten sections and
+references; the author's own page
+dates this version 2 January 2008, the
+published year, and describes the
+reset by the volume's editor. No arXiv
+form of the work exists; the queue
+record's null identifier stands
+correct. The citations close in the
+record: the citing chapter's body
+spends the work at the number it gives
+— Conjecture 10.3 stands in the held
+text at Section 10, in four parts, the
+comparison conjecture for canonical
+globalizations its (2) — and its
+bibliography carries the work as
+[Vog08]; Paper 084's bibliography
+carries it as its reference [19] in
+the same form; Paper 036's
+acknowledgements thank David Vogan, as
+the held citing text prints the name.
+The structure closes: the extraction's
+contents page reads ten numbered
+sections — Introduction; Compact
+groups and the Borel-Weil theorem;
+Examples for SL(2,R); Harish-Chandra
+modules and globalization; Real
+parabolic induction and the
+globalization functors; Examples of
+complex homogeneous spaces; Dolbeault
+cohomology and maximal globalizations;
+Compact supports and minimal
+globalizations; Invariant bilinear
+forms and maps between
+representations; Open questions — and
+the references, each standing in the
+flattened text. The theorems the
+chapter files stand at their numbers:
+Problem 1.2, Theorems 1.5 and 1.7,
+Theorem 2.3, Theorems 4.13, 4.17, 4.18
+and 4.20, Proposition 5.11, Theorem
+6.3, Propositions 6.9 and 6.11,
+Proposition 7.19, Theorems 7.21 and
+7.27, Theorem 8.13, Corollaries 8.14
+and 8.15, Theorems 9.3, 9.8 and 9.16,
+Lemma 9.9, Corollaries 9.18 and 9.20,
+Questions 10.1 and 10.2, Conjectures
+10.3 and 10.4 — each declared against
+the held text and found. Five designed
+items stand in the check, quoted
+byte-exact and filed unresolved:
+Corollary 8.14's statement spells
+cohomology 'coholomogy', once, the
+word standing correctly hundreds of
+times elsewhere; Theorem 9.16(6)
+promises no 'continous' extension,
+once; Corollary 9.12 opens 'The the
+space', once; the discussion after
+Corollary 9.14 names the 'Dolbealt'
+cohomology, once; and Section 10 calls
+the minimal globalization '(the case g
+= infinity)' where the work's own
+Definition 4.21 gives the minimal
+globalization the letter omega and
+infinity the smooth one — the slip
+Q398 is filed against. A sixth stands
+counted in the hand checks: 'that it,
+a U-invariant vector' in Section 10's
+discussion of Conjecture 10.3(2). None
+touches a filed claim. Beyond the
+record of the claims, the proofs
+themselves stand attributed: this is a
+pure-mathematics filing, and the check
+verifies identity, version, structure,
+cross-reference, bibliography and the
+citation chain, not the mathematics.
+# 106.1.4 — Caveats
+
+Four caveats ride on this filing.
+First, the version: the book holds the
+author's own final version of 2
+January 2008 and files it as the
+version of record because it is the
+text of the published chapter — the
+citing records cite the LNM form, the
+page count and contents match the
+chapter entire, and the author's page
+describes this version's revisions and
+its resetting by the volume's editor —
+but no comparison against Springer's
+printed pages was run; if the printed
+chapter differs from the author's
+version anywhere, the difference is
+not in the book's hands. The fetch
+itself is on the record: two HTTPS
+attempts from this machine returned
+empty replies and two from the ranch
+node failed on certificates before the
+plain-HTTP fetch succeeded once; the
+held file's identity is verified by
+its contents, not by its channel.
+Second, the work is lectures, and says
+so by its shape: it omits proofs by
+design ('by virtue of omitting proofs'
+is its own phrase at Definition 9.5),
+cites its load-bearing theorems to the
+literature — Wong's closed range to
+[Won99], the transfer theorem to the
+author's 1984 paper, Casselman-Wallach
+to [Cas89] and its companions — and
+files its last section as questions
+and conjectures. The concepts of
+Chapter 106 are filed as the work
+states them; where the work spends a
+cited theorem, the concept text says
+whose theorem it is. Third, the work's
+own Section 10 slip about the minimal
+globalization's letter (106.1.3) sits
+inside its report of Bratten's results
+on Conjecture 10.3 — the one place
+where the slip could mislead a reader
+about which globalization a proved
+result covers; the filing records the
+slip and files the question (Q398)
+rather than silently choosing a
+reading. Fourth, testimony on Q180:
+Chapter 54's question asks whether the
+comparison holds in the full
+generality of Vogan's Conjecture 10.3,
+and this filing now holds that
+conjecture entire at its source (Q395)
+— its four parts, its author's own
+remarks on their difficulty, and
+Bratten's partial results as reported.
+The conjecture stands open in the work
+itself, so the filing testifies to its
+exact shape and does not close Q180:
+what would close it is a proof or a
+counterexample, and neither is in this
+text.
+# 106.1.5 — Open questions left by Paper 088
+
+Q394. The work's Question 10.1: in the
+setting of Corollary 9.20, give a
+simple geometric description of the
+distinguished G^Delta-invariant
+Dolbeault cohomology class in
+H^{(n,n),(s,s)}(Y x Y^op, F^omega)
+that Corollary 9.18 identifies with
+the positive definite form on
+H_c^{0,r} — perhaps an explicit
+representative (2n,2s)-form. The
+difficulty is named in the work: the
+distinguished line inside F^omega, the
+invariant form on V^omega, is only
+L^Delta-invariant, so it defines no
+one-dimensional subbundle off the
+diagonal of Y x Y^op. The work relates
+the question to Frobenius reciprocity
+for Dolbeault cohomology, as the
+Shapovalov form's construction rests
+on the universal mapping property of
+Verma modules. Decisive evidence: an
+explicit representative, or a
+reciprocity theorem from which one is
+computed. Filed as the standing gap of
+the form machine (106.1.2, M5).
+
+Q395. The work's Conjecture 10.3 — the
+conjecture Chapter 54's body names at
+[Vog08] and Q180 stands open on, here
+held entire at its source. In four
+parts: (1) the u-cohomology complexes
+Hom(wedge^p u, X^g) have the closed
+range property for every canonical
+globalization g; (2) the cohomology of
+a canonical globalization is the
+canonical globalization of the
+cohomology, H^p(u, X^g) = [H^p(u,
+X^K)]^g; (3) and (4) two
+first-quadrant spectral sequences,
+with E2 terms built from Ext over L
+and over G, abutting in common — the
+precise form of the Frobenius
+reciprocity Question 10.2 asks for.
+The work reports: generalizations of
+(1) and (2) for the minimal
+globalization are Bratten's in
+[Bra98], for arbitrary parabolic
+subalgebras with real theta-stable
+Levi factors; (1) for the maximal
+globalization follows by duality; and
+the generalization of (2) cannot
+extend to real parabolics with
+distribution or maximal globalizations
+— the work's own counterexample
+argument, through Harish-Chandra's
+subquotient theorem, stands in the
+text. The author calls the specific
+(1) 'fairly easy to prove' and has
+'not thought carefully' about the
+rest. Decisive evidence: proofs of
+(1)-(4) as stated, or a failure of
+closed range in some globalization.
+Filed against 1.2.985 and 1.2.989;
+testimony on Q180 stands at 106.1.4 —
+the filing holds the conjecture's
+shape and does not close the citing
+chapter's question.
+
+Q396. The work's Conjecture 10.4: for
+admissible X^K and Y^K, the standard
+complex Hom_K(wedge^p (g/k),
+L(X^omega, Y^-omega)) has the closed
+range property, and its cohomology is
+Ext_{g,K}(X^K, Y^K) — likewise with
+omega replaced by infinity. The work's
+own caveat stands in the text: results
+at least very close may be found in
+Chapter 9 of [BW80], unchecked by the
+author against this statement.
+Decisive evidence: the deduction from
+Borel-Wallach written out, or a proof
+or counterexample of the closed range
+property. Filed against 1.2.996: the
+Ext groups the conjecture names are
+the home of the spectral sequences of
+Conjecture 10.3(3)-(4).
+
+Q397. After Corollary 9.14 the work
+observes that on Y1 x Y2 the diagonal
+group G^Delta has finitely many
+orbits, that the Frobenius reciprocity
+isomorphisms of the parabolic case
+(Corollary 9.12) are replaced by
+spectral sequences, and that 'one
+should be able to find some reasonable
+and interesting statements. We leave
+this task to the reader.' What are the
+statements? No conjecture is
+formulated; the task is the reader's
+entire. Decisive evidence: a stated
+and proved reciprocity for
+intertwining operators between
+Dolbeault cohomology representations,
+of the kind the parabolic case has at
+Corollary 9.12. Filed against 1.2.992
+and 1.2.996.
+
+Q398. Section 10 reports Bratten's
+generalizations of Conjecture
+10.3(1)-(2) 'in the case of the
+minimal globalization (the case g =
+infinity)' — but the work's own
+Section 4 gives the minimal
+globalization the letter omega
+(Definition 4.21) and infinity the
+smooth globalization (Definition
+4.19), and Conjecture 10.3 itself
+quantifies 'for g = omega, g =
+infinity, and so on'. Which
+globalization did Bratten's [Bra98]
+prove (1) and (2) for — the minimal,
+as the sentence names it, or the
+smooth, as its letter says? The two
+readings cover different theorems: the
+sentence's next clause derives (1) for
+the maximal globalization by a duality
+argument, and duality pairs minimal
+with maximal, which supports the name
+against the letter. Decisive evidence:
+[Bra98] itself, on this filing's
+frontier at would-be rank 682. Filed
+unresolved from the held text; no
+filed claim rests on the reading.
+
+Novelty increments for this filing
+(charter rule 9): David A. Vogan Jr. —
+True +1, Unknown +17 (twelve concepts,
+five questions).
+# 106.1.6 — Author check #96: Vogan — NO EVIDENCE
+
+Four legs, all empty. (1) The held
+text: none of the house's terms stands
+in it — phext, phextura, exocortex,
+mirrorborn, CYOA, Bickford and scroll
+all stand at zero; the one substring
+standing is 'sbor' inside
+'Casselman-Osborne', the theorem of
+Section 7's text, a name and not the
+house's word; 'coordinate' stands five
+times, every standing in its ordinary
+mathematical sense (the coordinates of
+C^n, of a flag, of a calculation). (2)
+The tracker: the author's full name
+stands nowhere in the built tracker
+before this filing, in either form —
+'David A. Vogan' and 'David Vogan'
+both stand at zero as contiguous
+strings, and he holds no researcher
+entry; the bare surname stands nine
+times, every standing inside this
+work's own citations and the cluster
+built on them: Chapter 54's records
+(its Section 54.1.4 spend, its
+caveats, its literature list, its
+question Q180), Paper 083's frontier
+list ('[KV95] Knapp-Vogan'), Paper
+084's frontier ('[19] Vogan, unitary
+representations and complex analysis
+(rank 58)'), Paper 085's bibliography
+('A. Knapp and D. Vogan, Cohomological
+induction and unitary representations
+(1995)'), and Chapter 105's own
+forward pointer. The work stood in the
+book as queue rank 58, its author as
+initials. (3) Will's Twitter archive:
+21 files, 168,563,526 characters
+searched — the surname, the title and
+'cohomological induction' all stand at
+zero. (4) The web: the author's
+mathematical footprint only — MIT, the
+Levi L. Conant Prize for 'The
+character table for E8', the
+presidency of the American
+Mathematical Society, the National
+Academy of Sciences, the Atlas of Lie
+Groups project — and nothing
+connecting the author to the house, to
+phext, or to Will. No evidence.
+# 106.2.1 — Synthesis: the theory of completions, filed [synthesis]
+
+[synthesis] Read whole, the work is
+the cluster's theory of completions:
+the answer, written as lectures in
+2008, to the question every earlier
+chapter presupposed — on which space
+does a representation of a real
+reductive group live. Cluster AR's
+seven earlier papers move between
+algebra and analysis — Casselman's
+comparison, the Jacquet functors, the
+Schwartz homologies — and every
+crossing spends a choice of
+completion: Paper 036's smooth
+completion (1.2.500), its
+Casselman-Wallach representations
+(1.2.496), the globalizations Chapter
+100's functors produce. This filing
+holds the theory those choices belong
+to, at the source the founding chapter
+itself cites for its broadest form.
+Three of the work's choices shape
+everything downstream. The
+representation is defined before the
+topology is chosen — a continuous
+action on any complete locally convex
+space — so globalization becomes a
+theory in its own right rather than a
+convention, and its canonicity has to
+be proved, at Theorem 4.17, against
+the norms a Hilbert space happens to
+give. The forms live at the small end:
+an invariant Hermitian form extends to
+the minimal and smooth globalizations
+and provably not to the distribution
+or maximal ones, so the entire
+geometric construction is steered by
+that one asymmetry — Wong builds at
+the maximal end where cohomology is
+easy, Bratten and Serre duality carry
+the result to the minimal end where
+forms can live, and Corollary 9.20
+completes a unitary representation
+exactly there. And the last section is
+honest about the theory's edge: the
+distinguished class that is the
+pre-unitary structure has no explicit
+form (Q394), and the reciprocity that
+would compute with it is a conjecture
+in four parts (Q395) — the same
+conjecture the founding chapter's
+comparison problem points to,
+fifty-two chapters earlier in the book
+and at the far end of its own proof.
+The walk has now filed both ends of
+that pointer.
+# 106.2.2 — Cluster placement: AR extended; J weighed a thirty-fifth time, not joined; no revision
+
+Cluster AR — the representation theory
+of real reductive groups, founded at
+Chapter 54 (Paper 036, Xiao and Yu) —
+is EXTENDED, its eighth paper. The
+placement is weighed on two grounds,
+both from the work's own facts.
+Consumption: the founding chapter
+spends the work by number — its
+Conjecture 10.3 is the broader
+comparison problem for canonical
+globalizations, named in the chapter's
+body beside its own theorem, and its
+open question Q180 asks after the
+conjecture's full generality; Paper
+084's bibliography carries the work as
+its reference [19]. Ground: the work
+is the globalization theory the
+cluster's central objects presuppose —
+the founding chapter's
+Casselman-Wallach representation and
+smooth completion (1.2.496, 1.2.500)
+are this work's Sections 4-5 material,
+the canonical globalizations its
+comparison theorem commutes with
+globalization at all — and the
+cluster's descent continues in shape:
+the founding functor, its stability,
+its extension and comparison theorems,
+its Schwartz homologies, its Jacquet
+floor, the Nash substrate beneath
+them, and now the theory of
+completions the substrate's
+representations are completed by.
+
+No held concept is revised. Three
+candidates were weighed against the
+Paper 080 revision's ground — a held
+scroll stating another work's
+construction under the founder's name
+— and held. 1.2.500 states Paper 036's
+smooth completion truly: the
+completion of pi_K as the citing work
+defines and spends it in its
+comparison chain; this work's X^infty
+is the smooth globalization built as a
+sequence space (1.2.988) and as
+functions on K (1.2.989), the same
+theory from its own side — the held
+scroll states the descendant's
+construction, not this work's under
+the founder's name. 1.2.496 states
+Paper 036's Casselman-Wallach
+representation and 1.2.499 its
+Harish-Chandra module pi_K, each
+truly, each its own paper's object as
+that paper uses it; the general
+theories of the module and its
+globalizations are filed here at
+1.2.985 and 1.2.988, not read back
+into the scrolls that spend them. The
+ground is absent in each.
+
+Cluster J is weighed a thirty-fifth
+time and not joined. The work
+constructs and classifies: its
+Hermitian-form test (Theorem 9.16(6))
+is a self-duality property of the
+judged object itself — equivalence to
+its own Hermitian dual — not a verdict
+consulted from a reference distinct
+from it; its cohomology machines
+transform their input and return
+representations, their outputs proved,
+not consulted; no mechanism in it
+consults a reference distinct from the
+judged object for a verdict whose
+evidence lies beyond it, spent inside
+a computation. The weighing bears no
+testimony on Q288 as narrowed and
+leaves Q323's shape untouched; 1.2.716
+remains cluster J's only resident. The
+infrastructure alternative is weighed
+under Chapter 84's restated condition
+and declined a nineteenth time: the
+work founds a theory the cluster
+consumes, stated and consumed as
+mathematics, not as apparatus.
+# 106.3.1 — References (24) and the frontier
+
+[1] N. Bourbaki, Topological vector
+spaces, Chapters 1-5 (1987) [Bou87].
+[2] T. Bratten, Realizing
+representations on generalized flag
+manifolds, Compositio Math. 106
+(1997), 283-319 [Bra97].
+[3] T. Bratten, A comparison theorem
+for Lie algebra homology groups,
+Pacific J. Math. 182 (1998), 23-36
+[Bra98] — the partial results on
+Conjecture 10.3 that Section 10
+reports, and the text Q398 is filed
+against.
+[4] F. Bruhat, Sur les representations
+induites des groupes de Lie, Bull.
+Soc. Math. France 84 (1956), 97-205
+[Bru56] — Corollary 9.12's source.
+[5] A. Borel and N. Wallach,
+Continuous Cohomology, Discrete
+Subgroups, and Representations of
+Reductive Groups (1980) [BW80] — the
+unchecked neighbour of Conjecture 10.4
+(Q396).
+[6] W. Casselman, Canonical extensions
+of Harish-Chandra modules to
+representations of G, Can. J. Math. 41
+(1989), 385-438 [Cas89] — in-queue at
+rank 63.
+[7] Harish-Chandra, Representations of
+semisimple Lie groups V, Amer. J.
+Math. 78 (1956), 1-41 [HC56].
+[8] S. Helgason, Geometric Analysis on
+Symmetric Spaces (1994) [Hel94].
+[9] R. Howe, The oscillator semigroup
+(1988) [How88].
+[10] R. Howe, Transcending classical
+invariant theory, J. Amer. Math. Soc.
+2 (1989), 535-552 [How89].
+[11] A. Knapp, Representation Theory
+of Semisimple Groups: An Overview
+Based on Examples (1986) [Kna86].
+[12] B. Kostant, Lie algebra
+cohomology and the generalized
+Borel-Weil theorem, Ann. of Math. 74
+(1961), 329-387 [Kos61] — Proposition
+7.17's ancestor.
+[13] A. Knapp and D. Vogan,
+Cohomological Induction and Unitary
+Representations (1995) [KV95] — the
+author's own book with Knapp,
+Conjecture 10.3's cited form (its
+Theorem 5.120).
+[14] A. Knapp and G. Zuckerman,
+Classification theorems for
+representations of semisimple Lie
+groups (1977) [KZ77].
+[15] W. Schmid, Boundary value
+problems for group invariant
+differential equations (1985) [Sch85]
+— the minimal globalization's
+functoriality, spent in Theorem 9.16's
+proof.
+[16] J. P. Serre, Un theoreme de
+dualite, Comment. Math. Helv. 29
+(1955), 9-26 [Ser55].
+[17] J. P. Serre, Representations
+lineaires et espaces homogenes
+kahleriens des groupes de Lie
+compacts, Seminaire Bourbaki (1959)
+[Ser59].
+[18] F. Treves, Topological vector
+spaces, distributions, and kernels
+(1967) [Tre67] — the work's
+functional-analysis authority, cited
+at Theorems 9.3 and 9.8 and throughout
+Section 8.
+[19] J. Tirao and J. Wolf, Homogeneous
+holomorphic vector bundles, Indiana
+Univ. Math. J. 20 (1970/1971), 15-31
+[TW71].
+[20] D. Vogan, Unitarizability of
+certain series of representations,
+Ann. of Math. 120 (1984), 141-187
+[Vog84] — the transfer theorem's
+(1.2.993) source.
+[21] D. Vogan, Unitary Representations
+of Reductive Lie Groups (1987) [Vog87]
+— the author's own earlier book.
+[22] A. Weil, Sur certains groupes
+d'operateurs unitaires, Acta Math. 111
+(1964), 143-211 [Wei64] — in-queue at
+rank 285.
+[23] J. Wolf, The action of a real
+semisimple group on a complex flag
+manifold I, Bull. Amer. Math. Soc. 75
+(1969), 1121-1237 [Wol69] — Theorem
+6.3's source.
+[24] H. Wong, Cohomological induction
+in various categories and the maximal
+globalization conjecture, Duke Math.
+J. 96 (1999), 1-27 [Won99] — Theorem
+7.21's source.
+
+The frontier, hand-verified entire
+(the references leg returned zero on
+the alpha-keyed bibliography):
+twenty-four references — two already
+queued, Casselman's Canonical
+extensions at rank 63, this
+bibliography's own [Cas89] and the
+Casselman-Wallach theory's founding
+text, and Weil's 1964 paper on unitary
+operator groups at rank 285, its
+[Wei64]; none already filed;
+twenty-two new at would-be ranks 680
+to 701, in the bibliography's order:
+Bourbaki's Topological vector spaces
+(680); Bratten's flag-manifold paper
+(681) and his comparison theorem
+(682), the text Q398 is filed against;
+Bruhat (683), Corollary 9.12's source;
+Borel and Wallach (684), the unchecked
+neighbour of Conjecture 10.4;
+Harish-Chandra's fifth paper (685);
+Helgason (686); Howe's oscillator
+semigroup (687) and his invariant
+theory (688); Knapp's overview (689);
+Kostant (690); Knapp and Vogan's
+Cohomological induction (691), the
+author's own book, standing behind
+Conjecture 10.3's cited form; Knapp
+and Zuckerman (692); Schmid (693);
+Serre's duality paper (694) and his
+Bourbaki lecture (695); Treves (696),
+the work's functional-analysis
+authority; Tirao and Wolf (697); the
+author's own two books, of 1984 (698)
+and 1987 (699); Wolf (700), Theorem
+6.3's source; and Wong (701), Theorem
+7.21's source. Three near-misses were
+checked and set aside on the record:
+the queue's rank 294 is Bruhat's 1961
+distributions paper, a different work
+from [Bru56]'s induced representations
+of 1956, which stands new; the queue's
+Bourbaki records at ranks 152 and 496
+are the General topology and the
+Commutative algebra, not [Bou87]'s
+Topological vector spaces, which
+stands new; and the founding chapter's
+Harish-Chandra name-node at rank 2
+carries no title, so [HC56]'s kinship
+to it cannot be resolved on the
+records — it stands new, the
+unresolved kinship recorded. NEXT:
+Paper 089 stands at queue rank 59 —
+Casselman, Hecht and Milicic (2000),
+'Bruhat filtrations and Whittaker
+vectors for real groups', the third
+member of Chapter 54's founding spend
+— and the next restructuring pass
+falls due at Paper 110 or 1,000
+canonical concepts; this filing lands
+the concept ledger at 996, four short.
