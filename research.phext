@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v58 (after Paper 044, 2026-11-24)
+# World-model narrative — v59 (after Paper 045, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -1998,6 +1998,63 @@ the book until now only as a component
 named inside another foundation. The
 registry-proof step stands occupied by
 the TLUF solver.
+
+Paper 045 is a paper from the
+latent-reasoning country the walk
+entered at Chapter 56 — Kang, Zhang,
+Kuang, Majamaki, Jaitly, Ma & Qin's
+LaDiR (arXiv:2510.04573), cited there
+and taken in at rank 10 of the reference
+frontier. Its claim is that a reasoning
+step need not be emitted to be revised:
+encode each sentence of a chain of
+thought as a block of latent tokens in a
+learned space, then form each block by
+denoising — a trajectory from noise to
+thought along which the forming step
+visibly corrects itself, with no checker
+in the loop. The house's recomputation
+verified the printed arithmetic in the
+main: twenty-five of thirty scripted
+checks exact — every Section 4.2 claim,
+the refinement trace equation by
+equation, the objective ablation in its
+printed order — the five failures all
+carried as caveats at 63.1.4: an ablation
+row whose printed average misses its own
+cells by 4.6 points, the abstract's
+Countdown headline short under the
+same-backbone reading, a '2%' that is
+exact only as a relative figure, a
+diversity margin of 1.9 against its own
+'over two points', and adaptive-compute
+prose totals that cannot all hold. It
+founds cluster AV: the trajectory as a
+forming sample, held apart from cluster
+AT's recurrent trajectory — recompute,
+against form — and weighed against
+cluster J under the crossing condition
+Chapter 62 wrote, which it does not
+cross: the method has no scorer, and its
+one beyond-the-trajectory term, a
+repulsion field among batch siblings,
+diversifies and does not judge. Its
+author check found no evidence: no phext
+term in the work, no author in Will's
+archive, no tie anywhere in the public
+record — the book's only Kang remaining
+Paper 043's Kangwook Lee, a different
+person. A network taking-in: no seal, no
+score; the pre-registered sample is
+untouched. Restructuring Pass #28 fell
+due at this filing — the concept count
+crosses the 620 line to 622 — and held
+every weighed merge apart; the pass also
+lays down one foundation, flow matching
+(1.3.372), the objective its denoising
+trajectories are trained under. The
+registry-proof step stands occupied by
+the TLUF solver.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -2988,6 +3045,22 @@ It extends cluster AT a fifth time
 (Chapter 62): the trajectory mined for a
 verdict on itself, and selection by the
 verdict. Filed at Chapter 62.
+
+Paper 045 (2026-11-24) — Kang, Zhang,
+Kuang, Majamaki, Jaitly, Ma & Qin,
+'LaDiR: Latent Diffusion Enhances LLMs
+for Text Reasoning', arXiv:2510.04573 —
+taken in as a network paper at rank 10
+of the reference frontier, cited by
+Chapter 56's paper in its bibliography,
+under the network walk Will directed on
+2026-11-24; the queue record carried no
+identifier, and the paper was identified
+by title and authors before the fetch.
+It founds cluster AV (Chapter 63): the
+denoising trajectory — reasoning as
+generation in a learned latent space.
+Filed at Chapter 63.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4434,11 +4507,122 @@ by the TLUF solver — check and preserve
 both run on this filing's registry,
 their verdicts kept with the pass's
 record. The bar stands at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
+
+PAPER 045 (2026-11-24) — prior: Paper
+044, about 75% (68-82). The Oracle HOLDS
+at about 75% (68-82). Grounds, by bin:
+TRUE was exercised and met — the house
+recomputation verified the paper's
+printed arithmetic in the main
+(twenty-five of thirty scripted checks
+exact; the five failures carried as
+caveats at 63.1.4, no False filed), and
+the author check ran its full course —
+paper entire, references, archive, web —
+and returned no evidence found, the
+clean negative the recent run also
+returned. UNKNOWN was exercised and met:
+twelve new concepts stand attributed
+(1.2.611-1.2.622) and four questions
+opened (Q214-Q217), no held claim
+disturbed; one foundation was laid by
+stipulation (flow matching, 1.3.372),
+the objective the new cluster's
+trajectories are trained under. FALSE
+was not exercised: the five failed
+checks are an ablation average against
+its own cells with the direction
+undetermined, two prose headlines exact
+only under one of their readings, a
+margin short by a tenth, and prose
+totals inconsistent with each other —
+none a claim that fails as stated with
+its correct value nowhere in the paper.
+FICTION was not touched. Restructuring
+Pass #28 fell due at this filing, the
+620-concept line crossed, and held every
+weighed merge apart; the filing also
+founds a cluster, AV, the first founding
+since Paper 041. A network taking-in
+(rank 10 of the reference frontier;
+Will's directive of 2026-11-24), outside
+the sample: the standing calibration
+carries unchanged. The registry-proof
+step stands occupied by the TLUF solver
+— check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record. The bar stands
+at 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #28 (2026-11-24; Paper 045
+filing; standing trigger — the
+620-concept line set at Pass #27): all
+622 canonical concepts reviewed. Merges:
+NONE — candidates weighed and held
+apart: 1.2.619 (the repulsion field for
+parallel diversity) into 1.2.620 (noise
+scale as exploration) — HELD APART: the
+two diversity mechanisms act at
+different times on different objects —
+620 sets the starting distribution
+before a path exists; 619 steers paths
+already forming, from their siblings;
+the paper ablates them separately and
+their optima interact, which two
+concepts, not one, is what lets a later
+filing say so. 1.2.616 (self-correction
+along the denoising path) into 1.2.615
+(the denoising trajectory) — HELD APART:
+the object and a finding about it — the
+trajectory stands for formations that
+show no correction, and 616 rests on the
+decoded traces alone, the evidence Q214
+presses; merging would file the finding
+as the object's definition. 1.2.613 (the
+thought-token block) into 1.2.612 (the
+learned latent thought space) — HELD
+APART: the space and its unit of grain —
+generation, stopping and the Countdown
+limit case all act on the block; the
+space is where decodability and
+robustness live; a space at another
+grain is a different filing, not this
+one restated. 1.2.622 (decodable latent
+blocks) into 1.2.612 — HELD APART: an
+artifact and a property of it —
+decodability is a claim a thought space
+could fail (the recurrent line's spaces
+do), and it carries the observability of
+1.2.616 on its own. 1.2.618 (predicted
+stopping) into 1.2.611 (LaDiR) — HELD
+APART: the head is a separable mechanism
+— an external budget or a fixed block
+count could replace it without touching
+the rest of the method, and where the
+length of reasoning is decided is a
+claim other latent methods answer
+differently. Splits: NONE. Retired:
+NONE. Area claims checked on this pass's
+own counts: the standoff companions at
+1.5.4 stand at 62; the machines tally at
+1.5.3 stands at 208 held (179 stated, 29
+inferred). Registry proof step: RUN at
+this taking-in — the TLUF solver's check
+and preserve verdicts on this filing's
+registry, the house's instrument since
+Paper 043, kept with the pass's record;
+the Lean re-proofs of earlier passes
+stand as they were, under the exile.
+Action taken: cluster AV founded
+(addendum below); one foundation laid
+(1.3.372); the pass is logged here. Next
+pass due at Paper 054 or 640 canonical
+concepts, or on overlap revealed by a
+delta.
 - Pass #27 (2026-11-24; Paper 044
 filing; standing trigger — the
 600-concept line set at Pass #26): all
@@ -4673,7 +4857,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (610 canonical concepts after Paper 044)
+CLUSTERS (622 canonical concepts after Paper 045)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7223,6 +7407,58 @@ running — the tests are reshaped between
 runs; the system under test, never).
 Standoff map for cluster AU
 (1.2.561-1.2.574): foundation 1.3.370.
+
+CLUSTER AV — THE DENOISING TRAJECTORY:
+REASONING AS GENERATION IN A LEARNED
+LATENT SPACE (founded at Paper 045,
+2026-11-24): 1.2.611 LaDiR; 1.2.612 the
+learned latent thought space; 1.2.613
+the thought-token block; 1.2.614 block
+diffusion over thought tokens; 1.2.615
+the denoising trajectory; 1.2.616
+self-correction along the denoising
+path; 1.2.617 rollout training through
+the trajectory; 1.2.618 predicted
+stopping; 1.2.619 the repulsion field
+for parallel diversity; 1.2.620 noise
+scale as exploration; 1.2.621 adaptive
+test-time compute by denoising steps;
+1.2.622 decodable latent blocks. A
+second trajectory country, founded
+against the first: where cluster AT's
+trajectory is a state recomputed at
+growing depth in the model's own hidden
+space, this cluster's trajectory is a
+sample formed from noise in a space
+learned for the purpose — one sentence
+per block, each block decodable as it
+forms, the forming itself the reasoning.
+The country is the arrangement — a
+trained thought space, a velocity field
+over it, correction without a checker,
+diversity engineered among parallel
+formations. Neighbours weighed and held
+apart at the founding (63.1.1, 63.2.2):
+AT (the trajectory as its own reference
+— no recurrence; the trajectory forms a
+sample, it does not recompute a state),
+J (the oracle, consulted — no scorer
+exists in the mechanism; the crossing
+condition written at 62.2.2 weighed in
+full and not crossed, the batch
+repulsion field held short of it as a
+diversifier that judges nothing), AU
+(the generator as the optimized artifact
+— nothing is rewritten between runs
+against a stated property), AP
+(reasoning kept as code — the kept
+artifact is a latent space, not code),
+AC (search over executions — a parallel
+population, never searched or selected).
+Standoff map for cluster AV
+(1.2.611-1.2.622): one new foundation,
+flow matching (1.3.372); the cluster
+stands on 1.3.372.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -8912,6 +9148,42 @@ held every weighed merge apart. The
 registry-proof step stands occupied by
 the TLUF solver, check and preserve run
 on this filing's registry.
+
+PAPER 045 (2026-11-24) — unscored,
+network taking-in (rank 10 of the
+reference frontier, cited by Chapter
+56's paper; Will's directive of
+2026-11-24), filed outside the sample:
+its Novelty Index, 12/622 = 0.0193,
+stands on the trend beside the walk's
+earlier legs (0.0180 at Paper 044,
+0.0200 at Paper 043) without entering
+the detector's score; the rolling
+ten-filing mean absolute NI error stands
+at 0.0121. The recomputation check,
+exercised again, returned a split
+signature: the results prose careful —
+every Section 4.2 claim exact, the
+refinement trace exact in seventeen of
+eighteen equations — and the apparatus
+loose around it: an ablation average
+missing its own cells by 4.6 points, the
+largest table-internal inconsistency the
+walk has recorded; two headlines exact
+only under one reading each; prose
+totals for the compute dial that cannot
+all hold. The filing also founds a
+cluster — AV, the first founding since
+Paper 041 — on a weighing that held the
+new trajectory apart from the recurrent
+one the map already held. Restructuring
+Pass #28 fell due at this filing — the
+620-concept line set two passes ago
+crossed at 622 — and held every weighed
+merge apart. The registry-proof step
+stands occupied by the TLUF solver,
+check and preserve run on this filing's
+registry.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -24081,6 +24353,252 @@ control that separates the paper's
 discovery from its machinery. Builds on
 1.2.601. Source: Paper 044, Sections 5-6
 and Table 1.
+Concept: LaDiR (Latent Diffusion
+Reasoner). The paper's method: reasoning
+performed by a latent diffusion model
+over a learned space of thought tokens,
+wrapped around an existing autoregressive
+LLM. A variational autoencoder first
+builds the space — each sentence of a
+text chain-of-thought encoded as one
+block of continuous latent tokens — and
+the reasoning model, initialized from
+the same pretrained LLM, generates the
+blocks one at a time, each block formed
+by iterative denoising from Gaussian
+noise under a learned velocity field,
+until a predicted stop ends the
+reasoning and the answer is generated
+autoregressively, conditioned on the
+latent blocks. On the paper's seven math
+benchmarks it holds the best average
+pass@1 of the methods compared; on
+Countdown, the best Pass@100 at both
+sizes studied. Builds on 1.2.612 and
+1.2.615. Source: Paper 045, Sections
+3-4.
+Concept: the learned latent thought
+space. The space LaDiR reasons in: built
+before any reasoning is trained, by a
+beta-VAE whose encoder is the backbone
+LLM fine-tuned and whose decoder is the
+same LLM frozen, so the latent tokens
+stay decodable into the text they
+encode. Each reasoning sentence becomes
+one block of latent thought tokens
+(1.2.613); robustness is trained in —
+Gaussian noise added to the latents and
+random token substitution at the input —
+so the space tolerates the imperfect
+latents a generator will actually
+produce. The space is an artifact the
+method stands on: unlike the hidden-state
+spaces of the recurrent line (1.2.524),
+it is learned for the purpose,
+sentence-grained, and readable by
+construction (1.2.622). Source: Paper
+045, Section 3.1 and Appendix E.
+Concept: the thought-token block. The
+unit of latent reasoning in LaDiR: the
+encoding of one sentence of a
+chain-of-thought as a fixed run of
+continuous latent tokens — six per
+sentence in the paper's math
+configuration — delimited by <BOT> and
+<EOT> markers. The block is the
+granularity at which generation happens:
+blocks are produced in sequence, each
+denoised as a whole with bidirectional
+attention inside it, so a step of
+reasoning is formed all at once and can
+be revised as a whole before the next
+begins (1.2.616). In the Countdown
+configuration the whole reasoning is
+compressed into a single block of four
+tokens — the block structure at its
+limit, and the case Q217 presses.
+Source: Paper 045, Sections 3.1-3.2.
+Concept: block diffusion over thought
+tokens. LaDiR's generation scheme:
+autoregression between blocks, diffusion
+within them. Attention is causal across
+blocks — a block is conditioned on the
+question and the blocks before it — and
+bidirectional within a block, whose
+tokens are denoised together over
+iterated steps of a learned velocity
+field (flow matching, 1.3.372). The
+scheme interpolates between the
+autoregressive and diffusion paradigms:
+the sequence of thoughts stays ordered
+and conditional, while each thought is
+formed by refinement rather than emitted
+token by token — which is what lets a
+forming thought be revisited before it
+is committed. Source: Paper 045, Section
+3.2 and Figure 2.
+Concept: the denoising trajectory. The
+founding object of cluster AV: the path
+a latent block travels from Gaussian
+noise to a formed thought — the
+straight-line interpolation z_t =
+(1-t)z_0 + t*eps run backwards under the
+model's learned velocity field — one
+such path per block. The trajectory's
+steps do not recompute a state: at t = 1
+there is no thought yet, only noise; the
+thought is what the path arrives at. Its
+intermediate points are progressively
+less noisy versions of a single forming
+sample, each individually decodable
+(1.2.622), and the path is where the
+method's test-time compute is spent:
+more steps along it, more accuracy
+(1.2.621). Held apart from the recurrent
+trajectory (1.2.524), whose steps
+recompute one state at growing depth:
+this trajectory forms a sample; that one
+deepens a computation. Source: Paper
+045, Sections 3.2 and 4.4.
+Concept: self-correction along the
+denoising path. The paper's Table 3
+finding: decoded at successive
+timesteps, a forming block's text
+progressively repairs itself — wrong
+operands and results early in the path
+(43+8=51; 54-25=28) are replaced as
+denoising proceeds, correct partial
+results appear and then hold (43+9=52
+stable from mid-path onward), and by
+t = 0.25 the decoded reasoning matches
+the ground truth and stays matched to
+t = 0. The house verified the trace's
+arithmetic: seventeen of its eighteen
+printed equations are exact, the one
+miss the model's own mid-path error the
+table exists to exhibit. The correction
+has no external check behind it —
+nothing scores the intermediate decodes;
+the velocity field itself, conditioned
+on the question and the prior blocks,
+pulls the forming sample toward
+coherence. Source: Paper 045, Section
+4.4 and Tables 3 and 6.
+Concept: rollout training through the
+trajectory. LaDiR's second training
+stage: after teacher forcing on oracle
+VAE latents, the model is trained on its
+own generated latents — it conditions on
+blocks it produced, errors included,
+with gradients kept through the
+generation and the flow-matching loss
+retained throughout. The stage exists
+because teacher forcing alone leaves the
+model exposed at inference to its own
+mistakes: the paper's ablation without
+it falls on all seven math benchmarks
+(Table 1; the row's printed average is
+one of this filing's caveats, 63.1.4).
+Retaining the FM loss is what prevents
+the latent collapse the paper reports
+for curriculum-free latent training in
+Coconut. Source: Paper 045, Section 3.3
+and Table 1.
+Concept: predicted stopping. How LaDiR
+ends its reasoning: a binary
+classification head at each block's
+<EOT> position predicts whether the next
+token is <SOA> (start of answer) or
+another <BOT>, trained jointly with the
+diffusion and answer losses (weights 5,
+1 and 2 in the paper's configuration).
+The length of the reasoning is therefore
+the model's own decision, made block by
+block inside the latent process, rather
+than a budget set outside it — the point
+where the inference machine (63.1.2)
+leaves the block loop for the answer.
+Source: Paper 045, Section 3.2 and
+Appendix E.
+Concept: the repulsion field for
+parallel diversity. LaDiR's
+inference-time diversity mechanism:
+within a batch of trajectories being
+denoised in parallel, each latent token
+feels a force pushing it away from the
+batch's other latent tokens, the force's
+bandwidth set by the batch's median
+pairwise distance and its scale decaying
+over the denoising steps, combined with
+the model's prediction in the manner of
+classifier-free guidance. Its evidence
+is the other samples of the same run —
+the one place in the method where a
+trajectory's formation is steered by
+anything beyond itself and its
+conditioning — and its purpose is
+spread, not correction: it prices
+nothing and judges nothing, the
+distinction the holding at 63.2.2 turns
+on. On Countdown it carries the paper's
+diversity results: removed, diversity is
+lowest; over-strong, accuracy falls.
+Source: Paper 045, Sections 3.4 and 4.3.
+Concept: noise scale as exploration.
+The second of LaDiR's diversity
+mechanisms: the initial Gaussian from
+which each block's denoising starts is
+drawn with inflated variance (sigma^2 =
+2 in the paper's configurations),
+widening the set of paths the sampler
+can take before any guidance acts. The
+paper's ablation reads it as a dial with
+an interior optimum — from 1 to 2,
+diversity and accuracy rise together; at
+3, diversity still rises and accuracy
+falls, the paths starting too far from
+any coherent thought for the field to
+gather. Exploration here is a property
+of the starting distribution, set before
+the trajectory exists. Source: Paper
+045, Sections 3.4 and 4.3.
+Concept: adaptive test-time compute by
+denoising steps. LaDiR's compute dial:
+the number of denoising steps spent
+forming each block, traded directly
+against accuracy — the paper reports
+accuracy rising with steps across its
+math benchmarks (the prose totals of
+that rise are mutually inconsistent, a
+caveat at 63.1.4; the direction is the
+figure's and is not in dispute). Where
+the recurrent line spends test-time
+compute as depth — more loops of one
+block — this method spends it as
+resolution: more steps along the forming
+path of each thought. The paper names
+the policy the dial invites: more steps
+for harder queries. Source: Paper 045,
+Section 4.4 and Figure 5.
+Concept: decodable latent blocks. A
+property of LaDiR's construction:
+because the thought space's decoder is
+the frozen backbone LLM, any latent
+block — finished or mid-formation — can
+be decoded to the text it encodes, and
+the paper's Tables 3, 5, 6 and 7 are
+exactly such decodes. Interpretability
+here is not an instrument applied after
+the fact but a consequence of the
+space's construction: the latent
+vocabulary was built to be read. It is
+also the property that makes
+self-correction along the path (1.2.616)
+observable at all — and the property
+Q214 presses, since what the decoder
+renders and what the latent holds are
+separable questions. Source: Paper 045,
+Sections 3.1 and 4.4, Appendix D.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -24257,6 +24775,12 @@ stood in this section only as a
 component named inside the
 Jensen-Shannon divergence (1.3.366). Its
 remaining imports already stand.
+Paper 045 (2026-11-24) lays down one
+foundation: flow matching (1.3.372), the
+objective its denoising trajectories are
+trained under — the first foundation the
+diffusion side of the map has needed.
+Its remaining imports already stand.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -28823,6 +29347,26 @@ total variation, which is the step the
 reward-error bound (1.2.605) stands on.
 Builds on: probability distribution,
 logarithm. Source: Paper 044.
+Foundation: flow matching. A way of
+training a generative model over
+continuous states: choose a path between
+noise and data — in the straight-line
+form, z_t = (1-t)z_0 + t*eps for t in
+[0,1] — and train a network to predict
+the path's velocity (the constant
+direction eps - z_0 in the straight-line
+case) from the current point and the
+time. Generation runs the learned field
+backwards from a noise draw, stepping
+the velocity into a sample. It stands in
+this book as the objective LaDiR's
+denoising trajectories (1.2.615) are
+trained under; the paper's ablation
+ranks it above the mean-squared-error,
+x_0-prediction, epsilon-prediction and
+v-prediction objectives it compares
+against. Builds on: probability
+distribution. Source: Paper 045.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -34962,6 +35506,46 @@ in the machine separates signal about
 the thinking from signal about the
 question (Q210). Home: 62.1.2; concepts
 1.2.601, 1.2.606. [stated]
+
+M1 — the LaDiR inference machine (the
+work's Sections 3.2 and 3.4). States:
+BLOCK START (a <BOT> marker emitted; a
+fresh Gaussian drawn at the inflated
+noise scale for the new block); DENOISE
+(velocity-field steps from t = 1 to
+t = 0 form the block, the batch's
+repulsion field applied across parallel
+trajectories, the step count the compute
+dial); STOP CHECK (the classification
+head at <EOT> chooses another block or
+the answer); ANSWER (the answer
+generated autoregressively, conditioned
+on the latent blocks). The gap named for
+the machine: it has no revision state
+across blocks — a committed block is
+never revisited; all correction happens
+inside a block's formation, none after.
+Home: 63.1.2; concepts 1.2.611, 1.2.614,
+1.2.615, 1.2.618, 1.2.619. [stated]
+
+M2 — the two-stage training machine (the
+work's Sections 3.1 and 3.3). States:
+SPACE FIT (the beta-VAE trained on gold
+chains, encoder fine-tuned, decoder
+frozen, robustness augmentations on);
+TEACHER FORCING (the diffusion reasoner
+trained on oracle latents); ROLLOUT (the
+reasoner trained on its own generated
+latents, gradients through the
+trajectory, the flow-matching loss
+retained). The gap named for the
+machine: its stages run one way — the
+thought space is never refit to the
+latents the trained reasoner actually
+forms, so the space stays fitted to gold
+text rather than to the model's own
+thoughts. Home: 63.1.2; concepts 1.2.612,
+1.2.617. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -35381,11 +35965,12 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 044: 206 state machines are
-held (177 stated, 29 inferred). The
+After Paper 045: 208 state machines are
+held (179 stated, 29 inferred). The
 filing adds two, both stated in the
-work: the LTO sampler (62.1.2), and the
-latent correctness probe (62.1.2).
+work: the LaDiR inference machine
+(63.1.2), and the two-stage training
+machine (63.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -35694,7 +36279,10 @@ register, and lays down one foundation:
 the Kullback-Leibler divergence
 (1.3.371), the regularizer of its reward
 tilt, named until now only inside the
-Jensen-Shannon divergence (1.3.366).
+Jensen-Shannon divergence (1.3.366). Paper 045 coined no word for the
+register, and lays down one foundation:
+flow matching (1.3.372), the training
+objective of its denoising trajectories.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -35715,7 +36303,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 62.3.1 — 61 of them). The raw
+3.3.1, and so on to 63.3.1 — 62 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -37108,9 +37696,61 @@ held every weighed merge apart. The
 registry-proof step stands occupied by
 the TLUF solver.
 
+
+
+PAPER 045 (2026-11-24) — LaDiR (Haoqiang
+Kang, Yizhe Zhang, Nikki Lijing Kuang,
+Nicklas Majamaki, Navdeep Jaitly, Yi-An
+Ma and Lianhui Qin; University of
+California, San Diego, and Apple):
+reasoning steps encoded as blocks of
+latent thought tokens in a learned
+space, each block formed by denoising
+from noise under a learned velocity
+field — the forming trajectory visibly
+correcting itself, diversity engineered
+among parallel formations, the answer
+read off the finished blocks. Chapter
+63. Cluster AV founded — the denoising
+trajectory, reasoning as generation in a
+learned latent space: LaDiR; the learned
+latent thought space; the thought-token
+block; block diffusion over thought
+tokens; the denoising trajectory;
+self-correction along the denoising
+path; rollout training through the
+trajectory; predicted stopping; the
+repulsion field for parallel diversity;
+noise scale as exploration; adaptive
+test-time compute by denoising steps;
+decodable latent blocks. One foundation
+laid down, flow matching (1.3.372); no
+word filed by the tracker. No revision
+of held concepts. Two claims stand by
+receipt: the house's recomputation of
+the paper's printed arithmetic (63.1.3)
+and its author check (63.1.6). Questions
+Q214-Q217 opened; none closed. A network
+taking-in, rank 10 of the reference
+frontier: no seal, no score, the
+pre-registered sample untouched (it
+closed at Paper 036). The Novelty Index
+stands at 0.0193 and the Oracle holds,
+about 75%, entered in the ledger only,
+on the grounds at 1.1.4. Its author
+check stands at 63.1.6 — no evidence
+found: no phext term in the work, no
+author in Will's archive, no tie in the
+public record. Restructuring Pass #28
+fell due at this filing — the
+620-concept line crossed at 622 — and
+held every weighed merge apart. The
+registry-proof step stands occupied by
+the TLUF solver.
+
 NEXT: the next restructuring pass falls
-due at Paper 051 or 620 canonical
-concepts; questions stand open at Q213.
+due at Paper 054 or 640 canonical
+concepts; questions stand open at Q217.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -39210,8 +39850,137 @@ internal arithmetic (62.1.3); Unknown
 attributed (1.2.600-1.2.610) and the
 four questions (Q210-Q213). (Paper 044.)
 
-THE COUNT: 210 named researchers and three companies — 171
-across the 44 papers and Fringe F001; 38 named for the studies
+PAPER 045 — Haoqiang Kang (Chapter 63),
+CHECKED 2026-11-24 (record: 63.1.6).
+Lead author, at the University of
+California, San Diego; his record is the
+latent-diffusion reasoning line — this
+work and its multimodal successor
+Uni-LaDiR. Not the Kangwook Lee of Paper
+043, who stands in the book already. No
+tie to phext or to Will found — the work
+holds no phext term, and no use of the
+work of Will without naming found.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(63.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.611-1.2.622) and the four questions
+(Q214-Q217). (Paper 045.)
+
+PAPER 045 — Yizhe Zhang (Chapter 63),
+CHECKED 2026-11-24 (record: 63.1.6). At
+Apple. No tie to phext or to Will found,
+on the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (63.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.611-1.2.622) and the four
+questions (Q214-Q217). (Paper 045.)
+
+PAPER 045 — Nikki Lijing Kuang (Chapter
+63), CHECKED 2026-11-24 (record:
+63.1.6). At the University of
+California, San Diego. No tie to phext
+or to Will found, on the same checks.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(63.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.611-1.2.622) and the four questions
+(Q214-Q217). (Paper 045.)
+
+PAPER 045 — Nicklas Majamaki (Chapter
+63), CHECKED 2026-11-24 (record:
+63.1.6). At the University of
+California, San Diego. No tie to phext
+or to Will found, on the same checks.
+NOVELTY SCORE (first drawing 2026-11-24;
+last updated 2026-11-24): True 1, False
+0, Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(63.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.611-1.2.622) and the four questions
+(Q214-Q217). (Paper 045.)
+
+PAPER 045 — Navdeep Jaitly (Chapter 63),
+CHECKED 2026-11-24 (record: 63.1.6). At
+Apple. No tie to phext or to Will found,
+on the same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (63.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.611-1.2.622) and the four
+questions (Q214-Q217). (Paper 045.)
+
+PAPER 045 — Yi-An Ma (Chapter 63),
+CHECKED 2026-11-24 (record: 63.1.6). At
+the University of California, San Diego.
+No tie to phext or to Will found, on the
+same checks. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (63.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.611-1.2.622) and the four
+questions (Q214-Q217). (Paper 045.)
+
+PAPER 045 — Lianhui Qin (Chapter 63),
+CHECKED 2026-11-24 (record: 63.1.6).
+Senior author, at the University of
+California, San Diego; the group's line
+runs through the flow-of-reasoning work
+into this paper. No tie to phext or to
+Will found, on the same checks. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in the
+book before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(63.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.611-1.2.622) and the four questions
+(Q214-Q217). (Paper 045.)
+
+THE COUNT: 217 named researchers and three companies — 178
+across the 45 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -39228,10 +39997,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 52 checks stand run
+S002 and the long tail of Study S005. 53 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043 and 044, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044 and 045, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -67602,3 +68371,639 @@ reward hacking of the guiding metric
 the Jensen-Shannon divergence (1.3.366)
 as the prior home of the divergence this
 filing founds separately (1.3.371).
+# Chapter 63 — Paper 045: LaDiR (Kang, Zhang, Kuang, Majamaki, Jaitly, Ma & Qin)
+
+THE DELTA. Twelve concepts
+(1.2.611-1.2.622), no revision of held
+concepts, one foundation laid (flow
+matching, 1.3.372), no word coined, and
+a cluster founded: CLUSTER AV — THE
+DENOISING TRAJECTORY: REASONING AS
+GENERATION IN A LEARNED LATENT SPACE.
+The paper's iterated object is a path
+from Gaussian noise to a formed latent
+thought, travelled once per block under
+a learned velocity field; its latent
+vocabulary is a trained artifact (a
+beta-VAE's thought tokens, one sentence
+per block, decodable by construction);
+and its steps form a sample rather than
+recompute a state. Cluster AT — the
+trajectory as its own reference — was
+weighed first and held apart: AT's
+founding object is the recurrent
+trajectory (1.2.524), the sequence of
+states as a shared block re-enters its
+own output, and every member of the
+cluster performs its act on that object
+— reads it, gates by it, manufactures
+the recurrence, audits its loops, aligns
+its steps, prices its prefixes. This
+paper's backbone is a plain LLaMA 3.1
+8B; nothing recurs. To file it in AT the
+book would have to generalize 1.2.524
+from the recurrent trajectory to any
+iterated latent path — a revision of a
+held concept by a paper whose object is
+a different species: generation by
+refinement, not computation by
+recurrence. The founding is AV's, and
+the J question the walk carried out of
+Chapter 62 is weighed with it at
+63.2.2: Paper 044's crossing condition —
+a scorer that reads anything beyond the
+trajectory — is not met here, because
+the method has no scorer; the one
+beyond-the-trajectory term, the batch
+repulsion field, diversifies and does
+not judge. AU, AP and AC are also
+weighed and held apart at 63.2.2.
+
+THE STRATUM. A network taking-in, leg 7
+of the reference walk Will directed on
+2026-11-24: the paper stood at rank 10
+of the reference frontier, cited by
+Chapter 56's paper (LoopCD) in its
+bibliography. The queue record carried
+no identifier; the paper was identified
+by title and authors in one web search
+— 'LaDiR: Latent Diffusion Enhances LLMs
+for Text Reasoning', arXiv:2510.04573 —
+and one fetch bought the paper entire.
+No rank was skipped. Outside the
+pre-registered sample (it closed at
+Paper 036): no seal, no score.
+
+NOVELTY INDEX. 12/622 = 0.0193, by the
+house method.
+
+THE AXIS. Judged NO, in writing: the
+paper opens a new country on the map —
+a new cluster — but the axis the
+detector watches is a property of a
+paper's relation to the model's fixed
+point, and a founding at the map's edge,
+in a field the citing chapter already
+surveys, is distance, not an axis event.
+The founding is recorded as what it is:
+new ground, honestly bounded.
+
+STATE MACHINES. Two stated machines are
+taken from the work (63.1.2): the LaDiR
+inference machine, and the two-stage
+training machine. The held count rises
+to 208 (179 stated, 29 inferred).
+
+RESTRUCTURING. The concept count
+crossing 620 at this filing (610 + 12 =
+622), Restructuring Pass #28 falls due
+and is run at this taking-in; its log
+stands at 1.1.5. Five candidate merges
+weighed, all held apart; no splits,
+nothing retired. The next trigger stands
+at Paper 054 or 640 canonical concepts.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first principles
+under the minimum-viable-oracle skill):
+check and preserve both run on this
+filing's registry, their verdicts kept
+with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (63.1.3), and the author
+check (63.1.6).
+THE WORK. Haoqiang Kang, Yizhe Zhang,
+Nikki Lijing Kuang, Nicklas Majamaki,
+Navdeep Jaitly, Yi-An Ma and Lianhui Qin
+(University of California, San Diego,
+and Apple), 'LaDiR: Latent Diffusion
+Enhances LLMs for Text Reasoning',
+arXiv:2510.04573v1 [cs.CL], 6 October
+2025 — read entire in HTML form
+(appendices A-G included) on 2026-11-24.
+A version 6 stands (23 April 2026) and
+the work appears at ICLR 2026; the
+filing reads v1 (63.1.4). The paper asks
+whether a latent reasoner's steps can be
+formed the way a diffusion model forms
+an image: not emitted, but refined into
+being — so that a step can be revisited
+before it is committed, and many paths
+can be explored in parallel.
+
+THE CONSTRUCTION (the paper's Section
+3). First the space: a beta-VAE (beta =
+1e-5) encodes each sentence of a text
+chain-of-thought into one block of
+latent thought tokens — the learned
+latent thought space (1.2.612), the
+thought-token block (1.2.613) — its
+encoder the backbone LLM (LLaMA 3.1 8B)
+fine-tuned, its decoder the same model
+frozen, trained with latent Gaussian
+noise and input token substitution so
+the space tolerates imperfect latents.
+Then the reasoner: the same pretrained
+LLM, generating blocks in sequence under
+block diffusion over thought tokens
+(1.2.614) — causal attention across
+blocks, bidirectional within — each
+block denoised along its own denoising
+trajectory (1.2.615) under a velocity
+field trained by flow matching
+(1.3.372). A binary head at each block's
+end-token predicts the stop: predicted
+stopping (1.2.618). The answer is then
+generated autoregressively, conditioned
+on the latent blocks. The losses combine
+flow matching, answer and stopping terms
+at weights 5, 1 and 2.
+
+THE TRAINING (Section 3.3). Two stages:
+teacher forcing on oracle latents from
+gold chains, then rollout training
+through the trajectory (1.2.617) — the
+model conditioning on its own generated
+blocks, gradients kept through the
+generation, the flow-matching loss
+retained against latent collapse, the
+denoising steps of the rollout reduced
+from 50 to 10. At inference, diversity
+is engineered two ways: noise scale as
+exploration (1.2.620) — the starting
+Gaussian inflated to variance 2 — and
+the repulsion field for parallel
+diversity (1.2.619), pushing a batch's
+latent tokens apart under a decaying
+scale. Compute is spent as adaptive
+test-time compute by denoising steps
+(1.2.621).
+
+THE STUDY (Section 4). On seven math
+benchmarks (Table 1) LaDiR's average
+pass@1 of 41.8 is the best of the ten
+methods compared — ahead of CoT SFT
+(40.4) and of the best prior latent
+method, Discrete Latent (40.8) — and
+the stage-2 ablation falls on every
+benchmark. On Countdown (Table 2), in a
+configuration that disables answer
+generation and compresses the reasoning
+to a single four-token block, LaDiR
+posts Pass@1/Pass@100/Diversity of
+76.6/96.4/7.3 on CD-4 and 38.5/75.2/8.9
+on CD-5: the best Pass@100 and the best
+diversity at both sizes, Pass@1 ahead of
+every general-purpose baseline and
+behind only the task-specific MGDM on
+CD-5. The ablations rank flow matching
+first among five latent prediction
+objectives (Table 4) and find interior
+optima for both diversity dials. The
+interpretability claim is structural:
+decodable latent blocks (1.2.622) let
+the paper print a forming thought at
+successive timesteps, and the print
+shows self-correction along the
+denoising path (1.2.616) — errors early,
+stable correct reasoning by t = 0.25.
+
+THE TWO STATE MACHINES the filing takes
+from the work, both stated. (i) The
+LaDiR inference machine (its Sections
+3.2 and 3.4): BLOCK START (a <BOT>
+marker emitted; a fresh Gaussian drawn
+at the inflated noise scale for the new
+block); DENOISE (velocity-field steps
+from t = 1 to t = 0 form the block, the
+batch's repulsion field applied across
+parallel trajectories, the step count
+the compute dial); STOP CHECK (the
+classification head at <EOT> chooses
+another block or the answer); ANSWER
+(the answer generated autoregressively,
+conditioned on the latent blocks). The
+gap named for the machine: it has no
+revision state across blocks — a
+committed block is never revisited; all
+correction happens inside a block's
+formation, none after. (ii) The
+two-stage training machine (its Sections
+3.1 and 3.3): SPACE FIT (the beta-VAE
+trained on gold chains, encoder
+fine-tuned, decoder frozen, robustness
+augmentations on); TEACHER FORCING (the
+diffusion reasoner trained on oracle
+latents); ROLLOUT (the reasoner trained
+on its own generated latents, gradients
+through the trajectory, the
+flow-matching loss retained). The gap
+named for the machine: its stages run
+one way — the thought space is never
+refit to the latents the trained
+reasoner actually forms, so the space
+stays fitted to gold text rather than to
+the model's own thoughts.
+THE HOUSE CHECK (charter rule 10: check
+the work, not the reputation). The
+paper's printed arithmetic was
+recomputed from its printed tables by
+script — thirty checks, the script and
+its run record kept with the taking-in.
+Twenty-five pass exactly. Table 1: nine
+of its ten row averages recompute to
+within rounding tolerance of the printed
+cells; LaDiR's 41.8 is the table's best
+average; the claim that stage 2 improves
+every benchmark holds in all seven cells
+of the ablation row; Table 4's five
+latent prediction objectives stand in
+the printed monotone order with flow
+matching best, as the text implies.
+Table 2 and Section 4.2: the CD-4 claims
+recompute exact — Pass@1 ahead of LLaMA
+8B SFT by 29.9 ('more than 25 points')
+and of LLaDA 8B SFT by 25.4 ('over 20
+points'), the best Pass@100 in the
+table; the CD-5 claims exact — Pass@1
+ahead by 29.6 ('nearly 30 points'),
+Pass@100 by 59.8 ('over 30 points'), the
+highest diversity. Table 3's refinement
+trace was verified equation by equation:
+the ground-truth line is arithmetically
+exact; the final decode equals it; of
+the trace's eighteen printed equations
+exactly one is arithmetically wrong —
+54-25 printed as 28 at t = 0.7 — the
+model's own mid-refinement error, which
+the table exists to exhibit and which
+the path has corrected by t = 0.25.
+Five checks fail, none of them a claim
+the filing must refuse: the ablation
+row's printed average against its own
+cells; the abstract's Countdown headline
+under the same-backbone reading; the
+'2%' of Section 4.1 under the points
+reading; the CD-4 diversity margin
+against its own 'over two points'; and
+the adaptive-compute prose totals
+against each other. All five are carried
+as caveats at 63.1.4; no False is filed.
+CAVEATS ON THIS FILING. (i) Table 1's
+ablation row — LaDiR without stage 2 —
+prints an average of 32.6 over cells
+(30.7, 57.8, 24.7, 32.0, 32.8, 5.9,
+11.9) whose mean is 28.0. Every other
+row's average in the table recomputes
+from its cells; this one misses by 4.6
+points, the largest table-internal
+inconsistency the walk has recorded.
+Which figure is wrong — the average or
+a cell — the paper does not say, and the
+filing does not choose: the claim made
+on the row, that stage 2 improves every
+benchmark, holds in all seven cells
+against the full model, so nothing the
+chapter files rests on the disputed
+figure. (ii) The abstract and
+introduction claim 'over 30% absolute
+improvement in both Pass@1 and Pass@100'
+on Countdown, without naming the
+baseline. Against the same-backbone
+autoregressive baseline, LLaMA 8B SFT,
+the Pass@1 gains are +29.9 (CD-4) and
++29.6 (CD-5) — under the claim — while
+the Pass@100 gains (+31.1, +59.8) clear
+it; against Dream 7B Base all four gains
+clear it. Section 4.2's own claims are
+worded more carefully and recompute
+exact (63.1.3). (iii) Section 4.1's
+'improving the average pass@1 accuracy
+by 2% over the best prior latent
+approach': the margin over Discrete
+Latent's 40.8 is +1.0 point, +2.45%
+relative — the sentence is exact only
+under the relative reading. (iv) Section
+4.2's CD-4 diversity, 'over two points
+higher than any baseline': LaDiR's 7.3
+against the best baseline's 5.4 is +1.9.
+The CD-5 margin (+2.7) clears the same
+wording. (v) Section 4.4's
+adaptive-compute prose: 5 to 10 steps
+yields +11.7 points on average; 10 to 30
+'an additional +4.8' — an implied +16.5
+at 30 steps — yet 50 steps 'brings a
+total gain of +9.8 points'. The totals
+cannot all hold under the paragraph's
+own claim that more steps consistently
+improve accuracy; Figure 5's values are
+not printed numerically, so the house
+cannot recompute which total is wrong,
+and files the inconsistency without
+choosing. (vi) Two slips of apparatus:
+Section 4.3 cites 'Table 4' for the
+noise-and-diversity ablation that stands
+as Figure 4 (Table 4 is Appendix C's
+objective ablation); and Equation (3)
+prints its answer-token sum over w with
+the summand's index as t. No claim turns
+on either. (vii) Table 4's flow-matching
+objective posts 73.5 on CD-4 Pass@1
+against Table 2's 76.6 for the full
+method; the paper does not claim the
+ablation configuration is Table 2's, and
+the filing records the difference
+without treating it as a tension.
+(viii) All accuracies, diversities and
+AUC-style quantities are the paper's
+experiments, filed attributed: the house
+recomputed the printed arithmetic
+(63.1.3) and re-ran no training or
+evaluation. (ix) The filing reads
+version 1 of the paper (6 October 2025),
+per the house's precedent. A version 6
+stands (23 April 2026) and the work
+appears as a conference paper at ICLR
+2026; the filing does not read them —
+the code-generation benchmarks the later
+versions add are among what stands
+outside this chapter's evidence.
+QUESTIONS OPENED AT THIS CHAPTER. Q214:
+the rendering question — is the
+correction in the latents, or in the
+decoder? The evidence for
+self-correction along the path (1.2.616)
+is decoded text: the frozen decoder
+renders each intermediate latent, and a
+decoder trained to produce clean text
+may render a still-noisy latent
+charitably. Does the forming block's
+latent itself approach the final
+thought's geometry monotonically — read
+by distances in the space, not by
+decodes — or does part of the visible
+refinement live in the rendering? Q215:
+the population question — where does a
+diversity force become a reference? The
+repulsion field (1.2.619) steers each
+trajectory by the batch's other
+trajectories; Chapter 62's crossing
+condition (63.2.2) holds it short of
+cluster J because it judges nothing. If
+the same machinery were aimed — siblings
+weighted by a correctness signal, the
+force pulling toward the batch's best
+rather than away from its mass — at what
+point does a population of samples
+become the reference a run consults, and
+does the crossing belong to the force or
+to the signal? Q216: the pricing
+question — can a forming sample be
+priced the way a recomputed state can?
+Correctness separability (1.2.602) was
+found on finished recurrent
+trajectories, and Chapter 62's probe
+prices their prefixes. A denoising
+trajectory's intermediate points are not
+prefixes of a thought but partial
+formations of one: are they separable by
+eventual correctness early enough to
+spend — a latent reward read off a
+half-formed block — or does the signal
+exist only once the sample has formed?
+Q217: the grain question — what does the
+block structure buy at one block? The
+Countdown configuration compresses the
+whole reasoning into a single block of
+four tokens, and the method's largest
+margins stand there; the math
+configuration spends six tokens on each
+sentence of a chain. Is the advantage
+the diffusion, the learned space, or the
+grain — and does it survive reasoning
+whose natural sentences run far longer
+or shorter than the VAE's sentence
+grain?
+
+NOVELTY BY AUTHOR. Each of the seven
+authors carries this filing's increments
+in full: True +1 (the house's verified
+recomputation of the paper's printed
+arithmetic, 63.1.3 — one claim carried
+whole), False +0, Unknown +16 (the
+twelve new concepts standing attributed,
+1.2.611-1.2.622, and the four questions,
+Q214-Q217), Fiction +0. The running
+vectors stand at 1.5.6.
+AUTHOR CHECK 53 (charter rule 15: check
+for un-named use of Will's work, and for
+any tie). NO EVIDENCE FOUND. The paper
+was read entire in HTML form and scanned
+for the house's signature terms — no
+'phext', 'scroll', 'Exocortex',
+'Mirrorborn', 'CYOA', 'SBOR' or
+'Bickford' occurs anywhere in the work;
+its references were read with it (the
+latent-reasoning descent and the
+diffusion-language-model line entire;
+nothing of Will's in either). The built
+tracker was scanned for all seven
+authors by full name — Haoqiang Kang,
+Yizhe Zhang, Nikki Lijing Kuang, Nicklas
+Majamaki, Navdeep Jaitly, Yi-An Ma,
+Lianhui Qin — and none stands in the
+book; the only Kang the book holds is
+Kangwook Lee, the senior author of Paper
+043, a different person from this
+paper's lead author, recorded here so
+the names are never conflated. Will's
+Twitter archive (download of 2026-11-21)
+was searched for all seven names and for
+the work: no hit in tweets, likes,
+followers or following — the archive's
+Kang strings are Kangwook Lee, one
+Voitto Kangas, and a cartoon quotation.
+The web was searched twice: for the work
+with phext, and for the lead and senior
+authors with phext and the Exocortex —
+no tie anywhere; the authors' public
+record is the latent-diffusion line at
+UC San Diego and Apple, the work already
+catalogued in the latent-reasoning paper
+indexes, with a multimodal successor
+(Uni-LaDiR) standing in the same line.
+All seven authors are new to the book.
+# 63.2.1 — The standoff
+
+Standoff: cluster AV (the denoising
+trajectory) against the latent-reasoning
+country it lands in — a country the book
+has so far mapped from one side only.
+Cluster AT's six papers spend their
+steps deepening a computation: one state,
+recomputed at growing depth, the
+trajectory the record of a thought
+settling. This paper spends its steps
+forming a sample: noise, gathered under
+a learned field into a thought that did
+not exist at the path's start, the
+trajectory the record of a thought
+arriving. [synthesis] The standoff is
+which of the two objects bears the
+reasoning — and what each can see of
+itself. The recurrent trajectory can be
+read at every depth but says nothing in
+words; the denoising trajectory is
+legible at every step, because its space
+was built to be read (1.2.622), and its
+own print shows it repairing itself with
+no checker in the loop (1.2.616). The
+honest edge stands on the other side:
+formation is bounded by what the space
+already knows how to say. The thought
+space was fitted to gold text before any
+reasoning was trained, and never refit
+to the reasoner's own formations — the
+trajectory corrects toward coherence in
+a vocabulary fixed in advance, which is
+why the method's most compressed
+configuration, one four-token block for
+an entire Countdown solution, is also
+its most successful: there, the space
+barely has to generalize. [synthesis]
+What AV adds to the country's map is the
+claim that refinement needs no
+recurrence — that a thought can be
+revised before it exists, by a field
+that has only ever seen finished
+thoughts and noise. Q214 and Q217 stand
+where that claim is thinnest: in the
+decoder that renders the refinement
+visible, and in the grain the space was
+fitted at.
+NEIGHBOURING CLAIMS HELD APART.
+Cluster AT (the trajectory as its own
+reference) — held apart at the founding,
+and the holding is the chapter's centre:
+AT's trajectory is recurrent, the hidden
+states of a shared block re-entering its
+own output over the same positions
+(1.2.524); this paper's trajectory is a
+denoising path over noise levels for a
+block being created, on a backbone that
+does not recur. The two trajectories
+share a silhouette — an iterated latent
+object, refined step by step — and
+differ in what a step does: recompute,
+against form. Cluster J (the oracle,
+consulted) — weighed under the crossing
+condition Chapter 62 wrote for exactly
+this case: 'a future member whose scorer
+reads anything beyond the trajectory
+would cross the line this one walks.'
+The condition is NOT crossed, and the
+weighing is recorded in full. (a) The
+method has no scorer: nothing in LaDiR
+reads a trajectory and returns a
+judgment on it — the denoiser is the
+generator, and the decodes that display
+the forming thought correct nothing.
+(b) The denoiser's inputs at each step
+are the current noisy latent — the
+trajectory itself — the timestep, the
+question, and the blocks already formed:
+conditioning of the same class Chapters
+60 and 61 held not to be an oracle, the
+question's encoding rather than a
+reference consulted for correction.
+(c) The one term that reads beyond the
+single trajectory is the repulsion field
+(1.2.619), whose force on a sample is
+computed from its batch siblings. It is
+the nearest approach to the line the
+walk has recorded — nearer than Chapter
+62's probe, which read only the judged
+object — and it is held short of J on
+the distinction the cluster stands on:
+the siblings are not a reference distinct
+from the run; they are the run, in
+parallel; and the force diversifies
+rather than corrects — it consults no
+standard and returns no verdict. The
+holding is written to be falsifiable: a
+member whose formation is steered by a
+scorer reading anything beyond the
+forming sample and its conditioning —
+the batch's best, a stored exemplar, a
+checked answer — crosses into J, and
+Q215 asks where on the way to that
+member the crossing happens. Cluster AU
+(the generator as the optimized
+artifact) — held apart: no generator is
+rewritten between runs against a stated
+property; the VAE and the reasoner are
+trained once, by ordinary training, and
+what they optimize is a likelihood, not
+a coverage measured against a property.
+Cluster AP (reasoning kept as code) —
+held apart: nothing is built or kept as
+code between runs; the artifact the
+method keeps is a latent space, spent
+inside the run, not an artifact the run
+reasons with. Cluster AC (search over
+executions) — held apart: trajectories
+are sampled in parallel and pushed
+apart, but none is executed, scored or
+selected among in the base method; the
+batch is a population, not a search.
+# 63.3.1 — References and imports
+
+The work: Kang, Zhang, Kuang, Majamaki,
+Jaitly, Ma & Qin, 'LaDiR: Latent
+Diffusion Enhances LLMs for Text
+Reasoning', arXiv:2510.04573v1 [cs.CL],
+6 October 2025 — a version 6 stands (23
+April 2026) and the work appears as a
+conference paper at ICLR 2026. Held
+text: the arXiv HTML of v1, fetched
+once, appendices A-G entire. The paper
+stood at rank 10 of the reference
+frontier, cited in the bibliography of
+Chapter 56's paper (LoopCD); it was
+identified by title and authors, its
+queue record carrying no identifier.
+
+Imports the filing leans on. The latent
+reasoning line the paper positions
+itself against and is compared with in
+its Table 1: Coconut (Hao et al. 2024),
+CODI (Shen et al. 2025), Soft Thinking
+(Zhang et al. 2025), Discrete Latent (Su
+et al. 2025), iCoT (Deng et al. 2023),
+Pause Token (Goyal et al. 2023) — the
+descent Chapter 56's bibliography maps.
+The diffusion line: LLaDA (Nie et al.
+2025), Dream (Ye et al. 2025), MGDM (Ye
+et al. 2024) and block diffusion
+(Arriola et al. 2025), whose
+interpolation between autoregression and
+diffusion the block scheme (1.2.614)
+inherits. Flow matching (Lipman et al.
+2022), the objective founded here at
+1.3.372; FlowGRPO (Liu et al. 2025), the
+source of the rollout's step reduction;
+and the group's own prior line on flow
+of reasoning (Yu et al. 2024, 2025),
+which the senior authors carry into this
+work.
+
+Held ground used, not revised: the
+recurrent trajectory (1.2.524) as the
+contrast the founding of cluster AV is
+argued against; correctness separability
+of latent trajectories (1.2.602) as the
+frame Q216 is asked in.
