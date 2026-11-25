@@ -38991,6 +38991,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.375 — 1.3.375 — first strings [stipulation]
 - 1.1.1/1.1.1/1.3.376 — 1.3.376 — fixed-point iteration [stipulation]
 - 1.1.1/1.1.1/1.3.377 — 1.3.377 — pointwise mutual information [stipulation]
+- 1.1.1/1.1.1/1.3.378 — 1.3.378 — Bayes' rule [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -39191,6 +39192,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/78.1.6 — Paper 060 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; three authors new to the book, entered fresh at 1.5.6; the fourth, Kangwook Lee, a returning author (Papers 043 and 050) whose documented contact -- Will's two tweets, the second naming phext -- stands as recorded since Paper 043, with no uptake [verified]
 - 1.1.1/1.1.1/79.1.3 — Paper 061 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (fourteen declarations, fourteen pass -- the factKB ratio 1.1432 exact against the abstract's 14.3%; the conflict ratios 1.5445 and 2.2857 exact against the printed 54.4% and 128%; the '2.9x' referents recomputed at 3.9271 and 1.9612; the independence coefficient identity exact), the results themselves named at 79.1.4 as not rerunnable from this desk, the two failing prose percentages and the unreferented multiplier carried as caveats there, and the win censuses and bibliography count recorded as hand work [verified]
 - 1.1.1/1.1.1/79.1.6 — Paper 061 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all six authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/80.1.3 — Paper 062 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (eighteen declarations, eighteen pass -- Section 4's covariance split exact against its table, five indistinguishable and four significant split two and two; the LAMBADA ratio 1.1046; Table 13's improvement column exact at 137%, 189%, 189%, 123%; the confusion accuracies 73 and 86 exact at the two lower strengths), the results themselves named at 80.1.4 as not rerunnable from this desk, the duplicated code column, the incomplete exception list, the short-summing matrices and the assistant study's census carried as caveats there, and the win census, bibliography count, table identity and prompt lists recorded as hand work [verified]
+- 1.1.1/1.1.1/80.1.6 — Paper 062 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all six authors new to the book, entered fresh at 1.5.6 [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -39996,6 +39999,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.797 — 1.2.797 — the entity-swap test [attributed]
 - 1.1.1/1.1.1/1.2.798 — 1.2.798 — the memorization trap [attributed]
 - 1.1.1/1.1.1/1.2.799 — 1.2.799 — the trusted-context presumption [attributed]
+- 1.1.1/1.1.1/1.2.800 — 1.2.800 — classifier-free guidance [attributed]
+- 1.1.1/1.1.1/1.2.801 — 1.2.801 — the implicit classifier [attributed]
+- 1.1.1/1.1.1/1.2.802 — 1.2.802 — the negative prompt [attributed]
+- 1.1.1/1.1.1/1.2.803 — 1.2.803 — the dropped prefix [attributed]
+- 1.1.1/1.1.1/1.2.804 — 1.2.804 — the doubling exchange [attributed]
+- 1.1.1/1.1.1/1.2.805 — 1.2.805 — the validity–quality split [attributed]
+- 1.1.1/1.1.1/1.2.806 — 1.2.806 — the zeroed tail [attributed]
+- 1.1.1/1.1.1/1.2.807 — 1.2.807 — entropy without instruction [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -40438,6 +40449,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/79.2.1 — 79.2.1 — Synthesis: the reference, withheld [attributed]
 - 1.1.1/1.1.1/79.2.2 — 79.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/79.3.1 — 79.3.1 — References [attributed]
+- 1.1.1/1.1.1/80.1.1 — Paper 062 delta: classifier-free guidance for language models (Sanchez, Fan, Spangher, Levi, Ammanamanchi & Biderman) -- one model under two conditionings, the prompt and its absence or a chosen counter-prompt, the logit streams combined as reference + gamma x (conditional - reference) so what the conditioning adds is amplified and the unconditioned say taxed -- eight concepts (1.2.800-1.2.807), one foundation laid (1.3.378, Bayes' rule), no held concept revised, no word coined, cluster AT extended through the contrast line (its sixteenth paper; the line's seventh shape of reference and its ancestor-device), AV kinship recorded at 80.2.2, cluster J weighed and not joined (the reference is the judged object itself under a lesser conditioning, and the combination steers rather than rendering a verdict; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 065 or 820 concepts), two claims by receipt (the printed arithmetic recomputed at 80.1.3 -- eighteen declarations, eighteen pass; the author check at 80.1.6), queue rank 26 of the reference frontier, leg 23 of the network walk and its tenth pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/80.1.2 — 80.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/80.1.4 — 80.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/80.1.5 — 80.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/80.2.1 — 80.2.1 — Synthesis: the ancestor, filed last [attributed]
+- 1.1.1/1.1.1/80.2.2 — 80.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/80.3.1 — 80.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
