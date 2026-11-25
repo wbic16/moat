@@ -45461,6 +45461,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/90.1.6 — Paper 072 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; five of the twelve authors new to the book, entered fresh at 1.5.6; seven returning from Paper 070, their vectors drawn in this chapter's entry from their Paper 070 balances carried forward on the standing basis [verified]
 - 1.1.1/1.1.1/91.1.3 — Paper 073 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (twenty-eight declarations through the house pre-processor, twenty-seven pass and one at tension -- the first table kept entire, its weighted averages beyond exact recomputation from the printed cells, five rows beyond rounding grain and all within half a point; and twenty-four hand checks -- the splits closing, the first table against the appendix cell-for-cell, the second table's tasks and supercategories summing to fifty-seven, the appendix's example figures one to a task, the bibliography counted -- with one line the check working as designed against the work's own pages: the printed total of 15,908 against the split sum of 15,904, four questions unaccounted), no model run from this desk, the accuracies attributed [verified]
 - 1.1.1/1.1.1/91.1.6 — Paper 073 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; six of the seven authors new to the book, entered fresh at 1.5.6; one returning from Paper 065, his vector drawn in this chapter's entry from his Paper 065 balance carried forward on the standing basis [verified]
+- 1.1.1/1.1.1/92.1.3 — Paper 074 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (twenty-three declarations through the house pre-processor, twenty-three pass -- the first table kept with its scores, the gain and gap arithmetic, the derivable token total against the claimed figure, the parameter ratio, the vocabulary sum, the majority margins, seven load-bearing sentences present; and twenty-four hand checks -- the table's eight rows cell-for-cell, the human row's empty test cell, BERT worst of three on both splits, the abstract's rounded figures, the pivot accuracies as printed, the splits as round numbers only -- with three lines the check working as designed against the work's own pages: the caption's gap of roughly twenty against the largest printable 17.8, the token claim at 4.59 times the derivable total, and 'twice the number of parameters' at 2.86 on the printed sizes), no model run from this desk, the accuracies attributed [verified]
+- 1.1.1/1.1.1/92.1.6 — Paper 074 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all five authors new to the book, entered fresh at 1.5.6 [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -46348,6 +46350,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.879 — 1.2.879 — the expert line [attributed]
 - 1.1.1/1.1.1/1.2.880 — 1.2.880 — the unknowing examined [attributed]
 - 1.1.1/1.1.1/1.2.881 — 1.2.881 — the contamination audit [attributed]
+- 1.1.1/1.1.1/1.2.882 — 1.2.882 — the paired examination [attributed]
+- 1.1.1/1.1.1/1.2.883 — 1.2.883 — the trick solution [attributed]
+- 1.1.1/1.1.1/1.2.884 — 1.2.884 — the adversarial filter [attributed]
+- 1.1.1/1.1.1/1.2.885 — 1.2.885 — reporting bias [attributed]
+- 1.1.1/1.1.1/1.2.886 — 1.2.886 — the matched surface [attributed]
+- 1.1.1/1.1.1/1.2.887 — 1.2.887 — the pivot word [attributed]
+- 1.1.1/1.1.1/1.2.888 — 1.2.888 — the convenience choice [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -46874,6 +46883,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/91.2.1 — 91.2.1 — Synthesis: the whole curriculum, sat unprepared [attributed]
 - 1.1.1/1.1.1/91.2.2 — 91.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/91.3.1 — 91.3.1 — References [attributed]
+- 1.1.1/1.1.1/92.1.1 — Paper 074 delta: the PIQA paper (Bisk et al.) -- a paired examination of physical commonsense: a goal in plain words and two finished solutions of which exactly one is correct, built against reporting bias, the silence of text about the obvious -- seven concepts (1.2.882-1.2.888), no foundation laid, no held concept revised, no word coined, cluster AY extended (its tenth paper; the examination country's smallest table, the pair itself the unit of examination), the infrastructure founding weighed under Chapter 84's restated condition and declined a seventh time, cluster J weighed a twenty-first time and not joined (the pair-scoring softmax the examined's own two scores, computed independently against the goal and spent at grading after the run; the adversarial filter's verdicts spent at construction, before any judged computation exists; the human majority vote the key itself, standing outside every judged run; the weighing testifies on Q288 as narrowed at Chapter 84 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), no restructuring due (888 canonical concepts; Pass #41 set the next trigger at Paper 085 or 900 concepts), two claims by receipt (the house check at 92.1.3 -- twenty-three declarations, twenty-three pass, and twenty-four hand checks, three of them designed negatives; the author check at 92.1.6), queue rank 38 of the reference frontier, leg 35 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/92.1.2 — 92.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/92.1.4 — 92.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/92.1.5 — 92.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/92.2.1 — 92.2.1 — Synthesis: the way that works, and the way that almost does [attributed]
+- 1.1.1/1.1.1/92.2.2 — 92.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/92.3.1 — 92.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
