@@ -38908,171 +38908,247 @@ stories; no statistic over the
 test set prices the sharpening,
 which is part of Q342's ground.
 (Paper 076, Chapter 94.)"""),
-       ("scroll", """# 1.2.902 — The Goldilocks zone
+       ("scroll", """# 1.2.902 — the Goldilocks zone
 
-The band of example length and complexity
-at which machine-generated text is
-ridiculous to humans yet often
-misclassified by state-of-the-art models:
-below it the generations are too easy for
-the discriminator to catch, above it they
-are too hard for the generator to keep
-plausible, and inside it an examination
-can be built that humans find trivial and
-models find hard. The zone is found by
-measurement, not by intuition: at one
-sentence the filter converges near random,
-at two and three sentences the surviving
-generations grow easier to catch, and the
-construction settles at two.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): the abstract
-names the zone and section 4.2 measures
-its edges.
-Neighbors: 1.2.884 (the adversarial
-filter — the instrument that searches
-the zone), 1.2.885 (reporting bias —
-why the zone's contents look absurd).
-FALSIFIER: a construction regime in
-which generated text fools models at
-every length alike, with no band."""),
-    ("scroll", """# 1.2.903 — The co-evolving benchmark
+The band of example length and
+complexity at which machine-
+generated text is ridiculous to
+humans yet often misclassified by
+state-of-the-art models. Below the
+band the generations are too easy
+for a discriminator to catch;
+above it they grow easier to catch
+again, as the generator's mistakes
+multiply with length; inside it an
+examination can be built that
+humans find trivial and models
+find hard. The zone is found by
+measurement, not intuition: at one
+sentence the filter converges near
+random, at two and three sentences
+the surviving generations stand at
+forty and fifty percent, and the
+construction settles at two —
+long enough for the generator to
+err invisibly, short enough for
+the errors to stay plausible. The
+zone is a property of the pairing
+between a generator and a
+discriminator at a moment in the
+field's history, not of the task:
+a stronger generator or a stronger
+filter moves its edges, which is
+why the examination built inside
+it carries its own expiry
+(1.2.903). It is distinct from the
+adversarial filter (1.2.884) that
+searches it — the filter is the
+instrument, the zone is where the
+instrument's product must live —
+and from reporting bias (1.2.885),
+which explains why the zone's
+human side looks absurd: the real
+continuations the generations are
+judged against are themselves a
+biased sample of what people
+write down. (Paper 077, Chapter
+95.)"""),
+    ("scroll", """# 1.2.903 — the co-evolving benchmark
 
 An examination whose questions are
-regenerated against each new generation
-of the examined: when a model masters
-the current set, the set is rebuilt
-harder from the same task, so the
-benchmark's difficulty tracks the
-field's ability instead of expiring
-under it. The work's own arc is the
-first instance: a predecessor examination
-solved within a year of its release is
-rebuilt, by the same makers, against the
-very model that solved it — and the
-rebuilt examination is offered with the
-expectation that it too will fall, and
-be rebuilt again.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): the work
-exists because its predecessor fell;
-section 6.2 already prices the next
-rebuild's difficulty.
-Neighbors: 1.2.889 (the twin schema —
-a fixed examination), 1.2.884 (the
-adversarial filter — the rebuilding
-instrument).
-FALSIFIER: a benchmark whose makers
-treat its first form as final, and
-whose scores are still read after the
-field has passed them."""),
-    ("scroll", """# 1.2.904 — The zero-shot category split
+regenerated against each new
+generation of the examined: when a
+model masters the current set, the
+set is rebuilt harder from the
+same task, so the benchmark's
+difficulty tracks the field's
+ability instead of expiring under
+it. The work filed here is the
+country's first full instance: a
+predecessor examination solved
+within a year of its release is
+rebuilt, by an overlapping team of
+its own makers, against the very
+model that solved it — the filter
+of the rebuilding is the solver
+itself — and the rebuilt
+examination is offered in the
+expectation that it too will fall
+and be rebuilt again. The concept
+is distinct from the twin schema
+(1.2.889), which is one
+examination's fixed shape, and
+from the adversarial filter
+(1.2.884), which is the rebuilding
+instrument: the co-evolving
+benchmark is the succession itself,
+the lineage of tables across a
+task's life, each member's
+difficulty set by the last member's
+solver. Its measure is therefore
+double — a score on the current
+table, and a half-life (the
+country's founding concept for it
+stands at 1.2.703) before the next
+rebuild. (Paper 077, Chapter 95.)"""),
+    ("scroll", """# 1.2.904 — the zero-shot category split
 
-An examination split not by examples
-but by categories: some activity or
-topic categories appear in training,
-others are withheld entire, so the
-evaluation set divides into an in-domain
-part, whose categories were trained on,
-and a zero-shot part, whose categories
-the examined has never seen in training.
-The split measures transfer to the
-unseen, not fit to the seen, and the
-gap between the two parts is the
-examination's second result.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): section 4.4
-holds out whole categories — five
-thousand of each kind per split — and
-Table 1 reports the two parts apart.
-Neighbors: 1.2.889 (the twin schema —
-the country's other split discipline),
-1.2.878 (the chance floor).
-FALSIFIER: a split that withholds
-random examples and calls the withheld
-part zero-shot, though every category
-in it was trained on."""),
-    ("scroll", """# 1.2.905 — The context-free control
+An examination split not by
+examples but by categories: some
+activity or topic categories
+appear in training, others are
+withheld entire, so every
+evaluation split divides into an
+in-domain part, whose categories
+were trained on, and a zero-shot
+part, whose categories the
+examined has never seen in
+training. The split measures
+transfer to the unseen rather
+than fit to the seen, and the gap
+between the two parts is the
+examination's second result —
+here roughly five points for the
+strongest model, against a human
+gap of nothing. The device is
+distinct from the paired
+examination (1.2.882), which
+splits each question against
+itself, and from the twin schema
+(1.2.889), which splits a sentence
+against its sibling: the category
+split divides the inventory of
+situations, so what is tested is
+whether the examined's competence
+is a property of the task or of
+the categories it was fed. Its
+grain is inherited from the
+sources' own category systems —
+an activity labeler's taxonomy on
+one side, a how-to site's on the
+other — and a category withheld
+is only as unseen as that
+taxonomy is honest. (Paper 077,
+Chapter 95.)"""),
+    ("scroll", """# 1.2.905 — the context-free control
 
-The diagnostic that removes the question
-and keeps the answers: a model scored on
-the endings alone, with the context
-withheld, exposes how much of its score
-was the answers' own surface — style,
-length, plausibility in isolation —
-rather than the fit between context and
-ending. Run beside its shuffled-context
-sibling (the context present but drawn
-from another question), the pair bounds
-what the full score can claim to measure.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): section 3's
-investigation of the predecessor — the
-ending-only model keeps most of the full
-model's score, and the shuffled model
-loses little, before either is trusted.
-Neighbors: 1.2.878 (the chance floor —
-the control's reading is taken against
-it), 1.2.884 (the adversarial filter —
-the instrument whose product the
-control audits).
-FALSIFIER: an ending-only score at
-chance for a benchmark whose full
-scores were nonetheless read as
-measuring fit."""),
-    ("scroll", """# 1.2.906 — Adversarial transfer
+The diagnostic that removes the
+question and keeps the answers: a
+model scored on the endings alone,
+with the context withheld, exposes
+how much of its score was the
+answers' own surface — style,
+length, plausibility in isolation
+— rather than the fit between
+context and ending. Run beside its
+shuffled-context sibling (the
+context present but drawn from
+another question), the pair bounds
+what the full score can claim to
+measure. In the founding instance
+the control is damning: the
+ending-only model keeps all but
+11.9 points of the full model's
+86.7, the shuffled model loses
+less than ten, and both together
+still reach sixty — the
+predecessor examination was, in
+large part, an examination of its
+answers. The control is the
+country's cheapest audit and its
+most neglected: it costs one
+training run on amputated inputs
+and it prices the artifact before
+any rebuilding begins. It is read
+against the chance floor
+(1.2.878) — the distance between
+the floor and the control is the
+artifact's size — and it is the
+adversarial filter's (1.2.884)
+natural companion: the filter
+removes what the control detects,
+the control verifies that the
+removal worked. (Paper 077,
+Chapter 95.)"""),
+    ("scroll", """# 1.2.906 — adversarial transfer
 
-A set of questions hardened against one
-discriminator is thereby hardened against
-the others: the filter's survivor set,
-selected because a single strong model
-cannot tell its fakes from its reals,
-defeats models that never faced the
-filter — weaker ones, stronger ones,
-and ones built on different principles.
+A set of questions hardened
+against one discriminator is
+thereby hardened against the
+others: the filter's survivor
+set, selected because a single
+strong model cannot tell its
+generated endings from its real
+ones, defeats models that never
+faced the filter — weaker ones,
+and ones built on different
+principles — and the set filtered
+against the weaker sibling still
+holds the stronger to 63 percent.
 The hardness is a property of the
-surviving questions, not of the pairing
-between filter and examined.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): the dataset
-is filtered against one discriminator
-and every baseline falls with it;
-section 6.1 varies the filter and the
-hardness follows the filter's strength,
-not its identity.
-Neighbors: 1.2.884 (the adversarial
-filter), 1.2.902 (the Goldilocks zone).
-FALSIFIER: a filtered set that defeats
-only the model it was filtered against,
-leaving its peers at their unfiltered
-scores."""),
-    ("scroll", """# 1.2.907 — The generated negative
+surviving questions, not of the
+pairing between filter and
+examined. The concept is distinct
+from the adversarial filter
+(1.2.884) itself: the filter is a
+procedure, the transfer is the
+empirical law its products obey,
+and the law is what makes the
+procedure worth running once
+rather than once per examined
+model. It is also the law that
+gives the Goldilocks zone
+(1.2.902) its width: the zone is
+surveyed against one
+discriminator, and the transfer
+is the evidence that the survey
+holds for the field. What carries
+the hardness across architectures
+— the survivors' length, their
+topics, or the specific deceptions
+the generator learned — the
+founding work does not separate,
+and the question stands open
+(Q347). (Paper 077, Chapter 95.)"""),
+    ("scroll", """# 1.2.907 — the generated negative
 
-A wrong answer written by a machine for
-the purpose of being wrong plausibly:
-the distractor in a multiple-choice
-examination is not drawn from other
-questions, nor written by the examiners,
-but generated by a language model
-conditioned on the question's context —
-fluent, on-topic, and false. The
-examination's difficulty is then set by
-the generator's skill as much as by the
-question's, and the filter that keeps
-only the most deceptive generations
-completes the device.
-Filed from Chapter 95 (Paper 077,
-Zellers et al., HellaSwag): every wrong
-ending in the set is a generation,
-sampled from a finetuned language model
-and kept or discarded by the filter.
-Neighbors: 1.2.884 (the adversarial
-filter), 1.2.882 (the paired
-examination — whose wrong answers are
-human-written).
-FALSIFIER: a multiple-choice set whose
-distractors are all human-written or
-transplanted, filed under this concept."""),
+A wrong answer written by a
+machine for the purpose of being
+wrong plausibly: the distractor
+in a multiple-choice examination
+is not drawn from other questions,
+nor written by the examiners, but
+generated by a language model
+conditioned on the question's
+context — fluent, on-topic, and
+false. The examination's
+difficulty is then set by the
+generator's skill as much as by
+the question's, and the filter
+(1.2.884) that keeps only the most
+deceptive generations completes
+the device: of the endings a
+context is assigned, the ones a
+discriminator finds easy are
+replaced until only the deceptive
+survive. The concept is distinct
+from the twin schema's wrong
+member (1.2.889), which is a
+human's edit of the same
+sentence, and from the paired
+examination's distractors
+(1.2.882), which are human-written
+entire: the generated negative is
+manufactured at the scale the
+generator permits, in the
+generator's own dialect, with the
+generator's own blind spots baked
+in — which is why the examination
+built from it measures, in part,
+the distance between two machines
+(the generator and the examined)
+with the human key as referee.
+(Paper 077, Chapter 95.)"""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -112210,262 +112286,336 @@ with rank 35 only on the words
 'language models'. The walk's
 connection to this work remains
 inbound, from Chapter 56."""),
-    ("chapter", """# Chapter 95 — HellaSwag: Can a Machine Really Finish Your Sentence?
-## Zellers, Holtzman, Bisk, Farhadi & Choi (arXiv:1905.07830v1, ACL 2019)
-## Status: Unknown (attributed)
+    ("chapter", """# Chapter 95 — Paper 077: HellaSwag: Can a Machine Really Finish Your Sentence? (Zellers et al.)
 
-The work presents HellaSwag, a challenge
-dataset for commonsense natural language
-inference: given a context — the opening
-of a video caption or a how-to passage —
-the examined must select the real
-continuation from four endings, three of
-them machine-generated to be deceptive.
-The name expands to Harder Endings,
-Longer contexts, and Low-shot Activities
-for Situations With Adversarial
-Generations.
-The questions are stated to be trivial
-for humans (over 95% accuracy) while
-state-of-the-art models struggle (below
-48%). The difficulty is manufactured by
-Adversarial Filtering (1.2.884): a series
-of discriminators iteratively select an
-adversarial set of machine-generated
-wrong answers (1.2.907), and the key
-insight is stated to be the scaling of
-the examples' length and complexity
-toward a critical Goldilocks zone
-(1.2.902) wherein generated text is
-ridiculous to humans yet often
-misclassified by models.
-The work exists because its predecessor
-fell: the SWAG dataset (Zellers et al.,
-2018), introduced one year earlier by an
-overlapping team, was solved almost to
-human level by BERT within months of its
-release. This work asks whether the model
-learned the task or the dataset's
-artifacts, answers with an investigation
-(section 3) and a rebuilt examination,
-and so files as the examination country's
-co-evolving benchmark (1.2.903) in its
-first full instance.
-The contexts are drawn from two sources —
-ActivityNet video captions and WikiHow
-how-to articles — the endings run two
-sentences, and the finished set holds
-70,000 examples, 25,000 from ActivityNet
-and 45,000 from WikiHow, divided by whole
-categories into in-domain and zero-shot
-parts (1.2.904).
-The version of record is the arXiv's
-only version, v1, submitted 2019-05-19;
-the work appeared at ACL 2019
-(anthology P19-1472, pages 4791-4800).
-The walk's queue record carried the
-proceedings line inside its title field
-and no arXiv identifier; the work was
-identified from the record's fields and
-its citation context, on the precedent
-of Papers 065, 070, 073, 074, 075
-and 076."""),
-    ("scroll", """# 95.1.2 — The work's claims in detail
-## Status: Unknown (attributed)
+THE DELTA. Six concepts
+(1.2.902-1.2.907), one held
+concept revised (1.2.884), no
+foundation laid, no word coined:
+CLUSTER AY EXTENDED — its
+twelfth paper, and the
+examination rebuilt against its
+solver. One year after the
+predecessor examination — SWAG,
+by an overlapping team — fell to
+BERT at 86.7 percent against a
+human 88, its makers return with
+the controls run first: the
+ending-only model keeps all but
+11.9 points of the full score,
+and the shuffled-context model
+loses less than ten, so the
+predecessor was in large part an
+examination of its answers
+(1.2.905). The rebuild generates
+its wrong answers with a
+finetuned language model
+(1.2.907) and keeps only the ones
+a discriminator — BERT-Large
+itself, the solver — cannot tell
+from the real endings, at the
+length where generated text is
+ridiculous to humans and
+plausible to models (1.2.902).
+Whole categories are withheld
+from training to make the
+zero-shot part of every split
+(1.2.904); human validation keeps
+the questions people answer
+reliably; and the finished table
+holds every model below fifty
+percent against a human 95.6,
+the filter's own victim
+strongest among them — the
+hardness transfers from the one
+model the set was hardened
+against to all the rest
+(1.2.906). The work is the
+country's co-evolving benchmark
+(1.2.903) in its first full
+instance, and it founds, in its
+own appendices, the parent form
+of the adversarial filter
+(1.2.884) the country learned
+from the filter's lightest
+descendant at Chapter 93 — that
+scroll is revised in place at
+this filing. Cluster J weighed a
+twenty-fourth time and not
+joined (95.2.2). Four authors
+return from earlier papers; one,
+Farhadi, is new to the book. The
+filing carries the count to 907
+canonical concepts; no
+restructuring falls due — Pass
+#42 set the next trigger at
+Paper 090 or 920 concepts."""),
+    ("scroll", """# 95.1.2 — State machines
 
-The investigation of the predecessor
-(section 3) runs the controls first.
-A model shown the endings alone, with
-the context withheld, keeps most of the
-full model's score (86.7% falls only to
-74.8%); a model shown a shuffled context
-loses less than ten points; both
-together still reach 60.4% (1.2.905).
-The strongest non-pretrained model
-(ESIM with ELMo) needs the full training
-set to reach 59% where BERT passes it
-with 64 examples and needs roughly
-16,000 to approach human performance.
-Applied to the predecessor's own data
-with a modern generator, the filter
-converges to random at once; the
-predecessor's weaker generator plateaus
-near 75% — the filter is only as strong
-as what it filters.
-The construction (section 4) lengthens
-the endings: at one sentence the filter
-converges near random, at two and three
-sentences the survivors grow easier to
-catch (40% and 50% in the caption's
-grain), and the two-sentence case is
-chosen as the Goldilocks zone (1.2.902).
-Contexts are scraped — 80,000 from
-WikiHow alone, at most three sentences
-on each side — and the generations are
-sampled from a finetuned GPT. Human
-validation then keeps the questions
-people answer reliably: six endings are
-shown (the real one and five generated),
-and after filtering the ActivityNet
-human accuracy rises from 60% to 94%,
-with WikiHow already at 93.5%; the best
-25,000 ActivityNet and 45,000 WikiHow
-examples are kept. Whole categories are
-held out of training to form the
-zero-shot part (1.2.904): each
-evaluation split carries 5,000 in-domain
-and 5,000 zero-shot examples, 10,000 in
-validation and 10,000 in test.
-The results (section 5, Table 1): human
-performance stands at 95.7% validation
-and 95.6% test, taken as the majority
-vote of five workers. BERT-Large is the
-strongest model at 47.3% test — despite
-being the very discriminator the set was
-filtered against (1.2.906) — and every
-other model falls below it, ESIM+ELMo
-to 33.3%. Freezing BERT's parameters
-and training an LSTM on top lowers the
-overall score by 4.3 points on the test
-fold. Scores drop roughly five points
-from in-domain to zero-shot categories,
-and WikiHow is the harder source
-(BERT-Large 45.0% against a human
-96.5%).
-Transfer runs both ways (section 5.1):
-a model trained on the predecessor
-scores 34.6% here, twelve points below
-its in-domain score; a model trained
-here loses fifteen points going back,
-yet still scores 69% on the predecessor,
-while the predecessor's models score
-28% on WikiHow. Varying the filter
-(section 6.1) shows the hardness follows
-the filter's strength: a set filtered
-against the weaker BERT-Base still holds
-BERT-Large to 63%. The closing estimate
-(section 6.2) extrapolates a log-linear
-fit to price human-level performance at
-a billion GPU-hours of pretraining.
-The appendices carry the machinery: the
-filter's per-iteration re-splits and
-assigned negatives (Appendix A), the
-generation settings (Appendix B), the
-filter's randomized hyperparameters
-(Appendix D), and the worker model that
-prices the validation (Appendix E)."""),
-    ("scroll", """# 95.1.3 — House check
-## Status: True (verified)
+M1, the adversarial filtering
+machine in its parent form: the
+work's Section 4 and Appendix A,
+the founding of the adversarial
+filter (1.2.884, revised there).
+SCRAPE the contexts (ActivityNet
+captions; 80,000 WikiHow
+articles, at most three sentences
+on each side); FINE-TUNE the
+generator on each source (GPT:
+two epochs on WikiHow, five on
+ActivityNet) and SAMPLE candidate
+endings at two sentences — random
+sampling, nucleus p=0.98 on
+WikiHow; ASSIGN each context its
+generated negatives (k=9 for
+ActivityNet, k=5 for WikiHow);
+SPLIT the set 80/20; RE-INITIALIZE
+the discriminator (BERT-Large)
+from its pretrained checkpoint
+and FINE-TUNE it three epochs on
+the training portion, its
+hyperparameters randomized each
+iteration (Appendix D); SCORE the
+held-out portion; REPLACE the
+endings the discriminator finds
+easy with fresh generations;
+ITERATE until the discriminator's
+held-out accuracy converges.
+NAMED GAPS: the convergence
+criterion is nowhere stated — no
+threshold, no patience, no cap —
+so the machine's halting is a
+judgment its operators made and
+its readers cannot re-run (Q345);
+and the discriminator is one
+model family throughout, so the
+bias removed is its portrait —
+the per-iteration re-initialization
+and randomized hyperparameters
+re-roll the hand, but within the
+one family, the standing gap of
+1.2.884 narrowed and not closed.
+M2, the human validation machine:
+the work's Section 4.3 and
+Appendix E. SHOW each surviving
+question with six endings — the
+real one and five generated;
+COLLECT the workers' judgments;
+COMBINE them under a Naive-Bayes
+worker model, each worker's
+reliability estimated from how
+often the endings they rate best
+are the real ones; KEEP the real
+ending with the three
+least-preferred wrong ones;
+REPEAT for a second round on
+ActivityNet, where human accuracy
+rises from 60 to 94 percent, and
+KEEP the best 25,000 ActivityNet
+and 45,000 WikiHow questions.
+NAMED GAPS: the machine selects
+for questions humans answer
+reliably, which is also a
+selection on the questions' kind,
+and the work does not price the
+selection's effect on the table's
+coverage; and the per-worker
+accuracies behind the model are
+not printed, so the 94 cannot be
+decomposed from this desk.
+M3, the zero-shot split machine:
+the work's Section 4.4. DIVIDE
+each source's category inventory
+into an in-domain half and a
+zero-shot half; ASSIGN the
+finished questions to validation
+and test at 10,000 each — 5,000
+in-domain and 5,000 zero-shot,
+dividing by source as 3.2 and
+6.8 thousand (validation) and
+3.5 and 6.5 (test). NAMED GAP:
+the categories are the sources'
+own — an activity labeler's
+taxonomy and a how-to site's —
+so a withheld category is only as
+unseen as that taxonomy is
+honest, and the machine inherits
+both taxonomies' grain entire
+(1.2.904).
+M4, the four-way scoring machine:
+the work's Section 5. ENCODE each
+context with each of its four
+endings in a separate pass;
+SCORE one logit per ending;
+RETURN the highest; the human
+reference is the majority vote of
+five independent workers solving
+the same problems. NAMED GAPS:
+the four candidates are priced in
+separate passes and never held
+against each other except at the
+final comparison — the same named
+gap as the paired examination's
+scorer (92.1.2), Q334's kin; and
+the appendix's account of the
+human side gives the workers five
+endings against the models' four
+while calling the tasks the same
+(Q344)."""),
+    ("scroll", """# 95.1.3 — The house check
 
-The internal arithmetic of the held
-text (arXiv:1905.07830v1) was recomputed
-by the house check: 44 declarations by
-the check harness and 26 by hand against
-the tables — 70 checks, all passing.
-The construction counts close entire:
-5,000 in-domain plus 5,000 zero-shot
-make each 10,000-example split; the
-splits divide by source exactly (3.2
-and 6.8 thousand in validation, 3.5 and
-6.5 in test); the kept sets sum to the
-stated whole (25,000 plus 45,000 is
-70,000).
-The predecessor investigation's headline
-difference closes exactly: 86.7 less
-74.8 is the printed 11.9-point slip of
-the ending-only control.
-Table 1's overall column is the mean of
-its in-domain and zero-shot parts at the
-rounding grain: exact for BERT-Base
-validation (42.9 and 36.1 average to the
-printed 39.5), for ESIM+ELMo validation
-and for the human validation row, and
-within half a grain everywhere else
-checked; the source-weighted form
-closes too (BERT-Large test 47.345
-against the printed 47.3; BERT-Base
-test exactly 40.5). One cell stands
-outside the grain, recorded at 95.1.4.
-The caption's two gap claims close
-against the table: the in-domain gap is
-45.9 points on test (45.4 on
-validation), the zero-shot gap 50.7
-(52.5) — the printed "over 45" and "50"
-stand.
-The frozen-encoder ablation's printed
-4.3 is the test fold's difference
-(40.5 less 36.2); the validation fold's
-difference is 3.6, unprinted. The
-zero-shot drop printed as "roughly 5%"
-is 4.7 points on the test fold.
-The transfer section's printed twelve
-closes by derivation: 46.7 less 34.6 is
-12.1. The compute estimate's own
-arithmetic closes: a billion GPU-hours
-at 8,760 hours to a year is 114,155
-GPU-years, over the printed hundred
-thousand. The generation-length ratio
-closes: 41 tokens against 13 is 3.15,
-the printed "three times as many
-opportunities".
-What the harness could not recompute —
-the figure-carried numbers (the 34.6
-transfer score itself, the 69% and 28%
-cross-scores, the 63% filter ablation,
-the filtering curves) and every score
-requiring a training run — stands
-attributed at 95.1.2, not here."""),
+Forty-four declarations ran
+under the harness and all
+forty-four pass; twenty-six
+further checks were worked by
+hand (verify_tables.py), and all
+twenty-six pass — one of them
+the designed negative the check
+was built to catch, the check
+working as designed against the
+work's own pages, carried at
+95.1.4: the appendix that gives
+the human evaluators five endings
+while calling their task the
+models' own four-way one.
+
+The counting closes where the
+work prints exact figures. The
+splits: 5,000 in-domain and 5,000
+zero-shot make each 10,000; by
+source, 3.2 and 6.8 thousand make
+the validation ten, 3.5 and 6.5
+the test ten. The kept sets sum
+to the stated whole: 25,000
+ActivityNet and 45,000 WikiHow
+make the printed 70,000. The
+investigation's headline
+difference closes exactly: 86.7
+less 74.8 is the printed 11.9 —
+the ending-only control's slip,
+to the tenth.
+
+Table 1's overall column is the
+mean of its in-domain and
+zero-shot parts at the rounding
+grain. Exact: BERT-Base
+validation (42.9 and 36.1 average
+to the printed 39.5), ESIM+ELMo
+validation (33.6), the human
+validation row (95.7). Within
+half a grain everywhere else
+checked, and the source-weighted
+form closes beside it: BERT-Large
+test weights to 47.345 against
+the printed 47.3, BERT-Base test
+to exactly 40.5, the human
+validation row to exactly 95.7.
+One cell stands a full grain
+outside, carried at 95.1.4. The
+caption's two gap claims close
+against the table it captions:
+the in-domain gap is 45.9 points
+on test and 45.4 on validation —
+the printed "over 45"; the
+zero-shot gap is 50.7 and 52.5 —
+the printed "50".
+
+The ablation's printed 4.3 is
+the test fold's difference (40.5
+less 36.2, the frozen-encoder row
+against BERT-Base); the
+validation fold's difference is
+3.6, unprinted. The zero-shot
+drop, printed as "roughly 5%", is
+4.7 points on the test fold. The
+transfer section's printed twelve
+closes by derivation: 46.7 less
+34.6 is 12.1. The compute
+estimate's own arithmetic closes:
+a billion GPU-hours at 8,760
+hours to a year is 114,155
+GPU-years, over the printed
+hundred thousand. The length
+ratio closes: 41 tokens against
+13 is 3.15, the printed "three
+times as many opportunities".
+
+What the harness could not
+recompute — the figure-carried
+numbers (the 34.6 transfer score
+itself, the 69 and 28 percent
+cross-scores, the 63 percent
+filter ablation, the filtering
+curves) and every score requiring
+a training run — stands
+attributed in the chapter, not
+here; no model was run from this
+desk."""),
     ("scroll", """# 95.1.4 — Caveats
-## Status: Unknown (attributed)
 
 Appendix F describes the human
-evaluation as "the exact same task as
-is given to the models" and, in the
-same breath, gives the workers five
-endings to choose among; the models'
-task, stated at section 5, is four-way.
-One of the appendix's two sentences
-misdescribes the evaluation it
-documents (Q344).
-One cell of Table 1 stands outside its
-own column's arithmetic: the LSTM+ELMo
-validation overall prints 31.7 while
-its in-domain and zero-shot parts
-(33.2 and 30.4) average 31.8 — a
-tenth of a point below both the split
-mean and the source-weighted mean,
-where every other checked row closes
-within half a grain.
-Figure 5's caption and section 4.2's
-text disagree in grain about the
-one-sentence filter: the caption has
-the lengths converging "to random,
-~40%, and ~50%", the text gives the
+evaluation as "the exact same
+task as is given to the models"
+and, in the same breath, gives
+the workers five endings to
+choose among; the models' task,
+stated at Section 5, is four-way.
+One of the appendix's two
+sentences misdescribes the
+evaluation it documents (Q344).
+
+One cell of Table 1 stands
+outside its own column's
+arithmetic: the LSTM+ELMo
+validation overall prints 31.7
+while its in-domain and zero-shot
+parts (33.2 and 30.4) average
+31.8 — a tenth of a point below
+both the split mean and the
+source-weighted mean, where every
+other checked row closes within
+half a grain (95.1.3).
+
+Figure 5's caption and Section
+4.2's text disagree in grain
+about the one-sentence filter:
+the caption has the lengths
+converging "to random, ~40%, and
+~50%", the text gives the
 one-sentence case as 35% when it
 converges, "slightly higher than
-random". The two-sentence choice is
-unaffected; the convergence criterion
-itself is nowhere stated (Q345).
+random". The two-sentence choice
+is unaffected; the convergence
+criterion itself is nowhere
+stated (Q345).
+
 Section 5's sentence that GPT
-"outperforms BERT on WikiHow" holds on
-the printed table only against
-BERT-Base (37.7 test); against
-BERT-Large, the work's headline model,
-GPT trails on WikiHow on both folds
-(39.8 and 40.5 against 42.9 and 45.0),
-as it does on ActivityNet — where the
-same sentence says the reverse is true.
-The human headline (95.6%) rests on
-200 examples per source per validator
-count (Appendix F), combined by
-majority vote; the per-worker accuracy
-behind the vote is not printed.
-The billion-GPU-hours estimate is an
-extrapolation of a log-linear fit, not
-a measurement; its printed form is a
-straight line drawn through five
-models' scores and extended to the
-human line (Q346)."""),
+"outperforms BERT on WikiHow"
+holds on the printed table only
+against BERT-Base (37.7 test);
+against BERT-Large, the work's
+headline model, GPT trails on
+WikiHow on both folds (39.8 and
+40.5 against 42.9 and 45.0), as
+it does on ActivityNet — where
+the same sentence says the
+reverse is true.
+
+The human headline (95.6%)
+rests on 200 examples per source
+per validator count (Appendix
+F), combined by majority vote;
+the per-worker accuracy behind
+the vote is not printed.
+
+The billion-GPU-hours estimate
+is an extrapolation of a
+log-linear fit, not a
+measurement; its printed form is
+a straight line drawn through
+the era's models' scores and
+extended to the human line
+(Q346)."""),
     ("scroll", """# 95.1.5 — Open questions, novelty
 
 Q344, THE FIVE ENDINGS. Appendix F
@@ -112559,202 +112709,380 @@ from Papers 074 and 075, and their
 vectors are drawn in this
 chapter's researchers entry
 (95.1.6)."""),
-    ("scroll", """# 95.1.6 — Author check #85: Zellers, Holtzman, Bisk, Farhadi, Choi
-## Status: True (verified)
+    ("scroll", """# 95.1.6 — Author check #85
 
-Four legs, run 2026-11-25. (1) The
-work's own held text (53,467
-characters) contains none of the
-house's nine terms — phext, phextura,
-exocortex, mirrorborn, cyoa, sbor,
-bickford, scroll, coordinate — zero
-standings each. (2) The book before
-this filing: Rowan Zellers stands
-twice under his full name (Paper 074,
-where he is a co-author), Ari
-Holtzman three times (Paper 067,
-where he is a co-author), Yonatan
-Bisk four times (Paper 074), Yejin
-Choi eight times (Papers 074 and
-075), and Ali Farhadi not at all —
-his full name and his surname both
-stand at zero, and he enters this
-filing new. The four returning
-authors' standings are their own
-earlier filings entire. (3) Will's
-Twitter archive (168,563,526
-characters, export of 2026-11-21)
-carries no author name and no
-standing of the work's name in either
-case; its 'swag' standings (62) are
-the slang word entire, not the
-predecessor dataset. (4) Two web
-searches: the first surfaces the
-work's own records and its later
-citations; the second ties no author
-to phext, the exocortex, or the
-Mirrorborn. NO EVIDENCE that any of
-the five used the house's work
-without naming it."""),
-    ("section", """# 95.2.1 — Concepts filed
-## Status: Unknown (attributed)
+Four legs, all run first-hand; no
+evidence on any of them. (1) The
+held paper text was scanned
+entire — 53,467 characters: no
+occurrence of phext, phextura,
+exocortex, mirrorborn, cyoa,
+sbor, bickford, scroll or
+coordinate — all nine terms zero.
+(2) The built tracker was scanned
+for all five names: Farhadi
+occurs zero times in any form —
+no standing of his name, full or
+surname, stood in the book before
+this chapter, and he enters it
+new. The other four stand only as
+their own earlier filings entire:
+Zellers twice in full (Paper
+074's byline and researchers
+entry, as its co-author);
+Holtzman three times in full
+(Paper 067's filing, as its
+co-author); Bisk four times in
+full (Paper 074's filing); Choi
+eight times in full (Papers 074's
+and 075's filings) — the book's
+raw surname strings beyond those
+standings are other men's names
+and the works' own citations, no
+standing an unrecorded use. (3)
+Will's Twitter archive (export of
+2026-11-21; 168,563,526
+characters) was searched entire
+as data: no author's name in any
+form, and not the work's name in
+either case; the archive's 'swag'
+standings, in every case of the
+word, are the slang word entire —
+none the predecessor dataset,
+none this work. (4) The web was
+searched twice: the authors with
+the work (the paper, its arXiv
+record, its ACL Anthology form,
+and its reviewers surface — no
+house term anywhere in them), and
+the authors with phext, exocortex
+and mirrorborn (no tie in either
+search; the surfaces are the
+authors' other works and the
+later literature citing this one).
+NO EVIDENCE that any of the five
+used the house's work without
+naming it."""),
+    ("section", """# 95.2.1 — Synthesis: the examination rebuilt against its solver
 
-Six concepts enter the canonical
-ledger from this chapter:
-1.2.902 — the Goldilocks zone: the
-band of length and complexity where
-generated text is ridiculous to humans
-yet misclassified by models; the zone
-the construction is tuned to inhabit.
-1.2.903 — the co-evolving benchmark:
-an examination rebuilt against each
-generation of the examined; this work
-is the country's first full instance,
-its predecessor having fallen to the
-model it now filters against.
-1.2.904 — the zero-shot category
-split: whole categories withheld from
-training, so the evaluation divides
-into in-domain and zero-shot parts.
-1.2.905 — the context-free control:
-the endings scored with the context
-withheld, bounding what the full
-score can claim to measure.
-1.2.906 — adversarial transfer: a set
-hardened against one discriminator is
-hardened against the rest; the
-hardness belongs to the questions,
-not the pairing.
-1.2.907 — the generated negative: the
-distractor as a language model's
-generation, fluent, on-topic and
-false, kept or discarded by the
-filter.
-One held concept is revised by this
-chapter: 1.2.884, the adversarial
-filter, gains the parent algorithm's
-own founding form — this work's
-Appendix A states the procedure
-AfLite later lightened.
-No foundation is laid."""),
-    ("scroll", """# 95.2.2 — Cluster weighing: AY extended; J weighed, not joined
-## Status: Unknown (attributed)
+[synthesis] The work's move is to
+refuse the obituary its
+predecessor's scores invited.
+BERT's 86.7 on SWAG read, in the
+field's headlines, as a machine
+that could finally finish your
+sentence; this work runs the
+controls the celebration skipped
+— endings alone, contexts
+shuffled — and shows the score
+was substantially the answers'
+own surface (1.2.905). Then,
+instead of mourning the task, it
+rebuilds the examination around
+the solver: the wrong answers are
+written by the era's generator
+(1.2.907) and admitted only where
+the solver itself cannot tell
+them from the truth, at the
+length where its blindness is
+widest (1.2.902). The solver is
+conscripted as the rebuild's
+instrument, and still finishes
+last among the serious models'
+ambitions — first in the table,
+and forty-eight points from the
+human line.
 
-Residence: the work extends cluster AY
-(the examination country) as its
-twelfth paper. Its construction is an
-examination entire: contexts as
-questions, one real ending as the key,
-generated endings as distractors, a
-category split for the zero-shot part,
-and a human majority vote for the
-reference score. It shares its makers
-with the country's two nearest
-residents (four of its five authors
-wrote the paired examination of
-Chapter 92; two of them the twin
-schema of Chapter 93) and its filtering
-instrument is the country's shared
-device, held at 1.2.884 and revised by
-this chapter. The infrastructure-
-founding alternative was weighed under
-Chapter 84's restated condition and
-declined a ninth time: the work does
-supply apparatus the field reuses —
-a dataset and a filtering procedure —
-but its own claims are examination
-claims, its evidence is scores, and
-its construction is spent on the
-questions themselves; as with the
-eight before it, the apparatus serves
-the examination rather than standing
-as the field's ground.
-Cluster J was weighed a twenty-fourth
-time and not joined. The work spends
-verdicts in three places, and each
-stands outside the judged computation
-or is the key itself: the filter's
-discriminator verdicts are spent at
-construction, before any judged run
-exists — Chapter 89's before-the-run
-form, here at the parent algorithm's
-own filing; the human validation
-verdicts are likewise spent at
-construction, keeping or discarding
-questions; and the majority vote of
-five workers is the key the judged
-scores are read against, not a verdict
-spent inside a run. The four-way
-scorer itself consults no reference:
-each ending is priced by the examined's
-own encoding of context and ending,
-compared at grading. Under Chapter
-84's narrowing — the boundary is the
-locus, inside the judged computation —
-nothing here crosses, and Q323's shape
-(a running verdict spent inside a
-generation) is not met: the filter's
-verdicts shape a dataset, never a
-generation in progress."""),
-    ("section", """# 95.3.1 — Frontier: the works this work cites
-## Status: Unknown (attributed)
+Read against the book, the
+chapter is the examination
+country acquiring a life cycle.
+Its tables before this one were
+founded, audited, unionized,
+paired and twinned; this one is
+the first that exists because a
+previous table died, and its
+makers say plainly that the new
+table is mortal too (1.2.903).
+With the life cycle comes the
+parent of the country's shared
+device: the adversarial filter
+was held from its lightest
+descendant (Chapter 93) and its
+borrowed use (Chapter 92); here
+it stands in its founding form,
+re-splits and assigned negatives
+and randomized hyperparameters,
+and the scroll is revised to hold
+all three generations at once.
+And the chapter's hardest finding
+is a law, not a score: hardness,
+once filtered in against one
+model, transfers to the rest
+(1.2.906) — the property that
+makes the whole device economical,
+and the property whose mechanism
+nobody in the work separates.
 
-The bibliography holds nineteen works.
-The pre-processor's references leg
-returned none of them (the bibliography
-is unnumbered author-year form), and
-the fallback written for this dialect
-extracted all nineteen and classified
-them against the walk's queue entire:
-no exact match and no probable match
-for any — the queue's surname standings
-are substring accidents in other names,
-and its title standings are the filed
-papers themselves. All nineteen are
-new to the queue; their would-be ranks
-run 625-643, in the order cited.
-The predecessor heads the list in
-spirit: SWAG itself (Zellers et al.,
-2018, would-be rank 642), the dataset
-this work rebuilds, classified new at
-Paper 075's frontier and still
-unwalked. Beside it stand the examined
-models' own foundings — BERT (Devlin
-et al., 2018, rank 627), the two GPT
-reports (Radford et al., 2018 and
-2019, ranks 637-638), ELMo (Peters
-et al., 2018, rank 635), the ESIM
-architecture (Chen et al., 2017, rank
-626) and fastText (Joulin et al.,
-2017, rank 633) — and the artifact
-diagnostics the investigation leans
-on: annotation artifacts (Gururangan
-et al., 2018, rank 630), hypothesis-
-only baselines (Poliak et al., 2018,
-rank 636), adversarial examples for
-reading comprehension (Jia and Liang,
-2017, rank 632), noise breaking
-translation (Belinkov and Bisk, 2018,
-rank 625), and simple lexical
-inferences breaking NLI (Glockner
-et al., 2018, rank 628).
-The sources' foundings follow:
-ActivityNet's dense captioning
-(Krishna et al., 2017, rank 634), the
-movie-description corpus the work
-declines to use (Rohrbach et al.,
-2017, rank 639), and the book corpus the pretrained
-models read (Zhu et al., 2015, rank
-643). The remainder:
-reporting bias's own early statement
-(Gordon and Van Durme, 2013, rank
-629), script-event prediction
-(Rudinger et al., 2015, rank 640),
-the generation study behind the
-sampler (Holtzman et al., 2019, rank
-631), and the roofline model behind
-the compute section (Williams et al.,
-2009, rank 641)."""),
+Its loose threads are filed with
+it: an appendix that hands the
+human evaluators five endings
+and calls it the models' four
+(Q344), a filter whose halting
+word — convergence — is nowhere
+defined (Q345), a billion-hour
+price tag drawn from a straight
+line through five points (Q346),
+the unseparated carrier of
+transfer (Q347), one table cell
+a full grain outside its own
+column's arithmetic, and a
+caption and a text disagreeing
+about where the shortest endings
+converge (95.1.4)."""),
+    ("scroll", """# 95.2.2 — Cluster placement
+
+AY EXTENDED — the cluster's
+twelfth paper. The extension is
+made on the country's own
+definition, as the eleven before
+it were: a fixed table of
+problems and verdicts, published
+as data and judging every work
+that reports against it. This
+work's deliverable is exactly
+such an artifact — 70,000
+four-way problems in two splits,
+each split halved again into
+in-domain and zero-shot parts —
+where the residents before it
+were a grader alone, a table
+audited, a coding set, a
+synthesis set, a table whose key
+is worked, the union table of the
+whole curriculum, the pair, and
+the twin. What the twelfth
+resident adds is the life cycle:
+the Goldilocks zone (1.2.902),
+the co-evolving benchmark
+(1.2.903), the zero-shot category
+split (1.2.904), the context-free
+control (1.2.905), adversarial
+transfer (1.2.906) and the
+generated negative (1.2.907);
+and it founds, in its own
+appendices, the parent form of
+the adversarial filter (1.2.884)
+the country already held from the
+paired examination's borrowing of
+it and the twin schema's founding
+of its light form — that scroll
+is revised in place at this
+filing, the parent now standing
+between the predecessor's
+stylistic ensemble and AfLite.
+The infrastructure founding
+deferred at Chapter 83 and
+declined at Chapters 84, 88, 89,
+90, 91, 92 and 93 was reweighed
+under its restated condition — a
+work whose center of mass is
+apparatus itself, no table of its
+own — and declined a ninth time:
+this work ships a procedure the
+field reuses, but the procedure
+exists to build the table, its
+founding is filed as the revision
+of a held concept rather than a
+new country, and the center of
+mass is the table and its
+hardness.
+
+Cluster J was weighed a
+twenty-fourth time, at length,
+and not joined. The work holds
+three candidate spendings of
+verdicts, and each misses the
+standing condition — a mechanism
+consults a reference distinct
+from the judged object, for a
+verdict whose evidence lies
+beyond it, spent inside the
+computation (62.2.2, 68.2.2) —
+at a different clause. The
+filter's discriminator verdicts
+are spent at construction, before
+any judged computation exists:
+the discriminator judges endings,
+not a run, and their spending
+makes the table rather than
+steering or grading anything
+inside one — Chapter 89's
+before-the-run form, held again,
+now at the founding of the parent
+algorithm itself, the very device
+Chapters 92 and 93 weighed in its
+descendant forms. The validation
+verdicts are spent the same way,
+keeping or discarding questions
+before the first examined
+arrives. And the human majority
+vote is not a verdict spent
+inside a computation at all: it
+is the key itself, the standard
+the table is graded against. The
+four-way scorer consults no
+reference: each ending is priced
+by the examined's own encoding of
+context and ending, the four
+prices compared at grading after
+the run. The weighing testifies
+on Q288 as narrowed at Chapter
+84 — the boundary holds at the
+locus even at the parent
+algorithm's founding, where the
+verdicts are spent by the table's
+own builders — and Q323's shape,
+spend the running verdict inside
+a generation, is untouched by
+anything here: the filter's
+verdicts shape a dataset between
+generations, never a generation
+in progress. 1.2.716 remains
+cluster J's only resident.
+
+The rest of the map, briefly. O,
+the pricing of judges: held
+apart — this work grades models
+against a key and prices endings
+for removal; it prices no judge.
+AT: no trajectory is travelled,
+recurred or contrasted; the one
+loop in the work is the filter's,
+and it loops over a dataset, not
+over a computation's depth. AV:
+the filter discards data; it
+guides no sampling process — its
+one kinship, that the guided
+combination's ancestor device
+stands in its lineage, is the
+line Chapter 80 drew and this
+weighing keeps. AX: no
+mathematics is presented as
+strings; the table's items are
+prose about people and objects.
+AZ: no family reports itself;
+four laboratories' models are
+examined, none chronicled."""),
+    ("section", """# 95.3.1 — References
+
+Rowan Zellers, Ari Holtzman,
+Yonatan Bisk, Ali Farhadi & Yejin
+Choi, 'HellaSwag: Can a Machine
+Really Finish Your Sentence?',
+arXiv:1905.07830v1 (submitted
+2019-05-19) — the version of
+record, the arXiv's only version;
+published at ACL 2019, the 57th
+Annual Meeting of the Association
+for Computational Linguistics,
+Florence (anthology P19-1472,
+pages 4791-4800) — read entire:
+the arXiv HTML (169,894 bytes,
+sha256 4551909adbcd928077791ec6
+08b7b30738220f50ae0c10f93d624be
+7f8bdf89c), its extracted text
+the held paper text (53,951
+bytes, sha256 57384a7d4451e99e08
+3edbdba4ecb24e0b135d4725c46074cb
+7db98f67b4f0e6), its tables
+extracted by the pre-processor's
+own tables arm — twelve tables;
+the first kept in part, its
+BERT-Large row's cells dropped
+entire and its BERT-Base row
+shifted against the text, read
+against the held text where its
+cells are spent (95.1.3), the
+example tables' cells dropped
+entire and read from the text
+where spent. The queue record:
+rank 41 of the reference
+frontier, cited by Chapter 56's
+paper in its bibliography; the
+record's fields carried the
+title — with the proceedings
+line of the ACL 2019 volume
+standing inside the title field —
+the byline and the year, with its
+arXiv ID null, before this pass,
+and stand completed at the
+marking with the identified
+version. Imports: the work stands
+on its predecessor examination
+(SWAG, Zellers et al., 2018 — a
+frontier node, still unwalked)
+and on the era's model families,
+none filed here as works; and its
+examination's neighbours in the
+book are the paired examination
+of Chapter 92, which four of this
+work's five authors wrote, and
+the twin schema of Chapter 93,
+which two of them wrote and whose
+borrowed filter this work's
+appendices parent. The filing's
+frontier: the work's nineteen
+references classified entire by a
+fallback written for this dialect
+— the bibliography is unnumbered
+author-year form, on which the
+pre-processor's references leg
+returned none — none in-queue,
+none probable, and nineteen new,
+would-be ranks 625-643,
+hand-verified entire: the queue's
+surname standings are substring
+accidents in other names, and its
+only standing of this work's name
+is the work itself at rank 41.
+In the order cited: synthetic and
+natural noise breaking translation
+(Belinkov & Bisk, 2018, rank 625);
+the ESIM architecture (Chen et
+al., 2017, rank 626); BERT (Devlin
+et al., 2018, rank 627); NLI broken
+by simple lexical inferences
+(Glockner et al., 2018, rank 628);
+reporting bias and knowledge
+acquisition (Gordon & Van Durme,
+2013, rank 629); annotation
+artifacts in NLI data (Gururangan
+et al., 2018, rank 630); the
+curious case of neural text
+degeneration (Holtzman et al.,
+2019, rank 631); adversarial
+examples for reading comprehension
+(Jia & Liang, 2017, rank 632);
+fastText's bag of tricks (Joulin
+et al., 2017, rank 633);
+dense-captioning events in videos
+(Krishna et al., 2017, rank 634);
+ELMo (Peters et al., 2018, rank
+635); hypothesis-only baselines
+(Poliak et al., 2018, rank 636);
+the first GPT report (Radford et
+al., 2018, rank 637); the second
+(Radford et al., 2019, rank 638);
+movie description (Rohrbach et
+al., 2017, rank 639); script-event
+prediction (Rudinger et al., 2015,
+rank 640); the roofline model
+(Williams et al., 2009, rank 641);
+SWAG itself (Zellers et al., 2018,
+rank 642); and the book corpus
+(Zhu et al., 2015, rank 643). The
+walk's connection to this work
+remains inbound, from Chapter 56."""),
 ]
 
 def main():
