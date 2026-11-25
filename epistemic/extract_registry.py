@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "443c88d7c3aa6db80aec628d3af1c881e79b816ec18553d6dc381ce6a963baf7"
+EXPECTED_SHA = "f5805e90dde2d9bdf7f47c52fb057350d6e3bd4d06ac1b80cb57e6bb32907b32"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -3734,6 +3734,85 @@ OVERRIDES = {
         "being the work, the institutions and "
         "namesakes entire)",
     ),
+    "1.1.1/1.1.1/103.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 085, run by Emise "
+        "2026-11-25: the held text (120,766 bytes -- the "
+        "arXiv HTML of the version of record, fetched "
+        "once and extracted whole) recomputed and "
+        "searched by declaration through the house "
+        "pre-processor's check harness (p086.check -- "
+        "fifty declarations, fifty pass: the text "
+        "stamping its own version on its first page; "
+        "the two authors and their addresses closing; "
+        "the citing chapter's held text spending the "
+        "work once for the Borel lemma and citing it "
+        "in journal form, J. Funct. Anal. 280 (2021), "
+        "Paper No. 108817; the census reading the "
+        "work's introduction and seven numbered "
+        "sections back as its section map; the "
+        "filing's sums closing -- four in-queue and "
+        "twenty-eight new references making the "
+        "bibliography's thirty-two, the concept ledger "
+        "at nine hundred sixty-one, the registry at "
+        "two thousand two hundred fifteen; the queue "
+        "standing preserved at 624 records, rank 54 "
+        "still queued and cited by Chapter 54 alone) "
+        "-- and by hand (verify_hand.py, fifty-one "
+        "checks: the section heads each standing "
+        "exactly once; the designed items at their "
+        "measured counts, quoted byte-exact from the "
+        "text; the bibliography's thirty-two entries "
+        "parsed by the refs leg, which worked on the "
+        "numbered dialect; the frontier hand-verified "
+        "entire against the queue, the tool's own "
+        "classification corrected on four of "
+        "thirty-two; the authors' tracker standings; "
+        "the correction's trace standing in the "
+        "acknowledgements) -- with six designed items "
+        "carried in the chapter as the text's own "
+        "slips and artifacts, filed and not resolved "
+        "(the name Frobenius misspelled 'Frobenious' "
+        "three times against six correct standings; "
+        "'a liner family' for a linear family; 'the "
+        "Schwartz indued representation' for induced; "
+        "'If fact' for In fact; 'non-necessary "
+        "Hausdorff' for non-necessarily; and one raw "
+        "citation artifact, an unrendered 'bibref' in "
+        "Proposition 7.11's proof, an artifact of the "
+        "held HTML form) -- as recorded at 103.1.3, "
+        "the proofs themselves attributed to their "
+        "authors, no solver run from this desk",
+    ),
+    "1.1.1/1.1.1/103.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 085, run by Emise "
+        "2026-11-25 under charter rule 15: the held "
+        "text scanned entire (120,766 bytes; no "
+        "'phext', 'phextura', 'exocortex', 'mirrorborn', "
+        "'cyoa', 'sbor', 'bickford', 'scroll' or "
+        "'coordinate' -- all zero); the built tracker "
+        "scanned for the authors' full names "
+        "('Yangyang Chen' and 'Binyong Sun' nowhere -- "
+        "both new to the book; the work standing in "
+        "the book before its filing as 'Chen-Sun' "
+        "once, at Chapter 101's frontier record, and "
+        "as the Schwartz homologies inside Q375; the "
+        "bare surname 'Sun' thirty-one times, every "
+        "one another person); Will's Twitter archive "
+        "searched entire as data (neither author's "
+        "name, nor 'Schwartz homology', nor 'Nash "
+        "group', nor 'Jiangnan', nor 'Zhejiang' "
+        "anywhere); the web searched for this check "
+        "(the work by its exact title -- its arXiv "
+        "record first -- and the authors' names with "
+        "phext, exocortex and mirrorborn: no tie of "
+        "any kind, the returns being the work's "
+        "record, scholarly mirrors and namesakes "
+        "entire)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -4086,6 +4165,7 @@ CHAPTER_SOURCE = {
     100: "Paper 082 (Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, submitted 2026-06-04)",
     101: "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)",
     102: "Paper 084 (Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, revised 2021-08-25)",
+    103: "Paper 085 (Chen & Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, revised 2026-09-11)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -4293,6 +4373,8 @@ def concept_source(scroll_no):
         return "Paper 083 (Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, submitted 2026-11-20)"
     if scroll_no <= 953:
         return "Paper 084 (Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, revised 2021-08-25)"
+    if scroll_no <= 961:
+        return "Paper 085 (Chen & Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, submitted 2019-01-03)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -4593,6 +4675,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/102.1.1": "Paper 084 delta: the comparison-theorem paper (Li, Liu & Yu) -- the work the queue carried only as a mention (rank 53, m:liu||2021, 'Liu et al.', 2021, cited by Chapter 54), identified on the held records entire as Chapter 54's bibliography entry [LLY21], spent in its body at line 161 for a direct proof by distributions, and filed at its source: Casselman's comparison theorem at the minimal parabolic, proved by tempered E-distributions alone with no completion taken -- the closedness theorem removing the closure bar beside it, the Casselman-Jacquet module as the locally nilpotent part, its exactness on the Bruhat sequences, its regular-density form on a cell, the transversal degree and Bruhat filtrations it descends, and the scalar comparison on a nilpotent homogeneous space -- seven concepts (1.2.947-1.2.953), no held concept revised (1.2.495, 1.2.504, 1.2.505, 1.2.507 and 1.2.508 weighed and held: each states its own paper's construction truly; this work's constructions are the ancestors those scrolls point to), no foundation laid, cluster AR extended (its fourth paper; the prior case Chapter 54's founding proof named in its first concept's closing clause, filed at last), cluster J weighed a thirty-first time and not joined (functors that transform their object, isomorphisms proved rather than consulted; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a fifteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 102.1.3 -- forty-six declarations, forty-six pass, and forty-nine hand checks beside them; the author check at 102.1.6), queue rank 53 of the reference frontier, leg 47 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v2, revised 2021-08-25; the citing chapter cites the journal form, Represent. Theory 25 (2021), 994-1020), held whole, the held scope stated at 102.1.1 -- the same work standing queued at rank 55 under its bibliography key, untouched, to resolve as this filing's duplicate when reached",
     "1.1.1/1.1.1/102.1.3": "Paper 084 house check: the held text recomputed by Emise on 2026-11-25 (forty-six declarations through the house pre-processor, forty-six pass -- the version self-stamped on the text's first page, the authors and addresses closing, the identification closing in the citing chapter's held text (the mention's only Liu work, the bibliography's journal form, the body's spend at line 161), the census's section map closing, the bibliography's twenty-two closing as nine in-queue and thirteen new, the queue preserved with rank 53 queued and rank 55 untouched; and the hand checks -- the eight designed items standing exactly once each, the refs leg's parse, the frontier hand-verified entire, the authors' standings) -- with the check working as designed against the work's own text: eight apparent slips standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
     "1.1.1/1.1.1/102.1.6": "Paper 084 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; two authors new to the book as researchers (Ning Li and Gang Liu, their full names standing nowhere in the built tracker before this filing), entered fresh at 1.5.6, not drawn; the third, Jun Yu, already standing as Paper 036's co-author -- a repeat check, run entire -- an author of a filed work who is also an author of that work's cited foundation and of the prior case both of them cite",
+    "1.1.1/1.1.1/103.1.1": "Paper 085 delta: the Schwartz-homology paper (Chen & Sun) -- the work the queue carried as a bibliography record (rank 54, w:chen|2021, its authors standing as initials, cited by Chapter 54), identified as Chapter 54's bibliography entry [CS21], spent in its body once for Borel's lemma beneath the orbit filtration's normal-symbol sequence, and filed at its source: Schwartz homology as the derived coinvariants of the category of smooth Frechet representations of moderate growth, standing on the coinvariant identity for Schwartz functions, computed by Shapiro's lemma over the Schwartz sections of tempered vector bundles, and spent by the automatic extension theorems through Borel's lemma -- the very propositions the citing chapter spends -- with the finite-dimensional vanishing criterion beneath them -- eight concepts (1.2.954-1.2.961), no held concept revised (1.2.496, 1.2.498 and 1.2.505 weighed and held: each states its own paper's construction truly; the Borel facts beneath the third are cited to this work by the citing text, not restated by the held scroll), no foundation laid, cluster AR extended (its fifth paper; the homological substrate the cluster's four papers presuppose, and the family Q375 names from inside Paper 083's chapter), cluster J weighed a thirty-second time and not joined (functors that transform their object, identifications proved rather than consulted; the extension criterion checks the object's own boundary data, proved not consulted; no reference consulted for a verdict spent inside a judged computation; no testimony on Q288, Q323 untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined a sixteenth time under Chapter 84's restated condition, two claims by receipt (the house check at 103.1.3 -- fifty declarations, fifty pass, and fifty-one hand checks beside them; the author check at 103.1.6), queue rank 54 of the reference frontier, leg 48 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v2, revised 2026-09-11, the authors' corrected version -- mistakes in Theorem 1.15 and Proposition 7.11 of the published version fixed there, three theorems slightly improved; the citing chapter cites the journal form, J. Funct. Anal. 280 (2021), Paper No. 108817), held whole, the held scope stated at 103.1.1 -- the concept ledger reaching 961 canonical concepts, across the 960 line set by Restructuring Pass #44, Pass #45 standing due before Paper 086",
+    "1.1.1/1.1.1/103.1.3": "Paper 085 house check: the held text recomputed by Emise on 2026-11-25 (fifty declarations through the house pre-processor, fifty pass -- the version self-stamped on the text's first page, the authors and addresses closing, the citation closing in the citing chapter's held text (the body's single spend for the Borel lemma, the bibliography's journal form, Propositions 8.2 and 8.3 standing in the held text as Borel's lemma under their own sentences), the census's section map closing, the bibliography's thirty-two closing as four in-queue and twenty-eight new, the queue preserved with rank 54 queued and cited by Chapter 54 alone; and the hand checks -- the section heads each standing once, the designed items at their measured counts, the refs leg's parse, the frontier hand-verified entire, the authors' standings, the correction's trace in the acknowledgements) -- with the check working as designed against the work's own text: six designed items standing in it, quoted byte-exact and filed unresolved, none touching a filed claim; the proofs attributed, the check verifying the record of the claims and not the mathematics",
+    "1.1.1/1.1.1/103.1.6": "Paper 085 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book as researchers (Yangyang Chen and Binyong Sun, their full names standing nowhere in the built tracker before this filing), entered fresh at 1.5.6, not drawn; the work itself already standing in the book as a frontier record at Chapter 101 and as the theory inside Q375 -- the citing cluster's own question naming this filing's subject before the walk reached it",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -4813,6 +4898,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/101.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'sbor' and 'scroll' — all zero, 'coordinate' thirty-five times in the mathematical sense; the built tracker scanned for the author's full name — seven standings, all inside Paper 036's chapter; Will's Twitter archive searched entire as data — neither the name nor 'Casselman' nor 'Jacquet'; the web searched for this check, the work by its exact title and the author's name with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/102.1.3": "Emise's own recomputation of 2026-11-25 over the held text (93,953 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 102.1.3 of the built phext",
         "1.1.1/1.1.1/102.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'bickford', 'scroll' and 'coordinate' — all zero, 'sbor' once, inside the surname Osborne in the bibliography; the built tracker scanned for the three full names — 'Ning Li' and 'Gang Liu' nowhere, both new to the book; 'Jun Yu' twenty times, all inside his own filings' chapters, and the work three times as 'Li-Liu-Yu'; Will's Twitter archive searched entire as data — no author's name, and neither 'Casselman' nor 'comparison theorem'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
+        "1.1.1/1.1.1/103.1.3": "Emise's own recomputation of 2026-11-25 over the held text (120,766 bytes, the arXiv HTML of the version of record fetched once and extracted whole), the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_hand.py, recorded at 103.1.3 of the built phext",
+        "1.1.1/1.1.1/103.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held text scanned entire for 'phext', 'phextura', 'exocortex', 'mirrorborn', 'cyoa', 'sbor', 'bickford', 'scroll' and 'coordinate' — all zero; the built tracker scanned for the two full names — 'Yangyang Chen' and 'Binyong Sun' nowhere, both new to the book; the work standing as 'Chen-Sun' once and inside Q375; Will's Twitter archive searched entire as data — no author's name, and neither 'Schwartz homology' nor 'Nash group'; the web searched for this check, the work by its exact title and the authors' names with phext, exocortex and mirrorborn — no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

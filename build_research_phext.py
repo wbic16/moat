@@ -123093,7 +123093,7 @@ stands as the check's standard form:
 NO EVIDENCE — recorded as the state
 of the record, not as a fact about
 the authors."""),
-    ("section", """# 103.2.1 — Synthesis: the cluster's homological substrate, held at its source
+    ("section", """# 103.2.1 — Synthesis: the cluster's homological substrate, held at its source, filed [synthesis]
 
 Five filings in, the representation-
 theory cluster has a shape the walk
