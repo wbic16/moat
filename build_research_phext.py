@@ -31491,6 +31491,21 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+The counts at the drawing of Paper 048
+(2026-11-24): the phext stands at 1,570
+entries — True 563 (445 by stipulation,
+118 by verification), Unknown 998 (895
+attributed, 60 synthesis, 41 open, 2 by
+estimate), False 2, Fiction 7 — 658
+canonical concepts, 372 foundations, 114
+defined words, 214 state machines held
+(185 stated, 29 inferred), 230 named
+researchers and three companies, 56
+author checks, Q226-Q229 opened at this
+taking-in (questions stand open at
+Q229), and cluster AT extended
+(1.2.647-1.2.658).
+
 The counts at the drawing of Paper 047
 (2026-11-24): the phext stands at 1,549
 entries — True 561 (445 by stipulation,
@@ -32565,6 +32580,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/64.1.6 — Paper 046 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three authors or the work, and Weihao Liu stands in the book already as Paper 038's lead author — this is his second filing [verified]
 - 1.1.1/1.1.1/65.1.3 — Paper 047 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (eighty scripted checks, seventy-six exact: Table 2's sixteen row averages and every printed gain; the Table 3, Table 5 and Table 9 identities; Table 10's GSNR directions; Table 1's GRPO row and relative cost; Appendix A.9's exhibited computations; the four failures -- Appendix A.6's two-loop prose delta against its own table, Table 1's RLTT row against its own total, the 10.0% headline against both its bases, and Appendix A.3's variation claim on MBPP -- caveats at 65.1.4) [verified]
 - 1.1.1/1.1.1/65.1.6 — Paper 047 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three names or the work; the book's Williamses are two other people, and the queue record's third name is not an author of the version filed [verified]
+- 1.1.1/1.1.1/66.1.3 — Paper 048 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (forty-nine scripted checks, forty-six exact: the architecture's depth, width and parameter identities; the run's AFU, fleet, step and token arithmetic; Table 5's delta column and the Table 1/Table 4 cross-identities; the 4.96 ratio under the '5 times' claim; Section 5.2's comparisons; the EMA direction; Table 6's roundings; the three failures -- the learning rate printed three ways, the appendix's exaFLOP unit, and Section 6.1's 'standard' score against its own table -- caveats at 66.1.4) [verified]
+- 1.1.1/1.1.1/66.1.6 — Paper 048 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the nine authors or the work; Geiping stands in the book as a cited name only, and the book's Jain is Saksham Jain, a different person [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -33217,6 +33234,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.644 — Concept: early-loop competence. Paper [attributed]
 - 1.1.1/1.1.1/1.2.645 — Concept: decode-budget robustness. [attributed]
 - 1.1.1/1.1.1/1.2.646 — Concept: controlled confidence. Paper [attributed]
+- 1.1.1/1.1.1/1.2.647 — Concept: Huginn. The first [attributed]
+- 1.1.1/1.1.1/1.2.648 — Concept: sampled-depth training. The [attributed]
+- 1.1.1/1.1.1/1.2.649 — Concept: the log-normal Poisson depth [attributed]
+- 1.1.1/1.1.1/1.2.650 — Concept: truncated backpropagation [attributed]
+- 1.1.1/1.1.1/1.2.651 — Concept: path independence. The [attributed]
+- 1.1.1/1.1.1/1.2.652 — Concept: recurrence collapse. The [attributed]
+- 1.1.1/1.1.1/1.2.653 — Concept: the convergence exit. [attributed]
+- 1.1.1/1.1.1/1.2.654 — Concept: KV-cache sharing across [attributed]
+- 1.1.1/1.1.1/1.2.655 — Concept: state carryover. The [attributed]
+- 1.1.1/1.1.1/1.2.656 — Concept: self-speculative decoding by [attributed]
+- 1.1.1/1.1.1/1.2.657 — Concept: latent trajectory geometries. [attributed]
+- 1.1.1/1.1.1/1.2.658 — Concept: materialized parameters. The [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -33561,6 +33590,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/65.2.1 — 65.2.1 — The standoff [attributed]
 - 1.1.1/1.1.1/65.2.2 — NEIGHBOURING CLAIMS HELD APART. [attributed]
 - 1.1.1/1.1.1/65.3.1 — 65.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/66.1.1 — Paper 048 delta: Huginn -- the recurrent trajectory pretrained into existence at scale (Geiping et al., arXiv:2502.05171) -- twelve concepts (1.2.647-1.2.658), no revision of held concepts, cluster AT extended (its ninth paper; the cluster's substrate, filed last of the nine in the walk's order and first in the field's), no foundation, no word coined, the J crossing condition of 62.2.2 weighed at 66.2.2 and not crossed (the convergence exit reads only the trajectory's own successive states and returns stop-or-continue, not a verdict; the speculative verifier is the same trajectory deepened), no restructuring pass due (658 concepts, short of the 660 line; Paper 057 not reached), two claims by receipt (the house recomputation of the paper's printed arithmetic at 66.1.3; the author check at 66.1.6), a network taking-in (rank 13 of the reference frontier; the queue record carried the identifier alone), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/66.1.2 — 66.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/66.1.4 — 66.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/66.1.5 — QUESTIONS. Q226, the halting-truth [attributed]
+- 1.1.1/1.1.1/66.2.1 — 66.2.1 — The ground arrives last [attributed]
+- 1.1.1/1.1.1/66.2.2 — 66.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/66.3.1 — 66.3.1 — References and imports [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
