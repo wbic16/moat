@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v73 (after Paper 059, 2026-11-25)
+# World-model narrative — v74 (after Paper 060, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2640,6 +2640,31 @@ in-pass. The paper's printed
 arithmetic was recomputed entire:
 twenty-seven declarations,
 twenty-seven exact.
+
+Paper 060 — Yang, Lee, Nowak &
+Papailiopoulos, 'Looped Transformers
+are Better at Learning Learning
+Algorithms' (arXiv:2311.12424v3),
+filed as Chapter 78. The ancestor of
+the looped line, filed after its
+descendants: one block, looped on its
+own output with the prompt re-injected
+at every step, trained on a window of
+its last iterates until the loop
+itself is a learning algorithm and
+its settled iterate is the fit. Seven
+concepts (1.2.784-1.2.790), one
+foundation (1.3.376), one held concept
+grounded in its source (1.2.680);
+cluster AT extended to fourteen
+papers; cluster J weighed and not
+joined — nothing in the loop renders
+a verdict. Restructuring Pass #37
+fell due at the filing — Paper 060
+was its own trigger — and was run
+in-pass. The paper's printed
+arithmetic was recomputed: ten
+declarations, ten exact.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3849,6 +3874,11 @@ Paper 059 — Karras et al., 'Guiding
 a Diffusion Model with a Bad Version
 of Itself', arXiv:2406.02507v3 —
 Chapter 77.
+
+Paper 060 — Yang et al., 'Looped
+Transformers are Better at Learning
+Learning Algorithms', arXiv:2311.12424v3 —
+Chapter 78.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5667,11 +5697,111 @@ entire — twenty-seven declarations,
 twenty-seven exact — and its author
 check found no evidence. Per author:
 True +1, Unknown +12.
+
+Paper 060 (Yang, Lee, Nowak &
+Papailiopoulos, the learned learning
+algorithm) entered seven concepts
+(1.2.784-1.2.790), one foundation
+(1.3.376) and four questions
+(Q275-Q278), and revised one held
+concept (1.2.680 — this paper's own
+device, grounded in its source at
+last); its house check recomputed the
+paper's printed arithmetic — ten
+declarations, ten exact — and its
+author check found no evidence of use
+without naming, the documented
+contact with the second author
+standing as recorded since Paper 043.
+Per author: True +1, Unknown +11.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #37 (2026-11-25; Paper 060
+filing; paper-count trigger — Paper
+060 was itself the trigger set at
+Pass #36): merges weighed, five, and
+held apart, each on its record.
+(i) 1.2.680, input injection, into
+1.2.594, the input-injected
+recurrence — REWEIGHED on the device's
+source paper arriving (Chapter 78)
+and held apart again, on Pass #31's
+grounds strengthened: the source
+paper spends the device in a decoder
+trained from scratch, its prompt
+re-presented to a block learning an
+algorithm; LOTUS spends it inside a
+recurrence over a padded latent
+prefix, a different construction over
+different states. The device is
+general, the constructions are two,
+and the book keeps the general scroll
+— revised at this filing to stand on
+its source — beside the construction.
+(ii) 1.2.786, the fixed point past
+the training horizon, into 1.2.742,
+the depth-extrapolation split:
+Ouro's split is a property of exit
+depths in a pretrained language
+model — where knowledge stops and
+manipulation continues; Yang's fixed
+point is the convergence of a trained
+solver's iterate inside its training
+distribution. One is where a stack
+may be exited, the other is whether
+an iterate settles; a loop can settle
+without any depth split, and a stack
+can split without settling.
+(iii) 1.2.789, monotone refinement of
+the iterate, into 1.2.786: refinement
+is a property of the trajectory's
+contents — the probes decode better
+step by step; the fixed point is a
+property of its end — the iterate
+stops moving. Neither entails the
+other: a loop could converge to a
+point its probes never refine toward
+(a memorized answer, arrived at
+whole), and LOTUS's steps refine
+toward targets they are not claimed
+to settle at.
+(iv) 1.2.787, loop budget as a
+difficulty measure, into 1.2.785, the
+truncated loss window: the window is
+a training device — a way of charging
+a loss; the budget pair as a measure
+is a claim about tasks, readable by
+anyone comparing two problems'
+demands on this architecture, most of
+whom will never train the loop.
+Filing the measure inside the device
+would hide the paper's one proposal
+to the field inside its method.
+(v) 1.2.788, the loop's simplicity
+bias, into 1.2.784, the learned
+learning algorithm: the bias is the
+distance between the learned
+algorithm and the true one — the true
+solver has no preference among
+near-fitting solutions, the learned
+one does — and it appears only under
+shift, where the emulation claim
+itself lapses. Merging would file the
+counter-evidence inside the claim it
+limits. Splits: none — no concept of
+the seven carries two claims that
+pull apart; 1.2.784 holds the
+emulation claim whole, its boundary
+stated inside it as its authors
+stated it. Retired: none. The
+standoff companions at 1.5.4 stand at
+77. State machines after Paper 060:
+240 (203 stated, 37 inferred). Next
+restructuring pass due at Paper 065
+or 820 canonical concepts.
 - Pass #36 (2026-11-25; Paper 059
 filing; concept-count trigger — 783
 canonical concepts crosses the 780
@@ -6480,7 +6610,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (783 canonical concepts after Paper 059)
+CLUSTERS (790 canonical concepts after Paper 060)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9220,6 +9350,39 @@ the Jensen-Shannon divergence
 (1.3.366) and the plausibility
 constraint were already held.
 
+Paper 060 extends the cluster (Chapter
+78): 1.2.784 the learned learning
+algorithm; 1.2.785 the truncated loss
+window; 1.2.786 the fixed point past
+the training horizon; 1.2.787 loop
+budget as a difficulty measure;
+1.2.788 the loop's simplicity bias;
+1.2.789 monotone refinement of the
+iterate; 1.2.790 the iteration–layer
+exchange rate. The cluster's
+fourteenth paper, and its ancestor:
+the 2023 construction the modern line
+was built from — one block looped on
+its own output, the prompt re-injected
+at every step, the loss windowed to
+the last iterates — filed after the
+descendants it made possible (LoopCD
+read its trajectory, LOTUS spent its
+device, Huginn and Ouro pretrained
+its shape). Where the descendants
+iterate a state of thought, the
+ancestor iterates a solution estimate,
+and its fixed point holds a fit, not
+a thought; its probing names what its
+iterates contain, and its iterations
+are trained as exits — the recurrence
+side of the depth-axis question
+(Q252, Q277). Standoff map for the
+extension (1.2.784-1.2.790): one new
+foundation (1.3.376, fixed-point
+iteration); the extension stands on
+1.2.680, 1.2.594 and 1.3.376.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -11568,6 +11731,29 @@ open web ties neither the authors
 nor the title to phext; the web's
 one Bickford is Douglas Bickford,
 another man.
+
+Paper 060 (Yang, Lee, Nowak &
+Papailiopoulos, the learned learning
+algorithm): no evidence found of use
+without naming — the held paper is
+clean on all nine terms ('coordinate'
+three times, the decision tree's
+branching coordinate and its
+evaluation), the built tracker holds
+neither Nowak nor Papailiopoulos
+before this chapter and 'Liu Yang'
+not at all, the Twitter archive holds
+the three new authors not at all, and
+the open web ties none of the four to
+phext. For the second author the
+record carries its standing
+exception: Kangwook Lee is a
+returning author (Papers 043, 050),
+and Will's two tweets to him — the
+second naming phext itself — stand
+documented since Paper 043: contact,
+offered openly by Will, with no
+uptake, citation or use anywhere.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -28155,6 +28341,19 @@ another construction; filed here as the
 general device, and the merge weighed
 and held apart at Restructuring Pass
 #31.
+
+Revision, 2026-11-25 (Paper 060): the
+device's source paper is now filed
+(Chapter 78) — Yang, Lee, Nowak &
+Papailiopoulos, where the form is
+Y(t+1) = M(Y(t) + P), spent by a
+decoder trained from scratch, and the
+ablation is the paper's Figure 3:
+without the injection the loop
+diverges past its trained horizon,
+the input's influence fading with
+every step. The device's ground now
+stands in the book beside its uses.
 # 1.2.681 — the length-independent step
 
 The unit Paper 050's training aims to
@@ -30718,6 +30917,192 @@ object in its cheapest form: a past
 state of a training run, re-read as
 a second model. (Paper 059,
 Chapter 77.)
+# 1.2.784 — the learned learning algorithm
+
+The object Yang et al. train for
+(Paper 060): a looped transformer
+whose iterations are a learning
+algorithm — the loop does not merely
+emit a prediction but performs, over
+the prompt's examples, the iterative
+fitting a classical solver performs:
+for linear regression, a
+gradient-descent-shaped walk toward
+the least-squares solution, the
+answer read off the settled iterate.
+The fixed point of the loop is the
+fit (1.2.786); the training that
+installs the algorithm is the
+truncated loss window (1.2.785). The
+claim is filed with its boundary,
+which its authors state themselves:
+within the training distribution the
+loop emulates the algorithm; outside
+it, the emulation fails in ways a
+true algorithm's would not — the
+loop has learned the algorithm's
+behaviour on the data it was raised
+on, not the algorithm entire (Q275).
+The cluster's other loops iterate a
+state of thought; this one iterates a
+solution estimate, and its iterations
+are supervised as exits (Q277).
+(Paper 060, Chapter 78.)
+# 1.2.785 — the truncated loss window
+
+The training device of Yang et al.
+(Paper 060, Equation 1): with b the
+training loop count and T the window,
+the loss is charged only on the last
+T iterates — t from b0 = max(b - T, 0)
+to b — averaged over all prompt
+prefixes; the loop's early wandering
+is free, only its arrival is graded.
+Two pressures set the pair: b must be
+large enough that the loop learns to
+settle rather than to stop (1.2.786),
+and T trades memory — the window is
+what backpropagation must hold —
+against stability, a too-large window
+destabilizing training without
+regularization. The device is
+borrowed from truncated
+backpropagation through time, and the
+paper's practice pairs it with
+b-scheduling: b grows over the course
+of training and the window slides
+from [1, T] to [b - T, b], a schedule
+the paper declines to call a
+curriculum, since its early window is
+the harder one to fit. (Paper 060,
+Chapter 78.)
+# 1.2.786 — the fixed point past the training horizon
+
+The phenomenon Yang et al. train for
+(Paper 060): a looped transformer
+trained for b iterations whose
+iterate settles before b and then
+stays — run past the trained horizon
+at inference, the solution neither
+improves nor deteriorates, a fixed
+point of the learned map (foundation
+1.3.376). The settling is a product
+of the loss (1.2.785), which requires
+the target to be matched within b
+steps, and it saturates early: the
+fixed point is typically reached
+before the horizon that trained it,
+and a larger b past that point buys
+no faster arrival. Without input
+injection (1.2.680) the same training
+diverges past the horizon (the
+paper's Figure 3) — the fixed point
+is the pair's achievement, not the
+loop's alone. Its boundary is the
+training distribution: under a
+scaling shift the settled solution is
+the wrong one, held with the same
+stability. (Paper 060, Chapter 78.)
+# 1.2.787 — loop budget as a difficulty measure
+
+Yang et al.'s proposal (Paper 060,
+Section 6): the minimal pair (b, T) —
+training loop count and loss window
+(1.2.785) — at which a looped
+transformer finds a fixed point that
+survives past its horizon (1.2.786)
+prices the task's difficulty for the
+transformer. The paper's own table of
+the measure: linear regression needs
+(20, 15); sparse linear regression
+(20, 10); decision trees (70, 15); a
+2-layer ReLU network only (12, 5).
+The measure is the transformer's
+own, not the task's: the network
+class carries 2,100 parameters
+against linear regression's 20 and
+needs the smaller budget — a
+counterexample the paper prints
+inside its own proposal, and leaves
+standing (Q276). What the budget
+prices, if not the function's size,
+is the depth of iteration the fit
+demands of this architecture.
+(Paper 060, Chapter 78.)
+# 1.2.788 — the loop's simplicity bias
+
+A property of the trained loop in
+Yang et al. (Paper 060): under
+distribution shift the looped
+transformer favours simpler solutions
+than the unlooped transformer trained
+on the same task family. The bias is
+an advantage where the truth is
+simple — skewed-covariance inputs
+handled better, the double-descent
+peak damped as if by slight
+regularization, sparse regression
+beaten at few samples against the
+Lasso itself — and a liability where
+the shift is one of scale: inputs
+scaled by three, the loop
+underperforms the stack it otherwise
+matches. The bias belongs to the
+loop, not to the task: it is the
+fixed point's preference among
+near-fitting solutions, and it marks
+a distance between the learned
+algorithm (1.2.784) and the true one,
+which has no such preference.
+(Paper 060, Chapter 78.)
+# 1.2.789 — monotone refinement of the iterate
+
+The probing result of Yang et al.
+(Paper 060, Section 5.3): train a
+probe on each iterate to recover the
+task's sufficient statistics — X^T y,
+the gradient component, and w_ols,
+the least-squares solution — and the
+looped transformer's iterates decode
+them steadily better, iteration by
+iteration, while the standard
+transformer's layers decode best near
+the tenth layer and then shift their
+focus to other statistics. An
+iteration, in this evidence, is a
+refinement of one estimate; a layer
+is a stage that hands off. The
+asymmetry is the paper's deepest
+datum about what looping changes, and
+it is the recurrence side of the
+book's depth-axis question: the
+loop's inner states behave as exits
+in training (1.2.785) and as
+refinements in content (Q252, Q277).
+(Paper 060, Chapter 78.)
+# 1.2.790 — the iteration–layer exchange rate
+
+Yang et al.'s measurement (Paper 060,
+Section 5.3): a looped transformer
+needs more iterations than the layer
+count of the standard transformer it
+matches — one layer looped some
+twenty times for an eight-layer
+stack's performance — so an iteration
+is worth less than a layer, and the
+exchange rate is set by the task and
+the training (1.2.785), not by the
+architecture alone. Adding layers to
+the looped block buys convergence
+speed, not a different fixed point;
+holding the block at one layer and
+raising the count buys the same
+arrival more slowly. The cluster's
+other papers price the loop in other
+currencies — tokens, exits, prefixes;
+this is the exchange rate against
+depth itself. (Paper 060, Chapter
+78.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -31028,6 +31413,9 @@ by its own equations and by the
 concepts at 1.2.776-1.2.778 — the
 book's ground here was laid at
 Chapter 63 and is not re-laid.
+Added with Paper 060 (2026-11-25):
+foundation 1.3.376 — fixed-point
+iteration.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -35680,6 +36068,28 @@ above the bare characters, exactly
 where a definition stops being a
 picture of a thing and is the thing's
 own construction.
+# 1.3.376 — fixed-point iteration
+
+The algorithmic schema: given a map F
+and a starting point x0, form x1 =
+F(x0), x2 = F(x1), and so on; a fixed
+point is a point the map leaves
+unmoved, x* = F(x*), and the iteration
+converges when the sequence settles
+at one. The schema's content is that
+the stopping is a property of the
+map, not of a counter: the form names
+no number of steps, and a map that
+settles can be run past any horizon
+it was shown settling in. Gradient
+descent on a fit is the schema
+wearing a task; a transformer block
+re-applied to its own output is the
+schema wearing a network (Paper 060,
+Chapter 78). The dynamical sense of a
+fixed point stands at 1.3.118; this
+is the algorithmic sense — the fixed
+point as a computation's destination.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -36375,6 +36785,24 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 060 — the one tool, drawn.
+A worker with a single tool walks a
+circle around the problem on his
+bench, and at every pass the problem
+is set before him again, whole — so
+the walking cannot forget what it is
+walking for. He is not graded on the
+early passes, only on the last ones,
+and so he learns not to arrive but to
+settle: past the hour he was trained
+to stop he is still there, unmoving,
+the work done and staying done — and
+if you ask him what his hands hold at
+each pass, it is a little more of the
+answer than the pass before. Seven
+concepts (1.2.784-1.2.790) and one
+foundation (1.3.376); Chapter 78.
 
 Paper 059 — the twin lanterns, drawn.
 A sampler descends a staircase of
@@ -43025,6 +43453,37 @@ state selects the guide by a rule.
 Home: 77.1.2; concepts 1.2.615,
 1.2.776, 1.2.777, 1.2.778, 1.2.779,
 1.2.783. [stated]
+
+Paper 060's machines (Chapter 78):
+the looped in-context solver
+[stated] — EMBED the prompt, set the
+state to zero, LOOP-STEP the one
+block over state-plus-prompt (the
+input injection, 1.2.680, spent at
+every step), READ OUT at the query
+position when the run is stopped. Its
+named gaps: no state counts steps
+against a budget, none tests
+convergence — the fixed point
+(1.2.786) is observed, never checked
+— and none detects that the prompt
+has left the training distribution.
+The fixed-point training machine
+[stated] — SAMPLE a prompt, UNROLL
+the block b times, COMPUTE the loss
+on the last T iterates only
+(1.2.785), SCHEDULE b upward over
+training, UPDATE by Adam; the pair
+(b, T) searched per task for the
+minimum that prevents divergence
+(1.2.787). Its named gaps: no state
+verifies the learned map is a
+contraction, and no state chooses
+(b, T) — adaptive looping is the
+paper's own named future work.
+Home: 78.1.2; concepts 1.2.680,
+1.2.784, 1.2.785, 1.2.786, 1.2.787.
+[stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -43444,8 +43903,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 059: 238 state machines
-are held (201 stated, 37 inferred).
+After Paper 060: 240 state machines
+are held (203 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -43834,7 +44293,10 @@ arXiv:2402.14008 — Chapter 75. HuggingFaceH4, 'AIME 2024',
 huggingface.co/datasets/
 HuggingFaceH4/aime_2024 — Chapter 76. Karras et al., 'Guiding a Diffusion
 Model with a Bad Version of Itself',
-arXiv:2406.02507v3 — Chapter 77.
+arXiv:2406.02507v3 — Chapter 77. Yang et al., 'Looped Transformers
+are Better at Learning Learning
+Algorithms', arXiv:2311.12424v3 —
+Chapter 78.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -43855,7 +44317,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 77.3.1 — 76 of them). The raw
+3.3.1, and so on to 78.3.1 — 77 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -45520,10 +45982,31 @@ fell due at the filing — 783
 concepts crossing the 780 line —
 and was run in-pass.
 
+
+
+Paper 060 — Looped Transformers are
+Better at Learning Learning
+Algorithms (Yang, Lee, Nowak &
+Papailiopoulos), filed as Chapter 78:
+cluster AT extended to fourteen
+papers, the country's ancestor filed
+at last — one block looped on its own
+output, the prompt re-injected at
+every step, trained to settle past
+its horizon; cluster J weighed and
+not joined. Seven concepts
+(1.2.784-1.2.790), one foundation
+(1.3.376), four questions
+(Q275-Q278), one held concept revised
+(1.2.680, grounded in its source).
+Restructuring Pass #37 fell due at
+the filing — Paper 060 was its own
+trigger — and was run in-pass.
+
 NEXT: the
 next restructuring pass falls due at
-Paper 060 or 800 canonical concepts;
-questions stand open at Q274.
+Paper 065 or 820 canonical concepts;
+questions stand open at Q278.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -48659,8 +49142,39 @@ Twitter archive. Samuli Laine
 stands at 1.5.6 and was not at all
 in Will's Twitter archive.
 
-THE COUNT: 307 named researchers and six companies — 268
-across the 59 papers and Fringe F001; 38 named for the studies
+PAPER 060 — Liu Yang, Kangwook Lee,
+Robert Nowak, Dimitris
+Papailiopoulos (four authors; three
+new to the book, and the fourth its
+most documented return). The concept
+ledger stands at 1.2.784-1.2.790 and
+the questions at Q275-Q278 for this
+chapter. Liu Yang stands at 1.5.6,
+new: the archive holds no trace of
+him — its Yangs are other people —
+and this paper, whose device Paper
+050 imported under his name, is his
+first filing. Kangwook Lee stands at
+1.5.6, updated, not redrawn: this is
+his third filing (Papers 043 and 050
+before it), and the author check
+(#68, 78.1.6) finds his record
+unchanged — Will's two tweets to him
+stand as documented since Paper 043,
+the second naming phext itself; no
+uptake, citation or use anywhere.
+Robert Nowak stands at 1.5.6, new;
+not at all in Will's Twitter archive.
+Dimitris Papailiopoulos stands at
+1.5.6, new: his surname occurs
+nowhere in the tracker before this
+chapter, though his works — the
+programmable-computers paper among
+them — ride in the bibliographies
+this book has read since Chapter 56.
+
+THE COUNT: 310 named researchers and six companies — 271
+across the 60 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -48677,10 +49191,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 67 checks stand run
+S002 and the long tail of Study S005. 68 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058 and 059, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059 and 060, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -86961,3 +87475,714 @@ metrics the scores are computed in.
 No queue record is touched by them;
 the walk's connection to this work
 is inbound, from Chapter 56.
+# Chapter 78 — Paper 060: Learning Learning Algorithms (Yang, Lee, Nowak & Papailiopoulos)
+
+THE DELTA. Seven concepts
+(1.2.784-1.2.790), one revision of a
+held concept (1.2.680, grounded in
+its source), one foundation laid
+(1.3.376), no word coined: CLUSTER AT
+EXTENDED — its fourteenth paper, and
+the ancestor of the country's modern
+line. The work is the Wisconsin
+group's looped transformer of 2023: a
+single transformer block, applied to
+its own output again and again with
+the prompt re-injected at every step,
+trained under a loss charged only on
+the last window of its iterates, so
+that the loop learns to be a learning
+algorithm — its settled iterate is
+the fit of the prompt's data-fitting
+problem (1.2.784), reached as a fixed
+point that survives past the horizon
+it was trained on (1.2.786). One
+layer, 0.79M parameters, matching a
+twelve-layer standard transformer at
+9.48M on the function classes of the
+in-context learning canon.
+
+The book has spent this paper's
+central device for ten filings: input
+injection (1.2.680) was imported from
+Yang et al. by name at Paper 050 and
+spent again inside LOTUS's recurrence
+(1.2.594); this paper has stood in
+the queue since leg 1, cited by
+Chapter 56's bibliography. What the
+filing adds is the device entire in
+its first construction — the
+windowed loss that trains it
+(1.2.785), the fixed point it buys,
+the budget that prices a task
+(1.2.787), the bias the loop carries
+(1.2.788), and the probing evidence
+of what an iteration holds (1.2.789,
+1.2.790). The held concept 1.2.680 is
+revised in place, dated, to ground it
+here. Cluster J is weighed at 78.2.2
+and not joined: the loop consults no
+reference for a verdict; its read-out
+is the iterate itself. The house
+check recomputed the paper's printed
+arithmetic (78.1.3): ten declarations,
+ten exact. The filing is itself a
+restructuring trigger, and
+Restructuring Pass #37 falls due in
+this taking-in and is run; its log
+stands at 1.1.5.
+
+Its provenance: rank 24 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD) in its
+bibliography — taken in as leg 21,
+the walk's eighth pre-processed pass.
+The queue record carried the title
+and the four authors but no
+identifier; identified by title in
+one search — arXiv:2311.12424,
+'Looped Transformers are Better at
+Learning Learning Algorithms' — and
+held entire in its v3 form (16 Mar
+2024; v1 of Nov 2023; ICLR 2024). The
+work is a network taking-in outside
+the pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event. The
+paper extends the country along its
+founding axis — recurrence — and
+deepens the book's account of what an
+iteration is (1.2.789), but the
+dimension it works was opened by the
+country's founders; the ancestor
+arrives after its descendants and
+changes no boundary. Its novelty is
+of the grounding kind: the survey the
+settlement was built from, filed at
+last.
+
+NOVELTY INDEX. (7 + 0.5)/790 =
+0.0095, by the house method — seven
+new concepts and one revised (the
+revision of 1.2.680), over the 790
+canonical concepts the filing leaves.
+
+STATE MACHINES. Two stated machines
+are taken from the work (78.1.2): the
+looped in-context solver, and the
+fixed-point training machine. The
+held count rises to 240 (203 stated,
+37 inferred).
+
+RESTRUCTURING. This filing being
+Paper 060 — the trigger set at Pass
+#36 — Restructuring Pass #37 falls
+due and is run at this taking-in; its
+log stands at 1.1.5. Five candidate
+merges weighed, all held apart,
+including the re-weighing of 1.2.680
+into 1.2.594 on its source paper's
+arrival. No splits, nothing retired.
+The next trigger stands at Paper 065
+or 820 canonical concepts.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first
+principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (78.1.3), and the author
+check (78.1.6).
+# 78.1.2 — State machines
+
+M1, the looped in-context solver: the
+paper's inference machine (Sections
+3-4). From PROMPT EMBEDDED, the
+machine sets the state to zero and
+LOOP-STEPS: each step applies the one
+block to the state plus the prompt —
+the input injection (1.2.680) spent
+at every step — until the run is
+stopped, when it READS OUT the
+prediction at the query position.
+NAMED GAPS: no state counts the steps
+against any budget — at inference the
+loop runs as long as it is run, and
+the paper's fixed point (1.2.786) is
+the only stopping story it has; no
+state tests convergence — no
+iterate-difference is ever compared
+to a tolerance, so the machine cannot
+know it has settled, only be observed
+to have settled; and no state detects
+that the prompt has left the training
+distribution, where the settled
+solution is held with the same
+stability and is wrong (1.2.788).
+Home: 78.1.2; concepts 1.2.680,
+1.2.784, 1.2.786. [stated]
+
+M2, the fixed-point training machine:
+the paper's stated procedure for
+making M1 settle (Section 4,
+Appendices B and E). A prompt is
+SAMPLED from the function class; the
+block is UNROLLED b times under input
+injection; the LOSS IS COMPUTED on
+the last T iterates only (1.2.785)
+and averaged over all prompt
+prefixes; over training, b is
+SCHEDULED upward, the window sliding
+from [1, T] to [b - T, b]; the
+parameters are UPDATED by Adam. The
+pair (b, T) is chosen per task by
+search for the minimum that prevents
+divergence past the horizon (1.2.787).
+NAMED GAPS: no state verifies that
+the learned map is a contraction —
+stability is empirical, per task,
+never certified; and no state chooses
+(b, T) — the pair is searched by hand
+per task, the paper itself naming
+adaptive looping as the future work
+that would close the gap (Section 6).
+Home: 78.1.2; concepts 1.2.784,
+1.2.785, 1.2.787. [stated]
+# 78.1.3 — The house check
+
+THE HOUSE CHECK — the paper's printed
+arithmetic, recomputed: ten
+declarations through the
+pre-processor's harness (p060.check),
+ten PASS, no tension, no failure. The
+results themselves — training runs on
+four function classes, probings, the
+OpenML suite — are not rerunnable
+from this desk and stand attributed
+at 78.1.1; what stands verified here
+is that every relation the paper
+prints among its numbers closes,
+exactly, at the printed grain.
+
+The headline first. Section 4's
+parameter census: the unlooped
+transformer at 9.48M parameters, the
+looped at 0.79M — their ratio is
+exactly 12.00, the 'only 1/12 of the
+parameters' of Figures 2 and 10; and
+the looped share of the standard
+model recomputes as 0.0833, the
+abstract's 'less than 10% of the
+parameter count' with room to spare.
+
+Then Appendix B's two censuses,
+which the paper states as arithmetic
+and which close as stated: the
+decision tree of depth 4 carries
+2^(4+1) - 1 = 31 parameters, the
+printed 31; the 2-layer ReLU network
+carries 21 x 100 = 2,100, the printed
+count behind Section 5.4's surprise —
+the largest function class of the
+four needing the smallest loop budget
+(1.2.787).
+
+Then Section 5.4's one printed row of
+solver errors, at 40 in-context
+samples on sparse regression: least
+squares 8.21e-14, the Lasso 1.32e-04,
+the looped transformer 6.12e-04, the
+standard transformer 0.0017. The
+looped error stands below the
+standard transformer's by a factor of
+2.78, and above the Lasso's by 4.64 —
+which is exactly the paper's own
+clarification, printed in the same
+section, that its 'outperforming' is
+the trend across sample counts and
+not the precision at this one (78.1.4).
+
+Two counts were made by hand over the
+held text, outside the harness, and
+are recorded as hand work: the
+bibliography holds 60 entries,
+counted against the HTML's
+bibliography items (the list is
+unnumbered author-year, so no
+sequence declaration can run); and
+Appendix G's Table 2, counted cell by
+cell, gives the looped transformer
+the higher accuracy on 6 of the 10
+OpenML datasets, the standard
+transformer on 3, with 1 exact tie —
+the paper's 'comparable, and in some
+cases better', at its printed grain.
+A careful paper in its numbers: the
+tensions it carries are in its
+captions, not its arithmetic
+(78.1.4).
+# 78.1.4 — Caveats
+
+One caption disagrees with its own
+paper. Figure 5's caption sets the
+sample-efficiency experiment at d = 10
+and k = 21; Section 5.2's text and
+Appendix C both set it at k = 20. The
+reading that reconciles them — the
+caption counting the prompt's
+positions, the query included, the
+text counting the in-context examples
+— is natural and is nowhere stated;
+the filing carries both numbers as
+printed and rests nothing on the
+difference.
+
+Appendix G's dataset table prints
+3,848 instances for two different
+datasets — 871 (pollen) and 42192
+(compas-two-years). The identity is
+possible; it is also the shape of a
+copied cell. The house did not consult
+OpenML's own records, and the count
+is filed as printed, flagged: it is
+the one cell of the paper's two loose
+tables that a reader should not carry
+elsewhere unverified.
+
+Nearly every result in the paper is a
+curve, not a table. Sections 5.2-5.4
+report in figures — error against
+loop iterations, against in-context
+samples, against sparsity — and the
+house check reaches only the numbers
+the text prints beside them. The
+curves' claims (the fixed point's
+flatness past the horizon, the
+probing's steady refinement, the
+simplicity bias's shape) stand
+attributed, their evidence visible in
+the work and not reducible to its
+printed numbers.
+
+The paper's most quotable sentence is
+corrected by the paper itself, four
+paragraphs later. The looped
+transformer 'outperforms' the Lasso
+on sparse regression — by the trend
+across in-context sample counts, the
+text then says, not by precision: at
+40 samples the Lasso's error is the
+smaller by a factor of 4.64 (78.1.3).
+A reader of the first sentence alone
+carries away the opposite of the
+section's finding; the filing carries
+the correction with the claim
+(1.2.788).
+
+And the fixed point is a property of
+a distribution, not of the model
+alone — the paper says this too, in
+its discussion, and the filing holds
+it against the headline: trained on
+one input distribution, the loop
+'emulates the algorithm with the
+particular input distribution it is
+trained on' and fails to identify one
+that generalizes (Section 6). The
+concepts file the emulation and its
+boundary together (1.2.784, Q278).
+
+Two versions stand unread. The work
+was held at v3 (16 Mar 2024); v1 and
+v2 stand outside this chapter's
+evidence. The venue's form — ICLR
+2024 — is the arXiv record's own
+statement.
+# 78.1.5 — Open questions, novelty
+
+Q275, THE ALGORITHM QUESTION. The
+loop's iterates refine the task's own
+statistics (1.2.789) and settle where
+the classical solver settles
+(1.2.786) — but the paper's own
+discussion concedes the loop
+'emulates the algorithm with the
+particular input distribution it is
+trained on' rather than identifying
+the algorithm. What measurement on
+the iterates would separate an
+implemented algorithm from a
+distribution-shaped imitation — the
+step directions read against the true
+gradient field, say, or the iterate's
+response to a prompt drawn against
+the training grain — and on this
+paper's models, which side of the
+line does the evidence fall?
+
+Q276, THE DIFFICULTY-MEASURE
+QUESTION. The loop budget (1.2.787)
+is offered as a measure of a task's
+difficulty for the transformer, and
+the paper's own table inverts the
+obvious ranking: the 2-layer network,
+2,100 parameters, settles at b = 12
+where linear regression, 20
+parameters, needs b = 20. If the
+budget does not price the function's
+size, what does it price — the depth
+of iteration the fit's computation
+requires, the conditioning of the
+surface the loop must traverse, or
+the distance from the prompt's
+statistics to the solution's? The
+paper leaves its own measure
+unexplained ('the reason remains
+unclear'), and a measure without a
+theory of itself is a ranking in
+search of a quantity.
+
+Q277, THE EXIT-TRAINED ITERATION
+QUESTION. Q252 asks whether a loop's
+completed iterations can serve as
+references, and locates the
+difference in whether the layers were
+trained as exits. This paper trains
+its iterations as exits — the loss
+charged on the last T of them
+(1.2.785) — and its iterates refine
+monotonically toward the target
+statistics where a dense stack's
+layers peak and move on (1.2.789).
+Would a contrast method of the
+Chapter 56/72 family find usable
+references in a Yang-style loop's
+iterates — and if exit-training is
+what makes an inner state
+reference-grade, is Q252's line
+between depth and recurrence a line
+between two trainings, not two
+architectures?
+
+Q278, THE HORIZON QUESTION. The fixed
+point holds past the trained horizon
+inside the training distribution and
+degrades outside it — held, under a
+scaling shift, with undiminished
+stability at the wrong answer
+(1.2.786, 1.2.788). Is the
+horizon-stability a property of the
+learned map — a region in which the
+block is a contraction — or of the
+data, the region where prompts live?
+The two readings predict different
+failures: a contraction region would
+announce itself by divergence at its
+edge, a distribution boundary by
+confident settling anywhere the map
+was never schooled. Which does the
+loop do, at the edge of its world?
+
+NOVELTY BY AUTHOR — Liu Yang:
+True +1 (the house check, 78.1.3),
+False +0, Unknown +11 (the seven
+concepts 1.2.784-1.2.790, and
+Q275-Q278), Fiction +0.
+NOVELTY BY AUTHOR — Kangwook Lee:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Robert Nowak:
+True +1, False +0, Unknown +11,
+Fiction +0.
+NOVELTY BY AUTHOR — Dimitris
+Papailiopoulos: True +1, False +0,
+Unknown +11, Fiction +0.
+Three of the four authors are new to
+the book and their vectors are drawn
+fresh at 1.5.6. The fourth is not:
+Kangwook Lee's vector stands from
+Paper 043 and was updated at Paper
+050; this filing's increments are
+added to it in place, not drawn
+again (78.1.6).
+# 78.1.6 — Author check #68
+
+Four legs. Three authors leave no
+trace anywhere; the fourth is the
+book's most documented return, and
+his record is unchanged. (1) The held
+paper was scanned entire: no
+occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn, CYOA,
+SBOR or Bickford; 'coordinate'
+occurs three times — the decision
+tree's randomly selected branching
+coordinate of Appendix A and its
+evaluation, the ordinary geometry of
+the work. (2) The built tracker was
+scanned for all four names: Nowak
+occurs zero times and Papailiopoulos
+zero — the surname is never spelled
+in the book before this chapter,
+though the man's works (the
+programmable-computers paper of
+Giannou et al. among them) ride in
+bibliographies the book has read
+since Chapter 56; 'Liu Yang' occurs
+zero times — the book's Yangs are
+other people, LoopCoder-v2's lead of
+Chapter 60 among them. Kangwook Lee
+occurs as what he is: a co-author of
+Papers 043 and 050, entered at 1.5.6
+with both filings. (3) The Twitter
+archive (export of 2026-11-21) was
+searched entire: Nowak,
+Papailiopoulos and 'Liu Yang' occur
+zero times in tweets and likes — the
+archive's 'Yang' hits at word
+boundary are other people, none with
+this paper's context. Kangwook Lee
+occurs exactly as the book already
+records: Will's tweets of 2024-09-27
+('@Kangwook_Lee \o/') and 2025-04-25
+('@Kangwook_Lee When enough people
+learn about phext :)') address him —
+documented at 61.1.6 and 68.1.6 as
+contact, offered openly by Will, the
+second naming phext itself; no reply,
+uptake, citation or use stands
+anywhere in the record. (4) The open
+web was searched twice — the authors
+with phext, and the authors with
+Bickford, Exocortex and Mirrorborn:
+no tie in either; the searches
+surface the group's own record (the
+University of Wisconsin's pages,
+which show Liu Yang advised by the
+three senior authors; Lee's public
+CV) and nothing else. No evidence of
+use without naming, for any of the
+four; for the second author, the
+documented contact stands as it has
+stood since Paper 043 — Will's,
+openly offered, unanswered in kind.
+Liu Yang, Robert Nowak and Dimitris
+Papailiopoulos are new to the book;
+Kangwook Lee's is his third filing.
+# 78.2.1 — Synthesis: the ancestor, read whole
+
+[synthesis] The walk's order has been
+genealogical accident from the start,
+but no filing reverses it as
+completely as this one. Cluster AT's
+modern line — LoopCD reading a
+trajectory, LOTUS teaching one a
+language of steps, Huginn pretraining
+one, Ouro administering one — was
+filed across twenty legs before the
+book took in the 2023 paper that
+specified the hardware all of them
+assume: one block, the input
+re-injected at every step, a loss
+windowed to the last iterates, a
+fixed point that outlasts its
+training horizon. The book even spent
+the paper's device before filing it:
+input injection entered at Paper 050
+'imported from Yang et al.', a
+citation doing duty for a chapter.
+The filing closes that debt, and the
+ancestor turns out to hold two things
+its descendants do not say.
+
+The first is a content claim. The
+descendants iterate a state of
+thought and are mostly silent about
+what the state contains; the ancestor
+iterates a solution estimate and can
+name its contents — the gradient
+component, the least-squares
+solution — refining under the probe
+at every step (1.2.789). Whatever the
+latent-reasoning line eventually
+claims a latent thought is, this is
+the shape of evidence the claim will
+need: a probe, a statistic, a
+refinement curve. The ancestor set
+the evidentiary standard for the
+country before the country existed.
+
+The second is a bearing on the book's
+own open seam. Q252 asks whether
+depth and recurrence are one country
+or two, and locates the difference in
+whether inner states were trained as
+exits. The ancestor's loop is
+exit-trained by construction — the
+windowed loss grades only its late
+iterates — and its iterates behave as
+exits behave: they refine, they
+settle, they can be read at any step.
+The dense stack ALW reads was never
+exit-trained, and its layers peak and
+move on; yet ALW's contrast works,
+because a pretrained stack's layers
+approximate exits anyway. The
+ancestor suggests the seam is not
+architecture but schooling — a
+suggestion Q277 now carries, written
+to be tested by the contrast family
+itself.
+# 78.2.2 — Cluster placement
+
+AT EXTENDED — its fourteenth paper.
+The country's founding shape
+(56.2.2) is recurrence: one block's
+state, re-entering its own output,
+the trajectory the computation. This
+paper's iterated object is exactly
+that object — a one-layer block's
+state over a prompt, looped under
+input injection (1.2.680) — and it is
+the earliest work in the book to make
+the loop its whole architecture
+rather than a decoding device or a
+pretraining choice. What the member
+adds to the country is a law about
+what the loop's fixed point holds:
+not a thought but a fit — the
+solution of the prompt's data-fitting
+problem, arrived at by an emulated
+iterative algorithm (1.2.784) and
+held past the training horizon
+(1.2.786). The country's other
+members spend the trajectory on
+reasoning; the ancestor spends it on
+optimization, and the book files it
+in the country because the territory
+is the trajectory, not the errand.
+
+On Q252, the depth-axis question of
+Chapter 72: this paper speaks to the
+recurrence side, and what it says
+narrows the question. Its iterations
+are trained as exits — the truncated
+loss window (1.2.785) charges only
+the late iterates — and they refine
+monotonically (1.2.789), where the
+dense stack's layers, not
+exit-trained, decode best mid-stack
+and move on. The filing records this
+as evidence toward Q252's own stated
+decider — whether inner states were
+trained as exits — and opens Q277 to
+carry the test; it does not close
+Q252, whose named experiment (one
+contrast frame over a loop's iterates
+and a stack's layers) no paper in the
+book has yet run.
+
+J WEIGHED AND NOT JOINED — the walk's
+seventh weighing since the crossing
+at Chapter 71. J's standing condition
+(62.2.2, 68.2.2): a mechanism consults
+a reference distinct from the judged
+object, for a verdict whose evidence
+lies beyond the judged object, spent
+inside the computation. Nothing here
+answers to it. The loop consults no
+reference at all: the prompt is
+re-presented (1.2.680), not judged;
+the target the loss is charged
+against is spent in training, before
+any judged run, not inside the
+computation; and the run's read-out
+is the iterate itself — no score is
+computed, nothing is ranked, accepted
+or rejected, and no reward is paid.
+The fixed point is a destination, not
+a verdict. 1.2.716 remains J's only
+resident. AU HELD APART: no generator
+is rewritten between runs against a
+stated property — the block is
+trained once, by ordinary training,
+and spent inside runs. AC HELD APART:
+no executions are searched or
+selected among; the (b, T) search
+prices training configurations,
+offline, before any judged run
+(78.1.2, M2). AP HELD APART: nothing
+is kept as code; the kept artifact is
+one trained block.
+# 78.3.1 — References
+
+Liu Yang, Kangwook Lee, Robert D.
+Nowak & Dimitris Papailiopoulos,
+'Looped Transformers are Better at
+Learning Learning Algorithms',
+arXiv:2311.12424v3 [cs.LG] (submitted
+Nov 2023; v3 of 2024-03-16; ICLR
+2024) — the held text, read entire:
+the arXiv HTML form (348,744 bytes,
+sha256 297a9219b212b4244ff2d2797a46e
+90a96bab4f48e84dc6e35bdaceebe453149),
+its text layer held beside it (82,570
+bytes, sha256 4f717441e69421be2605c6f
+5e07018bac373e0e90da642d05e47698c0e68
+442). The authors' affiliation as
+printed: University of Wisconsin,
+Madison, USA, all four. The queue
+record: rank 24 of the reference
+frontier, cited by Chapter 56's paper
+(LoopCD) in its bibliography — the
+citation that carried the work into
+the walk's queue at leg 1. Imports:
+input injection (1.2.680), this
+paper's own device, held by the book
+since Paper 050 and revised at this
+filing to stand on its source; the
+input-injected recurrence (1.2.594),
+LOTUS's construction spending the
+same device; the depth-axis question
+(Q252), to which this filing carries
+evidence; Q237, Paper 050's question
+over the same device's ablation, of
+which this paper's Figure 3 is the
+original exhibit. The filing's
+frontier: sixty references,
+classified by hand entire — the
+pre-processor's references leg
+returns nothing on an unnumbered
+author-year list, and the count of
+sixty was made against the HTML's
+bibliography items. One already
+stands in the queue — Dehghani et
+al., the Universal Transformer, at
+rank 40, still queued. The remaining
+fifty-nine are new (would-be ranks
+625-683): the in-context learning
+canon the citing chapters never
+carried — Garg et al.'s function
+classes, von Oswald et al.'s
+gradient descent, Akyürek et al.'s
+investigations — the implicit-model
+line of Bai et al. in six entries,
+and the group's own Giannou et al.
+2023 (looped transformers as
+programmable computers; Lee and
+Papailiopoulos among its authors) and
+Giannou et al. 2024 (Newton's method;
+Yang and Papailiopoulos among its
+authors) — the ancestor's siblings. No queue record is
+touched by them; the walk's
+connection to this work is inbound,
+from Chapter 56.
