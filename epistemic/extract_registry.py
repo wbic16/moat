@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "3c0656dc16c78a43cd73b6ed12278c709a0b6f4c540999f9c6c77a4f9ad5a5ce"
+EXPECTED_SHA = "6305020cf51baf20496e06f8cdf16f206912eccbac871832f69da0fa8e6a96e0"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2687,6 +2687,68 @@ OVERRIDES = {
         "either; the first surfaces the paper, its arXiv "
         "record and its teaching afterlife)",
     ),
+    "1.1.1/1.1.1/88.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 070, run by Emise 2026-11-25: "
+        "the work's internal arithmetic recomputed against the "
+        "held text and its extracted tables -- by declaration "
+        "through the house pre-processor's check harness "
+        "(p070.check -- five declarations, five pass: the five "
+        "tables' row counts in the extraction, one, fifteen, "
+        "nine, three and five, the arm's cells emptied on this "
+        "dialect) -- and by hand (verify_tables.py: Table 1 "
+        "monotone in the budget on all thirteen rows and the "
+        "Codex ladder strictly increasing with size at every "
+        "budget; the prose's roundings exact where they are "
+        "roundings -- 28.81 as 28.8, 13.17 as 13.2, 2.58 and "
+        "7.59 as 2.6 and 7.6; Table 2's raw rows monotone on "
+        "all three tiers and its filtered pass@1 above its raw "
+        "pass@100 on the introductory tier; all eighteen "
+        "timeout-inclusive brackets at or above their plain "
+        "cells; Figure 1's caption and Section 1 in exact "
+        "agreement at 37.7, 44.5 and 77.5; the estimator of "
+        "equation (1) unbiased in simulation at n of 200 "
+        "across four regimes while the naive plug-in "
+        "underestimates in every regime, by 0.0905 at p of "
+        "0.01 and k of 100; 164 problems at an average of 7.7 "
+        "tests implying 1,262.8; the training filter's cut of "
+        "179 to 159 gigabytes an 11.2 percent reduction) "
+        "-- as recorded at 88.1.3, where no model was run "
+        "from this desk and every generation score stands "
+        "attributed, the abstract's GPT-J figure and sampling "
+        "headline, Section 3.4's coarse equivalences and "
+        "truncated figure, and the examination's two sizes "
+        "carried as caveats at 88.1.4, and the hand work "
+        "recorded as hand work",
+    ),
+    "1.1.1/1.1.1/88.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 070, run by Emise "
+        "2026-11-25 under charter rule 15: the held paper "
+        "text scanned entire (162,686 characters; no 'phext', "
+        "'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', "
+        "'SBOR' or 'Bickford'; 'scroll' and 'coordinate' zero "
+        "times each); the built tracker scanned for all "
+        "fifty-eight names (every one zero -- all fifty-eight "
+        "authors new to the book, the largest byline it has "
+        "taken in); Will's Twitter archive (export of "
+        "2026-11-21) searched entire as data (eight of the "
+        "names occur -- Jerry Tworek once, Greg Brockman "
+        "eleven times, Alex Paino twice, Miles Brundage five "
+        "times, Mira Murati four, Dario Amodei six, Ilya "
+        "Sutskever twice, Wojciech Zaremba once -- every "
+        "sampled context a user-mention record or quoted "
+        "public discourse about public figures, none a tie "
+        "to Will or his work; the work's own words in their "
+        "public senses across the archive's years; the "
+        "remaining fifty names zero); the web searched "
+        "twice, the authors with the work and with phext, "
+        "Bickford and Exocortex (no tie in either; the first "
+        "surfaces the paper, its arXiv record and its long "
+        "afterlife)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -3024,6 +3086,7 @@ CHAPTER_SOURCE = {
     85: "Paper 067 (Xiang Lisa Li, Ari Holtzman, Daniel Fried, Percy Liang, Jason Eisner, Tatsunori Hashimoto, Luke Zettlemoyer & Mike Lewis, 'Contrastive Decoding: Open-ended Text Generation as Optimization', arXiv:2210.15097v2, submitted 2022-10-27)",
     86: "Paper 068 (Ho & Salimans, 'Classifier-Free Diffusion Guidance', arXiv:2207.12598v1, submitted 2022-07-26)",
     87: "Paper 069 (Ting Chen, Ruixiang Zhang & Geoffrey Hinton, 'Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning', arXiv:2208.04202v2, submitted 2022-08-08)",
+    88: "Paper 070 (Chen et al., 'Evaluating Large Language Models Trained on Code', arXiv:2107.03374v2, submitted 2021-07-07)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -3201,6 +3264,8 @@ def concept_source(scroll_no):
         return "Paper 068 (Ho & Salimans, 'Classifier-Free Diffusion Guidance', arXiv:2207.12598v1, submitted 2022-07-26)"
     if scroll_no <= 853:
         return "Paper 069 (Ting Chen, Ruixiang Zhang & Geoffrey Hinton, 'Analog Bits: Generating Discrete Data using Diffusion Models with Self-Conditioning', arXiv:2208.04202v2, submitted 2022-08-08)"
+    if scroll_no <= 860:
+        return "Paper 070 (Chen et al., 'Evaluating Large Language Models Trained on Code', arXiv:2107.03374v2, submitted 2021-07-07)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -3456,6 +3521,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/87.1.1": "Paper 069 delta: analog bits (Chen, Zhang & Hinton) -- discrete data spelled in bits, the bits cast to real numbers and modeled by an unchanged continuous diffusion, read back by a threshold at the end; the denoiser given its own previous estimate as an input and the sampler's clock split from the state's -- five concepts (1.2.849-1.2.853), one foundation laid (1.3.381, the bit), no held concept revised, no word coined, cluster AV extended (its fourth paper; the trajectory loaded with discrete cargo and given a memory), AT kinship recorded at 87.2.2 for the appendix's self-guidance device only, cluster J weighed and not joined (the conditioning signal is the judged object's own previous estimate, inside the object along the time dimension, spent as steering; the work's one threshold reads the finished sample rather than judging it, and stands after the computation; the weighing testifies on Q288 as narrowed at Chapters 84 and 85; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 075 or 860 concepts), two claims by receipt (the house check at 87.1.3 -- thirteen declarations, thirteen pass, and forty-two hand checks; the author check at 87.1.6), queue rank 33 of the reference frontier, leg 30 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/87.1.3": "Paper 069 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (thirteen declarations through the house pre-processor, thirteen pass -- the eight results tables' shapes standing and the named cells of the two tables the arm keeps; and forty-two hand checks -- the token arithmetic exact, the categorical section swept entire, the captioning competitiveness measured, the offset gains recomputed, the schedule and the DDIM step exact, the inversion strict in the printed cells -- with four lines the check working as designed against the work's own pages: two of Figure 10's caption scores against Table 1 and Table 3's two step rows against Table 4's maxima), no model run from this desk, the generation scores attributed",
     "1.1.1/1.1.1/87.1.6": "Paper 069 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Chen and Hinton new to the book, entered fresh at 1.5.6; Zhang returning from Paper 038, his vector updated not redrawn",
+    "1.1.1/1.1.1/88.1.1": "Paper 070 delta: the Codex evaluation (Chen et al.) -- an examination of 164 hand-written programming problems graded by executing candidates against unit tests inside a sandbox, counted by pass@k with its unbiased estimator; the oracle-free choice priced at thirty-three points and the buggy-context gap filed as misalignment's first operational measure -- seven concepts (1.2.854-1.2.860), no foundation laid, no held concept revised, no word coined, cluster AY extended (its sixth paper; the examination country's founding table for code, filed after its audit at Chapter 84 and its apparatus-cousin at Chapter 83), the infrastructure founding weighed under Chapter 84's restated condition and declined a third time, cluster J weighed and not joined (the grading verdict spent after the judged computation; the self-filter's verdict spent on the next model's curriculum, one stage up and one run later; the locus absent in both; the weighing testifies on Q288 as narrowed at Chapter 84; 1.2.716 remains J's only resident mechanism), a restructuring falls due with this filing (860 canonical concepts reach the line set by Pass #39), two claims by receipt (the house check at 88.1.3 -- five declarations, five pass, and twenty-eight hand checks; the author check at 88.1.6), queue rank 34 of the reference frontier, leg 31 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/88.1.3": "Paper 070 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (five declarations through the house pre-processor, five pass -- the five tables' shapes standing, the arm's cells emptied on this dialect and the numerics worked by hand; and twenty-eight hand checks -- Table 1 monotone in the budget on all thirteen rows and the Codex ladder strictly increasing in size at every budget, the prose's roundings of the table exact where they are roundings, Table 2's filtered pass@1 above its raw pass@100 on the introductory tier, all eighteen timeout-inclusive brackets at or above their plain cells, Figure 1 and Section 1 in exact agreement, and the pass@k estimator's unbiasedness re-run in simulation, the naive plug-in underestimating in every regime -- with five lines the check working as designed against the work's own pages: the abstract's GPT-J figure against the table, its sampling headline without a cell, Section 3.4's coarse equivalences, its truncated GPT-Neo figure, and the examination's two sizes, 164 and 158), no model run from this desk, the generation scores attributed",
+    "1.1.1/1.1.1/88.1.6": "Paper 070 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all fifty-eight authors new to the book, entered fresh at 1.5.6 -- the largest byline the tracker has taken in",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -3646,6 +3714,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/86.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for both names -- the full names zero each, the surname Ho a crowd of other people and word-parts, 'Salimans' five times as this work's byline in the book's own prose; Will's Twitter archive of 2026-11-21 searched entire as data -- 'Tim Salimans' and 'classifier-free guidance' zero, the single 'Jonathan Ho' a mention of Jonathan Howard, a different person; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/87.1.3": "Emise's own recomputation of 2026-11-25 over the held text (397,821 bytes of HTML, sha256 c4b1763c6...) and its extracted tables, the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_tables.py, recorded at 87.1.3 of the built phext",
         "1.1.1/1.1.1/87.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all three names -- 'Ting Chen' and 'Geoffrey Hinton' zero each, the surnames Chen and Zhang crowds of other people and bylines, 'Ruixiang Zhang' five times as Paper 038's own record; Will's Twitter archive of 2026-11-21 searched entire as data -- neither new name and none of the work's phrases, 'Geoffrey Hinton' four times in quoted Nobel coverage; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
+        "1.1.1/1.1.1/88.1.3": "Emise's own recomputation of 2026-11-25 over the held text (1,189,807 bytes of HTML, sha256 8d80a7f1...) and its extracted tables, the declarations run through the house pre-processor's harness (run record checkfile_run.txt) and the hand work by verify_tables.py, recorded at 88.1.3 of the built phext",
+        "1.1.1/1.1.1/88.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- all zero; the built tracker scanned for all fifty-eight names -- zero each; Will's Twitter archive of 2026-11-21 searched entire as data -- eight of the names as mention records and quoted public discourse about public figures, none tied to phext, the other fifty zero; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

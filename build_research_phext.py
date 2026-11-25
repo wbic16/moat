@@ -42935,6 +42935,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/86.1.6 — Paper 068 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/87.1.3 — Paper 069 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (thirteen declarations through the house pre-processor, thirteen pass -- the eight results tables' shapes standing and the named cells of the two tables the arm keeps; and forty-two hand checks -- the token arithmetic exact, the categorical section swept entire, the captioning competitiveness measured, the offset gains recomputed, the schedule and the DDIM step exact, the inversion strict in the printed cells -- with four lines the check working as designed against the work's own pages: two of Figure 10's caption scores against Table 1 and Table 3's two step rows against Table 4's maxima), no model run from this desk, the generation scores attributed [verified]
 - 1.1.1/1.1.1/87.1.6 — Paper 069 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; Chen and Hinton new to the book, entered fresh at 1.5.6; Zhang returning from Paper 038, his vector updated not redrawn [verified]
+- 1.1.1/1.1.1/88.1.3 — Paper 070 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text and its extracted tables (five declarations through the house pre-processor, five pass -- the five tables' shapes standing, the arm's cells emptied on this dialect and the numerics worked by hand; and twenty-eight hand checks -- Table 1 monotone in the budget on all thirteen rows and the Codex ladder strictly increasing in size at every budget, the prose's roundings of the table exact where they are roundings, Table 2's filtered pass@1 above its raw pass@100 on the introductory tier, all eighteen timeout-inclusive brackets at or above their plain cells, Figure 1 and Section 1 in exact agreement, and the pass@k estimator's unbiasedness re-run in simulation, the naive plug-in underestimating in every regime -- with five lines the check working as designed against the work's own pages: the abstract's GPT-J figure against the table, its sampling headline without a cell, Section 3.4's coarse equivalences, its truncated GPT-Neo figure, and the examination's two sizes, 164 and 158), no model run from this desk, the generation scores attributed [verified]
+- 1.1.1/1.1.1/88.1.6 — Paper 070 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all fifty-eight authors new to the book, entered fresh at 1.5.6 -- the largest byline the tracker has taken in [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -43794,6 +43796,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.851 — 1.2.851 — asymmetric time intervals [attributed]
 - 1.1.1/1.1.1/1.2.852 — 1.2.852 — self-guidance [attributed]
 - 1.1.1/1.1.1/1.2.853 — 1.2.853 — the priced order [attributed]
+- 1.1.1/1.1.1/1.2.854 — 1.2.854 — the executed verdict [attributed]
+- 1.1.1/1.1.1/1.2.855 — 1.2.855 — pass@k [attributed]
+- 1.1.1/1.1.1/1.2.856 — 1.2.856 — the hand-written examination [attributed]
+- 1.1.1/1.1.1/1.2.857 — 1.2.857 — the sandbox [attributed]
+- 1.1.1/1.1.1/1.2.858 — 1.2.858 — the oracle-free choice [attributed]
+- 1.1.1/1.1.1/1.2.859 — 1.2.859 — the chain decay [attributed]
+- 1.1.1/1.1.1/1.2.860 — 1.2.860 — the withheld capability [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -44292,6 +44301,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/87.2.1 — 87.2.1 — Synthesis: the trajectory learns new cargo [attributed]
 - 1.1.1/1.1.1/87.2.2 — 87.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/87.3.1 — 87.3.1 — References [attributed]
+- 1.1.1/1.1.1/88.1.1 — Paper 070 delta: the Codex evaluation (Chen et al.) -- an examination of 164 hand-written programming problems graded by executing candidates against unit tests inside a sandbox, counted by pass@k with its unbiased estimator; the oracle-free choice priced at thirty-three points and the buggy-context gap filed as misalignment's first operational measure -- seven concepts (1.2.854-1.2.860), no foundation laid, no held concept revised, no word coined, cluster AY extended (its sixth paper; the examination country's founding table for code, filed after its audit at Chapter 84 and its apparatus-cousin at Chapter 83), the infrastructure founding weighed under Chapter 84's restated condition and declined a third time, cluster J weighed and not joined (the grading verdict spent after the judged computation; the self-filter's verdict spent on the next model's curriculum, one stage up and one run later; the locus absent in both; the weighing testifies on Q288 as narrowed at Chapter 84; 1.2.716 remains J's only resident mechanism), a restructuring falls due with this filing (860 canonical concepts reach the line set by Pass #39), two claims by receipt (the house check at 88.1.3 -- five declarations, five pass, and twenty-eight hand checks; the author check at 88.1.6), queue rank 34 of the reference frontier, leg 31 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/88.1.2 — 88.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/88.1.4 — 88.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/88.1.5 — 88.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/88.2.1 — 88.2.1 — Synthesis: the founding filed after the audit [attributed]
+- 1.1.1/1.1.1/88.2.2 — 88.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/88.3.1 — 88.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
