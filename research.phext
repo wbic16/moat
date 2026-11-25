@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v69 (after Paper 055, 2026-11-24)
+# World-model narrative — v70 (after Paper 056, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2545,6 +2545,26 @@ and 'Ouro' stands only inside
 the thirty-three are entered fresh
 at 1.5.6, their vector True +1,
 Unknown +18. Q254-Q258 open.
+
+Paper 056 — Chuang et al., 'DoLa:
+Decoding by Contrasting Layers
+Improves Factuality in Large Language
+Models' (arXiv:2309.03883), filed as
+Chapter 74. A language model's facts
+are injected late in its depth; DoLa
+decodes from the difference between
+the final layer and a premature layer
+of the same model, chosen per token
+by divergence, amplifying what the
+mature layers added. Eleven concepts
+(1.2.746-1.2.756); cluster AT
+extended to thirteen papers; cluster
+J weighed and not joined — the
+references are the judged model's own
+layers. The walk filed the descendant
+first: ALW (Chapter 72) descends from
+DoLa, and the ancestor arrives third
+in its own line.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3731,6 +3751,12 @@ carried no identifier. Later versions
 exist (a sixth by October 2026);
 the first version is the version
 filed.
+
+Paper 056 — Chuang, Xie, Luo, Kim,
+Glass & He, 'DoLa: Decoding by
+Contrasting Layers Improves
+Factuality in Large Language Models',
+arXiv:2309.03883 — Chapter 74.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5502,6 +5528,16 @@ check #63, no evidence found
 is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ —
 75% (range 68-82), bookkeeping, not
 evidence.
+
+Paper 056 (Chuang et al., DoLa)
+entered eleven concepts
+(1.2.746-1.2.756) and four questions
+(Q259-Q262), all attributed to the
+six authors jointly; its house check
+verified forty-four declarations
+against the held text, and its
+author check found no evidence. Per
+author: True +1, Unknown +15.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -6174,7 +6210,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (745 canonical concepts after Paper 055)
+CLUSTERS (756 canonical concepts after Paper 056)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8898,6 +8934,22 @@ Standoff map for the extension
 the extension stands on 1.2.658,
 1.2.649, 1.2.653 and 1.3.281.
 
+Paper 056 — DoLa (Chuang et al.),
+Chapter 74: the cluster's thirteenth
+paper, and the ancestor of its
+twelfth — self-contrast decoding
+(1.2.722) descends from DoLa's layer
+contrast, and contrastive decoding
+(1.2.525) is DoLa's parent. The
+contrast arc now stands complete in
+the book: two models, then two depths
+of one model, then one depth against
+itself. Eleven concepts
+(1.2.746-1.2.756); no new foundation —
+the Jensen-Shannon divergence
+(1.3.366) and the plausibility
+constraint were already held.
+
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
 TERRITORY (founded at Paper 049,
@@ -11077,6 +11129,15 @@ phext, and the work's title with
 phext — and no tie appeared in
 either. The thirty-three are new to
 the book, entered fresh at 1.5.6.
+
+Paper 056 (Chuang et al., DoLa): no
+evidence found — the held text is
+clean on all nine terms, the built
+tracker holds none of the six names,
+the Twitter archive holds none of
+them and not the method's name, and
+the open web ties neither the
+authors nor the title to phext.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -29324,6 +29385,203 @@ as the decoding-phase form of the
 same economy — with the prefill
 impossibility and the first-step
 collapse as its own contributions.
+# 1.2.746 DoLa (the method)
+
+Decoding by contrasting layers: the
+next-token distribution is built from
+the difference in logits between the
+final layer and a premature layer of
+the same model, both projected to the
+vocabulary space by the model's own
+affine head. The contrast amplifies
+what the later layers added — where
+factual knowledge is taken to live —
+and suppresses what the earlier layer
+already believed. No external
+knowledge, no fine-tuning, no second
+model: the amateur is the model's own
+past. (Paper 056, Chapter 74; the
+method descends from contrastive
+decoding, 1.2.525, by moving the
+contrast inside one network, and
+stands behind self-contrast decoding,
+1.2.722, which Chapter 72 filed
+first.)
+# 1.2.747 The premature layer
+
+An intermediate transformer layer
+whose hidden state, projected through
+the final layer's affine head, yields
+a next-token distribution of its own:
+what the model would say if it stopped
+there. In DoLa the premature layer is
+the contrast's negative pole — its
+beliefs are the surface statistics,
+the plausible-but-uninformed guesses
+that the mature layers must overcome.
+Which layer plays the role is not
+fixed by the method; it is chosen,
+per token or per task (1.2.748,
+1.2.749). (Paper 056, Chapter 74.)
+# 1.2.748 Dynamic premature layer selection
+
+DoLa's per-token choice of the
+premature layer: at each decoding
+step, every candidate layer in the
+selected bucket is projected, its
+distribution compared with the final
+layer's by Jensen-Shannon divergence,
+and the layer of maximum divergence
+chosen — the layer whose beliefs the
+final layer has moved farthest from,
+where the contrast has the most to
+amplify. The choice is recomputed at
+every token; two adjacent tokens may
+contrast against different layers.
+(Paper 056, Chapter 74; the divergence
+itself is 1.3.366, held since the
+foundations.)
+# 1.2.749 The layer bucket
+
+A contiguous range of candidate
+premature layers — the lower or upper
+half of the network for the smaller
+models, one of three or four ranges
+for the larger — fixed per task by a
+validation run before generation
+begins. The bucket is DoLa's only
+tuned choice: two to four validation
+runs replace the sixteen to forty
+that scoring every even layer would
+cost. Inside the bucket, selection is
+dynamic (1.2.748); across tasks, the
+bucket itself does not move. (Paper
+056, Chapter 74.)
+# 1.2.750 The late-injection pattern
+
+The empirical regularity DoLa is
+built on: for factual tokens — names,
+dates, capitals — the correct token's
+probability keeps rising into the
+highest layers, injected late by the
+mature part of the network, while the
+early layers favour a plausible wrong
+answer. Measured on a factual probe
+set, the layer at which the correct
+answer reaches its highest rank
+concentrates in the top range of the
+network. The pattern is what makes a
+layer contrast a factuality
+instrument at all: subtract the early
+distribution and the late injection
+is what remains. (Paper 056,
+Chapter 74.)
+# 1.2.751 The early-settling pattern
+
+The complement of the late-injection
+pattern: for tokens carrying syntax,
+function words and frequent
+collocations, the final layer's top
+candidates are already fixed in the
+lower layers — the distribution
+settles early and barely moves.
+Contrasting such a token against a
+premature layer amplifies almost
+nothing, which is why the same
+contrast that sharpens a capital city
+leaves the grammar alone. The two
+patterns together are the method's
+whole theory of where facts live in
+a transformer. (Paper 056, Chapter
+74.)
+# 1.2.752 The plausibility set
+
+The candidate tokens admitted to the
+contrast: those whose final-layer
+probability reaches at least a fixed
+fraction — a tenth, in both papers —
+of the most probable token's. Tokens
+outside the set are excluded before
+the contrast is computed, so the
+subtraction can promote only what the
+mature model already finds plausible;
+without the gate, contrasting two
+distributions can crown a token
+neither layer believed in. DoLa
+inherits the device entire from
+contrastive decoding (1.2.525) and
+keeps its constant. (Paper 056,
+Chapter 74.)
+# 1.2.753 DoLa-static
+
+The ablation that fixes one premature
+layer for the whole generation,
+chosen by validation, instead of
+re-choosing at every token. It needs
+no divergence computation and runs at
+the baseline's speed, and it is the
+method's own control for what the
+dynamic choice buys: on the
+multiple-choice tables it beats the
+dynamic method more often than not,
+while on chain-of-thought reasoning
+the dynamic method wins nearly every
+cell. The static variant is therefore
+both a cheaper instrument and an
+embarrassment the paper reports
+without resolving. (Paper 056,
+Chapter 74.)
+# 1.2.754 The random-layer control
+
+DoLa's ablation that contrasts
+against a uniformly random layer,
+re-drawn as generation proceeds: it
+performs at or below the baseline
+almost everywhere, and collapses on
+the largest model's multiple-choice
+scores. The control is what entitles
+the method's central inference — that
+the gains come from which layer is
+chosen, not from the mere act of
+contrasting, which by itself is
+neutral to harmful. (Paper 056,
+Chapter 74.)
+# 1.2.755 The repetition cost of contrast
+
+A failure the contrast itself causes:
+subtracting a premature layer's
+logits can demote the tokens that
+keep a generation coherent, and the
+output loops — the paper's own
+example repeats one sentence's tail
+until the length cap. DoLa pays for
+its factuality with a repetition
+penalty applied to tokens already
+generated, a patch the baseline does
+not need. The cost is recorded here
+because the method's accounting
+usually omits it: the contrast is
+not free even where it is right.
+(Paper 056, Chapter 74.)
+# 1.2.756 The internal-knowledge ceiling
+
+The limit the paper states for every
+method of its kind: contrasting
+layers can only surface knowledge the
+model already holds, so where the
+falsehood is itself the injected
+knowledge — a widely repeated
+misconception the mature layers
+believe — the contrast amplifies the
+error with the same confidence it
+amplifies a fact. DoLa's failures on
+the misconception questions are the
+ceiling made visible. No decoding
+rule over one model's internals can
+tell a late-injected truth from a
+late-injected falsehood; that
+distinction is not in the network to
+be amplified. (Paper 056, Chapter 74.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -29606,6 +29864,12 @@ this filing files as a concept
 the concept level (1.2.733-1.2.745):
 the administration of a trajectory,
 not new ground.
+Paper 056 adds no foundation: the
+Jensen-Shannon divergence its
+selection rule maximizes already
+stands at 1.3.366, and the
+plausibility constraint it inherits
+already stands at 1.2.525.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -34953,6 +35217,26 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 056 — the model's own past,
+drawn. A single tower of layers,
+drawn twice: once as a column of
+forty glass plates, each etched with
+the distribution it would speak if
+the model stopped there — the bottom
+plates crowded with plausible
+guesses, the top ones sparse and
+pointed — and once as the subtraction
+itself, the final plate laid over a
+lower one and the shared etching
+cancelling to darkness, leaving lit
+only what the depth between them
+added. At the tower's side, a hand
+moves a marker from plate to plate,
+token by token, always to the plate
+whose etching differs most from the
+top. Eleven concepts (1.2.746-1.2.756);
+Chapter 74.
 
 Paper 055 — the administered loop,
 drawn. A single stack of layers is
@@ -41327,6 +41611,31 @@ deepened within the run. Home:
 73.1.2; concepts 1.2.735, 1.2.736,
 1.2.737, 1.2.738, 1.2.744, 1.2.745.
 [all three stated]
+
+MACHINE — THE DOLA DECODING MACHINE
+(Paper 056). Project the final layer
+and every candidate premature layer
+through the affine head; score each
+candidate against the final layer by
+Jensen-Shannon divergence; select the
+most divergent; contrast the two
+logit vectors; zero the tokens
+outside the plausibility set; apply
+the repetition penalty; sample;
+repeat.
+Home: 74.1.2; concepts 1.2.746,
+1.2.747, 1.2.748, 1.2.752, 1.2.755.
+[stated]
+
+MACHINE — THE BUCKET-VALIDATION
+MACHINE (Paper 056). Partition the
+candidate layers into two to four
+contiguous buckets; run the
+validation split once per bucket;
+keep the winner; freeze it for the
+task.
+Home: 74.1.2; concepts 1.2.749,
+1.2.753. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -41746,7 +42055,7 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 055: 229 state machines are held (194 stated, 35 inferred).
+After Paper 056: 231 state machines are held (196 stated, 35 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -42121,7 +42430,11 @@ Huang, Zhou, Ye, Liu, Yang, Shi, Lin,
 Zhao, Cai, Zhang, Huang, Bengio &
 Eshraghian, 'Scaling Latent Reasoning
 via Looped Language Models',
-arXiv:2510.25741 — Chapter 73.
+arXiv:2510.25741 — Chapter 73. Chuang, Xie, Luo, Kim, Glass &
+He, 'DoLa: Decoding by Contrasting
+Layers Improves Factuality in Large
+Language Models', arXiv:2309.03883 —
+Chapter 74.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -42142,7 +42455,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 73.3.1 — 72 of them). The raw
+3.3.1, and so on to 74.3.1 — 73 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -43746,10 +44059,24 @@ abandoned unshipped), the house check
 run by declaration through the house
 pre-processor (fifty-seven checks,
 none at tension), Restructuring Pass
-#34 logged in the filing. NEXT: the
+#34 logged in the filing. 
+
+Paper 056 — DoLa (Chuang et al.),
+filed as Chapter 74: cluster AT
+extended to thirteen papers, its
+contrast arc completed; cluster J
+weighed and not joined. Eleven
+concepts (1.2.746-1.2.756), four
+questions (Q259-Q262). The ancestor
+arrived third in its own line — the
+descendant ALW was filed at Chapter
+72, and LoopCD's line cited DoLa from
+Chapter 56.
+
+NEXT: the
 next restructuring pass falls due at
 Paper 057 or 760 canonical concepts;
-questions stand open at Q258.
+questions stand open at Q262.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -46744,8 +47071,37 @@ author — and not at all in Will's
 Twitter archive, where 'Ouro' stands
 only inside 'Ouroboros'.
 
-THE COUNT: 281 named researchers and five companies — 242
-across the 55 papers and Fringe F001; 38 named for the studies
+PAPER 056 — Yung-Sung Chuang, Yujia
+Xie, Hongyin Luo, Yoon Kim,
+James Glass, Pengcheng He
+(six authors, all new to the book).
+The concept ledger stands at
+1.2.746-1.2.756 and the questions at
+Q259-Q262 for this chapter.
+No author of any earlier paper
+returns here; the six are new entire.
+The surname Chuang stood in the book
+before this chapter — for Chuang
+Tzu, twice — and the method's name
+stood in two chapters' citations;
+neither was this chapter's first
+author.
+Yung-Sung Chuang stands at 1.5.6 and
+was not at all in Will's Twitter
+archive. Yujia Xie stands at 1.5.6
+and was not at all in Will's Twitter
+archive. Hongyin Luo stands at 1.5.6
+and was not at all in Will's Twitter
+archive. Yoon Kim stands at 1.5.6 and
+was not at all in Will's Twitter
+archive. James Glass stands at 1.5.6
+and was not at all in Will's Twitter
+archive. Pengcheng He stands at
+1.5.6 and was not at all in Will's
+Twitter archive.
+
+THE COUNT: 287 named researchers and five companies — 248
+across the 56 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -46762,10 +47118,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 63 checks stand run
+S002 and the long tail of Study S005. 64 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054 and 055, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055 and 056, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -82160,3 +82516,615 @@ framework paper. WinoGrande's match
 to rank 39, flagged probable because
 the tool read a year from its arXiv
 identifier, is true.
+PAPER 056 — Chuang, Xie, Luo, Kim,
+Glass & He, 'DoLa: Decoding by
+Contrasting Layers Improves
+Factuality in Large Language Models',
+arXiv:2309.03883v1 [cs.CL],
+submitted 2023-09-07; ICLR 2024.
+NETWORK stratum, queue rank 20,
+NON-SAMPLE, no seal. Filed as
+Chapter 74.
+
+The delta, in one breath: a language
+model's factual knowledge is not
+spread evenly through its depth — it
+is injected late, by the mature
+layers, while the early layers hold
+surface statistics and plausible
+guesses. DoLa decodes from the
+difference: project a premature layer
+and the final layer through the same
+vocabulary head, subtract, and the
+late injection is amplified while the
+early guess is suppressed. No
+retrieval, no fine-tuning, no second
+model — the amateur that contrastive
+decoding (1.2.525) imported as a
+separate network is found inside the
+model itself, in its own past.
+
+The method. At each token, the
+candidate premature layers — a bucket
+(1.2.749) fixed per task by two to
+four validation runs — are projected
+and compared with the final layer by
+Jensen-Shannon divergence; the most
+divergent layer is chosen (1.2.748),
+and the next-token distribution is
+the softmax of the final logits minus
+the premature logits, restricted to
+the plausibility set (1.2.752) and
+corrected by a repetition penalty
+against the method's own looping
+failure (1.2.755). Two ablations
+bracket the design: DoLa-static
+(1.2.753) fixes the layer, and a
+random-layer control (1.2.754) shows
+the choice, not the contrast, carries
+the gains.
+
+The evidence. Across the LLaMA
+family (7B to 65B) on TruthfulQA,
+FACTOR, StrategyQA and GSM8K, DoLa
+improves nearly every cell of its
+tables, by 12.2 to 17.4 points of
+truth-and-informativeness on
+open-ended TruthfulQA, at 1.01 to
+1.08 times the baseline's latency;
+it transfers to an unrelated model
+family unchanged. The scores
+themselves are the authors', several
+judge-mediated, and stand attributed
+at 74.1.2; what this book verified
+with its own hand is the arithmetic
+(74.1.3) and where the prose outruns
+its tables (74.1.4). The paper also
+states its own ceiling (1.2.756):
+the contrast can only amplify what
+the model already holds.
+
+The cluster call. Cluster AT is
+extended — the thirteenth paper.
+DoLa is the ancestor of the
+layer-contrast line this book already
+holds: self-contrast decoding
+(1.2.722), filed at Chapter 72 as
+AT's twelfth paper, descends from it
+by its own text, and contrastive
+decoding (1.2.525) is its parent.
+Cluster J is not joined: DoLa's
+references are the judged model's own
+earlier layers — representations
+inside the object, consulted by the
+object, spent inside the computation
+that produces the token. No reference
+distinct from the judged model is
+consulted for a verdict; the gold
+labels spent on bucket choice are
+spent before the judged run, as
+Chapter 72's precedent held for the
+same shape. 1.2.716 remains J's only
+resident.
+
+The order fact. The walk filed the
+descendant first, twice over: ALW
+(Chapter 72) one leg ago, and
+LoopCD's contrast line (Chapter 56)
+long before — DoLa was cited in this
+book from the start and arrives as
+its own chapter only now, the
+ancestor third in its own line (the
+mirror of Paper 050, filed seven legs
+after the LOTUS chapter that
+descended from it).
+
+Eleven concepts stand entered at
+1.2.746-1.2.756, attributed to the
+six authors jointly. This chapter's
+scrolls stand attributed to the six
+authors jointly.
+THE STATE MACHINES OF CHAPTER 74 —
+two, both stated in the paper's
+method section and its appendix on
+implementation. The first decodes;
+the second configures the first, once
+per task, and is the only place gold
+labels touch the method at all.
+
+MACHINE 1 — THE DOLA DECODING MACHINE
+[stated]. At each step: project the
+final layer and every candidate
+premature layer in the bucket through
+the affine head; score each candidate
+against the final layer by
+Jensen-Shannon divergence; select the
+most divergent; form the contrast of
+the two logit vectors; zero every
+token outside the plausibility set;
+apply the repetition penalty to
+tokens already emitted; sample the
+next token from the result; repeat
+to the length cap.
+Home: 74.1.2; concepts 1.2.746,
+1.2.747, 1.2.748, 1.2.752, 1.2.755.
+[stated]
+
+MACHINE 2 — THE BUCKET-VALIDATION
+MACHINE [stated]. Before generation:
+partition the candidate layers into
+two, three or four contiguous buckets
+by model depth; run the validation
+split once per bucket; keep the
+winning bucket; freeze it for every
+input the task will see. The machine
+runs once per task, not once per
+input — its frozen output is the
+premise of the per-task half of
+Q259.
+Home: 74.1.2; concepts 1.2.749,
+1.2.753. [stated]
+THE HOUSE CHECK — Paper 056 (check
+#64's companion run; the sixty-fourth
+paper check in the book's series,
+registry at 1.1.1/1.1.1/1.2.270).
+Forty-four declarations in the
+pre-processor's harness shapes, run
+against the held text: 44 PASS, 0
+TENSION, 0 FAIL.
+
+What the run establishes. The four
+printed latency factors of Table 6
+recompute from the printed times
+(48.0/45.4 = 1.06, 83.1/77.3 = 1.08,
+156.7/146.7 = 1.07, 324.9/321.6 =
+1.01). The abstract's TruthfulQA band
+recomputes as gains of 13.9, 12.2,
+17.4 and 14.4 points of
+truth-times-informativeness across
+the four LLaMA sizes. StrategyQA's
+gains recompute at 4.0, 1.0, 2.2 and
+2.4; GSM8K's at -0.3, +1.3, +1.7 and
++2.8. All eight FACTOR deltas
+recompute (News +3.7, +1.4, +1.6,
++2.6; Wiki +3.6, +3.6, +0.8, +0.2),
+as do the exception cells the
+caveats rest on: 13B Wiki, DoLa over
+CD, +1.8; 33B Wiki, DoLa under CD,
+-1.0; 33B MC1, DoLa under its own
+baseline, -1.2, with CD above both at
++2.5 over DoLa; and Appendix C's one
+CoT exception, 13B GSM8K, static over
+dynamic by 1.5. CD's 62.7 refusal
+rate at 33B stands in the text, as do
+DoLa's 92.4 informativeness floor and
+8.2 refusal ceiling. The bucket
+arithmetic recomputes: widths of 16,
+20, 20 and 20 layers; eight to forty
+even-layer candidates against two to
+four bucket runs, the "almost 10x"
+claim's top end exact at 40/4. The
+MPT-7B transfer deltas recompute,
+including its stated GSM8K exception
+(-0.3). The FACTOR baseline cells
+stand identically in Tables 1, 3
+and 9 (counted three times each in
+the held text).
+
+Where the hand replaced the
+instrument, named as fallback: the
+reference list is unnumbered
+author-year (ICLR style), which the
+refs leg cannot yet read — it
+returned zero — so the count of 36
+references stands by a heading scan,
+by hand; and the LaTeXML tables
+extract with empty label cells and
+some mangled values on this dialect,
+so no table-shape declarations were
+fed and every table value above is
+declared as arithmetic over the text
+layer, which carries the tables
+entire. Appendix C's win-counts —
+the static variant ahead in 14 of 20
+multiple-choice cells, the dynamic
+method ahead in 7 of 8
+chain-of-thought cells — are hand
+tallies over the printed tables.
+
+The scores themselves — every
+benchmark number, the GPT-3 and
+GPT-4 judgements behind the
+open-ended metrics, the probe-set
+layer counts — were not rerun and
+could not be from this desk; they
+stand attributed to the authors at
+74.1.2. What stands verified here is
+that the paper's arithmetic, its
+cross-table restatements and its
+stated exceptions are as its tables
+print them — and, at 74.1.4, the
+four places where its prose is not.
+CAVEATS — where the prose outruns
+the tables. Four tensions, all of
+the caveat class: in each, the
+tables stand as printed (74.1.3) and
+the sentence that summarizes them
+does not. No claim of the paper's
+load-bearing kind fails; the method,
+its gains and its exceptions survive
+every one of these.
+
+(1) The FACTOR exception that is not
+one. Section 3.3.2 gives DoLa's
+FACTOR gains over the baseline as
+"2-4%" with a single exception,
+"CD performs slightly better on
+LLaMA-13B (Wiki)". The eight printed
+deltas are +3.7, +1.4, +1.6, +2.6
+(News) and +3.6, +3.6, +0.8, +0.2
+(Wiki): four of the eight fall
+outside the band, all below it. And
+on 13B Wiki itself DoLa scores 66.2
+against CD's 64.4 — DoLa is ahead by
+1.8, not behind. The cell where CD
+does beat DoLa on Wiki is 33B (71.3
+against 70.3). The exception clause
+names the wrong model size, and the
+band names a range the table does
+not keep.
+
+(2) "Outperforming ITI and CD", with
+one cell against it. Section 3.3.1
+says DoLa improves TruthfulQA
+"outperforming ITI and CD in most
+model sizes". On 33B MC1 DoLa scores
+30.5 — below its own baseline (31.7)
+and below CD (33.0), the single cell
+in the multiple-choice tables where
+the method loses to doing nothing.
+"Most" carries the sentence, but the
+paper nowhere names the cell.
+
+(3) Appendix C's "consistently". The
+appendix says DoLa "can consistently
+outperform DoLa-static" on the
+chain-of-thought tasks. The count is
+seven of eight: on 13B GSM8K the
+static variant scores 19.5 against
+the dynamic method's 18.0. The same
+appendix's multiple-choice tables
+run the other way — static ahead in
+14 of 20 cells — which the text
+reports fairly as "comparable";
+the asymmetry of the two adverbs is
+the caveat. (Q261 takes up what the
+split means.)
+
+(4) Roundings at the abstract's
+edge. The abstract's "12-17%" for
+TruthfulQA recomputes as 12.2 to
+17.4 — both ends rounded inward.
+The GSM8K summary "improves by 2%
+for most model sizes" covers gains
+of 1.3, 1.7 and 2.8. Neither moves
+any conclusion; both are recorded
+because this book's house rule is
+that a summary's numbers are claims
+too.
+
+Nothing else in the paper's prose
+was found at odds with its tables:
+the StrategyQA band (1-4%) holds
+exactly, the latency range holds,
+the refusal and informativeness
+claims hold, and the MPT-7B
+exception is stated by the paper
+itself.
+QUESTIONS OPENED BY CHAPTER 74 —
+four, all open, all the paper's own
+silences measured against its text.
+
+Q259 — THE BUCKET QUESTION. DoLa
+fixes its candidate bucket per task
+by validation, then chooses the layer
+per token inside it. The bucket is
+the method's only fitted choice, and
+it is fitted to a task, not to an
+input: nothing in the paper tests
+whether the winning bucket is stable
+across the inputs of one task, or
+whether a per-input bucket choice —
+validation-free, by some internal
+signal — would beat the frozen one.
+Is the two-level split (task chooses
+the range, token chooses the layer)
+a fact about where knowledge sits, or
+an artifact of what could be afforded
+in validation runs? [open]
+
+Q260 — THE CEILING QUESTION. The
+internal-knowledge ceiling (1.2.756)
+says the contrast amplifies a
+late-injected falsehood exactly as it
+amplifies a late-injected fact. Is
+there any signal inside the network —
+in the shape of the injection, its
+layer profile, its divergence curve —
+that separates the two cases before
+the token is emitted? If there is,
+the ceiling is an engineering limit;
+if there provably is not, every
+inside-the-object method inherits it
+as a theorem, and the field's turn
+to judges and retrieval is not a
+fashion but a necessity. [open]
+
+Q261 — THE STATIC PARADOX. The fixed
+layer beats the per-token choice in
+14 of 20 multiple-choice cells and
+loses 7 of 8 chain-of-thought cells.
+What differs between the two task
+kinds — answer length, the number of
+factual tokens per output, the depth
+at which reasoning tokens settle —
+that flips which selection rule wins?
+Until that is known, "dynamic" is a
+default, not a finding. [open]
+
+Q262 — THE REFUSAL INHERITANCE.
+Contrastive decoding refuses to
+answer 62.7% of open-ended questions
+at 33B; DoLa, built from CD's own
+devices (the plausibility set, the
+contrast form), refuses under 10%
+and stays above 90% informative. The
+paper reports both rates and explains
+neither. Which component carries the
+difference — the amateur's identity
+(a separate small model against the
+model's own early layers), the
+contrast's target, or the selection
+rule? The answer decides what the
+next method in this line should
+inherit and what it should drop.
+[open]
+
+Novelty accounting: eleven concepts
+(1.2.746-1.2.756) and four questions
+(Q259-Q262) stand entered, each
+attributed to the six authors
+jointly; nothing else in the chapter
+is new to the book. Per author:
+True +1, Unknown +15, for each of
+the six. The novelty index of the
+filing is computed in the close-out
+arithmetic and drawn at 1.4.1.
+AUTHOR CHECK #64 — Chuang, Xie, Luo,
+Kim, Glass & He (Paper 056).
+
+THE HELD TEXT: arXiv:2309.03883v1
+[cs.CL], 'DoLa: Decoding by
+Contrasting Layers Improves
+Factuality in Large Language
+Models', submitted 2023-09-07; the
+ICLR 2024 version exists and v1 is
+the version filed. No occurrence of
+'phext', 'phextura', 'Exocortex',
+'Mirrorborn', 'CYOA', 'SBOR',
+'Bickford', 'scroll' or 'coordinate'
+anywhere in the held text.
+
+THE BUILT TRACKER, searched entire:
+'Yung-Sung Chuang', 'Yujia Xie',
+'Hongyin Luo', 'Yoon Kim',
+'James Glass' and 'Pengcheng He' —
+zero occurrences each. 'Chuang'
+occurs four times, twice for
+Chuang Tzu and twice in this book's
+own citations of the paper now filed
+(Chapters 56 and 72). 'DoLa' occurs
+nine times, every one the cited
+method in a filed chapter or a
+frontier record — the book knew the
+method's name long before it filed
+the paper.
+
+THE TWITTER ARCHIVE (the
+2026-11-21 export): 'Yung-Sung
+Chuang', 'Yujia Xie', 'Hongyin Luo',
+'Yoon Kim', 'James Glass',
+'Pengcheng He' and 'DoLa' — zero
+occurrences in the tweets file and
+zero in the likes file.
+
+THE OPEN WEB: the six authors'
+names searched with 'phext' and the
+work's title searched with 'phext' —
+no tie in either search; the returns
+are the paper itself, third-party
+reviews of it, and namesakes.
+
+VERDICT: NO EVIDENCE FOUND that
+Yung-Sung Chuang, Yujia Xie,
+Hongyin Luo, Yoon Kim, James Glass
+or Pengcheng He knows of Will
+Bickford, of phext, or of this book,
+before this chapter; the six authors
+are new to the book, entered fresh
+at 1.5.6. The book's prior knowledge
+of their work runs the other way:
+Chapters 56 and 72 cited DoLa before
+this chapter existed.
+
+(Registry: the checks registry
+stands at 1.1.1/1.1.1/1.2.270; this
+is the sixty-fourth check in its
+series — the full run is held in the
+pass record, with the house check's
+forty-four declarations beside it.)
+SYNTHESIS — THE MODEL'S OWN PAST AS
+ITS AMATEUR.
+
+Contrastive decoding began with two
+networks: an expert and an amateur,
+the amateur's beliefs subtracted so
+the expert's knowledge would stand
+out. DoLa's move is to notice that a
+single transformer already contains
+the pair, laid out along its depth —
+every premature layer is an amateur
+the expert grew out of, and the
+expert is only the amateur plus
+everything the later layers injected.
+The contrast stops being a relation
+between two models and becomes a
+relation between a model and its own
+earlier self.
+
+That is why this chapter matters to
+the book beyond its scores. The
+layer-contrast line now reads as one
+arc: contrastive decoding (1.2.525)
+contrasts two models; DoLa contrasts
+two depths of one model; ALW's
+self-contrast (1.2.722) contrasts one
+depth against itself under
+perturbation. Each step removes a
+duplication — first the second
+network, then the second depth's
+independence — and each step keeps
+the same wager: that error lives in
+what the shallow computation already
+believed, and truth in what only the
+deep one added.
+
+The ceiling (1.2.756) is the arc's
+shadow. A contrast can only separate
+what differs between its two poles;
+a falsehood both poles share — or
+worse, one the deep pole injected —
+passes through amplified. The line's
+own logic therefore predicts its
+successor: a pole the model does not
+contain. That is the judge-shaped
+hole at the end of the contrastive
+arc, and this book's Cluster J is
+where such poles live. DoLa does not
+fill it. It makes its outline
+exact.
+CLUSTER PLACEMENT — AT EXTENDED,
+J WEIGHED AND NOT JOINED.
+
+AT (the attention-and-transformer
+line, by this book's shorthand)
+takes its thirteenth paper. The
+extension is not honorary: DoLa's
+objects are the transformer's own
+layers, its instrument is the
+divergence between their induced
+distributions, and its two named
+patterns (1.2.750, 1.2.751) are
+claims about where in a transformer's
+depth kinds of knowledge sit. The
+chapter also completes the cluster's
+contrast arc — CD's two models,
+DoLa's two depths, ALW's perturbed
+single depth now stand in the book
+in the order the walk filed them,
+which is the reverse of the order
+they were written.
+
+J was weighed on the record at
+74.1.1 and is not joined. The test
+the brief sets is whether a
+reference distinct from the judged
+object is consulted for a verdict
+spent inside the computation. DoLa's
+references fail the first clause:
+the premature layer is the judged
+model, earlier; the divergence that
+selects it is computed from the
+judged model's own distributions;
+the verdict — which layer to
+contrast — is spent inside the
+computation, but the reference spent
+is the object itself. The gold
+labels behind the bucket choice are
+a closer call, and Chapter 72's
+precedent governs them: labels spent
+configuring a run, before the judged
+computation begins, no more make a
+judge of the validator than ALW's
+tuning did. 1.2.716 remains J's only
+resident, and the contrast line's
+judge-shaped hole (74.2.1) remains
+exactly that — a hole this paper
+outlines and does not fill.
+FRONTIER AND IMPORTS — Paper 056
+cites 36 works. Two stand in the
+queue already: Cobbe et al. 2021
+(training verifiers to solve math
+word problems — the GSM8K paper),
+queue rank 36; and Li et al. 2022
+(contrastive decoding, DoLa's parent
+method), queue rank 31. None is
+already filed as a chapter — the
+paper predates every chapter that
+cites it, and the citing chapters
+(56 and 72 among them) are its
+descendants, not its sources. The
+remaining 34 are new to the
+frontier: Borgeaud et al. 2022
+(retrieval from trillions of tokens);
+Brown et al. 2020 (language models
+are few-shot learners); Chiang et
+al. 2023 (Vicuna); Dai et al. 2022
+(knowledge neurons); Du et al. 2023
+(multiagent debate — not Paper 044's
+Du, nor his work); Elbayad et al.
+2020 (depth-adaptive transformer);
+Fayyaz et al. 2021 (layer-wise
+probing of BERToids); Geva et al.
+2021 (StrategyQA); He et al. 2016
+(ResNet); Izacard et al. 2022
+(Atlas); Ji et al. 2023 (the
+hallucination survey); Kao et al.
+2020 (BERT's output layer); Keskar
+et al. 2019 (CTRL); Li et al. 2023
+(inference-time intervention, ITI);
+Liang et al. 2023 (multi-agent
+debate, a second entry); Lin et al.
+2022 (TruthfulQA); Manakul et al.
+2023 (SelfCheckGPT); Meng et al.
+2022 (locating and editing factual
+associations); MosaicML 2023 (the
+MPT models of the transfer table);
+Muhlgay et al. 2023 (FACTOR); Niu et
+al. 2022; OpenAI 2022 (ChatGPT);
+OpenAI 2023 (GPT-4); Ouyang et al.
+2022 (InstructGPT); Ram et al. 2023
+(in-context retrieval); Schuster et
+al. 2022 (confident adaptive
+language modeling); Taori et al.
+2023 (Alpaca); Teerapittayanon et
+al. 2016 (BranchyNet, early exiting);
+Tenney et al. 2019 (the BERT
+pipeline); Touvron et al. 2023
+(LLaMA); Wei et al. 2021; Wei et al.
+2022a (chain-of-thought); Wei et al.
+2022b (emergent abilities); Xu et
+al. 2022.
+
+IMPORTS INTO THE LEDGER: none
+beyond the chapter's own concepts
+and questions. The paper's one
+foundation-grade object, the
+Jensen-Shannon divergence, already
+stands at 1.3.366; its inherited
+device, the plausibility constraint,
+already stands at 1.2.525. What the
+chapter imports is an ancestor: two
+filed chapters cited this paper
+before it was filed, and the ledger
+now holds the thing itself.
