@@ -5980,6 +5980,117 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #38 (2026-11-25; Paper 065
+filing; concept-count trigger — 820
+canonical concepts reached at Paper
+064, the line set at Pass #37):
+merges weighed, five, and held
+apart, each on its record.
+(i) 1.2.800, classifier-free
+guidance, into 1.2.525, contrastive
+decoding — the family head, weighed
+for autoguidance at Pass #36 and
+held; reweighed now that the
+ancestor itself stands filed, and
+held apart again: the held concept
+contrasts two models' distributions
+over the next token, an expert
+against an amateur; the newer one
+contrasts one model under two
+conditionings, and at γ = 1 it is
+plain conditional sampling — a
+point the held concept has no
+analogue of, having no conditioning
+axis at all. The book's practice in
+the line is kin named, concepts
+separate — CD, DoLa, ALW and CAD
+each stand alone on the same
+ground, and 1.2.800's own scroll
+names 1.2.525 kin. (ii) 1.2.791,
+context-aware decoding, into
+1.2.800, classifier-free guidance:
+the contrast line's two one-model
+shapes — CAD's reference is the
+same generation under a second
+input, its evidence withheld;
+CFG's is the same model under a
+second conditioning, its prompt
+dropped or replaced. CAD's premise
+is trust in the evidence (1.2.799);
+CFG's is adherence to an
+instruction. The sub-country was
+named at Paper 061 (79.2.2) to hold
+exactly these shapes distinct;
+merging its two fullest members
+would dissolve the distinction the
+naming was made to keep. (iii)
+1.2.817, virtual logical depth,
+into 1.2.658, materialized
+parameters: the axis's two sides —
+the held concept counts what is
+stored, parameters materialized
+against parameters run; the newer
+one counts what is computed,
+layers run against layers held.
+Paper 064's split (1.2.819) is
+stateable only because the two
+counts stand apart — capacity
+rides the one, reasoning the
+other; filing the depth count
+inside the storage count would
+hide the filing's central
+distinction inside one of its own
+terms. (iv) 1.2.826, the
+decontamination pass, into
+1.2.764, leakage minimization by
+transcription — the nearest pair
+this pass has weighed: both are
+anti-contamination devices, and
+they face opposite ways across the
+same seam. The held concept guards
+a table from the corpus — a
+benchmark's problems kept out of
+circulation by the form of their
+publication, its claim
+probabilistic and self-defeating
+at release; the newer one guards a
+corpus against a named table —
+measured thirteen-word overlaps
+cut out of training text, its
+claim mechanical and checkable.
+One act converts and keeps; the
+other cuts and removes. (v)
+1.2.824, the length-normalized
+choice, into 1.2.760, the automatic
+scoring pipeline: both live inside
+scoring, and on opposite sides of
+the scoring act — the pipeline
+grades what a model generated,
+tolerance, elementwise comparison
+and symbolic equality over finished
+answers; the normalized choice
+grades nothing, ranking
+continuations by likelihood per
+character before any answer
+exists. One judges what a model
+said; the other decides what a
+model is taken to have chosen.
+Splits: none — no concept of the
+thirty-seven (1.2.791-1.2.827)
+carries two claims that pull
+apart; the largest, 1.2.821, holds
+one claim about one construction —
+that task and model meet at three
+requests — and its parts already
+stand as their own scrolls
+(1.2.822, 1.2.823), filed apart at
+their own takings-in. Retired:
+none. The standoff companions at
+1.5.4 stand at 82. State machines
+after Paper 065: 253 (216 stated,
+37 inferred). Next restructuring
+pass due at Paper 070 or 840
+canonical concepts.
 - Pass #37 (2026-11-25; Paper 060
 filing; paper-count trigger — Paper
 060 was itself the trigger set at
