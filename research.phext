@@ -32621,6 +32621,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.370 — Foundation: property-based testing. A [stipulation]
 - 1.1.1/1.1.1/1.3.371 — Foundation: the Kullback-Leibler [stipulation]
 - 1.1.1/1.1.1/1.3.372 — Foundation: flow matching. A way of [stipulation]
+- 1.1.1/1.1.1/1.3.373 — Defined word: de-linguistified. The [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -32795,6 +32796,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/65.1.6 — Paper 047 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the three names or the work; the book's Williamses are two other people, and the queue record's third name is not an author of the version filed [verified]
 - 1.1.1/1.1.1/66.1.3 — Paper 048 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (forty-nine scripted checks, forty-six exact: the architecture's depth, width and parameter identities; the run's AFU, fleet, step and token arithmetic; Table 5's delta column and the Table 1/Table 4 cross-identities; the 4.96 ratio under the '5 times' claim; Section 5.2's comparisons; the EMA direction; Table 6's roundings; the three failures -- the learning rate printed three ways, the appendix's exaFLOP unit, and Section 6.1's 'standard' score against its own table -- caveats at 66.1.4) [verified]
 - 1.1.1/1.1.1/66.1.6 — Paper 048 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the nine authors or the work; Geiping stands in the book as a cited name only, and the book's Jain is Saksham Jain, a different person [verified]
+- 1.1.1/1.1.1/67.1.3 — Paper 049 house check: the survey's printed structure recomputed by Emise on 2026-11-24 (thirty-six scripted checks, all exact as recomputed: the four perspectives, the two token types, the two generation kinds, the two mechanism forms, the three analysis subsections, the two challenge triads, the five future directions, the threefold contributions; the 98-entry bibliography; five cross-identities against the book's held texts exact; no cited work postdating the v1 month; the script's three first-run failures were its own expectations, corrected against the held text before filing) [verified]
+- 1.1.1/1.1.1/67.1.6 — Paper 049 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the ten authors, the work, or its repository; the book's Wei Zhang is Paper 042's, a different person, and its Shen is Zhenyi Shen, both recorded apart [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -33457,6 +33460,18 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.656 — Concept: self-speculative decoding by [attributed]
 - 1.1.1/1.1.1/1.2.657 — Concept: latent trajectory geometries. [attributed]
 - 1.1.1/1.1.1/1.2.658 — Concept: materialized parameters. The [attributed]
+- 1.1.1/1.1.1/1.2.659 — Concept: latent chain-of-thought [attributed]
+- 1.1.1/1.1.1/1.2.660 — Concept: the four-perspective [attributed]
+- 1.1.1/1.1.1/1.2.661 — Concept: the horizontal–vertical axis. [attributed]
+- 1.1.1/1.1.1/1.2.662 — Concept: discrete latent tokens. The [attributed]
+- 1.1.1/1.1.1/1.2.663 — Concept: continuous tokens. The [attributed]
+- 1.1.1/1.1.1/1.2.664 — Concept: intrinsic and auxiliary [attributed]
+- 1.1.1/1.1.1/1.2.665 — Concept: structural CoT. The survey's [attributed]
+- 1.1.1/1.1.1/1.2.666 — Concept: representational CoT. The [attributed]
+- 1.1.1/1.1.1/1.2.667 — Concept: shortcut mechanisms. The [attributed]
+- 1.1.1/1.1.1/1.2.668 — Concept: latent reasoning dynamics. [attributed]
+- 1.1.1/1.1.1/1.2.669 — Concept: the evaluation gap. The [attributed]
+- 1.1.1/1.1.1/1.2.670 — Concept: the unsupervisable process. [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -33808,6 +33823,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/66.2.1 — 66.2.1 — The ground arrives last [attributed]
 - 1.1.1/1.1.1/66.2.2 — 66.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/66.3.1 — 66.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/67.1.1 — Paper 049 delta: the latent-CoT survey -- the field surveyed whole (Chen et al., arXiv:2505.16782) -- twelve concepts (1.2.659-1.2.670), no revision of held concepts, cluster AW founded (its first paper; the walk's first survey, filed after most of the territory it maps), no foundation, one word coined (de-linguistified, 1.3.373), the J crossing condition of 62.2.2 weighed at 67.2.2 and not crossed (the survey has no mechanism; its analysis wing's verdict-readers sort on the condition's two sides, and its evaluation gap states the condition's want at field scale), Restructuring Pass #30 fired in-pass (670 canonical concepts, across the 660 line set at Pass #29; next due Paper 057 or 680), two claims by receipt (the house recomputation of the survey's printed structure at 67.1.3; the author check at 67.1.6), a network taking-in (rank 14 of the reference frontier; the queue record carried identifier, title and full byline, and the held text agrees exactly), outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/67.1.2 — 67.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/67.1.4 — 67.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/67.1.5 — QUESTIONS. Q230, the taxonomy [attributed]
+- 1.1.1/1.1.1/67.2.1 — 67.2.1 — The map is older than the territory [attributed]
+- 1.1.1/1.1.1/67.2.2 — 67.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/67.3.1 — 67.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
