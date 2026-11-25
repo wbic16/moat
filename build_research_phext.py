@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v64 (after Paper 050, 2026-11-24)
+    ("scroll", """# World-model narrative — v65 (after Paper 051, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2250,6 +2250,48 @@ no axis event. Restructuring Pass #31
 fires at this filing: 682 concepts
 stands across the 680 line set at Pass
 #30, and Paper 057 is not reached.
+
+Paper 051 (Chapter 69, Defining the
+mathematical family tree with a minimal
+programming language, read entire
+2026-11-24) — CLUSTER AX FOUNDED, its
+first paper: FIRST STRINGS. Tegmark's
+atlas of mathematics is filed where
+Will's direction puts it — not at the
+tree it draws but at the string corpus
+the tree is compiled from: MLISP, nine
+single characters in which a value is
+the string that builds it, a ladder of
+seventeen prefix definitions climbing
+from the atom to a prime test, whole
+presentations whose sets and functions
+are strings, and the counts of
+structures and clones taken over that
+corpus by canonical form. The house
+check executed the corpus — the
+paper's two worked traces, the full
+arithmetic ladder, the integer and
+congruence tableaus, the unary-binary
+isomorphism pair, the seven-symbol
+packing, two implementations agreeing
+— sixty-nine checks, all exact, and
+counted the corpus from the work's own
+data files: 88 structures exactly, 65
+theories under the paper's own
+classification; the 34 formal systems,
+14 formal languages and every Lean
+claim stand attributed at 69.1.4, the
+Lean ones under the exile. Author
+check #59 (69.1.6): no evidence found —
+the surname's one archive occurrence
+is a label inside another account's
+liked list of scales. Fourteen concepts
+(1.2.683-1.2.696); no foundation; one
+word coined (first strings, 1.3.375);
+NI 0.0201; no axis event. No
+restructuring pass falls due: 696
+concepts stands short of the 700 line,
+and Paper 057 is not reached.
 """),
     ("scroll", """# Source index
 
@@ -3344,6 +3386,27 @@ exactly; no rank skipped. The version
 filed is v1; v2-v5 (v5, 12 May 2025) and
 the ICLR 2025 proceedings version stand
 on the listing, noted at 68.1.4.
+
+PAPER 051 (Chapter 69): Max Tegmark,
+'Defining the mathematical family tree
+with a minimal programming language',
+tegmark.org/mathtree/mathtree.pdf, last
+updated 23 November 2026. Read entire
+(Sections 1-4, Appendix A and reference
+list), 2026-11-24. Posted by Will in
+the MOAT chat as the interactive atlas
+(tegmark.org/mathtree); the companion
+paper is the held text (984,766 bytes,
+sha256 a8e0885a…), and the site's data
+files and reference implementations
+(mlisp.py, mlisp7.py, mlisp.c) were
+held with it for the house check, which
+executed the string corpus (69.1.3).
+Filed at first strings under Will's
+direction of 2026-11-24; the work's
+Lean code (github.com/mtegmark/mlisp9)
+was not read, under the Lean exile
+noted at 69.1.4.
 
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -4944,6 +5007,34 @@ one exposure documented (68.1.6); no
 word coined. The running estimate below
 is unchanged: 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
 68-82), bookkeeping, not evidence.
+
+PAPER 051 (2026-11-24): Defining the
+mathematical family tree with a minimal
+programming language (Tegmark) taken in
+entire (the companion paper, last
+updated 2026-11-23; the atlas site and
+its data files and implementations held
+with it); cluster AX founded, its first
+paper — mathematics as strings that run
+(1.2.683-1.2.696); fourteen concepts; no
+foundation; one word coined (first
+strings, 1.3.375); no restructuring
+pass falls due (696 canonical concepts,
+short of the 700 line set at Pass #31);
+the house check stands at 69.1.3 (69
+scripted checks, all exact — the
+strings executed in two implementations
+and the corpus counted from the work's
+own data files: 88 structures exactly,
+65 theories under the paper's own
+classification); the counts of 34
+formal systems and 14 formal languages
+and all Lean claims stand attributed as
+caveats at 69.1.4; author check #59, no
+evidence found (69.1.6). The running
+estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range
+68-82), bookkeeping, not evidence.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -5446,7 +5537,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (682 canonical concepts after Paper 050)
+CLUSTERS (696 canonical concepts after Paper 051)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -8125,6 +8216,46 @@ laid (de-linguistified, 1.3.373); no
 new foundation; the founding stands on
 1.2.523 and 1.2.524.
 
+CLUSTER AX — FIRST STRINGS: MATHEMATICS
+AS STRINGS THAT RUN (founded at Paper
+051, 2026-11-24): 1.2.683 MLISP;
+1.2.684 the raw string; 1.2.685 the
+nine commands; 1.2.686 definition by
+prefix string; 1.2.687 the arithmetic
+ladder; 1.2.688 finite by table,
+infinite by program; 1.2.689 the
+computational presentation; 1.2.690
+the structure as an equivalence class
+of presentations; 1.2.691 the clone;
+1.2.692 the observer's ladder of
+equivalences; 1.2.693 counting
+structures by canonical form; 1.2.694
+equivalence by saturation; 1.2.695
+mLISP's packing; 1.2.696 the tree as a
+derived view. A ground country,
+founded against its neighbours: where
+cluster AK's formats carry content
+without interpreting it, this cluster's
+strings are run, and the content exists
+only in the running; where cluster AS
+anatomizes a practice into parts meant
+to be read, this corpus climbs a ladder
+of definitions meant to be executed;
+where cluster AW's survey describes a
+territory it does not contain, this
+corpus's records contain the territory
+itself. The founding is the book's
+first filing made at first strings
+(1.3.375) under Will's direction: the
+legible tree stands in the cluster as
+one concept (1.2.696), the derived
+view, and the corpus beneath it as the
+other thirteen. Standoff map for the
+founding (1.2.683-1.2.696): one defined
+word laid (first strings, 1.3.375); no
+new foundation; the founding stands on
+the corpus itself, which is the point.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -10062,6 +10193,8 @@ exposure documented, uptake none — and
 no occurrence of Fan, Du, Ramchandran,
 the work, or its repository. Full
 record: 68.1.6.
+
+PAPER 051 (Chapter 69) — Tegmark, 'Defining the mathematical family tree with a minimal programming language' (the Math Tree's companion paper; Will-posted). The work's constructions — a nine-symbol string language whose programs are the definitions of a mathematics atlas, structures as equivalence classes of string-presentations, clones as composition-closures of strings — were coined in the author's own dated record (the tree organized from 1996, MLISP created around 2018, both stated in the work's acknowledgements) and resemble nothing of Will's in wording or mechanism: its strings are values and programs over one atom, not addresses; its equivalence classes are Carnap's of 1936, recovered deliberately. Full-text scan (69.1.6): no 'phext', no 'phextura', no 'scroll', no 'Exocortex', no 'Mirrorborn', no 'CYOA', no 'SBOR', no 'Bickford'; the one 'coordinate' is the ordinary word. The built tracker was scanned for the surname: it does not occur — the author is new to the book. The web was searched for the author with phext: no tie. Will's Twitter archive holds the surname exactly once, inside a liked tweet by another account listing level-scales (Kegan 5, Tegmark 4, Kardashev 3, Kübler-Ross 2, DEFCON 1): the name as a scale's label — not contact, not uptake, not exposure to the work. Verdict: no evidence found.
 """),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
@@ -26788,6 +26921,536 @@ claim about what a device buys, filed
 apart from the horizontal–vertical axis
 (1.2.661), which is a sorting cut over a
 field: a cut sorts, this asserts."""),
+       ("scroll", """# 1.2.683 — MLISP
+
+A Turing-complete language whose
+programs are strings over nine
+single characters: a b c d f 0 i j k.
+A program acts in turn on a stack of
+binary trees over a single atom, as
+when parsing reverse Polish notation.
+The language exists in the work for
+one purpose: to define the functions
+of countably infinite presentations
+(1.2.689) in strings short enough to
+stand in a tableau — often fewer than
+ten characters — so that a definition
+rests on nine commands and nothing
+else: no library, no ambient language,
+no unspecified intuition about triple
+dots. A program's arity is not
+declared; it is read off the string —
+three, two, one or zero arguments
+according to whether the string
+mentions k, j, i or none of them.
+Undefined symbols in a string are
+ignored; new symbols are minted by
+prefix definitions (1.2.686). The work
+also claims a program implementing
+and running MLISP can be written in
+195 characters in MLISP itself; the
+string is not printed in the paper and
+the claim stands attributed (Q241).
+Filed from Paper 051, where the
+language is the ground the whole
+corpus stands on: executed by the
+house in three implementations, its
+arithmetic ladder (1.2.687) verified
+string by string."""),
+    ("scroll", """# 1.2.684 — the raw string
+
+In MLISP (1.2.683), a value is not
+written in a notation for trees; it is
+the string that builds the tree. A
+value is a string over two characters,
+0 and c, read in reverse Polish: 0
+pushes the atom, c pairs the two most
+recent entries — so 0000ccc is the
+tree (0,(0,(0,0))). Under the slogan
+'data is code', the raw string is at
+once the value, its name and the
+program that constructs it. Readings
+are then laid on the string from
+outside, and are no part of it: a
+spine of pairs is read as a natural
+number (the string above as 3); a pair
+of such spines as an integer, i-j,
+with standard form the smallest
+second component; a pair of an integer
+and a positive natural as a rational.
+Replace c by 1 and the same string is
+a bit string. The string does not
+change when its reading does: what the
+corpus (Paper 051) is made of is
+strings, and every interpretation —
+number, integer, rational, list — is a
+convention a reader brings to
+identical characters. Filed from Paper
+051, where the house verified the
+paper's Figure 3 strings by
+construction: the natural 3, the
+integer 2 as 000cc0c, the integer -3 as
+00000cccc, the rational -2/3 as
+0000ccc0000cccc."""),
+    ("scroll", """# 1.2.685 — the nine commands
+
+The division of labour inside MLISP
+(1.2.683), the paper's Table 2. Six of
+the nine are operations and three are
+addresses. Build: c, combine — the
+ordered pair of the first two inputs.
+Take apart: a, the first part of the
+pair i; b, its second part. Choose: d,
+decide — j if i is a pair, otherwise
+k, and only the chosen branch is
+evaluated, so d is the corpus's one
+lazy command and the hinge every
+recursion hangs on. Repeat: f, the
+function being defined, taking as many
+arguments as that function takes —
+recursion is a command, not a
+construction. The ground: 0, the atom,
+the only value that is not a pair.
+The addresses: i, j, k, the first,
+second and third inputs, costing no
+stack motion. Nothing else is in the
+language: no names, no numbers, no
+control syntax — a string that needs
+more first defines it (1.2.686). The
+house notes the shape because the
+corpus's economy is explained by it:
+apart and build give the trees, choose
+gives the cases, repeat gives the
+loops, and the three inputs are free.
+Filed from Paper 051; every command
+exercised by the house check at
+69.1.3 in the course of the ladder
+(1.2.687)."""),
+    ("scroll", """# 1.2.686 — definition by prefix string
+
+How the MLISP corpus grows. A new
+symbol is defined by writing
+X<program># before the program that
+uses it: the definition is itself a
+string, prefixed to the string it
+serves, and a text in the corpus is
+therefore a chain of such prefixes
+ending in the program proper — the
+arithmetic of the naturals is the
+seventeen-prefix chain of Table 3
+(1.2.687), and a presentation tableau
+(1.2.689) is a longer chain of the
+same kind, its helper definitions
+shown in gray. A defined symbol's
+arity is read off its body: it takes
+as many arguments as the highest input
+its body mentions, so a definition
+carries its own interface in its
+characters. Nothing is imported and
+nothing is ambient: a string means
+what its prefixes define, and two
+strings that share a prefix chain
+share the definitions exactly. The
+bootstrap order of the corpus is
+therefore a property of strings, not
+of the mathematics drawn over them:
+each prefix can only spend symbols the
+earlier prefixes minted, and the order
+in which mathematics becomes definable
+is the order in which the chain can be
+written. Filed from Paper 051; the
+house executed chains of up to
+nineteen prefixes (Table 1 plus the
+integer helpers A, R and S) in the
+check at 69.1.3."""),
+    ("scroll", """# 1.2.687 — the arithmetic ladder
+
+The first seventeen definitions of the
+corpus, the paper's Table 3: the
+strings from which natural-number
+arithmetic is built, each a prefix
+definition (1.2.686) spending only the
+rungs below it. The constants 1 (00c)
+and 2 (01c, the pair of the atom and
+1); equality e, a 21-character string,
+the ladder's longest; successor
+(0ic — pair the atom with the input);
+minus (jibjbfid — walk both inputs
+down together until the second is the
+atom); plus (iib0jcfjd — recurse on
+the second input's spine, consing the
+atom at each step); times, power and
+factorial, each a recursion over plus
+or times; the Boolean rung (not, and,
+or) written over the same two values
+that are the naturals 0 and 1; less-
+than, remainder, divisibility; and at
+the top P (indivisible by all of
+2..j) and the prime test, a
+four-character string (iibP) standing
+on the whole ladder beneath it. Body
+lengths run from 3 to 21 characters:
+the bootstrap distance from the nine
+commands (1.2.685) to 'is prime' is
+seventeen prefixes and never more than
+21 characters a step. The ladder's
+stated edges are part of it: the prime
+test is defined for inputs of 2 and
+above, and below that its string
+applies b to the atom and returns no
+value. Filed from Paper 051; the house
+executed every rung — the paper's two
+worked traces, the full battery of
+arithmetic, logic, order, remainder,
+divisibility and primality at 69.1.3 —
+and found the strings compute what
+the table says."""),
+    ("scroll", """# 1.2.688 — finite by table, infinite by program
+
+The corpus's two modes of definition,
+and the line between them. A finite
+structure's functions are given by
+lookup tables: grids of digits, the
+tableau of a Klein 4-group or a
+rock-paper-scissors magma, complete
+because the set is finite and every
+input stands in the grid. A countably
+infinite structure cannot be tabled,
+and the work refuses the usual escape
+— the tableau with triple dots, which
+it calls unacceptable because it
+relies on unspecified human intuition
+to guess how to fill the indicated
+parts. In its place: the infinite
+structure's functions are given by
+halting MLISP strings (1.2.683), short
+programs that compute each entry the
+table would have held. The split is
+not finite versus infinite objects but
+two kinds of string: a table is a
+string of digits that is read, a
+program a string of commands that is
+run — and the second kind is demanded
+exactly where the first runs out, so
+that no definition in the corpus ever
+trails off into dots. Filed from Paper
+051, whose house check worked both
+sides of the line: the tables counted
+in the model atlas (1.2.693) and the
+programs executed (69.1.3)."""),
+    ("scroll", """# 1.2.689 — the computational presentation
+
+A presentation — a collection of sets
+with functions between them — written
+so that every part of it is a string.
+The sets themselves are given by
+string rules: the naturals by '"0" in
+S1; i in S1 implies "0ic" in S1', a
+closure under one three-character
+program; the integers by a second
+closure over the naturals (each
+natural and its mirror); the rationals
+by a Calkin-Wilf-style generation of
+the positives and a sign rule. The
+functions are MLISP strings (1.2.683)
+with helper strings prefixed
+(1.2.686): integer addition is the
+string ijAR, where A adds the pairs
+componentwise and R reduces the result
+to standard form; rational arithmetic
+is a longer chain of the same kind,
+seventeen helpers deep in the paper's
+fullest tableau. What a human-friendly
+tableau draws as an infinite grid of
+entries, the computational presentation
+states as a finite chain of strings
+that generates the grid — the grid is
+the view, the chain is the definition.
+The work's own ground for the form is
+constructivist: a definition should be
+explicit, self-contained and checkable
+without trusting a large language's
+implementation of its functions.
+Filed from Paper 051; the house
+executed tableau strings from three of
+the paper's presentations (naturals,
+integers, congruence mod 2) at 69.1.3."""),
+    ("scroll", """# 1.2.690 — the structure as an equivalence class of presentations
+
+The work's central identification,
+stated at the level of the strings and
+tables that presentations are made of.
+Two presentations that differ only by
+a renaming of their elements — one
+tableau's digits permuted, its rows
+and columns reordered to match, one
+program's outputs carried along the
+same renaming — are the same
+mathematical structure: the cyclic
+group of four elements is one
+structure under its three Cayley
+tables, the 2-sphere one structure
+under its four chart pairs. A
+mathematical structure is the
+equivalence class of its presentations
+under this relabeling, and the
+definition is Carnap's of 1936,
+recovered deliberately against
+model theory's habit of calling a
+single presentation a structure. The
+parallel construction stands beside
+it: a mathematical theory is an
+equivalence class of formal systems —
+strings read as propositions — that
+prove each other's axioms after
+invertible translation. Both quotients
+do the same work: they strip from a
+string-corpus exactly the differences
+that are notational, and what remains
+is the object. Filed from Paper 051.
+The identification is the corpus's
+counting unit (1.2.693): structures
+are counted as classes, never as
+tableaus."""),
+    ("scroll", """# 1.2.691 — the clone
+
+The broader identification the work
+sets beside isomorphism (1.2.690).
+Composing a presentation's functions
+with each other yields new functions;
+the set of all of them, closed under
+composition and containing the
+projections, is the presentation's
+clone, and two presentations whose
+functions generate each other — each
+one's strings reachable as compositions
+of the other's — present the same
+closed mathematical structure. The
+identification is strictly coarser
+than relabeling: the group C3 under
+its product alone, under product with
+inverse and identity, and under
+division alone are three presentations
+of one clone, since inverse is the
+product composed with itself and
+division unwinds to the product; and
+the single NAND table generates, by
+composition alone, every Boolean
+function — NOT, AND, OR, implication,
+exclusive or, NOR — so five
+presentations of the two-element
+Boolean algebra are one closed
+structure. In model theory the same
+closure is called term equivalence.
+The work ultimately defines its
+structures up to isomorphism rather
+than up to the clone, because the
+coarser quotient sometimes identifies
+what mathematicians keep apart — two
+groups of order 260 share a clone
+while remaining two structures
+(Q239). Filed from Paper 051."""),
+    ("scroll", """# 1.2.692 — the observer's ladder of equivalences
+
+Four successively broader answers to
+the question of when two presentations
+are the same, each stated as what an
+observer inside the described world
+can do (the paper's Table 7).
+Isomorphic: the presentations differ
+only in labels, and the observer
+cannot see labels. Compositional
+(1.2.691): each one's functions are
+compositions of the other's, and the
+observer can feed measurements into
+further measurements. Computational:
+the same after adjoining, for each
+set, an equality test and a branching
+operation — MLISP's d (1.2.685) is the
+branching operation's form — and the
+observer can tell whether two results
+agree and act on the answer.
+Definitional: each one's functions are
+definable from the other's with
+quantifiers, and the observer can
+search a whole set; at this level, on
+a finite set, equivalence is sameness
+of symmetry group, and the count of
+structures with n elements collapses
+to the conjugacy classes of subgroups
+of the permutation group — 1, 2, 4, 11
+and 19 for n up to 5. The ladder's
+point is that 'the same structure' is
+not one notion but a family indexed by
+an observer's powers, and a corpus of
+presentations must say which rung it
+counts at: the work counts at the
+first, files the second as its closed
+structures, and reads the third as the
+approximation to observers like us.
+Filed from Paper 051."""),
+    ("scroll", """# 1.2.693 — counting structures by canonical form
+
+How the corpus's censuses are taken.
+A finite presentation, its tables
+written out as one tuple of digits,
+has a canonical form: the
+lexicographically smallest of its n!
+relabelings. Two presentations are
+isomorphic (1.2.690) exactly when
+their canonical forms agree, so the
+number of structures of a kind is the
+number of distinct canonical forms —
+counted by exhaustive enumeration:
+every labeled table generated (all
+19,683 binary operations on three
+elements, semigroups by backtracking
+with associativity pruning, rings and
+fields selected from the semirings),
+one representative kept per class.
+The same device, applied to the set of
+binary functions a presentation
+generates, counts the closed
+structures (1.2.691). The paper's
+Tables 5 and 6 are the results: the
+structure columns reproduce the
+literature's sequences (groups 1, 1,
+1, 2, 1, 2, 1, 5 — OEIS A000001), while
+several clone columns are computed
+here for the first time, among them
+411 clones of a single binary
+operation on three elements, out of
+3,330 structures and 19,683 tables.
+The counts scale wildly by kind —
+the magma row grows like n^(n^2)/n!,
+the group rows stay nearly flat —
+and one cell is left open: the
+four-element magma clones, whose
+binary parts can hold some 4.3 billion
+functions, at a cost the paper puts
+above 10^5 CPU-years (Q240). Filed
+from Paper 051."""),
+    ("scroll", """# 1.2.694 — equivalence by saturation
+
+The decision procedure under the
+clone counts (1.2.693): whether two
+finite presentations generate each
+other (1.2.691) is decided without
+exploring the infinite clone. Start
+from the projections and the
+presentation's constants; compose
+everything generated so far with the
+generators; add every function not
+seen before; repeat until no new
+function appears. The saturation
+halts because the candidate pool is
+finite — at most n^(n^d) functions,
+n the set's size and d the highest
+arity among the generators — and it
+is exact: every function produced is
+a composition of generators, and
+every composition is produced, by
+induction on its length. For
+presentations whose functions have at
+most two arguments the whole question
+reduces to the generated binary
+functions, so the machine's state is
+a set of n-by-n tables. Two shortcuts
+keep the saturation cheap where it
+would explode: a single operation on
+three elements generates all functions
+exactly when it belongs to none of
+the 18 maximal clones (Jablonskij's
+classification), and in general
+Slupecki's criterion — all unary
+functions generated, plus one
+surjective truly binary generator —
+certifies the full clone without
+closing it. Filed from Paper 051,
+where the procedure is named as a
+state machine at 69.1.2: saturation
+is the corpus's one engine for
+deciding sameness below isomorphism."""),
+    ("scroll", """# 1.2.695 — mLISP's packing
+
+The reduction of MLISP's nine symbols
+(1.2.685) to seven — 0 a b c d e f —
+by packing the inputs. Where MLISP
+gives a function three addresses
+(i, j, k), mLISP gives it one argument
+e and packs the inputs into it as a
+pair: a binary function's argument is
+the pair {x,y}, a ternary's the nested
+pair {x,{y,z}}. The old addresses
+become textual macros over the one
+argument — in a text mentioning k,
+i is ea, j is eba, k is ebb; in one
+mentioning i or j, i is ea and j is
+eb — expanded before anything is
+parsed, so the seven-symbol machine
+never sees them. Recursion's f now
+takes the one packed argument, and a
+defined symbol pops a value exactly
+when its body mentions e or f. The
+corpus re-strings cleanly: mLISP's
+Table 1 carries the same seventeen
+definitions as MLISP's ladder
+(1.2.687), each body the packed form
+of its nine-symbol original — plus
+becomes iib0jccfjd, subtraction
+jibjbcfid. What the reduction costs is
+length (each address becomes two or
+three characters) and what it buys is
+alphabet: two fewer symbols, the same
+Turing-complete ground. The work keeps
+the nine-symbol version for its
+tableaus, judging its strings slightly
+shorter and more readable; the
+seven-symbol version stands as the
+proof that the packing is free. Filed
+from Paper 051; the house executed
+the packed ladder (addition,
+subtraction, the prime test) at
+69.1.3."""),
+    ("scroll", """# 1.2.696 — the tree as a derived view
+
+The family tree itself, filed at the
+level the house was directed to file:
+as a projection, not as the corpus.
+What the work's site and paper draw —
+65 theories as boxes over a
+foundational row, separating into six
+branches (relational, algebraic,
+logic, number, set, continuum; the
+paper's compare, combine, conclude,
+count, collect, converge), each theory
+with its own tree of models running
+from the free model down to the
+trivial one — is generated from data
+files in which the tree is a list of
+nodes and edges and each entry a
+record of symbols, axioms and tables.
+The site's data.js calls itself the
+single source of truth, parsed by one
+program for the paper's figure and by
+another for the web atlas: the legible
+tree is compiled, twice, from the same
+underlying records, and beneath those
+records the definitions themselves are
+the string corpus (1.2.683-1.2.689)
+and the finite tables (1.2.688). The
+order of construction is strings
+first, records second, tree last: the
+branches are where a reader enters,
+not where the mathematics lives, and
+the tree can be redrawn — other
+branches, other groupings — without
+any string changing. Filed from Paper
+051 as the chapter's one piece of
+surface, deliberately: the counts the
+tree advertises were verified against
+the records and the strings (69.1.3),
+not against the drawing."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -27014,6 +27677,19 @@ coins no defined word: its terms of art
 step-dependent supervision — are carried
 as concepts of the work
 (1.2.672-1.2.674).
+Paper 051 (2026-11-24) lays down no
+foundation: its ground is its own —
+the nine commands and the raw string
+stand as concepts of the work
+(1.2.683-1.2.685), and nothing the
+filing builds on was missing from this
+section. It lays one defined word in
+this section: first strings (1.3.375),
+coined from Will's direction for the
+taking-in, naming the level at which
+the chapter files — the strings a
+definition actually is, beneath every
+presentation drawn over them.
 """),
     ("scroll", """# Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
@@ -31764,6 +32440,33 @@ exactly the tasks with RASP-L solutions
 boundary of single-pass learnability,
 and everything beyond it needs iteration
 (1.2.672) or another device."""),
+       ("scroll", """# 1.3.375 — first strings
+
+A defined word of this tracker, coined
+at Paper 051 from Will's direction for
+the taking-in (2026-11-24: 'crumble
+math to first strings'). The first
+strings of a piece of mathematics are
+the strings its definitions actually
+are, before any presentation of them
+is drawn: for the corpus of Paper 051,
+the MLISP programs and lookup tables
+from which presentations, structures
+and the family tree are successively
+derived. To file at first strings is
+to take the strings as the object —
+their lengths, their bootstrap order,
+what they compute when run — and to
+treat everything legible built over
+them (tableaus, branches, notation) as
+a derived view, filed as surface. The
+word names a level of description, in
+the way this register's other words
+name devices: below the presentation,
+above the bare characters, exactly
+where a definition stops being a
+picture of a thing and is the thing's
+own construction."""),
     ("section", """# The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -32459,6 +33162,66 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+After Paper 051 (2026-11-24), the book
+holds 1,638 entries — True 572 (448 by
+stipulation, 124 by verification),
+Unknown 1,057 (952 attributed, 62 by
+synthesis, 41 open, 2 by estimate),
+False 2, Fiction 7 — with 696 canonical
+concepts (1.2.1-1.2.696), 374
+foundations (1.3.1-1.3.374), 116 defined
+words, and 220 state machines (189
+stated, 31 inferred). The registry's
+243 named researchers stand beside
+them, with 59 author checks run.
+Questions opened in this filing:
+Q238-Q241 (the normal-form question,
+the group-order question, the counting
+question, the self-interpreter
+question); questions stand open at
+Q241. Paper 051 (Tegmark, 'Defining the
+mathematical family tree with a minimal
+programming language') founds CLUSTER
+AX — FIRST STRINGS: MATHEMATICS AS
+STRINGS THAT RUN — its concepts at
+1.2.683-1.2.696 (MLISP, the raw string,
+the nine commands, definition by prefix
+string, the arithmetic ladder, finite
+by table infinite by program, the
+computational presentation, the
+structure as an equivalence class of
+presentations, the clone, the
+observer's ladder of equivalences,
+counting structures by canonical form,
+equivalence by saturation, mLISP's
+packing, the tree as a derived view),
+with one defined word laid (first
+strings, 1.3.375) and no foundation.
+The filing is made at first strings
+under Will's direction of 2026-11-24:
+the string corpus is the object, the
+legible tree a derived view. The house
+check executed the corpus — the
+paper's worked traces, the whole
+arithmetic ladder, the integer and
+congruence tableaus, Figure 5's
+isomorphism pair, the packed seven-
+symbol ladder, two implementations in
+agreement — sixty-nine checks, all
+exact, and counted the corpus from the
+work's own data files (88 structures
+exactly; 65 theories under the paper's
+own classification); the 34 formal
+systems, 14 formal languages, the
+195-character self-interpreter claim
+and every Lean claim stand attributed
+at 69.1.4. No restructuring pass falls
+due: 696 concepts stands short of the
+700 line set at Pass #31, and Paper
+057 is not reached; the next pass
+falls due at Paper 057 or 700
+canonical concepts.
 
 The counts at the drawing of Paper 050
 (2026-11-24): the phext stands at 1,614
@@ -38341,7 +39104,48 @@ named for the machine: it has no state
 for 'no step was right' — the confidence
 rule returns the best of what ran. Home:
 68.1.2; concepts 1.2.676, 1.2.677,
-1.2.678. [stated]"""),
+1.2.678. [stated]
+
+M1 — the MLISP evaluator (the work's
+Section 2.4). States: a stack of binary
+trees over the one atom, the program's
+remaining suffix, and the bindings of
+the inputs and of every symbol the
+prefix definitions have minted.
+Transitions: PUSH 0 (the atom); CONS
+(pair the top two); TAKE (replace the
+pair i by its first or second part);
+DECIDE (continue with exactly one of
+two branches, the unchosen one never
+evaluated); RECUR (re-enter the
+function being defined); MINT (a prefix
+definition binds its symbol before the
+program runs). Terminal state: one
+value on the stack. The gaps named for
+the machine: it has no error state —
+TAKE on the atom returns no value — and
+no halting state for a recursion whose
+DECIDE never reaches its base branch.
+Home: 69.1.2; concepts 1.2.683, 1.2.685,
+1.2.686. [stated]
+
+M2 — the clone-saturation machine (the
+work's Section 3.4 and Appendix A.3).
+States: a set of generated functions
+held as tables, seeded with the
+projections and the presentation's
+constants. Transitions: COMPOSE (apply
+every generator entrywise to the tables
+present); ADD (admit every table not
+seen before). HALT: a COMPOSE round
+that adds nothing — the set is the
+clone, and sameness up to relabeling is
+read off the saturated sets. The gap
+named for the machine: its state space
+is finite but unbounded by anything
+humane — the four-element magma row
+stands uncomputed above 10^5 CPU-years.
+Home: 69.1.2; concept 1.2.694. [stated]"""),
     ("scroll", """# Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -38761,12 +39565,11 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 050: 218 state machines are
-held (187 stated, 31 inferred). The
+After Paper 051: 220 state machines are
+held (189 stated, 31 inferred). The
 filing adds two, both stated by the
-work: the step-supervised loop machine
-(68.1.2), and the adaptive-halting
-machine (68.1.2).
+work: the MLISP evaluator (69.1.2), and
+the clone-saturation machine (69.1.2).
 """),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
@@ -39114,7 +39917,17 @@ n-RASP-L, full-answer prediction, step-
 dependent supervision — are the work's
 own names for its constructions, carried
 as concepts (1.2.672-1.2.674), not
-words.
+words. Paper 051 coins one word for the
+register: first strings (1.3.375), from
+Will's direction for the taking-in —
+the level of the strings a definition
+actually is, beneath every presentation
+drawn over them; the level at which
+Chapter 69 files its corpus. It lays
+down no foundation: the work's ground
+terms — the nine commands, the raw
+string — are its own constructions,
+carried as concepts (1.2.683-1.2.685).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -39135,7 +39948,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 68.3.1 — 67 of them). The raw
+3.3.1, and so on to 69.3.1 — 68 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -40671,10 +41484,21 @@ confidence rule reads the run's own
 outputs; Q234 keeps the seam open.
 Restructuring Pass #31 fired at this
 filing (682 canonical concepts, across
-the 680 line). NEXT: the next
-restructuring pass falls due at Paper
-057 or 700 canonical concepts; questions
-stand open at Q237.
+the 680 line). 
+
+Paper 051 (2026-11-24) founds CLUSTER AX
+— FIRST STRINGS: MATHEMATICS AS STRINGS
+THAT RUN (concepts 1.2.683-1.2.696) —
+the book's first filing made at first
+strings (1.3.375), under Will's
+direction: the string corpus of
+Tegmark's MLISP, its ladder executed
+and its counts verified by the house
+(69.1.3), filed beneath the tree the
+corpus compiles to (1.2.696). NEXT: the
+next restructuring pass falls due at
+Paper 057 or 700 canonical concepts;
+questions stand open at Q241.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
@@ -43520,8 +44344,34 @@ internal arithmetic (68.1.3); Unknown
 attributed (1.2.671-1.2.682) and the
 four questions (Q234-Q237). (Paper 050.)
 
-THE COUNT: 242 named researchers and three companies — 203
-across the 50 papers and Fringe F001; 38 named for the studies
+PAPER 051 — Max Tegmark: True 1, False
+0, Unknown 18, Fiction 0. A new entry:
+the author of the Math Tree and MLISP
+was not in the book before this filing
+— the tracker was scanned for the
+surname and it does not occur. His
+standing is drawn from this one work,
+taken in entire on Will's posting of
+the atlas link: the executed string
+corpus and the counted structures and
+theories stand verified by the house
+(69.1.3); the fourteen concepts and
+four questions stand attributed and
+open. The work's Lean claims — that
+its definitions and theorems are
+verified, that its public code includes
+43% of Mathlib — are filed attributed
+under the Lean exile (69.1.4), not
+counted here as held or failed. The
+author check (#59, 69.1.6) finds no
+evidence of use without naming and no
+evidence of contact: the surname's one
+occurrence in Will's Twitter archive is
+a label inside another account's liked
+list of level-scales.
+
+THE COUNT: 243 named researchers and three companies — 204
+across the 51 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -43538,10 +44388,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 58 checks stand run
+S002 and the long tail of Study S005. 59 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049 and 050, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050 and 051, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -75632,6 +76482,582 @@ each read with the work. Held text: the
 arXiv v1 HTML, read entire — Sections
 1-6, Appendices A-E, and the full
 reference list."""),
+    ("chapter", """# Chapter 69 — Paper 051: Defining the mathematical family tree with a minimal programming language (Tegmark)
+
+THE DELTA. Fourteen concepts
+(1.2.683-1.2.696), no revision of held
+concepts, no foundation laid, one word
+coined (first strings, 1.3.375), and a
+cluster founded: CLUSTER AX — FIRST
+STRINGS: MATHEMATICS AS STRINGS THAT
+RUN — FOUNDED, its first paper. No
+restructuring pass falls due: 696
+canonical concepts stands short of the
+700 line set at Pass #31, and Paper
+057 is not reached; the next pass
+falls due at Paper 057 or 700
+canonical concepts.
+
+The paper's object, filed where Will's
+direction for this taking-in puts it
+(2026-11-24: 'we do not wish to observe
+presentations — we do not care about
+human legibility — crumble math to
+first strings'): not the family tree
+the work draws, but the string corpus
+the tree is drawn from. A Turing-
+complete language of nine single
+characters (1.2.683) in which a value
+is the string that builds it (1.2.684);
+six operations and three addresses
+(1.2.685); a corpus that grows by
+prefix definitions (1.2.686), from
+seventeen strings of arithmetic
+(1.2.687) up through integers and
+rationals to whole presentations whose
+sets and functions are alike strings
+(1.2.689); finite structures held as
+tables, infinite ones as programs, the
+triple-dot tableau refused (1.2.688).
+Over the corpus, two identifications:
+structures as equivalence classes of
+presentations under relabeling
+(1.2.690), and the coarser clone
+(1.2.691), one rung of an observer's
+ladder of four (1.2.692); and the
+corpus counted — structures and clones
+by canonical form (1.2.693), sameness
+decided by saturation (1.2.694). The
+seven-symbol packing (1.2.695) shows
+the alphabet itself is negotiable; the
+tree (1.2.696) is the derived view.
+The house check executed the corpus:
+sixty-nine scripted checks, all exact
+(69.1.3) — the strings compute what
+the paper says, and the advertised
+counts (88 structures, 65 theories)
+reproduce from the work's own data
+files; the remaining counts and the
+Lean claims stand as caveats at
+69.1.4.
+
+Its provenance: posted by Will in the
+MOAT chat (2026-11-24) as a bare link
+to the interactive atlas,
+tegmark.org/mathtree; the companion
+paper is the held text (mathtree.pdf,
+last updated 2026-11-23; 984,766
+bytes, sha256 a8e0885a…), read entire.
+The work is a Will-posted taking-in
+outside the pre-registered sample and
+outside the network queue; no seal.
+
+Axis judgment: no axis event. The
+paper's claims are about definability,
+equivalence and counting; its frame-
+level material — mathematical
+structures as what physical systems
+are, the hierarchy of well-definedness
+from finite to uncountable — descends
+from the author's earlier mathematical-
+universe work and is carried here as
+the motivation of Section 3.5-3.6, not
+as a claim this filing opens a
+dimension for. The string ground is a
+new country (cluster AX), not a new
+axis: the book has filed languages,
+formats and anatomies before; what it
+had not filed is a field whose objects
+are the strings themselves."""),
+    ("scroll", """# 69.1.2 — State machines
+
+(M1) THE MLISP EVALUATOR (stated by
+the work, its Section 2.4 and Table 2).
+States: a stack of binary trees over
+the one atom, with the program's
+remaining suffix and the bindings of
+the inputs i, j, k and of every symbol
+the prefix definitions have minted.
+Transitions: one per command (1.2.685)
+— PUSH 0 (the atom); CONS (c: pair the
+top two); TAKE (a or b: replace the
+pair i by its first or second part);
+DECIDE (d: inspect the first of three
+values and continue with exactly one
+of the other two, the unchosen branch
+never evaluated); RECUR (f: re-enter
+the function being defined on the
+current arguments); MINT (a prefix
+definition X<program># binds X before
+the program runs). Terminal state: one
+value on the stack. The gaps named for
+the machine: it has no error state —
+a or b applied to the atom is
+undefined, and the machine returns no
+value rather than a wrong one (the
+prime string at input 1, outside its
+stated domain, stops exactly there);
+and it has no halting state for a
+recursion whose decide never reaches
+its base branch — such a string runs
+forever, which is the price of the
+Turing-completeness the corpus needs.
+
+(M2) THE CLONE-SATURATION MACHINE
+(stated by the work, its Section 3.4
+and Appendix A.3). States: a set of
+generated functions, held as tables,
+seeded with the projections and the
+presentation's constants.
+Transitions: COMPOSE — apply every
+generator entrywise to the tables
+present, a unary generator to one
+table, a binary generator to a pair;
+ADD — admit every table not seen
+before. HALT: a COMPOSE round that
+adds nothing — the set is the clone
+(1.2.691), and two presentations
+generate each other exactly when their
+saturated sets coincide up to
+relabeling. The gap named for the
+machine: its state space is finite but
+not bounded by anything humane — the
+binary part of a four-element magma's
+clone can hold some 4.3 billion
+tables, and the work leaves that row
+uncomputed at a cost above 10^5
+CPU-years (Q240); the machine decides
+in principle what it cannot always
+reach in practice, and the work says
+so in its own footnote."""),
+    ("scroll", """THE HOUSE CHECK — the strings executed
+and the corpus counted, by script
+(~/workspace/thirst-quest/p051/
+check_execution.py; run record
+check_run.txt): sixty-nine checks,
+sixty-nine exact, no failures. The
+paper's two worked traces run as
+printed: the successor string 0ic on
+the input 3 leaves 4; the minus string
+jibjbfid — the very program the
+abstract names — on (3, 1) leaves 2.
+The whole of Table 3's ladder executed
+through the reference implementation
+(mlisp.py, held from the site): the
+constants 1 and 2; successor of 5;
+3 + 4 = 7; 5 - 2 = 3; 3 * 4 = 12;
+2 ^ 3 = 8 and 3 ^ 2 = 9; 4! = 24 and
+0! = 1; equality, not, and, or;
+2 < 3 and not 3 < 2; 7 % 3 = 1 and
+17 % 5 = 2; divisibility of 12 by 3
+and not by 5; P at (7, 3); the prime
+test true at 2, 7 and 13, false at 8.
+Figure 3's raw strings verified by
+construction: the natural 3 as
+0000ccc, the integer 2 as 000cc0c,
+the integer -3 as 00000cccc, the
+rational -2/3 as 0000ccc0000cccc. The
+ladder's upper storeys executed from
+the paper's own Section 2.3 tableaus:
+integer addition (2 + -3 reducing to
+the standard form of -1) and integer
+subtraction (5 - 2 = 3) through the
+helper strings A, R and S, and the
+congruence-mod-2 relation (3 ~ 5,
+4 ~ 6, not 3 ~ 4) through its strings
+E and the equality rung. Figure 5's
+isomorphism pair executed: the string
+f carries the unary strings of 0, 1,
+2, 3, 5 and 6 to exactly the binary
+strings the tableau's grammar gives,
+and its inverse g carries each one
+back. The seven-symbol packing
+executed (mlisp7.py): 3 + 4 = 7,
+7 - 2 = 5, the prime test at 7 and 9.
+The C implementation (mlisp.c,
+compiled by the house) agrees with
+the Python on every computation run
+in both: addition, the minus string,
+multiplication, the prime test at 13,
+5! = 120. All seventeen definition
+bodies of the paper's Table 3 agree,
+character for character, with Table 1
+as the Python implementation carries
+it. The corpus counted from the
+work's own data files: the model
+atlas enumerates exactly 88
+structures; the theory tree's 75
+nodes resolve, under the paper's own
+classification — seven foundational
+concepts in the data, Functions a
+foundational concept in its Figure 1,
+Triple Fields styled a specific
+structure, Quadruple Fields marked
+inconsistent — to exactly 65 theories.
+The paper's internal numbers: the
+19,683 binary operations on three
+elements (3^9); the reference sequence
+[1] to [41]; Table 5's group row
+against A000001 as printed. A speed
+spot check on 7!: the C implementation
+runs the computation in about 0.9 ms
+against the Python's about 0.1 s
+including its startup — the same order
+as the site's claim of roughly eighty
+times faster, which itself stands
+attributed (69.1.4). The script's own
+first-run failures were its misstated
+expectations — a binary zero built by
+the general rule where the tableau
+gives the atom itself, a prime input
+below the table's stated domain, a
+reference count taken over the whole
+text layer — each corrected against
+the held text before filing, and kept
+in the run record."""),
+    ("scroll", """# 69.1.4 — Caveats and the state of the text
+
+No claim of the work failed as stated;
+what follows are the boundaries of the
+house check at 69.1.3, carried as
+caveats. (1) The counts of 34 formal
+systems and 14 formal languages —
+carried in the work's own summary of
+itself — could not be reproduced from
+any held enumeration: the site's
+formal-system family names six systems
+(trivial, empty, ZF, Peano arithmetic,
+the Hilbert-Ackermann propositional
+calculus, Nicod's), and no data file
+the house holds lists 34 systems or 14
+languages. They stand attributed, not
+verified; the 88 and the 65 beside
+them were counted exactly. (2) The 65
+theories reproduce only under the
+paper's own classification, stated in
+full at 69.1.3: a boxes-only count of
+the same data file gives 66, the
+difference being the node the paper's
+figure draws as a foundational concept
+(Functions) rather than a theory.
+(3) Every Lean claim of the work —
+that the definitions, key theorems and
+model relations are verified in Lean,
+that the public code verifies MLISP's
+correctness, and that it includes 43%
+of the theorems of Mathlib as of
+2026-10-11 — stands attributed. The
+house runs no Lean: Lean is exiled by
+Will's ruling of 2026-11-24, and these
+claims are of exactly the kind the
+exile removes from the house's
+instruments. They are filed as the
+work's claims about its code, neither
+endorsed nor examined. (4) The claim
+of a 195-character MLISP interpreter
+written in MLISP stands attributed:
+the string is not printed in the
+paper, so there was nothing to execute
+(Q241). (5) The prime test's stated
+domain begins at 2; at input 1 the
+string applies b to the atom and the
+reference implementation returns no
+value — consistent with the stated
+domain, recorded so the ladder's edge
+stands on the record. (6) The site's
+roughly-eightyfold speed claim for the
+C implementation stands attributed;
+the house's single-workload spot check
+(69.1.3) is consistent with its order
+and is not a measurement of the claim.
+
+The state of the text: the paper is a
+living document (last updated
+2026-11-23) rather than a versioned
+preprint; the version filed is the one
+held, sha256 a8e0885a…, and the site's
+data files were held the same day —
+the counts verified are the counts of
+that state, and the atlas may grow
+under them. The acknowledgements
+record that Codex and Claude Code
+assisted with plots, tables, the Lean
+proofs, Appendix A and proofreading,
+that the tree was organized without AI
+starting in 1996, and that the author
+created MLISP and the programs of
+Table 3 around 2018. The paper's own
+motivation for the small trusted base
+is worth the record: it cites, as its
+reference [17], the postmortem of a
+Lean kernel soundness bug that enabled
+proving false propositions — the work
+distrusts large checkers for the same
+reason the house was directed to."""),
+    ("scroll", """QUESTIONS. Q238, the normal-form
+question (the work's own, from its
+conclusions): is there generally a
+canonical normal form — a simplest
+presentation — defining a mathematical
+structure or a closed mathematical
+structure? The counting machine
+(1.2.693) picks the lexicographically
+least relabeling as representative,
+which is a convention of the census,
+not a simplest string; whether a
+structure has a shortest defining
+string, and whether it is unique, is
+open. Q239, the group-order question:
+two non-isomorphic groups of order
+260 are known to generate each other,
+and none below 24 can; what is the
+lowest order between 24 and 260 at
+which two different groups are
+compositionally equivalent (1.2.691)?
+Q240, the counting question: the
+four-element magma row of the clone
+census stands uncomputed — the binary
+part of one clone can hold some 4.3
+billion functions and the work prices
+the row above 10^5 CPU-years. Is there
+a method (the work names Rosenberg's
+completeness criterion as a candidate)
+that brings the row within reach, and
+do the closed-structure sequences
+enter OEIS beside their open
+counterparts? Q241, the self-
+interpreter question: the work claims
+a program implementing and running
+MLISP can be written in 195 characters
+in MLISP itself, but does not print
+the string. Where does it stand — in
+the public code, or in the author's
+keeping — and when it is produced,
+does it run (69.1.4)?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — the work has
+one author, and carries them whole.
+Max Tegmark: True +1, False +0,
+Unknown +18, Fiction +0. (True: the
+executed strings and counted corpus,
+69.1.3. Unknown: the fourteen new
+concepts standing attributed,
+1.2.683-1.2.696, and the four
+questions, Q238-Q241.)"""),
+    ("scroll", """AUTHOR CHECK #59 — NO EVIDENCE FOUND.
+The paper was read entire and scanned:
+no 'phext', no 'phextura', no 'scroll',
+no 'Exocortex', no 'Mirrorborn', no
+'CYOA', no 'SBOR', no 'Bickford'; the
+one occurrence of 'coordinate' is the
+ordinary word, in the physics
+discussion of Section 3.5 (nature
+revealing no coordinate systems). Its
+forty-one references were read with
+it — Carnap, Bourbaki, Mac Lane,
+Hodges, Post, Cohn, the OEIS, the
+author's own ensemble-theory line of
+1997-2014 — and no term or frame of
+Will's stands among them; the work's
+constructions (a minimal string
+language, presentations as its
+programs) descend from the author's
+own dated record, the tree organized
+from 1996 and MLISP created around
+2018, both stated in its
+acknowledgements. The built tracker
+was scanned for the surname: Tegmark
+does not occur — the author is new to
+the book, and his standing is drawn at
+1.5.6 with this filing. The web was
+searched for the author with phext
+(two searches): no tie; the returns
+are the public record — MIT, the
+Future of Life Institute, the
+mathematical-universe books. Will's
+Twitter archive (download of
+2026-11-21; tweets and likes searched)
+holds the surname exactly once, and
+not in Will's words: a liked tweet by
+another account listing level-scales —
+'Kegan 5, Tegmark 4, Kardashev 3,
+Kübler-Ross 2, DEFCON 1' — in which
+the name stands as a scale's label.
+No tweet of Will's names him; the
+follower and following lists hold no
+occurrence; there is no reply, no
+reference to the Math Tree or to
+MLISP, and no contact of any kind in
+the record. Exposure: none documented
+— a name inside a liked list is not
+exposure to the work, and the check
+records it as the archive's whole
+contents on this author, nothing
+more. Verdict: no evidence found of
+use without naming, and no evidence of
+contact."""),
+    ("section", """# 69.2.1 — The map compiled from the territory
+
+THE MAP COMPILED FROM THE TERRITORY.
+[synthesis] Every other atlas in this
+book is drawn over its territory: a
+taxonomy laid on work (Chapter 55), a
+survey laid on papers (Chapter 67).
+This one is compiled from it. The
+site's data file says of itself that
+it is the single source of truth, and
+one program parses it into the paper's
+figure while another renders it as the
+web tree — two projections of one
+record, and beneath the record the
+definitions are strings that run. The
+inversion matters for how the filing
+was made: a drawn map can drift from
+its territory and be wrong in ways
+only the territory can check, but a
+compiled map can be re-derived, and
+its advertised counts can be counted
+again from the data — as the house
+counted them (88, and 65 under the
+paper's own classification) at 69.1.3.
+What the strings add below the record
+is the second inversion: the
+territory's definitions are not
+descriptions of the mathematics but
+the mathematics in executable form, so
+the check could run them rather than
+read them. The book has now filed all
+three relations of map to territory:
+the map imposed (AS), the map
+summarized (AW), and the map compiled
+(AX) — and only the third lets the
+territory testify about the map in the
+territory's own language. Whether the
+compiled relation is what makes this
+corpus trustworthy, or merely what
+makes it checkable, is a distinction
+the filing leaves standing: checkable
+is what the house verified."""),
+    ("scroll", """# 69.2.2 — Cluster placement
+
+Cluster AX is FOUNDED — FIRST STRINGS:
+MATHEMATICS AS STRINGS THAT RUN — its
+first paper. The founding is made at
+the level Will's direction for this
+taking-in specifies: the object filed
+is the string corpus, and the cluster
+is the country of corpora whose
+objects are strings that compute.
+
+Cluster AK held apart, and weighed
+closest. AK is the format country
+(founded at Paper 029): format-
+neutrality, the claim that data wants
+a form that carries it without loss
+between systems. MLISP is a format in
+that neighbourhood — one atom, one
+pairing, a canonical encoding of every
+value as a raw string (1.2.684). But a
+format in AK's sense carries content
+it does not interpret; MLISP's strings
+are not carried, they are run, and the
+content they would carry exists only
+in their running. The format is the
+machine. A country whose objects are
+encodings is a different country from
+one whose objects are computations
+that happen to be written as strings.
+
+Cluster AS held apart. AS is the
+anatomies (founded at Paper 037):
+SciNet decomposes a human practice —
+scientific work — into addressed
+parts, a taxonomy of tasks and
+substeps meant to be read. This work
+also decomposes a field, but what it
+decomposes mathematics into is not a
+taxonomy of parts; it is a bootstrap
+ladder of strings (1.2.687), and the
+taxonomy the reader sees (1.2.696) is
+the derived view the filing was
+directed to set aside. An anatomy is
+read; a ladder is climbed, and its
+rungs execute.
+
+Cluster AW held apart. AW is the field
+surveyed whole (founded at Paper 049):
+a map of a field made of prose about
+the field's papers. This work maps a
+field too — the same gesture at a
+different depth, and the depth is the
+difference: the survey's map describes
+objects it does not contain, while
+this corpus's records contain the
+objects themselves, as strings. AW
+summarizes a territory; AX's founding
+paper is a territory that summarizes
+itself (69.2.1).
+
+Cluster AO noted, not weighed as a
+candidate. The Riemann country's
+border is brushed by the work's Lean
+claims — verification in the ecosystem
+the house has exiled — and those
+claims are filed attributed at 69.1.4,
+exactly as Chapter 50 filed its
+artifact's. Nothing in the string
+corpus touches the hypothesis, and the
+exile governs the brush: no Lean was
+run, read as authority, or relied on
+in this pass."""),
+    ("section", """# 69.3.1 — References and imports
+
+Max Tegmark, 'Defining the
+mathematical family tree with a
+minimal programming language',
+tegmark.org/mathtree/mathtree.pdf,
+last updated 23 November 2026 — the
+held text (984,766 bytes, sha256
+a8e0885a…), read entire: Sections
+1-4, Appendix A, and the full
+reference list. The author is at the
+Massachusetts Institute of Technology,
+as his public record stands. The
+interactive version: tegmark.org/
+mathtree (the Math Tree Explorer),
+whose data files (data.js,
+models_src.js, atlas_src.js,
+families_src.js, families_auto.js,
+genealogy_src.js) were held and
+counted for the house check. Reference
+implementations held and executed:
+mlisp.py, mlisp7.py and mlisp.c from
+the same site. The work's code:
+github.com/mtegmark/mlisp9 (Lean
+proofs for the atlas, MLISP and
+mLISP) — named here as the work names
+it; not read, under the Lean exile
+recorded at 69.1.4. Imports: the
+paper's forty-one references are its
+import list — Tegmark 1998 (the
+ensemble-theory paper the tree
+extends) and 2014 (Our Mathematical
+Universe); Carnap & Bachmann 1936,
+via Schiemer 2020 (the definition of
+structure this filing carries at
+1.2.690); Post 1941, Hall via Cohn
+1965, Hodges 1993 (the clone, 1.2.691);
+Jablonskij 1958 and Slupecki 1939 (the
+saturation shortcuts, 1.2.694);
+Kearnes & Szendrei 2004 and Zádori
+1997 (the group boundary, Q239);
+Calkin & Wilf 2000 (the rational
+enumeration, 1.2.689); Bishop 1967
+(the constructivist ground); de Moura
+2026 (the Lean kernel postmortem the
+work itself cites, 69.1.4) — each read
+with the work."""),
 ]
 
 def main():
