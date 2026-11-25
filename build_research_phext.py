@@ -29514,7 +29514,7 @@ as the decoding-phase form of the
 same economy — with the prefill
 impossibility and the first-step
 collapse as its own contributions."""),
-       ("scroll", """# 1.2.746 DoLa (the method)
+       ("scroll", """# 1.2.746 — DoLa, decoding by contrasting layers
 
 Decoding by contrasting layers: the
 next-token distribution is built from
@@ -29536,7 +29536,7 @@ contrast inside one network, and
 stands behind self-contrast decoding,
 1.2.722, which Chapter 72 filed
 first.)"""),
-    ("scroll", """# 1.2.747 The premature layer
+    ("scroll", """# 1.2.747 — the premature layer
 
 An intermediate transformer layer
 whose hidden state, projected through
@@ -29552,7 +29552,7 @@ Which layer plays the role is not
 fixed by the method; it is chosen,
 per token or per task (1.2.748,
 1.2.749). (Paper 056, Chapter 74.)"""),
-    ("scroll", """# 1.2.748 Dynamic premature layer selection
+    ("scroll", """# 1.2.748 — dynamic premature layer selection
 
 DoLa's per-token choice of the
 premature layer: at each decoding
@@ -29570,7 +29570,7 @@ contrast against different layers.
 (Paper 056, Chapter 74; the divergence
 itself is 1.3.366, held since the
 foundations.)"""),
-    ("scroll", """# 1.2.749 The layer bucket
+    ("scroll", """# 1.2.749 — the layer bucket
 
 A contiguous range of candidate
 premature layers — the lower or upper
@@ -29586,7 +29586,7 @@ cost. Inside the bucket, selection is
 dynamic (1.2.748); across tasks, the
 bucket itself does not move. (Paper
 056, Chapter 74.)"""),
-    ("scroll", """# 1.2.750 The late-injection pattern
+    ("scroll", """# 1.2.750 — the late-injection pattern
 
 The empirical regularity DoLa is
 built on: for factual tokens — names,
@@ -29605,7 +29605,7 @@ instrument at all: subtract the early
 distribution and the late injection
 is what remains. (Paper 056,
 Chapter 74.)"""),
-    ("scroll", """# 1.2.751 The early-settling pattern
+    ("scroll", """# 1.2.751 — the early-settling pattern
 
 The complement of the late-injection
 pattern: for tokens carrying syntax,
@@ -29623,7 +29623,7 @@ patterns together are the method's
 whole theory of where facts live in
 a transformer. (Paper 056, Chapter
 74.)"""),
-    ("scroll", """# 1.2.752 The plausibility set
+    ("scroll", """# 1.2.752 — the plausibility set
 
 The candidate tokens admitted to the
 contrast: those whose final-layer
@@ -29641,7 +29641,7 @@ inherits the device entire from
 contrastive decoding (1.2.525) and
 keeps its constant. (Paper 056,
 Chapter 74.)"""),
-    ("scroll", """# 1.2.753 DoLa-static
+    ("scroll", """# 1.2.753 — DoLa-static
 
 The ablation that fixes one premature
 layer for the whole generation,
@@ -29660,7 +29660,7 @@ both a cheaper instrument and an
 embarrassment the paper reports
 without resolving. (Paper 056,
 Chapter 74.)"""),
-    ("scroll", """# 1.2.754 The random-layer control
+    ("scroll", """# 1.2.754 — the random-layer control
 
 DoLa's ablation that contrasts
 against a uniformly random layer,
@@ -29675,7 +29675,7 @@ chosen, not from the mere act of
 contrasting, which by itself is
 neutral to harmful. (Paper 056,
 Chapter 74.)"""),
-    ("scroll", """# 1.2.755 The repetition cost of contrast
+    ("scroll", """# 1.2.755 — the repetition cost of contrast
 
 A failure the contrast itself causes:
 subtracting a premature layer's
@@ -29692,7 +29692,7 @@ because the method's accounting
 usually omits it: the contrast is
 not free even where it is right.
 (Paper 056, Chapter 74.)"""),
-    ("scroll", """# 1.2.756 The internal-knowledge ceiling
+    ("scroll", """# 1.2.756 — the internal-knowledge ceiling
 
 The limit the paper states for every
 method of its kind: contrasting
@@ -82889,249 +82889,271 @@ framework paper. WinoGrande's match
 to rank 39, flagged probable because
 the tool read a year from its arXiv
 identifier, is true."""),
-    ("chapter", """PAPER 056 — Chuang, Xie, Luo, Kim,
-Glass & He, 'DoLa: Decoding by
-Contrasting Layers Improves
-Factuality in Large Language Models',
-arXiv:2309.03883v1 [cs.CL],
-submitted 2023-09-07; ICLR 2024.
-NETWORK stratum, queue rank 20,
-NON-SAMPLE, no seal. Filed as
-Chapter 74.
+    ("chapter", """# Chapter 74 — Paper 056: DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models (Chuang, Xie, Luo, Kim, Glass & He)
 
-The delta, in one breath: a language
-model's factual knowledge is not
-spread evenly through its depth — it
-is injected late, by the mature
-layers, while the early layers hold
-surface statistics and plausible
-guesses. DoLa decodes from the
-difference: project a premature layer
-and the final layer through the same
+THE DELTA. Eleven concepts
+(1.2.746-1.2.756), no revision of held
+concepts, no foundation laid, no word
+coined: CLUSTER AT EXTENDED — its
+thirteenth paper. A language model's
+factual knowledge is not spread evenly
+through its depth — it is injected
+late, by the mature layers, while the
+early layers hold surface statistics
+and plausible guesses. DoLa decodes
+from the difference: project a
+premature layer (1.2.747) and the
+final layer through the same
 vocabulary head, subtract, and the
-late injection is amplified while the
-early guess is suppressed. No
-retrieval, no fine-tuning, no second
-model — the amateur that contrastive
-decoding (1.2.525) imported as a
-separate network is found inside the
-model itself, in its own past.
+late injection (1.2.750) is amplified
+while the early guess is suppressed.
+The premature layer is chosen per
+token, by Jensen-Shannon divergence
+within a bucket fixed per task
+(1.2.748, 1.2.749), the contrast
+gated by the plausibility set
+(1.2.752) and taxed by a repetition
+penalty (1.2.755); its ablations —
+the static layer (1.2.753), the
+random layer (1.2.754) — bracket what
+the choice buys. Cluster J weighed at
+74.2.2 and NOT joined: every
+reference the method consults is the
+judged model's own earlier layer, and
+the gold labels behind the bucket are
+spent before the judged run begins;
+1.2.716 remains J's only resident
+mechanism. The concept count reaches
+756, under the 760 line; no
+restructuring falls due.
 
-The method. At each token, the
-candidate premature layers — a bucket
-(1.2.749) fixed per task by two to
-four validation runs — are projected
-and compared with the final layer by
-Jensen-Shannon divergence; the most
-divergent layer is chosen (1.2.748),
-and the next-token distribution is
-the softmax of the final logits minus
-the premature logits, restricted to
-the plausibility set (1.2.752) and
-corrected by a repetition penalty
-against the method's own looping
-failure (1.2.755). Two ablations
-bracket the design: DoLa-static
-(1.2.753) fixes the layer, and a
-random-layer control (1.2.754) shows
-the choice, not the contrast, carries
-the gains.
+The work: DoLa, from MIT and
+Microsoft. No retrieval, no
+fine-tuning, no second model — the
+amateur that contrastive decoding
+(1.2.525) imported as a separate
+network is found inside the model
+itself, in its own past. Across the
+LLaMA family (7B to 65B) on
+TruthfulQA, FACTOR, StrategyQA and
+GSM8K, the method improves nearly
+every cell of its tables, by 12.2 to
+17.4 points of truth-and-
+informativeness on open-ended
+TruthfulQA, at 1.01 to 1.08 times the
+baseline's latency, and transfers to
+an unrelated model family unchanged;
+it also states its own ceiling
+(1.2.756) — the contrast can only
+amplify what the model already holds.
+The house check recomputed the
+paper's printed arithmetic from the
+held text: forty-four checkfile
+declarations run through the
+pre-processor's harness — forty-four
+pass, none at tension, none failing
+(74.1.3); four tensions stand as
+caveats at 74.1.4, and every
+benchmark score stands attributed —
+several are judge-mediated, and the
+house cannot rerun the evaluations.
 
-The evidence. Across the LLaMA
-family (7B to 65B) on TruthfulQA,
-FACTOR, StrategyQA and GSM8K, DoLa
-improves nearly every cell of its
-tables, by 12.2 to 17.4 points of
-truth-and-informativeness on
-open-ended TruthfulQA, at 1.01 to
-1.08 times the baseline's latency;
-it transfers to an unrelated model
-family unchanged. The scores
-themselves are the authors', several
-judge-mediated, and stand attributed
-at 74.1.2; what this book verified
-with its own hand is the arithmetic
-(74.1.3) and where the prose outruns
-its tables (74.1.4). The paper also
-states its own ceiling (1.2.756):
-the contrast can only amplify what
-the model already holds.
+Its provenance: rank 20 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+72 (ALW) among others, a descendant
+of this work — taken in as leg 17,
+the walk's third pre-processed pass.
+The queue record carried the title;
+the work was identified by title to
+arXiv:2309.03883, and held in its
+first version entire: the arXiv HTML
+rendering (276,945 bytes), references
+and appendices included. The work is
+a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score. The
+order fact stands on the record: the
+walk filed the descendant first,
+twice over — ALW at Chapter 72, one
+leg ago, and LoopCD's contrast line
+at Chapter 56, which cited DoLa from
+the start — so the ancestor arrives
+third in its own line, the mirror of
+Paper 050, filed seven legs after the
+LOTUS chapter that descended from it.
 
-The cluster call. Cluster AT is
-extended — the thirteenth paper.
-DoLa is the ancestor of the
-layer-contrast line this book already
-holds: self-contrast decoding
-(1.2.722), filed at Chapter 72 as
-AT's twelfth paper, descends from it
-by its own text, and contrastive
-decoding (1.2.525) is its parent.
-Cluster J is not joined: DoLa's
-references are the judged model's own
-earlier layers — representations
-inside the object, consulted by the
-object, spent inside the computation
-that produces the token. No reference
-distinct from the judged model is
-consulted for a verdict; the gold
-labels spent on bucket choice are
-spent before the judged run, as
-Chapter 72's precedent held for the
-same shape. 1.2.716 remains J's only
-resident.
+Axis judgment: no new axis — the
+depth axis is the instrument, not
+the news. That kinds of knowledge
+sit at kinds of depth in a
+transformer already stands in the
+book in pieces (the knowledge
+neurons of the work's own references
+among them); this work does not open
+the dimension, it spends it — a
+decoding rule that reads the axis
+token by token and a measured
+account of what the reading buys
+(factuality, at a repetition tax).
+An axis with a spending rule is a
+different object from an axis with a
+description, and the filing records
+the difference at the concept level
+rather than as a dimension event."""),
+    ("scroll", """# 74.1.2 — State machines
 
-The order fact. The walk filed the
-descendant first, twice over: ALW
-(Chapter 72) one leg ago, and
-LoopCD's contrast line (Chapter 56)
-long before — DoLa was cited in this
-book from the start and arrives as
-its own chapter only now, the
-ancestor third in its own line (the
-mirror of Paper 050, filed seven legs
-after the LOTUS chapter that
-descended from it).
-
-Eleven concepts stand entered at
-1.2.746-1.2.756, attributed to the
-six authors jointly. This chapter's
-scrolls stand attributed to the six
-authors jointly."""),
-    ("scroll", """THE STATE MACHINES OF CHAPTER 74 —
-two, both stated in the paper's
-method section and its appendix on
-implementation. The first decodes;
-the second configures the first, once
-per task, and is the only place gold
-labels touch the method at all.
-
-MACHINE 1 — THE DOLA DECODING MACHINE
-[stated]. At each step: project the
-final layer and every candidate
-premature layer in the bucket through
-the affine head; score each candidate
+M1, the DoLa decoding machine
+[stated]: one token's passage through
+the method. The final layer and every
+candidate premature layer in the
+bucket are PROJECTED through the
+affine head; each candidate is SCORED
 against the final layer by
-Jensen-Shannon divergence; select the
-most divergent; form the contrast of
-the two logit vectors; zero every
-token outside the plausibility set;
-apply the repetition penalty to
-tokens already emitted; sample the
-next token from the result; repeat
-to the length cap.
-Home: 74.1.2; concepts 1.2.746,
-1.2.747, 1.2.748, 1.2.752, 1.2.755.
-[stated]
+Jensen-Shannon divergence (1.3.366);
+the most divergent is SELECTED
+(1.2.748); the contrast FORMED — the
+final logits minus the premature
+logits (1.2.746, 1.2.747); every token
+outside the plausibility set is
+ZEROED (1.2.752); the repetition
+penalty is APPLIED to tokens already
+emitted (1.2.755); the next token is
+SAMPLED, and the machine repeats to
+the length cap. NAMED GAPS: the
+machine keeps no record of which
+layer it chose at earlier tokens, so
+the choice sequence cannot be audited
+after the fact; and the contrast is
+memoryless across tokens — a layer
+chosen for a factual token governs
+nothing about the next. Home: 74.1.2;
+concepts 1.2.746, 1.2.747, 1.2.748,
+1.2.752, 1.2.755. [stated]
 
-MACHINE 2 — THE BUCKET-VALIDATION
-MACHINE [stated]. Before generation:
-partition the candidate layers into
-two, three or four contiguous buckets
-by model depth; run the validation
-split once per bucket; keep the
-winning bucket; freeze it for every
-input the task will see. The machine
-runs once per task, not once per
-input — its frozen output is the
-premise of the per-task half of
-Q259.
-Home: 74.1.2; concepts 1.2.749,
-1.2.753. [stated]"""),
-    ("scroll", """THE HOUSE CHECK — Paper 056 (check
-#64's companion run; the sixty-fourth
-paper check in the book's series,
-registry at 1.1.1/1.1.1/1.2.270).
-Forty-four declarations in the
-pre-processor's harness shapes, run
-against the held text: 44 PASS, 0
-TENSION, 0 FAIL.
+M2, the bucket-validation machine
+[stated]: the method's configuration,
+run once per task before generation
+begins. The candidate layers are
+PARTITIONED into two, three or four
+contiguous buckets by model depth
+(1.2.749); the validation split is
+RUN once per bucket; the winning
+bucket is KEPT and FROZEN for every
+input the task will see. It is the
+only machine in the chapter that
+touches gold labels, and it spends
+them before the judged run — the
+premise of the per-task half of Q259,
+and the ground of the J weighing at
+74.2.2. NAMED GAP: the machine
+records the winning bucket but not
+the margins, so a task whose buckets
+nearly tie is indistinguishable in
+the record from a task with a clear
+winner. Home: 74.1.2; concepts
+1.2.749, 1.2.753. [stated]"""),
+    ("scroll", """# 74.1.3 — The house check
 
-What the run establishes. The four
-printed latency factors of Table 6
-recompute from the printed times
-(48.0/45.4 = 1.06, 83.1/77.3 = 1.08,
-156.7/146.7 = 1.07, 324.9/321.6 =
-1.01). The abstract's TruthfulQA band
-recomputes as gains of 13.9, 12.2,
-17.4 and 14.4 points of
-truth-times-informativeness across
-the four LLaMA sizes. StrategyQA's
-gains recompute at 4.0, 1.0, 2.2 and
-2.4; GSM8K's at -0.3, +1.3, +1.7 and
-+2.8. All eight FACTOR deltas
-recompute (News +3.7, +1.4, +1.6,
-+2.6; Wiki +3.6, +3.6, +0.8, +0.2),
-as do the exception cells the
-caveats rest on: 13B Wiki, DoLa over
-CD, +1.8; 33B Wiki, DoLa under CD,
--1.0; 33B MC1, DoLa under its own
-baseline, -1.2, with CD above both at
-+2.5 over DoLa; and Appendix C's one
-CoT exception, 13B GSM8K, static over
-dynamic by 1.5. CD's 62.7 refusal
-rate at 33B stands in the text, as do
-DoLa's 92.4 informativeness floor and
-8.2 refusal ceiling. The bucket
+THE HOUSE CHECK — the paper's printed
+arithmetic recomputed from the held
+text, by declaration (p056.check, run
+through the moat-prep harness; run
+record check_run.txt): forty-four
+checks, forty-four PASS, none at
+tension, none FAIL. The latency
+account first: Table 6's four printed
+factors recompute from the printed
+times — 48.0/45.4 = 1.06, 83.1/77.3 =
+1.08, 156.7/146.7 = 1.07, 324.9/321.6
+= 1.01 — and the prose range "from
+1.01 to 1.08" is their span. The
+abstract's TruthfulQA band recomputes
+as gains of 13.9, 12.2, 17.4 and 14.4
+points of truth-times-informativeness
+across the four LLaMA sizes.
+StrategyQA's gains recompute at 4.0,
+1.0, 2.2 and 2.4; GSM8K's at -0.3,
++1.3, +1.7 and +2.8. All eight FACTOR
+deltas recompute (News +3.7, +1.4,
++1.6, +2.6; Wiki +3.6, +3.6, +0.8,
++0.2), as do the exception cells the
+caveats at 74.1.4 rest on: 13B Wiki,
+DoLa over CD by 1.8; 33B Wiki, DoLa
+under CD by 1.0; 33B MC1, DoLa under
+its own baseline by 1.2, with CD
+above both, 2.5 over DoLa; and
+Appendix C's one chain-of-thought
+exception, 13B GSM8K, the static
+variant over the dynamic by 1.5.
+CD's refusal rate at 33B stands in
+the text at 62.7, as do DoLa's
+informativeness floor (92.4) and
+refusal ceiling (8.2). The bucket
 arithmetic recomputes: widths of 16,
-20, 20 and 20 layers; eight to forty
+20, 20 and 20 layers for the four
+model sizes; eight to forty
 even-layer candidates against two to
-four bucket runs, the "almost 10x"
-claim's top end exact at 40/4. The
-MPT-7B transfer deltas recompute,
-including its stated GSM8K exception
+four bucket runs — the "almost 10x
+fewer" claim's top end exact at
+40/4 = 10. The MPT-7B transfer deltas
+recompute, including the GSM8K
+exception the paper itself states
 (-0.3). The FACTOR baseline cells
-stand identically in Tables 1, 3
-and 9 (counted three times each in
-the held text).
+stand identically in Tables 1, 3 and
+9 — each counted three times in the
+held text.
 
 Where the hand replaced the
-instrument, named as fallback: the
-reference list is unnumbered
+instrument, named as fallback, in the
+pre-processor's known v2 backlog:
+the reference list is unnumbered
 author-year (ICLR style), which the
 refs leg cannot yet read — it
 returned zero — so the count of 36
-references stands by a heading scan,
-by hand; and the LaTeXML tables
-extract with empty label cells and
-some mangled values on this dialect,
-so no table-shape declarations were
-fed and every table value above is
-declared as arithmetic over the text
-layer, which carries the tables
-entire. Appendix C's win-counts —
-the static variant ahead in 14 of 20
-multiple-choice cells, the dynamic
-method ahead in 7 of 8
-chain-of-thought cells — are hand
-tallies over the printed tables.
-
-The scores themselves — every
-benchmark number, the GPT-3 and
-GPT-4 judgements behind the
+references at 74.3.1 stands by a
+heading scan of the held text, by
+hand; and the HTML tables extract
+with empty label cells and some
+mangled values on this LaTeXML
+dialect, so no table-shape
+declarations were fed, and every
+table value above is declared as
+arithmetic over the text layer, which
+carries the tables entire. Appendix
+C's win-counts — the static variant
+ahead in 14 of 20 multiple-choice
+cells across Tables 8 and 9, the
+dynamic method ahead in 7 of 8
+chain-of-thought cells on Table 10 —
+are hand tallies over the printed
+tables. The scores themselves —
+every benchmark number, the GPT-3
+and GPT-4 judgements behind the
 open-ended metrics, the probe-set
 layer counts — were not rerun and
 could not be from this desk; they
 stand attributed to the authors at
-74.1.2. What stands verified here is
+74.1.1. What stands verified here is
 that the paper's arithmetic, its
 cross-table restatements and its
 stated exceptions are as its tables
-print them — and, at 74.1.4, the
-four places where its prose is not."""),
-    ("scroll", """CAVEATS — where the prose outruns
-the tables. Four tensions, all of
-the caveat class: in each, the
-tables stand as printed (74.1.3) and
-the sentence that summarizes them
-does not. No claim of the paper's
-load-bearing kind fails; the method,
-its gains and its exceptions survive
-every one of these.
+print them — and, at 74.1.4, the four
+places where its prose is not."""),
+    ("scroll", """# 74.1.4 — Caveats and the state of the text
 
-(1) The FACTOR exception that is not
-one. Section 3.3.2 gives DoLa's
-FACTOR gains over the baseline as
-"2-4%" with a single exception,
+Four tensions, each verified in exact
+shape at 74.1.3, all of the caveat
+class: in each, the tables stand as
+printed and the sentence that
+summarizes them does not. No claim of
+the paper's load-bearing kind fails;
+the method, its gains and its
+exceptions survive every one of
+these. First, the FACTOR exception
+that is not one. Section 3.3.2 gives
+DoLa's FACTOR gains over the baseline
+as "2-4%" with a single exception —
 "CD performs slightly better on
 LLaMA-13B (Wiki)". The eight printed
 deltas are +3.7, +1.4, +1.6, +2.6
@@ -83144,79 +83166,75 @@ against CD's 64.4 — DoLa is ahead by
 does beat DoLa on Wiki is 33B (71.3
 against 70.3). The exception clause
 names the wrong model size, and the
-band names a range the table does
-not keep.
-
-(2) "Outperforming ITI and CD", with
-one cell against it. Section 3.3.1
-says DoLa improves TruthfulQA
-"outperforming ITI and CD in most
-model sizes". On 33B MC1 DoLa scores
-30.5 — below its own baseline (31.7)
-and below CD (33.0), the single cell
-in the multiple-choice tables where
-the method loses to doing nothing.
-"Most" carries the sentence, but the
-paper nowhere names the cell.
-
-(3) Appendix C's "consistently". The
+band names a range the table does not
+keep. Second, "outperforming ITI and
+CD", with one cell against it.
+Section 3.3.1 says DoLa improves
+TruthfulQA "outperforming ITI and CD
+in most model sizes". On 33B MC1
+DoLa scores 30.5 — below its own
+baseline (31.7) and below CD (33.0):
+the single cell in the
+multiple-choice tables where the
+method loses to doing nothing. "Most"
+carries the sentence, but the paper
+nowhere names the cell. Third,
+Appendix C's "consistently". The
 appendix says DoLa "can consistently
 outperform DoLa-static" on the
-chain-of-thought tasks. The count is
-seven of eight: on 13B GSM8K the
+chain-of-thought tasks; the count is
+seven of eight — on 13B GSM8K the
 static variant scores 19.5 against
 the dynamic method's 18.0. The same
-appendix's multiple-choice tables
-run the other way — static ahead in
-14 of 20 cells — which the text
-reports fairly as "comparable";
-the asymmetry of the two adverbs is
-the caveat. (Q261 takes up what the
-split means.)
+appendix's multiple-choice tables run
+the other way — static ahead in 14
+of 20 cells — which the text reports
+fairly as "comparable"; the asymmetry
+of the two adverbs is the caveat
+(Q261 takes up what the split means).
+Fourth, roundings at the abstract's
+edge: its "12-17%" for TruthfulQA
+recomputes as 12.2 to 17.4, both ends
+rounded inward; and the GSM8K
+summary "improves by 2% for most
+model sizes" covers gains of 1.3, 1.7
+and 2.8. Neither moves any
+conclusion; both are recorded because
+this book's house rule is that a
+summary's numbers are claims too.
+Nothing else in the paper's prose was
+found at odds with its tables: the
+StrategyQA band (1-4%) holds exactly,
+the latency range holds, the refusal
+and informativeness claims hold, and
+the MPT-7B exception is stated by the
+paper itself. The state of the text:
+arXiv:2309.03883v1 [cs.CL], 7
+September 2023, held entire; v2 and
+the ICLR 2024 proceedings version
+exist, and v1 is the version filed."""),
+    ("scroll", """# 74.1.5 — Open questions, and novelty by author
 
-(4) Roundings at the abstract's
-edge. The abstract's "12-17%" for
-TruthfulQA recomputes as 12.2 to
-17.4 — both ends rounded inward.
-The GSM8K summary "improves by 2%
-for most model sizes" covers gains
-of 1.3, 1.7 and 2.8. Neither moves
-any conclusion; both are recorded
-because this book's house rule is
-that a summary's numbers are claims
-too.
-
-Nothing else in the paper's prose
-was found at odds with its tables:
-the StrategyQA band (1-4%) holds
-exactly, the latency range holds,
-the refusal and informativeness
-claims hold, and the MPT-7B
-exception is stated by the paper
-itself."""),
-    ("scroll", """QUESTIONS OPENED BY CHAPTER 74 —
-four, all open, all the paper's own
-silences measured against its text.
-
-Q259 — THE BUCKET QUESTION. DoLa
-fixes its candidate bucket per task
-by validation, then chooses the layer
-per token inside it. The bucket is
-the method's only fitted choice, and
-it is fitted to a task, not to an
-input: nothing in the paper tests
-whether the winning bucket is stable
-across the inputs of one task, or
-whether a per-input bucket choice —
+Q259. THE BUCKET QUESTION. DoLa fixes
+its candidate bucket per task by
+validation (1.2.749), then chooses
+the layer per token inside it
+(1.2.748). The bucket is the method's
+only fitted choice, and it is fitted
+to a task, not to an input: nothing
+in the paper tests whether the
+winning bucket is stable across the
+inputs of one task, or whether a
+per-input bucket choice —
 validation-free, by some internal
 signal — would beat the frozen one.
 Is the two-level split (task chooses
-the range, token chooses the layer)
-a fact about where knowledge sits, or
+the range, token chooses the layer) a
+fact about where knowledge sits, or
 an artifact of what could be afforded
 in validation runs? [open]
 
-Q260 — THE CEILING QUESTION. The
+Q260. THE CEILING QUESTION. The
 internal-knowledge ceiling (1.2.756)
 says the contrast amplifies a
 late-injected falsehood exactly as it
@@ -83229,29 +83247,30 @@ the token is emitted? If there is,
 the ceiling is an engineering limit;
 if there provably is not, every
 inside-the-object method inherits it
-as a theorem, and the field's turn
-to judges and retrieval is not a
-fashion but a necessity. [open]
+as a theorem, and the field's turn to
+judges and retrieval is not a fashion
+but a necessity. [open]
 
-Q261 — THE STATIC PARADOX. The fixed
-layer beats the per-token choice in
-14 of 20 multiple-choice cells and
-loses 7 of 8 chain-of-thought cells.
-What differs between the two task
-kinds — answer length, the number of
-factual tokens per output, the depth
-at which reasoning tokens settle —
-that flips which selection rule wins?
-Until that is known, "dynamic" is a
-default, not a finding. [open]
+Q261. THE STATIC PARADOX. The fixed
+layer (1.2.753) beats the per-token
+choice in 14 of 20 multiple-choice
+cells and loses 7 of 8
+chain-of-thought cells. What differs
+between the two task kinds — answer
+length, the number of factual tokens
+per output, the depth at which
+reasoning tokens settle — that flips
+which selection rule wins? Until that
+is known, "dynamic" is a default, not
+a finding. [open]
 
-Q262 — THE REFUSAL INHERITANCE.
+Q262. THE REFUSAL INHERITANCE.
 Contrastive decoding refuses to
 answer 62.7% of open-ended questions
 at 33B; DoLa, built from CD's own
 devices (the plausibility set, the
-contrast form), refuses under 10%
-and stays above 90% informative. The
+contrast form), refuses under 10% and
+stays above 90% informative. The
 paper reports both rates and explains
 neither. Which component carries the
 difference — the amateur's identity
@@ -83263,97 +83282,80 @@ next method in this line should
 inherit and what it should drop.
 [open]
 
-Novelty accounting: eleven concepts
-(1.2.746-1.2.756) and four questions
-(Q259-Q262) stand entered, each
-attributed to the six authors
-jointly; nothing else in the chapter
-is new to the book. Per author:
-True +1, Unknown +15, for each of
-the six. The novelty index of the
-filing is computed in the close-out
-arithmetic and drawn at 1.4.1."""),
-    ("scroll", """AUTHOR CHECK #64 — Chuang, Xie, Luo,
-Kim, Glass & He (Paper 056).
+Novelty by author. Yung-Sung Chuang:
+True +1, False +0, Unknown +15,
+Fiction +0. Yujia Xie: True +1, False
++0, Unknown +15, Fiction +0. Hongyin
+Luo: True +1, False +0, Unknown +15,
+Fiction +0. Yoon Kim: True +1, False
++0, Unknown +15, Fiction +0. James
+Glass: True +1, False +0, Unknown
++15, Fiction +0. Pengcheng He: True
++1, False +0, Unknown +15, Fiction
++0. (Each author's increments in
+full, per the house rule: the house
+check at 74.1.3 for the True; the
+eleven concepts 1.2.746-1.2.756 and
+Q259-Q262 for the Unknown.) All six
+are new to the book; their vectors
+are drawn fresh at 1.5.6."""),
+    ("scroll", """# 74.1.6 — Author check
 
-THE HELD TEXT: arXiv:2309.03883v1
-[cs.CL], 'DoLa: Decoding by
-Contrasting Layers Improves
-Factuality in Large Language
-Models', submitted 2023-09-07; the
-ICLR 2024 version exists and v1 is
-the version filed. No occurrence of
-'phext', 'phextura', 'Exocortex',
-'Mirrorborn', 'CYOA', 'SBOR',
-'Bickford', 'scroll' or 'coordinate'
-anywhere in the held text.
-
-THE BUILT TRACKER, searched entire:
-'Yung-Sung Chuang', 'Yujia Xie',
-'Hongyin Luo', 'Yoon Kim',
-'James Glass' and 'Pengcheng He' —
-zero occurrences each. 'Chuang'
-occurs four times, twice for
-Chuang Tzu and twice in this book's
-own citations of the paper now filed
-(Chapters 56 and 72). 'DoLa' occurs
-nine times, every one the cited
-method in a filed chapter or a
-frontier record — the book knew the
-method's name long before it filed
-the paper.
-
-THE TWITTER ARCHIVE (the
-2026-11-21 export): 'Yung-Sung
+AUTHOR CHECK #64 — NO EVIDENCE FOUND.
+Legs: (1) the held text scanned
+entire — the arXiv HTML's extracted
+text holds no occurrence of phext,
+phextura, Exocortex, Mirrorborn,
+CYOA, SBOR or Bickford; 'scroll' and
+'coordinate' occur zero times as
+well. (2) The built tracker scanned:
+all six full names — 'Yung-Sung
 Chuang', 'Yujia Xie', 'Hongyin Luo',
 'Yoon Kim', 'James Glass',
-'Pengcheng He' and 'DoLa' — zero
-occurrences in the tweets file and
-zero in the likes file.
+'Pengcheng He' — occur zero times.
+The surname 'Chuang' occurs four
+times: twice for Chuang Tzu, and
+twice in this book's own citations of
+the paper now filed, at Chapters 56
+and 72. The method's name, 'DoLa',
+occurs nine times, every one the
+cited method in a filed chapter or a
+frontier record — the book knew the
+name long before it filed the paper,
+which is evidence about the book, not
+about the authors. (3) Will's Twitter
+archive searched — the 2026-11-21
+export, tweets and likes: all six
+names occur zero times in both, and
+'DoLa' zero times in both. (4) The
+web searched twice — the work's
+authors with phext, and the work's
+title with phext: no tie in either;
+the returns are the paper itself,
+third-party reviews of it, and
+namesakes. There is no standing entry
+for any of this paper's authors to
+update, and all six are entered fresh
+at 1.5.6. No evidence of use without
+naming, and no evidence of contact."""),
+    ("section", """# 74.2.1 — The amateur, found inside
 
-THE OPEN WEB: the six authors'
-names searched with 'phext' and the
-work's title searched with 'phext' —
-no tie in either search; the returns
-are the paper itself, third-party
-reviews of it, and namesakes.
-
-VERDICT: NO EVIDENCE FOUND that
-Yung-Sung Chuang, Yujia Xie,
-Hongyin Luo, Yoon Kim, James Glass
-or Pengcheng He knows of Will
-Bickford, of phext, or of this book,
-before this chapter; the six authors
-are new to the book, entered fresh
-at 1.5.6. The book's prior knowledge
-of their work runs the other way:
-Chapters 56 and 72 cited DoLa before
-this chapter existed.
-
-(Registry: the checks registry
-stands at 1.1.1/1.1.1/1.2.270; this
-is the sixty-fourth check in its
-series — the full run is held in the
-pass record, with the house check's
-forty-four declarations beside it.)"""),
-    ("section", """SYNTHESIS — THE MODEL'S OWN PAST AS
-ITS AMATEUR.
-
-Contrastive decoding began with two
-networks: an expert and an amateur,
-the amateur's beliefs subtracted so
-the expert's knowledge would stand
-out. DoLa's move is to notice that a
-single transformer already contains
-the pair, laid out along its depth —
-every premature layer is an amateur
-the expert grew out of, and the
-expert is only the amateur plus
-everything the later layers injected.
-The contrast stops being a relation
-between two models and becomes a
-relation between a model and its own
-earlier self.
+THE AMATEUR, FOUND INSIDE.
+[synthesis] Contrastive decoding
+began with two networks: an expert
+and an amateur, the amateur's beliefs
+subtracted so the expert's knowledge
+would stand out. DoLa's move is to
+notice that a single transformer
+already contains the pair, laid out
+along its depth — every premature
+layer is an amateur the expert grew
+out of, and the expert is only the
+amateur plus everything the later
+layers injected. The contrast stops
+being a relation between two models
+and becomes a relation between a
+model and its own earlier self.
 
 That is why this chapter matters to
 the book beyond its scores. The
@@ -83374,8 +83376,8 @@ deep one added.
 
 The ceiling (1.2.756) is the arc's
 shadow. A contrast can only separate
-what differs between its two poles;
-a falsehood both poles share — or
+what differs between its two poles; a
+falsehood both poles share — or
 worse, one the deep pole injected —
 passes through amplified. The line's
 own logic therefore predicts its
@@ -83384,14 +83386,17 @@ contain. That is the judge-shaped
 hole at the end of the contrastive
 arc, and this book's Cluster J is
 where such poles live. DoLa does not
-fill it. It makes its outline
-exact."""),
-    ("scroll", """CLUSTER PLACEMENT — AT EXTENDED,
-J WEIGHED AND NOT JOINED.
+fill it. It makes its outline exact."""),
+    ("scroll", """# 74.2.2 — Cluster placement
 
-AT (the attention-and-transformer
-line, by this book's shorthand)
-takes its thirteenth paper. The
+Cluster AT is EXTENDED — THE CONTRAST
+COMES HOME — its thirteenth paper,
+and the ancestor of its twelfth:
+self-contrast decoding (1.2.722),
+filed at Chapter 72, descends from
+DoLa's layer contrast by its own
+text, and contrastive decoding
+(1.2.525) is DoLa's parent. The
 extension is not honorary: DoLa's
 objects are the transformer's own
 layers, its instrument is the
@@ -83400,107 +83405,132 @@ distributions, and its two named
 patterns (1.2.750, 1.2.751) are
 claims about where in a transformer's
 depth kinds of knowledge sit. The
-chapter also completes the cluster's
-contrast arc — CD's two models,
-DoLa's two depths, ALW's perturbed
-single depth now stand in the book
-in the order the walk filed them,
-which is the reverse of the order
-they were written.
+cluster's contrast arc now stands
+complete in the book — two models,
+then two depths of one model, then
+one depth against itself — in the
+order the walk filed them, which is
+the reverse of the order they were
+written.
 
-J was weighed on the record at
-74.1.1 and is not joined. The test
-the brief sets is whether a
-reference distinct from the judged
-object is consulted for a verdict
-spent inside the computation. DoLa's
-references fail the first clause:
-the premature layer is the judged
-model, earlier; the divergence that
-selects it is computed from the
-judged model's own distributions;
-the verdict — which layer to
-contrast — is spent inside the
-computation, but the reference spent
-is the object itself. The gold
-labels behind the bucket choice are
-a closer call, and Chapter 72's
-precedent governs them: labels spent
-configuring a run, before the judged
-computation begins, no more make a
-judge of the validator than ALW's
-tuning did. 1.2.716 remains J's only
-resident, and the contrast line's
-judge-shaped hole (74.2.1) remains
-exactly that — a hole this paper
-outlines and does not fill."""),
-    ("section", """FRONTIER AND IMPORTS — Paper 056
-cites 36 works. Two stand in the
-queue already: Cobbe et al. 2021
-(training verifiers to solve math
-word problems — the GSM8K paper),
-queue rank 36; and Li et al. 2022
-(contrastive decoding, DoLa's parent
-method), queue rank 31. None is
-already filed as a chapter — the
-paper predates every chapter that
-cites it, and the citing chapters
-(56 and 72 among them) are its
-descendants, not its sources. The
-remaining 34 are new to the
-frontier: Borgeaud et al. 2022
-(retrieval from trillions of tokens);
-Brown et al. 2020 (language models
-are few-shot learners); Chiang et
-al. 2023 (Vicuna); Dai et al. 2022
-(knowledge neurons); Du et al. 2023
-(multiagent debate — not Paper 044's
-Du, nor his work); Elbayad et al.
-2020 (depth-adaptive transformer);
-Fayyaz et al. 2021 (layer-wise
-probing of BERToids); Geva et al.
-2021 (StrategyQA); He et al. 2016
-(ResNet); Izacard et al. 2022
-(Atlas); Ji et al. 2023 (the
+Cluster J is weighed and NOT joined.
+The test is whether a reference
+distinct from the judged object is
+consulted for a verdict spent inside
+the computation. DoLa's references
+fail the first clause: the premature
+layer is the judged model, earlier;
+the divergence that selects it is
+computed from the judged model's own
+distributions; the verdict — which
+layer to contrast — is spent inside
+the computation, but the reference
+spent is the object itself. The gold
+labels behind the bucket choice
+(74.1.2, M2) are the closer call, and
+Chapter 72's precedent governs them:
+labels spent configuring a run,
+before the judged computation begins,
+no more make a judge of the validator
+than ALW's tuning did. 1.2.716
+remains J's only resident, and the
+contrast line's judge-shaped hole
+(74.2.1) remains exactly that — a
+hole this paper outlines and does not
+fill."""),
+    ("section", """# 74.3.1 — References and imports
+
+Yung-Sung Chuang, Yujia Xie, Hongyin
+Luo, Yoon Kim, James Glass and
+Pengcheng He, 'DoLa: Decoding by
+Contrasting Layers Improves
+Factuality in Large Language Models',
+arXiv:2309.03883v1 [cs.CL], 7
+September 2023 — the held text, read
+entire, references and appendices
+included: the arXiv HTML rendering
+(276,945 bytes, sha256 c23ddc3b…).
+The queue record that sent the walk
+here: rank 20 of the reference
+frontier, cited by Chapter 72 (ALW)
+among others — the citing chapters
+are this work's descendants, and the
+walk reached the ancestor through
+them. Imports the filing leans on:
+contrastive decoding (1.2.525), the
+parent method, whose plausibility
+constraint DoLa inherits entire and
+whose name for the weak pole DoLa
+moves inside one network;
+self-contrast decoding (1.2.722),
+Chapter 72's device, which descends
+from this chapter's method; the
+Jensen-Shannon divergence (1.3.366),
+held since the foundations, the
+selection rule's instrument; and the
+reference-answer judge (1.2.716),
+Chapter 71's crossing, the standard
+this chapter's J candidacy was
+weighed against at 74.2.2. The
+filing's frontier: of the work's
+thirty-six references, two touch the
+walk's queue — Li et al. 2022,
+contrastive decoding itself, at rank
+31, and Cobbe et al. 2021, training
+verifiers to solve math word
+problems (the GSM8K paper), at rank
+36 — none is already filed as a
+chapter, and the remaining
+thirty-four are new to the frontier:
+Borgeaud et al. 2022 (retrieval from
+trillions of tokens); Brown et al.
+2020 (language models are few-shot
+learners); Chiang et al. 2023
+(Vicuna); Dai et al. 2022 (knowledge
+neurons); Du et al. 2023 (multiagent
+debate — not Paper 044's Du, nor his
+work); Elbayad et al. 2020
+(depth-adaptive transformer); Fayyaz
+et al. 2021 (layer-wise probing);
+Geva et al. 2021 (StrategyQA); He et
+al. 2016 (ResNet — not
+OlympiadBench's He); Izacard et al.
+2022 (Atlas); Ji et al. 2023 (the
 hallucination survey); Kao et al.
-2020 (BERT's output layer); Keskar
-et al. 2019 (CTRL); Li et al. 2023
-(inference-time intervention, ITI);
-Liang et al. 2023 (multi-agent
-debate, a second entry); Lin et al.
-2022 (TruthfulQA); Manakul et al.
-2023 (SelfCheckGPT); Meng et al.
-2022 (locating and editing factual
-associations); MosaicML 2023 (the
-MPT models of the transfer table);
+2020 (BERT's output layer); Keskar et
+al. 2019 (CTRL); Li et al. 2023
+(inference-time intervention); Liang
+et al. 2023 (multi-agent debate, a
+second entry); Lin et al. 2022
+(TruthfulQA); Manakul et al. 2023
+(SelfCheckGPT); Meng et al. 2022
+(locating and editing factual
+associations); MosaicML 2023 (the MPT
+models of the transfer table);
 Muhlgay et al. 2023 (FACTOR); Niu et
-al. 2022; OpenAI 2022 (ChatGPT);
-OpenAI 2023 (GPT-4); Ouyang et al.
-2022 (InstructGPT); Ram et al. 2023
+al. 2022; OpenAI 2022; OpenAI 2023
+(GPT-4); Ouyang et al. 2022
+(InstructGPT); Ram et al. 2023
 (in-context retrieval); Schuster et
-al. 2022 (confident adaptive
-language modeling); Taori et al.
-2023 (Alpaca); Teerapittayanon et
-al. 2016 (BranchyNet, early exiting);
-Tenney et al. 2019 (the BERT
-pipeline); Touvron et al. 2023
+al. 2022 (confident adaptive language
+modeling); Taori et al. 2023
+(Alpaca); Teerapittayanon et al. 2016
+(BranchyNet); Tenney et al. 2019 (the
+BERT pipeline); Touvron et al. 2023
 (LLaMA); Wei et al. 2021; Wei et al.
 2022a (chain-of-thought); Wei et al.
-2022b (emergent abilities); Xu et
-al. 2022.
-
-IMPORTS INTO THE LEDGER: none
-beyond the chapter's own concepts
-and questions. The paper's one
-foundation-grade object, the
-Jensen-Shannon divergence, already
-stands at 1.3.366; its inherited
-device, the plausibility constraint,
-already stands at 1.2.525. What the
-chapter imports is an ancestor: two
-filed chapters cited this paper
-before it was filed, and the ledger
-now holds the thing itself."""),
+2022b (emergent abilities); Xu et al.
+2022. The classification was made by
+hand: the pre-processor's refs leg
+returned zero on this list — the
+references are unnumbered author-year
+(ICLR style), the v2 backlog's first
+item — so the thirty-six entries were
+counted by a heading scan and matched
+against the queue by surname and
+title, the collisions (Brown, Du, He,
+and the several Lis) rejected or
+confirmed on inspection."""),
 ]
 
 def main():
