@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v72 (after Paper 058, 2026-11-25)
+# World-model narrative — v73 (after Paper 059, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2612,6 +2612,34 @@ dataset was held entire, and its key
 re-derived entire: all thirty
 answers recomputed from their
 problems.
+
+Paper 059 — Karras, Aittala,
+Kynkäänniemi, Lehtinen, Aila &
+Laine, 'Guiding a Diffusion Model
+with a Bad Version of Itself'
+(arXiv:2406.02507v3), filed as
+Chapter 77. A diffusion sampler
+steered at every step by a worse
+version of itself: the strong
+model's errors are the weak model's
+errors, louder, and the difference
+between the two denoised results
+points away from them — quality
+bought without the variation tax
+classifier-free guidance charges.
+Eight concepts (1.2.776-1.2.783);
+cluster AV extended to two papers —
+the trajectory country gains
+steering; cluster J weighed on the
+steering/verdict distinction and
+not joined — the difference
+corrects the path and judges
+nothing. Restructuring Pass #36
+fell due at the filing and was run
+in-pass. The paper's printed
+arithmetic was recomputed entire:
+twenty-seven declarations,
+twenty-seven exact.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3816,6 +3844,11 @@ arXiv:2402.14008 — Chapter 75.
 Paper 058 — HuggingFaceH4, 'AIME
 2024', huggingface.co/datasets/
 HuggingFaceH4/aime_2024 — Chapter 76.
+
+Paper 059 — Karras et al., 'Guiding
+a Diffusion Model with a Bad Version
+of Itself', arXiv:2406.02507v3 —
+Chapter 77.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -5621,11 +5654,96 @@ statements — the first key in the
 book audited entire — and its author
 check found no evidence. Per author:
 True +1, Unknown +11.
+
+Paper 059 (Karras, Aittala,
+Kynkäänniemi, Lehtinen, Aila &
+Laine, autoguidance) entered eight
+concepts (1.2.776-1.2.783) and four
+questions (Q271-Q274), all
+attributed to the six authors
+jointly; its house check recomputed
+the paper's printed arithmetic
+entire — twenty-seven declarations,
+twenty-seven exact — and its author
+check found no evidence. Per author:
+True +1, Unknown +12.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #36 (2026-11-25; Paper 059
+filing; concept-count trigger — 783
+canonical concepts crosses the 780
+line set at Pass #35): merges
+weighed, five, and held apart, each
+on its record. (i) 1.2.776,
+autoguidance, into 1.2.525,
+contrastive decoding: the held
+concept is a decoding rule over
+token distributions — a choice moved
+away from a weaker predictor's
+choice; the new one is a field
+surgery on a diffusion sampler's
+trajectory, its reference a second
+network evaluated at every noise
+level. The held concept already
+names this one as kin, and the
+book's practice in the family is
+kin named, concepts separate — CD,
+DoLa and ALW each stand alone on
+the same ground. (ii) 1.2.780, the
+quality gap inside CFG, into
+1.2.776, autoguidance: the first is
+a diagnosis — a claim about why an
+existing method works — the second
+a construction; merging would file
+the explanation of CFG inside the
+method that replaces it, and the
+diagnosis stands against CFG in
+papers that never use autoguidance.
+(iii) 1.2.777, the bad version of
+itself, into 1.2.778, the
+shared-error difference: the twin
+is a trained network with a
+provenance — capacity, training,
+snapshot; the difference is an
+arithmetic combination evaluated per
+step. An artifact and the signal
+computed from it stand apart in the
+book as the learned latent thought
+space (1.2.612) stands apart from
+the denoising trajectory (1.2.615).
+(iv) 1.2.782, guidance at every
+noise level, into 1.2.615, the
+denoising trajectory: the trajectory
+is the country's founding object —
+the path itself; the new concept is
+a claim about where along the path
+a steering field may act, filed
+against the interval method's
+contrary practice. A property of
+guidance is not the path it guides.
+(v) 1.2.779, compatible degradations,
+into 1.2.777, the bad version of
+itself: compatibility is a property
+of a pairing, not of the twin — the
+same guide serves one main model
+and fails another whose degradations
+differ in kind (the mismatched-
+corruption study); merging would
+file a relation inside one of its
+relata. Splits: none — no concept
+of the eight carries two claims
+that pull apart; 1.2.776 holds the
+method whole, but the method is one
+claim about one construction.
+Retired: none. The standoff
+companions at 1.5.4 stand at 76.
+State machines after Paper 059: 238
+(201 stated, 37 inferred). Next
+restructuring pass due at Paper 060
+or 800 canonical concepts.
 - Pass #35 (2026-11-25; Paper 057
 filing; concept-count trigger — 768
 canonical concepts crosses the 760
@@ -6362,7 +6480,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (775 canonical concepts after Paper 058)
+CLUSTERS (783 canonical concepts after Paper 059)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -9398,6 +9516,53 @@ Standoff map for cluster AV
 (1.2.611-1.2.622): one new foundation,
 flow matching (1.3.372); the cluster
 stands on 1.3.372.
+
+Standoff map for the extension of
+cluster AV — THE DENOISING
+TRAJECTORY: REASONING AS GENERATION
+IN A LEARNED LATENT SPACE (Paper
+059, Chapter 77; its second paper).
+The extension is made on the
+founding's own object: a denoising
+trajectory (1.2.615), travelled from
+noise to a formed sample — here an
+image sampler's path, not a latent
+thought's — and the second resident
+rides it with a second model: 1.2.776
+autoguidance; 1.2.777 the bad version
+of itself; 1.2.778 the shared-error
+difference; 1.2.779 compatible
+degradations; 1.2.780 the quality
+gap inside CFG; 1.2.781 disentangled
+guidance; 1.2.782 guidance at every
+noise level; 1.2.783 the post-hoc
+EMA pair. What the second resident
+adds to the country is steering: the
+founding's trajectory formed under
+its own field alone, its one
+cross-sample term a diversifier
+(1.2.619); this trajectory is
+corrected at every step by a
+reference outside itself. Neighbours
+weighed at the extension (77.2.2):
+AT (the trajectory as its own
+reference — no recurrence here; the
+pair is two networks, not two states
+of one), J (the oracle, consulted —
+weighed in full on the
+steering/verdict distinction and not
+joined: the difference steers, it
+renders no verdict; 1.2.716 remains
+J's only resident), AU (nothing
+rewritten between runs), AC (no
+executions searched at sampling),
+AP (nothing kept as code). Standoff
+map for the extension of cluster AV
+(1.2.776-1.2.783): the cluster stands
+on 1.3.372 (flow matching) still;
+the new concepts stand on 1.2.615
+and reach back to 1.2.525, the
+contrast family's root in the book.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -11384,6 +11549,25 @@ and the open web ties neither the
 team nor the title to phext; the
 web's one Bickford is Douglas
 Bickford, another man.
+
+Paper 059 (Karras, Aittala,
+Kynkäänniemi, Lehtinen, Aila &
+Laine, autoguidance): no evidence
+found — the held paper is clean on
+all nine terms ('coordinate' once,
+the ordinary geometry of its toy
+example's coordinate system), the
+built tracker holds none of the six
+surnames and the method's name only
+in Paper 038's kin line, the Twitter
+archive holds five of the six not at
+all and the sixth, Lehtinen, once —
+a linked demo in a 2017 tweet,
+exposure and not a tie — and the
+open web ties neither the authors
+nor the title to phext; the web's
+one Bickford is Douglas Bickford,
+another man.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -30267,6 +30451,273 @@ the partition is fully present, but
 it must be recovered from the rows,
 not merely opened with the file.
 (Paper 058, Chapter 76.)
+# 1.2.776 — autoguidance
+
+The paper's method (Karras et al.,
+Paper 059): guidance of a diffusion
+sampler in which the guiding model is
+not an unconditional model, as in
+classifier-free guidance, but a worse
+version of the main model itself —
+same task, same conditioning, same
+data distribution, degraded by
+reduced capacity and/or shorter
+training (1.2.777). At every step of
+the sampling trajectory the guided
+denoiser is the extrapolation
+D_w = w·D_1 + (1−w)·D_0 with w > 1:
+the main model's result, pushed away
+from the bad twin's result along
+their difference (1.2.778). Because
+the twin aims at the same
+distribution, the push corrects
+quality without taxing variation or
+alignment (1.2.781), and the method
+applies where classifier-free
+guidance cannot — to unconditional
+models, whose ImageNet-512 FID the
+paper takes from 11.67 to 3.86. Its
+headline records: ImageNet-512 FID
+1.25 (EDM2-XXL) and 1.01
+(ImageNet-64), set with publicly
+available networks. Named as kin
+inside contrastive decoding
+(1.2.525) at Paper 038, before this
+chapter filed it. (Paper 059,
+Chapter 77.)
+# 1.2.777 — the bad version of itself
+
+The guiding model of autoguidance
+(1.2.776): a denoiser trained on the
+main model's own task, conditioning
+and data, and made deliberately
+worse — smaller, or trained for a
+fraction of the main model's
+training, or both. In the paper's
+headline configurations it is one
+capacity step down and a sixteenth
+of the training (EDM2-XS at T/16
+guiding EDM2-S), or two steps down
+at T/3.5 (EDM2-M guiding EDM2-XXL);
+the added training cost is +3.6%
+and +11% respectively. The twin is
+not a teacher and not a critic: it
+is never consulted for a judgment,
+and nothing about it is right that
+the main model needs. Its whole
+value is that its errors are the
+main model's errors, amplified —
+which is what makes the pair's
+difference a usable signal
+(1.2.778), and what its manufacture
+must preserve: a twin degraded in
+some other way than the main model's
+own weaknesses is useless (1.2.779).
+The paper's suggested practical
+source: an early snapshot of a
+smaller model (1.2.783). (Paper 059,
+Chapter 77.)
+# 1.2.778 — the shared-error difference
+
+The mechanism autoguidance (1.2.776)
+runs on. A finite-capacity score
+network fits the data distribution
+conservatively — score matching,
+like maximum likelihood, is punished
+for abandoning any training sample —
+so its implied density spreads past
+the manifold and sampling throws
+outliers into low-probability
+regions. A weaker version of the
+same model (1.2.777) spreads further
+in the same places: the two models
+suffer the same inability to fit, to
+different degrees. Their difference
+therefore identifies the stronger
+model's errors without naming them
+in advance: where the models agree,
+the extrapolation's push is
+negligible; where they disagree, the
+difference points inward, toward the
+manifold — in score terms, the
+gradient of the log ratio of the two
+implied densities, whose contours
+follow the manifold's local
+orientation and branching. Guidance
+is the difference, amplified by
+(w − 1) and spent at every step of
+the trajectory (1.2.615). The signal
+is a direction, not a score: nothing
+in it ranks, accepts or rejects a
+sample (77.2.2). (Paper 059,
+Chapter 77.)
+# 1.2.779 — compatible degradations
+
+The condition autoguidance (1.2.776)
+stands on: the guiding twin's
+degradations must be of the same
+kind as the main model's own. The
+paper proves the shape of the
+condition with synthetic corruptions
+of a trained model. Matched pairs
+undo the damage: a main model
+corrupted by 5% post-hoc dropout
+(FID 4.98) guided by a twin corrupted
+by 10% (FID 15.00) recovers to 2.55,
+the uncorrupted base model's 2.56;
+matched input-noise corruptions
+recover to 2.56 exactly.
+Mismatched pairs — one model dropout,
+the other input noise — gain
+nothing: the best guidance weight is
+w = 1, guidance disabled. The
+negative results draw the same line
+from the other side: a guiding model
+derived from the main model by
+synthetic degradation does not work
+at all, reduced training data for
+the twin does not help, and
+quantizing an already-quantized main
+model further yields no useful
+guide. Compatibility is a property
+of the pairing, not of the twin
+alone (77.2.2, Q272). (Paper 059,
+Chapter 77.)
+# 1.2.780 — the quality gap inside CFG
+
+The paper's reinterpretation of
+classifier-free guidance (Paper 059,
+Section 3). CFG's celebrated image-
+quality effect is not, on this
+reading, the class-likelihood boost
+its form suggests. The unconditional
+denoiser faces the harder task — all
+classes at once, on a small slice of
+the training budget — and attains a
+worse fit: the paper's example
+stands at FID 11.67 unconditional
+against 2.56 conditional for the
+same EDM2-S network. The guidance
+ratio therefore divides the sharp
+conditional density by a more
+spread-out one, and its gradient
+points inward toward the manifold
+for the same reason autoguidance's
+difference does (1.2.778): CFG has
+been running a quality contrast all
+along, with the class contrast
+riding on it and taxing it — mode
+dropping, skewed compositions,
+canonical templates. CFG, re-read,
+is an adaptive truncation that
+identifies under-fit samples and
+pushes them toward better ones,
+overshooting as it goes. The
+reinterpretation is the diagnosis
+autoguidance (1.2.776) is the cure
+for: keep the quality gap, drop the
+task gap. (Paper 059, Chapter 77.)
+# 1.2.781 — disentangled guidance
+
+What autoguidance (1.2.776) separates
+that classifier-free guidance
+entangles. Under CFG, one knob —
+the guidance weight — buys image
+quality and prompt alignment
+together and pays for both with
+variation: samples collapse toward a
+limited number of canonical images
+per class. Under autoguidance the
+guiding contrast carries no
+conditioning difference at all —
+both models see the same label — so
+the weight buys quality alone, and
+the paper's comparisons hold the
+variation: atypical compositions
+survive guidance that CFG converts
+to idealized depictions, and classes
+keep their gamut of layouts. The
+separation has a second face: with
+no unconditional model required,
+guidance exists at all for
+unconditional generation, where
+CFG's signal is undefined — the
+paper's unconditional EDM2-S moves
+from FID 11.67 to 3.86, its FD
+DINOv2 from 209.53 to 90.39.
+Disentanglement here is a property
+of what the two contrasted models
+share: task, conditioning and data
+held fixed, only quality allowed to
+differ (1.2.777). (Paper 059,
+Chapter 77.)
+# 1.2.782 — guidance at every noise level
+
+A property of autoguidance's
+contrast (Paper 059, Sections 5.1
+and 6): it is healthy along the
+whole sampling trajectory (1.2.615),
+where classifier-free guidance is
+not. CFG's known pathology sits at
+high noise levels — there the
+conditional and unconditional
+distributions differ most in content,
+and guidance buys its quality with
+the variation reduction the field
+has learned to suppress, by
+schedules and by the guidance
+interval (the paper's reference 27,
+by its own third author): guidance
+switched off outside a mid-range
+window. Autoguidance's two models
+target the same distribution at
+every noise level, so no such window
+is needed; and the paper's test of
+the combination runs the other way —
+applying the guidance interval on
+top of autoguidance reduced its
+benefits, evidence the method is
+helping at all noise levels,
+including the high levels where CFG
+must be muted. Where in sigma a
+steering field may act is part of a
+guidance method's identity, not a
+schedule detail. (Paper 059,
+Chapter 77.)
+# 1.2.783 — the post-hoc EMA pair
+
+The paper's practical instrument for
+pricing its two models (Paper 059,
+Table 1 and Appendix B.1). EDM2's
+post-hoc EMA reconstructs a model
+with any desired EMA length from
+stored snapshots after training, so
+the main model and the guiding twin
+(1.2.777) each carry their own EMA
+length — EMA_m and EMA_g, searched
+independently. The independence is
+load-bearing: forcing one shared
+length worsens the headline
+ImageNet-512 FID from 1.34 to 1.53.
+The paper's reproduction script
+(its Algorithm 1) is built from
+these reconstructions — the main
+model at 2,147,483 training images
+with EMA std 0.070, the twin at
+134,217, a sixteenth of the
+training, with std 0.125 — and its
+guidance weight, 2.10, is Table 1's
+own. The same machinery makes the
+paper's search feasible at all:
+roughly 30,000 metric evaluations
+over the five-parameter space (77.1.4,
+Q273). The twin the paper suggests
+for practice — an early snapshot of
+a smaller model — is this concept's
+object in its cheapest form: a past
+state of a training run, re-read as
+a second model. (Paper 059,
+Chapter 77.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -30567,6 +31018,16 @@ key obeys already stand as concepts
 of Chapter 70, and its novelties are
 forms of the row and the key, not
 ground.
+Paper 059 adds no foundation: the
+trajectory it steers already stands
+on the country's ground (flow
+matching, 1.3.372), and the score
+its difference is taken in is the
+paper's working instrument, carried
+by its own equations and by the
+concepts at 1.2.776-1.2.778 — the
+book's ground here was laid at
+Chapter 63 and is not re-laid.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -35914,6 +36375,23 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 059 — the twin lanterns, drawn.
+A sampler descends a staircase of
+noise carrying two lights: its own,
+bright and well-kept, and a dimmer
+twin of itself, made by the same
+hands, built smaller and stopped
+early. Where the two lights fall
+together it walks on undisturbed;
+where they part, it steps away from
+the dimmer one's error — and the
+steps compose a path the bright
+light alone kept missing, the
+strays at the road's edge gathered
+in, no branch of the road
+surrendered. Eight concepts
+(1.2.776-1.2.783); Chapter 77.
 
 Paper 058 — the earlier examination,
 drawn. The same hall a year before:
@@ -42500,6 +42978,36 @@ this filing.
 Home: 76.1.2; concepts 1.2.700,
 1.2.769, 1.2.771, 1.2.772, 1.2.774.
 [inferred]
+
+Paper 059's machines (Chapter 77):
+the guided sampling machine
+[stated] — at each noise level,
+EVALUATE the main model and the
+guide at the same sample, FORM the
+extrapolated denoiser, STEP along
+the guided field; at sigma zero,
+EMIT. Its named gaps: no state
+examines the pair's compatibility
+(1.2.779), none records the guide's
+provenance, and none reads the
+sample being formed — the difference
+is spent blind. The guide-manufacture
+machine [stated] — TRAIN the main
+model full; TRAIN the guide smaller
+and shorter on the same data (or
+KEEP an early snapshot); RECONSTRUCT
+both at candidate EMA lengths
+(1.2.783); SEARCH the five
+parameters by grid over
+50,000-image evaluations, best of
+three. Its named gaps: the search,
+not the guide, is the machine's real
+cost (some 30,000 evaluations
+against +3.6% of training), and no
+state selects the guide by a rule.
+Home: 77.1.2; concepts 1.2.615,
+1.2.776, 1.2.777, 1.2.778, 1.2.779,
+1.2.783. [stated]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -42919,8 +43427,8 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 058: 236 state machines
-are held (199 stated, 37 inferred).
+After Paper 059: 238 state machines
+are held (201 stated, 37 inferred).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -43307,7 +43815,9 @@ Olympiad-Level Bilingual Multimodal
 Scientific Problems',
 arXiv:2402.14008 — Chapter 75. HuggingFaceH4, 'AIME 2024',
 huggingface.co/datasets/
-HuggingFaceH4/aime_2024 — Chapter 76.
+HuggingFaceH4/aime_2024 — Chapter 76. Karras et al., 'Guiding a Diffusion
+Model with a Bad Version of Itself',
+arXiv:2406.02507v3 — Chapter 77.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -43328,7 +43838,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 76.3.1 — 75 of them). The raw
+3.3.1, and so on to 77.3.1 — 76 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -44975,10 +45485,28 @@ and not joined. Seven concepts
 entire and its key re-derived entire,
 thirty answers of thirty.
 
+
+
+Paper 059 — Guiding a Diffusion
+Model with a Bad Version of Itself
+(Karras, Aittala, Kynkäänniemi,
+Lehtinen, Aila & Laine), filed as
+Chapter 77: cluster AV extended to
+two papers, the denoising trajectory
+steered by a degraded twin of the
+model itself; cluster J weighed on
+the steering/verdict distinction and
+not joined. Eight concepts
+(1.2.776-1.2.783), four questions
+(Q271-Q274). Restructuring Pass #36
+fell due at the filing — 783
+concepts crossing the 780 line —
+and was run in-pass.
+
 NEXT: the
 next restructuring pass falls due at
-Paper 060 or 780 canonical concepts;
-questions stand open at Q270.
+Paper 060 or 800 canonical concepts;
+questions stand open at Q274.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -48076,8 +48604,46 @@ nowhere in the tracker before this
 chapter and not at all in Will's
 Twitter archive.
 
-THE COUNT: 301 named researchers and six companies — 262
-across the 58 papers and Fringe F001; 38 named for the studies
+PAPER 059 — Tero Karras, Miika
+Aittala, Tuomas Kynkäänniemi, Jaakko
+Lehtinen, Timo Aila, Samuli Laine
+(six authors, all new to the book).
+The concept ledger stands at
+1.2.776-1.2.783 and the questions at
+Q271-Q274 for this chapter. No
+author of any earlier paper returns
+here; the six are new entire — none
+of the six surnames occurs anywhere
+in the tracker before this chapter,
+though the group's own EDM and EDM2
+papers stand in other works'
+bibliographies in the queue's
+frontier (77.3.1). The author check
+(#67, 77.1.6) finds no evidence of
+use without naming and no evidence
+of contact for any of the six.
+Tero Karras stands at 1.5.6 and was
+not at all in Will's Twitter
+archive. Miika Aittala stands at
+1.5.6 and was not at all in Will's
+Twitter archive. Tuomas
+Kynkäänniemi stands at 1.5.6 and was
+not at all in Will's Twitter
+archive. Jaakko Lehtinen stands at
+1.5.6; the archive holds him once —
+as the linked author of a face-
+morphing demo video in a tweet of
+Will's of 2017-10-28, seven years
+before this paper: exposure to his
+graphics work, recorded at 77.1.6,
+not contact. Timo Aila stands at
+1.5.6 and was not at all in Will's
+Twitter archive. Samuli Laine
+stands at 1.5.6 and was not at all
+in Will's Twitter archive.
+
+THE COUNT: 307 named researchers and six companies — 268
+across the 59 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -48094,10 +48660,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 66 checks stand run
+S002 and the long tail of Study S005. 67 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057 and 058, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058 and 059, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -85647,3 +86213,734 @@ reference list to read. No queue
 record is touched by them; the
 walk's connection to this work is
 inbound, from Chapter 56.
+# Chapter 77 — Paper 059: Autoguidance (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine)
+
+THE DELTA. Eight concepts
+(1.2.776-1.2.783), no revision of
+held concepts, no foundation laid,
+no word coined: CLUSTER AV EXTENDED
+— its second paper, and its first
+from outside latent reasoning. The
+work is the NVIDIA and Aalto group's
+autoguidance: a diffusion sampler
+guided not by an unconditional model
+but by a degraded twin of the main
+model — smaller, less trained, aimed
+at the same task and the same
+conditioning — so that the pair's
+difference, amplified and spent at
+every step of the denoising
+trajectory (1.2.615), pushes samples
+away from the errors both models
+share. The filing crosses the
+concept line, and Restructuring
+Pass #36 falls due in this taking-in
+and is run; its log stands at 1.1.5.
+
+The book has carried this method's
+name since Paper 038: the
+contrastive decoding concept
+(1.2.525) names autoguidance among
+its diffusion kin — 'contrast a
+model against a degraded version of
+itself' — one clause, unfiled. What
+the filing adds is the method entire
+and its grounds: the mechanism (the
+shared-error difference, 1.2.778),
+its condition (compatible
+degradations, 1.2.779), the
+reinterpretation of classifier-free
+guidance it is built on (the quality
+gap inside CFG, 1.2.780), and the
+separations it buys (1.2.781,
+1.2.782). Cluster J is weighed at
+77.2.2 on the distinction the brief
+for this leg named — steering signal
+against verdict — and not joined.
+The house check recomputed the
+paper's printed arithmetic entire
+(77.1.3): twenty-seven declarations,
+twenty-seven exact, including the
+appendix's energy bookkeeping, which
+closes to the megawatt-hour.
+
+Its provenance: rank 23 of the
+reference frontier built at leg 1 of
+the network walk — cited by Chapter
+56's paper (LoopCD) in the lineage
+its concept states — taken in as
+leg 20, the walk's seventh
+pre-processed pass. The queue record
+carried the title and the six
+authors but no identifier; identified
+by title in one search —
+arXiv:2406.02507, 'Guiding a
+Diffusion Model with a Bad Version
+of Itself' — and held entire in its
+v3 form (19 Dec 2024; v1 of
+4 Jun 2024; NeurIPS 2024). The work
+is a network taking-in outside the
+pre-registered sample (closed at
+Paper 036); no seal, no score.
+
+Axis judgment: no axis event. The
+paper opens no new dimension of the
+model's relation to its fixed point;
+it extends a country the book
+already holds, and sharpens a seam
+the book already watches (Q271).
+Its novelty is of the consolidating
+kind: a named kin, filed at last
+with its mechanism.
+
+NOVELTY INDEX. 8/783 = 0.0102, by the
+house method.
+
+STATE MACHINES. Two stated machines
+are taken from the work (77.1.2):
+the guided sampling machine, and the
+guide-manufacture machine with its
+search. The held count rises to 238
+(201 stated, 37 inferred).
+
+RESTRUCTURING. The concept count
+crossing 780 at this filing
+(775 + 8 = 783), Restructuring
+Pass #36 falls due and is run at
+this taking-in; its log stands at
+1.1.5. Five candidate merges
+weighed, all held apart; no splits,
+nothing retired. The next trigger
+stands at Paper 060 or 800 canonical
+concepts.
+
+REGISTRY PROOF STEP. The TLUF solver
+(Will's ruling of 2026-11-24 exiled
+Lean; the solver is the house's own
+instrument, built from first
+principles under the
+minimum-viable-oracle skill): check
+and preserve both run on this
+filing's registry, their verdicts
+kept with the pass's record.
+
+CLAIMS BY RECEIPT. Two: the house
+recomputation of the paper's printed
+arithmetic (77.1.3), and the author
+check (77.1.6).
+# 77.1.2 — State machines
+
+M1, the guided sampling machine: the
+paper's sampler (Sections 2 and 4),
+an ordinary denoising trajectory
+(1.2.615) with a second evaluation
+at every step. From NOISE DRAWN, at
+each noise level the machine
+EVALUATES THE MAIN MODEL at the
+current sample and EVALUATES THE
+GUIDE (1.2.777) at the same sample,
+same conditioning; it FORMS THE
+GUIDED DENOISER — the extrapolation
+D_w = w·D_1 + (1−w)·D_0 — and TAKES
+THE STEP along the guided field;
+at sigma zero it EMITS THE SAMPLE.
+NAMED GAPS: no state in which the
+pair's compatibility (1.2.779) is
+examined — the machine runs as well
+with a mismatched guide as with a
+matched one, and only the output
+knows the difference; no state in
+which the guide's provenance is
+recorded — snapshot, smaller model
+and synthetic corruption enter the
+machine indistinguishably, though
+the paper's own tests give them
+different worth (1.2.779); and no
+state that reads the sample it is
+forming — the difference is spent
+blind, at every noise level alike
+(1.2.782). Home: 77.1.2; concepts
+1.2.615, 1.2.776, 1.2.777, 1.2.778.
+[stated]
+
+M2, the guide-manufacture machine:
+the paper's stated procedure for
+obtaining the pair (Sections 4-5,
+Appendices B.1 and B.2). The main
+model is TRAINED to its full run;
+the guide is TRAINED SMALLER AND
+SHORTER on the same data and
+conditioning — or, in the paper's
+suggested practice, an early
+snapshot is KEPT from a smaller
+model's run; both models are
+RECONSTRUCTED at candidate EMA
+lengths by post-hoc EMA (1.2.783);
+the five parameters — capacity,
+training time, guidance weight, the
+two EMA lengths — are SEARCHED by
+grid over 50,000-image metric
+evaluations, each reported result
+the best of three. NAMED GAPS: the
+search is the machine's real cost
+and the method's advertised one is
+not — some 30,000 evaluations
+against the guide's +3.6% of
+training (77.1.4, Q273); and no
+state SELECTS the guide by a rule —
+which twin, at what degradation,
+the paper leaves to the search and
+to future work (Q272). Home: 77.1.2;
+concepts 1.2.777, 1.2.779, 1.2.783.
+[stated]
+# 77.1.3 — The house check
+
+THE HOUSE CHECK — the paper's
+printed arithmetic, recomputed:
+twenty-seven declarations through
+the pre-processor's harness
+(p059.check), twenty-seven PASS, no
+tension, no failure. The scores
+themselves — FID and FD DINOv2 over
+50,000 generated images — are not
+rerunnable from this desk and stand
+attributed at 77.1.1; what stands
+verified here is that every relation
+the paper prints among its numbers
+closes, exactly, at the printed
+grain.
+
+Table 1's ladder first (ImageNet-512,
+EDM2-S): the unguided 2.56 falls to
+2.23 under classifier-free guidance
+(a gain of 0.33), to 1.68 under the
+guidance interval (0.88), and to
+1.34 under autoguidance (1.22) —
+past the interval method by 0.34;
+the FD DINOv2 line falls 68.64 to
+36.67 (31.97). The ablations price
+the design: one shared EMA length
+costs 0.19 (1.53); reduced training
+alone costs 0.17 (1.51); reduced
+capacity alone costs 0.79 (2.13) —
+and even that weakest form still
+stands past standard CFG by 0.10,
+as the text claims. The records:
+EDM2-XXL's 1.91 to 1.25 (0.66), its
+FD record 29.16 to 24.18 (4.98);
+the unconditional line, 11.67 to
+3.86 (7.81 — the guided score stands
+at 0.3308 of the unguided, the
+two-thirds reduction the abstract's
+'drastically' names), its FD 209.53
+to 90.39 (119.14); ImageNet-64, 1.58
+to 1.01 (0.57), past RIN's 1.23 by
+0.22, FD 58.52 to 31.85 (26.67). The
+abstract's two record numbers are
+Table 1's own.
+
+Then the mechanism's receipts.
+Section 4's synthetic pairs: the
+dropout pair recovers to 2.55
+against the base model's 2.56 — the
+paper's 'matching', exact at the
+printed grain (0.01) — across a
+corruption gap of 10.02 (the pair's
+4.98 and 15.00); the noise pair
+recovers to 2.56 outright. Appendix
+C's toy census: 127 × 8 = 1,016
+components per class, 1,016 × 2 =
+2,032 in total, as printed.
+Algorithm 1's reproduction: the
+guiding snapshot's 134,217 training
+images stand at 0.0625 of the main
+model's 2,147,483 — the T/16 of
+Table 1's caption — and the script's
+guidance weight, 2.10, is Table 1's
+own FID weight for the row it
+reproduces.
+
+And the appendix's bookkeeping,
+which closes to the unit: Appendix
+B.1's roughly 30,000 metric
+evaluations at approximately 2-5
+kWh each give 60,000-150,000 kWh —
+the paper's stated project total of
+60-150 MWh is the multiplication,
+neither rounded up nor down. The
+one derived figure the text rounds,
+the +11% added training cost of the
+EDM2-M guide for EDM2-XXL,
+recomputes as 1/(2.7 × 3.5) =
+0.1058 — the printed 11% at its
+grain. A careful paper: its
+arithmetic is exact everywhere the
+house could reach it.
+# 77.1.4 — Caveats
+
+The records are search optima, and
+the paper says so — in its appendix.
+Every number in Table 1 is the best
+of three evaluations, chosen by an
+automated grid search of roughly
+30,000 metric evaluations over five
+parameters, run separately for each
+metric (Appendix B.1). The
+comparison methods were searched as
+well, so the table is a fair race of
+optima; but a reader of the headline
+alone meets measurements, where the
+appendix holds selections. The
+search is also the project's real
+cost: 60-150 MWh of evaluations
+against the +3.6% of extra training
+the method advertises for its guide
+(Q273). Both figures are the
+paper's own; the caveat is in their
+distance from each other, and from
+the headline.
+
+The variation claims are carried by
+figures. That autoguidance preserves
+variation where CFG collapses
+classes to canonical templates
+(1.2.781) rests on the paper's image
+grids and example readings; the text
+layer the house holds cannot
+recompute a picture, and no
+diversity metric is printed beside
+FID and FD DINOv2 for the comparison
+to be re-run against. The claim
+stands attributed, its evidence
+visible in the work and not
+reducible to its numbers.
+
+The mechanism's cleanest evidence
+occupies a regime real models never
+do. The toy example of Section 3 —
+where the inward-pointing ratio
+gradient is exhibited, not asserted
+— trains its little denoisers on the
+exact score function of a known
+distribution (Appendix C). What the
+exhibit proves about learned scores
+is by analogy to it; the paper's
+practical sections carry the
+analogy's weight, and the filing
+records the distance.
+
+Two versions stand unread. The work
+was held at v3 (19 Dec 2024); v1
+and v2 stand outside this chapter's
+evidence, and what changed between
+them is unrecorded here. The
+venue's form — NeurIPS 2024 — is
+the arXiv record's own statement.
+
+And the method's one unpriced input:
+which bad version. The paper's rule
+is a suggestion — an early snapshot
+of a smaller model — with its
+conditions named as future work
+(Section 6): no procedure in the
+work selects the guide, measures a
+pairing's compatibility (1.2.779),
+or bounds the search that finds
+them. The records stand; the recipe
+that reproduces them on a new model
+is the paper's open edge (Q272).
+# 77.1.5 — Open questions, novelty
+
+Q271, THE VERDICT QUESTION. Cluster
+J's resident (1.2.716) renders a
+verdict — a score against a
+reference the judged object did not
+produce, consumed as reward inside
+the computation. Autoguidance's
+difference (1.2.778) is consumed
+inside the computation too, against
+a reference the judged object did
+not produce — and is held short of
+J at 77.2.2 because it steers and
+does not judge: nothing in it ranks,
+accepts or rejects. The edge is
+written to be crossed: a sampler
+whose guiding difference were
+thresholded into an accept/reject,
+or read out as a reward a training
+loop consumed, would spend the same
+signal as a verdict. Does the
+book's line hold by the signal's
+form — a direction against a score —
+or by its use, and which future
+member of the contrast family first
+forces the book to say?
+
+Q272, THE COMPATIBILITY QUESTION.
+Autoguidance works when the twin's
+degradations match the main model's
+own, and fails entire when they do
+not (1.2.779) — a condition the
+paper establishes by experiment and
+leaves without a measure: nothing
+in the work computes a pairing's
+compatibility before the search that
+prices it, and Section 6 names the
+missing theory outright ('formally
+proving the conditions that allow
+autoguidance to be beneficial').
+Can compatibility be read off the
+two models — from their implied
+densities' disagreement, say —
+cheaply enough to replace the
+search, and would such a measure
+have predicted the synthetic study's
+mismatched pairs in advance?
+
+Q273, THE SEARCH QUESTION. Table 1's
+records are best-of-three optima of
+a roughly 30,000-evaluation grid
+search whose energy (60-150 MWh,
+77.1.3) exceeds the guide's added
+training cost by orders of magnitude
+(77.1.4). The comparison methods
+were searched too — but how much of
+autoguidance's margin over the
+guidance interval is the method, and
+how much is the shape of the space
+searched for it (five parameters,
+two of them the EMA pair, 1.2.783,
+against the interval's one)? Is
+there a reading of the paper's own
+sensitivity figures that prices the
+search's share of the record?
+
+Q274, THE SNAPSHOT QUESTION. The
+paper's practical recipe — an early
+snapshot of a smaller model
+(1.2.777) — presumes the snapshot
+and the finished model were trained
+on the same distribution. Section 6
+notes that production generators are
+trained in successive stages, the
+data changing between them, so
+snapshots may violate exactly that
+assumption. Does autoguidance
+survive staged training — is the
+same-distribution requirement on the
+twin a condition of the method, or
+only of the paper's evidence for it?
+
+NOVELTY BY AUTHOR — Tero Karras:
+True +1 (the house check, 77.1.3),
+False +0, Unknown +12 (the eight
+concepts 1.2.776-1.2.783, and
+Q271-Q274), Fiction +0.
+NOVELTY BY AUTHOR — Miika Aittala:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Tuomas
+Kynkäänniemi: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Jaakko
+Lehtinen: True +1, False +0,
+Unknown +12, Fiction +0.
+NOVELTY BY AUTHOR — Timo Aila:
+True +1, False +0, Unknown +12,
+Fiction +0.
+NOVELTY BY AUTHOR — Samuli Laine:
+True +1, False +0, Unknown +12,
+Fiction +0.
+All six authors are new to the book:
+no surname among the six occurs in
+the tracker before this chapter
+(77.1.6), and each vector is drawn
+fresh at 1.5.6.
+# 77.1.6 — Author check #67
+
+Four legs, all clean. (1) The held
+paper was scanned entire: no
+occurrence of phext, phextura,
+scroll, Exocortex, Mirrorborn, CYOA,
+SBOR or Bickford; 'coordinate'
+occurs once — 'we define the
+coordinate system', the ordinary
+geometry of the toy example's
+Appendix C. (2) The built tracker
+was scanned for all six surnames —
+Karras, Aittala, Kynkäänniemi,
+Lehtinen, Aila, Laine: zero
+occurrences each before this
+chapter; the method's name,
+'autoguidance', occurs exactly once,
+in Paper 038's contrastive decoding
+concept (1.2.525), where it stands
+as named kin; 'EDM2', the baseline
+the paper builds on, occurs nowhere
+— the group's earlier work is cited
+inside other works' bibliographies
+in this book, never carried into the
+tracker's own text. (3) The Twitter
+archive (export of 2026-11-21) was
+searched entire: Karras, Aittala,
+Kynkäänniemi and 'autoguidance'
+occur zero times in tweets and
+likes; the raw substring counts for
+Aila (86) and Laine (27) are other
+words' insides — 'available',
+'explained' — and at word boundary
+both stand at zero. One trace
+stands: Jaakko Lehtinen's handle
+appears once, in a tweet of Will's
+of 2017-10-28 linking a post of
+Lehtinen's — a demo video of face
+morphing, from the group's graphics
+work seven years before this paper.
+It is exposure to the man's work,
+recorded as such; it names no other
+author, touches nothing of phext,
+and is not contact. (4) The open
+web was searched twice — the
+authors with phext, and the authors
+with Bickford, Exocortex and
+Mirrorborn: no tie in either; the
+one Bickford the second search
+surfaces is Douglas Bickford, a
+different person, kept apart under
+the house rule. No evidence of use
+without naming, and no evidence of
+contact. All six authors are new to
+the book.
+# 77.2.1 — Synthesis: the contrast family, whole
+
+[synthesis] Until this filing the
+book held the contrast family in two
+pieces that had never been read
+together. On the token side, a line
+of decoding rules — contrastive
+decoding (1.2.525), DoLa's layers,
+ALW's depths, LoopCD's recurrent
+states — each moving a choice away
+from a weaker reference's answer. On
+the trajectory side, one country,
+AV, whose founding member forms its
+samples unsteered, its only
+cross-sample term a field that pushes
+siblings apart and judges nothing
+(1.2.619). Autoguidance is the
+member that shows the two pieces are
+one family: a contrast, run inside a
+denoising trajectory, against a
+reference manufactured to be the
+judged model's own errors amplified.
+Paper 038's concept saw it first and
+said it in a clause — kin in
+diffusion models, 'a model against
+a degraded version of itself' —
+before the book held a single
+diffusion sampler of its own.
+
+What the member adds to the country
+is steering. AV's founding
+trajectory forms its sample under a
+learned field and nothing else; this
+trajectory is corrected at every
+step by a second model's reading of
+the same sample. The correction is
+not a check — the guide cannot say
+the sample is wrong, only pull it
+along the pair's disagreement — and
+that is the filing's second gift to
+the book: the contrast family now
+stands complete enough to state its
+own internal border. Every member
+contrasts; exactly one mechanism in
+the book, in another country,
+judges (1.2.716). The line between
+steering and verdict, walked at
+77.2.2, is the sharpest edge the
+walk currently holds, and Q271
+leaves it written to be crossed.
+
+And the paper re-reads its own
+ancestor in the filing. Classifier-
+free guidance — the field's standard
+for a decade — is shown to have been
+two effects wearing one knob: a
+class contrast everyone saw, and a
+quality contrast (1.2.780) no one
+had priced, hiding in the accident
+that the unconditional task is
+harder. The book files the
+reinterpretation beside the method
+it motivates, because the pair is
+the paper's real shape: a diagnosis
+that dissolves a technique's mystery
+into a gap between two fits, and a
+construction that keeps the gap and
+discards the technique.
+# 77.2.2 — Cluster placement
+
+AV EXTENDED — its second paper. The
+founding's country (63.1.1, 63.2.2)
+is the denoising trajectory: an
+iterated path from noise to a formed
+sample under a learned field, its
+steps forming the sample rather than
+recomputing a state. This paper's
+iterated object is exactly that
+object — an image sampler's
+probability-flow trajectory
+(1.2.615), travelled once per image
+— and the filing's new machinery
+lives on it: a second denoiser
+evaluated at every step, its
+difference with the main model's
+spent as the step's correction
+(1.2.778). What the second resident
+changes in the country is stated at
+77.2.1: the trajectory is steered
+now, by a reference outside itself —
+where the founding member's only
+beyond-the-trajectory term pushed
+siblings apart. A new cluster for
+guided sampling would split the
+country by whether a second model
+rides the path, not by what the path
+is; the book files by the territory.
+AT HELD APART: the trajectory here
+does not recur — no shared block
+re-enters its own output; the pair
+is two networks, not two depths or
+two states of one network (the
+DoLa and LoopCD shapes), and the
+guide is manufactured by training,
+not read off the trajectory itself.
+
+J WEIGHED AND NOT JOINED — the
+walk's sixth weighing since the
+crossing at Chapter 71, and the
+first to turn on a distinction
+inside the contrast family itself.
+J's standing condition (62.2.2,
+68.2.2): a mechanism consults a
+reference distinct from the judged
+object, for a verdict whose evidence
+lies beyond the judged object, spent
+inside the computation. Autoguidance
+meets the condition's first and
+third clauses in form — the twin
+(1.2.777) is a distinct reference,
+and the signal is spent inside the
+computation, at every step. It fails
+the second clause in substance, and
+the failure is the filing's centre:
+the twin renders no verdict. A
+verdict, in the book's one resident
+instance (1.2.716), is a score: a
+number read against a reference
+answer, consumed as reward — it can
+be thresholded, compared, paid out.
+The shared-error difference
+(1.2.778) is a vector field, not a
+score: it cannot be thresholded,
+it ranks nothing, it accepts and
+rejects nothing; where the two
+models agree it vanishes, and a
+verdict does not vanish when its
+judge agrees with the judged. The
+walk's own contrast line walked up
+to this border three times — CD,
+DoLa, ALW filed as contrast, not
+verdicts — and this member states
+why the line is where it is:
+steering moves the judged object;
+a verdict measures it, and the
+measurement is spent as a value.
+The holding is written to be
+falsifiable: a member of the family
+whose guiding signal is read out as
+a score and consumed as one — a
+reward, a gate, a selection —
+crosses into J on the spot, and
+Q271 asks which member comes first.
+1.2.716 remains J's only resident.
+AU HELD APART: no generator is
+rewritten between runs against a
+stated property — the pair is
+trained once, by ordinary training,
+and spent inside runs. AC HELD
+APART: no executions are searched
+or selected among at sampling; the
+paper's search prices
+hyperparameters, offline, before
+any judged run (77.1.2, M2). AP
+HELD APART: nothing is kept as code;
+the kept artifacts are two networks
+and a table of searched constants.
+# 77.3.1 — References
+
+Tero Karras, Miika Aittala, Tuomas
+Kynkäänniemi, Jaakko Lehtinen, Timo
+Aila & Samuli Laine, 'Guiding a
+Diffusion Model with a Bad Version
+of Itself', arXiv:2406.02507v3
+(submitted 2024-06-04; v3 of
+2024-12-19; NeurIPS 2024) — the held
+text, read entire: the arXiv HTML
+form (493,660 bytes, sha256
+e7fc0461f6d489d072153e546176909f7a19
+828b96a4cf68a6effa3d40fc14f1), its
+text layer held beside it (77,780
+bytes, sha256 f8868cc5a3081eef1f00a8
+143ea7fd7e54dbeb1945fc9209b3634f28f
+6b378255). The authors' affiliations
+as printed: NVIDIA (Karras, Aittala,
+Lehtinen, Aila, Laine) and Aalto
+University (Kynkäänniemi; Lehtinen
+and Aila jointly). The queue record:
+rank 23 of the reference frontier,
+cited by Chapter 56's paper (LoopCD)
+— the citation lives in that
+chapter's concept (1.2.525), which
+names the method as kin. Imports:
+the denoising trajectory (1.2.615)
+and flow matching (1.3.372), Chapter
+63's ground, on which this chapter's
+steering stands; contrastive
+decoding (1.2.525), the family's
+root in the book, whose kin line
+this chapter redeems; the repulsion
+field (1.2.619), the founding
+member's diversifier, against which
+this member's correction is read.
+The filing's frontier: fifty-eight
+references, classified by the
+pre-processor and verified by hand.
+One already stands in the queue —
+Li et al., contrastive decoding
+itself, at rank 31, still queued
+(the tool's key for it was mangled
+in extraction; the match is the
+title's and the authors', read by
+hand). One probable match the tool
+raised is rejected: its Stein is
+this paper's reference 51, the
+evaluation-metrics paper of Stein
+et al. 2023; the queue's Stein, at
+rank 196, is E. M. Stein's 1983
+text — a surname collision, kept
+apart. The remaining fifty-seven
+are new (would-be ranks 625-681):
+the diffusion canon the citing
+chapters never carried — Ho et al.
+on denoising diffusion and on
+classifier-free guidance, the EDM
+and EDM2 papers of the authors
+themselves (references 23 and 24),
+the guidance interval (reference
+27, the third author's own), the
+metrics the scores are computed in.
+No queue record is touched by them;
+the walk's connection to this work
+is inbound, from Chapter 56.
