@@ -7395,6 +7395,266 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #44 (2026-11-25;
+standalone pass — no taking-in;
+concept-count trigger — 946
+canonical concepts cross the 940
+line set by Pass #43, crossed at
+Paper 083's filing): merges
+weighed, five, and held apart,
+each on its record.
+(i) 1.1.1/1.1.1/1.2.931, the smooth
+Casselman-Jacquet functors, into
+1.1.1/1.1.1/1.2.507, the Casselman-Jacquet
+functor: the newer scroll names
+the relation itself — the pair
+generalizes the functor the book
+already holds; there the
+quotient stands at the minimal
+parabolic, inside Paper 036's
+comparison chain, here it stands
+for every standard parabolic,
+with its submodule twin, as a
+theory in its own right. A
+generalization is not the thing
+generalized. Held apart in both
+directions. The held scroll
+states the algebraic functor —
+CJ_U(V), the u-adic completion
+of a Harish-Chandra module — and
+the completion's work in the
+comparison chain: E = CJ_U(V)
+globalized weight by weight, and
+Theorem 5.1, q_pi inducing
+isomorphisms on u-homology; the
+smooth pair nowhere states the
+algebraic completion or the
+chain. The newer scroll states
+the submodule twin,
+CJ^infty_{s,P} — the held scroll
+has no submodule functor at all
+— and the pair's transitivity
+along parabolic inclusion
+(Proposition 8.2: the Q-functor
+after the P-functor is the
+Q-functor), a claim about a
+family indexed by all standard
+parabolics that a
+minimal-parabolic scroll cannot
+state. Filing the family inside
+the completion would bury the
+twin and the collapse along
+inclusion inside the one functor
+the comparison proof consumed.
+(ii) 1.1.1/1.1.1/1.2.934, surjectivity onto
+the Casselman-Jacquet quotient,
+into 1.1.1/1.1.1/1.2.507 — the nearest pair
+this pass has weighed: the held
+scroll carries the clause
+entire, q_pi the canonical
+surjection, and the newer scroll
+states that the surjection the
+book already holds inside
+1.1.1/1.1.1/1.2.507 is this proposition's
+special case, here proved for
+the whole moderate-growth
+category. Held apart: a clause
+inside a definition is not the
+theorem that proves it. The
+proposition carries claims the
+held scroll nowhere carries —
+the sequence is a strict short
+exact sequence, the submodule
+exactly the quotient map's
+kernel; the contrast the work
+marks itself (Remark 1.3): for
+(g,K)-modules the corresponding
+canonical map is injective, not
+surjective, the difference being
+completeness; both functors
+preserve epimorphisms, and the
+quotient functor preserves
+surjectivity (Propositions 7.1
+and 7.2); and the quotient
+functor does not preserve
+injectivity, Example 7.3 an
+explicit counterexample. And the
+held scroll carries the functor
+and its chain role entire, which
+the proposition presupposes
+rather than states. A theorem
+about a functor and the
+functor's own scroll are two
+claims.
+(iii) 1.1.1/1.1.1/1.2.940, the normal
+presentation, into 1.1.1/1.1.1/1.2.508, the
+orbit comparison: the two
+filings' shared device — a
+supported distribution graded by
+its transverse order along an
+orbit. Held apart by what the
+device is made to do. The held
+scroll's normal filtration has
+graded pieces tempered
+distributions on the orbit
+tensored with symmetric powers
+of the conormal bundle, and it
+stands filed as one machine with
+the Bruhat filtration, its
+single output the
+generalized-invariant comparison
+(Theorem 3.1); its scalar
+reduction (Section 4) computes
+cohomology by central-subgroup
+induction. The newer scroll's
+presentation is an extension
+machine: the local normal
+decomposition (Proposition 3.7)
+assembled globally with
+compatible local sections,
+I_N-finiteness surviving the
+decomposition (Lemma 3.8), and
+the working consequence
+(Proposition 3.10) that
+extension from an orbit reduces
+to normal order zero — its
+output an extended distribution,
+not a cohomology isomorphism.
+The objects differ as well: the
+held scroll's distributions are
+generalized invariants on the
+dual of a principal series; the
+newer scroll's are I_N-finite
+tempered distributions with
+general Casselman-Wallach
+coefficients. One device, two
+theorems hung on it, in two
+categories of object.
+(iv) 1.1.1/1.1.1/1.2.927, Pasteur's
+quadrant, into 1.1.1/1.1.1/1.2.518, the task
+dimensions: the source arriving
+forty-four chapters after its
+use — the book spent the
+quadrant from Chapter 55 as one
+clause inside SciNet's dimension
+layer (Pasteur's quadrant
+(Stokes 1997): how far the
+served research seeks
+understanding and use). Held
+apart: the held scroll's claim
+is the dimension layer entire —
+three 100-point splits, three
+CDR scales scored per substep
+and averaged, years of
+education, the checks against
+O*NET's own measures — and the
+quadrant stands in it as one
+scored dimension among them, an
+operationalization grading both
+axes under thresholds of the
+citing record's own devising.
+The newer scroll holds the
+construction the clause names
+and nowhere states: two
+independent axes where the
+opposed paradigm held one line;
+three named cells — Bohr's,
+Edison's, Pasteur's — and a
+fourth cell that stands unnamed
+in the work, its 'neither'
+supplied by the borrowers. A
+mention inside an instrument
+cannot hold the source's cells
+or its blank fourth; the source
+cannot hold the instrument's
+scales. Paper 081 weighed
+revising the held scroll and
+held on this same ground; the
+separation stands as a merge
+question as it stood as a
+revision question.
+(v) 1.1.1/1.1.1/1.2.922, the physical
+feasibility gate, into 1.1.1/1.1.1/1.2.519,
+the RL feasibility index: the
+pair Paper 080's revision moved.
+Before the revision the held
+scroll stated the port only,
+where the gate stands as a
+separate measure; the revision
+put the founding construction
+first, and its first stage is
+the gate's act — a binary
+physical feasibility gate sets
+every task that irreducibly
+requires a body to zero,
+unscored. Held apart: the gate's
+scroll carries the rationale the
+index nowhere states —
+embodiment is a veto and not a
+ninth dimension, by the founding
+work's stated reason: RL
+environments exist in software,
+so favourable scores on every
+other dimension do not make RL
+feasible — and the gate's own
+exhibits, 43.9% of scored tasks
+failing it and forty-seven
+occupations zero entire; and it
+carries the gate's hinge role,
+the conditioning set of the
+correlation collapse at 1.2.925.
+The index carries the whole the
+gate opens — the three stages,
+the equal-weight mean rescaled,
+the importance-weighted
+occupation scores, and the
+port's principal-component
+construction with its constants
+— which the gate's scroll names
+as its frame and nowhere states.
+The revision named the stage by
+its coordinate rather than
+absorbing it; the pass finds the
+naming correct.
+Splits: none — no concept of the
+twenty-six (1.1.1/1.1.1/1.2.921-1.1.1/1.1.1/1.2.946)
+carries two claims that pull
+apart; the compound ones hold
+one claim each — 1.1.1/1.1.1/1.2.932's three
+faces (idempotence, the
+Schwartz-action closure,
+maximality) are corollaries of
+the one stability, read off the
+one submodule; 1.1.1/1.1.1/1.2.926's two
+reliabilities are one shape read
+on two objects, the contrast
+itself the claim; 1.1.1/1.1.1/1.2.938's
+filtration and the theorem that
+prices it are one construction
+and its price. The revision at
+1.1.1/1.1.1/1.2.519 stands in the charter's
+in-place form — founding
+construction first, the port as
+its descendant — a dated
+restatement, not two claims
+pulling apart. The split of
+1.1.1/1.1.1/1.2.884, declined at Pass #43,
+was re-weighed and stands
+declined: the filter's text has
+not changed since Paper 077 and
+nothing in Papers 080-083
+touches it — no new evidence
+reopens it. Retired: none. The
+standoff companions at 1.1.1/1.1.1/1.5.4
+stand at 100. State machines
+stand at 315 (278 stated, 37
+inferred), unchanged — no
+taking-in. Registry entries
+2,182 before and after; the
+pass's trace is this record and
+the path entry at 1.5.5. Next
+restructuring pass due at Paper
+100 or 960 canonical concepts.
 - Pass #43 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 920 canonical concepts
@@ -64557,11 +64817,40 @@ judged computation. Eight concepts
 (1.1.1/1.1.1/1.2.939-1.1.1/1.1.1/1.2.946), no revision, no
 foundation, five questions (Q371-Q375).
 
-NEXT: Restructuring Pass #44 stands
-due before Paper 084 — the 940-concept
-line set by Pass #43 was crossed at
-this filing (946 canonical concepts);
-the next paper is Paper 084; questions
+
+
+Restructuring Pass #44 — run as
+its own pass, no taking-in, on
+the concept-count trigger: 946
+canonical concepts cross the 940
+line set by Pass #43, at Paper
+083's filing. Five merges
+weighed and held apart, each on
+its record at 1.1.1/1.1.1/1.1.5: the smooth
+Casselman-Jacquet functors
+against the held
+Casselman-Jacquet functor;
+surjectivity onto the quotient
+against the same held scroll —
+the nearest pair the pass
+weighed, a clause that became a
+theorem; the normal presentation
+against the orbit comparison;
+Pasteur's quadrant against the
+task dimensions that spent it;
+the physical feasibility gate
+against the RL feasibility
+index. Splits: none. Retired:
+none. The registry stands at
+2,182 entries and 946 concepts,
+unchanged in standing; the
+pass's trace is its record and
+this entry.
+
+NEXT: the next restructuring
+pass falls due at Paper 100 or
+960 canonical concepts; the next
+paper is Paper 084; questions
 stand open at Q375.
 @area
 key: section:area-researchers
@@ -146322,13 +146611,13 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: research.phext sha256 0c2a33dcec1dc461238be673aa73178c52fce5c7fc24f4a781a1f62c8a1a6288
+source: research.phext sha256 ac2709ef3f35a09b5e9166e0df21091f4f46e93fcf1a4defa6ff22b9ee4b3133
 source-scrolls: 2182
 converter: convert.py (phextura re-run, task 26.7.9/9.7.11/6.6.10)
 mapping: MAPPING.md (classes, warrant mapping table, lossy corners C1-C12)
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 0c2a33dcec1dc461238be673aa73178c52fce5c7fc24f4a781a1f62c8a1a6288
+source: research.phext sha256 ac2709ef3f35a09b5e9166e0df21091f4f46e93fcf1a4defa6ff22b9ee4b3133
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -146348,7 +146637,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1641
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:0d77ee9e63b553ccab8aa20b40963006
+corpus-checksum: xxh3-128:df39d59e5dff24ad4e513cf772d8c30d
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-1803-05457 -> 1.1.1/2.1.1/1.1.95
@@ -147994,7 +148283,7 @@ word:vierbein -> 1.1.1/1.1.1/1.3.204
 word:wrongness -> 1.1.1/1.1.1/1.3.339
 tracker-class: object-table-index
 Object table — ledger (append-only).
-minted: 1641 keys at conversion from source sha256 0c2a33dcec1dc461 (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
+minted: 1641 keys at conversion from source sha256 ac2709ef3f35a09b (initial L2 enablement; deterministic slug minting from titles, collisions suffixed in coordinate order)
 aliases: none
 tombstones: none
 tracker-class: object-table-ledger

@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v97 (after Paper 083, 2026-11-25)
+# World-model narrative — v98 (after Paper 084, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3643,6 +3643,40 @@ co-authored the citing paper; its
 bibliography cites that paper back. The
 triangle the cluster was built on is now
 filed at all three corners.
+
+Hundred-and-second walk: the mention
+that named a proof (Paper 084, Chapter
+102). The queue's rank 53 carried no
+title at all — 'Liu et al.', 2021, a
+mention mined from Chapter 54's ground.
+The held records resolved it entire:
+Chapter 54's text holds exactly one
+Liu-authored work, its bibliography's
+[LLY21], spent in its body for a direct
+proof of the comparison theorem by
+distributions. The work is Li, Liu &
+Yu's 'A proof of Casselman's comparison
+theorem' (arXiv:2102.03204v2; Represent.
+Theory 25 (2021), 994-1020) — the prior
+case Chapter 54's founding concept had
+named in a closing clause, now filed at
+its source. At the minimal parabolic
+the comparison holds with no completion
+taken, proved by tempered distributions,
+two filtrations, and a functor that
+takes the locally nilpotent part; beside
+it stands a closedness theorem that
+removes the closure bar from Casselman's
+automatic continuity. The proof's
+machinery files as seven concepts
+(1.2.947-1.2.953); no held concept is
+revised — the ancestors file beside
+their descendants, linked, not merged.
+The same work stands queued a second
+time at rank 55, under its bibliography
+key; when the walk reaches it, it will
+resolve as this filing's duplicate.
+Cluster AR stands at four papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -4958,7 +4992,7 @@ Paper 079 — Prairie, Novack,
 Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
-arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.
+arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7370,6 +7404,25 @@ Paper 083 — Junyan Xiao
   held whole. The Novelty Index
   for this filing: (8 + 0.5 ×
   0)/946.
+Paper 084 — Ning Li, Gang
+  Liu & Jun Yu (2021), 'A proof
+  of Casselman's comparison
+  theorem', arXiv:2102.03204v2
+  — identified from the queue's
+  rank-53 mention record
+  (m:liu||2021) on the held
+  records entire: Chapter 54's
+  bibliography entry [LLY21],
+  spent at its line 161; filed
+  as Chapter 102, cluster AR's
+  fourth paper. Seven concepts
+  (1.2.947-1.2.953), no
+  revision, no foundation, four
+  questions (Q376-Q379), four
+  machines. The same work
+  stands queued at rank 55
+  under its bibliography key,
+  untouched.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -9621,7 +9674,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (946 canonical concepts after Paper 083)
+CLUSTERS (953 canonical concepts after Paper 084)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11975,7 +12028,30 @@ objects are distributions, not homology
 (101.2.2). The stratum closes its
 triangle: from the comparison (Chapter
 54) to the functor (Chapter 100) to the
-distributions themselves.
+distributions themselves.Paper 084 extends the cluster (Chapter
+102): 1.2.947 Casselman's comparison
+theorem at the minimal parabolic;
+1.2.948 the closedness theorem; 1.2.949
+the Casselman-Jacquet module: the
+locally nilpotent part; 1.2.950
+exactness of the Casselman-Jacquet
+functor on the Bruhat sequences;
+1.2.951 the regular-density form of the
+cell's Jacquet module; 1.2.952 the
+transversal degree filtration and the
+Bruhat filtration of I(sigma); 1.2.953
+the scalar comparison on a nilpotent
+homogeneous space — the prior case
+Chapter 54's founding proof named in
+its first concept's closing clause and
+spent as a method in its orbit
+comparison, filed at its source
+(102.2.2). The stratum's ground gains
+its base: beneath the comparison
+(Chapter 54), the functor (Chapter
+100) and the distributions (Chapter
+101) stands the proof that first spent
+them all on the comparison itself.
 
 CLUSTER AS — THE ANATOMY OF RESEARCH WORK:
 WHAT SCIENTISTS DO, AS DATA (founded at
@@ -16382,6 +16458,18 @@ exposition and proof review, a
 disclosure printed in the work itself,
 no tie to this record) likewise nowhere
 in the record except as an author
+
+— and Paper 084's none (Li and Liu: new
+names to the book, no prior standing to
+check against beyond the archive and
+the web; Yu: standing in the book since
+Paper 036 as its co-author — the repeat
+check at this filing run entire, his
+full name standing twenty times, the
+work itself three times as 'Li-Liu-Yu',
+and the new authors' full names nowhere
+at all). Check #92: NO EVIDENCE
+(102.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -41680,6 +41768,282 @@ principal series at the minimal
 parabolic stands, by this proposition,
 for every coefficient module at every
 parabolic. (Paper 083, Chapter 101.)
+# 1.2.947 — Casselman's comparison theorem at the minimal parabolic
+
+Theorem 5.2 of the work, with Theorem
+5.1 as its principal-series case. Let P
+be a minimal parabolic subgroup of a
+real linear reductive group G, n its
+nilradical, and V an admissible finitely
+generated moderate growth smooth
+Frechet representation of G. Then the
+inclusion V_K -> V induces isomorphisms
+H_i(n, V_K) = H_i(n, V) for every i >=
+0, and the inclusion V' -> V_K^*
+induces isomorphisms H^i(n, V') =
+H^i(n, V_K^*) for every i >= 0: the
+nilradical homology of the smooth
+representation is already computed by
+its Harish-Chandra module, with no
+completion taken on either side. This
+is the minimal-parabolic case of the
+comparison (1.2.495) — the case 1.2.495's
+own closing clause names as the field's
+prior held result, '(Hecht-Taylor;
+Li-Liu-Yu)' — filed here at its source,
+five years before the general case. Its
+proof is the filing's spine: duality
+identifies the homological and
+cohomological forms ([8, Lemma 5.11]);
+Hecht-Taylor's reduction ([12,
+Proposition 3]) and a resolution by
+principal series bring the general V
+down to I(sigma); and there the
+two-filtration descent (1.2.952),
+the Jacquet module's exactness
+(1.2.950) and its regular-density form
+(1.2.951) reduce the theorem to the
+scalar comparison on a nilpotent
+homogeneous space (1.2.953). The proof
+uses distribution theory alone — none
+of the D-module machinery of the
+minimal-globalization proofs ([11],
+[5], [4]) — and the authors say so:
+'more elementary and much easier'.
+(Paper 084, Chapter 102.)
+# 1.2.948 — The closedness theorem: n^k V is closed
+
+Theorem 5.4 of the work, with Corollary
+5.3. For V as in 1.2.947 and every k >=
+0, the subspace n^k V — the span of
+k-fold n-actions inside V, taken without
+closure — is already a closed subspace
+of V, and the inclusion induces an
+isomorphism V_K / n^k V_K = V / n^k V.
+Casselman's automatic continuity
+theorem had stated the equality with
+the closure taken on the right,
+V_K / n^k V_K = V / closure(n^k V); this
+work removes the closure bar, and says
+of the removal that it is new: 'The
+closedness of n^k V and the isomorphism
+... shown in this paper are new.' The
+mechanism is finite codimension: the
+comparison (1.2.947) makes n^k V finite-
+codimensional in V, and a continuous
+linear map of Frechet spaces with
+finite-codimensional image has closed
+image ([8, Lemma A.1]). Corollary 5.3
+carries the same closedness into the
+Koszul complexes: every boundary image
+in the chain complex of V is a closed
+NF subspace, and dually DNF for the
+cochain complex of V'. Filed apart from
+1.2.504 — Paper 036's closedness of
+u^k M inside the (co)chain spaces at a
+general parabolic: this is closedness
+inside the representation itself, at
+the minimal parabolic, and it is the
+form the automatic continuity theorem
+always wanted. (Paper 084, Chapter 102.)
+# 1.2.949 — The Casselman-Jacquet module: the locally nilpotent part
+
+Section 3 of the work, following Abe
+(the work's reference [1]). For a
+nilpotent complex Lie algebra n' and a
+U(n')-module U, the Casselman-Jacquet
+module of U is its locally nilpotent
+part U^[n'] = {v in U : n'^k . v = 0
+for some k >= 1} — the space the work
+calls, in its Section 3 head, 'the
+space of nilpotent elements in U'. For
+a U(p)-module V the same construction
+gives V^[n], still a U(p)-module (and a
+U(g)-module when V is one), on which n
+acts locally nilpotently: every cyclic
+submodule U(n).v is finite-dimensional.
+Lemma 3.1 gives the equivalent form —
+v is annihilated by a power of the
+augmentation kernel ker eta — and Lemma
+3.2 its tensor behaviour: the nilpotent
+part of a tensor product is computed
+factor by factor when one factor is
+wholly nilpotent. The functor V |-> V^[n]
+is left exact, and not right exact in
+general; the work's Section 3 is the
+proof that it is exact where its
+argument needs it (1.2.950). Filed
+apart from the quotient-side functors
+the book already holds — 1.2.507's
+completion lim<- V / u^k V and the
+smooth pair of 1.2.931, both defined by
+dividing out: this construction divides
+nothing out. It takes the part of a
+dual module that the nilradical already
+kills at finite order, and it is the
+object Paper 036's orbit comparison
+(1.2.508) spends under the notation
+D^[u] without pausing to define.
+(Paper 084, Chapter 102.)
+# 1.2.950 — Exactness of the Casselman-Jacquet functor on the Bruhat sequences
+
+Lemmas 3.5-3.10 of the work. The
+Casselman-Jacquet functor (1.2.949) is
+only left exact in general; on the
+short exact sequences the comparison
+proof is built from, this work proves
+it exact, by computing the nilpotent
+part at every graded piece. Lemma 3.5:
+T(C(w), E(sigma))^[n] = J_{w,sigma} —
+the span of the derivatives, under the
+left action of U(n^{ww_0} cap n-bar),
+of the regular densities (1.2.951).
+Lemma 3.6: the transversal filtration
+is respected degree by degree,
+F_p T(C(w), E(sigma))^[n] = J_{p,w,sigma}.
+Lemma 3.7: the graded pieces commute
+with the functor, Gr^p T(C(w),
+E(sigma))^[n] = J_{p,w,sigma} /
+J_{p-1,w,sigma} — so Lemma 3.8's
+sequence 0 -> F_{p-1}^[n] -> F_p^[n] ->
+(Gr^p)^[n] -> 0 is exact, and Lemma 3.9
+lifts the exactness up the Bruhat
+filtration, 0 -> I_{k-1,sigma}^[n] ->
+I_{k,sigma}^[n] -> (I_k/I_{k-1})^[n] ->
+0. Lemma 3.10 closes the coefficient
+direction: a short exact sequence
+0 -> sigma_1 -> sigma_2 -> sigma_3 -> 0
+of coefficient modules induces a short
+exact sequence of the induced
+representations' Jacquet modules
+0 -> I(sigma_1)'^[n] -> I(sigma_2)'^[n]
+-> I(sigma_3)'^[n] -> 0. The proofs run
+on the H-grading where Abe's ran on
+backward induction, and use only the
+left action of U(g) by differential
+operators where Abe defined a right
+action as well — the work names both
+simplifications itself. (Paper 084,
+Chapter 102.)
+# 1.2.951 — The regular-density form of the cell's Jacquet module
+
+Lemmas 3.3 and 3.4 of the work. The
+Casselman-Jacquet module (1.2.949) of
+the distributions on a Bruhat cell is
+not an analytic object at all: it is
+the regular functions on the cell,
+times the invariant measure. Lemma 3.4:
+S(C(w), E(sigma))'^[n] = (R(C(w)) tensor
+V_sigma^*) delta_{C(w)} — every
+n-nilpotent tempered
+E(sigma)-distribution on the cell is a
+regular function on the cell tensored
+with a dual coefficient, against the
+N-invariant volume density delta_{C(w)}.
+The scalar heart is Lemma 3.3, on a
+nilpotent homogeneous space N/U: a
+distribution killed by n^k is a regular
+function of bounded degree times
+delta_{N/U}, and every such density is
+killed by some n^k — on N/U the notions
+'polynomial' and 'regular function'
+coincide, and S(N/U)'^[n] = R(N/U)
+delta_{N/U}. The general coefficient
+case is reached by a composition series
+of V_sigma: N acts trivially on each
+graded piece, each piece contributes
+its regular densities, and nilpotence
+at finite order survives the finite
+assembly. This identity is the bottom
+of the whole proof: it is what the
+exactness (1.2.950) is computed from,
+and what the scalar comparison
+(1.2.953) is stated about. (Paper 084,
+Chapter 102.)
+# 1.2.952 — The transversal degree filtration and the Bruhat filtration of I(sigma)
+
+Sections 1 and 2 of the work, reviewing
+and refining Casselman-Hecht-Milicic
+(the work's reference [8]). On the
+flag variety X = G/P of a minimal
+parabolic, the Bruhat cells C(w) =
+N w-dot P/P are subanalytic submanifolds;
+T(C(w), E(sigma)) is the space of
+tempered E(sigma)-distributions on a
+subanalytic neighbourhood of the cell
+with support in the cell — independent
+of the neighbourhood chosen (Lemma
+1.2). The transversal degree filtration
+F_p T(C(w), E(sigma)) is the annihilator
+of the sections vanishing to order p+1
+along the cell: distributions of
+transverse order at most p. Its graded
+form is algebraic (Lemma 2.5): Gr^p
+T(C(w), E(sigma)) is isomorphic, as a
+U(p)-module, to L_p(w) tensor_{R(C(w))}
+S(C(w), E(sigma))', where L_p(w) is the
+dual of the p-th graded piece of the
+cell's defining ideal; and L_p(w) in
+turn carries a finite filtration whose
+graded pieces are R(C(w)) itself
+(Lemma 2.6), so each Gr^p admits a
+finite filtration with graded pieces
+S(C(w), E(sigma))' (Corollary 2.7).
+Above the cells, the Bruhat filtration
+of I(sigma) — sections vanishing with
+all derivatives along the closed unions
+Z_k of the k smallest cells — has the
+cell spaces as its graded pieces on the
+dual side, I_{k,sigma} / I_{k-1,sigma} =
+T(C(w_k), E(sigma)) (Lemma 2.1). The
+work refines [8] twice and says so: the
+stratification is ordered one cell at a
+time by dimension, where [8]'s was
+coarser, and the coefficient module
+V_sigma is allowed a nontrivial N-action,
+where [8] assumed it trivial. The two
+filtrations together — Bruhat across
+cells, transversal within a cell — are
+the descent the comparison (1.2.947) is
+proved by. (Paper 084, Chapter 102.)
+# 1.2.953 — The scalar comparison on a nilpotent homogeneous space
+
+Proposition 4.3 of the work, its
+Section 4 entire. For every Zariski
+closed linear subgroup U of the
+unipotent group N, the inclusion
+R(N/U) delta_{N/U} -> S(N/U)' — the
+regular densities (1.2.951) inside all
+tempered distributions on the affine
+variety N/U — induces isomorphisms
+H^i(n, R(N/U) delta_{N/U}) = H^i(n,
+S(N/U)') for every i >= 0: on a
+nilpotent homogeneous space, Lie
+algebra cohomology cannot tell the
+regular distributions from all of them.
+The proof is induction on dim N, in
+the manner of [8, Section 5]: a
+one-dimensional central subgroup C of
+N is split off; Lemma 4.1 computes the
+c-cohomology of both sides (the
+distributions on the smaller quotient
+N/V, V = CU, in degree 0 and nothing
+above, and the same with R in place of
+S); Lemma 4.2 settles the abelian case,
+where both cohomologies collapse to
+C delta_D in degree 0; and the
+Hochschild-Serre spectral sequences
+for the two sides degenerate in
+parallel, so the five lemma carries
+the isomorphism up each dimension.
+This is the scalar case the whole
+comparison (1.2.947) is reduced to —
+the bottom of the two-filtration
+descent (1.2.952), where the bundle
+E(sigma) has shrunk to a point's worth
+of coefficients and the flag variety
+to one cell's homogeneous model.
+(Paper 084, Chapter 102.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -47501,6 +47865,24 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 084 draws no vectors and updates
+none. Ning Li and Gang Liu enter
+undrawn, awaiting a first drawing of
+their own. Jun Yu stands already drawn
+by Paper 036's filing, his vector
+unchanged by this pass: the book held
+him as the comparison proof's co-
+author, then as the cited foundation's
+co-author, and holds him now also as
+the prior case's — his third filing,
+the proof his first chapter's founding
+proof had named as the field's prior
+held result. This filing's increments
+are carried whole by each of the three
+authors (True +1, Unknown +11) on the
+standing basis, awaiting a first drawing
+of the new shape.
 
 Paper 083 draws no vectors and updates
 none. Junyan Xiao stands already drawn
@@ -56050,6 +56432,8 @@ the coefficient-lifting machine
 along coefficient embeddings with
 support and normal order preserved). All
 four stated.
+
+Paper 084's machines (Chapter 102): the two-filtration descent machine (the comparison descended along the Bruhat filtration to one Bruhat cell, then along the transversal degree filtration to transverse order zero, the scalar case climbing both); the Jacquet exactness machine (the nilpotent part of each sequence in the Bruhat package computed on both sides, exactness checked piece by piece, no general criterion offered); the dimension induction machine (the scalar comparison on N/U reduced through one-dimensional central subgroups, both sides' c-cohomology computed first, the five lemma closing through degenerate Hochschild-Serre sequences); the duality-and-resolution machine (the homological comparison translated to the cohomological by duality over [9]'s finite-dimensionality, then reduced to principal series by a resolution under the subrepresentation theorem, two spectral sequences compared, the second degenerating at E_2).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -56469,41 +56853,43 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 083
+# 1.6.5 — The tally at Paper 084
 
-THE REGISTRY: 2,182 entries. True 642
-(stipulated 454, verified 188); Unknown
-1,531 (attributed 1,392, open 73,
-synthesis 64, estimate 2); False 2;
+THE REGISTRY: 2,198 entries. True 644
+(stipulated 454, verified 190); Unknown
+1,545 (attributed 1,404, open 74,
+synthesis 65, estimate 2); False 2;
 Fiction 7. The concept ledger stands at
-1.2.946 — 946 canonical concepts over
-381 foundations. State machines: 315
-held (278 stated, 37 inferred).
+1.2.953 — 953 canonical concepts over
+381 foundations. State machines: 319
+held (282 stated, 37 inferred).
 
-THE RESEARCHERS: 477 named and six
-companies; 449 stand across the eighty-
-three papers. Paper 083's increment: no
-new name — Junyan Xiao stands already,
-Paper 036's co-author, his standings all
-inside that chapter until now; this
-filing is his second, and his first as
-sole author. The increment (True +1,
-Unknown +13) is carried whole by the
-author, on the standing basis (eight
-concepts attributed, five questions
-open, the house check verified).
+THE RESEARCHERS: 479 named and six
+companies; 451 stand across the eighty-
+four papers. Paper 084's increment: two
+new names — Ning Li and Gang Liu enter
+with this filing; Jun Yu stands already,
+Paper 036's co-author, and this filing
+is his third. The increments (True +1,
+Unknown +11) are carried whole by each
+of the three authors, on the standing
+basis (seven concepts attributed, four
+questions open, the house check
+verified).
 
-Paper 083 draws no vectors and updates
-none. Junyan Xiao's vector stands as
-Paper 036's filing drew it — the book
-held him first as half of the comparison
-proof's byline, and holds him now as the
-author of the manuscript that proof
-cited blind: the cited work arrived, and
-its maker's standing in the book doubled
-without his name being new to it. This
-filing's increments are carried whole by
-the author (True +1, Unknown +13) on the
+Paper 084 draws no vectors and updates
+none. Ning Li and Gang Liu enter
+undrawn, awaiting their first drawing.
+Jun Yu's vector stands as Paper 036's
+filing drew it — the book held him
+first as half of the comparison proof's
+byline, then as the cited foundation's
+co-author, and holds him now as the
+prior case's: the proof Chapter 54
+named as already-known, filed at last
+in its own chapter. This filing's
+increments are carried whole by each
+author (True +1, Unknown +11) on the
 standing basis, awaiting a first drawing
 of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
@@ -57036,7 +57422,26 @@ new) was corrected by hand-verification
 entire: the queue's Chapter 54 block
 keys by title where the tool keys by
 citation fragment, and Paper 036 stands
-under its sample key, not its arXiv key.
+under its sample key, not its arXiv key. Paper 084's frontier (102.3.1): twenty-
+two references — nine already queued
+(ranks 56, 58, 59, 60, 61, 63, 64, 65,
+68 — the citing chapter's own canon,
+queued at the cluster's founding), none
+already filed, thirteen new at would-be
+ranks 625-637 (Bernstein-Kroetz's
+globalizations, Bierstone-Milman's
+subanalytic sets, Bratten's comparison,
+Bunke-Olbrich's globalizations,
+Casselman's ICM address, Hecht-Taylor's
+n-homology comparison, Kashiwara-
+Schmid's D-modules, Knapp, Schaefer,
+Schmid, Schmid-Wolf, Schwartz, and
+Wallach's Frechet completions). The
+frontier tool's own classification —
+none in-queue, three probable, nineteen
+new — was corrected entire by hand:
+the tool keys by citation fragments,
+the queue's Chapter 54 block by titles.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -57057,7 +57462,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 101.3.1 — 100 of them). The raw
+3.3.1, and so on to 102.3.1 — 101 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -59474,11 +59879,30 @@ unchanged in standing; the
 pass's trace is its record and
 this entry.
 
-NEXT: the next restructuring
-pass falls due at Paper 100 or
-960 canonical concepts; the next
-paper is Paper 084; questions
-stand open at Q375.
+14. Paper 084 (Chapter 102) — Li, Liu
+& Yu, 'A proof of Casselman's
+comparison theorem',
+arXiv:2102.03204v2: the queue's
+rank-53 mention record (m:liu||2021,
+'Liu et al.', 2021, cited by Chapter
+54) resolved on the held records
+entire to [LLY21], the work Chapter
+54's bibliography carries and its
+body spends — the comparison
+theorem's prior case at the minimal
+parabolic, filed at its source
+(1.2.947-1.2.953), no revision, no
+foundation, four questions
+(Q376-Q379). The same work stands
+queued at rank 55 under its
+bibliography key and will resolve as
+this work's duplicate when reached.
+
+NEXT: the next restructuring pass
+falls due at Paper 100 or 960
+canonical concepts; the next paper
+is Paper 085; questions stand open
+at Q379.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -63433,8 +63857,10 @@ his first alone. The author check (#91,
 101.1.6) finds no evidence of use
 without naming for him.
 
-THE COUNT: 477 named researchers and six companies — 449
-across the 83 papers and Fringe F001; 38 named for the studies
+PAPER 084 — Ning Li, Gang Liu & Jun Yu (three authors; Ning Li and Gang Liu new to the book; Jun Yu already standing, Paper 036). Each author, carried whole: True +1, Unknown +11 (seven concepts, four questions).
+
+THE COUNT: 479 named researchers and six companies — 451
+across the 84 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -63451,10 +63877,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 91 checks stand run
+S002 and the long tail of Study S005. 92 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082 and 083, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083 and 084, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -120358,4 +120784,816 @@ citing chapter's canon, its foundation,
 and itself — with the Nash-geometry
 shelf (Atiyah, Bierstone-Milman,
 Bochnak-Coste-Roy, Parusinski) as the
+genuinely new ground.
+# Chapter 102 — Paper 084: A proof of Casselman's comparison theorem (Li, Liu & Yu)
+
+Ning Li (Beijing International Center
+for Mathematical Research, Peking
+University), Gang Liu (Institut Elie
+Cartan de Lorraine, CNRS-UMR 7502,
+Universite de Lorraine) and Jun Yu
+(Beijing International Center for
+Mathematical Research, Peking
+University), 'A proof of Casselman's
+comparison theorem', arXiv:2102.03204
+— version of record v2 (v1 submitted
+February 5, 2021; v2 revised August 25,
+2021, filling in details of proofs of
+several lemmas in Section 3), in the
+representation-theory class (math.RT);
+MSC 22E46. The journal form is
+Represent. Theory 25 (2021), 994-1020 —
+the form Chapter 54's bibliography
+cites. Queue rank 53 — a mention
+record, key m:liu||2021, 'Liu et al.',
+2021, no title, mined from Chapter
+54's ground: the mention extraction
+held one Chapter 54 mention of a Liu
+in 2021, and Paper 036's held text
+contains exactly one Liu-authored
+work, its bibliography's [LLY21],
+spent in its body — 'Li-Liu-Yu [LLY21]
+gave a direct proof using distributions
+and the Bruhat and transverse-order
+filtrations, building on [CHM00]'. The
+mention denotes this work uniquely;
+the same work stands queued separately
+at rank 55 under its bibliography key,
+a record this pass does not touch.
+Support as printed: Jun Yu's research
+partially supported by NSFC Grant
+11971036.
+
+HELD SCOPE: ENTIRE. The arXiv HTML of
+v2 was fetched once and is held whole
+(paper.html, 891,305 bytes); the
+extracted text (93,953 bytes, 1,788
+lines) is the house check's ground
+(102.1.3).
+
+THE DELTA: cluster AR — the
+representation theory of real reductive
+groups, founded at Chapter 54 — gains
+its fourth paper, and with it the
+result Chapter 54's founding chapter
+already spends as the field's prior
+case. Chapter 54 proved Casselman's
+comparison conjecture for every
+standard parabolic; its concept scroll
+for the theorem (1.2.495) closes by
+naming the minimal-parabolic case 'the
+prior held result of the field
+(Hecht-Taylor; Li-Liu-Yu)'. This filing
+holds that case at its source: the
+comparison theorem at the minimal
+parabolic (1.2.947), proved by
+distribution theory alone, and the
+closedness theorem that strengthens
+automatic continuity beside it
+(1.2.948). The proof's machinery files
+with it: the Casselman-Jacquet module
+as the locally nilpotent part (1.2.949)
+— the construction Chapter 54's orbit
+comparison spends as D^[u] undefined —
+its exactness on the Bruhat sequences
+(1.2.950), its regular-density form on
+a cell (1.2.951), the transversal
+degree filtration and the Bruhat
+filtration it descends (1.2.952), and
+the scalar comparison on a nilpotent
+homogeneous space at the descent's
+bottom (1.2.953). No held concept is
+revised: 1.2.495, 1.2.504, 1.2.505,
+1.2.507 and 1.2.508 were weighed and
+held (102.2.2) — each states its own
+paper's construction truly, and this
+work's constructions are the ancestors
+those scrolls point to, not corrections
+of them. No foundation is laid: the
+setting is Chapter 54's held ground
+(1.2.497), at its minimal parabolic.
+Four machines are stated (102.1.2).
+Four questions open (Q376-Q379,
+102.1.5). The concept ledger reaches
+953, below Pass #44's 960 line; the
+walk continues.
+# 102.1.2 — The formal core: four stated machines
+
+THE SETTING AND THE THEOREMS. G is a
+real linear reductive group, K a
+maximal compact subgroup, P = MAN a
+minimal parabolic with nilradical n,
+X = G/P the flag variety. The work
+proves the comparison theorem at this
+minimal parabolic (1.2.947): for every
+V in HF_mod(G) — admissible, finitely
+generated, moderate growth, smooth
+Frechet — H_i(n, V_K) = H_i(n, V) and
+H^i(n, V') = H^i(n, V_K^*) in every
+degree; and its closedness companion
+(1.2.948): n^k V is closed, and
+V_K / n^k V_K = V / n^k V. The proof
+runs cohomologically, on the dual's
+Casselman-Jacquet module V'^[n]
+(1.2.949): Hecht-Schmid gives
+H^i(n, I(sigma)_K^*) = H^i(n,
+(I(sigma)_K^*)^[n]), automatic
+continuity identifies the two Jacquet
+modules (I(sigma)'^[n] =
+(I(sigma)_K^*)^[n]), and the theorem
+reduces to the assertion (29) that
+I(sigma)'^[n] inside I(sigma)' induces
+isomorphisms on n-cohomology — proved
+by the descent of 1.2.952, the
+exactness of 1.2.950, the identity of
+1.2.951, and the scalar comparison of
+1.2.953, then lifted from principal
+series to all coefficients by
+composition series (Lemma 3.10) and
+from principal series to all V by the
+Hecht-Taylor reduction.
+
+STATE MACHINES (charter rule 13) — four,
+all stated by the work, drawn here:
+M1 — the two-filtration descent machine
+of Sections 1-2 and 5. States: the
+assertion (29) for I(sigma)'; DESCENDED
+along the Bruhat filtration to one cell
+(I_{k,sigma} / I_{k-1,sigma} = T(C(w_k),
+E(sigma))); DESCENDED again along the
+transversal degree filtration to
+transverse order zero (Gr^p filtered by
+S(C(w), E(sigma))'); SETTLED at the
+scalar case (2), the inclusion R(C(w))
+delta_{C(w)} inside S(C(w))'. Moves:
+each descent preserves the assertion's
+shape — an inclusion inducing
+cohomology isomorphisms — so the scalar
+case's truth climbs both filtrations.
+The gap named: the machine's gears are
+the exactness of the Jacquet functor on
+its sequences (M2); where that
+exactness fails, the descent stalls at
+the first graded piece.
+M2 — the Jacquet exactness machine of
+Section 3. States: a short exact
+sequence of the Bruhat package (a
+filtration step, a transversal step, a
+coefficient step); SPLIT by the
+nilpotent part into its J-forms
+(J_{w,sigma}, J_{p,w,sigma}, the graded
+quotients); CHECKED exact, piece by
+piece (Lemmas 3.5-3.10). The gap named:
+the machine is bespoke — it proves
+exactness on these sequences by
+computing both sides, and offers no
+general criterion; outside the Bruhat
+package the functor remains merely
+left exact.
+M3 — the dimension induction machine
+of Section 4. States: the scalar
+comparison (1.2.953) for N/U at
+dimension d; REDUCED by a one-
+dimensional central subgroup C to
+N'/U' at dimension d-1, the
+c-cohomology of both sides computed
+first (Lemma 4.1) and the abelian base
+settled outright (Lemma 4.2); CLOSED
+by the five lemma through the
+degenerate Hochschild-Serre sequences.
+The gap named: the machine spends the
+centre one dimension at a time and
+says nothing where no central subgroup
+can be split off — inside N it always
+can, which is the only reason it
+terminates.
+M4 — the duality-and-resolution
+machine of Section 5. States: the
+homological comparison (30);
+TRANSLATED to the cohomological (31)
+by the duality of [8, Lemma 5.11] over
+the finite-dimensionality of [9,
+Corollary 2.4]; REDUCED to principal
+series by Hecht-Taylor's argument
+([12, Proposition 3]): V resolved by
+principal series under Casselman's
+subrepresentation theorem, the double
+complex's two spectral sequences
+compared, the second degenerating at
+E_2. The gap named: the resolution is
+infinite in general — the machine
+leans on the boundedness of the p
+parameter and on convergence it cites
+rather than re-proves.
+Tracker total after this filing: 319
+state machines (282 stated, 37
+inferred).
+# 102.1.3 — House check: what the held text closes
+
+Run against the held text (93,953
+bytes: the arXiv HTML of the version of
+record, extracted whole), the citing
+chapter's held text, and the queue:
+46 harness declarations and 51 hand
+checks, all passing.
+
+What closes entire. The identity: the
+text stamps its own version on its
+first page — 'arXiv:2102.03204v2
+[math.RT] 25 Aug 2021' — and the three
+authors stand with their addresses and
+emails as Chapter 102's head records
+them; the MSC line stands as printed
+(22E46); the support line stands as
+printed (Jun Yu, NSFC Grant 11971036).
+The identification closes in the
+record: the queue's mention record
+(m:liu||2021) is the extraction's only
+Chapter 54 mention of a Liu in 2021;
+Chapter 54's held text contains
+exactly one Liu-authored work, cited
+in its bibliography in journal form —
+'Represent. Theory 25 (2021),
+994-1020' — and spent in its body:
+'Li-Liu-Yu [LLY21] gave a direct proof
+using distributions and the Bruhat and
+transverse-order filtrations'; and the
+located text is that work, its title
+and byline matching the citation's.
+The version closes: the arXiv record
+shows two versions, and v2's own
+comment — details of proofs of several
+lemmas in Section 3 filled in — is the
+only change it declares against v1.
+The structure: the census reads the
+work's section map back entire — an
+unnumbered introduction and five
+sections, the last standing by its
+subsections (5.1, the comparison
+theorems; 5.2, closedness) — and the
+extraction's heads read the same
+shape. The bibliography closes by the
+refs leg, which WORKED on the numbered
+bibliography — no fallback needed: 22
+entries parsed, and the frontier hand-
+verified entire against the queue: 9
+already queued, none already filed,
+13 new — 9 + 0 + 13 = 22 (102.3.1).
+The queue stands preserved at 624
+records, rank 53 still queued at the
+check, cited by Chapter 54 alone, and
+rank 55 — the same work under its
+bibliography key — untouched.
+
+Eight designed items — the held text's
+own slips, quoted byte-exact and
+filed, not resolved. Seven misprints:
+the introduction's 'complexfied Lie
+algebra' and its 'Schwarz
+distributions' for Schwartz;
+Section 2's 'the Buhat filtration';
+Section 3's 'the space of nilpotnet
+elements' and 'the fuctor V -> V^[n']';
+Lemma 2.4's proof's 'follows form
+(5)'; and Section 3's 'Then, if
+follows that (1) <=> (2)'. And one
+mis-pointed cross-reference: Section
+5.2 opens 'In the following Theorem
+5.2, we show that each n^k V is a
+closed subspace' — the closedness
+theorem that follows is Theorem 5.4;
+Theorem 5.2 is the comparison theorem
+of Section 5.1. None of the eight
+touches a filed claim: each stands in
+narration or in a pointer whose target
+the surrounding text fixes
+unambiguously; whether they are the
+authors' slips or the extraction's
+artifacts, a journal version will
+decide — the journal form itself is
+not held.
+
+Attributed, not verified: the proofs
+themselves. This is a pure-mathematics
+filing: the house check verifies the
+record of the work's claims —
+identity, version, structure, internal
+cross-reference, the bibliography, and
+the citation chain that brought the
+walk here — and no computation in the
+work is of the kind the harness
+re-runs. The mathematics stands as its
+authors state it, on the standing
+basis for the stratum.
+# 102.1.4 — Caveats
+
+1. THE VERSION OF RECORD IS v2, AND
+THE CITING CHAPTER NAMES THE JOURNAL
+FORM. Chapter 54's bibliography cites
+Represent. Theory 25 (2021), 994-1020;
+what is filed here is the arXiv v2 of
+August 25, 2021 — the author's final
+text, revised from v1 to fill in
+details of proofs of several lemmas in
+Section 3, by the arXiv record's own
+comment. Every section and result
+number in this chapter is the held
+version's. The v1 title carried a
+qualifier v2 drops ('...for standard
+minimal parabolic subalgebra'); the
+theorem's scope did not change with
+the title.
+
+2. THE CHECK VERIFIES THE RECORD, NOT
+THE MATHEMATICS. Identity, version,
+structure, internal cross-reference,
+bibliography and the citation chain
+are verified against the held texts;
+the theorems are attributed to their
+authors on the standing basis. A reader
+who needs the proofs needs the paper —
+the whole of it is held, and the
+filing's concepts are a map of its
+claims, not a re-derivation.
+
+3. THE MENTION RECORD AND THE
+BIBLIOGRAPHY RECORD ARE TWO RECORDS
+OF ONE WORK, AND ONLY ONE IS FILED
+HERE. Rank 53 (the mention m:liu||2021)
+is marked filed by this pass; rank 55
+(the bibliography key w:li|2021) stands
+queued, untouched, and will resolve as
+this work's duplicate when the walk
+reaches it. The queue's count of the
+corpus's works is thereby one lower
+than its count of records, as it
+already was for the name-nodes swept
+at ranks 43-46.
+
+4. THE SLIPS STAND AS PRINTED. Eight
+apparent misprints and one mis-pointed
+cross-reference (102.1.3) are quoted
+byte-exact and left uncorrected: the
+tracker records the work as it stands,
+and a correction entered silently here
+would falsify the record the house
+check just verified.
+
+5. AFFILIATIONS ARE THE WORK'S OWN
+TITLE PAGE, NOTHING MORE. Li and Yu
+stand at Peking University's Beijing
+International Center for Mathematical
+Research and Liu at the Universite de
+Lorraine's Institut Elie Cartan, on
+the held text's address block.
+Researchers move; the record of a work
+does not.
+
+6. THE FRONTIER'S KEYS ARE NOISY, AND
+THE CLASSIFICATION HERE IS THE HAND-
+VERIFIED ONE. The frontier tool keys
+references by citation fragments; the
+queue's Chapter 54 block keys the same
+works by their titles. The tool's own
+run (no in-queue, three probable,
+nineteen new) misclassified six of the
+twenty-two; 102.3.1 records the
+corrected frontier, reference by
+reference.
+# 102.1.5 — Open questions, and novelty by author
+
+Q376 — BEYOND THE TRIVIAL CHARACTER:
+the work treats the Casselman-Jacquet
+functor at the trivial character
+(eta = 1) and at a minimal parabolic
+only, and names its two simplifications
+against Abe (the work's reference [1],
+queue rank 56): the left action alone,
+no right U(g)-action on distributions;
+induction on the H-grading in place of
+backward induction. Do the
+simplifications survive Abe's general
+case — a general parabolic, a general
+character — or is the proof elementary
+because the minimal case is? The work
+does not say; a general-character
+analogue of Lemma 3.5, or a step where
+the right action is load-bearing,
+decides.
+
+Q377 — THE QUOTIENT IDENTITY AT A
+GENERAL PARABOLIC: this work's
+closedness (1.2.948) removes the
+closure bar at the minimal parabolic —
+V_K / n^k V_K = V / n^k V — while
+Paper 036's closedness (1.2.504)
+removes it inside the (co)chain spaces
+at every standard parabolic, and its
+functor (1.2.931) is defined with the
+closure kept. Is there a no-closure
+quotient identity at a general
+parabolic — pi_K / u^k pi_K against
+pi / u^k pi — or does the closure in
+CJ^infty's definition record a real
+phenomenon the minimal case cannot
+see? The two filings' closedness
+packages face each other across the
+minimal/general divide; whether they
+are one theorem from two sides is
+open.
+
+Q378 — THE REFINEMENT'S GRADED
+MODULE: the work refines [8]'s Bruhat
+stratification — cells ordered one at
+a time by dimension, where [8] grouped
+them — and drops [8]'s assumption that
+N act trivially on V_sigma, asserting
+that all of [8]'s statements extend.
+Is the graded module gr I(sigma) of
+the refined filtration the same module
+the coarser filtration computes? The
+work nowhere compares the two gradeds;
+if they differ, the refinement is
+content, not bookkeeping, and [8]'s
+Theorem 4.1 has a second form standing
+unremarked inside this one's Section 2.
+
+Q379 — THE OTHER GLOBALIZATIONS: the
+introduction sets the theorem among
+four globalizations — minimal, smooth,
+minus-infinity, maximal — with a
+comparison conjecture for each ([19,
+Conjecture 10.3]). The minimal
+globalization's comparison stands
+proved by D-module machinery ([11],
+[5], [4]); this work's smooth proof is
+elementary, and its engine is the
+dual's Jacquet module (1.2.949). Does
+an elementary distribution proof exist
+for the minimal globalization — or is
+the smooth case elementary exactly
+because V'^[n] is available there, an
+object the minimal globalization does
+not carry? The work's own framing
+poses the contrast and does not
+resolve it.
+
+NOVELTY BY AUTHOR (standing basis — the
+filing's own increments only, carried
+whole by each author): Ning Li — True
++1, Unknown +11. Gang Liu — True +1,
+Unknown +11. Jun Yu — True +1,
+Unknown +11.
+# 102.1.6 — Author check #92: Li, Liu & Yu
+
+Four legs, all run at this filing. Two
+of the three authors are new to the
+book as people; the third, Jun Yu,
+already stands — Paper 036's co-author,
+checked at that filing (54.1.6) and
+again at Paper 083's (101.1.6) — so
+his is a repeat check, run entire.
+
+LEG 1 — THE HELD TEXT (93,953 bytes,
+the work entire): the terms phext,
+phextura, exocortex, mirrorborn, cyoa,
+bickford and scroll occur zero times.
+'sbor' occurs once — inside 'Osborne',
+the surname of reference [9]'s second
+author (Casselman-Osborne, the
+restriction paper); the term of art
+does not stand. 'coordinate' occurs
+zero times.
+
+LEG 2 — THE BUILT TRACKER at Paper
+083's close: 'Ning Li' and 'Gang Liu'
+occur zero times — the full names
+stand nowhere in the book. The work
+stands three times under the compound
+'Li-Liu-Yu': at 1.2.495's closing
+clause (the field's prior held case),
+at 1.2.508 ('the Li-Liu-Yu method,
+varied'), and in Chapter 100's record
+of the same prior case. 'Jun Yu'
+occurs twenty times, every standing
+inside his own filings' records
+(Chapters 54, 100 and 101) and the
+researchers area. The bare surnames
+are common strings and stand for many
+people.
+
+LEG 3 — WILL'S TWITTER ARCHIVE (both
+copies, 168.6 million characters):
+'Ning Li', 'Gang Liu', 'Jun Yu',
+'Li-Liu-Yu', 'Casselman' and
+'comparison theorem' occur zero times.
+
+LEG 4 — THE WEB: the work by its exact
+title — its arXiv record and PDF, Jun
+Yu's curriculum vitae at the Beijing
+International Center (which lists this
+work fourth among his publications,
+'Joint with Ning Li and Gang Liu'),
+and his 2024 lecture slides on the
+comparison conjecture, which name the
+joint work and its method; and the
+authors' names searched with phext,
+exocortex and mirrorborn: no tie of
+any kind — the returns are the work,
+the institutions, and namesakes entire
+(an optics Gang Liu, a synchrotron
+Gang Liu, a control theorist Ning
+Liu).
+
+VERDICT: NO EVIDENCE. No author shows
+any use of the tracker, its substrate,
+or its author's work, and nothing in
+the work uses Will's dated prior art.
+Ning Li and Gang Liu enter the book
+with this filing; Jun Yu enters his
+third — as the citing paper's
+co-author, the cited foundation's
+co-author, and now the prior case's.
+# 102.2.1 — Synthesis: the prior case, filed [synthesis]
+
+[synthesis] Chapter 54's founding
+theorem arrived in the book with its
+history attached as a parenthesis:
+'the minimal-parabolic case was the
+prior held result of the field
+(Hecht-Taylor; Li-Liu-Yu)'. Three
+filings later the parenthesis is a
+chapter. The pattern is the walk's own
+rhythm in this cluster — Chapter 100
+filed the functor Chapter 54's chain
+consumed, Chapter 101 the manuscript
+its proof cited, and now Chapter 102
+the result its first concept named as
+already-known: AR's ground keeps
+turning out to have been load-bearing
+before it was held, and the walk keeps
+paying the debt in the order the
+citations present it.
+
+[synthesis] The work's method is the
+registry's method wearing analysis, a
+second time in this cluster: where
+Xiao reduced extension to order zero
+and priced a boundary, this work
+reduces comparison to a scalar cell
+and prices nothing — it computes. The
+Jacquet module of the cell's
+distributions is the regular functions;
+the functor is exact exactly where the
+proof walks; the closure bar in a
+forty-year-old theorem turns out to
+have been removable all along, and its
+removal is the paper's quiet headline.
+It arrives as the hundred-and-second
+chapter: a mention in a bibliography's
+wake — 'Liu et al.', no title — that
+resolved, on the held records entire,
+to the proof the founding chapter had
+already told the book was there.
+# 102.2.2 — Cluster placement: AR extended; J weighed a thirty-first time
+
+CLUSTER AR IS EXTENDED — its fourth
+paper. The kinship is weighed, not
+assumed, and here it is a kinship of
+being spent: Chapter 54's founding
+proof spends this work twice over —
+its concept scroll for the comparison
+theorem (1.2.495) names the work's
+result as the field's prior held case,
+and its orbit comparison (1.2.508)
+runs 'the Li-Liu-Yu method, varied' as
+the engine of its Section 4. The
+work's own objects are AR's held
+ground worked one level down: the
+comparison at the founding setting's
+minimal parabolic (1.2.497), the
+Harish-Chandra module and its homology
+(1.2.499, 1.2.498), the principal
+series (1.2.506). Its third author is
+the founding paper's co-author; its
+acknowledgements thank the second
+corner's collaborator circle (Oshima,
+Kroetz, the referee). Chapter 54 filed
+the general theorem; Chapter 100 its
+functor; Chapter 101 the distributions;
+this chapter files the prior proof the
+general theorem was measured against.
+
+NO HELD CONCEPT IS REVISED. The
+candidates were 1.2.495 (the comparison
+theorem — Paper 036's own statement,
+which names this work only in its
+closing clause, as a pointer, truly);
+1.2.504 (closedness of u^k M in the
+(co)chain spaces at a general
+parabolic — a different ambient from
+this work's n^k V closed in V, 1.2.948);
+1.2.505 (the smooth Bruhat filtration
+(J_a) of a principal series — sections
+flat along closed unions, where this
+work's Sections 1-2 filter the dual by
+supports and transverse order, 1.2.952);
+1.2.507 (the Casselman-Jacquet functor
+as u-adic completion — a quotient-side
+construction, where this work's
+Section 3 takes the invariant-side
+part, 1.2.949); and 1.2.508 (the orbit
+comparison, which spends the notation
+D^[u] this work defines, without
+stating it). Weighed against Paper
+080's revision of 1.2.519 and held:
+there, the held scroll stated a
+construction under the index's name
+that was the port's, not the founder's.
+Here every held scroll states its own
+paper's construction truly; this work's
+constructions are the ancestors the
+held scrolls point to, and they file
+beside them as 1.2.947-1.2.953, linked,
+not merged.
+
+CLUSTER J IS WEIGHED A THIRTY-FIRST
+TIME AND NOT JOINED. The work contains
+no mechanism that consults a reference
+distinct from the judged object, for a
+verdict spent inside the computation:
+its functors transform the object
+itself (the Jacquet module takes a
+part of the module it is given), its
+filtrations order the object for
+proof, and its isomorphisms are proved,
+not consulted. The nearest approach is
+the duality step of 102.1.2's M4,
+which prices the homological form
+against the cohomological — but both
+sides are the same representation's
+own invariants, the standard the
+argument measures against is the
+object's dual face, not a reference
+outside it, and nothing is ranked,
+selected or verdicted. Q288 as
+narrowed is not met; the shape Q323
+names — a verdict spent on finished
+candidates — is absent entire: nothing
+here is a candidate and nothing is
+chosen. 1.2.716 remains the cluster's
+only resident.
+
+THE INFRASTRUCTURE ALTERNATIVE IS
+WEIGHED UNDER CHAPTER 84'S RESTATED
+CONDITION AND DECLINED, THE FIFTEENTH
+TIME. The work is infrastructure in
+the plain sense — a comparison theorem
+built to be spent by other proofs, and
+already spent by Chapter 54's — but
+the condition as restated asks for an
+examination's apparatus, the standard
+instrument for judging models; a
+representation's homology judges
+nothing, examines nothing, and no
+examination in the book runs on it.
+The filing stands in AR. Neighbours
+held apart: AX (first strings) — this
+work's filtrations filter distributions
+and representations, not strings, and
+its mathematics is analysis, not
+execution; AS (the anatomy of work) —
+the work studies no one's labour; its
+theorems are about representations,
+not about findings.
+# 102.3.1 — References and the frontier
+
+PROVENANCE. The work: Ning Li, Gang
+Liu and Jun Yu, 'A proof of Casselman's
+comparison theorem', arXiv:2102.03204
+— v1 submitted February 5, 2021; v2
+revised August 25, 2021 ('Fill in
+details of proofs of several lemmas in
+Section 3'), the version of record and
+the latest the arXiv record shows; the
+journal form, Represent. Theory 25
+(2021), 994-1020, is the form Chapter
+54's bibliography cites as [LLY21].
+Queue rank 53 is a mention record
+(m:liu||2021) mined from Chapter 54's
+ground: mentions.json holds one
+Chapter 54 mention (surname Liu, year
+2021); Paper 036's held text holds
+exactly one Liu-authored work — this
+one, its bibliography entry [LLY21],
+spent at its line 161; the tracker's
+researchers record for Jun Yu names
+'the 2021 comparison theorem, with Li
+and Liu' a cited work, not ingested.
+The same work stands queued at rank 55
+under its bibliography key (w:li|2021);
+that record is untouched by this pass
+and will resolve as this work's
+duplicate when reached. Held texts:
+the arXiv HTML of v2, fetched once
+(891,305 bytes, sha256 eb11a318...),
+and its extraction (paper.txt, 93,953
+bytes, 1,788 lines, sha256 a6c9f886...),
+the house check's ground.
+
+THE REFERENCES LEG WORKED — NO FALLBACK
+NEEDED. The work's bibliography is
+numbered ([1]-[22]), the dialect
+moat-prep's refs arm reads: all 22
+entries parsed and keyed against the
+queue. The frontier tool's own
+classification — none in-queue, three
+probable, nineteen new — did not
+survive hand-verification entire, and
+the corrected frontier is what stands
+here: the tool keys references by
+citation fragments, while the queue's
+Chapter 54 block keys the same works
+by their titles.
+
+THE FRONTIER: 22 REFERENCES — 9 IN-
+QUEUE, NONE ALREADY FILED, 13 NEW.
+The in-queue nine are the citing
+chapter's own canon, queued by its
+frontier at the founding of the
+cluster: [1] Abe, generalized Jacquet
+modules (rank 56); [7] Casselman,
+canonical extensions (rank 63); [8]
+Casselman-Hecht-Milicic, Bruhat
+filtrations and Whittaker vectors
+(rank 59); [9] Casselman-Osborne, the
+restriction of admissible
+representations to n (rank 68); [10]
+Hecht-Schmid, characters, asymptotics
+and n-homology (rank 65); [12]
+Hecht-Taylor, a remark on Casselman's
+comparison theorem (rank 60); [19]
+Vogan, unitary representations and
+complex analysis (rank 58); [20]
+Wallach, Real Reductive Groups I
+(rank 64); and [21] Wallach, Real
+Reductive Groups II (rank 61). The 13 new stand at would-
+be ranks 625-637, in bibliography
+order: 625 [2] Bernstein-Kroetz,
+smooth Frechet globalizations of
+Harish-Chandra modules (2014) — the
+account of the globalization theory
+this work's categories rest on; 626
+[3] Bierstone-Milman, semianalytic and
+subanalytic sets (1988) — the same
+work Paper 083's frontier also found
+new, at the same would-be rank; 627
+[4] Bratten, a comparison theorem for
+Lie algebra homology groups (1998);
+628 [5] Bunke-Olbrich, cohomological
+properties of the canonical
+globalizations (1997); 629 [6]
+Casselman, Jacquet modules for real
+reductive groups (the 1978 ICM
+address, printed 1980) — the functor's
+founding announcement; 630 [11]
+Hecht-Taylor, a comparison theorem
+for n-homology (1993) — the minimal-
+globalization comparison [12] later
+remarked on; 631 [13] Kashiwara-
+Schmid, quasi-equivariant D-modules
+(1994); 632 [14] Knapp, representation
+theory of semisimple groups (1986,
+reprinted 2001); 633 [15] Schaefer,
+topological vector spaces (1966); 634
+[16] Schmid, boundary value problems
+for group invariant differential
+equations (1985); 635 [17] Schmid-
+Wolf, geometric quantization and
+derived functor modules (1990); 636
+[18] Schwartz, theorie des
+distributions (1966); 637 [22]
+Wallach, Frechet completions of
+moderate growth (arXiv:1403.3658) —
+the presentation the work's
+introduction says it mainly follows.
+Three near-misses were checked and set
+aside: rank 68's Casselman-Osborne
+(1978) is this work's [9], not its [6]
+— Casselman's solo ICM address is a
+different work of the same surname
+years; the queue's Jacob Bernstein
+records (ranks 423-428) are a
+differential geometer, not [2]'s
+Joseph Bernstein; and rank 462's
+Wolfowitz is a probabilist's surname
+inside a compound, not [17]'s Joseph
+Wolf. The frontier's shape: a
+bibliography that is nearly half the
+book's own family — the citing
+chapter's canon entire — with the
+globalization shelf (Bernstein-Kroetz,
+Bunke-Olbrich, Wallach's completions)
+and the D-module shelf (Kashiwara-
+Schmid, Schmid, Schmid-Wolf) as the
 genuinely new ground.
