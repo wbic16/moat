@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "15f432dcc5ffe08c6bc141b851c4ba0ca3317cc0be612d801f9b8adba287b2b1"
+EXPECTED_SHA = "3676ea1b6cfb4be08a656156b15c34c182bafcc48eb6c808d242a6897ca2aee6"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -1882,6 +1882,49 @@ OVERRIDES = {
         "phext and the work's title with phext (no tie in "
         "either).",
     ),
+    "1.1.1/1.1.1/73.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 055, run by Emise 2026-11-24: "
+        "the paper's printed arithmetic recomputed from the held "
+        "text, by declaration through the house pre-processor's "
+        "check harness (fifty-seven checks, fifty-seven pass, "
+        "none at tension, none failing: the pipeline's stage "
+        "tokens summing to 7,720B, the text's 7.7T; Stage 1's "
+        "used tokens to exactly 6,000B; Stage 4's 90 + 30 + 180 "
+        "= 300B; Tables 3 and 4's proportions each summing to "
+        "100.0; the SFT mixture to 8.275M, the text's 8.3M; the "
+        "learned ponder weights of Appendix D.3 summing to "
+        "1.0000; the multi-hop universe recomputed at 100 x 20^3 "
+        "= 800,000; the faithfulness count A[3,4] at its printed "
+        "36.1%; Table 15's four quoted improvement percentages "
+        "from its own cells; the upcycling arithmetic 24 to 48; "
+        "the Capo configuration count multiplying out to "
+        "212,083,200,000,000, its logarithm the text's 47.6 "
+        "bits; the reference sequence [1] to [95] unbroken) -- "
+        "as recorded at 73.1.3.",
+    ),
+    "1.1.1/1.1.1/73.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 055, run by Emise 2026-11-24 "
+        "under charter rule 15: the held text scanned entire "
+        "(the arXiv HTML's extracted text -- no 'phext', "
+        "'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', "
+        "'Bickford', 'scroll' or 'coordinate'); the built "
+        "tracker scanned (thirty-two of the thirty-three names "
+        "zero times; 'Jian Yang' seven times, every one Paper "
+        "042's Beihang lead author, kept apart from this "
+        "paper's M-A-P namesake, the two bylines sharing no "
+        "co-author; the work's own names nowhere as this work); "
+        "Will's Twitter archive (download of 2026-11-21) "
+        "searched entire (all thirty-three names and 'LoopLM' "
+        "zero times in the tweets and the likes; 'Ouro' only "
+        "inside 'Ouroboros', twice in the tweets and once in "
+        "the likes, and 'Ourobouros', once in the likes); the "
+        "web searched twice, the work's authors with phext and "
+        "the work's title with phext (no tie in either).",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2205,6 +2248,7 @@ CHAPTER_SOURCE = {
     70: "Paper 052 (OpenCompass, 'AIME 2025', huggingface.co/datasets/opencompass/AIME2025, repo HEAD a6ad95f611d72cf628a80b58bd0432ef6638f958, last modified 2025-02-25)",
     71: "Paper 053 (Qwen Team, 'Qwen3 Technical Report', arXiv:2505.09388v1, submitted 2025-05-14)",
     72: "Paper 054 (Zhou, Zhou, Zhang, Li & Zhang, 'ALW: Adaptive Layer-Wise contrastive decoding enhancing reasoning ability in Large Language Models', Findings of ACL 2025, pages 8506-8524)",
+    73: "Paper 055 (Zhu et al., 'Scaling Latent Reasoning via Looped Language Models', arXiv:2510.25741v1, submitted 2025-10-29)",
 }
 
 # Concept clusters (concept map, scroll 1.1.5) -> source for evidence pointer.
@@ -2351,6 +2395,8 @@ def concept_source(scroll_no):
         return "Paper 053 (Qwen Team, 'Qwen3 Technical Report', arXiv:2505.09388v1, submitted 2025-05-14)"
     if scroll_no <= 732:
         return "Paper 054 (Zhou, Zhou, Zhang, Li & Zhang, 'ALW: Adaptive Layer-Wise contrastive decoding enhancing reasoning ability in Large Language Models', Findings of ACL 2025, pages 8506-8524)"
+    if scroll_no <= 745:
+        return "Paper 055 (Zhu et al., 'Scaling Latent Reasoning via Looped Language Models', arXiv:2510.25741v1, submitted 2025-10-29)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -2561,6 +2607,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/72.1.1": "Paper 054 delta: ALW (Zhou, Zhou, Zhang, Li & Zhang) -- adaptive layer-wise contrastive decoding: the final layer's readout contrasted with an early layer's through the shared output head, the contrasted layer chosen per input by a lightweight predictor over labels a gold-scored search supplied -- eleven concepts (1.2.722-1.2.732), no revision of held concepts, no foundation laid, no word coined, cluster AT extended (its eleventh paper: the trajectory as its own reference, along depth in a single forward pass rather than along a recurrence), cluster J weighed and not joined (the contrast's reference is the judged network's own shallow readout, inside the judged object; the gold answers the quantification strategy consults are spent at labelling time, not inside the judged computation; 1.2.716 remains J's only resident mechanism), no restructuring pass due (732 canonical concepts, short of the 740 line set at Pass #33; next due Paper 057 or 740), two claims by receipt (the recomputed arithmetic at 72.1.3; the author check at 72.1.6), queue rank 18 of the reference frontier, leg 15 of the network walk and its first pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/72.1.3": "Paper 054 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (forty checks, thirty-eight pass, two at the rounding grain, none failing: Table 1's eighteen row averages; the headline gains 48%, 28% and 9% and the exact 5.2-point BBH rise; the latency ratios 1.068, 1.096 and 1.369 from Figure 4's milliseconds; Table 9's error sums; fifteen ablation deltas across Tables 3, 6 and 8; Table 4's 96% transfer ratio; Appendix K's two prose averages; the small counts)",
     "1.1.1/1.1.1/72.1.6": "Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' never standing there on its own; the five authors are new to the book, entered fresh at 1.5.6",
+    "1.1.1/1.1.1/73.1.1": "Paper 055 delta: Ouro (Zhu et al.) -- a family of looped language models pre-trained on 7.7T tokens: a shared layer stack looped to four steps, depth allocated by learned exit gates under a uniform prior and spent by a CDF threshold, the family's two sizes grown from one trunk by layer-stack upcycling -- thirteen concepts (1.2.733-1.2.745), no revision of held concepts, no foundation laid, no word coined, cluster AT extended (its twelfth paper: the trajectory as its own reference, pre-trained at scale and administered), cluster J weighed and not joined (the gates read the judged trajectory and its own losses; the draft verifier is the same trajectory deepened; the external-reward RLVR attempt was abandoned unshipped; 1.2.716 remains J's only resident mechanism), Restructuring Pass #34 logged in-pass (745 canonical concepts, crossing the 740 line set at Pass #33; five merges weighed, five held apart; next due Paper 057 or 760), two claims by receipt (the recomputed arithmetic at 73.1.3; the author check at 73.1.6), queue rank 19 of the reference frontier, leg 16 of the network walk and its second pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/73.1.3": "Paper 055 house check: the paper's printed arithmetic recomputed from the held text by Emise on 2026-11-24, by declaration through the house pre-processor (fifty-seven checks, fifty-seven exact, none at tension, none failing: the stage-token sums; the mixture tables; the ponder weights; the multi-hop count; Table 15's quoted improvements; the Capo count)",
+    "1.1.1/1.1.1/73.1.6": "Paper 055 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; thirty-two of the thirty-three names occur nowhere in the built tracker before this chapter, the thirty-third standing there only as Paper 042's author and kept apart; in Will's Twitter archive the names are absent and 'Ouro' stands only inside 'Ouroboros'; the thirty-three authors are new to the book, entered fresh at 1.5.6",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -2721,6 +2770,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/71.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for 'Qwen Team' and the named contributors -- zero occurrences as authors, the family's models standing throughout as substrates; Will's Twitter archive of 2026-11-21 searched -- 'qwen' twelve times, Will's own model runs and others' tweets, no member of the team; the web searched twice, the team with phext and Qwen with Bickford and the Exocortex -- no tie)",
         "1.1.1/1.1.1/72.1.3": "Emise's own recomputation of 2026-11-24 over the paper's held text (the ACL Anthology PDF, 1,294,842 bytes, sha256 9a53b507...), the checkfile's forty declarations run through the house pre-processor's harness, the run record kept with the taking-in, recorded at 72.1.3 of the built phext",
         "1.1.1/1.1.1/72.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the five names -- zero occurrences; Will's Twitter archive of 2026-11-21 searched -- the five names, the handle and the institution zero times, 'ALW' zero times standalone, sixteen times as a substring of other strings; the web searched twice, the authors and Soochow with phext and the work's title with phext -- no tie)",
+        "1.1.1/1.1.1/73.1.3": "Emise's own recomputation of 2026-11-24 over the paper's held text (the arXiv HTML rendering, 769,578 bytes, sha256 55c09b16...), the checkfile's fifty-seven declarations run through the house pre-processor's harness, the run record kept with the taking-in, recorded at 73.1.3 of the built phext",
+        "1.1.1/1.1.1/73.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the thirty-three names -- thirty-two zero times, 'Jian Yang' seven times as Paper 042's author only; Will's Twitter archive of 2026-11-21 searched -- the thirty-three names and 'LoopLM' zero times, 'Ouro' only inside 'Ouroboros' and 'Ourobouros'; the web searched twice, the work's authors with phext and the work's title with phext -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",
