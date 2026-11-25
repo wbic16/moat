@@ -40292,6 +40292,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/81.1.6 — Paper 063 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; O'Brien new to the book, entered fresh at 1.5.6; Lewis returning from Paper 061, his vector updated not redrawn [verified]
 - 1.1.1/1.1.1/82.1.3 — Paper 064 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-25 by declaration through the house pre-processor (forty-two declarations, forty-two pass -- Table 3's sums closing to 2,404.68 million tokens, Table 2's five deltas and Table 1's relations exact, the capacity design identities and the LoRA ratio as printed), the declarations written as two-term chains under the standing rule from leg 24, the results themselves named at 82.1.1 as not rerunnable from this desk, the three summary overruns carried as caveats at 82.1.4, and the full recomputation record and the bibliography's 50 references recorded as hand work [verified]
 - 1.1.1/1.1.1/82.1.6 — Paper 064 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all nine authors new to the book, entered fresh at 1.5.6 [verified]
+- 1.1.1/1.1.1/83.1.3 — Paper 065 house check: the work's claims recomputed by Emise on 2026-11-25 against the held deposit itself (the Zenodo v0.4.0 zip verified by the record's own md5; twenty-nine declarations through the house pre-processor, twenty-nine pass -- the README's size claims against 67 task directories and 1,459 task names, the tree census closing at 2,442 files, the interface's three requests and the acc_norm line in the code held by hash, GSM8K present and AIME, HumanEval, MBPP and OlympiadBench absent among the 1,501 task files), the artifact census recorded as hand work, no model run from this desk [verified]
+- 1.1.1/1.1.1/83.1.6 — Paper 065 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; twenty-three authors new to the book, entered fresh at 1.5.6; Stella Biderman returning from Paper 062, her vector updated not redrawn [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -41118,6 +41120,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.818 — 1.2.818 — the reuse patterns [attributed]
 - 1.1.1/1.1.1/1.2.819 — 1.2.819 — the capacity–reasoning split [attributed]
 - 1.1.1/1.1.1/1.2.820 — 1.2.820 — the absorbed-entropy measure [attributed]
+- 1.1.1/1.1.1/1.2.821 — 1.2.821 — the evaluation harness [attributed]
+- 1.1.1/1.1.1/1.2.822 — 1.2.822 — the task as configuration [attributed]
+- 1.1.1/1.1.1/1.2.823 — 1.2.823 — the three requests [attributed]
+- 1.1.1/1.1.1/1.2.824 — 1.2.824 — the length-normalized choice [attributed]
+- 1.1.1/1.1.1/1.2.825 — 1.2.825 — the seeded few-shot draw [attributed]
+- 1.1.1/1.1.1/1.2.826 — 1.2.826 — the decontamination pass [attributed]
+- 1.1.1/1.1.1/1.2.827 — 1.2.827 — the bootstrap error bar [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -41581,6 +41590,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/82.2.1 — 82.2.1 — Synthesis: what the loop buys [attributed]
 - 1.1.1/1.1.1/82.2.2 — 82.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/82.3.1 — 82.3.1 — References [attributed]
+- 1.1.1/1.1.1/83.1.1 — Paper 065 delta: the evaluation harness (Gao et al.) -- the Language Model Evaluation Harness filed in itself: the benchmark as a configuration, the model as three requests, the seeded few-shot draw, the length-normalized choice, the decontamination pass, the bootstrap error bar -- seven concepts (1.2.821-1.2.827), no foundation laid, no held concept revised, no word coined, cluster AY extended (its fourth paper; the examination's apparatus, the grader detached from every table and made general), cluster J weighed and not joined (the harness consults the key at grading, after the judged computation ends, never inside it; 1.2.716 remains J's only resident mechanism), Restructuring Pass #38 falling due in this taking-in (the trigger of 820 canonical concepts reached at Paper 064; five merges weighed and held apart, no splits, none retired; next due Paper 070 or 840), two claims by receipt (the house check against the held deposit at 83.1.3 -- twenty-nine declarations, twenty-nine pass; the author check at 83.1.6), queue rank 29 of the reference frontier, leg 26 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/83.1.2 — 83.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/83.1.4 — 83.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/83.1.5 — 83.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/83.2.1 — 83.2.1 — Synthesis: the instrument steps into the book [attributed]
+- 1.1.1/1.1.1/83.2.2 — 83.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/83.3.1 — 83.3.1 — References [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
