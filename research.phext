@@ -33918,6 +33918,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.372 — Foundation: flow matching. A way of [stipulation]
 - 1.1.1/1.1.1/1.3.373 — Defined word: de-linguistified. The [stipulation]
 - 1.1.1/1.1.1/1.3.374 — 1.3.374 — RASP-L [stipulation]
+- 1.1.1/1.1.1/1.3.375 — 1.3.375 — first strings [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -34096,6 +34097,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/67.1.6 — Paper 049 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds no trace of any of the ten authors, the work, or its repository; the book's Wei Zhang is Paper 042's, a different person, and its Shen is Zhenyi Shen, both recorded apart [verified]
 - 1.1.1/1.1.1/68.1.3 — Paper 050 house check: the paper's printed arithmetic recomputed by Emise on 2026-11-24 (forty-seven scripted checks, forty-four exact: the three step laws, the six worked examples, Tables 1 and 2 whole, the complexity statements, the reference sequence, the listings, the figure test lengths, the training and evaluation arithmetic; three tensions carried as caveats at 68.1.4 -- the Multiplication example's printed length against its stated convention, Addition's step count between Section 6.1.1 and Proposition 3.4, a missing unit in Table 1; the script's first-run failures were its own expectations, corrected against the held text before filing) [verified]
 - 1.1.1/1.1.1/68.1.6 — Paper 050 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the archive holds two of Will's own tweets addressing the senior author (2024-09-27; 2025-04-25, phext named to him) -- exposure documented, uptake none; the book's Dus are Yaxin Du (Paper 042) and Hanwen Du (Paper 044), different people, recorded apart [verified]
+- 1.1.1/1.1.1/69.1.3 — Paper 051 house check: the work's string corpus executed and counted by Emise on 2026-11-24 (sixty-nine scripted checks, sixty-nine exact: the paper's two worked traces; Table 3's ladder entire through mlisp.py; Figure 3's raw strings by construction; the integer and congruence tableaus of Section 2.3 through their helper strings; Figure 5's isomorphism pair executed both ways; the packed seven-symbol ladder in mlisp7.py; mlisp.c compiled by the house and agreeing with mlisp.py on five computations; the seventeen Table 3 bodies agreeing character for character with the implementation's Table 1; the corpus counted from the work's own data files -- 88 structures exactly, 65 theories under the paper's own classification; the script's first-run failures were its own expectations, corrected against the held text before filing) [verified]
+- 1.1.1/1.1.1/69.1.6 — Paper 051 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the surname's one occurrence in Will's Twitter archive is a label inside another account's liked list of level-scales -- not contact, not uptake; the author is new to the book [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -34782,6 +34785,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.680 — 1.2.680 — input injection [attributed]
 - 1.1.1/1.1.1/1.2.681 — 1.2.681 — the length-independent step [attributed]
 - 1.1.1/1.1.1/1.2.682 — 1.2.682 — sequential compute [attributed]
+- 1.1.1/1.1.1/1.2.683 — 1.2.683 — MLISP [attributed]
+- 1.1.1/1.1.1/1.2.684 — 1.2.684 — the raw string [attributed]
+- 1.1.1/1.1.1/1.2.685 — 1.2.685 — the nine commands [attributed]
+- 1.1.1/1.1.1/1.2.686 — 1.2.686 — definition by prefix string [attributed]
+- 1.1.1/1.1.1/1.2.687 — 1.2.687 — the arithmetic ladder [attributed]
+- 1.1.1/1.1.1/1.2.688 — 1.2.688 — finite by table, infinite by program [attributed]
+- 1.1.1/1.1.1/1.2.689 — 1.2.689 — the computational presentation [attributed]
+- 1.1.1/1.1.1/1.2.690 — 1.2.690 — the structure as an equivalence class of presentations [attributed]
+- 1.1.1/1.1.1/1.2.691 — 1.2.691 — the clone [attributed]
+- 1.1.1/1.1.1/1.2.692 — 1.2.692 — the observer's ladder of equivalences [attributed]
+- 1.1.1/1.1.1/1.2.693 — 1.2.693 — counting structures by canonical form [attributed]
+- 1.1.1/1.1.1/1.2.694 — 1.2.694 — equivalence by saturation [attributed]
+- 1.1.1/1.1.1/1.2.695 — 1.2.695 — mLISP's packing [attributed]
+- 1.1.1/1.1.1/1.2.696 — 1.2.696 — the tree as a derived view [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -35147,6 +35164,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/68.2.1 — 68.2.1 — The ancestor filed after the descendant [attributed]
 - 1.1.1/1.1.1/68.2.2 — 68.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/68.3.1 — 68.3.1 — References and imports [attributed]
+- 1.1.1/1.1.1/69.1.1 — Paper 051 delta: Defining the mathematical family tree with a minimal programming language (Tegmark) -- fourteen concepts (1.2.683-1.2.696), no revision of held concepts, cluster AX founded (its first paper: mathematics as strings that run), no foundation laid, one word coined (first strings, 1.3.375), the filing made at first strings under Will's direction of 2026-11-24 -- the string corpus filed, the legible tree carried as one concept (1.2.696) -- no restructuring pass falls due (696 canonical concepts stands short of the 700 line set at Pass #31; next due Paper 057 or 700), two claims by receipt (the executed corpus and counted atlas at 69.1.3; the author check at 69.1.6), a Will-posted taking-in outside the pre-registered sample and the network queue, no seal [attributed]
+- 1.1.1/1.1.1/69.1.2 — 69.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/69.1.4 — 69.1.4 — Caveats and the state of the text [attributed]
+- 1.1.1/1.1.1/69.1.5 — QUESTIONS. Q238, the normal-form [attributed]
+- 1.1.1/1.1.1/69.2.1 — 69.2.1 — The map compiled from the territory [attributed]
+- 1.1.1/1.1.1/69.2.2 — 69.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/69.3.1 — 69.3.1 — References and imports [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
