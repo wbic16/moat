@@ -1,6 +1,6 @@
 {
  "phext": "research.phext",
- "phext_sha256": "3941e9d30daeb637569ed2c92f9ae502547a83a088cadd86b9f1d8b3c4fffc0f",
+ "phext_sha256": "67108f2c2d49186f314cbc64f475cd714e716777e1bf04179626c1222c209ec8",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -13582,10 +13582,10 @@
   {
    "id": 1698,
    "coordinate": "1.1.1/1.1.1/72.1.6",
-   "claim": "Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' standing there only inside 'ALWAYS'; the five authors are new to the book, entered fresh at 1.5.6",
+   "claim": "Paper 054 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; the five names occur nowhere in the built tracker before this chapter and not at all in Will's Twitter archive, the string 'ALW' never standing there on its own; the five authors are new to the book, entered fresh at 1.5.6",
    "status": "True",
    "basis": "verified",
-   "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the five names -- zero occurrences; Will's Twitter archive of 2026-11-21 searched -- the five names, the handle and the institution zero times, 'ALW' twice inside 'ALWAYS'; the web searched twice, the authors and Soochow with phext and the work's title with phext -- no tie)"
+   "evidence": "the checks recorded in the scroll itself, run by Emise 2026-11-24 (the held text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for the five names -- zero occurrences; Will's Twitter archive of 2026-11-21 searched -- the five names, the handle and the institution zero times, 'ALW' zero times standalone, sixteen times as a substring of other strings; the web searched twice, the authors and Soochow with phext and the work's title with phext -- no tie)"
   },
   {
    "id": 1699,
