@@ -48738,6 +48738,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/96.1.6 — Paper 078 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all seven authors new to the book, entered fresh at 1.5.6, none drawn -- no full name and no surname of any of the seven standing anywhere in the built tracker before this filing, the queue's road here having run through Chapter 56's bibliography rather than its prose [verified]
 - 1.1.1/1.1.1/97.1.3 — Paper 079 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (seventy-two declarations through the house pre-processor, seventy-two pass -- the results table's averages and perplexity reductions closing entire, the headline gains exact, the parameter-efficiency fractions and additional-parameter counts closing entire, the convergence pattern counting as printed, the configuration tables obeying the work's own rules, the designed fragments present verbatim and the duplicated bibliography entry counted twice; and the hand checks -- the frontier table's differences enumerated entire, the fit factors standing inside their per-scale ranges, the pooled appendix readings closing -- with the check working as designed against the work's own pages: an abstract claiming a tenth of a percent more than its table recomputes, a percentage range matching no scale in its table, an appendix stating its backward depth two ways), no solver run from this desk, the scores attributed [verified]
 - 1.1.1/1.1.1/97.1.6 — Paper 079 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all four authors new to the book as authors, entered fresh at 1.5.6, none drawn -- no full name of any of the four standing anywhere in the built tracker before this filing, the first author's surname standing only as this work's own citation in the citing chapter's lineage lists [verified]
+- 1.1.1/1.1.1/98.1.3 — Paper 080 house check: the work's internal arithmetic recomputed by Emise on 2026-11-25 against the held text (seventy-eight declarations through the house pre-processor, seventy-eight pass -- the coverage and gate arithmetic closing entire, the principal-component table closing entire, the regression coefficients and seniority peaks recomputing, the comparison correlations standing in printed order, the quadrant machine closing, five further tables standing row by row; and the hand checks -- the same closures independently, the two abstracts verified across three held artifacts, the bibliography counted -- with the check working as designed against the work's own record: the abstract the record serves belongs to the first version, its top occupations withdrawn and its validation clause nowhere kept in the second version's body), no solver run from this desk, the scores attributed [verified]
+- 1.1.1/1.1.1/98.1.6 — Paper 080 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; both authors new to the book as authors, entered fresh at 1.5.6, neither drawn -- no full name of either standing anywhere in the built tracker before this filing, their surnames standing twice each as the makers of the index the citing chapter borrowed, in its scroll and in its author-check verdict [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -49664,6 +49666,12 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.918 — 1.2.918 — the tandem scaling laws [attributed]
 - 1.1.1/1.1.1/1.2.919 — 1.2.919 — the unified scaling law [attributed]
 - 1.1.1/1.1.1/1.2.920 — 1.2.920 — the prelude norm [attributed]
+- 1.1.1/1.1.1/1.2.921 — 1.2.921 — the eight-dimension rubric [attributed]
+- 1.1.1/1.1.1/1.2.922 — 1.2.922 — the physical feasibility gate [attributed]
+- 1.1.1/1.1.1/1.2.923 — 1.2.923 — structured task reasoning [attributed]
+- 1.1.1/1.1.1/1.2.924 — 1.2.924 — learnability exposure [attributed]
+- 1.1.1/1.1.1/1.2.925 — 1.2.925 — the gate-conditioned correlation collapse [attributed]
+- 1.1.1/1.1.1/1.2.926 — 1.2.926 — rank stability with level shift [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -50232,6 +50240,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/97.2.1 — 97.2.1 — Synthesis: the trajectory, steadied and priced [attributed]
 - 1.1.1/1.1.1/97.2.2 — Cluster placement: cluster AT [attributed]
 - 1.1.1/1.1.1/97.3.1 — 97.3.1 — References [attributed]
+- 1.1.1/1.1.1/98.1.1 — Paper 080 delta: the RL-exposure paper (Moreira Tomei & Klein Teeselink) -- every task in the occupational classification scored for whether it could become a reinforcement-learning training environment: a binary physical gate zeroing embodied tasks unscored, structured reasoning before scoring, eight dimensions at equal weight rescaled to a hundred, occupation scores as importance-weighted means -- six concepts (1.2.921-1.2.926), one held concept revised (1.2.519, the index itself: the founding construction now stated first, the citing chapter's three-dimension principal-component port as its descendant), no foundation laid, no word coined, cluster AS extended (its second paper; the stratum widened from the anatomy of research work to the anatomy of work itself, the citing relation running backward -- Chapter 55 borrowed three of this index's dimensions forty-three chapters before the founding work was held), cluster J weighed a twenty-seventh time and not joined (the annotators' verdicts spent on a published index, not inside a judged computation; the binding-constraint audit checking the annotator against its own prediction, the reference being the judged object's other half; the weighing does not testify on Q288 and leaves Q323's shape untouched; 1.2.716 remains J's only resident), the infrastructure alternative declined an eleventh time under Chapter 84's restated condition, two claims by receipt (the house check at 98.1.3 -- seventy-eight declarations, seventy-eight pass, and thirty-one hand checks beside them; the author check at 98.1.6), queue rank 47 of the reference frontier, leg 42 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/98.1.2 — 98.1.2 — The formal core: five stated machines [attributed]
+- 1.1.1/1.1.1/98.1.4 — 98.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/98.1.5 — 98.1.5 — Open questions, and novelty by author [open]
+- 1.1.1/1.1.1/98.2.1 — 98.2.1 — Synthesis: the instrument comes home [synthesis] [synthesis]
+- 1.1.1/1.1.1/98.2.2 — 98.2.2 — Cluster placement: AS extended; J weighed a twenty-seventh time [attributed]
+- 1.1.1/1.1.1/98.3.1 — 98.3.1 — References and the frontier [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
