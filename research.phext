@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v62 (after Paper 048, 2026-11-24)
+# World-model narrative — v63 (after Paper 049, 2026-11-24)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -2146,6 +2146,43 @@ Twelve concepts (1.2.647-1.2.658); NI
 restructuring pass falls due: 658
 concepts stands short of the 660
 line, and Paper 057 is not reached.
+
+Paper 049 (Chapter 67, Reasoning
+Beyond Language, read entire
+2026-11-24) — CLUSTER AW FOUNDED, its
+first paper. Chen and nine co-authors
+survey latent chain-of-thought
+reasoning whole: a four-perspective
+taxonomy over the field the walk has
+been filing piecemeal for ten legs,
+drawn in May 2025 — before most of the
+walk's own later arrivals existed. The
+survey performs no act on any
+trajectory; it sorts, names and
+doubts, and its three standing doubts
+— the unsupervisable process, the
+evaluation gap, the alignment risk —
+are the field's own statement of the
+seams this book tracks. The J
+condition is weighed at 67.2.2 and not
+crossed — the survey has no mechanism,
+and its analysis wing's
+verdict-readers sort on the
+condition's two sides — and Q231 keeps
+the evaluation seam open. The house
+check stands at 67.1.3 (36 checks, all
+exact as recomputed; three caveats at
+67.1.4, among them a bibliography that
+lists one work three times and another
+twice, and the taxonomy figure's
+caption missing its first letter).
+Author check #57 (67.1.6): no evidence
+found. Twelve concepts
+(1.2.659-1.2.670); NI 0.0179; no axis
+event. Restructuring Pass #30 fires at
+this filing: 670 concepts stands
+across the 660 line set at Pass #29,
+and Paper 057 is not reached.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -3200,6 +3237,27 @@ the queue record carried the
 identifier alone; no rank skipped.
 The version filed is v1; a v2 stands
 (17 February 2025), noted at 66.1.4.
+
+PAPER 049 (Chapter 67): Xinghao Chen,
+Anhao Zhao, Heming Xia, Xuan Lu,
+Hanlin Wang, Yanjun Chen, Wei Zhang,
+Jian Wang, Wenjie Li and Xiaoyu Shen,
+'Reasoning Beyond Language: A
+Comprehensive Survey on Latent
+Chain-of-Thought Reasoning',
+arXiv:2505.16782v1, 22 May 2025. Read
+entire (HTML, Sections 1-8,
+limitations, ethics statement and
+reference list), 2026-11-24. Network
+leg 11: reference frontier rank 14
+(cited by Chapter 56's paper); the
+queue record carried the identifier,
+the title and the full byline, and the
+held text's byline agrees with it
+exactly; no rank skipped. The version
+filed is v1; v2 (1 November 2025) and
+v3 stand on the listing, noted at
+67.1.4.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -4744,10 +4802,98 @@ author check #56, no evidence found
 running estimate below is unchanged:
 🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
 bookkeeping, not evidence.
+
+PAPER 049 (2026-11-24): Reasoning
+Beyond Language (Chen et al.) taken in
+entire (HTML v1, Sections 1-8 and
+reference list); cluster AW founded,
+its first paper — the latent-CoT field
+surveyed whole (1.2.659-1.2.670);
+twelve concepts; the J crossing
+condition weighed at 67.2.2 and not
+crossed — the survey has no mechanism,
+and its analysis wing's
+verdict-readers sort on the
+condition's two sides; Restructuring
+Pass #30 fired in-pass (670 canonical
+concepts, across the 660 line set at
+Pass #29); the house check stands at
+67.1.3 (36 checks, all exact as
+recomputed; three caveats at 67.1.4 —
+the bibliography's double-listings and
+a caption typo); author check #57, no
+evidence found (67.1.6); no
+foundation; one word coined
+(de-linguistified, 1.3.373). The
+running estimate below is unchanged:
+🟩🟩🟩🟩🟩🟩🟩🟨⬜⬜ — 75% (range 68-82),
+bookkeeping, not evidence.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
+
+- Pass #30 (2026-11-24; Paper 049
+filing; standing trigger — the
+660-concept line set at Pass #29): all
+670 canonical concepts reviewed.
+Merges: NONE — candidates weighed and
+held apart: 1.2.659 (latent
+chain-of-thought reasoning) into
+1.2.523 (the looped Transformer) —
+HELD APART: the umbrella and one
+family beneath it; the survey's whole
+claim is that the territory exceeds
+the loop, and folding the field into
+its vertical family would unfile the
+token-wise half. 1.2.663 (continuous
+tokens) into 1.2.613 (the
+thought-token block) — HELD APART: the
+general device and one construction
+built from it inside a diffusion
+process; other works spend the device
+without the block. 1.2.668 (latent
+reasoning dynamics) into 1.2.657
+(latent trajectory geometries) — HELD
+APART: the field's assembled
+instrument panel and one system's
+measured shapes; the panel is the
+survey's act of collection, the shapes
+are Huginn's findings. 1.2.669 (the
+evaluation gap) into 1.2.602
+(correctness separability of latent
+trajectories) — HELD APART: a measured
+property of one system's trajectories,
+and a whole field's standing want of
+any metric at all; the property is
+evidence bearing on the gap, not the
+gap itself. 1.2.662 (discrete latent
+tokens) into 1.2.627 (the thinking
+token as control signal) — HELD APART:
+the family the survey draws, and one
+framework's trained member of it; the
+family's other members — pause,
+planning and filler tokens — are not
+control signals in that framework's
+sense. Splits: NONE. Retired: NONE.
+Area claims checked on this pass's own
+counts: the standoff companions at
+1.5.4 stand at 66; the machines tally
+at 1.5.3 stands at 216 held (185
+stated, 31 inferred) after this
+filing. Registry proof step: RUN at
+this taking-in — the TLUF solver's
+check and preserve verdicts on this
+filing's registry, the house's
+instrument since Paper 043, kept with
+the pass's record; the Lean re-proofs
+of earlier passes stand as they were,
+under the exile. Action taken: cluster
+AW founded (addendum at 1.1.5); one
+defined word laid (1.3.373); no
+foundation. Next pass due at Paper 057
+or 680 canonical concepts, or on
+overlap revealed by a delta.
 
 - Pass #29 (2026-11-24; Paper 047
 filing; standing trigger — the
@@ -5120,7 +5266,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (658 canonical concepts after Paper 048)
+CLUSTERS (670 canonical concepts after Paper 049)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -7730,6 +7876,40 @@ Standoff map for the extension
 the extension stands on 1.3.371,
 1.3.29 and 1.3.118.
 
+CLUSTER AW — THE FIELD SURVEYED WHOLE:
+LATENT REASONING TAKEN AS ONE
+TERRITORY (founded at Paper 049,
+2026-11-24): 1.2.659 latent
+chain-of-thought reasoning; 1.2.660
+the four-perspective taxonomy; 1.2.661
+the horizontal–vertical axis; 1.2.662
+discrete latent tokens; 1.2.663
+continuous tokens; 1.2.664 intrinsic
+and auxiliary generation; 1.2.665
+structural CoT; 1.2.666
+representational CoT; 1.2.667 shortcut
+mechanisms; 1.2.668 latent reasoning
+dynamics; 1.2.669 the evaluation gap;
+1.2.670 the unsupervisable process. A
+territory country, founded against its
+neighbours: where cluster AT's members
+act on a trajectory and cluster AV's
+denoise one, this cluster's founding
+paper does neither — it holds the
+whole field the others work inside as
+a single object: its umbrella, its
+self-drawn map, its two token families
+and two mechanism families, and the
+three doubts it prints about itself.
+The founding is late in the shape of
+Chapter 66's: the territory's frame
+arrives after most of the territory.
+Standoff map for the founding
+(1.2.659-1.2.670): one defined word
+laid (de-linguistified, 1.3.373); no
+new foundation; the founding stands on
+1.2.523 and 1.2.524.
+
 CLUSTER AU — THE GENERATOR AS THE
 OPTIMIZED ARTIFACT: PROPERTY-BASED
 TESTING WITH AGENTS IN THE LOOP (founded
@@ -9616,6 +9796,29 @@ recorded apart at 66.1.6. The Twitter
 archive holds no occurrence of any of
 the nine names, of Huginn, or of the
 work. Full record: 66.1.6.
+
+PAPER 049 (Chapter 67), checked
+2026-11-24 — NO EVIDENCE FOUND.
+Xinghao Chen, Anhao Zhao, Heming Xia,
+Xuan Lu, Hanlin Wang, Yanjun Chen, Wei
+Zhang, Jian Wang, Wenjie Li and Xiaoyu
+Shen, the byline of the version filed.
+The work's public record is its arXiv
+line (2505.16782, v1 22 May 2025; v2 1
+November 2025; v3 standing), its
+living bibliography repository, and
+its authors' institutions (The Hong
+Kong Polytechnic University; Eastern
+Institute of Technology, Ningbo). All
+ten authors are new to the book as
+ingested authors; the book's Wei Zhang
+is Paper 042's, a different person at
+different institutions, and its Shen
+is Zhenyi Shen of CODI — both recorded
+apart at 67.1.6. The Twitter archive
+holds no occurrence of any of the ten
+names, of the work, or of its
+repository. Full record: 67.1.6.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -25752,6 +25955,245 @@ training tokens: depth bought at
 inference, paid in time, not memory.
 Source: Paper 048, Sections 1, 3.2
 and 9.
+Concept: latent chain-of-thought
+reasoning. Paper 049's object, and the
+umbrella the book had not yet filed:
+reasoning carried in a model's latent
+space — hidden states, continuous
+embeddings, recurrent depth — with the
+intermediate steps decoupled from
+verbalized language. The survey sets
+the paradigm against explicit CoT's
+two intrinsic constraints, expressive
+redundancy and the semantic
+bottleneck, and states its promise in
+one line: richer cognitive
+representations and more flexible,
+faster inference, at the price of a
+process no one can read as it runs.
+The book holds nine cluster-AT papers
+and the whole of cluster AV inside
+this umbrella without having filed the
+umbrella itself; it arrives at Chapter
+67, after most of its territory — the
+late-arrival shape of Chapter 66's
+founding substrate, one leg later.
+Source: Paper 049 (Chapter 67).
+Concept: the four-perspective
+taxonomy. Paper 049's construction:
+the latent-CoT field sorted from four
+directions at once — token-wise
+strategies (what the reasoning steps
+are made of), internal mechanisms
+(where the computation lives),
+analysis and interpretability (how the
+process is read), and applications
+(where it is spent). The taxonomy is
+the survey's claim to be the field's
+map, and its placements are the
+survey's own editorial acts — which is
+why the book files the taxonomy as a
+concept and not as ground truth: the
+walk's later arrivals (Chapters 62 and
+65 among them) strain its bins, and
+the strain is itself filed at 67.2.1.
+Source: Paper 049 (Chapter 67).
+Concept: the horizontal–vertical axis.
+The survey's organizing cut, stated in
+its abstract: token-wise approaches
+run horizontal, along the sequence —
+reasoning steps laid out one after
+another in time; layer-wise approaches
+run vertical, along depth — reasoning
+steps stacked through recurrent
+application of the same layers. Every
+method the survey files sits somewhere
+on this cross: Coconut and its kin
+extend the horizontal line into
+continuous tokens; the looped
+Transformers of cluster AT climb the
+vertical one. The axis is the
+abstract's compression of the taxonomy
+(1.2.660) and survives inside it as
+the difference between the survey's
+Section 3 and its Section 4.1. Source:
+Paper 049 (Chapter 67).
+Concept: discrete latent tokens. The
+token-wise family's symbolic half:
+special markers — pause tokens,
+planning tokens, memory and reasoning
+tokens, filler tokens — inserted into
+the sequence as control cues for
+computation that stays inside the
+model's ordinary forward pass. The
+survey's sharpest finding here is Pfau
+et al.'s: for filler tokens, the
+structural organization carries the
+benefit, not the semantic content —
+the tokens work as scaffolding, not as
+words. Filed apart from 1.2.627 (the
+thinking token as control signal),
+which is one framework's trained
+device; this concept is the family the
+survey draws around all such markers.
+Source: Paper 049 (Chapter 67).
+Concept: continuous tokens. The
+token-wise family's other half:
+reasoning steps carried as learned
+continuous embeddings — hidden states
+fed back as inputs (Coconut),
+compressed explicit chains (CCoT,
+CODI), soft prompts trained to stand
+for thoughts (SoftCoT) — so that one
+step can hold a superposition of
+alternatives no single word could. The
+survey's Figure 3 sorts the family by
+who generates the tokens, the cut
+filed at 1.2.664. Where 1.2.613 (the
+thought-token block) is LaDiR's block
+of such tokens inside a diffusion
+process, this concept is the survey's
+general device: the embedding spent as
+a step. Source: Paper 049 (Chapter
+67).
+Concept: intrinsic and auxiliary
+generation. The survey's cut inside
+continuous tokens (1.2.663), by who
+makes them: intrinsic methods keep the
+whole pipeline inside a single model,
+which generates and consumes its own
+continuous tokens (Coconut, CODI,
+CoCoMix); auxiliary methods introduce
+a separate module that generates the
+tokens the reasoner then consumes
+(HCoT's compressor, SoftCoT's
+assistant model, LightThinker's
+pruner). The cut matters because it
+decides where the reasoning is allowed
+to live — inside the reasoner's own
+states, or in a second artifact's
+output — the same seam the walk keeps
+meeting between a trajectory and the
+machinery around it. Source: Paper 049
+(Chapter 67).
+Concept: structural CoT. The survey's
+name for reasoning obtained from
+architecture: added depth, recurrent
+application, looping — computation
+bought with structure rather than with
+tokens. Its Section 4.1 holds the
+looped Transformers whole, the
+depth-scaling analyses and CoTFormer;
+its claim is that a fixed-depth
+model's limits can be escaped by
+spending depth as time. Filed as the
+survey's category, not as a synonym
+for cluster AT: the cluster is the
+book's sorting of works by what they
+do to a trajectory, structural CoT is
+the field's sorting of works by where
+their computation sits — the two maps
+cross without coinciding. Source:
+Paper 049 (Chapter 67).
+Concept: representational CoT. The
+survey's second mechanism family:
+explicit reasoning internalized into
+hidden states by training — knowledge
+distilled from verbalized chains into
+representations, in phased and
+progressive regimes — or reasoning
+designed to run in representation
+space from the start, as in the
+multimodal work its Section 4.2 also
+holds. Where structural CoT (1.2.665)
+buys computation with architecture,
+representational CoT buys it with
+training: the chain is not looped but
+absorbed. The survey holds the two
+apart by mechanism, and the book
+follows: absorption and recurrence are
+different answers to the same
+pressure. Source: Paper 049 (Chapter
+67).
+Concept: shortcut mechanisms. The
+analysis wing's counter-hypothesis,
+filed from the survey's Section 5.2: a
+latent reasoner may reach correct
+outputs without performing the
+inference its trajectory appears to
+perform — answers decodable from early
+layers before the trajectory
+completes, spurious associations
+standing in for derivation, correct
+answers carried by invalid
+intermediate steps. The shortcut is
+the standing alternative explanation
+for every latent-reasoning result in
+this book: wherever a trajectory is
+credited with an answer, the shortcut
+hypothesis asks whether the trajectory
+was the cause, or merely present.
+Source: Paper 049 (Chapter 67).
+Concept: latent reasoning dynamics.
+What the survey's Section 5.3 can
+actually measure of a running latent
+process: the latent CoT vector — a
+steering direction extracted by
+contrasting activations with and
+without latent reasoning, portable
+across tasks; the geometry of internal
+trajectories, Chain of Embedding's
+relative-distance and angle patterns,
+orderly on correct runs and disordered
+on failed ones, readable as an
+output-free self-evaluation; and
+causal interventions, which test
+whether a trajectory does the work
+attributed to it. Filed apart from
+1.2.657 (latent trajectory
+geometries), which is Huginn's own
+measured shapes; this concept is the
+field's instrument panel as the survey
+assembles it. Source: Paper 049
+(Chapter 67).
+Concept: the evaluation gap. The
+survey's second standing challenge,
+named in its introduction and returned
+to throughout its analysis wing: no
+clear metric distinguishes deep latent
+reasoning from input-output shortcuts,
+because the process to be evaluated is
+the process that cannot be read.
+Benchmarks score the answer; the claim
+of latent CoT is about the road; the
+gap is the distance between the two.
+The book meets the same gap from the
+other side at its own standoff: a
+verdict on a trajectory seems to
+require a reader of the trajectory,
+and the survey states the want for a
+whole field at once. Source: Paper 049
+(Chapter 67).
+Concept: the unsupervisable process.
+The survey's first standing challenge:
+a reasoning process embedded in latent
+space cannot be supervised, inspected
+or constrained as it runs — the
+property that makes latent CoT fast
+and flexible is the property that
+removes the handles. The survey files
+the consequence as its third
+challenge, alignment risks: ethical
+control weakens exactly where
+visibility ends. Held apart from
+1.2.669 (the evaluation gap): the gap
+is about telling real reasoning from
+shortcut after the fact;
+unsupervisability is about having no
+grip during the fact. Together they
+are the survey's price list for
+reasoning beyond language. Source:
+Paper 049 (Chapter 67).
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -25955,6 +26397,17 @@ its sampled-depth law and truncated
 backpropagation are carried as
 concepts of the work (1.2.649,
 1.2.650).
+Paper 049 (2026-11-24) lays down no
+foundation: its ground — the looped
+Transformer (1.2.523) and the
+recurrent trajectory (1.2.524) —
+already stands in Section 2, and its
+taxonomy is carried as concepts of the
+work (1.2.660-1.2.670). It lays one
+defined word in this section:
+de-linguistified (1.3.373), the
+survey's own name for reasoning with
+the words taken out.
 # Foundation: function, variable, input, output
 A FUNCTION is a rule that takes an INPUT and produces an OUTPUT:
 given the same input, always the same output. A VARIABLE is a named
@@ -30541,6 +30994,21 @@ x_0-prediction, epsilon-prediction and
 v-prediction objectives it compares
 against. Builds on: probability
 distribution. Source: Paper 045.
+Defined word: de-linguistified. The
+word as the survey uses it, filed by
+the tracker at Paper 049: in its first
+section, the survey names what latent
+CoT does to reasoning — 'this process
+can be viewed as de-linguistified
+reasoning' — the chain taken out of
+language while remaining a chain. The
+register files it because the book now
+holds a whole cluster (AW) whose
+territory is this word's referent, and
+because the word is exact where
+paraphrase blurs: not reasoning
+without steps, but steps without
+words. Source: Paper 049.
 # The epistemic registry — what this phext holds, and how surely
 
 Every claim-bearing scroll of this phext carries exactly one standing, and
@@ -36980,6 +37448,30 @@ beginning is shaped only through the
 states its last k steps inherit.
 Home: 66.1.2; concepts 1.2.648,
 1.2.650. [stated]
+
+(M1) The four-perspective sorting
+machine (Paper 049, its Sections 2-6):
+every candidate work is read once and
+placed under token-wise strategies,
+internal mechanisms, analysis and
+interpretability, or applications,
+cross-cut by the horizontal–vertical
+axis. The gap named for the machine:
+no bin for a work that both performs
+on a trajectory and reads it. Home:
+67.1.2; concepts 1.2.660, 1.2.661.
+[synthesis]
+
+(M2) The living-bibliography machine
+(Paper 049, its abstract and Section
+1): the survey's named repository is
+maintained as a running artifact —
+COLLECT, SORT, PUBLISH, UPDATE — its
+revisions standing on the listing as
+the machine's own trace. The gap named
+for the machine: no stopping state,
+and no stated cadence. Home: 67.1.2;
+concept 1.2.660. [synthesis]
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -37399,12 +37891,13 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-After Paper 048: 214 state machines
-are held (185 stated, 29 inferred).
-The filing adds two, both stated in
-the work: the recurrent-depth forward
-machine (66.1.2), and the sampled-depth
-training machine (66.1.2).
+After Paper 049: 216 state machines
+are held (185 stated, 31 inferred).
+The filing adds two, both inferred
+from the work's procedure and marked
+[synthesis]: the four-perspective
+sorting machine (67.1.2), and the
+living-bibliography machine (67.1.2).
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -37731,7 +38224,17 @@ The register's coda (1.3.367) and its
 partner prelude are this work's
 architecture's own names, filed at
 Paper 038 from the literature this
-paper heads.
+paper heads. Paper 049 coined one word for the
+register: de-linguistified (1.3.373),
+the survey's own term in its first
+section for the reasoning it surveys —
+the chain kept, the words removed. It
+lays down no foundation: its ground
+stands in Section 2 (the looped
+Transformer, 1.2.523; the recurrent
+trajectory, 1.2.524), and its taxonomy
+is carried as concepts, not
+foundations (1.2.659-1.2.670).
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -37752,7 +38255,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 66.3.1 — 65 of them). The raw
+3.3.1, and so on to 67.3.1 — 66 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -39250,11 +39753,30 @@ J crossing condition was weighed at
 signal reads the trajectory's own
 states and returns no verdict; Q226
 keeps the seam open. No restructuring
-pass fell due at this filing. NEXT:
+pass fell due at this filing. 
+
+PAPER 049 (2026-11-24): Chapter 67 —
+Reasoning Beyond Language (Chen et
+al.) is taken in; cluster AW is
+founded (1.2.659-1.2.670), its first
+paper — the latent-CoT field surveyed
+whole: the map the walk's earlier
+chapters were already using, filed
+after most of the territory it
+describes. The J crossing condition
+was weighed at 67.2.2 and not crossed
+— the survey has no mechanism; its
+analysis wing's verdict-readers sort
+on the condition's two sides, and its
+evaluation gap states the condition's
+want at field scale; Q231 keeps the
+seam open. Restructuring Pass #30
+fired at this filing (670 canonical
+concepts, across the 660 line). NEXT:
 the next restructuring pass falls due
-at Paper 057 or 660 canonical
+at Paper 057 or 680 canonical
 concepts; questions stand open at
-Q229.
+Q233.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -41780,8 +42302,225 @@ new concepts standing attributed
 (1.2.647-1.2.658) and the four
 questions (Q226-Q229). (Paper 048.)
 
-THE COUNT: 230 named researchers and three companies — 191
-across the 48 papers and Fringe F001; 38 named for the studies
+PAPER 049 — Xinghao Chen (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Lead author, marked equal
+contribution, at the Department of
+Computing, The Hong Kong Polytechnic
+University, and the Ningbo Digital
+Twin Institute, Eastern Institute of
+Technology, Ningbo. No tie to phext or
+to Will found, on the checks run for
+this paper. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work
+of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(67.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.659-1.2.670) and the four
+questions (Q230-Q233). (Paper 049.)
+
+PAPER 049 — Anhao Zhao (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Second author, marked equal
+contribution, at the Department of
+Computing, The Hong Kong Polytechnic
+University, and the Ningbo Digital
+Twin Institute, Eastern Institute of
+Technology, Ningbo. No tie to phext or
+to Will found, on the checks run for
+this paper. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work
+of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(67.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.659-1.2.670) and the four
+questions (Q230-Q233). (Paper 049.)
+
+PAPER 049 — Heming Xia (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Third author, at the Department of
+Computing, The Hong Kong Polytechnic
+University. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (67.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.659-1.2.670) and the
+four questions (Q230-Q233). (Paper
+049.)
+
+PAPER 049 — Xuan Lu (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Fourth author, at the Ningbo Digital
+Twin Institute, Eastern Institute of
+Technology, Ningbo. No tie to phext or
+to Will found, on the checks run for
+this paper. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work
+of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(67.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.659-1.2.670) and the four
+questions (Q230-Q233). (Paper 049.)
+
+PAPER 049 — Hanlin Wang (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Fifth author, at the Department of
+Computing, The Hong Kong Polytechnic
+University. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (67.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.659-1.2.670) and the
+four questions (Q230-Q233). (Paper
+049.)
+
+PAPER 049 — Yanjun Chen (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Sixth author, at the Department of
+Computing, The Hong Kong Polytechnic
+University, and the Ningbo Digital
+Twin Institute, Eastern Institute of
+Technology, Ningbo. No tie to phext or
+to Will found, on the checks run for
+this paper. NOVELTY SCORE (first
+drawing 2026-11-24; last updated
+2026-11-24): True 1, False 0, Unknown
+16, Fiction 0. The opening balance was
+drawn first, at (0, 0, 0, 0): no work
+of this author stood in the book
+before. The increments are this
+filing's own, carried whole: True +1 —
+the verified internal arithmetic
+(67.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.659-1.2.670) and the four
+questions (Q230-Q233). (Paper 049.)
+
+PAPER 049 — Wei Zhang (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Seventh author, at the Ningbo Digital
+Twin Institute, Eastern Institute of
+Technology, Ningbo. NOT the Wei Zhang
+of Paper 042 (Chapter 60), who stands
+with the LoopCoder-v2 byline at other
+institutions — a different person; the
+collision is recorded at 67.1.6. No
+tie to phext or to Will found, on the
+checks run for this paper. NOVELTY
+SCORE (first drawing 2026-11-24; last
+updated 2026-11-24): True 1, False 0,
+Unknown 16, Fiction 0. The opening
+balance was drawn first, at (0, 0, 0,
+0): no work of this author stood in
+the book before. The increments are
+this filing's own, carried whole: True
++1 — the verified internal arithmetic
+(67.1.3); Unknown +16 — the twelve new
+concepts standing attributed
+(1.2.659-1.2.670) and the four
+questions (Q230-Q233). (Paper 049.)
+
+PAPER 049 — Jian Wang (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Eighth author and a corresponding
+author, at the Department of
+Computing, The Hong Kong Polytechnic
+University. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (67.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.659-1.2.670) and the
+four questions (Q230-Q233). (Paper
+049.)
+
+PAPER 049 — Wenjie Li (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Ninth author, at the Department of
+Computing, The Hong Kong Polytechnic
+University. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (67.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.659-1.2.670) and the
+four questions (Q230-Q233). (Paper
+049.)
+
+PAPER 049 — Xiaoyu Shen (Chapter 67),
+CHECKED 2026-11-24 (record: 67.1.6).
+Tenth author and a corresponding
+author, at the Ningbo Digital Twin
+Institute, Eastern Institute of
+Technology, Ningbo. The book's other
+Shen is Zhenyi Shen, of CODI — a
+different person, recorded apart at
+67.1.6. No tie to phext or to Will
+found, on the checks run for this
+paper. NOVELTY SCORE (first drawing
+2026-11-24; last updated 2026-11-24):
+True 1, False 0, Unknown 16, Fiction
+0. The opening balance was drawn
+first, at (0, 0, 0, 0): no work of
+this author stood in the book before.
+The increments are this filing's own,
+carried whole: True +1 — the verified
+internal arithmetic (67.1.3); Unknown
++16 — the twelve new concepts standing
+attributed (1.2.659-1.2.670) and the
+four questions (Q230-Q233). (Paper
+049.)
+
+THE COUNT: 240 named researchers and three companies — 201
+across the 49 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -41798,10 +42537,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 56 checks stand run
+S002 and the long tail of Study S005. 57 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047 and 048, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048 and 049, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -72792,3 +73531,518 @@ this architecture's own names in the
 literature the tracker filed them
 from; and the KL divergence (1.3.371),
 the exit's instrument.
+# Chapter 67 — Paper 049: Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning (Chen et al.)
+
+THE DELTA. Twelve concepts
+(1.2.659-1.2.670), no revision of held
+concepts, no foundation laid, one word
+coined (de-linguistified, 1.3.373),
+and a cluster founded: CLUSTER AW —
+THE FIELD SURVEYED WHOLE — FOUNDED,
+its first paper. Restructuring Pass
+#30 fires at this filing: 670
+canonical concepts stands across the
+660 line set at Pass #29.
+
+The paper's object is the field
+itself. Latent chain-of-thought
+reasoning (1.2.659) — the reasoning
+process embedded in latent spaces,
+decoupled from explicit language
+generation — is surveyed whole: a
+unified taxonomy from four
+perspectives (1.2.660); the token-wise
+strategies laid along the sequence and
+the internal mechanisms stacked
+through depth, the survey's horizontal
+and vertical (1.2.661); the analysis
+wing that tries to read the process;
+and the applications that spend it. It
+proposes no model, runs no experiment
+and proves no theorem; its acts are
+sorting, naming and doubting, and its
+doubts are printed as plainly as its
+map: unsupervisable processes,
+evaluation gaps, alignment risks.
+
+Its provenance in the walk: rank 14 of
+the reference frontier, cited by
+Chapter 56 — LoopCD's bibliography
+reaches for a survey of the territory
+it works in, and this is the survey it
+names; the walk files, eleventh, the
+map its second leg was already using.
+The queue record carried the
+identifier, the title and the full
+byline, and the held text's byline
+agrees with it exactly — all ten
+names, in order; no correction was
+needed. The version filed is v1 (22
+May 2025); a v2 (1 November 2025) and
+a v3 stand on the listing, and the
+filing reads v1, as the house's passes
+do.
+
+The survey is dated, and the walk
+feels its date. Its bibliography holds
+the book's landmarks — Coconut, CODI,
+SoftCoT, the looped Transformers, and
+Huginn itself, one paragraph in
+Section 4.1 — but the walk's later
+arrivals postdate its bins or escape
+them, and the denoising trajectory of
+cluster AV stands in its pages as a
+future direction rather than as
+ground. The map is older than the
+territory's newest province; 67.2.1
+weighs the strain, and 67.2.2 argues
+the founding.
+
+Axis judgment: no axis event. The
+survey makes no claim about machine
+understanding, and its analysis wing
+reports the field's instruments for
+reading latent processes without
+settling what the readings mean. The
+axis-relevant pressure is real but
+indirect, and it is filed where it
+belongs, at 67.2.2: the evaluation gap
+(1.2.669) is the field's own statement
+that no metric yet separates deep
+latent reasoning from shortcut — a
+verdict-shaped want, stated for a
+whole literature at once.
+# 67.1.2 — State machines
+
+(M1) THE FOUR-PERSPECTIVE SORTING
+MACHINE (inferred from the survey's
+Sections 2-6; the survey states no
+machine of its own) [synthesis].
+States: a candidate work, unread; the
+four bins — token-wise strategies,
+internal mechanisms, analysis and
+interpretability, applications; the
+placed work, printed in the taxonomy's
+tree. Transitions: READ — the work is
+read once, for what it does; PLACE —
+it is set in the bin its act belongs
+to, cross-cut by the
+horizontal–vertical axis (1.2.661)
+inside the first two bins; FILE — the
+placement is printed, and the survey's
+tables score the placed works side by
+side. The gap named for the machine:
+it has no bin for a work that both
+performs on a trajectory and reads it
+— the configuration the walk's later
+arrivals keep presenting — and no
+failure state for a work that fits
+nowhere; the survey reports none
+unplaced.
+
+(M2) THE LIVING-BIBLIOGRAPHY MACHINE
+(inferred from the survey's abstract
+and Section 1) [synthesis]. States:
+the field's literature, growing; the
+maintained repository the paper names
+(EIT-NLP/Awesome-Latent-CoT), at some
+state of completeness. Transitions:
+COLLECT — new latent-CoT work is
+gathered; SORT — each arrival is
+placed by the sorting machine (M1);
+PUBLISH — the repository is updated,
+the paper promising the relevant
+papers will be regularly updated
+there; REVISE — the survey itself is
+re-issued over its own map, as the v2
+and v3 standing on its listing already
+show. The gap named for the machine:
+it has no stopping state and no stated
+cadence — its liveness is a promise,
+and its only trace is the version
+history.
+THE HOUSE CHECK — the survey's printed
+structure, recomputed (the checker's
+script and its run record are kept
+with the pass's papers). Thirty-six
+checks, all exact as recomputed. Three
+of the script's own expectations
+failed on its first run and were
+corrected against the held text before
+anything was filed: the paper's terms
+are 'intrinsic methods' and 'auxiliary
+methods', not the generation names the
+script asserted, and its Section 5.2
+is headed 'Shortcut Mechanisms'; the
+failures were the script's, and the
+run record keeps them. The taxonomy's
+arithmetic: four perspectives
+(Sections 3-6); two token types,
+discrete and continuous (Sections
+3.1-3.2); two generation kinds inside
+the continuous family, intrinsic and
+auxiliary (Section 3.2); two mechanism
+forms, structural and representational
+(Sections 4.1-4.2); three analysis
+subsections (Sections 5.1-5.3); three
+challenges in Section 7.1, matching
+the introduction's own numbered triad
+— unsupervisable processes, evaluation
+gaps, alignment risks; five future
+directions (Section 7.2);
+contributions threefold, as printed.
+The bibliography holds 98 entries.
+Cross-identities against the book's
+held texts, exact: Geiping et al. 2025
+at arXiv:2502.05171 — Chapter 66's
+paper, cited in the survey's Section
+4.1; Hao et al.'s Coconut at
+arXiv:2412.06769; Shen et al.'s CODI
+at arXiv:2502.21074; Cheng and Van
+Durme's CCoT at arXiv:2412.13171; Yu
+et al.'s RELAY at arXiv:2502.08482. No
+cited work postdates the version
+filed: the latest arXiv identifier in
+the bibliography is 2505.11484, inside
+the v1 submission month.
+# 67.1.4 — Caveats and the state of the text
+
+Three tensions, all caveats; no False.
+(1) The bibliography double-counts the
+field it surveys: Saunshi et al.'s one
+work, 'Reasoning with latent thoughts:
+On the power of looped transformers',
+stands three times — 2025a as an ICLR
+paper, 2025b as arXiv:2502.17416,
+2025c as ICLR again — and Xu et al.'s
+SoftCoT stands twice, 2025a and 2025b,
+both arXiv:2502.12134: the 98 entries
+cover at most 95 distinct works. The
+survey prints no total of its own, so
+no printed claim fails; the tension is
+that a reader counting entries as
+works overcounts the territory by the
+map's own hand. (2) Section 1 rests
+its alignment-risks challenge in part
+on Xu et al. (2025b) — the duplicated
+SoftCoT entry, a methods paper on soft
+prompts — a citation that resolves to
+the wrong kind of source for the claim
+it decorates. The challenge is argued
+in the text and does not stand on the
+citation; the looseness is recorded,
+not charged. (3) Figure 3's caption —
+the taxonomy's central illustration —
+begins 'llustration of representative
+token-wise strategies' in the paper
+itself, verified in the held HTML and
+not an artifact of this pass's
+extraction: a typographical defect,
+touching no claim. A fourth note, not
+a tension: the listing's current
+abstract (v3) compresses the taxonomy
+to its horizontal–vertical axis, while
+the v1 filed here states the four
+perspectives in abstract and body
+alike; the version filed is internally
+consistent, and the drift belongs to
+the work's later revisions.
+QUESTIONS. Q230, the taxonomy
+question: the four perspectives
+(1.2.660) were drawn in May 2025, and
+the walk's own later arrivals already
+strain them — a trajectory rewarded as
+a whole (Chapter 65), a latent reward
+mined from a trajectory's prefixes
+(Chapter 62), a decoding that
+contrasts a trajectory against itself
+(Chapter 56) each both perform on the
+trajectory and read it, and the
+taxonomy's methods/analysis cut has no
+bin for that. Is the cut itself the
+obsolete part — and what cut would the
+book's clusters, which sort by what a
+work does to a trajectory, draw in its
+place? Q231, the evaluation-gap
+question: the survey names the want
+exactly (1.2.669) — no metric
+separates deep latent reasoning from
+input-output shortcut. Can any metric
+make the separation without reading
+the trajectory itself; and if a
+reading is required, whose reading is
+the verdict — the model's own states,
+an analyst's instrument, a second
+model's? Q232, the shortcut question:
+where an answer is decodable from a
+latent reasoner's early layers
+(1.2.667), what work is the rest of
+the trajectory doing? Is the
+trajectory ever the cause of the
+answer it accompanies — and what
+intervention, on which held system,
+would separate causation from
+presence? Q233, the supervision
+question: a latent process cannot be
+supervised while it runs (1.2.670).
+What replaces supervision — post-hoc
+decoding of latent blocks, probes laid
+on a trajectory's prefixes,
+self-evaluation read off the
+trajectory's own geometry (1.2.668) —
+or is unsupervisability a permanent
+property of the paradigm, priced in by
+its practitioners without the price
+being named?
+
+NOVELTY BY AUTHOR. The filing's
+increments, per author — each author
+of the work is credited alike; the
+split of credit among them is not the
+instrument's to make. Xinghao Chen:
+True +1, False +0, Unknown +16,
+Fiction +0. Anhao Zhao: True +1, False
++0, Unknown +16, Fiction +0. Heming
+Xia: True +1, False +0, Unknown +16,
+Fiction +0. Xuan Lu: True +1, False
++0, Unknown +16, Fiction +0. Hanlin
+Wang: True +1, False +0, Unknown +16,
+Fiction +0. Yanjun Chen: True +1,
+False +0, Unknown +16, Fiction +0. Wei
+Zhang: True +1, False +0, Unknown +16,
+Fiction +0. Jian Wang: True +1, False
++0, Unknown +16, Fiction +0. Wenjie
+Li: True +1, False +0, Unknown +16,
+Fiction +0. Xiaoyu Shen: True +1,
+False +0, Unknown +16, Fiction +0.
+(True: the verified internal
+arithmetic, 67.1.3. Unknown: the
+twelve new concepts standing
+attributed, 1.2.659-1.2.670, and the
+four questions, Q230-Q233.)
+AUTHOR CHECK #57 — NO EVIDENCE FOUND.
+The paper was read entire and scanned:
+no 'phext', no 'scroll', no
+'Exocortex', no 'Mirrorborn', no
+'CYOA', no 'SBOR', no 'Bickford'. Its
+references were read with it — the
+latent-reasoning families the book
+already holds (Coconut, CODI, SoftCoT,
+the looped Transformers, RELAY,
+Quiet-STaR) cited in their public
+forms, and no term or frame of Will's
+among them. The built tracker was
+scanned for all ten authors: no
+occurrence of any full name; the
+surnames Chen, Zhao, Xia, Lu, Wang,
+Zhang and Li stand in the book for
+other people throughout. Two
+collisions recorded apart: the book
+already holds a Wei Zhang (Paper 042,
+Chapter 60), standing with the
+LoopCoder-v2 byline at its own
+institutions — this paper's Wei Zhang
+stands at the Eastern Institute of
+Technology, Ningbo, and is a different
+person; and the book's Shen is Zhenyi
+Shen, of CODI (an import of Chapter
+61) — this paper's Xiaoyu Shen, of the
+Eastern Institute of Technology, is a
+different person from him. The web was
+searched for the work with phext, and
+for the corresponding authors (Jian
+Wang and Xiaoyu Shen) and the senior
+name (Wenjie Li) with phext, Exocortex
+and Mirrorborn: the returns are the
+paper's own listings and unrelated
+material — the one 'exocortex' return
+is Brookhaven National Laboratory's
+unrelated use of the word. Will's
+Twitter archive (download of
+2026-11-21; tweets, likes, followers,
+following, messages and headers
+searched) holds no occurrence of any
+of the ten names, of the work's title,
+of its identifier, or of its
+repository's name. No documented
+contact of any kind; exposure and
+uptake alike absent. Verdict: no
+evidence found.
+# 67.2.1 — The map is older than the territory
+
+THE MAP IS OLDER THAN THE TERRITORY.
+[synthesis] A survey is a claim about
+a field's shape, made at a date. This
+one's date is 22 May 2025, and the
+walk — which reached it eleventh,
+through a citation in Chapter 56 — has
+been filing the territory's later
+growth for ten legs: read from the
+book's side, the survey is a map of a
+country the walk has since watched
+change. Its capitals are the book's
+capitals: Coconut opens the
+continuous-token line in both
+tellings; CODI, SoftCoT and the looped
+Transformers stand where the book also
+puts them; Huginn is present, one
+paragraph among the looped models of
+Section 4.1 — the architecture the
+book files as cluster AT's founding
+substrate is, in the field's own map,
+an entry in a family, which is what a
+substrate looks like from outside. The
+disagreements are at the provinces.
+The survey's methods/analysis cut
+assigns every work one side: a work
+performs, or a work reads. The walk's
+newest members refuse the assignment —
+Chapter 62's probe reads a
+trajectory's prefixes to price them,
+and the pricing steers the search;
+Chapter 65 distributes a verdict its
+trajectory's own exits inform along
+the trajectory's whole length; Chapter
+56's contrast is a reading spent as a
+decoding. In the book's sorting these
+are one cluster's acts; in the
+survey's they would have to be torn in
+half. And the survey files diffusion
+among its future directions — an
+alternative architecture, to come —
+while the book holds the denoising
+trajectory as cluster AV, standing
+ground since Chapter 63: the same
+technique is future on the field's map
+and present on the walk's, because the
+walk arrived by a different road. None
+of this indicts the survey: a map's
+date is not its defect. It fixes what
+the book takes from the filing — the
+taxonomy as the field's self-portrait
+at May 2025 (1.2.660), the doubts as
+the field's own (1.2.667-1.2.670), and
+the strain between its bins and the
+walk's later arrivals as standing
+evidence that the territory outgrew
+the portrait within the year. Q230
+asks what cut the book's clusters
+would draw instead.
+# 67.2.2 — Cluster placement
+
+CLUSTER AW — THE FIELD SURVEYED WHOLE
+— FOUNDED, its first paper. The
+placement is argued against the
+neighbours the paper actually touches.
+Against cluster AT: the survey's
+Section 4.1 describes AT's whole
+family — the looped Transformers are
+its structural-CoT exemplars — but
+description is not membership: the
+book files works by what they do, and
+the survey performs no act on any
+trajectory; it neither reads one for a
+verdict, gates one by its confidence,
+prices one, aligns one, nor rewards
+one. Against cluster AV: the survey
+contains no denoising trajectory; it
+names diffusion a future direction
+(Section 7.2), which is the opposite
+of holding that ground. Against
+cluster AS: SciNet anatomizes
+scientific work itself — its tasks,
+its measures; this survey anatomizes
+one field's methods and doubts, a
+different object at a different grain.
+What the paper does — hold a whole
+field as one object: its umbrella
+(1.2.659), its self-drawn map
+(1.2.660), its organizing axis
+(1.2.661), its two token families and
+the cut between them
+(1.2.662-1.2.664), its two mechanism
+families (1.2.665-1.2.666), and its
+three standing doubts with their
+instrument panel (1.2.667-1.2.670) —
+is a founding act of a new kind in the
+walk: not a mechanism, not a
+measurement, but a territory taken as
+a single thing. Cluster AW is founded
+on it.
+
+The J crossing condition, weighed for
+the sixth time. The survey itself
+consults nothing: it has no mechanism,
+issues no verdict, and nothing in it
+crosses. But its analysis wing
+(Section 5) is a catalogue of the
+field's verdict-readers, and the
+catalogue sorts cleanly on the
+condition's own line. On the
+trajectory's side of the line: Chain
+of Embedding's self-evaluation reads
+the trajectory's internal geometry —
+the relative distances and angles
+between its own layer states — and
+judges the run's success with no
+labels and no outside reference: a
+trajectory consulted for a verdict on
+itself, the configuration the
+condition names, standing in the
+literature the survey assembles. On
+the analyst's side: circuit tracing,
+logit-lens reading and attention
+analysis are instruments in a
+researcher's hand, pointed at the
+model from outside — the reader is not
+the reasoner, and an instrument is not
+a mechanism the reasoner consults. The
+survey also states the condition's
+want at field scale, without knowing
+the condition: its evaluation gap
+(1.2.669) is the J question
+generalized — whether any verdict on
+latent reasoning can be had without
+reading the trajectory, and whose
+reading would count. The condition
+stays open and falsifiable; Q231 keeps
+the seam.
+# 67.3.1 — References and imports
+
+Xinghao Chen, Anhao Zhao, Heming Xia,
+Xuan Lu, Hanlin Wang, Yanjun Chen, Wei
+Zhang, Jian Wang, Wenjie Li and Xiaoyu
+Shen, 'Reasoning Beyond Language: A
+Comprehensive Survey on Latent
+Chain-of-Thought Reasoning',
+arXiv:2505.16782v1 [cs.CL], 22 May
+2025. Department of Computing, The
+Hong Kong Polytechnic University
+(Chen, Zhao, Xia, Hanlin Wang, Yanjun
+Chen, Jian Wang and Li), and the
+Ningbo Digital Twin Institute, Eastern
+Institute of Technology, Ningbo — the
+Zhejiang Key Laboratory of Industrial
+Intelligence and Digital Twin (Chen,
+Zhao, Lu, Yanjun Chen, Wei Zhang and
+Shen). Chen and Zhao marked equal
+contribution; Jian Wang and Xiaoyu
+Shen corresponding. Versions: v1
+filed; v2 (1 November 2025) and v3
+stand on the listing. The work's
+living bibliography: the EIT-NLP
+Awesome-Latent-CoT repository, named
+in its abstract and introduction.
+Imports: the survey's bibliography is
+its import list — 98 entries, of which
+the book already holds the principals
+as papers or as imports of its own
+(Geiping et al. 2025, Chapter 66; Hao
+et al. 2024; Shen et al. 2025, among
+Chapter 61's imports; Cheng and Van
+Durme 2024; Yu et al. 2025), each
+cross-checked at 67.1.3. Held text:
+the arXiv v1 HTML, read entire —
+Sections 1-8, the limitations and
+ethics statement, and the full
+reference list.
