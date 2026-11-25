@@ -25,7 +25,7 @@ import sys
 sys.path.insert(0, os.path.expanduser("~/workspace/phext"))
 from parse_phext import parse  # noqa: E402
 
-EXPECTED_SHA = "cc7270697ef457023939b4cbe6ec075a478cefc1e0795b6b34fce6f841ed1b8c"
+EXPECTED_SHA = "de937d4bc584db6a7bc5a83f88036a24bf8c3662eb11632ee0a424e12f2827b4"
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 STATUS_OF_BASIS = {
@@ -2448,6 +2448,70 @@ OVERRIDES = {
         "documentation and independent walkthroughs, the "
         "second the collective's public record entire)",
     ),
+    "1.1.1/1.1.1/84.1.3": (
+        "True",
+        "verified",
+        "The house check for Paper 066, run by Emise 2026-11-25: "
+        "the work's claims recomputed against the held artifact "
+        "itself -- the HumanEvalPlus dataset in the two states "
+        "bracketing the version of record -- by declaration "
+        "through the house pre-processor's check harness "
+        "(p066.check -- thirty-five declarations, thirty-five "
+        "pass: the artifact census entire, 164 tasks with their "
+        "nine keys; base inputs summing 1,570, averaging "
+        "9.5732, median 7, min 1, max 105; plus inputs summing "
+        "123,741 in the state packed 2023-09-30 and 123,739 in "
+        "the state packed 2023-11-13, median 974, min 2, max "
+        "1,000 in both; totals 125,311 and 125,309, averages "
+        "764.0915 and 764.0793, median 982.5, min 12, max "
+        "1,100; the contract markers counted present in all "
+        "164 rows in both states against the printed 83; the "
+        "defect arithmetic 5 + 10 + 3 = 18 of 164 (11.0 "
+        "percent); the population 18 + 8 = 26; the ratios 47.5 "
+        "and 79.6; the three printed percentages that "
+        "recompute exactly, 18.54, 17.57 and 14.08 percent; "
+        "and the two commercial percentages that do not, 13.39 "
+        "and 13.80 against the printed 12.6 and 13.1) -- as "
+        "recorded at 84.1.3, where no model was run from this "
+        "desk and every score the work exists to produce "
+        "stands attributed, the unrecomputable up-to maxima, "
+        "the stray 774.8, the contract gap and the mini "
+        "suite's drift carried as caveats at 84.1.4 with the "
+        "declarations stating the recomputations, and the "
+        "hand work (the artifact census census_artifact.py -- "
+        "the dataset counts the declarations read, run "
+        "against both held states; the Table 3 analysis "
+        "table3_analysis.py over the hand-extracted tables; "
+        "the fallback table extraction extract_tables.py, "
+        "the pre-processor's own extraction returning empty "
+        "cells on this paper's HTML; the check harness's "
+        "jsonl-intfield counting string-encoded integers "
+        "rather than JSON numbers, probe-verified on the "
+        "node) is recorded as hand work",
+    ),
+    "1.1.1/1.1.1/84.1.6": (
+        "True",
+        "verified",
+        "The author check for Paper 066, run by Emise "
+        "2026-11-25 under charter rule 15: the held paper "
+        "text scanned entire (59,508 characters; no 'phext', "
+        "'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', "
+        "'SBOR' or 'Bickford'; 'scroll' and 'coordinate' "
+        "zero times each -- the work contains none of Will's "
+        "terms in any sense); the built tracker scanned for "
+        "all four names (zero each; the surnames crowds -- "
+        "Liu 116 times, Wang 95, Zhang 120, Xia 44 -- every "
+        "one another person or a bibliography byline of "
+        "other works); Will's Twitter archive (export of "
+        "2026-11-21) searched entire as data (77,512 texts; "
+        "all four names, the work's title and 'EvalPlus' "
+        "zero in tweets and likes); the web searched twice, "
+        "the authors with the work and with phext, Bickford "
+        "and Exocortex (no tie in either; the first surfaces "
+        "the paper, its arXiv record and its NeurIPS "
+        "proceedings form, the second the authors' "
+        "institutional pages and the paper's citation wake)",
+    ),
     "1.1.1/1.1.1/1.2.270": (
         "Fiction",
         "construction",
@@ -2781,6 +2845,7 @@ CHAPTER_SOURCE = {
     81: "Paper 063 (O'Brien & Lewis, 'Contrastive Decoding Improves Reasoning in Large Language Models', arXiv:2309.09117v2, submitted 2023-09-17)",
     82: "Paper 064 (Zhu, Zhang, Li, Shi, Duan, Wang, Zhou, Banerjee & Qin, 'Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws', arXiv:2506.18233v3, submitted 2025-06-23)",
     83: "Paper 065 (Gao, Tow, Abbasi, Biderman, Black, DiPofi, Foster, Golding, Hsu, Le Noac'h, Li, McDonell, Muennighoff, Ociepa, Phang, Reynolds, Schoelkopf, Skowron, Sutawika, Tang, Thite, Wang, Wang & Zou, 'A framework for few-shot language model evaluation', the LM Evaluation Harness, Zenodo deposit v0.4.0, DOI 10.5281/zenodo.10256836, deposited 2023-12-04)",
+    84: "Paper 066 (Liu, Xia, Wang & Zhang, 'Is your code generated by ChatGPT really correct? Rigorous evaluation of large language models for code generation', arXiv:2305.01210v3, submitted 2023-05-02)",
     77: "Paper 059 (Karras, Aittala, Kynkäänniemi, Lehtinen, Aila & Laine, 'Guiding a Diffusion Model with a Bad Version of Itself', arXiv:2406.02507v3, submitted 2024-06-04)",
 }
 
@@ -2950,6 +3015,8 @@ def concept_source(scroll_no):
         return "Paper 064 (Zhu, Zhang, Li, Shi, Duan, Wang, Zhou, Banerjee & Qin, 'Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws', arXiv:2506.18233v3, submitted 2025-06-23)"
     if scroll_no <= 827:
         return "Paper 065 (Gao, Tow, Abbasi, Biderman, Black, DiPofi, Foster, Golding, Hsu, Le Noac'h, Li, McDonell, Muennighoff, Ociepa, Phang, Reynolds, Schoelkopf, Skowron, Sutawika, Tang, Thite, Wang, Wang & Zou, 'A framework for few-shot language model evaluation', the LM Evaluation Harness, Zenodo deposit v0.4.0, DOI 10.5281/zenodo.10256836, deposited 2023-12-04)"
+    if scroll_no <= 835:
+        return "Paper 066 (Liu, Xia, Wang & Zhang, 'Is your code generated by ChatGPT really correct? Rigorous evaluation of large language models for code generation', arXiv:2305.01210v3, submitted 2023-05-02)"
     raise ValueError(f"concept_source: no source branch for concept {scroll_no}")
 
 
@@ -3193,6 +3260,9 @@ CLAIM_TIGHTEN = {
     "1.1.1/1.1.1/83.1.1": "Paper 065 delta: the evaluation harness (Gao et al.) -- the Language Model Evaluation Harness filed in itself: the benchmark as a configuration, the model as three requests, the seeded few-shot draw, the length-normalized choice, the decontamination pass, the bootstrap error bar -- seven concepts (1.2.821-1.2.827), no foundation laid, no held concept revised, no word coined, cluster AY extended (its fourth paper; the examination's apparatus, the grader detached from every table and made general), cluster J weighed and not joined (the harness consults the key at grading, after the judged computation ends, never inside it; 1.2.716 remains J's only resident mechanism), Restructuring Pass #38 falling due in this taking-in (the trigger of 820 canonical concepts reached at Paper 064; five merges weighed and held apart, no splits, none retired; next due Paper 070 or 840), two claims by receipt (the house check against the held deposit at 83.1.3 -- twenty-nine declarations, twenty-nine pass; the author check at 83.1.6), queue rank 29 of the reference frontier, leg 26 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
     "1.1.1/1.1.1/83.1.3": "Paper 065 house check: the work's claims recomputed by Emise on 2026-11-25 against the held deposit itself (the Zenodo v0.4.0 zip verified by the record's own md5; twenty-nine declarations through the house pre-processor, twenty-nine pass -- the README's size claims against 67 task directories and 1,459 task names, the tree census closing at 2,442 files, the interface's three requests and the acc_norm line in the code held by hash, GSM8K present and AIME, HumanEval, MBPP and OlympiadBench absent among the 1,501 task files), the artifact census recorded as hand work, no model run from this desk",
     "1.1.1/1.1.1/83.1.6": "Paper 065 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; twenty-three authors new to the book, entered fresh at 1.5.6; Stella Biderman returning from Paper 062, her vector updated not redrawn",
+    "1.1.1/1.1.1/84.1.1": "Paper 066 delta: rigorous evaluation of code generation (Liu, Xia, Wang & Zhang) -- EvalPlus filed in itself: a model that has read the ground truth writes the seed inputs, type-aware mutation grows them a thousand deep inside an input contract, and a differential oracle grades the candidate against the reference implementation itself -- eight concepts (1.2.828-1.2.835), one foundation laid (1.3.379, set cover), no held concept revised, no word coined, cluster AY extended (its fifth paper; the examination's audit of itself, its base key found defective in eighteen places and the field's rankings reversing under depth), the infrastructure founding deferred at Chapter 83 reweighed and declined again (84.2.2), cluster J weighed and not joined (the oracle consults a reference beyond the judged object and spends verdicts, but only after the judged computation ends; the weighing narrows Q288 to the locus; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 070 or 840 concepts), two claims by receipt (the house check against the held artifact at 84.1.3 -- thirty-five declarations, thirty-five pass; the author check at 84.1.6), queue rank 30 of the reference frontier, leg 27 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal",
+    "1.1.1/1.1.1/84.1.3": "Paper 066 house check: the work's claims recomputed by Emise on 2026-11-25 against the held artifact itself (the HumanEvalPlus dataset in the two states bracketing the version of record; thirty-five declarations through the house pre-processor, thirty-five pass -- Table 2's averages recomputed to the decimal from the artifact, the contract markers counted in all 164 rows against the printed 83, the defect arithmetic 5 + 10 + 3 = 18, the population 18 + 8 = 26, three of Table 3's printed percentages exact and the two commercial ones failing), the artifact census and the Table 3 analysis recorded as hand work, no model run from this desk",
+    "1.1.1/1.1.1/84.1.6": "Paper 066 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all four authors new to the book, entered fresh at 1.5.6",
     "1.1.1/1.1.1/50.1.7": "Chapter 50 addendum (2026-11-24): the step for 1.2.460 tightened by Will's ruling of 2026-11-21 -- independent-kernel checking on a post-fix toolchain, not the artifact's own 4.33.1 build or axiom printout; the build leg's clean completion of 2026-11-23 recorded with its evidence; 1.2.460 stands attributed",
 }
 
@@ -3375,6 +3445,8 @@ def override_evidence(coord):
         "1.1.1/1.1.1/82.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's; the built tracker scanned for all nine names -- each zero, the book's Tianyus and Hanwen being other people and 'Duan' and 'Banerjee' absent entire; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, all nine names, the paper's title and 'virtual logic depth' zero in tweets and likes; the web searched twice, the authors with the paper and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/83.1.3": "Emise's own recomputation of 2026-11-25 over the held deposit (the Zenodo deposit of 2023-12-04, zip 1,805,987 bytes, md5 1edd09dc... as the record states, sha256 a0cbd6cd...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), the code files held by their hashes, recorded at 83.1.3 of the built phext",
         "1.1.1/1.1.1/83.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held deposit scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- the last two only in their ordinary field senses, the SCROLLS benchmark and coordinate structure; the built tracker scanned for all twenty-four names -- twenty-three zero, Biderman standing from Paper 062; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, all twenty-four names and the title zero in tweets and likes; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
+        "1.1.1/1.1.1/84.1.3": "Emise's own recomputation of 2026-11-25 over the held artifact (the HumanEvalPlus dataset in two states, 936,426 and 936,549 bytes compressed, sha256 19a24233... and 485e0928...), the declarations run through the house pre-processor's harness (run record checkfile_run.txt), recorded at 84.1.3 of the built phext",
+        "1.1.1/1.1.1/84.1.6": "the checks recorded in the scroll itself, run by Emise 2026-11-25 (the held paper text scanned entire for 'phext', 'phextura', 'Exocortex', 'Mirrorborn', 'CYOA', 'SBOR', 'Bickford', 'scroll' and 'coordinate' -- no term of Will's in any sense; the built tracker scanned for all four names -- zero each, the surnames crowds of other people and bylines entire; Will's Twitter archive of 2026-11-21 searched entire as data -- 77,512 texts, all four names, the title and 'EvalPlus' zero in tweets and likes; the web searched twice, the authors with the work and with phext, Bickford and Exocortex -- no tie)",
         "1.1.1/1.1.1/50.1.7": "the addendum's own record: Will's ruling received 2026-11-21 22:19 CST, and the house's verification of 2026-11-23 run independently of the build log (project.olean counted at 175,187 against the source count; Main.olean present, modified 2026-11-23 16:24:11 CST, newest in the tree; lake build Main re-run to 'Build completed successfully (183893 jobs)', exit 0; the axiom printout for the five endpoints depending on exactly [propext, Classical.choice, Quot.sound]), recorded at 50.1.7 of the built phext",
         "1.1.1/1.1.1/1.2.418": "Emise's recomputation of Appendix A's final window comparisons in exact rational arithmetic (Python fractions), 2026-11-20: 57*4993162-10*28394391 = 666324 and 5*938916771637-29*160260000000 = 47043858185, matching the paper's printed differences exactly, with four sampled direction-polynomial evaluations matching the printed fractions to the digit; the check is recorded at 47.1.5 of the built phext",
         "1.1.1/1.1.1/7.1.2": "MiniLean4 code taken down, built, tests run 2026-11-06 (25/25 tests pass; 5 example scripts run); line counts measured on the copy studied",

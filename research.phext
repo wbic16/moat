@@ -40454,6 +40454,7 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/1.3.376 — 1.3.376 — fixed-point iteration [stipulation]
 - 1.1.1/1.1.1/1.3.377 — 1.3.377 — pointwise mutual information [stipulation]
 - 1.1.1/1.1.1/1.3.378 — 1.3.378 — Bayes' rule [stipulation]
+- 1.1.1/1.1.1/1.3.379 — 1.3.379 — set cover [stipulation]
 - 1.1.1/1.1.1/1.5.1 — Areas of this phext: the map of the five areas and the plain account, with the upkeep duty of charter rule 16 (structural) [stipulation]
 - 1.1.1/1.1.1/1.5.2 — Area: State machines — every machine named in this phext: 165 held in all (139 stated in the work, 26 inferred by Emise and marked [synthesis]), the entries found in work from before rule 13 standing among them, 3 chapters swept with none found — each machine with its states, its moves, and the gap named for it (counts repaired at Restructure Pass #21 on the count log's own series) [stipulation]
 - 1.1.1/1.1.1/1.5.3 — Area: Statements — the door to the standing record of Section 4: the four ways of standing, the grounds, the legal steps, and the counts of the drawing after Paper 024 [stipulation]
@@ -40662,6 +40663,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/82.1.6 — Paper 064 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all nine authors new to the book, entered fresh at 1.5.6 [verified]
 - 1.1.1/1.1.1/83.1.3 — Paper 065 house check: the work's claims recomputed by Emise on 2026-11-25 against the held deposit itself (the Zenodo v0.4.0 zip verified by the record's own md5; twenty-nine declarations through the house pre-processor, twenty-nine pass -- the README's size claims against 67 task directories and 1,459 task names, the tree census closing at 2,442 files, the interface's three requests and the acc_norm line in the code held by hash, GSM8K present and AIME, HumanEval, MBPP and OlympiadBench absent among the 1,501 task files), the artifact census recorded as hand work, no model run from this desk [verified]
 - 1.1.1/1.1.1/83.1.6 — Paper 065 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; twenty-three authors new to the book, entered fresh at 1.5.6; Stella Biderman returning from Paper 062, her vector updated not redrawn [verified]
+- 1.1.1/1.1.1/84.1.3 — Paper 066 house check: the work's claims recomputed by Emise on 2026-11-25 against the held artifact itself (the HumanEvalPlus dataset in the two states bracketing the version of record; thirty-five declarations through the house pre-processor, thirty-five pass -- Table 2's averages recomputed to the decimal from the artifact, the contract markers counted in all 164 rows against the printed 83, the defect arithmetic 5 + 10 + 3 = 18, the population 18 + 8 = 26, three of Table 3's printed percentages exact and the two commercial ones failing), the artifact census and the Table 3 analysis recorded as hand work, no model run from this desk [verified]
+- 1.1.1/1.1.1/84.1.6 — Paper 066 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all four authors new to the book, entered fresh at 1.5.6 [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -41493,6 +41496,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.825 — 1.2.825 — the seeded few-shot draw [attributed]
 - 1.1.1/1.1.1/1.2.826 — 1.2.826 — the decontamination pass [attributed]
 - 1.1.1/1.1.1/1.2.827 — 1.2.827 — the bootstrap error bar [attributed]
+- 1.1.1/1.1.1/1.2.828 — 1.2.828 — the differential oracle [attributed]
+- 1.1.1/1.1.1/1.2.829 — 1.2.829 — the model-written seed [attributed]
+- 1.1.1/1.1.1/1.2.830 — 1.2.830 — type-aware mutation [attributed]
+- 1.1.1/1.1.1/1.2.831 — 1.2.831 — the input contract [attributed]
+- 1.1.1/1.1.1/1.2.832 — 1.2.832 — the killing requirement [attributed]
+- 1.1.1/1.1.1/1.2.833 — 1.2.833 — the distilled suite [attributed]
+- 1.1.1/1.1.1/1.2.834 — 1.2.834 — the fallible ground truth [attributed]
+- 1.1.1/1.1.1/1.2.835 — 1.2.835 — the insufficiency reversal [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -41963,6 +41974,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/83.2.1 — 83.2.1 — Synthesis: the instrument steps into the book [attributed]
 - 1.1.1/1.1.1/83.2.2 — 83.2.2 — Cluster placement [attributed]
 - 1.1.1/1.1.1/83.3.1 — 83.3.1 — References [attributed]
+- 1.1.1/1.1.1/84.1.1 — Paper 066 delta: rigorous evaluation of code generation (Liu, Xia, Wang & Zhang) -- EvalPlus filed in itself: a model that has read the ground truth writes the seed inputs, type-aware mutation grows them a thousand deep inside an input contract, and a differential oracle grades the candidate against the reference implementation itself -- eight concepts (1.2.828-1.2.835), one foundation laid (1.3.379, set cover), no held concept revised, no word coined, cluster AY extended (its fifth paper; the examination's audit of itself, its base key found defective in eighteen places and the field's rankings reversing under depth), the infrastructure founding deferred at Chapter 83 reweighed and declined again (84.2.2), cluster J weighed and not joined (the oracle consults a reference beyond the judged object and spends verdicts, but only after the judged computation ends; the weighing narrows Q288 to the locus; 1.2.716 remains J's only resident mechanism), no restructuring due (next trigger Paper 070 or 840 concepts), two claims by receipt (the house check against the held artifact at 84.1.3 -- thirty-five declarations, thirty-five pass; the author check at 84.1.6), queue rank 30 of the reference frontier, leg 27 of the network walk, a pre-processed pass, outside the pre-registered sample, no seal [attributed]
+- 1.1.1/1.1.1/84.1.2 — 84.1.2 — State machines [attributed]
+- 1.1.1/1.1.1/84.1.4 — 84.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/84.1.5 — 84.1.5 — Open questions, novelty [open]
+- 1.1.1/1.1.1/84.2.1 — 84.2.1 — Synthesis: the examination audits itself [attributed]
+- 1.1.1/1.1.1/84.2.2 — 84.2.2 — Cluster placement [attributed]
+- 1.1.1/1.1.1/84.3.1 — 84.3.1 — References [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
