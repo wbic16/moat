@@ -139879,8 +139879,8 @@ the treatise layer of the
 cluster's ground. One sentence
 of the founding chapter's
 completion proof has now been
-filed entire, warrant by
-warrant: the Artin-Rees theorem
+filed entire, warrant by warrant —
+the Artin-Rees theorem
 at rank 66, this book at rank
 67, and the restriction paper
 the sentence's theorem serves
