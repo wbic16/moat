@@ -6375,6 +6375,168 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #40 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 860 canonical concepts
+reach the 860 line set by Pass
+#39, reached at Paper 070's
+filing): merges weighed, five, and
+held apart, each on its record.
+(i) 1.2.854, the executed verdict,
+into 1.2.828, the differential
+oracle — the nearest pair this
+pass has weighed: both are
+verdicts by running, mechanical,
+spent at grading, after the judged
+work ends. Held apart: the
+oracle's verdict is a comparison —
+a reference program is run on the
+same input and agreement of the
+two outputs is correctness; the
+reference is the verdict's whole
+substance, and its price (1.2.834)
+is inheriting the reference's
+departures entire. The executed
+verdict consults no reference at
+all: a candidate is run against
+unit tests written from the
+requirement, and passing them is
+the whole of correctness —
+correctness decided by running,
+not by matching, as its scroll
+states against both the stored
+answer (1.2.700) and the fuzzy
+score. One verdict is defined by
+the presence of a reference
+implementation; the other by its
+absence. The newer scroll names
+the kinship itself — the audit of
+Chapter 84 deepened the same
+examination eighty-fold without
+changing its form — and the book's
+practice is kin named, concepts
+separate. (ii) 1.2.845, the
+missing potential, into 1.2.801,
+the implicit classifier: the held
+concept is an identity, exact for
+exact scores — by Bayes' rule the
+classifier stands as a ratio of
+the model's two runs. The newer
+one is the founding paper's
+warning about the estimates anyone
+runs: an unconstrained network's
+field need not be the gradient of
+any potential, so the identity's
+warrant stops at the limit it
+names, and no step along the
+combination is a classifier's
+verdict or an attack on one. The
+held scroll's corrected text
+already carries the qualification
+by citation of the newer one; the
+book's practice is that the
+warning stands as its own scroll —
+filing the limit inside the claim
+it limits would demote it, and its
+reach runs past the identity, over
+every later reading of the device
+(1.2.780 among them). (iii)
+1.2.852, self-guidance, into
+1.2.800, classifier-free guidance:
+the same arithmetic — the founding
+combination at w = 3 — spent on
+new poles: not a conditioning and
+its null, but the model's own two
+readings of one state, differing
+only in whether the model is shown
+its own previous estimate. Held
+apart on the family's standing
+practice (Pass #38, (i) and (ii)):
+each one-model shape stands alone
+— a second input, a second
+conditioning, a second depth — and
+the sub-country was named to hold
+exactly these shapes distinct; the
+newer scroll files its residence
+in the trajectory country with the
+kinship recorded at 87.2.2. Its
+measured standing is also its own:
+the contrast pays on the
+categorical encoding and fails on
+the ordinal, an edge the held
+scroll nowhere carries. (iv)
+1.2.856, the hand-written
+examination, into 1.2.826, the
+decontamination pass: both stand
+between the training corpus and
+the examination, and they face
+opposite ways across the seam.
+The held concept guards the corpus
+against a named table — measured
+thirteen-word overlaps cut out of
+training text, its claim mechanical
+and checkable. The newer one
+guards the table from the corpus —
+by authorship: problems written by
+hand for the set, never in the
+wild, so there is nothing to
+excise and no pass to run. One
+cuts; the other writes. It is the
+third shape on the table's side of
+that seam — beside publication
+form (1.2.764) and recency
+(1.2.703), as its own scroll sets
+out — and filing the authorship
+defense inside the excision device
+would hide that a hand-written set
+escapes the pass's premise entire.
+(v) 1.2.846, the negative term,
+into 1.2.800, classifier-free
+guidance: a part weighed against
+its whole. The held concept is the
+construction — the guided
+combination as a sampling rule.
+The newer one is the founding
+paper's account of how the
+construction works: the subtraction
+does the work, decreasing the
+unconditional likelihood while the
+conditional rises — marked by the
+paper itself as unexplored
+territory, and stated in density
+form as the PMI tilt of 1.3.377
+written as a repulsion. A device
+and the claim about its active
+ingredient stand apart, as an
+ingredient stood apart from a
+reading at Pass #39 (i); and the
+account's reach runs past its
+home — the contrast line's later
+members all spend a difference —
+which filing it inside one member's
+device would bury. Splits: none —
+no concept of the seventeen
+(1.2.844-1.2.860) carries two
+claims that pull apart; the
+compound ones hold one claim each
+— 1.2.847's frontier is the
+tradeoff's measured shape,
+1.2.853's three encodings are one
+pricing (its inversion already
+standing as Q312), 1.2.855's
+estimator is the measure's own
+machinery, and 1.2.849's one-hot
+variant a priced footnote inside
+the representation. Retired: none.
+The standoff companions at 1.5.4
+stand at 87. State machines stand
+at 266 (229 stated, 37 inferred),
+unchanged — no taking-in. Registry
+entries 1,979 before and after;
+the pass's trace is this record
+and the path entry at 1.5.5. Next
+restructuring pass due at Paper
+080 or 880 canonical concepts.
 - Pass #39 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 843 canonical concepts
@@ -51469,14 +51631,36 @@ Seven concepts (1.2.854-1.2.860),
 no foundation, four questions
 (Q315-Q318).
 
-NEXT: the
-restructuring pass falls due —
-860 canonical concepts reach the
-860 line set by Pass #39, and the
-restructure runs as its own pass;
-the next paper trigger stands at
-Paper 075; questions stand open
-at Q318.
+
+
+Restructuring Pass #40 — run as
+its own pass, no taking-in, on
+the concept-count trigger: 860
+canonical concepts reach the
+860 line set by Pass #39 at Paper
+070's filing. Five merges weighed
+and held apart, each on its
+record at 1.1.5: the executed
+verdict against the differential
+oracle — the nearest pair the pass
+weighed; the missing potential
+against the implicit classifier;
+self-guidance against
+classifier-free guidance; the
+hand-written examination against
+the decontamination pass; the
+negative term against
+classifier-free guidance.
+Splits: none. Retired: none. The
+registry stands at 1,979 entries
+and 860 concepts, unchanged in
+standing; the pass's trace is its
+record and this entry.
+
+NEXT: the next restructuring
+pass falls due at Paper 080 or
+880 canonical concepts; questions
+stand open at Q318.
 """),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
