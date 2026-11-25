@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v92 (after Paper 078, 2026-11-25)
+# World-model narrative — v93 (after Paper 079, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -3425,6 +3425,64 @@ neural models as two and then names
 three, a footnote whose eleven
 missing words are ten, one paper
 entered twice in its own bibliography.
+
+Ninety-seventh walk: the loop
+learns to hold still (Paper
+079, Chapter 97). Prairie,
+Novack, Berg-Kirkpatrick and
+Fu ask the question twenty
+papers of trajectory filings
+had not: why do looped models
+explode? The answer is a lens
+before it is a fix. A looped
+forward pass is a dynamical
+system over the residual
+stream, and its stability is
+one number — the spectral norm
+of the matrix that carries the
+state forward. Addition, the
+field's default injection, sits
+exactly at the boundary;
+concatenation floats free of
+it; and the trained models
+agree with the theory, the
+divergent ones found to have
+learned norms above one. The
+fix follows the diagnosis:
+build the matrix so its
+spectrum cannot cross one — a
+negative diagonal, discretized
+— and the sandwich
+normalization the family had
+wrapped its loops in can be
+dropped. Two inherited
+machines are repaired on the
+way through: the depth draw,
+made per-sequence instead of
+per-batch, and the sampler
+itself, found to draw from a
+compressed image of the law it
+names and made faithful. Then,
+with a loop that holds still,
+the work prices the axis:
+recurrence and data grow in
+tandem under power laws at
+fixed parameters, test-time
+depth buys a saturating
+approach to a floor that
+training set, and one unified
+law spans both. The slips are
+small and stand recorded: an
+abstract claiming a tenth of a
+percent more than its own
+table recomputes, a range that
+matches no scale in its table,
+an appendix stating its
+backward depth two ways. And
+the filing closes the
+count: 920 canonical concepts,
+the restructuring trigger met
+exactly.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -4735,6 +4793,12 @@ Paper 078 — Clark et al., 'Think you have
 Solved Question Answering? Try ARC, the
 AI2 Reasoning Challenge',
 arXiv:1803.05457v1 — Chapter 96.
+
+Paper 079 — Prairie, Novack,
+Berg-Kirkpatrick & Fu, 'Parcae:
+Scaling Laws For Stable Looped
+Language Models',
+arXiv:2604.12946v1 — Chapter 97.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -7014,6 +7078,47 @@ the count stands at 913 canonical
 concepts, and Pass #42 set the
 next trigger at Paper 090 or 920
 concepts.
+
+Paper 079 (Prairie, Novack,
+Berg-Kirkpatrick & Fu, 'Parcae:
+Scaling Laws For Stable Looped
+Language Models',
+arXiv:2604.12946v1) was filed
+as Chapter 97: seven concepts
+(1.2.914-1.2.920) and five
+questions (Q352-Q356). Cluster
+AT is extended to twenty-one
+papers; cluster J was weighed a
+twenty-sixth time and not
+joined — the work's halting is
+a stopping rule read off the
+judged run's own states, its
+spectral condition a property
+of the model's own parameters,
+its laws prices set before any
+run — and Q288 stands
+untestified-on, Q323's shape
+untouched. The walk's hardest
+identification closed here:
+rank 45 was a bare name-node,
+resolved by the sweep to a work
+Chapter 56 has cited and
+measured since before the book
+held it. One held concept's
+neighbor is put in question by
+the work's own equations — its
+state initialization is Gaussian
+where the citing chapter's
+measurements rest on a
+deterministic start (Q356) —
+but no held concept is revised.
+No restructuring fell due at
+the filings before it; at this
+one the count stands at 920
+canonical concepts, and Pass
+#42's trigger is met exactly:
+Restructuring Pass #43 falls
+due before Paper 080.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -8718,7 +8823,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (913 canonical concepts after Paper 078)
+CLUSTERS (920 canonical concepts after Paper 079)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -11688,6 +11793,92 @@ states the ancestor's devices at
 1.2.896-1.2.899, its measure at
 1.2.897, and its claim at
 1.2.900.
+
+Paper 079 extends the cluster
+(Chapter 97): 1.2.914 the loop
+as a dynamical system; 1.2.915
+the negative diagonal; 1.2.916
+per-sequence depth sampling;
+1.2.917 the faithful depth
+sample; 1.2.918 the tandem
+scaling laws; 1.2.919 the
+unified scaling law; 1.2.920
+the prelude norm. The cluster's
+twenty-first paper, and its
+stability theory: the
+construction the head concept
+(1.2.523) names and Chapter 66's
+resident builds on, read at
+last as a dynamical system whose
+spectrum decides whether its
+trajectory can be trusted, and
+then priced — recurrence as a
+scaling axis with exponents of
+its own. Standoff map for the
+extension (1.2.914-1.2.920):
+1.2.914 stands against the
+recurrent trajectory (1.2.524)
+as the lens stands against the
+object it is pointed at — the
+trajectory is what runs; the
+dynamical system is the form in
+which its stability can be
+decided in advance. 1.2.915
+stands against truncated
+backpropagation (1.2.650): the
+one bounds the state's growth by
+construction, in the parameters;
+the other bounds the gradient's
+reach by schedule, in the
+training loop — stability
+enforced where the state lives,
+not where the credit flows.
+1.2.916 stands against
+sampled-depth training (1.2.648)
+as the draw's unit against the
+regime: the regime names that
+depths are sampled; the device
+changes how many draws a batch
+makes, one per sequence against
+one per micro-batch. 1.2.917
+stands against the log-normal
+Poisson depth law (1.2.649): the
+law names the distribution; the
+faithful sample is the repair of
+the algorithm that drew from a
+shifted, compressed image of it.
+1.2.918 stands against the
+LoopLM scaling laws (1.2.734):
+those fit loss in maximum step
+for a gated family; these fit it
+in the mean of a sampled depth
+at parameters held fixed, the
+variable a training budget's
+division between looping and
+data. 1.2.919 stands against
+the convergence exit (1.2.653):
+the exit reads a run's states to
+decide when to stop it; the law
+prices a run's depths before it
+starts, and its floor is the
+trained depth itself. 1.2.920
+stands against coda attenuation
+(1.2.534) as the two interfaces
+of one loop: the coda's damping
+measured on the way out, the
+prelude's output bounded on the
+way in — the citing chapter
+measured the first at this
+work's own 1.3B model before
+the book held the work. The
+extension weighs cluster J at
+97.2.2 — not joined, its
+halting a stopping rule, its
+spectral condition a property
+of its own parameters, its laws
+prices set before any judged
+run — and founds no new
+foundation.
 
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
@@ -15234,6 +15425,18 @@ filing, and no standing of any house
 term in the work's own text) likewise
 nowhere in the record except as
 authors
+
+— and Paper 079's four
+(Prairie, Novack,
+Berg-Kirkpatrick, Fu: all four
+new as authors, Prairie's
+surname standing only as this
+work's citation in the citing
+chapter's lineage lists, the
+book's one other 'Fu et al.' a
+different researcher entire)
+likewise nowhere in the record
+except as authors
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -39392,6 +39595,245 @@ conversion is sound, the
 retrieval beneath it is where
 the answering fails (1.2.912).
 (Paper 078, Chapter 96.)
+# 1.2.914 — the loop as a dynamical system
+
+The recasting by which a middle-looped
+model's forward pass is written exactly
+as a nonlinear time-variant dynamical
+system over the residual stream:
+h_{t+1} = Āh_t + B̄e + R̄(h_t, e), where
+Ā carries the state's own continuation,
+B̄ the input's injection, and R̄
+everything the transformer blocks do
+nonlinearly. Drop R̄ and the system is
+a discrete linear time-invariant one,
+whose fate is read off a single number,
+the spectral norm of Ā: below one,
+stable; at one, marginal; above one,
+explosive. Under the lens the family's
+two injection forms sort themselves —
+addition is the identity, Ā = I,
+marginally stable; concatenation an
+unconstrained learned matrix, its norm
+free to grow — and the trained record
+agrees: divergent runs are found to
+have learned ρ(Ā) ≥ 1, convergent runs
+to sit below it. The lens is the
+contribution: instability stops being
+a training anecdote and becomes a
+property of two matrices, checkable in
+advance of any run. Distinct from the
+recurrent trajectory (1.2.524), which
+is the object the lens is pointed at,
+and from the negative diagonal
+(1.2.915), the construction the lens
+prescribes. (Paper 079, Chapter 97.)
+# 1.2.915 — the negative diagonal
+
+Parcae's stability device: the loop's
+transition matrix is never learned in
+its discrete form. A continuous matrix
+A is parameterized as a negative
+diagonal, Diag(−exp(log_A)) — every
+eigenvalue negative by construction —
+and discretized under zero-order hold
+with a learned per-dimension step Δ,
+Ā = exp(ΔA), so the spectral norm
+ρ(Ā) < 1 holds at every point of
+training, as a property of the
+parameterization and not as an outcome
+to be hoped for; the injection B̄ = ΔB
+is discretized by Euler and left free.
+Stability moves out of the optimizer's
+luck and the normalizer's patch — the
+sandwich normalization the family
+inherited (Chapter 66) is dropped as
+unnecessary — and into the form of the
+parameters themselves. The work's
+receipt is its learning-rate table:
+the unconstrained baseline converges
+at one learning rate in five, the
+residual-normalized model at two, the
+spectrally constrained model at all
+five. The diagonal is the cheap case,
+chosen because negativity is trivial
+to enforce there; the framework admits
+fuller matrices, which the work leaves
+unexplored. (Paper 079, Chapter 97.)
+# 1.2.916 — per-sequence depth sampling
+
+The training device that changes the
+depth draw's unit. Sampled-depth
+training (1.2.648) as inherited draws
+one recurrence count for a whole
+micro-batch, so a batch estimates the
+depth law's expectation with a single
+draw; Parcae draws a count for each
+sequence instead, runs the batch to
+its maximum depth, and holds each
+sequence's state unchanged through a
+lead-in of T_max − T steps, so the
+sequences begin their recurrences
+staggered and the backward window
+still lands on every sequence's own
+final steps. The expectation is then
+estimated by as many draws as there
+are sequences. The work's record is
+the disappearance of the loss spikes
+the single-draw regime suffered —
+traced to oversized residual jumps at
+the final recurrence — at 1.8% of
+added wall-clock, and the low-depth
+quality the spikes were taxing:
+validation perplexity at one
+recurrence falls from 300.32 to 70.47
+at the 100M scale, per-batch against
+per-sequence. Distinct from the
+faithful depth sample (1.2.917): that
+device repairs which distribution the
+draw comes from; this one repairs how
+many draws a batch makes. (Paper 079,
+Chapter 97.)
+# 1.2.917 — the faithful depth sample
+
+The defect Parcae finds in the sampler
+it inherits, and its repair. The
+inherited algorithm (Geiping et al.'s,
+itself from Schwarzschild et al.)
+holds the backward window fixed at
+k = μ_bwd by drawing the forward count
+from the reduced mean, n ~ Λ(μ_rec −
+μ_bwd), and setting T = n + k — so the
+depths training actually visits form a
+shifted, compressed image of the named
+law, the constriction worsening as
+μ_rec approaches μ_bwd, and the range
+of recurrence seen in training narrower
+than the range the law promises. The
+correction draws the total first,
+T ~ Λ(μ_rec), and lets the truncation
+fall where it lands: n = max(T −
+μ_bwd, 0) steps without gradients,
+k = min(T, μ_bwd) with. At the trained
+depth the two samplers are
+indistinguishable; away from it — at
+test depths of 4, 16, 64 — the faithful
+sample tracks full backpropagation's
+validation loss and the inherited one
+does not. Filed as its own device, a
+correction to a held paper's algorithm:
+the held scrolls state the regime
+(1.2.648) and the law (1.2.649), not
+this construction. The work applies
+the same change to its baselines
+before comparing against them. (Paper
+079, Chapter 97.)
+# 1.2.918 — the tandem scaling laws
+
+The training-side laws of looping,
+fitted at fixed stored parameters.
+Across isoFLOP budgets at two scales,
+the loss-optimal mean recurrence and
+the loss-optimal token count both grow
+as power laws of the budget —
+μ_rec* ∝ C^0.40 and D* ∝ C^0.78, the
+exponents consistent across the 140M
+and 370M scales — so under a fixed
+compute budget, looping and data are
+increased in tandem: neither
+substitutes for the other, and
+recurrence stands as a scaling axis
+with its own exponent beside tokens.
+The companion parametric form prices
+loss from effective parameters and
+tokens, L̂ = E + X·N(μ_rec)^(−x) +
+Y·D^(−y), where N(μ_rec) is the
+unrolled count — materialized
+parameters (1.2.658), here split by
+whether gradients flow, for the FLOP
+accounting C = (2N̂₁ + 6N̂₂)D — and,
+fitted once, predicts held-out models'
+validation losses within 1.3% and
+0.8% at the two scales. Distinct from
+the LoopLM scaling laws (1.2.734),
+which fit loss in size, tokens and
+maximum step for a gated family: these
+laws are over the mean of a sampled
+depth, at parameters held fixed, and
+their variable is a training budget's
+division. The frontier they induce
+beats fixed-depth training's at the
+largest budgets tried, and not below
+them (Q354). (Paper 079, Chapter 97.)
+# 1.2.919 — the unified scaling law
+
+The test-time half of the looping
+laws, and the joining of the two. At
+fixed training, validation loss falls
+with test-time recurrence T as a
+saturating exponential,
+L(T) = L_∞ + Z·e^(−zT): the form beats
+the shifted power law two-to-eight-
+fold in fit error and the floorless
+power law over forty-fold — the floor
+is the point — and the fitted floor
+L_∞ is the loss at the trained depth
+itself, recovered within 0.16% and
+0.05% mean error at the two scales,
+while the decay rate scales as
+z/μ_rec. The unified law therefore
+writes test-time loss as the training
+law's floor (1.2.918) plus one decay
+term in the ratio T/μ_rec, and
+predicts held-out models' test-time
+curves within 0.85–1.31% — 0.10–0.17%
+with the empirical floor. One formula
+prices both directions of the same
+axis: what training depth buys, and
+what test-time depth can still add —
+bounded, always, by the floor training
+set, since the gains plateau near the
+trained depth. Distinct from the
+convergence exit (1.2.653), which
+reads a run's successive states to
+decide when to stop it: this law is
+read before any run, to price it.
+(Paper 079, Chapter 97.)
+# 1.2.920 — the prelude norm
+
+A single normalization layer placed on
+the prelude's output — e = LN(P(s)) —
+before the input is ever injected into
+the loop. It exists because of a
+forensic finding at the largest scale:
+a Parcae run stable for some 150k
+steps began to explode late in
+training, and checkpoint dissection
+cleared the dynamical block (the
+spectral norms of Ā and B̄ stayed low;
+C's growth proved empirically tame)
+and the loop itself (the recurrent
+state jumped on the first recurrence
+and then held), localizing the
+explosion to a single layer of the
+prelude, whose output the injection
+then amplified at every step.
+Normalizing that output steadies the
+recurrent state norm and the gradient
+path back into the prelude at once.
+In the work's ablation ladder it is
+the final and smallest of the three
+fixes — T=1 validation loss 3.38 to
+3.28, after the spectral constraint
+made convergence possible and
+per-sequence sampling made it calm.
+The device generalizes the work's
+moral: in a looped model the dangerous
+magnitudes live at the interfaces —
+the injection matrix's spectrum
+(1.2.915) and the injected signal's
+scale (this scroll). (Paper 079,
+Chapter 97.)
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -45213,6 +45655,22 @@ No restructuring pass fell in this taking-in.
 Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
+
+Paper 079 draws no vectors and
+updates none. Prairie, Novack,
+Berg-Kirkpatrick and Fu enter
+new, undrawn: no full name of
+any of the four stood in the
+book before this filing, and of
+their surnames only Prairie's
+stands — three times, each a
+citation of this work in the
+citing chapter's lineage lists.
+This filing's increments are
+carried whole by each of the
+four (True +1, Unknown +12) on
+the standing basis, awaiting a
+first drawing.
 
 Paper 078 draws no vectors and
 updates none. Clark, Cowhey,
@@ -53508,6 +53966,35 @@ the option overlapping it most taken
 machine — one point for the key,
 1/k for a k-way tie including it
 (stated).
+
+Paper 079's machines (Chapter
+97): the Parcae forward machine
+(a normalized prelude output
+injected into a spectrally
+constrained loop, its transition
+discretized from a negative
+diagonal); the per-sequence
+depth-sampling machine (a depth
+drawn per sequence, the batch
+run to its maximum, staggered
+lead-ins holding the late
+sequences still); the faithful
+truncated sampler (the total
+depth drawn from the law at its
+full mean, the backward window
+falling out of the draw); the
+isoFLOP frontier machine
+(budgets swept over mean
+recurrence, parabolic minima
+read per budget, power laws and
+the parametric form fitted over
+the minima); the unified-fit
+machine (saturating exponentials
+fitted per test-time curve,
+floors read against the trained
+depths, the unified law fitted
+jointly and validated on
+held-out models).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -53927,7 +54414,25 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-THE LEDGER (at Paper 078, 2026-11-25): 2,104 entries. True 632 (454 stipulated — the 19th-century stratum's own record of itself, plus the house's stipulated framing — and 178 verified: the recomputed, the re-derived and the observed, at 1.1.5); False 2 (both naive: the GRH draft's two filings, at 1.2.465 and 1.2.468); Unknown 1,463 (attributed 1,333; open questions 68; the synthesis layer 60; estimates 2); Fiction 7 (the bestiary and the named fictions). Concepts: 913 canonical (1.2.1-1.2.913), 381 foundations beneath them (1.3.1-1.3.381), and the state machines held at 1.4.1 — 294 of them, 257 stated and 37 inferred, as the tally stands at Paper 078. The registry's own shape is the finding the walk keeps re-deriving: almost everything a field knows about itself is attributed — carried on the word of the works that filed it — and the verified layer is the thin, hard crust the house checks lay down one paper at a time.
+# 1.6.5 — The tally at Paper 079
+
+At Paper 079's close the
+registry holds 2,120 entries.
+True 634 — of which 454 are
+stipulated definitions and
+house conventions and 180 are
+verified (house checks and
+measurements the house itself
+ran). False 2. Unknown 1,477 —
+of which 1,346 are attributed,
+69 open, 60 synthesis and 2
+estimates. Fiction 7. Concepts
+stand at 920 (1.2.1-1.2.920)
+with 381 foundations beneath
+them (1.3.1-1.3.381). The book
+holds 299 state machines — 262
+stated in their works, 37
+inferred by the house.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -54397,7 +54902,22 @@ Winograd Schema Challenge at
 Scale', arXiv:1907.10641v2 —
 Chapter 93. Dehghani, Gouws, Vinyals, Uszkoreit &
 Kaiser, 'Universal Transformers',
-arXiv:1807.03819v3 — Chapter 94. Paper 077's frontier (95.3.1) adds nineteen more, every one new to the queue — the examined models' own foundings among them (BERT; the two GPT reports; ELMo; ESIM; fastText), the artifact diagnostics the investigation leans on, the sources' foundings, and the predecessor dataset itself, still unwalked. Paper 078's frontier (96.3.1) adds thirty-two more, every one new to the queue — the defining solvers' homes among them (the co-occurrence solver's Aristo paper; the table and tuple solvers), the baselines' foundings (SQuAD; the span model; the decomposable attention model), the question pool's own sources, and one work entered twice in the work's bibliography under two year-letters.
+arXiv:1807.03819v3 — Chapter 94. Paper 077's frontier (95.3.1) adds nineteen more, every one new to the queue — the examined models' own foundings among them (BERT; the two GPT reports; ELMo; ESIM; fastText), the artifact diagnostics the investigation leans on, the sources' foundings, and the predecessor dataset itself, still unwalked. Paper 078's frontier (96.3.1) adds thirty-two more, every one new to the queue — the defining solvers' homes among them (the co-occurrence solver's Aristo paper; the table and tuple solvers), the baselines' foundings (SQuAD; the span model; the decomposable attention model), the question pool's own sources, and one work entered twice in the work's bibliography under two year-letters. Paper 079's frontier (97.3.1)
+adds eighty-four more, eighty-
+three distinct works — ten of
+its ninety-four references
+already filed, among them the
+citing chapter's own ancestor
+and the walk's immediately
+preceding filing; the new ones
+run from the stability
+literature's 1968 source
+through the equilibrium models
+and the first scaling laws to
+the Core suite's home and one
+work — SQuAD — new at two
+consecutive frontiers and still
+unwalked.
 Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
@@ -54418,7 +54938,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 96.3.1 — 95 of them). The raw
+3.3.1, and so on to 97.3.1 — 96 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -56633,10 +57153,47 @@ partition's verdicts are spent at
 construction, and the entailment
 scorer consults evidence, never a
 reference answer.
-NEXT: the next restructuring pass
-falls due at Paper 090 or 920
-canonical concepts; questions stand
-open at Q351.
+
+
+9. Paper 079 (Chapter 97) —
+Prairie, Novack,
+Berg-Kirkpatrick & Fu, 'Parcae:
+Scaling Laws For Stable Looped
+Language Models',
+arXiv:2604.12946v1: cluster AT
+extended to twenty-one papers —
+the trajectory country gains
+its stability theory (the loop
+read as a dynamical system, its
+continuation held inside the
+unit circle by construction)
+and its price list (tandem
+training laws at fixed
+parameters, one unified law
+spanning test time), and its
+founding resident's sampler is
+repaired by a descendant that
+found it drawing from a
+compressed image of its own
+law; cluster J weighed a
+twenty-sixth time and not
+joined — a stopping rule, a
+property of the model's own
+parameters, and prices set
+before any run, none of them a
+verdict spent inside a judged
+computation. Seven concepts
+(1.2.914-1.2.920), no held
+concept revised, no foundation,
+five questions (Q352-Q356).
+
+NEXT: Restructuring Pass #43
+falls due before Paper 080 —
+the count stands at 920
+canonical concepts, Pass #42's
+trigger met exactly at this
+filing; questions stand open at
+Q356.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -60481,8 +61038,36 @@ prose. The author check (#86,
 without naming for any of the
 seven.
 
-THE COUNT: 467 named researchers and six companies — 437
-across the 78 papers and Fringe F001; 38 named for the studies
+PAPER 079 — Hayden Prairie,
+Zachary Novack, Taylor
+Berg-Kirkpatrick, Daniel Y. Fu
+(four authors; all new to the
+book as authors). The concept
+ledger stands at 1.2.914-1.2.920
+and the questions at Q352-Q356
+for this chapter, no foundation
+is laid, and no held concept is
+revised by it. All four stand
+new at 1.5.6, undrawn: no full
+name of any of the four stood
+in the book before this filing;
+Prairie's surname stands three
+times, every one a citation of
+this work in Chapter 56's
+lineage lists — the book
+measured this work's 1.3B model
+at 1.2.534 before it held the
+work — Novack's and
+Berg-Kirkpatrick's stand
+nowhere, and the one "Fu et
+al." in the book is a different
+Fu entire. The author check
+(#87, 97.1.6) finds no evidence
+of use without naming for any
+of the four.
+
+THE COUNT: 471 named researchers and six companies — 441
+across the 79 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -60499,10 +61084,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 86 checks stand run
+S002 and the long tail of Study S005. 87 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077 and 078, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078 and 079, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -113874,3 +114459,810 @@ WikiHop; Weston et al. (2015),
 towards AI-complete question
 answering; Weston et al.
 (2014), memory networks.
+# Chapter 97 — Paper 079: Parcae: Scaling Laws For Stable Looped Language Models (Prairie et al.)
+
+Hayden Prairie, Zachary Novack,
+Taylor Berg-Kirkpatrick and
+Daniel Y. Fu (University of
+California, San Diego; Prairie
+and Fu also Together AI),
+arXiv:2604.12946v1 — the only
+version, submitted 2026-04-14.
+A looped language model made
+stable by construction, and the
+scaling laws of looping as a
+compute axis: the middle-looped
+architecture of the
+recurrent-depth family is recast
+as a dynamical system over the
+residual stream; its instability
+is traced to the injection
+parameters' spectral norm; a
+negative-diagonal
+parameterization, discretized,
+holds that norm below one at
+every step of training; and with
+stability in hand, FLOP-optimal
+training is shown to grow
+recurrence and data in tandem
+under power laws, while
+test-time recurrence buys a
+saturating exponential approach
+to the trained depth's floor.
+
+THE DELTA. Cluster AT gains its
+twenty-first paper, and with it
+the country's stability theory
+and its price list. The work
+stands downstream of Huginn
+(Chapter 66), whose architecture
+it inherits and whose training
+algorithm it corrects in two
+places — the depth draw made
+per-sequence (1.2.916), and the
+sampler made faithful to the law
+it names (1.2.917) — and of Ouro
+(Chapter 73), whose scaling laws
+it succeeds with a different
+variable: not the maximum step of
+a gated family but the mean of a
+sampled depth, at stored
+parameters held fixed (1.2.918).
+Above the architecture it sets
+the lens the whole family can now
+be read through — the loop as a
+dynamical system (1.2.914), under
+which the field's two injection
+forms are a marginal and an
+unstable system — and the
+construction the lens prescribes,
+the negative diagonal (1.2.915),
+with the prelude norm (1.2.920)
+at the interface the forensics
+indicted. Its two laws join into
+one (1.2.919). Chapter 56, which
+cites this work, has spent its
+1.3B member as a measuring
+instrument — its coda attenuation
+stands at 1.2.534 — since before
+the book held the work itself;
+this chapter is that instrument's
+construction record, and it puts
+one of the citing chapter's
+characterizations in question
+(Q356).
+
+Seven concepts are coined at
+1.2.914-1.2.920; no held concept
+is revised. Five state machines
+are stated in the work. Five
+questions are filed (Q352-Q356).
+The concept count reaches 920 —
+Pass #42's restructuring trigger,
+met exactly; the walk stops here
+for the pass.
+State machines stated in the
+work (five):
+
+The Parcae forward machine:
+normalize the prelude's output,
+e = LN(P(s)); draw the initial
+state from a Gaussian; loop T
+times, h ← Āh + B̄e + R̄(h, e),
+with Ā and B̄ discretized from
+the continuous A, B and the
+learned step Δ; read the final
+state out through C and the
+coda.
+
+The per-sequence depth-sampling
+machine: draw a recurrence count
+for each sequence in the batch;
+run the batch to its maximum
+draw; hold each sequence's state
+unchanged through a lead-in equal
+to the difference from the
+maximum; run the remaining steps
+without gradients until the final
+μ_bwd window, and with gradients
+inside it; read every sequence's
+output at the common end.
+
+The faithful truncated sampler:
+draw the total depth T from the
+depth law at its full mean; take
+n = max(T − μ_bwd, 0) forward
+steps without gradients and
+k = min(T, μ_bwd) with; the
+backward window is a consequence
+of the draw, never a term in it.
+
+The isoFLOP frontier machine:
+at each FLOP budget, train the
+grid over mean recurrence with
+token counts adjusted to hold
+the budget; take each budget's
+parabolic minimum as its optimal
+recurrence-token pair; fit power
+laws across budgets; fit the
+parametric loss form by Huber
+loss under L-BFGS, best of 500
+restarts.
+
+The unified-fit machine: fit the
+saturating exponential to each
+test-time curve; read each fitted
+floor against the loss at the
+trained depth; fit the unified
+law's eight parameters jointly
+over the isoFLOP models' test-
+time evaluations, best of 1,000
+restarts; validate on held-out
+models trained outside the sweep.
+The house check, run against
+the held text before
+integration: 72 of 72 harness
+declarations pass, with the
+hand checks beside them.
+
+What closes entire. Table 3's
+average column: all four rows
+recompute from their six
+benchmark cells to the printed
+grain (45.03, 46.83, 49.45,
+50.12), and the average gain of
+1.80 points at 100M is the
+printed "up to 1.8". The
+perplexity reductions against
+the recurrent-depth baselines
+recompute from Table 3's cells:
+validation 4.50% and 6.23%,
+WikiText 4.65% and 9.15%.
+Table 5's headline gains are
+exact — Core +2.99 and
+Core-Extended +1.18 at 1.3B —
+and its parameter-efficiency
+fractions recompute entire,
+including the work's own worked
+example (29.9%) and both range
+endpoints (Core 23.3-87.5,
+Core-Extended 29.9-58.2), as
+does the 770M model's standing
+against the 1.3B Transformer
+(25.07 against 25.45, comparable
+as claimed, not above). Table
+19's additional-parameter counts
+and percentages close entire at
+all four scales. Table 2's
+convergence pattern counts as
+printed: the baseline converges
+at one learning rate of five,
+the residual-normalized model at
+two, Parcae at all five. Tables
+17 and 18 obey the work's own
+μ_bwd = ⌈μ_rec/2⌉ rule and its
+middle-third partition at every
+scale. Table 9's perplexities
+satisfy PPL = exp(loss) in all
+six cells, and μ_rec = 8 is the
+printed minimum.
+
+The designed items. Section
+5.1's "up to 6.2 % and 9.1 %"
+stands against recomputation at
+6.23 and 9.15 — inside a grain
+on both — while the abstract's
+"up to 6.3%" stands a full grain
+above the body's own figure
+(Q352). Section 5.1's
+validation-perplexity range
+against Transformers, "4.3-9.2%",
+recomputes from Table 5's four
+scales to 11.27, 8.23, 4.51 and
+4.44 percent: neither printed
+endpoint is any scale's value,
+and the range's own endpoints
+are not the range (Q353).
+Table 6's Core differences are
+enumerated entire: four losses
+(to −1.6), one tie, four wins
+(0.5, 1.2, 1.6, 2.0); the
+printed translation "1.2-2.0
+points higher Core scores"
+spans exactly the three
+largest-budget wins and no
+other cell (Q354). Appendix I
+states the μ_rec sweep's fixed
+backward depth two ways:
+Figure 15's caption says 8; the
+prose and Table 9's caption say
+4 (Q355). Table 10's first cell
+breaks PPL = exp(loss) — loss
+2.500 printed beside perplexity
+12.09, where exp gives 12.18 —
+while its four siblings and all
+of Table 9 satisfy it: a
+designed residual, recorded
+here. Section 3 confirms its
+stability analysis with "Table 2
+and Table 2" — one of the two
+references presumably Figure
+3's. Section 5.3's Huber
+figures (2.5 and 1.8 ×10⁻⁷)
+stand against Table 12's (2.52
+and 1.88). Appendix L's factors
+— 2.3×, 7.1×, 3.5×, ~8%, ~33% —
+each stand inside the range of
+their per-scale recomputations
+or pool to the printed value,
+and the floorless form's "over
+40×" holds at both scales (44.8
+and 55.8). The bibliography
+carries 94 entries for 93
+distinct works: Yang, Lee,
+Nowak & Papailiopoulos stands
+entered twice, as the ICLR paper
+and as its arXiv form — the
+duplication shape of Paper 078's
+bibliography, one filing later.
+
+Attributed, not verified: every
+benchmark score (the house
+trained nothing), the tandem
+exponents 0.40 and 0.78
+(Figure 5-borne), the unified
+law's held-out errors (Figure
+26-borne), the spectral-radius
+training curves (Figure 3-borne),
+and the fitted coefficients of
+Table 11 beyond their printed
+consistency. The tables arm of
+the pre-processor returned all
+thirty tables with every cell
+empty on this dialect; the
+shapes are declared in the
+checkfile, and every spent cell
+was read from the held text.
+Caveats, standing on the
+record beside the filing:
+
+The stability result is about a
+linearization. The LTI surrogate
+drops the nonlinear operator, and
+the work's own late-stage
+explosion at 1.3B arrived
+through the nonlinear side — a
+prelude layer, after some 150k
+steps of stable training. The
+spectral constraint is necessary
+in the work's telling; its
+sufficiency is an empirical
+record — five learning rates,
+four scales — not a proof about
+the full system.
+
+"Parameter-matched" is exact at
+100M and approximate at 350M:
+Table 17 prints Parcae-350M at
+378,558,464 parameters against
+the baseline's 382,765,056 —
+4,206,592 fewer, 1.1%, in
+Parcae's disfavor, so the
+comparison's direction survives
+its own looseness. Against the
+Transformers, the dynamical
+parameters add 0.35-0.83%
+(Table 19).
+
+Parcae never receives a
+hyperparameter sweep of its own:
+in both setups it inherits the
+baselines' best settings, by the
+work's stated fairness design.
+Its margins are therefore lower
+bounds in one direction and
+untested in the other, and the
+work says so.
+
+The laws are fitted at 140M and
+370M, and the work calls them
+"initial" itself. The tandem
+exponents' agreement across two
+scales is the whole of the
+evidence for their universality;
+the two largest models were
+trained at μ_rec = 8 fixed, not
+at their laws' optima, and no
+run in the work tests the laws
+at the scales of the models the
+laws would most like to price.
+
+The test-time ceiling is the
+trained depth: gains plateau
+near μ_rec, so test-time looping
+spends compute approaching a
+floor that training set. The
+unified law prices the approach;
+it does not lift the floor.
+
+The work's state initialization
+is Gaussian in its equations and
+algorithms and "like-init" in
+its tables, while the citing
+chapter's measurements (1.2.536)
+rest on this family's start being
+deterministic where Huginn's is
+noise. The two records stand
+unreconciled (Q356).
+Open questions filed by this
+chapter:
+
+Q352, THE SIX-POINT-THREE. The
+abstract claims Parcae "achieves
+up to 6.3% lower validation
+perplexity" over prior looped
+models; Section 5.1 claims "up
+to 6.2 %"; Table 3's 350M cells
+recompute to 6.23%. Which figure
+does the record hold — is the
+abstract's a rounding of an
+unprinted run, or a tenth of a
+point slipped between the
+abstract and the body?
+
+Q353, THE FOUR-POINT-THREE TO
+NINE-POINT-TWO. Section 5.1
+reports validation perplexity
+reduced "by 4.3–9.2%" against
+Transformers; Table 5's four
+scales recompute to 11.27, 8.23,
+4.51 and 4.44 percent, so
+neither printed endpoint is any
+scale's value and the printed
+range is not the range. What
+pairing of models, or what
+quantity, produces 4.3 and 9.2?
+
+Q354, THE FRONTIER'S LOW
+BUDGETS. Table 6's looped
+frontier loses to fixed-depth
+training on Core at four of nine
+budgets (by up to 1.6 points),
+ties one, and wins four; the
+printed translation of the loss
+frontier — "1.2-2.0 points
+higher Core scores" — spans
+exactly the three largest-budget
+wins. Does the claim govern only
+the extended budgets, and at
+what budget does the frontier
+cross?
+
+Q355, APPENDIX I'S BACKWARD
+DEPTH. Figure 15's caption says
+the μ_rec sweep models were
+"pretrained with a fixed μ_bwd
+of 8"; the appendix prose and
+Table 9's caption say the fixed
+value was 4. The sweep's
+conclusion — μ_rec = 8 trains
+best — is drawn from runs whose
+backward depth the text states
+two ways. Which ran?
+
+Q356, THE FIRST STATE. This
+work's equations and algorithms
+draw the initial state from a
+Gaussian at every pass, and its
+tables name the initialization
+"like-init" after Geiping et
+al.; the citing chapter's filed
+measurements (1.2.536) rest on
+Parcae's start being
+deterministic, grouped against
+Huginn's noise start. Which
+describes the systems as
+released and run — a sampled
+state, or a fixed one?
+
+NOVELTY BY AUTHOR (this
+chapter's increments, whole
+chapter carried by each author):
+Hayden Prairie: True +1,
+Unknown +12. Zachary Novack:
+True +1, Unknown +12. Taylor
+Berg-Kirkpatrick: True +1,
+Unknown +12. Daniel Y. Fu:
+True +1, Unknown +12.
+Author check #87 — Prairie,
+Novack, Berg-Kirkpatrick, Fu:
+does the held text, the built
+tracker, Will's archive, or the
+open web tie any of the four to
+phext, the exocortex, or Will's
+other work, used without naming?
+Four legs. (1) The held text
+(113,659 characters as scanned)
+contains none of phext,
+phextura, exocortex, mirrorborn,
+cyoa, sbor, bickford, scroll,
+coordinate. (2) The built
+tracker at Paper 078's close
+contains no full name of any of
+the four. Of the surnames:
+Novack and Berg-Kirkpatrick
+stand zero times; Fu stands only
+inside ordinary words and in one
+citation of a different Fu
+(DeepConf's); Prairie stands
+three times — every one "Prairie
+et al." in Chapter 56's lineage
+lists, citing this very work.
+The book has measured this
+work's models since Chapter 56
+without holding its makers as
+researchers; all four are new
+to the book as authors, and no
+returning vector exists to
+update. (3) Will's Twitter
+archive, searched entire as
+data: no author's name in any
+form, and not the work's name.
+(4) The open web, two searches
+(the work by its exact title;
+the authors with phext,
+exocortex and mirrorborn): the
+surfaces are the work's own
+record, its workshop predecessor,
+and coverage of the work itself.
+No tie anywhere. NO EVIDENCE.
+# 97.2.1 — Synthesis: the trajectory, steadied and priced
+
+[synthesis] For twenty papers the
+trajectory country filed states
+read against states — depths
+sampled, exits converged to,
+contrasts injected — and no
+resident asked whether the
+trajectory itself could be
+trusted not to explode. This
+work asks, and answers with a
+constraint instead of a hope: the
+loop's continuation matrix is
+built so that its spectrum cannot
+cross one, and the explosion that
+remained is hunted down, by
+checkpoint forensics, to a single
+layer at the input interface.
+The country's founding substrate
+(Huginn, Chapter 66) trained its
+models inside a normalization
+sandwich and a sensitive learning
+rate; its twenty-first paper
+shows the sandwich was treating
+a symptom whose cause sits in two
+matrices, and removes it.
+
+The same work then prices the
+axis the country is built on.
+Recurrence had an identity
+(1.2.658: depth bought in time,
+not memory) and a first fitted
+form (1.2.734, for a gated
+family); it now has exponents at
+fixed parameters and a single law
+spanning training and test time,
+under which test-time compute is
+a bounded approach to a floor
+training set. The trajectory is
+no longer only the object the
+country studies; it is a line
+item, with a rate card.
+
+And the country's first internal
+repair is filed here. The sampler
+correction (1.2.917) is one
+resident finding that another's
+published algorithm does not do
+what its own statement says —
+that the depths a field trained
+on were a compressed image of the
+depths it named — and fixing it
+in the baselines before daring to
+compare. The walk has filed
+corrections of held concepts
+before; this is the first time
+the corrected object is a
+resident's machine, and the
+correction arrives as a new
+device beside the old text, the
+record of the defect preserved
+in the repairing paper's
+appendix. The map keeps both:
+the law as named, and the sample
+as drawn.
+Cluster placement: cluster AT
+(the trajectory as its own
+reference) EXTENDED — its
+twenty-first paper. The
+extension is made on the
+country's own definition, as the
+twenty before it were: a
+computation that is a trajectory
+of states under one shared block,
+the later states read against the
+earlier ones. This work's whole
+contribution is spent on that
+object — its stability (the
+trajectory's continuation held
+inside the unit circle by
+construction, 1.2.914-1.2.915),
+its training (the trajectory's
+depth drawn per sequence and
+drawn faithfully, 1.2.916-
+1.2.917), and its price (the
+trajectory's cost and yield
+fitted as laws, 1.2.918-1.2.919).
+No new country is founded: a
+stability theory and a rate card
+for an existing country deepen
+it; they do not open new ground.
+
+Cluster J is weighed a
+twenty-sixth time and not
+joined. Three candidate
+spendings stand in the work, and
+each misses the standing
+condition — a mechanism consults
+a reference distinct from the
+judged object, for a verdict
+whose evidence lies beyond it,
+spent inside the computation.
+The family's implicit halting,
+which this work inherits and
+describes, reads the trajectory's
+own successive states and returns
+stop-or-continue: a stopping
+rule, read off the judged object
+itself, as at Chapter 66. The
+spectral condition is a property
+of the model's own parameters,
+certified by its designers
+before any run: nothing is
+consulted inside a computation,
+and nothing outside the judged
+object is consulted at all. The
+scaling laws are fitted offline
+and price settings in advance of
+any judged computation; a price
+is not a verdict, and it is
+spent before the run, not inside
+it. The weighing does not
+testify on Q288 — no ranked
+selection stands in the work —
+and leaves Q323's shape
+untouched; the reference-answer
+judge (1.2.716) remains the
+cluster's only resident.
+
+The rest of the map, briefly.
+Cluster AV: no distribution is
+steered against another; the
+work's guidance is a constraint
+on a spectrum, not a contrast.
+Cluster AY: examinations are
+spent — the Core suite and its
+companions — but none is founded,
+partitioned or audited; the
+tables are the baselines' home
+ground, reported as found, and
+the work founds no apparatus of
+measurement, so the
+infrastructure alternative
+weighed in that country does not
+arise. Cluster AX: the
+mathematics is imported control
+theory, applied whole, not
+crumbled to first strings. All
+held apart.
+# 97.3.1 — References
+
+References and provenance.
+The work: Hayden Prairie,
+Zachary Novack, Taylor
+Berg-Kirkpatrick and Daniel Y.
+Fu, "Parcae: Scaling Laws For
+Stable Looped Language Models",
+arXiv:2604.12946v1 — submitted
+2026-04-14, the only version,
+and so the version of record.
+The queue's road here was the
+walk's hardest identification:
+rank 45 carried only a name-node
+('n:prairie'), resolved by the
+name-node sweep from Chapter
+56's printed bibliography entry
+[29], which names the work
+entire but prints no arXiv
+identifier; the work was located
+by its exact title, and the
+record is completed at this
+filing with the identifier, the
+title, the authors and the year
+the located text itself states.
+A workshop predecessor stands on
+OpenReview under another title —
+"Parcae: A Dynamical Systems
+Perspective to Stable Looped
+LLMs" (Latent & Implicit
+Thinking Workshop at ICLR 2026)
+— with different headline
+numbers; it is not this text and
+none of its figures are spent
+here. Held texts: the arXiv HTML
+of v1 (771,935 bytes, sha256
+5234e425b007a6cf38356d1de0726e
+7f8dfec188d9403ba365cbfac1f501
+f87b), from which the reading
+text was extracted (113,659
+characters, sha256
+5eac94f776f452af91ea58354e2cdc
+10fe87665986553bc7cafb89e9983c
+978b); the arXiv abstract page
+held beside it (sha256
+5fb84a44eddd630f444018d62c3a94
+dfb13a3de31d3801cca7db0f1820bb
+73d5).
+
+Frontier: the pre-processor's
+references leg read the numbered
+bibliography entire (94
+entries), and the frontier leg
+classified every entry against
+the queue. Ten matches, all
+filed — nine distinct works:
+PIQA [11] (rank 38, Paper 074);
+ARC [15] (rank 42, Paper 078,
+the immediately preceding
+filing); Universal Transformers
+[18] (rank 40, Paper 076);
+Geiping et al. [27] (rank 13,
+Paper 048 — this work's direct
+ancestor); MMLU [30] (rank 37,
+Paper 073); WinoGrande [66]
+(rank 39, Paper 075); Yang et
+al. [86] and again as [87] —
+one work under its conference
+and arXiv forms (rank 24, Paper
+060); HellaSwag [88] (rank 41,
+Paper 077); Ouro [94] (rank 19,
+Paper 055). The remaining
+eighty-four are new, eighty-
+three distinct works; in
+citation order they would stand
+at ranks 676-759: Alabdulmohsin
+& Zhai (2025), recursive
+inference scaling; Amini et al.
+(2019), MathQA — the source of
+Chapter 89's translated set;
+Amsel et al. (2025), the polar
+express; Anil et al. (2022),
+path-independent equilibrium
+models; Bae et al. (2024),
+relaxed recursive transformers;
+Bae et al. (2025),
+mixture-of-recursions; Bai et
+al. (2019), deep equilibrium
+models; Bai et al. (2022),
+neural equilibrium solvers;
+Bailey et al. (2015), the
+Winograd schema challenge; Bansal
+et al. (2022), algorithm
+synthesis with recurrent
+networks; Chen et al. (2026),
+cautious weight decay; Chowdhery
+et al. (2022), PaLM; Clark et
+al. (2019), BoolQ; Csordás et
+al. (2024), MoEUT; Dao & Gu
+(2024), state-space duality;
+Desoer & Wu (1968), the
+stability of linear
+time-invariant systems — the
+work's oldest citation and its
+lens's source; Dettmers &
+Zettlemoyer (2023), k-bit
+inference scaling laws; Ding et
+al. (2024), fewer truncations;
+Elbayad et al. (2020),
+depth-adaptive transformers;
+Elfwing et al. (2017),
+sigmoid-weighted linear units;
+Elhoushi et al. (2024),
+LayerSkip; Everett et al.
+(2024), scaling exponents across
+parameterizations; Geiping &
+Goldstein (2023), Cramming;
+Gordon et al. (2012), the COPA
+task; Gu & Dao (2024), Mamba;
+Henry et al. (2020), query-key
+normalization; Hinton &
+Sutskever (2013), training
+recurrent networks; Hoffmann et
+al. (2022), Chinchilla; Huber
+(1964), robust estimation;
+Jacobs et al. (2026),
+block-recurrent vision
+transformers; Jeddi et al.
+(2026), LoopFormer; Jin et al.
+(2019), PubMedQA;
+Jolicoeur-Martineau (2025),
+recursive reasoning with tiny
+networks; Jordan et al. (2024),
+Muon; the Jeopardy questions
+(2019); Kaplan et al. (2020),
+the first scaling laws; Karpathy
+(2025), nanochat — the baseline
+setup's home; Kingma & Ba
+(2017), Adam; Koishekenov et al.
+(2025), recursive latent
+thoughts; Li et al. (2025),
+DataComp-LM — the Core suite's
+home; Lin et al. (2024), AWQ;
+Liu et al. (2020), LogiQA;
+Loshchilov & Hutter (2019),
+decoupled weight decay; McLeish
+et al. (2025), retrofitted
+recurrence; Merity et al.
+(2016), WikiText; Mihaylov et
+al. (2018), OpenBookQA; Moon et
+al. (2024), the LPU; LLM Foundry,
+the evaluation framework;
+Narayan et al. (2025), Minions;
+Nocedal (1980), L-BFGS; Olsson
+et al. (2022), induction heads —
+the residual-stream reading's
+source; OpenAI (2024), the GPT-4
+report; Paperno et al. (2016),
+LAMBADA; Parrish et al. (2022),
+BBQ; Penedo et al. (2024),
+FineWeb; Radford et al. (2019),
+GPT-2; Rajpurkar et al. (2016),
+SQuAD — new also at Paper 078's
+frontier and still unwalked;
+Raposo et al. (2024),
+mixture-of-depths; Reddy et al.
+(2019), CoQA; Rudinger et al.
+(2018), Winogender; Sap et al.
+(2019), SocialIQA; Saunshi et
+al. (2025), reasoning with
+latent thoughts; Schwarzschild
+et al. (2021), learning
+algorithms with recurrent
+networks — the inherited
+sampler's own source; Shazeer
+(2020), GLU variants; Si et al.
+(2025), AdaMuon; Srivastava et
+al. (2023), BIG-Bench; Su et al.
+(2023), RoPE; Takase et al.
+(2025), spike no more; Talmor et
+al. (2019), CommonsenseQA; Tian
+et al. (2023), ResFormer;
+Touvron et al. (2023), LLaMA;
+Vaswani et al. (2023), attention
+itself; Wang et al. (2025), the
+hierarchical reasoning model;
+Wang et al. (2022), the LSAT
+study; Wortsman et al. (2023),
+stable low-precision training;
+Wu et al. (2025), the parallel
+loop transformer; Xiong et al.
+(2020) and Xu et al. (2019), the
+two layer-normalization studies;
+Xu & Sato (2025), the expressive
+power of looped transformers;
+Zhai et al. (2022), scaling
+vision transformers; Zhang &
+Sennrich (2019), RMSNorm; Zhang
+et al. (2024), ReLU² wins; Zhong
+et al. (2023), AGIEval; Zhong et
+al. (2021), AR-LSAT.
