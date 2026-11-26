@@ -61336,6 +61336,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/121.1.6 — 121.1.6 — Author check #111: Cogentic — no byline, no tie; the author is the system [verified]
 - 1.1.1/1.1.1/122.1.3 — 122.1.3 — The house check: the Sen coefficient agrees exact; the joints recompute; the core stands attributed, and says so [verified]
 - 1.1.1/1.1.1/122.1.6 — 122.1.6 — Author check #112: Chandrasekaran — no tie; the field's own lineage [verified]
+- 1.1.1/1.1.1/123.1.3 — 123.1.3 — The house check: Example 4.5 recomputes to the printed digits; the budget identity and the sample-size shape close [verified]
+- 1.1.1/1.1.1/123.1.6 — 123.1.6 — Author check #113: Oh — no evidence [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -62487,6 +62489,16 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1143 — Concept: null states and spatial [attributed]
 - 1.1.1/1.1.1/1.2.1144 — Concept: the semiclassical [attributed]
 - 1.1.1/1.1.1/1.2.1145 — Concept: the JT prologue contrast [attributed]
+- 1.1.1/1.1.1/1.2.1146 — Concept: conditional separation — [attributed]
+- 1.1.1/1.1.1/1.2.1147 — Concept: the Gaussian sign [attributed]
+- 1.1.1/1.1.1/1.2.1148 — Concept: certified routing. The [attributed]
+- 1.1.1/1.1.1/1.2.1149 — Concept: residual contrasts — [attributed]
+- 1.1.1/1.1.1/1.2.1150 — Concept: paired differences — the [attributed]
+- 1.1.1/1.1.1/1.2.1151 — Concept: one-sided Gaussian PRDS. [attributed]
+- 1.1.1/1.1.1/1.2.1152 — Concept: the boundary obstruction. [attributed]
+- 1.1.1/1.1.1/1.2.1153 — Concept: the minimax price of [attributed]
+- 1.1.1/1.1.1/1.2.1154 — Concept: direct weighted BH fails [attributed]
+- 1.1.1/1.1.1/1.2.1155 — Concept: the exact-calibrated [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -63230,6 +63242,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/122.2.1 — 122.2.1 — [synthesis] A quantization that counts its states with a clock inside the region [synthesis]
 - 1.1.1/1.1.1/122.2.2 — 122.2.2 — Cluster BB founded: the null cone; J weighed a fifty-first time and declined; infrastructure declined a thirty-fifth time [attributed]
 - 1.1.1/1.1.1/122.3.1 — 122.3.1 — References (84): the gravity literature entire, and a frontier of eighty-four new [attributed]
+- 1.1.1/1.1.1/123.1.1 — Paper 105 delta: the certification paper (Oh) -- a Gaussian sign certificate built from reference data routes between learned weighted BH at full level and a discounted Benjamini-Yekutieli fallback under conditional separation, controlling FDR for every Gaussian correlation matrix; a boundary obstruction to uniform certification at zero correlation; matching minimax sample-size bounds at gamma^-2 log d; certification scores from the testing subjects' own residual contrasts -- ten concepts (1.2.1146-1.2.1155), no held concept revised (the seal's one foretold revision judged a phantom under the revision rule: the validity condition stands as new machinery beside the held BH scrolls, changing no held claim), no foundation laid, cluster O extended on its own ground (the BH/FDR line of Papers 024 and 026), axis judged NO in writing at filing against criteria (a)-(c), two claims by receipt (the house check at 123.1.3 -- Example 4.5 recomputed to the printed digits, twenty hand assertions pass; the author check at 123.1.6), a cron pick of the Thirst under a blind seal (thirst-quest commit 20718c0), post-sample -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v1, submitted 25 November 2026), held whole -- the concept ledger reaching 1,155 canonical concepts, five short of the 1,160 line set by Restructuring Pass #54; the frontier census not run this leg, recorded as a defect at 123.3.1 [attributed]
+- 1.1.1/1.1.1/123.1.2 — 123.1.2 — The formal core: separation, the certificate, and the routed guarantee [attributed]
+- 1.1.1/1.1.1/123.1.4 — 123.1.4 — Caveats, and what would settle the claim [attributed]
+- 1.1.1/1.1.1/123.1.5 — 123.1.5 — Open questions, Paper 105 (Q478–Q481) [open]
+- 1.1.1/1.1.1/123.2.1 — 123.2.1 — [synthesis] A gate that prices its own eyesight [synthesis]
+- 1.1.1/1.1.1/123.2.2 — 123.2.2 — Cluster O extended: certification joins pricing; no new cluster, no axis [attributed]
+- 1.1.1/1.1.1/123.3.1 — 123.3.1 — References: the multiple-testing literature, in author-year form [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
@@ -68690,7 +68709,7 @@ reader (48.1.3, stated in the literature).
 THE REGISTRY: 2,590 entries. True
 687 (stipulated 455, verified
 232); Unknown 1,894 (attributed
-1,710, open 95, synthesis 87,
+1,711, open 95, synthesis 86,
 estimate 2); False 2; Fiction 7.
 The concept ledger stands at
 1.2.1155 — 1,155 canonical
