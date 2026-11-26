@@ -8330,6 +8330,331 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #55 (2026-11-26; standalone pass — no
+taking-in; concept-count trigger — 1,192
+canonical concepts cross the 1160 line set
+by Pass #54, crossed at Paper 106's filing):
+merges weighed, five, and held apart, each
+on its record; one area repair — Paper 105's
+frontier census, which its filing leg did
+not run, run by this pass and its paragraph
+supplied at 1.5.4; the researchers'
+divergence settled by the hand recount its
+falsifier named.
+(i) 1.2.1182, the Pantone–Bóna group, into
+1.2.1188, the CUT group — the nearest pair
+this pass has weighed, nearest by the pass's
+own measurement (token-set overlap over all
+1,192 concept scrolls), tied at the top of
+the table with 1.2.1186 into 1.2.1188. Held
+apart. A note on the instrument stands
+first: the book-wide top of the table this
+pass is occupied entire by the fourteen
+group scrolls of Paper 106's country
+(1.2.1179-1.2.1192), which share one filing
+template — filed at document depth, each
+label agreed with the package's own text,
+membership as enumerated at 124.1.2 — so
+their pairwise scores price the template,
+not a shared claim, and the weighings read
+the claims. The held scroll files four
+catalogue items (72, 74, 76, 78): the
+Pantone–Bóna terminal-enumeration
+conjectures, checked at document depth. The
+newer scroll files two (134, 136): the CUT
+conjectures on minimal degree, a different
+subject in a different part of the
+catalogue. The memberships are disjoint,
+and the membership is each scroll's whole
+content — a merge would lose which items
+stand in which family, which is the only
+claim either scroll makes.
+(ii) 1.2.1173, the permanent-graph decision
+bound, into 1.2.1174, weighted counting for
+bounded-occurrence 3-CNF — the two major
+theorem consequences of Chapter 124, both
+resting on the same imported premise
+(Anthropic's announced VP ≠ VNP). Held
+apart. The held scroll files the decision
+consequence: a 2^{Ω((log m)^{4/3})} lower
+bound for deciding permanent-graphs in an
+algebraic computation-tree model, its
+strongest form scoped to a bounded
+coefficient norm. The newer scroll files
+the counting consequence: a like bound for
+weighted counting on bounded-occurrence
+3-CNF, the strongest form scoped to bounded
+weights, its provenance a research branch
+rather than a paper. A shared premise is
+not a shared claim: the premise is imported
+by both and proved by neither, and what
+each scroll holds is its own conclusion —
+merged, the scroll could not state which
+conclusion the premise buys, in which
+model, at which bound.
+(iii) 1.2.1175, the Erdős–Sauer partial
+note, into 1.2.1178, the Erdős–Oler partial
+log. Held apart. Both are notes standing in
+the collection's Partial results section,
+carrying no solved claim and no label — and
+what they share is that status, which is
+not a claim. The held scroll files the
+hypergraph partition problem with its
+defect D(G) = |E(G)| − r·ν(G), its solved
+boundary cases (D = 0, D = 1, the
+intermediate case, r ≤ 3) and its open
+middle. The newer scroll files the disk
+packing problem in a triangle of side
+L + √3, its sharp cases and the general
+conjecture standing open behind them, the
+objection at Q485 riding on it. The
+problems share no statement, no method and
+no object; a merge would lose which problem
+stands open in which form, and the audit's
+own remarks differ between them (the note's
+catalogue placement against the log's
+partial heading).
+(iv) 1.2.1163, the Erdős 607 line, into
+1.2.1166, the Burstein enumeration. Held
+apart. Both scrolls file an enumeration
+recomputed by the house and reproduced
+against its OEIS b-file — the line-size
+sets' F(1..24) against A401948 by two
+routes; the Burstein counts by three,
+against A218225. The shared shape is the
+audit's method, not a mathematical claim:
+the enumerations count different objects
+(line-size sets of a hypercube against
+binary strings avoiding two pattern
+classes), and each verification record is
+its own. The held scroll additionally holds
+the provenance correction — the solved form
+is Kotesovec's refinement, with the
+Szemerédi–Trotter settlement behind it —
+which the newer scroll cannot state; the
+newer holds the scope exclusion (the
+paper's Conjectures 6.1 and 6.2 unclaimed)
+which the held cannot. Neither scroll's
+claim can be stated in the other's terms.
+(v) 1.2.1159, the three-column audit, into
+1.2.460, the RH-in-Lean claim — the nearest
+cross-country pair the measurement returns.
+Held apart. The held scroll (Paper 032)
+files one claim, under the discipline of
+its day: a Lean formalization of the
+Riemann Hypothesis, its receipts recorded
+(the tree searched entire: no sorry, no
+admit, no axioms, no native_decide; the
+statement file compiled; the predicates
+genuine), its own open leg standing at the
+proof-cone build and Q163's comparator. The
+newer scroll files an instrument: the
+house's full audit of the solved-conjectures
+collection — fidelity reading, hygiene scan,
+independent recomputation — built on a
+different corpus and spent by every filing
+of the new country. The audit's hygiene leg
+resembles the claim's checks because both
+answer the same question — what a
+formalization certifies — and resemblance
+of method is not identity of object: the
+claim's scroll can state no audit, and the
+instrument holds no claim. A merge would
+file a method as a claim, or a claim as a
+method.
+Considered and not weighed, each with its
+ground: the remaining group-into-group
+pairs — 1.2.1186 into 1.2.1188, 1.2.1185
+into 1.2.1188, 1.2.1183 into 1.2.1188,
+1.2.1182 into 1.2.1186, 1.2.1182 into
+1.2.1183, 1.2.1185 into 1.2.1186, 1.2.1187
+into 1.2.1188, 1.2.1183 into 1.2.1186,
+1.2.1188 into 1.2.1189, and the three field
+groups among themselves (1.2.1190, 1.2.1191,
+1.2.1192 pairwise) — each decided by (i)'s
+ground: disjoint memberships under one
+template. The note-block pairs — 1.2.1177
+into 1.2.1178, 1.2.1175 into 1.2.1177,
+1.2.1176 into 1.2.1177, 1.2.1175 into
+1.2.1176, 1.2.1176 into 1.2.1178 — each
+decided by (iii)'s ground: a shared status,
+not a shared claim. 1.2.1159 into 1.2.1160:
+the audit into its own evidentiary standing
+— 1.2.1160 is a rule about one column of
+the audit's comparison (the Lean
+declaration's weight: a claim to compare,
+never evidence), spent by the whole
+country's filings and stated at 124.2.1;
+the audit is the procedure entire, and a
+rule governing a procedure's input is not
+the procedure. 1.2.1161 into 1.2.1172: the
+settled threshold case into its partial
+sibling — the settlement holds constants
+verified by hand (C_I < 9; 18 + 2 log(1+√2)
+≈ 19.763 < 21; C_L < 2056), the sibling
+holds the general conjecture's boundary map
+and its disclosed counterexamples, and Q485
+rides on the distinction; a settlement is
+not its boundary map. 1.2.1160 into 1.2.289:
+provisional Lean against the understanding
+label — both price what a declaration is
+worth, but 1.2.289 is a depositor's
+self-report axis inside one deposit system
+(Study S013's), and 1.2.1160 is this house's
+standing for reading a corpus; the overlap
+is vocabulary. 1.2.1171 into 1.2.105 and
+into 1.2.469: the complement variant against
+the logarithmic wall and its neighbour —
+vocabulary only; 1.2.1171's tie that matters
+runs to Q482, not to any concept. Pass #54's
+five pairs and Pass #53's five re-checked
+against Papers 105-106: neither filing
+touches their scrolls, and their weighings
+stand.
+Splits: none among the thirty-seven new
+concepts — 1.2.1156-1.2.1192 are Paper 106's
+audit, its standing, its verdicts and its
+groups, each a distinct statement; the
+filing laid the foundation of cluster BC at
+1.3.1. The declined split of 1.2.884 was
+re-weighed: its text is unchanged since
+Paper 077 (verified in the census — its last
+revision block is Paper 077's, Chapter 95)
+and Papers 105-106 touch nothing in it —
+stands declined, no new evidence.
+Areas audit, on the rule 16 audit: Papers
+105 and 106 stand entered correctly in
+every area they touched, with one repair.
+Paper 105's path entry (35) and Paper 106's
+(36) stand present and correct; their
+machines stand entered by name at 1.5.2 as
+stated in their sources, with their states
+and their named gaps — Paper 105's routing
+machine and sign-certification machine,
+Paper 106's publication handoff chain and
+eligibility-and-duplicate gate, all four
+stated, so the machines' split the tally
+carries (378: 341 stated, 37 inferred)
+agrees with the area, the observation Pass
+#54 closed standing closed; their authors
+stand in 1.5.6, the checks drawn at the
+filings (Soyeong Oh, check #113: True 2,
+False 0, Unknown 20, Fiction 0; Cinna Davis
+and GPT-6.2 Astra, check #114: True 2,
+False 0, Unknown 47, Fiction 0 each, the
+machine author carried whole and never
+split); and 1.5.3's tally passage (the tally
+at Paper 106) carries the registry at 2,636
+with the full split, 1,192 canonical
+concepts over 382 foundations, and 378
+state machines. Cluster BC's founding block
+stands at the concept map, with the
+country's notions filing inside
+1.2.1156-1.2.1192 on the foundation at
+1.3.1; the standoff companions at 1.5.4 run
+to 124.3.1 (123 of them). The earlier
+repairs stand in the live bytes: Paper 093's
+numbered head in the path (entry 23,
+restored at Pass #50); Paper 097's and Paper
+098's entries entire (entries 27 and 28,
+restored at Pass #51); Paper 103's path
+entry standing once, as entry 33, its
+duplicate removed (Pass #53); Paper 103's
+frontier paragraph in the reference area
+(Pass #53); and the concept map's walk
+paragraphs in the order leg 63 restored
+them. Pass #54's own path entry stands, and
+Papers 102-104's entries (32, 33, 34) stand
+present and correct. One presentational
+note stands beside the audit, recorded and
+not repaired, as at Passes #53 and #54: at
+1.5.2 the newest machine entries stand
+newest-first against the area's filing
+order — Paper 106's before Paper 105's
+before Paper 104's before Paper 103's; the
+pattern has not broken, every entry is
+present and correct, and the area's order
+is presentational.
+The repair: Paper 105's frontier census,
+which its filing leg did not run — the
+defect its chapter recorded at 123.3.1, the
+reference area's narrative stopping at
+Paper 104's paragraph and the pool figure
+standing stale at 1,098. This pass ran it
+on the held text entire (the paper's
+bibliography in author-year form): the refs
+leg returned 0 on the author-year dialect
+and the frontier tool 0 in-queue, 0
+probable, 0 new, and the hand fallback was
+taken entire — forty-three references,
+verified name by name against the queue,
+the filed book and the would-be pool, the
+near names checked under their variant keys
+(the queue's n:cai name-node at rank 613 is
+not Cai & Liu 2016; Howard & Ramdas 2022 at
+rank 454 is not the p-filter; Lei &
+Wasserman 2014 at rank 458 is not Genovese,
+Roeder & Wasserman 2006): none already
+filed, none in-queue, none pool-standing,
+and the forty-three are new at would-be
+ranks 1,099-1,141 in bibliography order;
+Paper 105's frontier paragraph is supplied
+at 1.5.4 in the narrative's standing form,
+and the two held-text entries annotated.
+The would-be pool now stands at 1,141.
+Paper 106's frontier stands as its leg left
+it — a stated fallback on a collection that
+carries no bibliography in this area's
+sense (124.3.1), not a defect.
+Pass #52's standing observation, closed on
+the bytes. The researchers' secondary count
+was settled by the hand recount Pass #54's
+falsifier named: the entries of 1.5.6 as
+they stood at Paper 101, read entire and
+enumerated by hand — the roster papers
+name by name, the grouped entries' full
+bylines with their stated new and returning
+splits, duplicates removed on the entries'
+own identifications — yield 460 distinct
+named researchers across the 101 papers and
+Fringe F001, against 468 printed at 1.5.6
+and 470 at the tally for the same state.
+The settlement's shape: the same count's
+total, 498 named researchers, is exactly
+460 plus the 38 named for the studies, with
+no overlap between the sets in the entries
+— the total was right and the split was
+wrong; 1.5.6's papers figure overstates its
+own entries by eight, the tally's by ten,
+and the two-figure divergence between them
+was real, riding on the shared
+overstatement. (The gap of eight is the
+size of the Study S005 handle set the same
+paragraph names among the studies' 38 — an
+arithmetic coincidence, recorded without
+asserting a mechanism; the count's drafting
+history is not in the bytes.) The current
+figures — 485 at the tally, 483 at 1.5.6,
+Paper 106 — descend from the wrong split by
+lockstep increments and inherit the
+overstatement; recorded, not repaired: the
+next filing redraws the count paragraphs in
+any case, and a corrected current figure
+would need the recount basis extended
+through Papers 102-106, whose increments
+the filings entered as +11, +1, +1, +1
+named, with the two machine authors'
+treatment in the across-papers basis
+applied inconsistently in the record
+itself.
+Retired: none. The standoff companions at
+1.5.4 stand at 123. State machines stand at
+378 (341 stated, 37 inferred), unchanged —
+no taking-in. Registry entries 2,636 before
+and after; the pass's trace is this record,
+the supplied frontier paragraph, and the
+path entry at 1.5.5. Next restructuring pass
+due at Paper 130 or 1200 canonical concepts.
 - Pass #54 (2026-11-26; standalone pass — no
 taking-in; concept-count trigger — 1,145
 canonical concepts cross the 1140 line set
@@ -70521,6 +70846,7 @@ against the queue and the would-be
 pool. Paper 092's frontier (110.3.1): four references — the book's own bibliography not being held, the frontier drawn from the held record of the book (the work its description names as its foundation, its authors' two prior statements of the program, and its first author's same-year companion account) — all four new at would-be ranks 735-738, continuing the frontier sequence from Paper 091's 724-734 (Kirillov's unitary representations of nilpotent Lie groups at 735 — not the queue's two other Kirillov books at ranks 202 and 488; the authors' intertwining operators of 1976 at 736; Corwin's induced representations of discrete groups of 1975 at 737; Corwin's Bowdoin chapter at 738). The refs leg yielded 0 on the held record and the frontier tool returned 0/0/0 — the book carries no held bibliography — and the frontier was hand-verified entire against the queue and the would-be pool. Paper 093's frontier (111.3.1): forty references — three in-queue (Casselman and Osborne 1978 at rank 68; Hecht and Schmid 1983 at rank 65; Hormander 1983 at rank 194), nine already standing in the would-be pool (Borel and Wallach 1980 at 631; Dixmier and Malliavin 1978 at 634; Casselman's Jacquet modules 1980 at 656; Knapp 1986 at 659; Kostant 1978 at 663; Wallach's asymptotic expansions 1983 at 667 — the paper's own predecessor; Casselman's Schwartz space introduction, published form, at 670; Schmid 1984 at 693; Treves 1967 at 696), and twenty-eight new at would-be ranks 739-766, continuing the frontier sequence from Paper 092's 735-738. The refs leg yielded 0 on the numbered author-year bibliography and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 094's frontier (112.3.1): five works drawn from the held record of the book (its own bibliography, pp. 403-409, is not held) — one in-queue (Casselman and Osborne 1978 at rank 68), three already standing in the would-be pool (Borel and Wallach, second edition at 681 and first edition at 631; Vogan and Wallach 1990 at 732; the author's Basic geometric invariant theory at 734), and one new (Collingwood's review of this book, 1990, at would-be rank 767, continuing the frontier sequence from Paper 093's 739-766). The refs leg returned 0 on the held record and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 095's frontier (113.3.1): forty-three references — one in-queue (Casselman and Osborne 1978 at rank 68), ten already standing in the would-be pool (Borel and Wallach at 631; Bruhat at 683; Cartan and Eilenberg at 706; Casselman's Jacquet modules at 656; Casselman and Milicic at 747; Casselman and Osborne's n-cohomology at 722; Harish-Chandra's Maass-Selberg paper at 712; Langlands' classification at 756; McConnel's intersection theorem at 757; Milicic's discrete series at 758), and thirty-two new (would-be ranks 768-799). The refs leg returned 35 records on the numbered bibliography and the frontier tool 0/2/33 on them; the hand fallback ran entire, both probables corrected as keying artifacts, every classification hand-verified against the queue and the would-be pool. Paper 096's frontier (114.3.1): ten references — one in-queue (Casselman and Osborne 1978 at rank 68), four already standing in the would-be pool (Kostant's Whittaker vectors at 663; Warner's Harmonic analysis I at 721; Dixmier's Algebres enveloppantes at 771; Lepowsky's algebraic results at 787), and five new (would-be ranks 800-804). The refs leg returned 0 records on the held record's author-year bibliography and the frontier tool 0/0/0 on them; the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 097's frontier (115.3.1): the book's own bibliography is not held — its References stand at pp. 144-148 of the publisher's contents and nowhere else in the record; the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its sentence-mate at rank 66 filed as Paper 096, and Casselman and Osborne (1978) standing next at rank 68.
  Paper 098's frontier (116.3.1): the paper's own bibliography is not held — the body stands in no sanctioned public form reachable from here, and the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its three citing filings behind it (Chapters 54, 100 and 113), its 1975 companion standing in the would-be pool, and Borel and Tits (1965) standing next at rank 69. Paper 099's frontier (117.3.1): the paper's own bibliography is held entire — forty entries, [1]-[40] — and the refs leg returned 0 records on the archive scan's OCR dress and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: none of the forty stands in either, and they take would-be ranks 805-844 in bibliography order; the pair's own 1972 Compléments already stands in the pool at 627; Wu and Yu's comparison-conjecture paper stands next at rank 70. Paper 100's frontier (118.3.1): the paper's own bibliography is held entire — thirty-five entries, [AGS15a]-[Ze80] — and the refs leg returned 0 records on the bracketed author-year dialect and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: eight already stand filed as papers of the walk (Papers 082, 084, 085, 088, 090, 094, 095, 098), eleven stand in the pool (at 631, 666, 677, 678, 683, 686, 687, 694, 697, 703 and 800), and sixteen are new at would-be ranks 845-860 in bibliography order; the Casselman name record stands next at rank 71. Paper 101's frontier (119.3.1): the paper's own bibliography is held entire — thirty-five entries, [1]-[35] — and the refs leg yielded all thirty-five on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 35 new, corrected by hand-verification entire against the queue and the would-be pool: six entries stand in-queue under four records (Ferrari & Liu 2024 at ranks 77 and 79; Sasamoto 2005 at rank 78; Newman's 1980 and 1984 papers under rank 83; Tracy & Widom's 1994 and 1996 papers under rank 84), none already filed, none pool-standing, and twenty-nine are new at would-be ranks 861-889 in bibliography order; the Ferrari mention stands next at rank 77. Paper 102's frontier (120.3.1): the paper's bibliography runs to 109 entries in author-year form, held entire; the refs leg returned 0 on the unnumbered dialect and the frontier tool 0/0/0, corrected by the hand fallback, verified entire against the queue, the filed book and the would-be pool: two entries already filed (Hendrycks et al. 2020, the MMLU paper, as Paper 073; Zellers et al. 2019, the HellaSwag paper, as Paper 077), one in-queue (Chollet 2019, 'On the measure of intelligence', at rank 358), none pool-standing, and 106 new at would-be ranks 890-995 in bibliography order; the walk continues at queue rank 77 (the Ferrari mention) when it resumes, and the would-be pool now stands at 995. Paper 103's frontier (121.3.1): nineteen references — the paper's own bibliography is held entire, [1]-[19]; the refs leg yielded all nineteen outright on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 19 new (its would-be ranks queue-relative, 625-643), corrected by hand-verification entire against the queue, the filed book and the would-be pool: none already filed, none in-queue, none pool-standing, and the nineteen are new at would-be ranks 996-1014 in bibliography order, continuing the frontier sequence from Paper 102's 890-995; the would-be pool now stands at 1,014.
 Paper 104's frontier (122.3.1): eighty-four references — the paper's own bibliography is held entire, [1]-[84]; the refs leg yielded all eighty-four outright on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 84 new (its would-be ranks queue-relative, 625-708), corrected by hand-verification entire against the queue, the filed book and the would-be pool — the famous names checked under their variant keys (Maldacena 1998; Ryu–Takayanagi 2006; Sen 2013; the crossed-product papers of 2022–2023): none already filed, none in-queue, none pool-standing, and the eighty-four are new at would-be ranks 1,015-1,098 in bibliography order, continuing the frontier sequence from Paper 103's 996-1,014; the would-be pool now stands at 1,098.
+Paper 105's frontier (123.3.1), supplied by Restructuring Pass #55: forty-three references — the paper's own bibliography is held entire in author-year form; the refs leg returned 0 on the author-year dialect and the frontier tool 0 in-queue, 0 probable, 0 new, corrected by the hand fallback, verified entire against the queue, the filed book and the would-be pool — the near names checked under their variant keys (the queue's n:cai name-node at rank 613 is not Cai & Liu 2016; Howard & Ramdas 2022 at rank 454 is not the p-filter of the paper's §3.2; Lei & Wasserman 2014 at rank 458 is not Genovese, Roeder & Wasserman 2006): none already filed, none in-queue, none pool-standing, and the forty-three are new at would-be ranks 1,099-1,141 in bibliography order, continuing the frontier sequence from Paper 104's 1,015-1,098; the would-be pool now stands at 1,141.
 Paper 103 (Chapter 121):
 Cogentic, 'Breaking the
 Square-Root Barrier for the
@@ -70566,7 +70892,16 @@ arXiv:2611.33892v1 [math.ST], 2026
 in author-year form, held entire
 at 123.3.1; the frontier census
 was not run this leg and no would-
-be ranks are claimed (123.3.1).Paper 106 (Chapter 124): the
+be ranks are claimed (123.3.1). The census was run
+by Restructuring Pass #55
+(2026-11-26): forty-three
+references, hand-verified entire
+against the queue, the filed book
+and the would-be pool — none
+already filed, none in-queue, none
+pool-standing, the forty-three new
+at would-be ranks 1,099–1,141; the
+pool now stands at 1,141.Paper 106 (Chapter 124): the
 solved-conjectures collection
 (Davis and GPT-6.2 Astra) and the
 house's full audit of it — the
@@ -70581,7 +70916,10 @@ Liu, Zhu, Johnson, Wang), all
 namesakes, none the same work;
 the would-be pool stands
 unchanged at 1,098, the ground
-stated at 124.3.1.Paper 023 coined five: carrier, the one type all of a
+stated at 124.3.1. The pool has
+since advanced to 1,141, on Paper
+105's frontier census supplied by
+Restructuring Pass #55.Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
 (1.3.274); footprint, the checked account of what a
@@ -74377,12 +74715,65 @@ line is CROSSED at the fifth
 concept (1.2.1160); Pass #55 falls
 due.
 
-NEXT: the next restructuring pass
-(Pass #55) stands due — the
-1,160-concept line was crossed at
-Paper 106 (the Paper 130 line
-stands); the next paper is Paper
-107; questions stand open at Q485."""),
+Restructuring Pass #55 — run as its own
+pass, no taking-in, on the concept-count
+trigger: 1,192 canonical concepts cross the
+1160 line set by Pass #54, at Paper 106's
+filing. Five merges weighed and held apart,
+each on its record at 1.1.5: the Pantone–Bóna
+group against the CUT group — disjoint
+memberships under one filing template, kept
+apart because the membership is each
+scroll's whole content; the permanent-graph
+decision bound against weighted counting for
+bounded-occurrence 3-CNF — two conclusions
+on one imported premise, kept apart because
+a shared premise is not a shared claim; the
+Erdős–Sauer partial note against the
+Erdős–Oler partial log — two open problems,
+kept apart because what they share is a
+status, not a claim; the Erdős 607 line
+against the Burstein enumeration — two
+recomputations, kept apart because the
+shared shape is the audit's method, not a
+mathematical claim; the three-column audit
+against the RH-in-Lean claim — the
+instrument against one claim of the species
+it grades, kept apart by kind. Splits: none.
+Retired: none. The rule 16 audit found
+Papers 105 and 106 entered correctly in
+every area they touched — entries 35 and 36
+in this path, their four machines at 1.5.2,
+their authors at 1.5.6, and the tally at
+1.5.3 fresh at 2,636 — with one repair:
+Paper 105's frontier census, which its
+filing leg did not run (the defect recorded
+at 123.3.1), was run by this pass and its
+paragraph supplied at 1.5.4: forty-three
+references, hand-verified entire, none
+filed, none in-queue, none pool-standing,
+the forty-three new at would-be ranks
+1,099–1,141; the would-be pool now stands
+at 1,141. The researchers' divergence is
+settled by the hand recount its falsifier
+named: the entries standing at Paper 101
+enumerate to 460 distinct names across the
+101 papers and Fringe F001, against 468 at
+1.5.6 and 470 at 1.5.3 — the count's total
+of 498 was exactly 460 plus the studies'
+38, so the total was right and the split
+was wrong; the current figures descend
+from the wrong split by lockstep increments
+and carry its overstatement, recorded, not
+repaired. The registry stands at 2,636
+entries and 1,192 concepts, unchanged in
+standing; the pass's trace is its record,
+the supplied paragraph, and this entry.
+
+NEXT: the next restructuring pass (Pass #56)
+falls due at Paper 130 or 1,200 canonical
+concepts; the next paper is Paper 107;
+questions stand open at Q485."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
