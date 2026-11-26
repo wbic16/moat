@@ -60735,6 +60735,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/120.1.6 — Paper 102 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all eleven names enter -- Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, each full name at 0 standings in the entering book on the raw basis (the harness counting three of the names at 0, the hand script asserting all eleven); the system terms zero in the held text entire; the open-record leg returning the arXiv record, the project page and the citing literature only; the work itself a Will-posted ingestion, standing in no queue [verified]
 - 1.1.1/1.1.1/121.1.3 — Paper 103 house check: the identification closes on the held bytes entire (paper.pdf, 823,350 bytes, 37 pages, its SHA-256 measured and asserted in the hand script; the directory README's plain-TeX restatement of the theorem agreeing with Theorem 1.1 entire), the two load-bearing citations verified on the open record (Lovett [11], JACM 63(1) (2016), stating the O(sqrt r log r) bound the proof spends it as; Sudakov and Tomon [16], arXiv:2311.18524, Mathematical Programming 212 (2025), its abstract stating the D^cc <= O(sqrt r) bound the proof spends it as), the reduction layer's arithmetic recomputed and closing (Proposition A.3's rank-halving chain to 750 C0; the low-rank closure, C = 2^38 against the needed 2^37.29, slack 1.63; section 3.1's bias-ceiling term at 0.0029 r^{1/2-eps} inside its claimed slack; (3.1)'s chain r^eps >= e^20 > 2^28; section 1.2's AM-GM cap as algebra), the house's own crossover computed on the paper's constants (beats Lovett's bound from ln r approx 3.50x10^6; parity with the bare sqrt r curve at ln r approx 6.59x10^6), one internal mismatch filed as a question not a verdict (Lemma 3.4(3)'s stated against derived bounds, Q467), and the sections 4-6 core read for structure and spending and NOT verified line by line, filed open as Q470 -- twenty-seven declarations through the house pre-processor, twenty-seven pass, and fifty-two hand assertions beside them; the proof's core attributed, the check verifying the record of the claims and exactly the steps it names [verified]
 - 1.1.1/1.1.1/121.1.6 — 121.1.6 — Author check #111: Cogentic — no byline, no tie; the author is the system [verified]
+- 1.1.1/1.1.1/122.1.3 — 122.1.3 — The house check: the Sen coefficient agrees exact; the joints recompute; the core stands attributed, and says so [verified]
+- 1.1.1/1.1.1/122.1.6 — 122.1.6 — Author check #112: Chandrasekaran — no tie; the field's own lineage [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -61872,6 +61874,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1129 — Concept: bulk singular-vector [attributed]
 - 1.1.1/1.1.1/1.2.1130 — Concept: hollow quadratic slices — [attributed]
 - 1.1.1/1.1.1/1.2.1131 — Concept: the degree-2 Gaussian [attributed]
+- 1.1.1/1.1.1/1.2.1132 — Concept: the null-cone reduced [attributed]
+- 1.1.1/1.1.1/1.2.1133 — Concept: the gravitational clock [attributed]
+- 1.1.1/1.1.1/1.2.1134 — Concept: the corner boost charge [attributed]
+- 1.1.1/1.1.1/1.2.1135 — Concept: the reduced Hamiltonian [attributed]
+- 1.1.1/1.1.1/1.2.1136 — Concept: the algebra of [attributed]
+- 1.1.1/1.1.1/1.2.1137 — Concept: the type I factor — [attributed]
+- 1.1.1/1.1.1/1.2.1138 — Concept: absolute convergence of [attributed]
+- 1.1.1/1.1.1/1.2.1139 — Concept: the graviton pair [attributed]
+- 1.1.1/1.1.1/1.2.1140 — Concept: finite-dimensionality [attributed]
+- 1.1.1/1.1.1/1.2.1141 — Concept: the Lorentzian trace [attributed]
+- 1.1.1/1.1.1/1.2.1142 — Concept: the logarithmic [attributed]
+- 1.1.1/1.1.1/1.2.1143 — Concept: null states and spatial [attributed]
+- 1.1.1/1.1.1/1.2.1144 — Concept: the semiclassical [attributed]
+- 1.1.1/1.1.1/1.2.1145 — Concept: the JT prologue contrast [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -62608,6 +62624,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/121.2.1 — 121.2.1 — [synthesis] A proof the house cannot finish checking, filed in two layers [synthesis]
 - 1.1.1/1.1.1/121.2.2 — 121.2.2 — Cluster BA founded: communication against rank; J weighed a fiftieth time and declined; infrastructure declined a thirty-fourth time [attributed]
 - 1.1.1/1.1.1/121.3.1 — 121.3.1 — References (19): the classical record, and a frontier of nineteen new [attributed]
+- 1.1.1/1.1.1/122.1.1 — Paper 104 delta: the null-cone quantization paper (Chandrasekaran) -- a background-independent quantization of vacuum general relativity in four dimensions claiming the constraints solved on intersecting null cones, a type I factor of observables, an absolutely convergent Lorentzian path integral, a finite closed-form graviton pair amplitude, a finite-dimensional Hilbert space per causal diamond of given maximum size, the Bekenstein-Hawking entropy from the Lorentzian trace with Sen's logarithmic coefficient recovered at one loop, and the semiclassical Einstein equations at one loop -- fourteen concepts (1.2.1132-1.2.1145), no held concept revised (the field at zero in the entering book), no foundation laid, cluster BB founded (its first paper; the book's quantum-gravity / algebraic-QFT country, named for its construction, the null cone), cluster J weighed a fifty-first time and not joined (no reference consulted for a verdict spent inside a judged computation; the reconstruction criterion of its reference [65] claimed to be met, not run; no testimony on Q288, Q323's shape unmet; 1.2.716 remains J's only resident), the infrastructure alternative declined a thirty-fifth time under Chapter 84's restated condition (the candidate the work's own axiomatic formulation in its Appendix E, the work's foundation, not a field's apparatus), two claims by receipt (the house check at 122.1.3 -- thirty-three declarations, thirty-three pass, and seventeen hand assertions beside them; the author check at 122.1.6), no queue rank, a Will-posted ingestion, outside the pre-registered sample, no seal -- FILED ON THE ENTIRE TEXT: the arXiv HTML of the version of record (v1, submitted 25 November 2026), held whole, the held scope stated at 122.1.1 -- the concept ledger reaching 1,145 canonical concepts, crossing the 1,140 line set by Restructuring Pass #53 at this filing's ninth concept, finite-dimensionality of the causal diamond; Pass #54 stands due and is not run by this filing [attributed]
+- 1.1.1/1.1.1/122.1.2 — 122.1.2 — The formal core: the null-cone phase space, the algebra, and the trace [attributed]
+- 1.1.1/1.1.1/122.1.4 — 122.1.4 — Caveats, and what would settle the claim [attributed]
+- 1.1.1/1.1.1/122.1.5 — 122.1.5 — Open questions, Paper 104 (Q472–Q477) [open]
+- 1.1.1/1.1.1/122.2.1 — 122.2.1 — [synthesis] A quantization that counts its states with a clock inside the region [synthesis]
+- 1.1.1/1.1.1/122.2.2 — 122.2.2 — Cluster BB founded: the null cone; J weighed a fifty-first time and declined; infrastructure declined a thirty-fifth time [attributed]
+- 1.1.1/1.1.1/122.3.1 — 122.3.1 — References (84): the gravity literature entire, and a frontier of eighty-four new [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
