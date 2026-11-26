@@ -27,11 +27,10 @@
   "stipulation": 454,
   "citation": 1883,
   "measurement": 2,
-  "fiction-device": 7,
-  "the": 1
+  "fiction-device": 7
  },
  "warrant_bad_targets": [],
- "checksum_declared": "5339de8f62f1d819fad54962ecfbf8ed",
- "checksum_recomputed": "5339de8f62f1d819fad54962ecfbf8ed",
+ "checksum_declared": "22cc4733185cbb191b640081c5b350cf",
+ "checksum_recomputed": "22cc4733185cbb191b640081c5b350cf",
  "checksum_ok": true
 }

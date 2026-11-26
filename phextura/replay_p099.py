@@ -13,7 +13,7 @@ by re-conversion: the transaction is derived by diffing
 Body (Collection 1) scrolls of the live shadow and the
 converted post-097 corpus -- the post-097 corpus here
 being the FINAL post-regen build (research.phext,
-sha256 71fd6119...) -- applied as insert/replace
+sha256 0cde1606...) -- applied as insert/replace
 operations at coordinates, and the derived collections
 are regenerated the way an ingestion must
 (bibliography inserts, registry supplement redraw,
