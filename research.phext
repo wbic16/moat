@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v116 (after Paper 102, 2026-11-25)
+# World-model narrative — v117 (after Paper 103, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4182,6 +4182,44 @@ Hundred-and-eighteenth walk: the queue's rank 70 was Kaidi Wu and Jun Yu's 'Cano
 
 Hundred-and-nineteenth walk: the queue's rank 76 was Fei Pu's 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process' (Bernoulli 31 (2025), no. 4, 2624–2648; arXiv:2311.11217) — Paper 035's reference [15], the first-order law and the association its Chapter 53 spent without filing, filed now at their source on the full text held entire from arXiv (version v3, the author's final version): the association of the Airy_1 process, proved by transfer from the stochastic heat equation; Newman's inequality and the characteristic-function bound; ergodicity and the central limit theorem; the Poisson limit for high-level exceedances; the first-order law of the maximum; and the Airy_2 bracket. Eight concepts (1.2.1099-1.2.1106) and one foundation (1.3.382, association); the concept ledger reaches 1,106 — the 1,100 line set by Restructuring Pass #51 is crossed, and Pass #52 falls due. Cluster AQ stands at two papers.
 Hundred-and-twentieth walk: a Will-posted paper, no queue rank — Hongcan Guo and ten co-authors' 'Continuous Latent Diffusion Language Model' (arXiv:2605.06548), a hierarchical latent diffusion language model whose diffusion path transports a prior over a learned semantic latent instead of recovering a corrupted text: the Text VAE that stabilizes the latent; the block-causal flow prior over it; the ELBO read as reconstruction minus information minus prior matching; the total statistical burden that prices the model against autoregression; the three curves that bound where the construction can win; the likelihood that comes apart from generation quality; the latent space that must evolve with its prior; the timeshift that drifts with dimension; the clean condition that beats repaint; and compression that fails at odd boundaries, not at compression. Thirteen concepts (1.2.1107-1.2.1119), no foundation, five questions (Q462-Q466), two machines; the concept ledger reaches 1,119 — one short of the 1,120 line Restructuring Pass #52 set, which is NOT crossed. Cluster AV stands at five papers.
+
+Hundred-and-twenty-first walk: a
+Will-directed test-filing, no
+queue rank — Cogentic's
+'Breaking the Square-Root
+Barrier for the Log-Rank
+Conjecture', a machine-produced
+proof claiming D^cc(M) ≤
+C′ r^{1/2−ε} with ε = 5×10^{−6}
+and C′ = 750·2^{38}, past the
+square-root line Lovett set in
+2014 and Sudakov and Tomon
+sharpened in 2023: the
+conjecture and its partition
+chain; the rectangle density the
+reduction trades in; the barrier
+as a property of degree-1
+methods; the Rademacher example
+that prices them; the KL-stable
+sign matrices that cannot exist;
+one-sided stability and the
+Bregman remainder; the cubic
+identity that spends Booleanity;
+the bulk the shells strip; the
+hollow slices that collide; and
+the degree-2 tilt that escapes
+the linear cap. Twelve concepts
+(1.2.1120-1.2.1131), no
+foundation, five questions
+(Q467-Q471), two machines; the
+concept ledger reaches 1,131 —
+the 1,120 line Restructuring
+Pass #52 set is CROSSED at this
+filing's first concept, and
+Pass #53 stands due, not run by
+this filing. Cluster BA is
+founded — the book's first
+communication-complexity country.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5498,7 +5536,12 @@ Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
 arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf, 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990 — Chapter 110.Paper 093 — W. Casselman, 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, 1989, pp. 385-438 — Chapter 111.Paper 094 — Nolan R. Wallach, 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press, 1988 — Chapter 112.Paper 095 — Henryk Hecht and Wilfried Schmid, 'Characters, asymptotics and n-homology of Harish-Chandra modules', Acta Mathematica 151 (1983), no. 1-2, 49-151 — Chapter 113.Paper 096 — J. T. Stafford and N. R. Wallach, 'The restriction of admissible modules to parabolic subalgebras', Transactions of the American Mathematical Society 272 (1982), no. 1, 333-350 — Chapter 114.Paper 097 — C. Nastasescu and F. Van Oystaeyen, 'Graded and Filtered Rings and Modules', Lecture Notes in Mathematics 758 (Springer, 1979) — Chapter 115.
-Paper 098 — W. Casselman and M. S. Osborne, 'The restriction of admissible representations to n', Mathematische Annalen 233 (1978), no. 3, 193-198 — Chapter 116.Paper 099 — A. Borel and J. Tits, 'Groupes réductifs', Publications Mathématiques de l'IHÉS 27 (1965), 55-151 — Chapter 117.Paper 100 — Kaidi Wu and Jun Yu, 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 (2026) — Chapter 118.Paper 101 — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217 (2023) — Chapter 119.Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548 (2026) — Chapter 120.
+Paper 098 — W. Casselman and M. S. Osborne, 'The restriction of admissible representations to n', Mathematische Annalen 233 (1978), no. 3, 193-198 — Chapter 116.Paper 099 — A. Borel and J. Tits, 'Groupes réductifs', Publications Mathématiques de l'IHÉS 27 (1965), 55-151 — Chapter 117.Paper 100 — Kaidi Wu and Jun Yu, 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 (2026) — Chapter 118.Paper 101 — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217 (2023) — Chapter 119.Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548 (2026) — Chapter 120.Paper 103 — Cogentic, 'Breaking
+the Square-Root Barrier for the
+Log-Rank Conjecture',
+cogentic_research_papers
+(google-research, 2026) —
+Chapter 121.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -12611,7 +12654,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1119 canonical concepts after Paper 102)
+CLUSTERS (1131 canonical concepts after Paper 103)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -17209,6 +17252,47 @@ on 1.2.615 and on the revised
 appendix device spends, and reach
 back to Chapter 56, whose
 bibliography queued the paper. Paper 102 extends the cluster (Chapter 120): 1.2.1107 Cola DLM, the hierarchical construction entire; 1.2.1108 latent prior transport — the cluster's path turned from recovering an observation to transporting a prior, the difference this paper founds on; 1.2.1109 the Text VAE; 1.2.1110 the block-causal latent prior; 1.2.1111 the unified Markov-path view, the frame that separates the cluster's paths from the observation paths of AR, LLaDA and Plaid; 1.2.1112 the ELBO decomposition; 1.2.1113 the total statistical burden; 1.2.1114 the three governing curves; 1.2.1115 the likelihood-generation gap; 1.2.1116 joint latent evolution; 1.2.1117 the optimal-timeshift drift; 1.2.1118 clean condition repaint; 1.2.1119 latent compression and its boundary failure. Standoff map for cluster AV (1.2.1107-1.2.1119): foundations 1.3.278-1.3.281 and 1.3.372.
+CLUSTER BA — THE SQUARE-ROOT
+BARRIER: COMMUNICATION AGAINST
+RANK (founded at Paper 103,
+2026-11-25): 1.2.1120 the
+log-rank conjecture; 1.2.1121
+deterministic communication
+complexity and the partition
+number; 1.2.1122 monochromatic
+rectangle density; 1.2.1123 the
+square-root barrier; 1.2.1124
+the Rademacher stability
+example; 1.2.1125 biased
+KL-stable sign matrices;
+1.2.1126 one-sided KL stability;
+1.2.1127 the distributional
+trace norm and square-root
+Bregman regularity; 1.2.1128 the
+Boolean cubic identity; 1.2.1129
+bulk singular-vector
+regularization; 1.2.1130 hollow
+quadratic slices; 1.2.1131 the
+degree-2 Gaussian tilt.
+Standoff map for cluster BA
+(1.2.1120-1.2.1131): no
+foundation laid — the country's
+level-zero notions file inside
+1.2.1120-1.2.1122, and the
+cluster stands on the classical
+record its bibliography files
+(121.3.1). Neighbours weighed
+and held apart at the founding
+(121.2.2): AR (rank as
+representation theory — a
+different invariant answering a
+different question, the shared
+word a pun, not a kinship), F
+(proof kernels — the work is a
+proof, not a kernel), J (weighed
+in full at the founding and not
+joined; 1.2.716 remains J's only
+resident).
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -19740,7 +19824,20 @@ none added (109.1.6).
 — and Paper 096's case (J. T. Stafford: a researcher whose surname stood 3 times before this filing — every standing a frontier pointer at this work, Chapter 111's listing of its queue rank, Chapter 108's near-miss note ruling it apart from his co-author's solo chapter, and Chapter 113's next-paper line — while his full name stood nowhere at all as an author's; his co-author Nolan R. Wallach already standing in the book from Papers 091 and 094, his surname at 280; the check ran entire regardless, and the open-record leg returned namesakes only and nothing of either man in any tie to the system). Check #104: NO EVIDENCE (114.1.6).
 
 — and Paper 097's case (C. Nastasescu and F. Van Oystaeyen: two researchers whose surnames stood 3 times each before this filing — every standing a pointer at this work inside the preceding filing's scrolls, its Artin-Rees concept, its house check, and its next-paper line — while neither full name stood anywhere at all in any form; the check ran entire regardless, and the open-record leg returned the book's own catalogue record and unrelated items only and nothing of either man in any tie to the system). Check #105: NO EVIDENCE (115.1.6).
- — and Paper 098's case (William Casselman and M. Scott Osborne: one author long standing in the book, entered at Paper 089's check; the other carried 81 times by surname — a conjecture's name, two lemmas, and the citations of two papers — while his full name stood nowhere at all and his initials twice; the check ran entire regardless, and the open-record leg returned the first author's own publications page and the citing literature only and nothing of either man in any tie to the system). Check #106: NO EVIDENCE (116.1.6). — and Paper 099's case (Armand Borel and Jacques Tits: two authors whose surnames stood 111 and 7 times in the book — a lemma, a class of subgroups, two volumes, and the citations of this work and its sequel — while neither full name stood anywhere at all; the check ran entire regardless, and the open-record leg returned the journal's archive and the citing literature only and nothing of either man in any tie to the system). Check #107: NO EVIDENCE (117.1.6). — and Paper 100's case (Kaidi Wu and Jun Yu: two authors who both already stand — the cluster founding chapter's own co-author, entered at Paper 036's check, and his collaborator, entered at Paper 082's check and thanked by name in the founding chapter's acknowledgements for the collaborations leading to this very paper; the check ran entire regardless, and the open-record leg returned the arXiv record, the institutional pages and the citing literature only and nothing of either mathematician in any tie to the system; the held text's single 'sbor' hit stands inside 'Osborne's lemma', the cluster's own Paper 098). Check #108: NO EVIDENCE (118.1.6). — and Paper 101's case (Fei Pu: the citing chapter's own second author, entered at Paper 035's check as its co-author, filing his own prior work — the first-order law and the association Chapter 53 spent; the check ran entire regardless, and the open-record leg returned the arXiv record, the author's university talk announcement of this work and the citation reports only; the held text's system terms stand at zero entire, its 'sbor' count zero). Check #109: NO EVIDENCE (119.1.6). — and Paper 102's case (Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng: eleven authors, every full name at 0 standings in the entering book — the first filing since Paper 100 whose check runs on a byline the book has never carried in any part; the check ran entire regardless, on all eleven, and the open-record leg returned the arXiv record, the project page and the citing literature only and nothing of any of the eleven in any tie to the system; the held text's system terms stand at zero entire). Check #110: NO EVIDENCE (120.1.6).
+ — and Paper 098's case (William Casselman and M. Scott Osborne: one author long standing in the book, entered at Paper 089's check; the other carried 81 times by surname — a conjecture's name, two lemmas, and the citations of two papers — while his full name stood nowhere at all and his initials twice; the check ran entire regardless, and the open-record leg returned the first author's own publications page and the citing literature only and nothing of either man in any tie to the system). Check #106: NO EVIDENCE (116.1.6). — and Paper 099's case (Armand Borel and Jacques Tits: two authors whose surnames stood 111 and 7 times in the book — a lemma, a class of subgroups, two volumes, and the citations of this work and its sequel — while neither full name stood anywhere at all; the check ran entire regardless, and the open-record leg returned the journal's archive and the citing literature only and nothing of either man in any tie to the system). Check #107: NO EVIDENCE (117.1.6). — and Paper 100's case (Kaidi Wu and Jun Yu: two authors who both already stand — the cluster founding chapter's own co-author, entered at Paper 036's check, and his collaborator, entered at Paper 082's check and thanked by name in the founding chapter's acknowledgements for the collaborations leading to this very paper; the check ran entire regardless, and the open-record leg returned the arXiv record, the institutional pages and the citing literature only and nothing of either mathematician in any tie to the system; the held text's single 'sbor' hit stands inside 'Osborne's lemma', the cluster's own Paper 098). Check #108: NO EVIDENCE (118.1.6). — and Paper 101's case (Fei Pu: the citing chapter's own second author, entered at Paper 035's check as its co-author, filing his own prior work — the first-order law and the association Chapter 53 spent; the check ran entire regardless, and the open-record leg returned the arXiv record, the author's university talk announcement of this work and the citation reports only; the held text's system terms stand at zero entire, its 'sbor' count zero). Check #109: NO EVIDENCE (119.1.6). — and Paper 102's case (Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng: eleven authors, every full name at 0 standings in the entering book — the first filing since Paper 100 whose check runs on a byline the book has never carried in any part; the check ran entire regardless, on all eleven, and the open-record leg returned the arXiv record, the project page and the citing literature only and nothing of any of the eleven in any tie to the system; the held text's system terms stand at zero entire). Check #110: NO EVIDENCE (120.1.6). — and Paper 103's case
+(Cogentic: a work with no human
+byline to check — the check ran
+on the work's own constitution:
+the producing system's name at
+0 standings in the entering
+book, its seven builders' full
+names at 0 standings each, the
+held text's system terms at
+zero entire, and nothing in the
+directory record or the held
+text tying the system or its
+builders to phext). Check #111:
+NO EVIDENCE (121.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -50992,6 +51089,365 @@ aligned compression doubles the
 tokens a denoising block covers.
 Source: Paper 102. NEW in Paper
 102.
+Concept: the log-rank conjecture —
+Lovász and Saks's 1988 conjecture
+that deterministic communication
+complexity is polynomially bounded
+by the logarithm of rank: for every
+Boolean matrix M of real rank
+r ≥ 2, D^cc(M) ≤ (log2 r)^{O(1)}.
+The standing gap it asserts does
+not occur: log2 r ≤ log2 χ(M) ≤
+D^cc(M) ≤ r + 1, the lower end a
+counting bound, the upper end a
+trivial protocol. On the
+lower-bound side, Göös, Pitassi
+and Watson's matrices force
+D^cc = Ω̃((log2 r)^2); on the
+upper-bound side the field's best
+stood at the square-root line
+(1.2.1123) until Paper 103 claimed
+past it. Source: Paper 103. NEW
+in Paper 103.
+Concept: deterministic
+communication complexity and the
+partition number — Yao's two-party
+model: Alice holds x ∈ X, Bob
+holds y ∈ Y, and a deterministic
+protocol is a rooted binary tree
+whose internal nodes query a
+{0,1}-valued function of x or of
+y and whose leaves output values;
+D^cc(M) is the least depth of a
+protocol computing M. The
+partition number χ(M) is the
+least number of M-monochromatic
+combinatorial rectangles (product
+sets on which M is constant)
+partitioning X × Y. The chain that
+frames the whole country:
+log2 rank_R(M) ≤ log2 χ(M) ≤
+D^cc(M) ≤ rank_R(M) + 1 — a
+depth-d protocol partitions into
+at most 2^d leaf rectangles, and
+each 1-monochromatic rectangle
+contributes at most 1 to the rank.
+Source: Paper 103. NEW in
+Paper 103.
+Concept: monochromatic rectangle
+density — the currency the
+log-rank upper-bound field trades
+in. By the Nisan–Wigderson
+reduction (1995), if every Boolean
+matrix of real rank 1 ≤ r′ ≤ r
+contains a monochromatic
+combinatorial rectangle of uniform
+density at least 2^{−f(r′)} for a
+nondecreasing f, then
+D^cc(M) ≤ O((log2 r)^2 +
+Σ_k f(r/2^k)) over
+k = 0..⌊log2 r⌋ — one large
+rectangle at each rank scale,
+spent recursively by rank-halving.
+Every upper bound in the country
+is therefore stated twice: once
+as a density, once as the
+complexity the density buys
+(Proposition A.3 of Paper 103
+makes the conversion explicit,
+with constant 750). Source:
+Paper 103. NEW in Paper 103.
+Concept: the square-root barrier —
+the exponent 1/2 as the ceiling of
+the γ2-factorization and
+discrepancy methods for the
+log-rank conjecture. Lovett (STOC
+2014; JACM 2016) proved
+D^cc(M) ≤ O(√r log r) by Gaussian
+hyperplane rounding of the γ2
+factorization; Sudakov and Tomon
+(2023; Mathematical Programming
+2025) removed the logarithm by
+matrix discrepancy, D^cc(M) ≤
+O(√r). Both probe the factorization
+through degree-1 (linear) Gaussian
+test functions, and Paper 103's
+§1.2 prices that linearity exactly:
+per unit of Kullback–Leibler
+divergence spent, a linear tilt's
+shift is capped at (r′)^{−1/2} by
+the arithmetic–geometric mean
+inequality — the shift grows
+linearly in the tilt amplitude
+while its KL cost grows
+quadratically. The barrier is a
+property of the methods, and
+1.2.1124 shows it is tight for
+them. Source: Paper 103. NEW in
+Paper 103.
+Concept: the Rademacher stability
+example — Paper 103's §1.2 witness
+that degree-1 methods cannot beat
+the square-root barrier. On
+X = Y = {−1,+1}^r under the
+uniform product measure, the
+biased Rademacher inner-product
+matrix A_Rad(x, y) = μ0 +
+√(1−μ0²) · ⟨x, y⟩/r (μ0 ∈ (0, 1/2])
+has rank r + 1, expectation μ0,
+unit row and column L2 norms, and
+r equal centered singular values
+≍ r^{−1/2}; and it is two-sided
+KL-stable at the square-root
+scale: |E_{νX×νY}[A_Rad] − μ0| ≤
+r^{−1/2} (DKL(νX∥μX) +
+DKL(νY∥μY)) for all product
+measures. Changing its rectangle
+average by Ω(1) therefore costs
+KL divergence Ω(√r) — rectangles
+of measure 2^{−Ω(√r)} only. The
+example meets every hypothesis
+the γ2 and discrepancy arguments
+use except one: it is not
+pointwise Boolean. Booleanity,
+S(x, y)^2 = 1, is the only
+hypothesis left to spend, and
+1.2.1128 is the spending of it.
+Source: Paper 103. NEW in
+Paper 103.
+Concept: biased KL-stable sign
+matrices — the object Paper 103's
+Theorem 3.1 proves does not exist
+at high rank, and from whose
+nonexistence Theorem 1.1 follows.
+Fix ε = 5×10^{−6},
+R0 = ⌈e^{4×10^6}⌉, B0 = r^{3ε},
+κ+ = r^{−1/2+ε}. For integer
+r ≥ R0 there are no finite
+nonempty X, Y, no full-support
+product measure μ = μX × μY, and
+no sign matrix S ∈ {−1,+1}^{X×Y}
+of real rank ≤ r + 1 satisfying
+all four: (1) positive bias
+μ0 = E_μ[S] ∈ [3 r^{−1.6ε},
+1 − 2 r^{−3.2ε}]; (2) (S, μ)
+B0-Bregman regular (1.2.1127);
+(3) sub-Gaussian marginals,
+(E_ν[cX])^2 ≤ 4κ+ DKL(ν∥μX) and
+likewise on Y; (4) one-sided KL
+stability of the doubly-centered
+part A_dc at scale κ+ (1.2.1126).
+§3.1 of the paper builds such a
+tuple from any high-rank Boolean
+matrix lacking a large
+monochromatic rectangle, so the
+impossibility is the theorem.
+Filed attributed: the proof of
+the impossibility (§§4–6) stands
+unchecked by the house (121.1.3).
+Source: Paper 103. NEW in
+Paper 103.
+Concept: one-sided
+Kullback–Leibler stability — the
+equilibrium condition at the
+centre of Paper 103's proof. A
+μ-doubly-centered matrix A
+satisfies it at scale κ+ when
+E_{νX×νY}[A] ≤ κ+ (DKL(νX∥μX) +
+DKL(νY∥μY)) for every pair of
+product perturbations (νX, νY):
+no cheap change of measure buys
+a large positive average. Lemma
+2.3 draws its consequences: a
+reflection principle (testing
+against complementary densities
+controls negative expectations
+weighted by bounded functions,
+giving sub-Gaussian tails for
+row and column profiles); the
+operator bound ∥A∥_{op,μ} ≤ κ+;
+and row-average bounds in L1 and
+L2. One-sidedness is the point:
+the condition is what minimizing
+a potential with a concave bias
+penalty produces (§3.1), and it
+is strong enough to contradict
+the slice energy the Boolean
+cubic identity forces (1.2.1130).
+Source: Paper 103. NEW in
+Paper 103.
+Concept: the distributional trace
+norm and square-root Bregman
+regularity — Paper 103's §2
+machinery for doing singular-value
+calculus under a product measure.
+For A ∈ R^{X×Y} and μ = μX × μY,
+∥A∥_{tr,μ} :=
+∥diag(μX)^{1/2} A diag(μY)^{1/2}∥_{S1}
+and ∥A∥_{op,μ} likewise with the
+operator norm; a μ-normalized SVD
+writes A(x, y) = Σ_i σ_i a_i(x)
+b_i(y) with the singular vectors
+orthonormal in L2(μX), L2(μY).
+The matrix square-root Bregman
+divergence D_sr(P∥Σ²) :=
+tr(Σ) − tr(P^{1/2}) +
+(1/2) tr(Σ^{−1}(P − Σ²)) is, by
+Lemma 2.1's polar identity,
+exactly the second-order remainder
+of ∥A∥_{tr,·} around μ (the
+leverage-centered trace defect),
+is independent of the SVD chosen,
+and passes to subsets of singular
+modes by pinching. (A, μ) is
+B-Bregman regular when both
+sides' remainders are at most
+B · DKL — the regularity the
+variational step of §3.1 buys and
+Lemma 2.2 spends as quadratic
+MGF, cubic Bessel and Bures trace
+bounds. Source: Paper 103. NEW
+in Paper 103.
+Concept: the Boolean cubic
+identity — the identity on which
+Paper 103's whole proof turns.
+Write the sign matrix in deflated
+form S = s1 u1 v1 + A⊥,
+A⊥ = Σ_k σ_k a_k b_k. Pointwise
+Booleanity S(x, y)^2 = 1,
+projected against b_k in L2(μY),
+expresses each linear singular
+coordinate as a quadratic form in
+the weighted singular vectors
+â = Σ^{1/2} a: −2 s1 v̄1 u1(x)
+σ_k a_k(x) equals
+⟨â(x), M̂^Y_k â(x)⟩ minus its
+expectation, plus scalar terms
+and the error L^{E^Y}_k(x) —
+equation (3.3) — where the
+third-moment matrices
+(M̂^Y_k)_{i,j} :=
+(σ_i σ_j)^{1/2} E_{μY}[b_k b_i b_j]
+vanish identically for the
+Rademacher example (1.2.1124),
+whose third moments are zero. The
+identity converts Booleanity into
+quadratic structure: singular
+coordinates become quadratic
+slices (1.2.1130), and quadratic
+structure is what degree-2 tilts
+can price (1.2.1131). Its error
+terms E^Y are bounded in Lemma
+3.4(3), whose stated bounds and
+derived bounds disagree in their
+exponents — the mismatch stands
+open as Q467. Source: Paper 103.
+NEW in Paper 103.
+Concept: bulk singular-vector
+regularization — Proposition 4.3
+of Paper 103, the proof's hygiene
+step. On the primary singular
+modes I0 and the wider bulk I1,
+some unit directions carry
+oversized third-moment quadratic
+forms or heavy fourth-moment
+tails; the proposition removes a
+subspace of dimension r^{1−Ω(ε)}
+containing them all, so every
+surviving bulk direction has
+bounded third-moment forms and
+controlled tails. Its instruments
+are new to the book: a level-1
+Efron–Stein correlation bound for
+bounded matrices of controlled
+distributional trace norm,
+derived from Chebyshev's endpoint
+derivative inequality (Lemma
+4.1); and exact-product Bernoulli
+chains thinned to a common rate,
+coupling each heavy shell to a
+companion negative drift on the
+other side that one-sided KL
+stability forces (Lemma 4.2).
+Feeding the fourth-moment bound
+back into the Boolean cubic
+identity (1.2.1128) then
+bootstraps every surviving
+direction to (λ, ψ)-isotropic
+sub-exponential tails at scale
+ψ = r^{1/8+O(ε)}. Source:
+Paper 103. NEW in Paper 103.
+Concept: hollow quadratic slices —
+the battleground on which Paper
+103's proof closes. For a
+variance-weighted map
+w : X → R^d and the doubly-centered
+matrix A_dc, the quadratic slice
+at y is L_y^{(w)} :=
+E_{x∼μX}[A_dc(x, y) w(x) w(x)^T],
+and its hollow part L̊_y^{(w)} is
+the off-diagonal part. Section 5
+extracts such a map on the
+transposed side — Proposition
+5.3: a variance-weighted
+sub-exponential wY : Y → R^d of
+total variance τ_w ≤ r^{1/2−Ω(ε)}
+whose hollow slices of A_dc^T
+carry mean-square Frobenius
+energy at least r^{−O(ε)},
+built by χ²-closeness of typical
+columns to biased Rademacher
+products, a self-normalized
+matrix Khintchine lift through
+tensor powers (Lemma 5.1), and a
+(3,3,3)-Hölder trace inequality
+(Lemma 5.2). Section 6 annihilates
+the same quantity — Proposition
+6.3: for every such map of trace
+less than r^{1/2−760ε}, one-sided
+KL stability forces
+E_{μY}[∥L̊_y^{(w)}∥_F^2] ≤
+r^{−3400ε}. Extraction and
+annihilation contradict each
+other, and the contradiction is
+Theorem 3.1 (1.2.1125). Source:
+Paper 103. NEW in Paper 103.
+Concept: the degree-2 Gaussian
+tilt — the device by which Paper
+103 escapes the square-root
+barrier (1.2.1123). A degree-1
+tilt fails by arithmetic: its
+signal is linear in the amplitude
+λ while its Kullback–Leibler cost
+is quadratic, and AM–GM caps the
+ratio at (r′)^{−1/2}. Tilting μX
+instead by the even density
+cosh(λ⟨g, w(x)⟩) e^{−λ^2∥w(x)∥^2/2}
+for g ∼ N(0, I_d) kills the
+degree-1 term by symmetry; the
+signal — a degree-2
+expectation shift of order
+λ^2 ∥L_y^{(w)}∥_F T, conditioning
+Y on a quadratic-chaos tail event
+at level T — and the X-side KL
+cost (1/2)λ^2 τ_w now scale
+identically in λ, so λ cancels
+and choosing T = r^{Ω(ε)} large
+enough beats κ+ = r^{−1/2+ε},
+violating one-sided KL stability
+(1.2.1126). The degree-≥4 Hermite
+tail of cosh is suppressed by
+Bonami–Beckner hypercontractivity
+(Beckner [1], Bonami [3] of the
+paper's bibliography); the
+operator-norm control the
+argument needs comes from Pisier's
+degree-(1,1) chaos inequality
+(Lemma 6.1, proved from the
+Fejér–Bernstein bound) and a
+Slepian–John-ellipsoid packing.
+Source: Paper 103. NEW in
+Paper 103.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -56855,6 +57311,18 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 103 draws one new vector
+and updates none in place.
+Cogentic — the machine author of
+Paper 103, a work with no human
+byline — enters with an opening
+balance drawn first at
+(0, 0, 0, 0) and this filing's
+increments carried whole
+(True +2, Unknown +19), standing
+at True 2, False 0, Unknown 19,
+Fiction 0; the name is new with
+this filing.
 Paper 102 draws eleven new vectors and updates none in place. Each of the eleven authors — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei, Yan Zeng — enters with an opening balance drawn first at (0, 0, 0, 0) and this filing's increments carried whole (True +2, Unknown +20), standing at True 2, False 0, Unknown 20, Fiction 0; all eleven names are new with this filing.
 
 Paper 101 updates one vector in place and draws none. Fei Pu's vector, drawn at Paper 035 (True 0, False 0, Unknown 18, Fiction 0), moves on this filing's increments (True +2, Unknown +13) to True 2, False 0, Unknown 31, Fiction 0; no author enters with this filing — its author already stands, from Paper 035.
@@ -66082,6 +66550,46 @@ Paper 100's machine (Chapter 118): the completion-and-globalization passage of d
 
 Paper 101's machine (Chapter 119): the association transfer of §3 — the passage that takes association from the stochastic heat equation's solution (associated for each δ > 0, by the sign of its Malliavin derivative, through Clark–Ocone) through the rescaled heights 4δ log Z + t/12 (associated at every δ) and the δ → 0 limit (the KPZ fixed point, associated because convergence in distribution preserves the property) and reads it off at time 1 as the association of the Airy_1 and Airy_2 processes. States: SOLVED-ASSOCIATED, RESCALED, LIMIT TAKEN, READ OFF. The gap named for it: the passage carries the property and nothing quantitative — no covariance, no rate, no strength of dependence crosses with it; each leg preserves association exactly and prices nothing.
 
+
+Paper 103's machines (Chapter
+121): (1) the deterministic
+protocol tree of §1.1 and
+Appendix A.3 — states: QUERY
+NODE (Alice's function of x, or
+Bob's of y, read; the tree
+descends), LEAF (the output
+value read; the leaf's rectangle
+is monochromatic) — the gap the
+machine names: depth is the cost
+the whole country prices, and
+the partition number χ counts
+exactly the leaves' rectangles;
+every protocol is this machine,
+and the log-rank conjecture is
+the claim that its depth is
+polylogarithmic in the rank.
+(2) The variational equilibrium
+construction of §3.1 — the
+potential J+(νX, νY) =
+E[A_dc] − (1/2)(Λ*)^{−1}
+E[B_μ0(νX×νY)] minimized over
+product measures; states:
+MEASURE PROPOSED (a candidate
+product measure enters),
+POTENTIAL MINIMIZED (the
+minimizer is read off — bias,
+Bregman regularity, sub-Gaussian
+marginals and one-sided KL
+stability are its first-order
+conditions), EQUILIBRIUM READ
+(the tuple Theorem 3.1 consumes
+is extracted) — the gap the
+machine names: the equilibrium
+exists by compactness and
+nothing in the work computes
+it; it is an existence machine,
+run by the proof, not by any
+device.
 Paper 102's machines (Chapter 120): the block-wise generation workflow of §3.2.3 — the prefix encoded once to clean latents; each next block sampled from the base Gaussian and carried to the prior by the learned flow under the stop-gradient clean history, classifier-free guidance applied at the chosen scale; the completed block decoded token block by token block under the clean latent condition; the loop closing when the sequence ends. States: PREFIX ENCODED, BLOCK TRANSPORTED, BLOCK DECODED, SEQUENCE CLOSED. The gap named for it: the workflow's quality rests on the first block's conditioning entirely — the clean condition repaint of §5.2 is this machine's repair, filed at 1.2.1118. And the probability-estimation procedure of Algorithms 1-2 — the latent drawn from the encoder, its log-density computed by integrating the flow's divergence backward along the probability-flow ODE (the trace by Hutchinson's estimator), the decoder's log-likelihood added, the importance weights exponentiated and averaged: the ELBO and IWAE estimates of the model's likelihood. States: LATENT DRAWN, DENSITY INTEGRATED, WEIGHTS AVERAGED, ESTIMATE READ. The gap named for it: the procedure prices the model in the probability space whose smoothness §5.1 shows is not the generation space — the estimator is exact about a quantity the paper itself demotes (1.2.1115).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
@@ -66502,13 +67010,39 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 102
+# 1.6.5 — The tally at Paper 103
 
-THE REGISTRY: 2,527 entries. True 681 (stipulated 455, verified 226); Unknown 1,837 (attributed 1,660, open 92, synthesis 83, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1119 — 1,119 canonical concepts over 382 foundations. State machines: 370 held (333 stated, 37 inferred).
+THE REGISTRY: 2,548 entries.
+True 683 (stipulated 455,
+verified 228); Unknown 1,856
+(attributed 1,677, open 93,
+synthesis 84, estimate 2);
+False 2; Fiction 7. The concept
+ledger stands at 1.2.1131 —
+1,131 canonical concepts over
+382 foundations. State machines:
+372 held (335 stated, 37
+inferred, on the areas' drawing
+Pass #52 corrected).
 
-THE RESEARCHERS: 509 named and six companies; 481 stand across the 102 papers. Paper 102's increment: eleven new names — the whole byline enters at this check, no author of the eleven standing anywhere in the entering book. Each author's novelty vector is drawn at this filing, the opening balance drawn first at (0, 0, 0, 0) on the standing basis, and the increments (True +2, Unknown +20) are carried whole by each of the eleven, on the standing basis (thirteen concepts attributed, five questions open, two machines stated, the house check and the author check verified; no foundation laid).
+THE RESEARCHERS: 509 named and
+six companies, and one machine
+author (Cogentic, Paper 103);
+482 stand across the 103 papers
+(tally basis), 480 on the 1.5.6
+basis — the Pass #52 divergence
+of two carried, not repaired.
 
-Paper 102 draws eleven new vectors (each: True 2, False 0, Unknown 20, Fiction 0) and updates none in place. This filing's increments are carried whole by its eleven authors (True +2, Unknown +20) on the standing basis, awaiting a first drawing of the new shape.
+Paper 103 draws one new vector
+(Cogentic: True 2, False 0,
+Unknown 19, Fiction 0) and
+updates none in place. The
+registry stands at 2,548; no
+restructuring pass has run since
+Pass #52, and Pass #53 stands
+due — the 1,120 line was crossed
+at this filing's first concept —
+awaiting a first drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -67290,7 +67824,27 @@ returned 0 in-queue / 0 probable /
 0 new, corrected entire by hand
 against the queue and the would-be
 pool. Paper 092's frontier (110.3.1): four references — the book's own bibliography not being held, the frontier drawn from the held record of the book (the work its description names as its foundation, its authors' two prior statements of the program, and its first author's same-year companion account) — all four new at would-be ranks 735-738, continuing the frontier sequence from Paper 091's 724-734 (Kirillov's unitary representations of nilpotent Lie groups at 735 — not the queue's two other Kirillov books at ranks 202 and 488; the authors' intertwining operators of 1976 at 736; Corwin's induced representations of discrete groups of 1975 at 737; Corwin's Bowdoin chapter at 738). The refs leg yielded 0 on the held record and the frontier tool returned 0/0/0 — the book carries no held bibliography — and the frontier was hand-verified entire against the queue and the would-be pool. Paper 093's frontier (111.3.1): forty references — three in-queue (Casselman and Osborne 1978 at rank 68; Hecht and Schmid 1983 at rank 65; Hormander 1983 at rank 194), nine already standing in the would-be pool (Borel and Wallach 1980 at 631; Dixmier and Malliavin 1978 at 634; Casselman's Jacquet modules 1980 at 656; Knapp 1986 at 659; Kostant 1978 at 663; Wallach's asymptotic expansions 1983 at 667 — the paper's own predecessor; Casselman's Schwartz space introduction, published form, at 670; Schmid 1984 at 693; Treves 1967 at 696), and twenty-eight new at would-be ranks 739-766, continuing the frontier sequence from Paper 092's 735-738. The refs leg yielded 0 on the numbered author-year bibliography and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 094's frontier (112.3.1): five works drawn from the held record of the book (its own bibliography, pp. 403-409, is not held) — one in-queue (Casselman and Osborne 1978 at rank 68), three already standing in the would-be pool (Borel and Wallach, second edition at 681 and first edition at 631; Vogan and Wallach 1990 at 732; the author's Basic geometric invariant theory at 734), and one new (Collingwood's review of this book, 1990, at would-be rank 767, continuing the frontier sequence from Paper 093's 739-766). The refs leg returned 0 on the held record and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 095's frontier (113.3.1): forty-three references — one in-queue (Casselman and Osborne 1978 at rank 68), ten already standing in the would-be pool (Borel and Wallach at 631; Bruhat at 683; Cartan and Eilenberg at 706; Casselman's Jacquet modules at 656; Casselman and Milicic at 747; Casselman and Osborne's n-cohomology at 722; Harish-Chandra's Maass-Selberg paper at 712; Langlands' classification at 756; McConnel's intersection theorem at 757; Milicic's discrete series at 758), and thirty-two new (would-be ranks 768-799). The refs leg returned 35 records on the numbered bibliography and the frontier tool 0/2/33 on them; the hand fallback ran entire, both probables corrected as keying artifacts, every classification hand-verified against the queue and the would-be pool. Paper 096's frontier (114.3.1): ten references — one in-queue (Casselman and Osborne 1978 at rank 68), four already standing in the would-be pool (Kostant's Whittaker vectors at 663; Warner's Harmonic analysis I at 721; Dixmier's Algebres enveloppantes at 771; Lepowsky's algebraic results at 787), and five new (would-be ranks 800-804). The refs leg returned 0 records on the held record's author-year bibliography and the frontier tool 0/0/0 on them; the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 097's frontier (115.3.1): the book's own bibliography is not held — its References stand at pp. 144-148 of the publisher's contents and nowhere else in the record; the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its sentence-mate at rank 66 filed as Paper 096, and Casselman and Osborne (1978) standing next at rank 68.
- Paper 098's frontier (116.3.1): the paper's own bibliography is not held — the body stands in no sanctioned public form reachable from here, and the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its three citing filings behind it (Chapters 54, 100 and 113), its 1975 companion standing in the would-be pool, and Borel and Tits (1965) standing next at rank 69. Paper 099's frontier (117.3.1): the paper's own bibliography is held entire — forty entries, [1]-[40] — and the refs leg returned 0 records on the archive scan's OCR dress and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: none of the forty stands in either, and they take would-be ranks 805-844 in bibliography order; the pair's own 1972 Compléments already stands in the pool at 627; Wu and Yu's comparison-conjecture paper stands next at rank 70. Paper 100's frontier (118.3.1): the paper's own bibliography is held entire — thirty-five entries, [AGS15a]-[Ze80] — and the refs leg returned 0 records on the bracketed author-year dialect and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: eight already stand filed as papers of the walk (Papers 082, 084, 085, 088, 090, 094, 095, 098), eleven stand in the pool (at 631, 666, 677, 678, 683, 686, 687, 694, 697, 703 and 800), and sixteen are new at would-be ranks 845-860 in bibliography order; the Casselman name record stands next at rank 71. Paper 101's frontier (119.3.1): the paper's own bibliography is held entire — thirty-five entries, [1]-[35] — and the refs leg yielded all thirty-five on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 35 new, corrected by hand-verification entire against the queue and the would-be pool: six entries stand in-queue under four records (Ferrari & Liu 2024 at ranks 77 and 79; Sasamoto 2005 at rank 78; Newman's 1980 and 1984 papers under rank 83; Tracy & Widom's 1994 and 1996 papers under rank 84), none already filed, none pool-standing, and twenty-nine are new at would-be ranks 861-889 in bibliography order; the Ferrari mention stands next at rank 77. Paper 102's frontier (120.3.1): the paper's bibliography runs to 109 entries in author-year form, held entire; the refs leg returned 0 on the unnumbered dialect and the frontier tool 0/0/0, corrected by the hand fallback, verified entire against the queue, the filed book and the would-be pool: two entries already filed (Hendrycks et al. 2020, the MMLU paper, as Paper 073; Zellers et al. 2019, the HellaSwag paper, as Paper 077), one in-queue (Chollet 2019, 'On the measure of intelligence', at rank 358), none pool-standing, and 106 new at would-be ranks 890-995 in bibliography order; the walk continues at queue rank 77 (the Ferrari mention) when it resumes, and the would-be pool now stands at 995.Paper 023 coined five: carrier, the one type all of a
+ Paper 098's frontier (116.3.1): the paper's own bibliography is not held — the body stands in no sanctioned public form reachable from here, and the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its three citing filings behind it (Chapters 54, 100 and 113), its 1975 companion standing in the would-be pool, and Borel and Tits (1965) standing next at rank 69. Paper 099's frontier (117.3.1): the paper's own bibliography is held entire — forty entries, [1]-[40] — and the refs leg returned 0 records on the archive scan's OCR dress and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: none of the forty stands in either, and they take would-be ranks 805-844 in bibliography order; the pair's own 1972 Compléments already stands in the pool at 627; Wu and Yu's comparison-conjecture paper stands next at rank 70. Paper 100's frontier (118.3.1): the paper's own bibliography is held entire — thirty-five entries, [AGS15a]-[Ze80] — and the refs leg returned 0 records on the bracketed author-year dialect and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: eight already stand filed as papers of the walk (Papers 082, 084, 085, 088, 090, 094, 095, 098), eleven stand in the pool (at 631, 666, 677, 678, 683, 686, 687, 694, 697, 703 and 800), and sixteen are new at would-be ranks 845-860 in bibliography order; the Casselman name record stands next at rank 71. Paper 101's frontier (119.3.1): the paper's own bibliography is held entire — thirty-five entries, [1]-[35] — and the refs leg yielded all thirty-five on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 35 new, corrected by hand-verification entire against the queue and the would-be pool: six entries stand in-queue under four records (Ferrari & Liu 2024 at ranks 77 and 79; Sasamoto 2005 at rank 78; Newman's 1980 and 1984 papers under rank 83; Tracy & Widom's 1994 and 1996 papers under rank 84), none already filed, none pool-standing, and twenty-nine are new at would-be ranks 861-889 in bibliography order; the Ferrari mention stands next at rank 77. Paper 102's frontier (120.3.1): the paper's bibliography runs to 109 entries in author-year form, held entire; the refs leg returned 0 on the unnumbered dialect and the frontier tool 0/0/0, corrected by the hand fallback, verified entire against the queue, the filed book and the would-be pool: two entries already filed (Hendrycks et al. 2020, the MMLU paper, as Paper 073; Zellers et al. 2019, the HellaSwag paper, as Paper 077), one in-queue (Chollet 2019, 'On the measure of intelligence', at rank 358), none pool-standing, and 106 new at would-be ranks 890-995 in bibliography order; the walk continues at queue rank 77 (the Ferrari mention) when it resumes, and the would-be pool now stands at 995.
+Paper 103 (Chapter 121):
+Cogentic, 'Breaking the
+Square-Root Barrier for the
+Log-Rank Conjecture',
+cogentic_research_papers
+(google-research, 2026) — the
+text held entire from the
+GitHub tree at commit
+4a7bc8ab0bc7 (paper.pdf, 37
+pages, fetched once and reused
+for every leg); no partial-text
+clause applies. The directory
+README's restatement of the
+theorem agrees with the paper's
+Theorem 1.1 entire. The
+announced Lean 4 formalization
+is not released in anything
+held, and carries no weight in
+this house in any case (the
+exile ruling, 2026-11-24).Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
 (1.3.274); footprint, the checked account of what a
@@ -67310,7 +67864,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 120.3.1 — 119 of them). The raw
+3.3.1, and so on to 121.3.1 — 120 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -70865,7 +71419,66 @@ record and this entry.
 
 32. Paper 102 (Chapter 120) — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548: a Will-posted ingestion, no queue rank — cluster AV extended to five papers: Cola DLM; latent prior transport; the Text VAE; the block-causal latent prior; the unified Markov-path view; the ELBO decomposition; the total statistical burden; the three governing curves; the likelihood-generation gap; joint latent evolution; the optimal-timeshift drift; clean condition repaint; and latent compression and its boundary failure; no foundation laid (flow matching stands at 1.3.372); no held concept revised (1.2.615, 1.2.612, 1.2.800, 1.2.801 and 1.2.663 weighed and held — the path's new object files beside the trajectory it differs from, and the guidance founding stands as filed); cluster J weighed a forty-ninth time and not joined — CFG steers the denoising and the density evaluation scores by the model's own density; no reference distinct from the judged object is consulted for a verdict spent inside a computation. Thirteen concepts (1.2.1107-1.2.1119), no foundation, no revision, five questions (Q462-Q466). The version of record is v1 of the arXiv text (submitted 7 May 2026), filed on the full text held entire from arXiv's HTML, and the concept ledger reaches 1,119 — the 1,120 line set by Restructuring Pass #52 is NOT crossed at this filing, by one.
 
-NEXT: the next restructuring pass (Pass #53) falls due at Paper 130 or 1,120 canonical concepts; the next paper is Paper 103; questions stand open at Q466.
+103. Breaking the Square-Root
+Barrier for the Log-Rank
+Conjecture — Cogentic (no human
+byline; entirely obtained by
+Cogentic on Gemini 4, per the
+work's own footnote) —
+cogentic_research_papers
+(google-research, 2026), a
+Will-directed test-filing, no
+queue rank — Chapter 121 —
+cluster BA founded (the book's
+first communication-complexity
+country); 12 concepts filed
+(1.2.1120-1.2.1131), no
+foundation, no revision; 5
+questions (Q467-Q471); 2 state
+machines stated; the house check
+recomputed the reduction layer
+entire and it closes (121.1.3),
+the §§4–6 core filed unchecked
+and named; cluster J weighed a
+fiftieth time, declined;
+infrastructure founding declined
+a thirty-fourth time; author
+check #111: NO EVIDENCE — the
+author enters as Cogentic, a
+machine author drawn first at
+this filing. The 1,120 line set
+by Restructuring Pass #52 is
+CROSSED at this filing's first
+concept; Restructuring Pass #53
+stands due and is not run by
+this filing.
+
+33. Paper 103 (Chapter 121) —
+Cogentic, 'Breaking the
+Square-Root Barrier for the
+Log-Rank Conjecture' (a
+Will-directed test-filing, no
+queue rank): the conjecture and
+its chain; rectangle density and
+the reduction; the barrier as a
+property of degree-1 methods and
+the Rademacher witness to its
+tightness; the KL-stable sign
+matrices Theorem 3.1 excludes;
+the cubic identity; the bulk,
+the slices, and the degree-2
+tilt. The reduction layer
+recomputed and closes; the
+§§4–6 core filed unchecked, its
+open ends at Q467-Q471.
+
+NEXT: Restructuring Pass #53
+STANDS DUE — the 1,120-concept
+line was crossed at this filing
+(1.2.1120), and the pass is not
+run by this filing; the next
+paper is Paper 104; questions
+stand open at Q471.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -74865,8 +75478,32 @@ PAPER 100 — Kaidi Wu and Jun Yu (two authors; the check splits — both alread
 PAPER 101 — Fei Pu (one author; the author already stands in the book as a researcher, and no new name enters: Fei Pu entered at Paper 035's check, as that paper's co-author, his full name standing 7 times on both bases, and he is the citing paper's own second author citing his prior work; no tie to phext found). His drawn vector is updated in place by this filing's increments, carried whole, as the rule stands: True +2, Unknown +13 — the eight new concepts standing attributed (1.2.1099-1.2.1106), the four questions (Q458-Q461) and the one stated machine; the foundation (1.3.382) stands stipulated in the registry. NOVELTY SCORE (first drawing 2026-11-23; last updated 2026-11-25): True 2, False 0, Unknown 31, Fiction 0. (Paper 101.)
 
 PAPER 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng (eleven authors; all eleven names NEW to the book, none standing anywhere in it at the check: each full name at 0 occurrences in the entering book on the raw basis, the harness counting three of the names at 0 and the hand script asserting all eleven; no tie to phext found for any of the eleven). Each author's novelty vector is DRAWN at this filing, the opening balance drawn first at (0, 0, 0, 0) on the standing basis, and this filing's increments are then carried whole by each of the eleven, as the rule stands: True +2, Unknown +20 — the thirteen new concepts standing attributed (1.2.1107-1.2.1119), the five questions (Q462-Q466) and the two stated machines; no foundation laid. NOVELTY SCORES (first drawing 2026-11-25): Hongcan Guo: True 2, False 0, Unknown 20, Fiction 0. Qinyu Zhao: True 2, False 0, Unknown 20, Fiction 0. Yian Zhao: True 2, False 0, Unknown 20, Fiction 0. Shen Nie: True 2, False 0, Unknown 20, Fiction 0. Rui Zhu: True 2, False 0, Unknown 20, Fiction 0. Qiushan Guo: True 2, False 0, Unknown 20, Fiction 0. Feng Wang: True 2, False 0, Unknown 20, Fiction 0. Tao Yang: True 2, False 0, Unknown 20, Fiction 0. Hengshuang Zhao: True 2, False 0, Unknown 20, Fiction 0. Guoqiang Wei: True 2, False 0, Unknown 20, Fiction 0. Yan Zeng: True 2, False 0, Unknown 20, Fiction 0. (Paper 102.)
-THE COUNT: 509 named researchers and six companies — 479
-across the 102 papers and Fringe F001; 38 named for the studies
+PAPER 103 — Cogentic (the
+agentic framework of the work's
+reference [4]; the work carries
+no human byline — its own
+footnote states it was entirely
+obtained by Cogentic using
+Gemini 4 as the base model, with
+no human interaction other than
+the initial prompt; the
+harness's builders, named in the
+footnote and the directory
+record — Yang Cai, Vineet Gupta,
+Yanchen Jiang, Christopher Liaw,
+Aranyak Mehta, Grigoris Velegkas
+and Di Wang — are the system's
+makers, not this work's byline,
+and no vectors are drawn for
+them). The author's novelty
+vector is DRAWN at this filing —
+the book's first machine author.
+NOVELTY SCORE (first drawing
+2026-11-25): Cogentic: True 2,
+False 0, Unknown 19, Fiction 0.
+(Paper 103.)
+THE COUNT: 509 named researchers, six companies and one machine author — 480
+across the 103 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -74883,10 +75520,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 110 checks stand run
+S002 and the long tail of Study S005. 111 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101 and 102, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102 and 103, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -145076,3 +145713,742 @@ continues at queue rank 77 (the
 Ferrari mention) when it resumes;
 the would-be pool now stands at
 995.
+# Chapter 121 — Paper 103: Breaking the Square-Root Barrier for the Log-Rank Conjecture (Cogentic)
+
+'Breaking the Square-Root Barrier
+for the Log-Rank Conjecture' — a
+paper with no human byline. Its
+first page carries only a
+footnote: 'This paper was
+entirely obtained by Cogentic
+[4], an agentic framework for
+mathematical discovery, using
+Gemini 4 as the base model.
+There was no human interaction
+other than the initial prompt
+for Cogentic to generate a full
+proof.' The directory record
+(google-research/google-research,
+cogentic_research_papers/
+logrank_conjecture/, tree at
+commit 4a7bc8ab0bc7) adds that a
+Lean 4 formalization 'has also
+been completed and will be
+released in a companion
+submission' — announced, not
+held; and the harness was built
+by Yang Cai, Vineet Gupta,
+Yanchen Jiang, Christopher Liaw,
+Aranyak Mehta, Grigoris Velegkas
+and Di Wang (Google Research and
+Google DeepMind), the system's
+makers, not this work's authors.
+A Will-directed test-filing: Will
+chose this paper from the
+Cogentic directory assessment in
+the MOAT chat (2026-11-25) to be
+filed end to end, the filing
+itself the grade. No queue rank —
+the queue is untouched by this
+filing. The text is held entire:
+paper.pdf, 823,350 bytes, 37
+pages, fetched once from the
+tree at the named commit and
+reused for every leg; no
+partial-text clause applies. The
+claim (Theorem 1.1): with
+ε := 5×10^{−6}, C := 2^{38} and
+C′ := 750 C, every Boolean matrix
+of real rank r ≥ 1 has a
+monochromatic rectangle of
+density at least 2^{−C r^{1/2−ε}},
+and every rank r ≥ 2 matrix
+satisfies D^cc(M) ≤ C′ r^{1/2−ε}
+— past the square-root line of
+Lovett (2016) and Sudakov and
+Tomon (2023). Cluster BA's first
+paper (121.2.2). Twelve concepts
+(1.2.1120–1.2.1131), no
+foundation, five questions
+(Q467–Q471), two state machines
+stated. TRIGGER CROSSED: the
+concept ledger reaches 1,131,
+and its first concept (1.2.1120)
+crosses the 1,120 line set by
+Restructuring Pass #52 —
+Pass #53 stands due and is NOT
+run by this filing.
+# 121.1.2 — The formal core: the claim, the reduction, and the cubic identity
+
+Concepts filed: 1.2.1120 the
+log-rank conjecture, the
+standing problem entire;
+1.2.1121 deterministic
+communication complexity and
+the partition number, the
+model and its chain; 1.2.1122
+monochromatic rectangle density,
+the Nisan–Wigderson currency;
+1.2.1123 the square-root
+barrier, the methods' ceiling;
+1.2.1124 the Rademacher stability
+example, the ceiling's tightness
+witness; 1.2.1125 biased
+KL-stable sign matrices, Theorem
+3.1's nonexistent object;
+1.2.1126 one-sided KL stability;
+1.2.1127 the distributional
+trace norm and square-root
+Bregman regularity; 1.2.1128 the
+Boolean cubic identity, the
+proof's turning point; 1.2.1129
+bulk singular-vector
+regularization; 1.2.1130 hollow
+quadratic slices, extraction
+against annihilation; 1.2.1131
+the degree-2 Gaussian tilt, the
+barrier's escape. No foundation
+laid: the country's level-zero
+notions (the rectangle, the
+protocol, the rank) file inside
+1.2.1120–1.2.1122. The proof's
+skeleton, in the paper's own
+order: §2 builds the
+distributional SVD, the Bregman
+remainder and the consequences
+of one-sided stability; §3.1
+reduces Theorem 1.1 to Theorem
+3.1 — box-constrained biasing
+(Lemma 3.3) gives a biased
+product measure, a potential
+minimization (the equilibrium
+machine, 1.5.2) gives Bregman
+regularity, sub-Gaussian
+marginals and stability, and
+Gaussian hyperplane rounding
+(Lemma 3.2) guards both ends of
+the bias interval; §§4–6 then
+prove Theorem 3.1 by
+regularizing the bulk (§4),
+extracting a dense hollow slice
+map (§5) and annihilating it
+with the degree-2 tilt (§6);
+Appendix A proves the classical
+estimates and the explicit
+Nisan–Wigderson constant
+(Proposition A.3). New against
+cited, as the text itself draws
+it: the reduction's frame
+(Nisan–Wigderson [13], Lovett's
+rounding [11]) and the appendix's
+analysis (Beckner [1], Bonami
+[3], Pisier [14], Slepian [15],
+John [7]) are cited; the cubic
+identity, the regularization,
+the extraction and the tilt are
+the paper's own. Two state
+machines are stated (the
+deterministic protocol tree; the
+variational equilibrium
+construction) — state machines
+stand at 372 held (335 stated,
+37 inferred, on the areas'
+drawing). Five questions opened:
+Q467–Q471 (121.1.5). No held
+concept revised: the field's
+every term stood at zero in the
+entering book; the country is
+new entire. The filing's
+increments (True +2, Unknown
++19) are carried whole by the
+work's author as it names
+itself, Cogentic, drawn at this
+filing (121.1.6).
+# 121.1.3 — The house check: the reduction layer recomputes; the core stands unchecked, and says so
+
+The house check ran at intake, in
+the pre-processed shape, and this
+is a test-filing: the check is
+the grade. Identification closes
+on the held bytes: paper.pdf
+(823,350 bytes, 37 pages, SHA-256
+measured and asserted in the hand
+script), fetched once from the
+GitHub tree at commit
+4a7bc8ab0bc7; the directory
+README's plain-TeX restatement of
+the theorem (ε := 5×10^{−6},
+C := 2^{38}, C′ := 750 C, R0 :=
+⌈e^{4×10^6}⌉) agrees with Theorem
+1.1 as printed in the paper
+entire. Checks: 27 declarations
+in the harness (moat-prep check)
+and 52 assertions in the hand
+script, all PASS. CITATIONS,
+checked against the open record:
+reference [11], Lovett,
+'Communication is bounded by
+root of rank', JACM 63(1) (2016),
+exists and states the
+O(√r log r) bound the proof
+spends it as; reference [16],
+Sudakov and Tomon, 'Matrix
+discrepancy and the log-rank
+conjecture', arXiv:2311.18524,
+Mathematical Programming 212
+(2025), exists and its abstract
+states the D^cc ≤ O(√r) bound the
+proof spends it as — the two
+load-bearing predecessors both
+check. The remaining seventeen
+references are the classical
+record (Yao [19], Lovász–Saks
+[10], Nisan–Wigderson [13],
+John [7], Linial et al. [9],
+Beckner [1], Bonami [3], Pisier
+[14], Slepian [15], and the
+log-rank literature [2], [5],
+[6], [8], [12], [17], [18]); the
+refs leg extracted all nineteen
+entire from the held text and
+their bibliographic details are
+consistent as printed; no
+load-bearing step in the checked
+layer spends any of them beyond
+what it states. ARITHMETIC,
+recomputed: Proposition A.3's
+chain closes — the rank-halving
+iteration's ratio (3/4)^{1/4}
+sums to under 145 C0, the r = 2
+step closes, and 5 × 150 C0 =
+750 C0 is exactly the C′ of
+Theorem 1.1; the low-rank case
+(r < R0) closes — C = 2^{38}
+exceeds the (241/ln 2)·e^{20}
+≈ 2^{37.29} the rounding lemma
+needs, a slack factor of 1.63;
+§3.1's bias-ceiling step closes —
+its dangerous term
+480√((r+2)·r^{−3.2ε}) is
+0.0029 r^{1/2−ε} at r ≥ R0,
+inside the 3.52-to-3.6 slack the
+step claims; (3.1)'s chain
+r^ε ≥ e^{20} > 2^{28} > 2.68×10^8
+recomputes exact; §1.2's AM–GM
+cap on degree-1 tilts closes as
+algebra. THE CROSSOVER, the
+house's own computation, filed as
+such: the claimed bound
+C′ r^{1/2−ε} first beats Lovett's
+√r log2 r at ln r ≈ 3.50×10^6,
+just below ln R0 = 4×10^6; at
+r = R0 itself the bound stands
+at 4.25×10^5 · √r, i.e. 0.074 of
+Lovett's bound; and it reaches
+parity with the bare √r curve —
+Sudakov and Tomon's shape, their
+constant unstated — only at
+ln r ≈ 6.59×10^6. WHAT WAS NOT
+CHECKED, stated plainly: the
+proofs of §§4–6 — Lemma 4.1 and
+4.2, Proposition 4.3, Lemmas 5.1
+and 5.2, Proposition 5.3, Lemmas
+6.1 and 6.2, Proposition 6.3 —
+were read for structure and
+spending, not verified line by
+line; the exponent bookkeeping
+across those sections (constants
+running to five digits of ε) is
+filed unchecked as Q470. One
+internal mismatch was found at a
+checkable location and is filed
+as a question, not a verdict:
+Lemma 3.4(3)'s stated E^Y bounds
+(r^{−1+5.6ε}; r^{−1/2+3ε}) do not
+match the bounds its own proof's
+closing paragraph derives
+(r^{−1/2+2.8ε}; r^{−1/4+1.5ε});
+the one downstream use the house
+traced (Proposition 5.3's proof)
+spends the weaker, derived form
+(Q467). THE FILING RULE FOR THIS
+PAPER, applied throughout: no
+claim of the paper files above
+Unknown/attributed on the house's
+own say-so — the checkable steps
+that survived are the ones named
+above, and the main theorem
+stands attributed to its makers,
+its proof's core open at
+Q467–Q471. The announced Lean 4
+formalization is not released in
+anything the house holds, and
+under the house's standing ruling
+(Lean exiled, 2026-11-24) it
+would carry no weight here in
+any case; it is filed as the
+makers' claim, at 121.1.4.
+Frontier: 19 bibliography
+entries; the refs leg yielded all
+nineteen outright (the numbered
+dialect is the tool's home
+ground) and the frontier tool
+returned 0 in-queue, 0 probable,
+19 new; the hand verification
+entire corrects only the
+numbering — the tool's ranks are
+queue-relative, and on the book's
+own pool basis the nineteen stand
+new at would-be ranks 996–1014
+(121.3.1).
+# 121.1.4 — Caveats, and what would settle the claim
+
+(1) The constant. C′ = 750·2^{38}
+≈ 2.06×10^{14} is printed in the
+theorem, not hidden in the O; the
+improvement over Sudakov and
+Tomon's O(√r) is an
+asymptotic-exponent statement —
+below rank e^{6.59×10^6} the
+filed bound is LARGER than the
+bare √r curve (121.1.3), and
+their constant is not stated in
+terms this filing can compare.
+Against Lovett's √r log2 r the
+bound wins from ln r ≈ 3.50×10^6.
+Whether the claim is read as
+'barrier broken' or 'exponent
+shaved at astronomic scale' is a
+reading of those numbers, filed
+here, not a verdict of the
+house's. (2) The threshold. For
+r < R0 = ⌈e^{4×10^6}⌉ the theorem
+is carried entirely by the
+Gaussian hyperplane rounding
+lemma (Lemma 3.2) with C
+absorbing the threshold; the new
+mechanism — the cubic identity,
+the tilt — never runs below
+e^{4×10^6}. No finite instance
+anyone can exhibit is touched by
+the new argument. (3) Provenance,
+filed as fact with its claims
+attributed: the work is
+machine-produced (121.1.1); its
+verification claims are the
+harness's own — reference [4],
+Cogentic's paper, describes
+adversarial verification inside
+the harness and a persistent
+verified ledger, and the
+directory's framing says results
+were independently verified by
+domain experts; no verifier is
+named in anything the house
+holds, and author, venue and
+apparatus stand in one house.
+This house's rule for such claims
+is the standing one: they file
+attributed, and the checkable
+steps carry what weight the
+chapter carries. (4) The
+formalization. The directory
+record announces a complete
+Mathlib-only Lean 4 (v4.33.0)
+formalization, to be released in
+a companion submission; it is
+not released in anything held at
+this filing, and under the
+house's ruling of 2026-11-24
+Lean is exiled and a Lean
+formalization carries no weight
+here regardless — Q469 keeps the
+question of what instrument
+could read it. (5) The text
+layer. The held PDF is a
+two-column mathematics paper;
+pdftotext extraction garbles
+displayed formulas (split
+superscripts, dropped radicals).
+Every number this filing states
+was read against the theorem's
+own statement contexts and the
+directory README's plain-TeX
+restatement, which agree; where
+the extraction and a statement
+context could be read two ways —
+Lemma 3.2's exponent is the
+instance — the filing read the
+statement, and 121.1.3 records
+the reading. (6) What would
+settle it: a human exposition of
+the §§4–6 chain at Pass calibre,
+or the announced formalization
+read by an instrument this house
+counts; until then the theorem
+stands attributed, its reduction
+layer verified, its core open.
+# 121.1.5 — Open questions, Paper 103 (Q467–Q471)
+
+Q467 — Lemma 3.4(3) states
+∥Σ^{1/2} E^Y∥_2 < r^{−1+5.6ε} and
+∥E^Y_{[m],I1}∥_op < r^{−1/2+3ε},
+while the closing paragraph of
+its own proof derives
+∥E^Y_{[m],I1}∥_op < r^{−1/2+2.8ε}
+and ∥E^Y_{[m],I1}∥_op <
+r^{−1/4+1.5ε}. Which bounds hold?
+The one downstream use the house
+traced — Proposition 5.3's proof,
+spending r^{−1/2+2.8ε} — uses the
+weaker derived form, so the
+contradiction the proof builds
+does not rest on the stronger
+statement; but the mismatch is
+unreconciled in the text, and
+extraction garbling of subscripts
+cannot be excluded from the
+house's side. (The mismatch is
+filed here as a question; no
+claim of the paper is filed False
+on it.)
+Q468 — The crossover: the house
+computed that the claimed bound
+first beats Lovett's √r log2 r at
+ln r ≈ 3.50×10^6 and reaches
+parity with the bare √r curve
+only at ln r ≈ 6.59×10^6 (the
+parity point is exact on the
+paper's constants: ln r =
+ln C′ / ε). The paper states no
+onset. Is the house's crossover
+arithmetic right on the paper's
+own constants, and does any step
+of the proof improve the onset —
+in particular, is the factor 750
+of Proposition A.3, or the
+2^{38} of the low-rank case, the
+binding term?
+Q469 — The directory record
+announces a complete Lean 4
+formalization of the paper,
+unreleased at this filing. When
+released, does it cover Theorem
+3.1 entire, including the §3.1
+derivation of Theorem 1.1 from
+it — and, Lean being exiled in
+this house, what instrument
+could ever read it for us? The
+question stands open on both
+legs; the formalization carries
+no weight here either way.
+Q470 — The exponent bookkeeping
+of §§4–6, end to end: does each
+proposition's output exponents
+meet the next step's input
+requirements across the whole
+chain — Proposition 4.3's
+r^{1−Ω(ε)} removal and
+ψ = r^{1/8+O(ε)} tails feeding
+§5's extraction (τ_w ≤
+r^{1/2−Ω(ε)}, energy r^{−O(ε)})
+feeding §6's annihilation
+(trace < r^{1/2−760ε}, energy
+≤ r^{−3400ε}, tilt constants to
+23600ε)? The house checked the
+chain's endpoints (§3.1, A.3)
+and read the middle for
+structure only. A full audit is
+a leg of its own.
+Q471 — Is the proof self-contained
+apart from the classical appendix
+lemmas, as its organization
+claims? The appendix proves
+Lemma A.1 (Fejér–Bernstein),
+Lemma A.2 (Gaussian tails,
+Slepian comparison) and
+Proposition A.3 (the explicit
+Nisan–Wigderson reduction) in
+full; the cited externals
+(Beckner, Bonami, Pisier, Slepian,
+John) are spent as inequalities
+stated in the text. Does any
+step in §§2–6 spend an external
+result beyond the form the text
+states for it?
+NOVELTY BY AUTHOR (charter §9
+line): Cogentic (the work's
+author as it names itself):
+True +2, Unknown +19 — the
+filing's whole increment, carried
+by a machine author drawn first
+at this filing (121.1.6).
+# 121.1.6 — Author check #111: Cogentic — no byline, no tie; the author is the system
+
+The hundred-and-eleventh check
+runs on a work whose byline is
+constituted differently: there is
+none. The check therefore ran on
+the work's own constitution —
+the producing system named in its
+first-page footnote, Cogentic,
+on Gemini 4; the system's seven
+builders named in the same
+footnote and the directory record
+(Yang Cai, Vineet Gupta, Yanchen
+Jiang, Christopher Liaw, Aranyak
+Mehta, Grigoris Velegkas, Di
+Wang); and the directory record
+itself. Legs: the held text
+entire — the system terms of this
+house (phext, phextura,
+exocortex, mirrorborn, cyoa,
+bickford, sbor, scroll) occur
+zero times in the paper; the
+held directory README likewise
+carries no tie. The entering book
+entire — Cogentic at 0 standings;
+Lovett, Nisan, Sudakov, Tomon,
+Pisier, Slepian, Beckner, Bonami,
+Kotlov, Linial, Gavinsky each at
+0 standings (the whole country is
+new); and the seven builders'
+full names each at 0 standings.
+('Yao' stands 15 times in the
+book and 'Gemini' 14 — other
+Yaos, and the model family as
+the subject of other filings;
+neither touches this check.) The
+open-record leg was the directory
+read and the two citation
+verifications of 121.1.3; no
+author-directed search was run,
+and none was needed: the work
+names its own provenance entire,
+and nothing in anything held ties
+the system or its builders to
+phext or to this house. Result:
+NO EVIDENCE. The author enters
+the book as Cogentic — a machine
+author, the first the book has
+drawn — with its novelty vector
+drawn at this filing: the opening
+balance drawn first at (0, 0, 0,
+0), and this filing's increments
+(True +2, Unknown +19) carried
+whole. The seven builders are
+recorded at 121.1.1 and in the
+researchers scroll as the
+system's makers; they are not
+this work's byline, and no
+vectors are drawn for them.
+# 121.2.1 — [synthesis] A proof the house cannot finish checking, filed in two layers
+
+The book's hundred-and-third
+paper is the first whose subject
+is a proof this house cannot
+finish checking, and the filing
+splits accordingly — and the
+split is the filing. The
+reduction layer — the theorem's
+statement, the Nisan–Wigderson
+conversion, the low-rank case,
+the biasing and rounding of §3.1,
+the barrier algebra of §1.2 —
+recomputed entire and closes:
+those steps file verified. The
+core — §§4–6, hundreds of pages
+of ε-bookkeeping compressed into
+thirty-seven — files attributed,
+its open ends named as questions.
+A tracker that filed the whole
+thing True would be lying about
+its own instruments; a tracker
+that filed it all Unknown would
+be lying about the steps it did
+check. The two-layer filing is
+what the charter's discipline is
+for. [synthesis]
+
+Two rhymes with the book's own
+history are worth the record.
+The barrier this paper breaks is
+a method barrier: for a decade
+the field's instruments read the
+factorization through degree-1
+probes, and the probes' own
+algebra capped them at √r; the
+escape spends the one hypothesis
+the probes never read — that the
+matrix is Boolean, pointwise —
+through a cubic identity that
+turns it into quadratic
+structure, the first thing a
+degree-2 probe can price. The
+book has met this shape before,
+in other countries: the binding
+constraint is the one the
+instrument does not read. And
+the provenance rhymes with the
+house's own discipline: Cogentic
+promotes only verified
+intermediates into a persistent
+ledger — the tracker's shape,
+run by the other side. The
+difference is filed at 121.1.4:
+this house keeps its check layer
+and its claim layer in separate
+scrolls, and says which is which.
+[synthesis]
+# 121.2.2 — Cluster BA founded: communication against rank; J weighed a fiftieth time and declined; infrastructure declined a thirty-fourth time
+
+CLUSTER BA IS FOUNDED at this
+filing — communication complexity
+and the rank methods, the book's
+first country of the kind. The
+weighing, on the record: the
+entering book holds no standing
+for the field's own terms —
+'log-rank', 'communication
+complexity', 'monochromatic',
+'Lovett', 'Nisan' each at zero
+occurrences entire — and the
+work's construction (a protocol
+model, a rank invariant, a
+rectangle currency, and a proof
+that prices one against the
+other) matches no existing
+country's arrangement. The
+nearest neighbours were weighed
+and held apart: AR, the
+representation-theory country,
+whose rank is a dimension of
+representations answering
+questions of structure — a
+different invariant under the
+same word, and merging the two
+would file a pun as a kinship;
+F, the proof-kernel country —
+this work is a proof, not a
+kernel, and its formalization is
+announced, unheld, and exiled
+besides; AT and AW, whose
+arrangements (depth-recurrence,
+the survey form) the work does
+not meet. The founding block
+stands at the concept map
+(1.5.2). CLUSTER J WEIGHED A
+FIFTIETH TIME, DECLINED: nothing
+in the work consults a reference
+distinct from the judged object
+for a verdict spent inside a
+computation — the proof's
+verdicts are spent on the
+conjecture, not inside any
+computation the paper builds;
+the harness's verifiers belong
+to the producing apparatus, not
+to this work's construction, and
+Q323's shape (a verdict spent
+inside the test-time episode on
+finished candidates) is not met;
+1.2.716 remains J's only
+resident. INFRASTRUCTURE
+FOUNDING DECLINED A THIRTY-FOURTH
+TIME, under Chapter 84's restated
+condition: the candidate would be
+the Cogentic harness itself — a
+producing apparatus described in
+a companion paper ([4]), not this
+filing's subject and not a field
+apparatus this work founds or
+measures; the condition is not
+met. REVISIONS: none — no held
+concept was weighed for revision,
+the country's every term standing
+at zero in the entering book.
+# 121.3.1 — References (19): the classical record, and a frontier of nineteen new
+
+The bibliography, as printed
+([1]–[19]): [1] Beckner,
+Inequalities in Fourier analysis,
+Ann. of Math. 102 (1975). [2]
+Ben-Sasson, Lovett, Zewi,
+An explicit construction of
+lower-bounded rank tensors,
+SIAM J. Comput. 43 (2014). [3]
+Bonami, Étude des coefficients
+de Fourier des fonctions de
+L^p(G), Ann. Inst. Fourier 20
+(1970). [4] Cai, Gupta, Jiang,
+Liaw, Mehta, Velegkas, Wang,
+Cogentic: Multi-Agent
+Orchestration for Automated
+Proof Discovery, arXiv:2609.40324
+(2026) — the harness paper, the
+work's own provenance citation.
+[5] Gavinsky, Lovett, Enforced
+crossing sequences, J. Comput.
+System Sci. 79 (2013). [6] Göös,
+Pitassi, Watson, Deterministic
+communication vs. partition
+number, Chicago J. Theoret.
+Comput. Sci. (2018). [7] John,
+Extremum problems with
+inequalities as subsidiary
+conditions (1948). [8] Kotlov,
+Rank and chromatic number of a
+graph, J. Graph Theory 26
+(1997). [9] Linial, Mendelson,
+Schechtman, Shraibman, Matrix
+facts from high-dimensional
+geometry, STOC (2007). [10]
+Lovász, Saks, Lattices,
+Möbius functions and
+communication complexity,
+FOCS (1988). [11] Lovett,
+Communication is bounded by
+root of rank, JACM 63(1) (2016)
+— verified at 121.1.3. [12]
+Mande, Sanyal, On a theorem of
+Lovász that hom-idempotence
+implies efficient and coherent
+communication protocols,
+arXiv:2006.03953. [13] Nisan,
+Wigderson, On rank vs.
+communication complexity,
+J. Comput. System Sci. 52
+(1995). [14] Pisier, Problème
+des moments (1986). [15]
+Slepian, The one-sided barrier
+problem for Gaussian noise,
+Bell System Tech. J. (1962).
+[16] Sudakov, Tomon, Matrix
+discrepancy and the log-rank
+conjecture, arXiv:2311.18524 —
+verified at 121.1.3. [17]
+Shpilka, Tal, Volk, On the
+structure of Boolean functions
+with small spectral norm,
+Comput. Complexity 26 (2017).
+[18] Tsang, Wang, Duchi, Bach,
+Jordan, Learning fair
+representations, ICML (2013).
+[19] Yao, Some complexity
+questions related to
+distributive computing, STOC
+(1979). FRONTIER: the refs leg
+yielded all nineteen outright;
+the frontier tool returned 0
+in-queue, 0 probable, 19 new,
+its would-be ranks queue-relative
+(625–643); hand-verified entire
+against the book, the nineteen
+stand new at would-be ranks
+996–1014 in bibliography order,
+the pool standing at 995 after
+Paper 102 — no entry already
+filed, none in-queue, none
+pool-standing: the country's
+bibliography is as new to the
+book as the country.
