@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v118 (after Paper 104, 2026-11-26)
+    ("scroll", """# World-model narrative — v119 (after Paper 105, 2026-11-26)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4281,6 +4281,42 @@ Pass #54 stands due, not run by
 this filing. Cluster BB is
 founded — the book's first
 quantum-gravity country.
+
+Hundred-and-twenty-third walk: the
+day's cron pick of the Thirst,
+sealed blind before reading —
+Soyeong Oh's 'Certifying a
+Sufficient Gaussian Dependence
+Regime for Learned Weighted FDR
+Control' (arXiv:2611.33892v1),
+filed on the full text held entire
+from arXiv's HTML (v1, the only
+version): a certificate, built
+from reference data by an
+intersection-union test of
+correlation signs, that routes
+between learned weighted BH at
+full level and a discounted
+Benjamini-Yekutieli fallback,
+controlling FDR for every Gaussian
+correlation matrix; the boundary
+obstruction that makes uniform
+certification impossible at zero
+correlation; the matched minimax
+price of certification, gamma^-2
+log d; and certification scores
+drawn from the testing subjects'
+own residual contrasts. Ten
+concepts (1.2.1146-1.2.1155), no
+revision (the seal's one foretold
+revision judged a phantom under
+the revision rule), four questions
+(Q478-Q481), two machines; the
+concept ledger reaches 1,155 — the
+1,160 line Restructuring Pass #54
+set is NOT crossed, by five, and
+no pass falls due. Cluster O is
+extended on its own ground.
 """),
     ("scroll", """# Source index
 
@@ -5608,7 +5644,24 @@ Chandrasekaran, 'An algebraic
 quantization of gravity from
 the null cone',
 arXiv:2611.34924 (2026) —
-Chapter 122.
+Chapter 122.Paper 105 — Soyeong Oh,
+'Certifying a Sufficient Gaussian
+Dependence Regime for Learned
+Weighted FDR Control',
+arXiv:2611.33892v1 [math.ST] — the
+day's cron pick of the Thirst for
+Knowledge quest, sealed blind
+(thirst-quest commit 20718c0) and
+filed as Chapter 123, cluster O
+extended, on the full text held
+entire from arXiv's HTML (version
+v1, the only version; 46 pages).
+Ten concepts (1.2.1146-1.2.1155),
+no revision, four questions
+(Q478-Q481), two machines. The
+concept ledger reaches 1,155 — the
+1,160 line is NOT crossed; no
+restructuring pass falls due.
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -8214,6 +8267,7 @@ Paper 099 — A. Borel and J. Tits (1965), 'Groupes réductifs', Publications Ma
 Paper 100 — Kaidi Wu and Jun Yu (2026), 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 — identified from the queue's rank-70 arXiv record (authors 'K. D. Wu, J. Yu', year null), the form Chapter 54's bibliography cites as [WY26], its body spending the work at the three comparisons, at §2 entire, and at Definition 4.1, Lemma 4.4, Definition 4.16 and (4.4), Propositions 5.2 and 4.18, and Proposition 4.13 with Theorem 5.3; filed as Chapter 118, cluster AR's twentieth paper, on the full text held entire from arXiv's HTML (version v1, the only version; no partial-text clause). Thirteen concepts (1.2.1086-1.2.1098), no revision, no foundation, five questions (Q453-Q457), one machine. The concept ledger reaches 1,098 — the 1,100 line is NOT crossed, by two; no restructuring pass falls due.
 Paper 101 — Fei Pu (2025), 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31, no. 4, 2624-2648 (arXiv:2311.11217v3) — identified from the queue's rank-76 mention record (key m:pu||2025, authors 'Pu et al.', year 2025, cited by Chapter 53) by leg 67 on held records entire plus the citing paper's bibliography: Paper 035's reference [15], spent at the first-order law of the maximum and the association of A_1; filed as Chapter 119, cluster AQ's second paper, on the full text held entire from arXiv's HTML (version v3, last revised 1 December 2024, the author's final version; the journal form is the citing record's). Eight concepts (1.2.1099-1.2.1106), one foundation (1.3.382), no revision, four questions (Q458-Q461), one machine. The concept ledger reaches 1,106 — the 1,100 line IS crossed; Restructuring Pass #52 falls due.
 Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng (2026), 'Continuous Latent Diffusion Language Model', arXiv:2605.06548v1 — a Will-posted ingestion (the PDF link posted in the MOAT chat, 2026-11-25; no queue rank, the queue untouched), filed as Chapter 120, cluster AV's fifth paper, on the full text held entire from arXiv's HTML (v1, the only version; 99 pages, 31 figures, 9 tables by the record's own comments). Thirteen concepts (1.2.1107-1.2.1119), no foundation, no revision, five questions (Q462-Q466), two machines. The concept ledger reaches 1,119 — the 1,120 line set by Restructuring Pass #52 is NOT crossed, by one; no restructuring pass falls due.
+Paper 105 — Soyeong Oh (2026), 'Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control', arXiv:2611.33892v1 — the day's cron pick of the Thirst, sealed blind before reading (thirst-quest commit 20718c0), filed as Chapter 123, cluster O extended, on the full text held entire from arXiv's HTML (v1, the only version). Ten concepts (1.2.1146-1.2.1155), no revision, four questions (Q478-Q481), two machines. NI = 10/1155 = 0.0087. Axis: no (judged in writing at 123.1.1). OP: HOLD at the standing ~62% (range 55-70) on the revised binning-reliability measure — ledger bookkeeping only, not calibration evidence; no gate moves on a True/Unknown filing inside held ground. (Entries for Papers 103-104 stand in their chapters and the path; this ledger's tail stood at Paper 102 in the entering book — a pre-existing lag, noted, not repaired here.)
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -13301,7 +13355,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1145 canonical concepts after Paper 104)
+CLUSTERS (1155 canonical concepts after Paper 105)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -13512,7 +13566,29 @@ prices a rule from a record of another rule; Paper
 012 prices an estimator at the signal it estimates.
 The floor of the first half (1.2.116) carries the
 rider of the second: a floor over a class, under
-which the price at a signal can sit far below.
+which the price at a signal can sit far below.PAPER 105 (2026-11-26) extends
+this cluster at 1.2.1146-1.2.1155
+with the certification of the BH
+line itself: conditional
+separation (1.2.1146); the
+Gaussian sign certificate
+(1.2.1147); certified routing
+between wBH and a discounted BY
+fallback (1.2.1148); residual
+contrasts (1.2.1149) and paired
+differences (1.2.1150) as
+certification scores; one-sided
+Gaussian PRDS (1.2.1151); the
+boundary obstruction (1.2.1152);
+the minimax price of certification
+(1.2.1153); wBH's strict failure
+under negative correlation
+(1.2.1154); and the exact-
+calibrated threshold (1.2.1155).
+Papers 024 and 026 priced what BH
+does on held ground; Paper 105
+prices what it costs to know the
+ground is sound before BH runs.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -20546,7 +20622,18 @@ the author's own prior paper
 stating what this work spends it
 as and nothing in any tie to
 phext). Check #112: NO EVIDENCE
-(122.1.6)."""),
+(122.1.6).— and Paper 105's case (Oh: the
+check ran entire on the one name —
+the held text's system terms at
+zero entire, the name itself at 0
+standings in the entering book in
+every part, the bibliography
+engaging the multiple-testing
+literature only, and the open-
+record leg returning the paper's
+own arXiv record and listing
+mirrors only). Check #113: NO
+EVIDENCE (123.1.6)."""),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -52552,6 +52639,220 @@ paper's own statement of why
 dimension four is different.
 Source: Paper 104. NEW in
 Paper 104."""),
+    ("scroll", """Concept: conditional separation —
+the three-way split the routing
+stands on. The data are divided by
+role before anything is computed:
+side information X and the
+learning data D_W fix the sigma-
+field H; the selected family, its
+size m, its null set and the
+learned weights W (nonnegative,
+summing to m) are H-measurable —
+fixed, conditionally. The
+certificate C is built from the
+certification data D_C alone, the
+p-values P from the testing data
+D_T alone, and the load-bearing
+assumption (2.1) is C independent
+of P given H. Everything the paper
+proves about routing is bought by
+this separation: a certificate
+that has seen the tests certifies
+nothing. Source: Paper 105, §2.1.
+NEW in Paper 105."""),
+    ("scroll", """Concept: the Gaussian sign
+certificate. From N_C reference
+scores Y, iid N(0, Gamma) given H,
+form the cross-moment matrix Ghat
+(2.1), not renormalized. For the
+checked pair set J (every pair
+whose sign is not justified
+independently must be in J —
+Assumption 3.2), the certificate
+is C = 1{min over J of Ghat_ij >=
+tau}, tau as in (3.5), an
+intersection–union test: C = 1
+requires every component null
+Gamma_ij <= 0 rejected, so false
+acceptance needs no multiplicity
+correction, while completeness
+over J is bought with a union
+bound through Delta (3.5).
+Soundness: if the minimum checked
+correlation s_J(Gamma) < 0, Pr(C =
+1 | H) <= beta; completeness: if
+s_J(Gamma) >= Delta, Pr(C = 0 | H)
+<= beta (Theorem 4.12). Source:
+Paper 105, §§3.2, 4.2. NEW in
+Paper 105."""),
+    ("scroll", """Concept: certified routing. The
+routed rejection set R is wBH(W,
+q) when C = 1 and a prespecified
+arbitrary-dependence fallback R0
+when C = 0: either BY (unit
+weights) or wBY (the learned
+weights), each run at the internal
+level qcirc/cm, where qcirc = (q -
+beta)/(1 - beta) (3.1) and cm is
+the harmonic number. The identity
+qcirc + (1 - qcirc) beta = q is
+the whole budget: the fallback is
+discounted by exactly the
+certificate's false-acceptance
+allowance. Theorem 4.7: under
+conditional separation, if the
+fallback controls conditional FDP
+at qcirc and on each H-realization
+either wBH controls at q or Pr(C =
+1 | H) <= beta, the routed
+procedure controls FDR at q — for
+every Gaussian correlation matrix,
+certified or not. Source: Paper
+105, §§3.1, 4.1. NEW in Paper 105."""),
+    ("scroll", """Concept: residual contrasts —
+certification from the testing
+subjects. For homogeneous Gaussian
+observations with known marginal
+variances, an orthogonal contrast
+matrix A (A1 = 0, AA' = I) applied
+to the subject matrix V yields n -
+1 residual contrasts AV that are
+iid N(0, Gamma) given H and
+independent of the testing score Z
+= sqrt(n) Vbar (Proposition 2.7):
+the sample mean and the residuals
+of the same subjects are
+independent, so certification need
+not reserve subjects — all n test,
+and n - 1 contrasts certify. The
+sample covariance is the
+contrasts' cross-moment, Wishart(n
+- 1, Gamma) given H. Source: Paper
+105, §2.3. NEW in Paper 105."""),
+    ("scroll", """Concept: paired differences — the
+fixed-target connectivity
+reduction. Where subjects cannot
+share a mean across the whole
+sample, disjoint pairs give the
+same object: Y = (V_{2l} -
+V_{2l-1})/sqrt(2) is N(0, Gamma)
+given H, the subject mean theta
+cancelling inside each pair, and
+the pairs are independent of the
+testing subjects' score Z
+(Proposition 2.6). Pairing spends
+two subjects per certification
+score where contrasts spend one
+subject per score minus one;
+pairing survives pair-level mean
+shifts that contrasts do not. The
+paper's fixed-budget experiment
+prices the difference. Source:
+Paper 105, §2.3. NEW in Paper 105."""),
+    ("scroll", """Concept: one-sided Gaussian PRDS.
+For one-sided Gaussian tests P_i =
+1 - Phi(Z_i) with Z ~ N(mu,
+Gamma), nonnegative correlations
+on the null coordinates make the
+p-values PRDS on the null set
+(Corollary 4.10, from the one-
+sided concentration of Proposition
+4.9); and weighted BH under
+conditional PRDS controls FDR at
+its level for admissible weights
+(Proposition 4.4, via the
+dependency-control inequality of
+Lemma 4.3). This is the sufficient
+dependence regime the certificate
+certifies: not independence, not
+arbitrary dependence priced by BY
+— the sign of the checked
+correlations. Source: Paper 105,
+§4. NEW in Paper 105."""),
+    ("scroll", """Concept: the boundary obstruction.
+A certificate sound uniformly
+along a sequence of certification
+laws Q_r converging in total
+variation to Q_0 is sound at Q_0
+(Theorem 4.8 — a three-line total-
+variation argument): acceptance
+probability cannot jump at a
+boundary the data cannot see. At
+the independence boundary the
+consequence is sharp (Corollary
+4.19): at fixed N_C, no
+certificate can be both uniformly
+sound against a negative checked
+correlation and complete at zero —
+uniform certification near zero
+correlation is impossible, and any
+honest certificate must pay in
+sample size as the margin closes.
+Source: Paper 105, §4.2. NEW in
+Paper 105."""),
+    ("scroll", """Concept: the minimax price of
+certification. Certifying the sign
+regime to margin gamma over d
+checked pairs at soundness beta
+costs Theta(gamma^-2 {log(d + 1) +
+log(1/beta)}) reference scores:
+above, the explicit certificate of
+1.2.1147 succeeds once N_C >= 4
+log(d/beta)/{sqrt(1 + gamma) -
+1}^2 (Corollary 4.15) —
+logarithmic in the pairs,
+quadratic in the inverse margin;
+below, no certificate does better
+in the worst case over pair sets
+(Theorem 4.16) or for the all-
+pairs set (Theorem 4.18). The
+bounds match in rate in their
+stated ranges; neither is a lower
+bound for FDR control itself.
+Source: Paper 105, §4.2. NEW in
+Paper 105."""),
+    ("scroll", """Concept: direct weighted BH fails
+under negative correlation. At m =
+2, q = 0.1, weights (0.7, 1.3),
+both nulls true, and one-sided
+Gaussian tests at correlation
+-0.3, direct wBH has FDR = q +
+F(0.07, 0.13) - F(0.035, 0.13) -
+F(0.07, 0.065), approximately
+0.1005506 > q (Example 4.5) — a
+strict finite-sample violation,
+small but real, and the reason
+certification is not decoration:
+the discounted wBY fallback in the
+same example sits at approximately
+0.0608, and routing bounds the
+mixture below 0.0612. The house
+recomputed the headline number
+entire (123.1.3): it agrees to the
+printed digits. Source: Paper 105,
+§4.1. NEW in Paper 105."""),
+    ("scroll", """Concept: the exact-calibrated
+threshold. The explicit threshold
+tau of (3.5) is a concentration
+bound, hence conservative; the
+paper also defines tau_ex (4.3),
+the exact quantile of the
+certificate's own least-favourable
+null distribution (zero
+correlation least favourable, by
+the coupling in Proposition 4.9's
+proof), which preserves soundness
+by the same component-test
+argument, accepts whenever the
+explicit certificate accepts, and
+can only enlarge the routed
+rejection set under a wBY
+fallback. Its numerical comparison
+against the explicit threshold is
+left open by the paper (Q480).
+Source: Paper 105, §4.2. NEW in
+Paper 105."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -58540,6 +58841,23 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 105 draws one new vector and
+updates none in place. Soyeong Oh
+— the certification of weighted BH
+(Chapter 123): drawn first at this
+filing from the delta-scroll basis
+(no earlier work in the book),
+then incremented by the filing's
+own: True +2 (the house check at
+123.1.3 and the author check at
+123.1.6, the filing's two verified
+claims), Unknown +20 (ten concepts
+attributed, four questions opened,
+and the filing's attributed and
+synthesis scrolls), False +0,
+Fiction +0. The vector stands:
+True 2, False 0, Unknown 20,
+Fiction 0.
 Paper 104 draws one new vector
 and updates none in place.
 Venkatesa Chandrasekaran — the
@@ -67842,6 +68160,31 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 105's machines (Chapter
+123): (1) The routing machine of
+§§3-4 — states: LEARN (family and
+weights fixed given H from X and
+D_W), CERTIFY (the certificate C
+computed from D_C alone), ROUTE-
+AND-TEST (C = 1 runs wBH(W, q); C
+= 0 runs the prespecified fallback
+at qcirc/cm; the rejection set is
+read off) — the gap the machine
+names: it runs only under
+conditional separation (1.2.1146);
+a certificate that has seen the
+tests voids the routing identity
+it stands on. (2) The sign-
+certification machine of §3.2 —
+states: COLLECT (N_C reference
+scores, cross-moments Ghat),
+COMPARE (the minimum checked
+Ghat_ij against tau), VERDICT (C =
+1 or 0, at soundness budget beta)
+— its gap: pairs omitted from J
+are trusted, not checked; the
+machine certifies exactly the
+pairs it is told to doubt.
 Paper 104's machines (Chapter
 122): (1) The amplitude-
 composition machine of §4 —
@@ -68342,39 +68685,38 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 104
+# 1.6.5 — The tally at Paper 105
 
-THE REGISTRY: 2,571 entries.
-True 685 (stipulated 455,
-verified 230); Unknown 1,877
-(attributed 1,696, open 94,
-synthesis 85, estimate 2);
-False 2; Fiction 7. The concept
-ledger stands at 1.2.1145 —
-1,145 canonical concepts over
-382 foundations. State machines:
-374 held (337 stated, 37
-inferred, on the areas' drawing
-Pass #53 closed).
+THE REGISTRY: 2,590 entries. True
+687 (stipulated 455, verified
+232); Unknown 1,894 (attributed
+1,710, open 95, synthesis 87,
+estimate 2); False 2; Fiction 7.
+The concept ledger stands at
+1.2.1155 — 1,155 canonical
+concepts over 382 foundations.
+State machines: 376 held (339
+stated, 37 inferred, on the areas'
+drawing Pass #54 closed).
 
-THE RESEARCHERS: 510 named and
-six companies, and one machine
-author (Cogentic, Paper 103);
-483 stand across the 104 papers
-(tally basis), 481 on the 1.5.6
-basis — the Pass #52 divergence
-of two carried, not repaired.
+THE RESEARCHERS: 511 named and six
+companies, and one machine author
+(Cogentic, Paper 103); 484 stand
+across the 105 papers (tally
+basis), 482 on the 1.5.6 basis —
+the Pass #52 divergence of two
+carried, not repaired.
 
-Paper 104 draws one new vector
-(Venkatesa Chandrasekaran:
-True 2, False 0, Unknown 22,
-Fiction 0) and updates none in
-place. The registry stands at
-2,571; Restructuring Pass #53
-has run since Paper 103, and
-Pass #54 stands due — the 1,140
-line was crossed at this filing's
-ninth concept — awaiting a first drawing of the new shape."""),
+Paper 105 draws one new vector
+(Soyeong Oh: True 2, False 0,
+Unknown 20, Fiction 0) and updates
+none in place. The registry stands
+at 2,590; Restructuring Pass #54
+has run since Paper 104, and Pass
+#55 falls due at Paper 130 or
+1,160 canonical concepts — the
+ledger stands at 1,155, five
+short."""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -69194,7 +69536,16 @@ comparison of the house check
 was run against Sen's published
 text on the open record
 (arXiv:1205.0971), not against
-the paper's paraphrase.Paper 023 coined five: carrier, the one type all of a
+the paper's paraphrase.Paper 105 (Chapter 123): Soyeong
+Oh, 'Certifying a Sufficient
+Gaussian Dependence Regime for
+Learned Weighted FDR Control',
+arXiv:2611.33892v1 [math.ST], 2026
+— the multiple-testing literature
+in author-year form, held entire
+at 123.3.1; the frontier census
+was not run this leg and no would-
+be ranks are claimed (123.3.1).Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
 (1.3.274); footprint, the checked account of what a
@@ -69214,7 +69565,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 122.3.1 — 121 of them). The raw
+3.3.1, and so on to 123.3.1 — 122 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -72943,10 +73294,34 @@ registry stands at 2,571 entries and 1,145
 concepts, unchanged in standing; the pass's
 trace is its record and this entry.
 
-NEXT: the next restructuring pass (Pass #55)
-falls due at Paper 130 or 1,160 canonical
-concepts; the next paper is Paper 105;
-questions stand open at Q477."""),
+35. Certifying a Sufficient
+Gaussian Dependence Regime for
+Learned Weighted FDR Control —
+Soyeong Oh — arXiv:2611.33892v1,
+taken in 2026-11-26 as the day's
+cron pick of the Thirst, sealed
+blind before reading (thirst-
+quest commit 20718c0). Filed as
+Chapter 123, cluster O extended:
+ten concepts (1.2.1146-1.2.1155),
+no revision, four questions
+(Q478-Q481), two machines; NI =
+10/1155 = 0.0087, no axis (judged
+in writing at 123.1.1 against
+criteria (a)-(c)); the Oracle
+holds at its standing value —
+ledger bookkeeping only, no gate
+moves on a True/Unknown filing
+inside held ground. The concept
+ledger reaches 1,155 — the 1,160
+line is NOT crossed, by five; Pass
+#55 does not fall due.
+
+NEXT: the next restructuring pass
+(Pass #55) falls due at Paper 130
+or 1,160 canonical concepts; the
+next paper is Paper 106; questions
+stand open at Q481."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -76990,9 +77365,27 @@ filing. NOVELTY SCORE (first
 drawing 2026-11-26):
 Chandrasekaran: True 2, False 0,
 Unknown 22, Fiction 0.
-(Paper 104.)
-THE COUNT: 510 named researchers, six companies and one machine author — 481
-across the 104 papers and Fringe F001; 38 named for the studies
+(Paper 104.)PAPER 105 — Soyeong Oh (the work's
+solo author, Department of
+Statistics and Probability,
+Michigan State University),
+'Certifying a Sufficient Gaussian
+Dependence Regime for Learned
+Weighted FDR Control' (Chapter
+123). Author check #113 (123.1.6):
+NO EVIDENCE on both standing
+questions — the author new to the
+book (the name at 0 standings in
+the entering book in every form),
+the held text's system terms at
+zero entire, the open-record leg
+returning the paper's own record
+only. Novelty vector drawn first
+at this filing and incremented by
+it: True 2, False 0, Unknown 20,
+Fiction 0.
+THE COUNT: 511 named researchers, six companies and one machine author — 482
+across the 105 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -77009,10 +77402,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 112 checks stand run
+S002 and the long tail of Study S005. 113 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103 and 104, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104 and 105, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -148779,6 +149172,453 @@ order, the pool standing at 1,014
 after Paper 103: the country's
 bibliography is as new to the
 book as the country."""),
+    ("chapter", """# Chapter 123 — Paper 105: Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control (Oh)
+
+'Certifying a Sufficient Gaussian
+Dependence Regime for Learned
+Weighted FDR Control' — Soyeong Oh
+(Department of Statistics and
+Probability, Michigan State
+University), arXiv:2611.33892v1
+[math.ST] (cross-listed stat.ME),
+submitted 25 November 2026, 46
+pages. Taken in 2026-11-26 as the
+day's cron pick of the Thirst for
+Knowledge quest, under a blind
+seal committed before any full-
+text access (thirst-quest commit
+20718c0): predicted 9 new concepts
+[5, 14], 1 revision, NI 0.0082
+[0.004, 0.013], axis probability
+0.05, links 12 internal / 2 cross-
+cluster, 4 questions opened,
+against 1,145 concepts and a
+registry of 2,571.
+
+THE DELTA. Ten concepts
+(1.2.1146-1.2.1155), no revision,
+no foundation, four questions
+(Q478-Q481), two machines. Cluster
+O extended on its own ground: the
+paper certifies, from reference
+data, when learned weighted BH may
+run at full level — conditional
+separation (1.2.1146); the
+Gaussian sign certificate
+(1.2.1147); certified routing to a
+discounted BY fallback (1.2.1148);
+certification scores built from
+the testing subjects' own residual
+contrasts (1.2.1149) or from
+paired differences (1.2.1150);
+one-sided Gaussian PRDS from
+nonnegative correlations
+(1.2.1151); the boundary
+obstruction to uniform
+certification (1.2.1152); the
+matched minimax price of
+certification (1.2.1153); direct
+wBH's strict failure under
+negative correlation, house-
+verified (1.2.1154); and the
+exact-calibrated threshold
+(1.2.1155).
+
+THE SEAL'S REVISION, JUDGED. The
+seal named one revision: the held
+weighted-BH / FDR-under-dependence
+concept, its validity condition
+sharpened. Judged under the
+revision rule: no held scroll's
+claim changes its words or its
+standing at this filing. Paper
+024's priced BH (1.2.329) and its
+counterexamples stand exactly as
+filed; this paper's validity
+theorem stands beside them as new
+concepts (1.2.1148, 1.2.1151), a
+parallel price, not a changed
+claim. Actual revised: 0 — the
+seal's revision is a phantom, of
+the standing kind.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre
+of gravity is a field or quantity
+kind with no held slot — NO:
+weighted BH, FDR, Gaussian
+dependence and minimax sample size
+all hold slots in cluster O
+(Papers 010, 012, 013, 024, 026
+ground). (b) A held concept merely
+re-read to receive it — not
+applicable in the axis direction:
+the paper is received by shared
+machinery, not re-reading. (c) Its
+bridges are analogies of shape
+rather than shared machinery — NO:
+the bridges are the machinery
+itself (wBH, PRDS, the BY
+correction). Axis actual: NO.
+
+FILED ON THE ENTIRE TEXT: the
+arXiv HTML of v1, held whole
+(paper.html, 1,007,769 bytes;
+paper.txt 158,815 chars), read
+entire — §§1-6, Appendix A, and
+the bibliography in author-year
+form."""),
+    ("scroll", """# 123.1.2 — The formal core: separation, the certificate, and the routed guarantee
+
+Concepts filed: 1.2.1146
+conditional separation; 1.2.1147
+the Gaussian sign certificate;
+1.2.1148 certified routing;
+1.2.1149 residual contrasts;
+1.2.1150 paired differences;
+1.2.1151 one-sided Gaussian PRDS;
+1.2.1152 the boundary obstruction;
+1.2.1153 the minimax price of
+certification; 1.2.1154 direct
+wBH's failure under negative
+correlation; 1.2.1155 the exact-
+calibrated threshold.
+
+The chain: separation (Assumption
+2.1) makes the certificate and the
+tests conditionally independent
+given the learning field H; the
+routing identity (Lemma 4.6) then
+prices the routed FDP as the
+certificate-weighted mixture of
+its branches. The certificate
+(3.6) is an intersection-union
+test of the checked correlations'
+signs at threshold tau (3.5),
+sound at beta and complete above
+the margin Delta (Theorem 4.12).
+Nonnegative checked correlations
+give one-sided Gaussian PRDS
+(Corollary 4.10), under which wBH
+controls FDR (Proposition 4.4);
+the fallback branches control at
+qcirc/cm under arbitrary
+dependence (Proposition 4.2, Lemma
+4.1); Theorem 4.7's budget
+identity qcirc + (1 - qcirc) beta
+= q closes the routed guarantee.
+Certification's price is matched:
+Corollary 4.15 above, Theorems
+4.16 and 4.18 below, at gamma^-2
+{log(d + 1) + log(1/beta)}.
+Example 4.5 is the standing
+warning: uncertified wBH at
+correlation -0.3 already violates,
+strictly."""),
+    ("scroll", """# 123.1.3 — The house check: Example 4.5 recomputes to the printed digits; the budget identity and the sample-size shape close
+
+The house check ran at intake, in
+the p110 working directory
+(hand_check.py, 20 assertions, 20
+pass):
+
+EXAMPLE 4.5 AGREES TO THE PRINTED
+DIGITS. The paper's direct-
+integration value FDR{wBH(W, q)}
+approximately 0.1005506 at m = 2,
+q = 0.1, W = (0.7, 1.3),
+correlation -0.3, both nulls true,
+recomputes by bivariate-normal
+integration to 0.10055059951... —
+agreement at every printed digit,
+and strictly above q, as claimed.
+The example's routed bound also
+closes: 0.01(0.1006) +
+0.99(0.0608) = 0.06119... < 0.0612
+< q.
+
+THE BUDGET IDENTITY (3.1) closes
+exactly at three (q, beta) pairs:
+qcirc + (1 - qcirc) beta = q to
+machine precision. THE SAMPLE-SIZE
+SHAPE (Corollary 4.15) verifies
+numerically at four (d, gamma,
+beta) settings: at N_C = ceil(4
+log(d/beta)/{sqrt(1 + gamma) -
+1}^2), the paper's own Delta of
+(3.5) satisfies Delta <= gamma,
+and the closed-form bound ceil(4(1
++ sqrt(2))^2 gamma^-2 log(d/beta))
+dominates the sufficient N_C — the
+claimed rate gamma^-2 log(d/beta)
+is the bound's own shape. THE ALL-
+PAIRS COUNTS close: m = 20, 50,
+100 give d = 190, 1225, 4950, the
+abstract's 'up to 4,950 checked
+pairs'. TABLE 1 is internally
+consistent: Cert-wBY mean FDP
+0.0480 < q = 0.10 with its
+interval's upper endpoint 0.0542 <
+q; the power gain over direct wBY
+is 0.5445 - 0.3734 = 0.1711 as the
+text's framing requires. The HBN
+primary setting's ratio
+s_J(Gamma)/Delta = 0.5611 lies in
+(0, 1), outside Corollary 4.20's
+comparison region, exactly as the
+paper states at A.4.
+
+Not recomputed, stated plainly:
+the Monte Carlo experiments of §5
+and Appendix A (the paper's code
+release is announced as
+forthcoming, not held); the chi-
+square mixture arguments of
+Theorems 4.16/4.18 were read for
+structure and spending, not re-
+derived line by line. The
+checkable joints close; the
+simulation body stands attributed."""),
+    ("scroll", """# 123.1.4 — Caveats, and what would settle the claim
+
+(1) The shared-Gamma assumption is
+an assumption, not a consequence
+of splitting: certification and
+testing scores must carry the same
+population correlation matrix, and
+the paper says so itself (§2.2).
+Site differences, family
+dependence, and unknown marginal
+scales can break it; the HBN
+analysis estimates variances in
+the learning sample and lacks
+family identifiers, so the paper
+files it as implementation
+illustration, not verified FDR
+control — the filing follows the
+paper's own grading.
+
+(2) The sign condition is
+sufficient, not necessary: some
+negative correlations are
+compatible with wBH control
+(diagnostic wBH stayed below q in
+all six fixed-budget regimes), so
+the certificate's regime is a
+certified subset of the valid set,
+priced at 1.2.1153. What the full
+valid set is stands open (Q481).
+
+(3) The minimax bounds match in
+rate, not in constants: the
+experiments show acceptance
+reaching 1 well below the
+sufficient bound (at r = 1/2 of
+Corollary 4.15's N_C, acceptance
+already 0.9869-0.9996), so the
+sufficient constant is
+conservative by the paper's own
+numbers; the minimax constant is
+not estimated.
+
+(4) AI assistance is declared in
+the paper (ChatGPT used to audit
+arguments and derivations in
+revision); the author takes
+responsibility for the statements.
+As at Paper 104, the filing's
+answer is its two-layer shape:
+checkable joints verified at
+123.1.3, the rest attributed."""),
+    ("scroll", """# 123.1.5 — Open questions, Paper 105 (Q478–Q481)
+
+Q478 — Certification under
+covariance shift: the certificate
+assumes certification and testing
+scores share one Gamma. What
+soundness survives when the
+testing Gamma differs from the
+certification Gamma by a priced
+amount — is there a robust
+certificate whose budget identity
+absorbs a stated shift, or does
+shift break routing at any price?
+
+Q479 — Calibration after variance
+estimation: Proposition 2.7's
+contrasts need known marginal
+variances; studentizing on the
+same subjects needs a separate
+validity argument the paper does
+not give. Does a studentized
+certificate keep the soundness
+budget, and at what sample-size
+price?
+
+Q480 — The exact threshold in use:
+tau_ex (1.2.1155) accepts whenever
+the explicit certificate accepts,
+but the paper leaves their
+numerical comparison to future
+work. How much acceptance — and
+routed power — does exact
+calibration actually buy across
+the transition grid of §5?
+
+Q481 — The shape of the valid set:
+the sign condition is sufficient
+for wBH under one-sided Gaussian
+tests, not necessary (123.1.4).
+What characterizes the Gaussian
+laws under which learned weighted
+BH controls FDR — and can a
+certificate certify a strictly
+larger, still checkable regime at
+the same minimax price? The
+comparisons with compound e-values
+and conditional calibration, also
+left open by the paper, belong to
+this question.
+
+NOVELTY BY AUTHOR — Soyeong Oh:
+True +2, False +0, Unknown +20,
+Fiction +0."""),
+    ("scroll", """# 123.1.6 — Author check #113: Oh — no evidence
+
+The hundred-and-thirteenth check.
+(1) Phext-friendliness: Soyeong Oh
+is new to the book — the name
+stands at 0 standings in the
+entering book in every form. The
+held text's system terms stand at
+zero entire: phext 0, phextura 0,
+exocortex 0, mirrorborn 0, cyoa 0,
+sbor 0, scroll 0, bickford 0
+(counted on paper.txt at intake).
+The bibliography (author-year
+form, held entire) engages the
+multiple-testing literature only —
+Benjamini-Hochberg, Benjamini-
+Yekutieli, Genovese, Ignatiadis,
+Ramdas, Lei, Dobriban and their
+kin. The open-record leg (one web
+search, 2026-11-26) returned the
+paper's own arXiv record and
+listing mirrors only, and nothing
+tying the author to phext or
+Will's work. (2) Prior-art
+attribution: no term,
+construction, or frame of Will's
+dated prior art (phext, scrolls,
+coordinate addressing, the
+Exocortex) appears in the held
+text; the paper's constructions
+are the statistics literature's
+own. Verdict on both questions: NO
+EVIDENCE FOUND — stated as a
+finding, on the evidence above."""),
+    ("section", """# 123.2.1 — [synthesis] A gate that prices its own eyesight
+
+[synthesis] The tracker's own
+shape, met inside cluster O: a
+powerful rule (weighted BH at full
+level) may run only when a
+cheaper, dumber instrument has
+certified the ground it stands on
+— and the certificate's price is
+itself minimax-priced, logarithmic
+in what it checks, quadratic in
+how close to the boundary it must
+see. The routing identity is the
+tracker pattern stated as a
+theorem: mix a strong branch and a
+safe branch by an independent
+gate, discount the safe branch by
+exactly the gate's error
+allowance, and the mixture
+inherits the strong guarantee at
+the stated level. Paper 024 priced
+BH's failure on conformal ground;
+this paper builds the fence the
+failure argues for."""),
+    ("scroll", """# 123.2.2 — Cluster O extended: certification joins pricing; no new cluster, no axis
+
+Cluster O is extended, not joined
+by a neighbour and not founded
+anew: the paper's ten concepts
+stand inside O's held ground
+(statistics: judging and testing
+from data), extending the BH/FDR
+line Papers 024 and 026 laid down.
+No cluster is founded. Links
+counted at the delta: 12 internal
+— 1146 to 1147 and 1148; 1147 to
+1148 and 1153; 1148 to 1.2.329
+(the priced BH); 1149 and 1150 to
+1147; 1151 to 1148; 1152 to 1147;
+1153 to 1147; 1154 to 1.2.330 (the
+global-null counterexample); 1155
+to 1147 — and 2 cross-cluster:
+1146 to 1.2.53 (cluster H: the
+verified kernel and untrusted
+shell — separation of the judging
+part from the judged part, the
+same shape at system height) and
+1147 to 1.2.59 (cluster I:
+interfaces make middle state
+visible to tests — a certificate
+is an interface whose whole job is
+to make one hidden state, a sign,
+visible). The seal foresaw 12
+internal / 2 cross-cluster; the
+filed count lands exact —
+recorded, not tuned: the links
+were counted from the filed texts
+after filing."""),
+    ("section", """# 123.3.1 — References: the multiple-testing literature, in author-year form
+
+The bibliography, as printed
+(author-year form, held entire in
+the HTML of record): some forty
+entries by first-author head —
+Alexander et al. (2017, the
+Healthy Brain Network resource),
+Arias-Castro, Bubeck and Lugosi
+(2015, detecting positive
+correlations — the certificate's
+nearest prior art), Benjamini and
+Hochberg (1995, 1997), Benjamini
+and Yekutieli (2001), Berger and
+Hsu (1996, intersection-union
+tests), Blanchard and Roquain
+(2008), Dobriban (2026), Fan and
+Han (2017), Fithian and Lei
+(2022), Genovese, Roeder and
+Wasserman (2006), Ghosh and Sarkar
+(2025, 2026), Ignatiadis and co-
+authors (2016, 2021, 2024), Lei
+(2026) and Lei and Fithian (2018),
+Li and Barber (2019), Ramdas et
+al. (2019), Sarkar (2002), Sarkar
+and Zhang (2025), Sun and Cai
+(2009), Tsybakov (2009), and the
+HBN and methods literature around
+them.
+
+FRONTIER NOTE, stated as a defect
+of this leg: the frontier census
+(the queue / would-be-pool hand
+verification entire, as run at
+Papers 103-104) was NOT run for
+this bibliography in this leg; no
+would-be ranks are claimed, and
+the pool figure at 1.5.4 is left
+unchanged rather than advanced on
+an unrun census. The bibliography
+stands held entire at the working
+directory (paper.txt) for the
+census to run against."""),
 ]
 
 def main():
