@@ -8126,6 +8126,296 @@ Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
 navigated by territory, not just by arrival order.
 
+- Pass #52 (2026-11-25; standalone
+pass — no taking-in; concept-count
+trigger — 1,106 canonical concepts
+cross the 1100 line set by Pass #51,
+crossed at Paper 101's filing):
+merges weighed, five, and held apart,
+each on its record; no area repair —
+the rule 16 audit found the path
+complete and its earlier repairs
+standing, and records two tally
+observations below.
+(i) 1.2.1090, the comparison
+conjecture for GL_n and the even
+orthogonal groups, into 1.1.1/1.1.1/1.2.495,
+Casselman's comparison theorem —
+the nearest pair this pass has
+weighed: one conjecture standing in
+two filings whose scopes overlap.
+Held apart. The held scroll files
+Paper 036's Theorem 1.1, with its
+cohomological form (Corollary 1.2):
+for a standard parabolic of a real
+linear reductive group and every
+Casselman-Wallach representation,
+the inclusion of the Harish-Chandra
+module induces isomorphisms on
+u-homology after completion — the
+conjecture proved for real linear
+reductive groups, every
+differential's image closed. The
+newer scroll files Paper 100's
+Theorem 1.5: the same conjecture
+for GL_n(R) and GL_n(C) at every
+parabolic, and for quasi-split
+O_{2n} at the parabolics P_t —
+assembled from the comparison under
+the spectral assumption (1.2.1089),
+the maximal-parabolic criterion
+(Theorem 1.4), and Wu-Zhang's
+verification of the assumption for
+these groups — and it stands as
+testimony on Q180, the question's
+evidence record, naming what
+remains open. GL_n sits inside the
+held scroll's stated class, reached
+there by the founding chapter's own
+route under its hypotheses; the
+newer proof is a different route to
+the overlapping case, and holds the
+O_{2n} cases and the
+spectral-assumption machinery no
+form in the held scroll states.
+Filing the testimony inside the
+theorem would lose the route, the
+orthogonal cases, and the
+question's standing account;
+filing the theorem inside the
+testimony would lose the general
+linear-reductive statement and its
+cohomological form.
+(ii) 1.2.1093, exactness of the
+derivative functors, into 1.1.1/1.1.1/1.2.935,
+the Artin-Rees lemma for
+Casselman-Wallach representations.
+Held apart. The held scroll files
+Paper 082's Lemma 14.2, with its
+yield Theorem 1.6: on the
+Casselman-Wallach category, both
+Casselman-Jacquet functors send
+short exact sequences to strict
+short exact sequences — proved by
+transfer, the (g,K)-module
+Artin-Rees lemma passing through
+globalization — and it carries the
+boundary its own paper marks
+(Remark 1.5): no Artin-Rees lemma
+for Rep^{infty,F} in general. The
+newer scroll files Paper 100's
+Proposition 1.8 (Corollary 3.14):
+the Bernstein-Zelevinsky derivative
+functors D^{k+1} are exact on
+CW_{GL_n}, landing in smooth
+modules for the smaller mirabolic —
+proved through the spectral
+decomposition (1.2.1091), its
+layers Hausdorff by Wu-Zhang — and
+it settles, affirmatively, the
+question Aizenbud-Gourevitch-Sahi
+left open at [AGS15a, §3.1, (3)]:
+whether the archimedean derivatives
+are exact on the representations
+that matter. Two exactness theorems
+on one category, for different
+functors, on different warrants,
+with different codomains: the
+settled question stands in the
+newer scroll alone, the marked
+boundary in the held alone.
+(iii) 1.2.1096, the twisted Jacquet
+functor at an open orbit, into
+1.2.1047, the Jacquet module of an
+admissible (g,K)-module. Held
+apart. The held scroll files the
+first volume's Chapter 4 engine:
+the module's Jacquet module is its
+coinvariants under n — the quotient
+by the closure of n's action — the
+passage to the Levi factor along
+which asymptotics are read, with
+section 4.2's three applications
+standing on it; it is the ancestor
+of the Casselman-Jacquet completion
+(1.1.1/1.1.1/1.2.507) and of the generalized
+Jacquet modules (1.1.1/1.1.1/1.2.962), and it
+is filed from the printed contents,
+its section's own text not held.
+The newer scroll files Paper 100's
+Theorem 1.2 (Proposition 3.8,
+Corollary 3.10): for a smooth
+moderate-growth Frechet
+representation of an almost linear
+Nash group and a character attached
+to an open orbit, the twisted
+Jacquet functor is Hausdorff, and
+exact under a closedness hypothesis
+— proved directly for the quotient
+definition, by an
+approximation-to-identity argument,
+against the long-held belief that
+it coincided with du Cloux's
+functor, Hausdorff by construction.
+A theorem about when a quotient
+stays inside the category the
+theory runs on is not the chapter
+architecture of the untwisted
+functor: the Hausdorff property and
+the closedness hypothesis stand in
+the newer scroll alone, the
+ancestry and the chapter the
+functor engines in the held alone.
+(iv) 1.2.1101, Newman's inequality,
+into 1.1.1/1.1.1/1.2.492, mesoscopic
+anti-clustering. Held apart. The
+newer scroll files the inequality
+entire, in both its forms: the pair
+form (2.1), from Newman [23, Lemma
+3] — the covariance of any two
+readouts of an associated pair
+priced by the covariance of the
+variables themselves — and the
+multivariate Lipschitz form (2.2),
+from Bulinski and
+Bulinskii-Shabanovich, pricing a
+readout pair by the double sum of
+Lipschitz constants against the
+pairwise covariances. The held
+scroll files Paper 035's
+Proposition 4.3: each unit interval
+meshed at h_M = M^{-4}; an
+oscillation event whose probability
+is at most C M^4 e^{-cM^2}; off
+that event an exceedance forcing a
+mesh point above M-1; and the range
+arithmetic — chi^3 > 1/2 making the
+covariance's cubic decay beat the
+tail's rarity — by which the middle
+range closes. The construction
+spends the inequality by name in
+one clause, on pairs of mesh
+points: the inequality's
+multivariate form stands in the
+newer scroll alone; the mesh, the
+event, and the range stand in the
+held alone. A warrant is not the
+construction it warrants.
+(v) 1.2.1105, the first-order law
+of the maximum, into 1.1.1/1.1.1/1.2.483, the
+Gumbel limit theorem. Held apart.
+The held scroll files Paper 035's
+Theorem 1.1, the paper's centre:
+the maximum, centred by a_N and
+scaled by b_N, converges in law to
+the Gumbel distribution — the same
+limit law that governs maxima of
+independent light-tailed draws,
+reached for a strongly dependent
+process — assembled by the
+big-block/small-block machine from
+the fixed-interval tail, its
+two-term expansion, and the
+anti-clustering bounds, with the
+second route of Remark 5.3 standing
+in it. The newer scroll files the
+law the theorem presupposes, at its
+source: almost surely, the maximum
+of A_1 over [0,N], over
+(log N)^{2/3}, tends to
+(1/2)(3/2)^{2/3} — with its engine,
+Proposition 6.1's fixed-interval
+tail rate -(4/3)sqrt(2) and Lemma
+2.1's joint bound — and the
+identity, recomputed at 119.1.3,
+that the held scroll's gamma,
+kappa^{-2/3} with kappa = 4sqrt(2)/3,
+is this same constant in another
+dress. The law stands inside the
+held scroll only as an input its
+statement presupposes; the Gumbel
+convergence stands in the newer
+scroll nowhere. Filing either
+inside the other would lose a
+theorem the other does not hold.
+Splits: none among the twenty-one
+new concepts — 1.2.1086-1.2.1098
+are Paper 100's architecture, each
+a distinct construction or theorem;
+1.2.1099-1.2.1106 are Paper 101's
+limit theory, each a distinct
+statement; 1.1.1/1.1.1/1.3.382 is a foundation
+(association), not a concept. The
+declined split of 1.1.1/1.1.1/1.2.884 was
+re-weighed: its text is unchanged
+since Paper 077 (its last revision
+block is Paper 077's, Chapter 95)
+and Papers 100-101 touch nothing in
+it — stands declined, no new
+evidence.
+Areas audit, on the rule 16 audit:
+the three earlier repairs stand in
+the live bytes — Paper 093's
+numbered head in the path, restored
+at Pass #50, between entries 22 and
+24; Paper 097's and Paper 098's
+entries entire, restored at Pass
+#51, between entries 26 and 29; and
+the concept map's walk paragraphs
+in the order leg 63 restored them.
+The path's entries for Paper 100
+(entry 30) and Paper 101 (entry 31)
+stand present and correctly formed,
+the numbered entries consecutive
+through 31; the tally passage at
+1.1.1/1.1.1/1.5.3 (the tally at Paper 101)
+carries the registry at 2,505 with
+its full split, 1,106 canonical
+concepts over 382 foundations, and
+368 state machines; 1.1.1/1.1.1/1.5.4's
+standoff companions run to 119.3.1
+(118 of them); 1.1.1/1.1.1/1.5.6 carries 498
+named researchers and six
+companies. Two observations stand
+on the record, neither repaired,
+each with its falsifier named.
+First, the machines' split: the
+tally passage carries 331 stated
+and 37 inferred, and the areas' own
+drawing supports it — Pass #51
+verified 329 stated at 366 held,
+and each filing since added one
+machine its area entry at 1.1.1/1.1.1/1.5.2
+states in its paper (Chapters 118
+and 119) — where this pass's brief
+carried 330 stated and 38 inferred
+in its summary line. The itemization
+on the bytes governs; the brief's
+summary was the slip (the Pass #45
+shape), and the total, 368, is
+unaffected. Second, the researchers'
+secondary count diverges between
+the areas: 1.1.1/1.1.1/1.5.3 carries 470
+standing across the 101 papers;
+1.1.1/1.1.1/1.5.6's count carries 468 across
+the 101 papers and Fringe F001.
+The registry extraction does not
+enumerate researchers, and no
+instrument this pass runs settles
+which figure is right; the
+divergence is recorded, not
+repaired — its falsifier is a full
+recount of 1.1.1/1.1.1/1.5.6's entries.
+Retired: none. The standoff
+companions at 1.1.1/1.1.1/1.5.4 stand at 118.
+State machines stand at 368 (331
+stated, 37 inferred), unchanged —
+no taking-in. Registry entries
+2,505 before and after; the pass's
+trace is this record and the path
+entry at 1.5.5. Next
+restructuring pass due at Paper 130
+or 1120 canonical concepts.
 - Pass #51 (2026-11-25; standalone
 pass — no taking-in; concept-count
 trigger — 1,085 canonical concepts
@@ -76156,7 +76446,70 @@ entry, and the repair.
 
 31. Paper 101 (Chapter 119) — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217: cluster AQ extended to two papers — Paper 035's reference [15], the first-order law and the association the founding chapter spent without filing, filed at their source on the full text held entire from arXiv's HTML (version v3, the author's final version, last revised 1 December 2024; no partial-text clause): the association of the Airy_1 process; the association transfer; Newman's inequality; the characteristic-function inequality for associated vectors; ergodicity and the central limit theorem for the Airy_1 process; the Poisson limit theorem for high-level exceedances; the first-order law of the maximum; and the Airy_2 maximum bounds; one foundation laid (1.1.1/1.1.1/1.3.382, association); no held concept revised (1.1.1/1.1.1/1.2.481, 1.1.1/1.1.1/1.2.483 and 1.1.1/1.1.1/1.2.492 weighed and held — each states its own paper's construction truly, and the inputs they name file beside them at their source); cluster J weighed a forty-eighth time and not joined — association is a property of the judged process itself, proved about it, and no verdict is consulted from a reference distinct from it inside a judged computation. Eight concepts (1.2.1099-1.2.1106), one foundation, no revision, four questions (Q458-Q461). The version of record is v3 of the arXiv text (submitted 19 November 2023), published as Bernoulli 31 (2025), and the concept ledger reaches 1,106 — the 1,100 line set by Restructuring Pass #51 IS crossed at this filing.
 
-NEXT: the next restructuring pass (Pass #52) falls due now, at 1,106 canonical concepts; the next paper is Paper 102; questions stand open at Q461.
+Restructuring Pass #52 — run as its
+own pass, no taking-in, on the
+concept-count trigger: 1,106
+canonical concepts cross the 1100
+line set by Pass #51, at Paper 101's
+filing. Five merges weighed and held
+apart, each on its record at 1.1.1/1.1.1/1.1.5:
+the comparison conjecture for GL_n
+and the even orthogonal groups
+against Casselman's comparison
+theorem — one conjecture in two
+filings whose scopes overlap, kept
+apart by the route, the orthogonal
+cases, and the testimony's standing
+on Q180; exactness of the derivative
+functors against the Artin-Rees
+lemma for Casselman-Wallach
+representations — two exactness
+theorems on one category, kept apart
+by their functors, their warrants,
+and the boundary the lemma's own
+paper marks; the twisted Jacquet
+functor at an open orbit against the
+Jacquet module of an admissible
+(g,K)-module — kept apart by the
+Hausdorff theorem the newer scroll
+holds and the chapter architecture
+the held one does; Newman's
+inequality against mesoscopic
+anti-clustering — the warrant
+against the construction that spends
+it, kept apart by the inequality's
+multivariate form and the mesh
+construction; the first-order law of
+the maximum against the Gumbel limit
+theorem — the law against the
+fluctuation theorem that presupposes
+it, kept apart by the tail-rate
+engine at its source and the Gumbel
+convergence at the citing chapter.
+Splits: none. Retired: none. The
+rule 16 audit found this path
+complete — the entries for Papers
+100 and 101 stand present in their
+numbered forms, and the three
+earlier repairs stand — and records
+two tally observations at 1.1.1/1.1.1/1.1.5,
+neither repaired: the machines'
+stated/inferred split stands at
+331/37 on the areas' own drawing,
+and the researchers' across-papers
+count diverges between the areas
+(470 at 1.1.1/1.1.1/1.5.3, 468 at 1.1.1/1.1.1/1.5.6). The
+registry stands at 2,505 entries
+and 1,106 concepts, unchanged in
+standing; the pass's trace is its
+record and this entry.
+
+NEXT: the next restructuring
+pass (Pass #53) falls due at
+Paper 130 or 1,120 canonical
+concepts; the next paper is
+Paper 102; questions stand
+open at Q461.
 @area
 key: section:area-researchers
 warrant: citation 1.1.1/1.1.1/1.1.3 1.1.1/1.1.1/2.1.1 1.1.1/1.1.1/3.1.1 1.1.1/1.1.1/4.1.1 asserted-by emise basis mvo:verified
@@ -153871,7 +154224,7 @@ tracker-class: style
 The MVO registry of the source edition, verbatim (claim paraphrase, status, basis, evidence per scroll). In the phextura form the standings are a view over the warrant edges under the Collection 4 policy; this supplement is the audit trail.
 {
  "phext": "research.phext",
- "phext_sha256": "5930c43c664a7ac5f02ae402aeaeaab26343dee07acbd18efbaecb61a7e0ec09",
+ "phext_sha256": "729b8b004d14812ff8342e0b3e941257d746501b986796fa34a64cdbde1f57fd",
  "extracted": "2026-11-12",
  "entries": [
   {
@@ -173917,11 +174270,11 @@ The MVO registry of the source edition, verbatim (claim paraphrase, status, basi
  ]
 }
 tracker-class: supplement-conversion
-source: phextura absorption of Paper 101 (Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process' [Bernoulli 31 (2025); arXiv:2311.11217], 2026-11-25) over the live post-Paper-100 shadow (2487 body scrolls)
-transaction: 18 inserts, 14 replaces, 0 removes (Body) + bibliography insert + registry redraw
+source: phextura absorption of Restructuring Pass #52 (standalone restructure, no paper absorbed, 2026-11-25) over the live post-101 shadow (2505 body scrolls)
+transaction: 0 inserts, 2 replaces, 0 removes (Body) + registry redraw
 title: research.phext — R&D Tracker world-model (phextura form)
 declared-name: corpus:research (self-asserted)
-source: research.phext sha256 729b8b004d14812ff8342e0b3e941257d746501b986796fa34a64cdbde1f57fd
+source: research.phext sha256 9b00a19eb9daf62cda4ac0061c7041038c39775fa605ed849f6ea1b36c3d9486
 style: 1.1.1/4.1.1/1.1.1
 abstract: 1.1.1/6.1.1/1.1.2
 manifest: 1.1.1/6.1.1/1.1.3
@@ -173941,7 +174294,7 @@ object-table: 1.1.1/6.1.1/1.1.4 (index), 1.1.1/6.1.1/1.1.5 (ledger)
 keyed-objects: 1838
 extension-roles: charter narrative index ledger registry area delta standoff question
 extension-kinds: foundation word question
-corpus-checksum: xxh3-128:1b60a992786ae7b23456e56928c57d33
+corpus-checksum: xxh3-128:5ab90be6090503ccc7ac6c370e1e121a
 tracker-class: manifest
 Object table — index (derived; regenerated by the converter, never hand-edited). LAYER2 section 4.1.
 bibentry:arxiv-0704-2891 -> 1.1.1/2.1.1/1.1.104
@@ -176125,5 +176478,8 @@ minted: 15 keys at Paper 100 absorption (bibentry:arxiv-2606-12288, concept:exac
 aliases: none
 tombstones: none
 minted: 10 keys at Paper 101 absorption (bibentry:arxiv-2311-11217, concept:ergodicity-and-the, concept:newmans-inequality, concept:the-airy-2-maximum-bounds, concept:the-association-of-the, concept:the-association-transfer, ...)
+aliases: none
+tombstones: none
+minted: 0 keys at Restructuring Pass #52 (standalone restructure; no paper absorbed; the pass record and the path entry carried as Body replaces)
 aliases: none
 tombstones: none

@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v115 (after Paper 101, 2026-11-25)
+# World-model narrative — v116 (after Paper 102, 2026-11-25)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4181,6 +4181,7 @@ at nineteen papers.
 Hundred-and-eighteenth walk: the queue's rank 70 was Kaidi Wu and Jun Yu's 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture' (arXiv:2606.12288, 2026) — the founding chapter's own [WY26], the paper its §2 is an update of, filed on the full text held entire from arXiv (version v1, the only version): the algebraic complete category and its globalization equivalence, the formal Verma modules and finite length, the homological comparison under the spectral assumption, and the comparison conjecture proved for GL_n(ℝ) and GL_n(ℂ) at arbitrary parabolics — testimony on Q180, which stands open in general. Thirteen concepts (1.2.1086-1.2.1098); the concept ledger reaches 1,098 — the 1,100 line set by Restructuring Pass #51 is NOT crossed, by two, and no pass falls due. Cluster AR stands at twenty papers.
 
 Hundred-and-nineteenth walk: the queue's rank 76 was Fei Pu's 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process' (Bernoulli 31 (2025), no. 4, 2624–2648; arXiv:2311.11217) — Paper 035's reference [15], the first-order law and the association its Chapter 53 spent without filing, filed now at their source on the full text held entire from arXiv (version v3, the author's final version): the association of the Airy_1 process, proved by transfer from the stochastic heat equation; Newman's inequality and the characteristic-function bound; ergodicity and the central limit theorem; the Poisson limit for high-level exceedances; the first-order law of the maximum; and the Airy_2 bracket. Eight concepts (1.2.1099-1.2.1106) and one foundation (1.3.382, association); the concept ledger reaches 1,106 — the 1,100 line set by Restructuring Pass #51 is crossed, and Pass #52 falls due. Cluster AQ stands at two papers.
+Hundred-and-twentieth walk: a Will-posted paper, no queue rank — Hongcan Guo and ten co-authors' 'Continuous Latent Diffusion Language Model' (arXiv:2605.06548), a hierarchical latent diffusion language model whose diffusion path transports a prior over a learned semantic latent instead of recovering a corrupted text: the Text VAE that stabilizes the latent; the block-causal flow prior over it; the ELBO read as reconstruction minus information minus prior matching; the total statistical burden that prices the model against autoregression; the three curves that bound where the construction can win; the likelihood that comes apart from generation quality; the latent space that must evolve with its prior; the timeshift that drifts with dimension; the clean condition that beats repaint; and compression that fails at odd boundaries, not at compression. Thirteen concepts (1.2.1107-1.2.1119), no foundation, five questions (Q462-Q466), two machines; the concept ledger reaches 1,119 — one short of the 1,120 line Restructuring Pass #52 set, which is NOT crossed. Cluster AV stands at five papers.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5497,7 +5498,7 @@ Berg-Kirkpatrick & Fu, 'Parcae:
 Scaling Laws For Stable Looped
 Language Models',
 arXiv:2604.12946v1 — Chapter 97.Paper 080 — Moreira Tomei & Klein Teeselink, 'What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning', arXiv:2605.02598v2 — Chapter 98.Paper 081 — Stokes, 'Pasteur's Quadrant: Basic Science and Technological Innovation', Brookings Institution Press, 1997 — Chapter 99.Paper 082 — Chan, Wu, Yu & Zhang, 'Stability of the smooth Casselman-Jacquet functor', arXiv:2606.06243v2, 2026 — Chapter 100.Paper 083 — Xiao, 'Equivariant extension of I_N-finite tempered distributions on real flag varieties', arXiv:2611.27202v1, 2026 — Chapter 101.Paper 084 — Li, Liu & Yu, 'A proof of Casselman's comparison theorem', arXiv:2102.03204v2, 2021 — Chapter 102.Paper 085 — Yangyang Chen & Binyong Sun, 'Schwartz homologies of representations of almost linear Nash groups', arXiv:1901.00730v2, 2021/2026 — Chapter 103.Paper 086 — Noriyuki Abe, 'Generalized Jacquet modules of parabolically induced representations', Publ. Res. Inst. Math. Sci. 48 (2012), 419–473 — Chapter 104.Paper 087 — Avraham Aizenbud and Dmitry Gourevitch, 'Schwartz functions on Nash manifolds', Int. Math. Res. Not. IMRN 2008, no. 5, Art. ID rnm155, 37 pp. — Chapter 105.Paper 088 — David A. Vogan Jr., 'Unitary representations and complex analysis', in Representation Theory and Complex Analysis, Lecture Notes in Math. 1931, Springer, 2008, pp. 259-344 — Chapter 106.Paper 089 — W. Casselman, H. Hecht and D. Milicic, 'Bruhat filtrations and Whittaker vectors for real groups', in The Mathematical Legacy of Harish-Chandra (Baltimore, MD, 1998), Proc. Sympos. Pure Math., vol. 68, Amer. Math. Soc., Providence, RI, 2000, pp. 151-190 — Chapter 107.Paper 090 — H. Hecht and J. L. Taylor, 'A remark on Casselman's comparison theorem', in Geometry and Representation Theory of Real and p-adic Groups (Cordoba, 1995), Progr. Math., vol. 158, Birkhauser, Boston, MA, 1998, pp. 139-146 — Chapter 108.Paper 091 — Nolan R. Wallach, 'Real Reductive Groups II', Pure and Applied Mathematics, vol. 132-II, Academic Press, Boston, MA, 1992 — Chapter 109.Paper 092 — Lawrence J. Corwin and Frederick P. Greenleaf, 'Representations of Nilpotent Lie Groups and Their Applications. Part I: Basic Theory and Examples', Cambridge Studies in Advanced Mathematics, vol. 18, Cambridge University Press, Cambridge, 1990 — Chapter 110.Paper 093 — W. Casselman, 'Canonical extensions of Harish-Chandra modules to representations of G', Canadian Journal of Mathematics, vol. 41, no. 3, 1989, pp. 385-438 — Chapter 111.Paper 094 — Nolan R. Wallach, 'Real Reductive Groups I', Pure and Applied Mathematics, vol. 132, Academic Press, 1988 — Chapter 112.Paper 095 — Henryk Hecht and Wilfried Schmid, 'Characters, asymptotics and n-homology of Harish-Chandra modules', Acta Mathematica 151 (1983), no. 1-2, 49-151 — Chapter 113.Paper 096 — J. T. Stafford and N. R. Wallach, 'The restriction of admissible modules to parabolic subalgebras', Transactions of the American Mathematical Society 272 (1982), no. 1, 333-350 — Chapter 114.Paper 097 — C. Nastasescu and F. Van Oystaeyen, 'Graded and Filtered Rings and Modules', Lecture Notes in Mathematics 758 (Springer, 1979) — Chapter 115.
-Paper 098 — W. Casselman and M. S. Osborne, 'The restriction of admissible representations to n', Mathematische Annalen 233 (1978), no. 3, 193-198 — Chapter 116.Paper 099 — A. Borel and J. Tits, 'Groupes réductifs', Publications Mathématiques de l'IHÉS 27 (1965), 55-151 — Chapter 117.Paper 100 — Kaidi Wu and Jun Yu, 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 (2026) — Chapter 118.Paper 101 — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217 (2023) — Chapter 119.
+Paper 098 — W. Casselman and M. S. Osborne, 'The restriction of admissible representations to n', Mathematische Annalen 233 (1978), no. 3, 193-198 — Chapter 116.Paper 099 — A. Borel and J. Tits, 'Groupes réductifs', Publications Mathématiques de l'IHÉS 27 (1965), 55-151 — Chapter 117.Paper 100 — Kaidi Wu and Jun Yu, 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 (2026) — Chapter 118.Paper 101 — Fei Pu, 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31 (2025), no. 4, 2624-2648; arXiv:2311.11217 (2023) — Chapter 119.Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548 (2026) — Chapter 120.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -8101,6 +8102,7 @@ Paper 098 — W. Casselman and M. S. Osborne (1978), 'The restriction of admissi
 Paper 099 — A. Borel and J. Tits (1965), 'Groupes réductifs', Publications Mathématiques de l'IHÉS, tome 27, 55-151 — identified from the queue's rank-69 work record (w:borel|1965, its title field truncated to its page range and its authors field carrying the title and journal entire), the form Chapter 54's bibliography cites as [BT65], its body spending the work once at Proposition 3.11; filed as Chapter 117, cluster AR's nineteenth paper, on the full text held entire from the journal's official archive, Numdam (no partial-text clause; the first filing after Paper 095 to rest on a complete held text). Ten concepts (1.2.1076-1.2.1085), no revision, no foundation, five questions (Q448-Q452), one machine. The concept ledger reaches 1,085 — the 1,080 line IS crossed; Restructuring Pass #51 falls due before Paper 100.
 Paper 100 — Kaidi Wu and Jun Yu (2026), 'Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture', arXiv:2606.12288 — identified from the queue's rank-70 arXiv record (authors 'K. D. Wu, J. Yu', year null), the form Chapter 54's bibliography cites as [WY26], its body spending the work at the three comparisons, at §2 entire, and at Definition 4.1, Lemma 4.4, Definition 4.16 and (4.4), Propositions 5.2 and 4.18, and Proposition 4.13 with Theorem 5.3; filed as Chapter 118, cluster AR's twentieth paper, on the full text held entire from arXiv's HTML (version v1, the only version; no partial-text clause). Thirteen concepts (1.2.1086-1.2.1098), no revision, no foundation, five questions (Q453-Q457), one machine. The concept ledger reaches 1,098 — the 1,100 line is NOT crossed, by two; no restructuring pass falls due.
 Paper 101 — Fei Pu (2025), 'Ergodicity, CLT and asymptotic maximum of the Airy_1 process', Bernoulli 31, no. 4, 2624-2648 (arXiv:2311.11217v3) — identified from the queue's rank-76 mention record (key m:pu||2025, authors 'Pu et al.', year 2025, cited by Chapter 53) by leg 67 on held records entire plus the citing paper's bibliography: Paper 035's reference [15], spent at the first-order law of the maximum and the association of A_1; filed as Chapter 119, cluster AQ's second paper, on the full text held entire from arXiv's HTML (version v3, last revised 1 December 2024, the author's final version; the journal form is the citing record's). Eight concepts (1.2.1099-1.2.1106), one foundation (1.3.382), no revision, four questions (Q458-Q461), one machine. The concept ledger reaches 1,106 — the 1,100 line IS crossed; Restructuring Pass #52 falls due.
+Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng (2026), 'Continuous Latent Diffusion Language Model', arXiv:2605.06548v1 — a Will-posted ingestion (the PDF link posted in the MOAT chat, 2026-11-25; no queue rank, the queue untouched), filed as Chapter 120, cluster AV's fifth paper, on the full text held entire from arXiv's HTML (v1, the only version; 99 pages, 31 figures, 9 tables by the record's own comments). Thirteen concepts (1.2.1107-1.2.1119), no foundation, no revision, five questions (Q462-Q466), two machines. The concept ledger reaches 1,119 — the 1,120 line set by Restructuring Pass #52 is NOT crossed, by one; no restructuring pass falls due.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -12609,7 +12611,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1106 canonical concepts after Paper 101)
+CLUSTERS (1119 canonical concepts after Paper 102)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -17206,7 +17208,7 @@ on 1.2.615 and on the revised
 1.2.800, whose combination the
 appendix device spends, and reach
 back to Chapter 56, whose
-bibliography queued the paper.
+bibliography queued the paper. Paper 102 extends the cluster (Chapter 120): 1.2.1107 Cola DLM, the hierarchical construction entire; 1.2.1108 latent prior transport — the cluster's path turned from recovering an observation to transporting a prior, the difference this paper founds on; 1.2.1109 the Text VAE; 1.2.1110 the block-causal latent prior; 1.2.1111 the unified Markov-path view, the frame that separates the cluster's paths from the observation paths of AR, LLaDA and Plaid; 1.2.1112 the ELBO decomposition; 1.2.1113 the total statistical burden; 1.2.1114 the three governing curves; 1.2.1115 the likelihood-generation gap; 1.2.1116 joint latent evolution; 1.2.1117 the optimal-timeshift drift; 1.2.1118 clean condition repaint; 1.2.1119 latent compression and its boundary failure. Standoff map for cluster AV (1.2.1107-1.2.1119): foundations 1.3.278-1.3.281 and 1.3.372.
 # Research Oracle — detection list
 Stood up 2026-11-09 under charter rule 17. The ledger (1.1.4) holds
 the estimate; this scroll holds the SIGNS watched for the fixed
@@ -19738,7 +19740,7 @@ none added (109.1.6).
 — and Paper 096's case (J. T. Stafford: a researcher whose surname stood 3 times before this filing — every standing a frontier pointer at this work, Chapter 111's listing of its queue rank, Chapter 108's near-miss note ruling it apart from his co-author's solo chapter, and Chapter 113's next-paper line — while his full name stood nowhere at all as an author's; his co-author Nolan R. Wallach already standing in the book from Papers 091 and 094, his surname at 280; the check ran entire regardless, and the open-record leg returned namesakes only and nothing of either man in any tie to the system). Check #104: NO EVIDENCE (114.1.6).
 
 — and Paper 097's case (C. Nastasescu and F. Van Oystaeyen: two researchers whose surnames stood 3 times each before this filing — every standing a pointer at this work inside the preceding filing's scrolls, its Artin-Rees concept, its house check, and its next-paper line — while neither full name stood anywhere at all in any form; the check ran entire regardless, and the open-record leg returned the book's own catalogue record and unrelated items only and nothing of either man in any tie to the system). Check #105: NO EVIDENCE (115.1.6).
- — and Paper 098's case (William Casselman and M. Scott Osborne: one author long standing in the book, entered at Paper 089's check; the other carried 81 times by surname — a conjecture's name, two lemmas, and the citations of two papers — while his full name stood nowhere at all and his initials twice; the check ran entire regardless, and the open-record leg returned the first author's own publications page and the citing literature only and nothing of either man in any tie to the system). Check #106: NO EVIDENCE (116.1.6). — and Paper 099's case (Armand Borel and Jacques Tits: two authors whose surnames stood 111 and 7 times in the book — a lemma, a class of subgroups, two volumes, and the citations of this work and its sequel — while neither full name stood anywhere at all; the check ran entire regardless, and the open-record leg returned the journal's archive and the citing literature only and nothing of either man in any tie to the system). Check #107: NO EVIDENCE (117.1.6). — and Paper 100's case (Kaidi Wu and Jun Yu: two authors who both already stand — the cluster founding chapter's own co-author, entered at Paper 036's check, and his collaborator, entered at Paper 082's check and thanked by name in the founding chapter's acknowledgements for the collaborations leading to this very paper; the check ran entire regardless, and the open-record leg returned the arXiv record, the institutional pages and the citing literature only and nothing of either mathematician in any tie to the system; the held text's single 'sbor' hit stands inside 'Osborne's lemma', the cluster's own Paper 098). Check #108: NO EVIDENCE (118.1.6). — and Paper 101's case (Fei Pu: the citing chapter's own second author, entered at Paper 035's check as its co-author, filing his own prior work — the first-order law and the association Chapter 53 spent; the check ran entire regardless, and the open-record leg returned the arXiv record, the author's university talk announcement of this work and the citation reports only; the held text's system terms stand at zero entire, its 'sbor' count zero). Check #109: NO EVIDENCE (119.1.6).
+ — and Paper 098's case (William Casselman and M. Scott Osborne: one author long standing in the book, entered at Paper 089's check; the other carried 81 times by surname — a conjecture's name, two lemmas, and the citations of two papers — while his full name stood nowhere at all and his initials twice; the check ran entire regardless, and the open-record leg returned the first author's own publications page and the citing literature only and nothing of either man in any tie to the system). Check #106: NO EVIDENCE (116.1.6). — and Paper 099's case (Armand Borel and Jacques Tits: two authors whose surnames stood 111 and 7 times in the book — a lemma, a class of subgroups, two volumes, and the citations of this work and its sequel — while neither full name stood anywhere at all; the check ran entire regardless, and the open-record leg returned the journal's archive and the citing literature only and nothing of either man in any tie to the system). Check #107: NO EVIDENCE (117.1.6). — and Paper 100's case (Kaidi Wu and Jun Yu: two authors who both already stand — the cluster founding chapter's own co-author, entered at Paper 036's check, and his collaborator, entered at Paper 082's check and thanked by name in the founding chapter's acknowledgements for the collaborations leading to this very paper; the check ran entire regardless, and the open-record leg returned the arXiv record, the institutional pages and the citing literature only and nothing of either mathematician in any tie to the system; the held text's single 'sbor' hit stands inside 'Osborne's lemma', the cluster's own Paper 098). Check #108: NO EVIDENCE (118.1.6). — and Paper 101's case (Fei Pu: the citing chapter's own second author, entered at Paper 035's check as its co-author, filing his own prior work — the first-order law and the association Chapter 53 spent; the check ran entire regardless, and the open-record leg returned the arXiv record, the author's university talk announcement of this work and the citation reports only; the held text's system terms stand at zero entire, its 'sbor' count zero). Check #109: NO EVIDENCE (119.1.6). — and Paper 102's case (Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng: eleven authors, every full name at 0 standings in the entering book — the first filing since Paper 100 whose check runs on a byline the book has never carried in any part; the check ran entire regardless, on all eleven, and the open-record leg returned the arXiv record, the project page and the citing literature only and nothing of any of the eleven in any tie to the system; the held text's system terms stand at zero entire). Check #110: NO EVIDENCE (120.1.6).
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -50642,6 +50644,354 @@ maximum only from inside the
 bracket; whether it can be pushed
 to the constant is Q458. Source:
 Paper 101. NEW in Paper 101.
+Concept: Cola DLM — the continuous
+latent diffusion language model of
+Paper 102: a hierarchical
+latent-variable language model in
+which a Text VAE (1.2.1109) learns
+a stable mapping between text and
+a continuous latent, a block-causal
+DiT learns a flow prior over that
+latent (1.2.1110), and a conditional
+decoder realizes text from sampled
+latents. The generative model is
+the factorization p(x, z_0) =
+p_theta(x | z_0) p_psi(z_0) (3.1);
+the encoder is inference machinery
+only, not part of the generative
+model. Its diffusion path performs
+latent prior transport (1.2.1108),
+never token-level observation
+recovery — the paper's founding
+distinction, drawn against AR,
+LLaDA and Plaid in one table
+(1.2.1111). Trained at roughly 2B
+parameters (0.5B VAE, 1.8B DiT)
+against strictly matched AR and
+LLaDA baselines. Source: Paper
+102. NEW in Paper 102.
+Concept: latent prior transport —
+Paper 102's central distinction:
+a diffusion or flow path whose
+work is to transport a latent
+PRIOR — carrying a base Gaussian
+to the learned distribution of a
+semantic latent variable — rather
+than to recover an observation.
+In Cola DLM the path runs
+z_1 ~ N(0, I) to z_0 under the
+learned vector field (3.2), and
+text is then drawn from the
+conditional decoder; at no point
+does the path denoise a corrupted
+text or a token-aligned code.
+Filed against the two recovery
+shapes the paper names: LLaDA's
+discrete observation recovery and
+Plaid's continuous token-aligned
+observation recovery — same
+machinery family, different object
+transported. The distinction is
+what lets the latent carry global
+semantics while the decoder owns
+local realization. Source: Paper
+102. NEW in Paper 102.
+Concept: the Text VAE — Paper
+102's first stage: a strictly
+causal variational autoencoder
+that learns the stable
+text-to-latent mapping Cola DLM's
+prior will model. Its objective
+(3.16) sums reconstruction, a
+KL pull toward a base prior, and
+a BERT-style masking loss that
+keeps the encoder from collapsing
+semantically while the decoder
+memorizes surface text; in the
+experiments it does not compress
+sequence length (patch size 1;
+compression is weighed separately
+at 1.2.1119). Causality in both
+encoder and decoder prevents
+information leakage and permits
+streaming generation. The stage's
+product is not the generative
+prior — it is the stabilized
+interface the prior is learned
+over, and its smoothness is a
+measured design axis (the VAE
+logSNR of Table 3). Source: Paper
+102. NEW in Paper 102.
+Concept: the block-causal latent
+prior — Paper 102's prior
+factorization: the latent sequence
+is split into blocks and the prior
+factorizes block-causally,
+p_psi(z_0) = p(z_0^(1)) prod_b
+p(z_0^(b) | z_0^(<b)) (3.3), so
+dependence across blocks is causal
+while formation within a block is
+parallel. A DiT parameterizes the
+vector field; its visible set for
+block b is the stop-gradient clean
+history plus the current noisy
+block (3.17), enforcing
+bidirectional attention inside the
+block and causal dependence across
+blocks. The field is learned by
+conditional flow matching (3.7) —
+flow matching stands as the prior's
+solver, not the model's definition
+— inside a stage-2 objective that
+keeps the VAE trainable under a
+reference-encoder KL that
+suppresses latent drift (3.18).
+Source: Paper 102. NEW in Paper
+102.
+Concept: the unified Markov-path
+view — Paper 102's comparison
+frame (Section 3.3.1, Table 1):
+every process-based text model is
+written as one outer form, an
+integral over a stochastic path
+(3.22), and the models are told
+apart by the path's STATE SPACE
+and its SEMANTIC ROLE. A path over
+text or near-lossless text-aligned
+representations is an observation
+path; a path used only to generate
+a latent prior is a prior path.
+Under the frame: AR's path is the
+prefix expansion itself; LLaDA's
+is a discrete corruption-recovery
+trajectory; Plaid's is a continuous
+token-aligned recovery trajectory;
+Cola DLM's is a prior-transport
+path over compressed latent
+sequences, the only one of the
+four with an explicit latent
+variable. The frame's claim: the
+common outer form determines
+nothing — the nature of a model is
+where its path lives. Source:
+Paper 102. NEW in Paper 102.
+Concept: the ELBO decomposition —
+Paper 102's reading of its own
+training bound (3.5): the expected
+ELBO of a hierarchical latent model
+splits into three named terms —
+expected reconstruction under the
+encoder's joint, minus the mutual
+information I_q(X; Z_0) the latent
+carries about the text, minus the
+KL from the aggregated posterior
+to the learned prior. Text
+modeling thereby separates into
+conditional reconstruction,
+information compression, and prior
+matching, each term a distinct
+job with a distinct owner: the
+decoder, the bottleneck, the flow
+prior. When encoder and decoder
+are fixed, prior learning reduces
+to minimizing that KL (3.6) — the
+form in which the paper states
+what its DiT is actually fitting.
+The same decomposition, restated
+for the joint text-image state,
+carries the multimodal extension
+of Section 5.5. Source: Paper 102.
+NEW in Paper 102.
+Concept: the total statistical
+burden — Paper 102's unified
+criterion (Section 3.3.2,
+Proposition 3.1): a latent model
+pays two costs, its family
+approximation error E(M) — the
+best KL from the data distribution
+to any member of the family — and
+its variational inference gap
+G_infer, the expected KL from the
+encoder to the model's true
+posterior. The burden is their
+sum, R = E(M_ColaDLM) +
+inf G_infer (3.31), and at the
+population level the latent model
+outperforms a comparison model if
+and only if its burden is smaller
+(3.32) — against AR, whose risk is
+its approximation error alone.
+The criterion is stated as a
+tautology-grade yardstick: it
+prices the latent bottleneck's
+extra term openly instead of
+letting the factorization's
+elegance argue for free. Source:
+Paper 102. NEW in Paper 102.
+Concept: the three governing
+curves — Paper 102's applicability
+boundary (3.35): a latent diffusion
+language model is advantageous
+exactly when three curves behave —
+the representation rate-distortion
+curve D(R) (3.33) is already small
+at low rate R, meaning the data
+admits a low-rate informative
+global representation; the family
+approximation error decreases; and
+the inference gap stays
+controllable. Behind the first
+curve stands the
+structured-generation assumption
+(3.34): a global variable G with
+H(X | G) far below H(X) and
+dimension far below the text's
+embedding dimension. The boundary
+is the paper's own honesty device:
+continuity and diffusion guarantee
+nothing — the benefit exists only
+where text actually has
+low-dimensional global semantics
+under high-dimensional local
+realization. Whether D(R) for
+text is measured anywhere stands
+open (Q463). Source: Paper 102.
+NEW in Paper 102.
+Concept: the likelihood-generation
+gap — Paper 102's Section 5.1
+finding: for a latent diffusion
+language model, likelihood-derived
+perplexity and generation quality
+measure two different smoothnesses
+and need not move together.
+Generation quality tracks the
+SEMANTIC smoothness of the latent
+space; perplexity tracks the
+smoothness of the latent
+PROBABILITY space, which the VAE
+logSNR shapes. Lower logSNR flattens
+the local density landscape and
+improves pointwise likelihood while
+blurring local semantic structure
+toward generic continuations;
+Table 4 shows the split at token
+level — direct training with much
+worse PPL sometimes preserving the
+semantically right token. The
+paper's consequence, filed as its
+own claim: generation-oriented
+evaluation and scaling trends are
+the informative measures for this
+model class, likelihood is not.
+Source: Paper 102. NEW in Paper
+102.
+Concept: joint latent evolution —
+Paper 102's RQ2 answer (Section
+4.3): the latent space of a latent
+diffusion language model should
+EVOLVE with its prior model,
+continuously and at full update
+strength, from a stable pretrained
+initialization — neither frozen
+nor trained from scratch. Five
+strategies compared at matched
+compute: a fixed pretrained VAE
+saturates early; joint training
+from scratch is worst throughout
+(its latent space collapses, only
+partly relieved by dimension);
+weak joint updates (0.01x) and
+interval freezing both land
+between. The winning shape, Joint
+DiT x1, starts from the pretrained
+VAE and co-adapts it with the DiT
+under a reference-encoder leash.
+Filed with its condition: the
+benefit depends on the
+initialization and on semantic
+guidance (the BERT-style loss),
+not on trainability alone. Source:
+Paper 102. NEW in Paper 102.
+Concept: the optimal-timeshift
+drift — Paper 102's RQ1 evidence
+(Section 4.2): as the latent
+dimension grows, the noise
+schedule's optimal location drifts
+systematically — best loc about
+1.0 at d=16, about 1.7 at d=64,
+about 2.3 at d=128 — consistently
+across LAMBADA, MMLU, SIQA and
+their average, with empirical
+peaks close to the paper's
+theoretical predictions. The paper
+reads the drift through its
+contrapositive (Implication 1 of
+Section 4.2): if the latent were
+purely local and fully separable,
+the optimal timeshift would show
+no stable drift with dimension;
+the observed drift therefore
+evidences cross-dimensional SHARED
+structure in the latent, and its
+concentration in semantic metrics
+marks the structure as semantic.
+Filed as the paper's evidence —
+the peaks and predictions stand in
+its Figure 2 and Appendix 13.
+Source: Paper 102. NEW in Paper
+102.
+Concept: clean condition repaint —
+Paper 102's first-block
+conditioning result (Section 5.2,
+Table 5): in block-causal
+generation the first generated
+block is a mixed region, prompt
+latents beside unknown latents,
+and the strategy that wins is to
+hold the known region FIXED as
+clean guidance through the whole
+denoising trajectory. Against it:
+partial repaint, which injects
+timestep-matched noisy guidance
+over part of the trajectory,
+collapses the average (8.4 against
+24.6 at the full guidance fraction)
+and gains nothing stable from more
+repetitions; left and right padding
+sit between, beating partial
+repaint but clearly below the clean
+condition. The filed shape: for
+mixed denoising, strong persistent
+conditioning beats partial noisy
+correction and positional layout
+alike. Source: Paper 102. NEW in
+Paper 102.
+Concept: latent compression and
+its boundary failure — Paper 102's
+Section 5.3 result (Table 6): a
+Text VAE with patch size 2, packing
+two tokens into one latent, loses
+heavily overall (average 9.13
+against 15.87 at patch size 1) —
+and the loss is almost entirely a
+BOUNDARY failure, not a compression
+failure. Split by prompt-length
+parity, patch 2 collapses on
+odd-length prompts (average 0.26,
+two tasks at exactly 0.00) while
+on even lengths it matches or
+beats patch 1 (18.12 against
+17.31): odd prompts force padding
+or incomplete groups, the prompt
+latent shifts semantically, and
+because that latent is the clean
+condition for all later blocks the
+error propagates through
+generation. Filed with its upside:
+aligned compression doubles the
+tokens a denoising block covers.
+Source: Paper 102. NEW in Paper
+102.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -56505,6 +56855,8 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 102 draws eleven new vectors and updates none in place. Each of the eleven authors — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei, Yan Zeng — enters with an opening balance drawn first at (0, 0, 0, 0) and this filing's increments carried whole (True +2, Unknown +20), standing at True 2, False 0, Unknown 20, Fiction 0; all eleven names are new with this filing.
+
 Paper 101 updates one vector in place and draws none. Fei Pu's vector, drawn at Paper 035 (True 0, False 0, Unknown 18, Fiction 0), moves on this filing's increments (True +2, Unknown +13) to True 2, False 0, Unknown 31, Fiction 0; no author enters with this filing — its author already stands, from Paper 035.
 
 Paper 100 draws no vectors and updates none. No author enters with this filing — Kaidi Wu and Jun Yu both already stand, from Papers 082 and 036. This filing adds no new drawing — its increments are carried whole by the chapter (True +2, Unknown +19) on the standing basis, awaiting a first drawing of the new shape.
@@ -58951,6 +59303,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/118.1.6 — Paper 100 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no new names enter -- Kaidi Wu and Jun Yu both already stand (Wu entered at Paper 082's check as that paper's co-author, full name 7 standings; Yu entered at Paper 036's check as the founding chapter's co-author, full name 39 standings on the raw bytes and 42 on the flattened basis, and co-author of Papers 036, 082 and 084; Wu thanked by name in Chapter 54's acknowledgements for the collaborations leading to Paper 082 and to this work); the system terms zero in the held text, its 'sbor' count one, inside 'Osborne's lemma'; the open-record leg returning the arXiv record, the institutional pages and the citing literature only; the work itself already standing in the book as queue rank 70 out of the founding chapter's bibliography, spent by the founding chapter at named places entire [verified]
 - 1.1.1/1.1.1/119.1.3 — Paper 101 house check: the identification closes on held records entire (leg 67's chain: the queue's rank-76 mention record (key m:pu||2025, authors 'Pu et al.', year 2025, cited by Chapter 53); Chapter 53's two '(Pu)' standings, one at 53.1.2 for the association inside Proposition 4.3's pricing and one at 53.1.4 for the first-order law; the citing paper's bibliography entry [15] read entire from its arXiv HTML, printing Bernoulli 31 (2025), no. 4, 2624-2648), the spends close on the citing chapter's bytes, the constants identity recomputed ((1/2)(3/2)^{2/3} = (4 sqrt(2)/3)^{-2/3} = 0.655185348552, Chapter 53's gamma), and the text stands held entire from arXiv (the HTML full text, version of record v3, six sections, Theorems 1.1-1.5, its bibliography's thirty-five entries counted on the held extraction) -- twenty-three declarations through the house pre-processor, twenty-three pass, and twenty-nine hand checks beside them (the held files' hashes measured and asserted in the hand script, the queue record's fields and its neighbours', the citing contexts, the author forms on both bases, the filing arithmetic); the proofs attributed, the check verifying the record of the claims and not the mathematics [verified]
 - 1.1.1/1.1.1/119.1.6 — Paper 101 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; no new name enters -- Fei Pu already stands (entered at Paper 035's check as that paper's co-author, full name 7 standings on both the raw and flattened bases; co-author of Paper 035, and the citing paper's own second author citing this, his prior solo work); the system terms zero in the held text, its 'sbor' count zero; the open-record leg returning the arXiv record, the author's university talk announcement of this work and the citation reports only; the work itself already standing in the book as queue rank 76 out of the citing chapter's bibliography, spent by the citing chapter at two named places entire [verified]
+- 1.1.1/1.1.1/120.1.3 — Paper 102 house check: the identification closes on the arXiv record itself (the posted link's identifier 2605.06548; the held HTML's own head, arXiv:2605.06548v1 [cs.CL], 7 May 2026; the abstract page's submission line and its comments, 99 pages, 31 figures, 9 tables; the eleven-author byline agreeing entire), the eighteen printed averages of Tables 2, 3, 5 and 6 recomputed on the held bytes and closing within print rounding, the sequential-depth arithmetic closing exactly (16 tokens at 8-10 steps is 1.6-2.0x), the parameter accounting closing on the paper's own numbers (2.3B against 2.2B), and the text stands held entire from arXiv's HTML (v1, the only version; its bibliography's 109 author-year entries counted on the held bytes) -- twenty-four declarations through the house pre-processor, twenty-four pass, and the hand script's assertion groups beside them (the held files' hashes measured and asserted in the hand script, the bibliography census, the table recomputations, the author standings, the filing arithmetic); the proofs and the figure-read values attributed, the check verifying the record of the claims and not the mathematics [verified]
+- 1.1.1/1.1.1/120.1.6 — Paper 102 author check (charter rule 15): no phext tie and no use without naming found, by checks Emise ran at intake; all eleven names enter -- Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, each full name at 0 standings in the entering book on the raw basis (the harness counting three of the names at 0, the hand script asserting all eleven); the system terms zero in the held text entire; the open-record leg returning the arXiv record, the project page and the citing literature only; the work itself a Will-posted ingestion, standing in no queue [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -60061,6 +60415,19 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1104 — Concept: the Poisson limit theorem [attributed]
 - 1.1.1/1.1.1/1.2.1105 — Concept: the first-order law of [attributed]
 - 1.1.1/1.1.1/1.2.1106 — Concept: the Airy_2 maximum bounds [attributed]
+- 1.1.1/1.1.1/1.2.1107 — Concept: Cola DLM — the continuous [attributed]
+- 1.1.1/1.1.1/1.2.1108 — Concept: latent prior transport — [attributed]
+- 1.1.1/1.1.1/1.2.1109 — Concept: the Text VAE — Paper [attributed]
+- 1.1.1/1.1.1/1.2.1110 — Concept: the block-causal latent [attributed]
+- 1.1.1/1.1.1/1.2.1111 — Concept: the unified Markov-path [attributed]
+- 1.1.1/1.1.1/1.2.1112 — Concept: the ELBO decomposition — [attributed]
+- 1.1.1/1.1.1/1.2.1113 — Concept: the total statistical [attributed]
+- 1.1.1/1.1.1/1.2.1114 — Concept: the three governing [attributed]
+- 1.1.1/1.1.1/1.2.1115 — Concept: the likelihood-generation [attributed]
+- 1.1.1/1.1.1/1.2.1116 — Concept: joint latent evolution — [attributed]
+- 1.1.1/1.1.1/1.2.1117 — Concept: the optimal-timeshift [attributed]
+- 1.1.1/1.1.1/1.2.1118 — Concept: clean condition repaint — [attributed]
+- 1.1.1/1.1.1/1.2.1119 — Concept: latent compression and [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -60783,6 +61150,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/119.2.1 — 119.2.1 — Synthesis: the ground under the fluctuation [synthesis] [synthesis]
 - 1.1.1/1.1.1/119.2.2 — 119.2.2 — Cluster placement and the standing weighings [attributed]
 - 1.1.1/1.1.1/119.3.1 — 119.3.1 — References and the frontier: thirty-five entries — six standing in the queue under four records, twenty-nine new [attributed]
+- 1.1.1/1.1.1/120.1.1 — Chapter 120 — Paper 102: Continuous Latent Diffusion Language Model (Guo et al.) [attributed]
+- 1.1.1/1.1.1/120.1.2 — 120.1.2 — The formal core: prior transport, the path view, and the burden [attributed]
+- 1.1.1/1.1.1/120.1.4 — 120.1.4 — Caveats [attributed]
+- 1.1.1/1.1.1/120.1.5 — 120.1.5 — Open questions Q462–Q466 [open]
+- 1.1.1/1.1.1/120.2.1 — 120.2.1 — Synthesis [synthesis]: the path moved from the sample to the prior [synthesis]
+- 1.1.1/1.1.1/120.2.2 — 120.2.2 — Cluster weighing: AV extends; AT and AW held apart; J declined a forty-ninth time [attributed]
+- 1.1.1/1.1.1/120.3.1 — 120.3.1 — References and the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
@@ -65707,6 +66081,8 @@ Paper 099's machine (Chapter 117): the product decomposition of a unipotent grou
 Paper 100's machine (Chapter 118): the completion-and-globalization passage of diagram (4.3) — the transport that takes a Harish-Chandra module π to its Casselman-Jacquet completion CJ(π) in the algebraic complete category ℋ𝒞(𝔤, K_L), globalizes it level by level to ĈJ(π) in the smooth complete category 𝒞(𝔤, L)_f, and there meets the smooth completion CJ^∞(π^∞) of π's own globalization — the two routes around the square agreeing by Proposition 4.18, stated in the paper and spent by Chapter 54 on this paper's warrant.
 
 Paper 101's machine (Chapter 119): the association transfer of §3 — the passage that takes association from the stochastic heat equation's solution (associated for each δ > 0, by the sign of its Malliavin derivative, through Clark–Ocone) through the rescaled heights 4δ log Z + t/12 (associated at every δ) and the δ → 0 limit (the KPZ fixed point, associated because convergence in distribution preserves the property) and reads it off at time 1 as the association of the Airy_1 and Airy_2 processes. States: SOLVED-ASSOCIATED, RESCALED, LIMIT TAKEN, READ OFF. The gap named for it: the passage carries the property and nothing quantitative — no covariance, no rate, no strength of dependence crosses with it; each leg preserves association exactly and prices nothing.
+
+Paper 102's machines (Chapter 120): the block-wise generation workflow of §3.2.3 — the prefix encoded once to clean latents; each next block sampled from the base Gaussian and carried to the prior by the learned flow under the stop-gradient clean history, classifier-free guidance applied at the chosen scale; the completed block decoded token block by token block under the clean latent condition; the loop closing when the sequence ends. States: PREFIX ENCODED, BLOCK TRANSPORTED, BLOCK DECODED, SEQUENCE CLOSED. The gap named for it: the workflow's quality rests on the first block's conditioning entirely — the clean condition repaint of §5.2 is this machine's repair, filed at 1.2.1118. And the probability-estimation procedure of Algorithms 1-2 — the latent drawn from the encoder, its log-density computed by integrating the flow's divergence backward along the probability-flow ODE (the trace by Hutchinson's estimator), the decoder's log-likelihood added, the importance weights exponentiated and averaged: the ELBO and IWAE estimates of the model's likelihood. States: LATENT DRAWN, DENSITY INTEGRATED, WEIGHTS AVERAGED, ESTIMATE READ. The gap named for it: the procedure prices the model in the probability space whose smoothness §5.1 shows is not the generation space — the estimator is exact about a quantity the paper itself demotes (1.2.1115).
 # Area: Statements — the standing record and how to walk it
 A STATEMENT, in this phext, is a claim carried by a
 scroll. Every claim-bearing scroll holds exactly one
@@ -66126,13 +66502,13 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 101
+# 1.6.5 — The tally at Paper 102
 
-THE REGISTRY: 2,505 entries. True 679 (stipulated 455, verified 224); Unknown 1,817 (attributed 1,642, open 91, synthesis 82, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1106 — 1,106 canonical concepts over 382 foundations. State machines: 368 held (331 stated, 37 inferred).
+THE REGISTRY: 2,527 entries. True 681 (stipulated 455, verified 226); Unknown 1,837 (attributed 1,660, open 92, synthesis 83, estimate 2); False 2; Fiction 7. The concept ledger stands at 1.2.1119 — 1,119 canonical concepts over 382 foundations. State machines: 370 held (333 stated, 37 inferred).
 
-THE RESEARCHERS: 498 named and six companies; 470 stand across the 101 papers. Paper 101's increment: no new name — the author already stands. Fei Pu entered at Paper 035's check, as that paper's co-author, his full name standing 7 times on both bases; his novelty vector, drawn at that filing, is updated in place by this one. The increments (True +2, Unknown +13) are carried whole by Fei Pu, on the standing basis (eight concepts attributed, four questions open, one machine stated, the house check and the author check verified; the foundation stands stipulated in the registry).
+THE RESEARCHERS: 509 named and six companies; 481 stand across the 102 papers. Paper 102's increment: eleven new names — the whole byline enters at this check, no author of the eleven standing anywhere in the entering book. Each author's novelty vector is drawn at this filing, the opening balance drawn first at (0, 0, 0, 0) on the standing basis, and the increments (True +2, Unknown +20) are carried whole by each of the eleven, on the standing basis (thirteen concepts attributed, five questions open, two machines stated, the house check and the author check verified; no foundation laid).
 
-Paper 101 updates one drawn vector in place (Fei Pu: True 2, False 0, Unknown 31, Fiction 0) and draws none. This filing's increments are carried whole by its author (True +2, Unknown +13) on the standing basis, awaiting a first drawing of the new shape.
+Paper 102 draws eleven new vectors (each: True 2, False 0, Unknown 20, Fiction 0) and updates none in place. This filing's increments are carried whole by its eleven authors (True +2, Unknown +20) on the standing basis, awaiting a first drawing of the new shape.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -66914,7 +67290,7 @@ returned 0 in-queue / 0 probable /
 0 new, corrected entire by hand
 against the queue and the would-be
 pool. Paper 092's frontier (110.3.1): four references — the book's own bibliography not being held, the frontier drawn from the held record of the book (the work its description names as its foundation, its authors' two prior statements of the program, and its first author's same-year companion account) — all four new at would-be ranks 735-738, continuing the frontier sequence from Paper 091's 724-734 (Kirillov's unitary representations of nilpotent Lie groups at 735 — not the queue's two other Kirillov books at ranks 202 and 488; the authors' intertwining operators of 1976 at 736; Corwin's induced representations of discrete groups of 1975 at 737; Corwin's Bowdoin chapter at 738). The refs leg yielded 0 on the held record and the frontier tool returned 0/0/0 — the book carries no held bibliography — and the frontier was hand-verified entire against the queue and the would-be pool. Paper 093's frontier (111.3.1): forty references — three in-queue (Casselman and Osborne 1978 at rank 68; Hecht and Schmid 1983 at rank 65; Hormander 1983 at rank 194), nine already standing in the would-be pool (Borel and Wallach 1980 at 631; Dixmier and Malliavin 1978 at 634; Casselman's Jacquet modules 1980 at 656; Knapp 1986 at 659; Kostant 1978 at 663; Wallach's asymptotic expansions 1983 at 667 — the paper's own predecessor; Casselman's Schwartz space introduction, published form, at 670; Schmid 1984 at 693; Treves 1967 at 696), and twenty-eight new at would-be ranks 739-766, continuing the frontier sequence from Paper 092's 735-738. The refs leg yielded 0 on the numbered author-year bibliography and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 094's frontier (112.3.1): five works drawn from the held record of the book (its own bibliography, pp. 403-409, is not held) — one in-queue (Casselman and Osborne 1978 at rank 68), three already standing in the would-be pool (Borel and Wallach, second edition at 681 and first edition at 631; Vogan and Wallach 1990 at 732; the author's Basic geometric invariant theory at 734), and one new (Collingwood's review of this book, 1990, at would-be rank 767, continuing the frontier sequence from Paper 093's 739-766). The refs leg returned 0 on the held record and the frontier tool returned 0/0/0 — the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 095's frontier (113.3.1): forty-three references — one in-queue (Casselman and Osborne 1978 at rank 68), ten already standing in the would-be pool (Borel and Wallach at 631; Bruhat at 683; Cartan and Eilenberg at 706; Casselman's Jacquet modules at 656; Casselman and Milicic at 747; Casselman and Osborne's n-cohomology at 722; Harish-Chandra's Maass-Selberg paper at 712; Langlands' classification at 756; McConnel's intersection theorem at 757; Milicic's discrete series at 758), and thirty-two new (would-be ranks 768-799). The refs leg returned 35 records on the numbered bibliography and the frontier tool 0/2/33 on them; the hand fallback ran entire, both probables corrected as keying artifacts, every classification hand-verified against the queue and the would-be pool. Paper 096's frontier (114.3.1): ten references — one in-queue (Casselman and Osborne 1978 at rank 68), four already standing in the would-be pool (Kostant's Whittaker vectors at 663; Warner's Harmonic analysis I at 721; Dixmier's Algebres enveloppantes at 771; Lepowsky's algebraic results at 787), and five new (would-be ranks 800-804). The refs leg returned 0 records on the held record's author-year bibliography and the frontier tool 0/0/0 on them; the hand fallback ran entire, every classification hand-verified against the queue and the would-be pool. Paper 097's frontier (115.3.1): the book's own bibliography is not held — its References stand at pp. 144-148 of the publisher's contents and nowhere else in the record; the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its sentence-mate at rank 66 filed as Paper 096, and Casselman and Osborne (1978) standing next at rank 68.
- Paper 098's frontier (116.3.1): the paper's own bibliography is not held — the body stands in no sanctioned public form reachable from here, and the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its three citing filings behind it (Chapters 54, 100 and 113), its 1975 companion standing in the would-be pool, and Borel and Tits (1965) standing next at rank 69. Paper 099's frontier (117.3.1): the paper's own bibliography is held entire — forty entries, [1]-[40] — and the refs leg returned 0 records on the archive scan's OCR dress and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: none of the forty stands in either, and they take would-be ranks 805-844 in bibliography order; the pair's own 1972 Compléments already stands in the pool at 627; Wu and Yu's comparison-conjecture paper stands next at rank 70. Paper 100's frontier (118.3.1): the paper's own bibliography is held entire — thirty-five entries, [AGS15a]-[Ze80] — and the refs leg returned 0 records on the bracketed author-year dialect and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: eight already stand filed as papers of the walk (Papers 082, 084, 085, 088, 090, 094, 095, 098), eleven stand in the pool (at 631, 666, 677, 678, 683, 686, 687, 694, 697, 703 and 800), and sixteen are new at would-be ranks 845-860 in bibliography order; the Casselman name record stands next at rank 71. Paper 101's frontier (119.3.1): the paper's own bibliography is held entire — thirty-five entries, [1]-[35] — and the refs leg yielded all thirty-five on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 35 new, corrected by hand-verification entire against the queue and the would-be pool: six entries stand in-queue under four records (Ferrari & Liu 2024 at ranks 77 and 79; Sasamoto 2005 at rank 78; Newman's 1980 and 1984 papers under rank 83; Tracy & Widom's 1994 and 1996 papers under rank 84), none already filed, none pool-standing, and twenty-nine are new at would-be ranks 861-889 in bibliography order; the Ferrari mention stands next at rank 77.Paper 023 coined five: carrier, the one type all of a
+ Paper 098's frontier (116.3.1): the paper's own bibliography is not held — the body stands in no sanctioned public form reachable from here, and the refs leg returned 0 records on the assembled record and the frontier tool 0/0/0 on them; the hand fallback ran on what the held record carries — the work's walk-side frontier entire: its three citing filings behind it (Chapters 54, 100 and 113), its 1975 companion standing in the would-be pool, and Borel and Tits (1965) standing next at rank 69. Paper 099's frontier (117.3.1): the paper's own bibliography is held entire — forty entries, [1]-[40] — and the refs leg returned 0 records on the archive scan's OCR dress and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: none of the forty stands in either, and they take would-be ranks 805-844 in bibliography order; the pair's own 1972 Compléments already stands in the pool at 627; Wu and Yu's comparison-conjecture paper stands next at rank 70. Paper 100's frontier (118.3.1): the paper's own bibliography is held entire — thirty-five entries, [AGS15a]-[Ze80] — and the refs leg returned 0 records on the bracketed author-year dialect and the frontier tool 0/0/0 on them; the hand fallback ran entire against the queue and the would-be pool: eight already stand filed as papers of the walk (Papers 082, 084, 085, 088, 090, 094, 095, 098), eleven stand in the pool (at 631, 666, 677, 678, 683, 686, 687, 694, 697, 703 and 800), and sixteen are new at would-be ranks 845-860 in bibliography order; the Casselman name record stands next at rank 71. Paper 101's frontier (119.3.1): the paper's own bibliography is held entire — thirty-five entries, [1]-[35] — and the refs leg yielded all thirty-five on the numbered dialect; the frontier tool returned 0 in-queue, 0 probable, 35 new, corrected by hand-verification entire against the queue and the would-be pool: six entries stand in-queue under four records (Ferrari & Liu 2024 at ranks 77 and 79; Sasamoto 2005 at rank 78; Newman's 1980 and 1984 papers under rank 83; Tracy & Widom's 1994 and 1996 papers under rank 84), none already filed, none pool-standing, and twenty-nine are new at would-be ranks 861-889 in bibliography order; the Ferrari mention stands next at rank 77. Paper 102's frontier (120.3.1): the paper's bibliography runs to 109 entries in author-year form, held entire; the refs leg returned 0 on the unnumbered dialect and the frontier tool 0/0/0, corrected by the hand fallback, verified entire against the queue, the filed book and the would-be pool: two entries already filed (Hendrycks et al. 2020, the MMLU paper, as Paper 073; Zellers et al. 2019, the HellaSwag paper, as Paper 077), one in-queue (Chollet 2019, 'On the measure of intelligence', at rank 358), none pool-standing, and 106 new at would-be ranks 890-995 in bibliography order; the walk continues at queue rank 77 (the Ferrari mention) when it resumes, and the would-be pool now stands at 995.Paper 023 coined five: carrier, the one type all of a
 model's domains live in (1.3.273); sparse, of a function
 domain missing functions its full space would hold
 (1.3.274); footprint, the checked account of what a
@@ -66934,7 +67310,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 119.3.1 — 118 of them). The raw
+3.3.1, and so on to 120.3.1 — 119 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -70487,12 +70863,9 @@ and 1,106 concepts, unchanged in
 standing; the pass's trace is its
 record and this entry.
 
-NEXT: the next restructuring
-pass (Pass #53) falls due at
-Paper 130 or 1,120 canonical
-concepts; the next paper is
-Paper 102; questions stand
-open at Q461.
+32. Paper 102 (Chapter 120) — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng, 'Continuous Latent Diffusion Language Model', arXiv:2605.06548: a Will-posted ingestion, no queue rank — cluster AV extended to five papers: Cola DLM; latent prior transport; the Text VAE; the block-causal latent prior; the unified Markov-path view; the ELBO decomposition; the total statistical burden; the three governing curves; the likelihood-generation gap; joint latent evolution; the optimal-timeshift drift; clean condition repaint; and latent compression and its boundary failure; no foundation laid (flow matching stands at 1.3.372); no held concept revised (1.2.615, 1.2.612, 1.2.800, 1.2.801 and 1.2.663 weighed and held — the path's new object files beside the trajectory it differs from, and the guidance founding stands as filed); cluster J weighed a forty-ninth time and not joined — CFG steers the denoising and the density evaluation scores by the model's own density; no reference distinct from the judged object is consulted for a verdict spent inside a computation. Thirteen concepts (1.2.1107-1.2.1119), no foundation, no revision, five questions (Q462-Q466). The version of record is v1 of the arXiv text (submitted 7 May 2026), filed on the full text held entire from arXiv's HTML, and the concept ledger reaches 1,119 — the 1,120 line set by Restructuring Pass #52 is NOT crossed at this filing, by one.
+
+NEXT: the next restructuring pass (Pass #53) falls due at Paper 130 or 1,120 canonical concepts; the next paper is Paper 103; questions stand open at Q466.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -74490,8 +74863,10 @@ PAPER 099 — Armand Borel and Jacques Tits (two authors; both new to the book b
 PAPER 100 — Kaidi Wu and Jun Yu (two authors; the check splits — both already stand in the book as researchers, and no new name enters: Jun Yu entered at Paper 036's check, the founding chapter's co-author, and is a co-author of Papers 036, 082 and 084, his full name standing 39 times on the raw bytes (42 on the flattened basis, three standings split across line wraps); Kaidi Wu entered at Paper 082's check, as a co-author of Paper 082, her full name standing 7 times, and she stands thanked in Chapter 54's acknowledgements for the collaborations leading to Paper 082 and to this paper; no tie to phext found for either). No carried-whole increment stands for this filing — the chapter's increments (True +2, Unknown +19) are the chapter's own.
 
 PAPER 101 — Fei Pu (one author; the author already stands in the book as a researcher, and no new name enters: Fei Pu entered at Paper 035's check, as that paper's co-author, his full name standing 7 times on both bases, and he is the citing paper's own second author citing his prior work; no tie to phext found). His drawn vector is updated in place by this filing's increments, carried whole, as the rule stands: True +2, Unknown +13 — the eight new concepts standing attributed (1.2.1099-1.2.1106), the four questions (Q458-Q461) and the one stated machine; the foundation (1.3.382) stands stipulated in the registry. NOVELTY SCORE (first drawing 2026-11-23; last updated 2026-11-25): True 2, False 0, Unknown 31, Fiction 0. (Paper 101.)
-THE COUNT: 498 named researchers and six companies — 468
-across the 101 papers and Fringe F001; 38 named for the studies
+
+PAPER 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo, Feng Wang, Tao Yang, Hengshuang Zhao, Guoqiang Wei and Yan Zeng (eleven authors; all eleven names NEW to the book, none standing anywhere in it at the check: each full name at 0 occurrences in the entering book on the raw basis, the harness counting three of the names at 0 and the hand script asserting all eleven; no tie to phext found for any of the eleven). Each author's novelty vector is DRAWN at this filing, the opening balance drawn first at (0, 0, 0, 0) on the standing basis, and this filing's increments are then carried whole by each of the eleven, as the rule stands: True +2, Unknown +20 — the thirteen new concepts standing attributed (1.2.1107-1.2.1119), the five questions (Q462-Q466) and the two stated machines; no foundation laid. NOVELTY SCORES (first drawing 2026-11-25): Hongcan Guo: True 2, False 0, Unknown 20, Fiction 0. Qinyu Zhao: True 2, False 0, Unknown 20, Fiction 0. Yian Zhao: True 2, False 0, Unknown 20, Fiction 0. Shen Nie: True 2, False 0, Unknown 20, Fiction 0. Rui Zhu: True 2, False 0, Unknown 20, Fiction 0. Qiushan Guo: True 2, False 0, Unknown 20, Fiction 0. Feng Wang: True 2, False 0, Unknown 20, Fiction 0. Tao Yang: True 2, False 0, Unknown 20, Fiction 0. Hengshuang Zhao: True 2, False 0, Unknown 20, Fiction 0. Guoqiang Wei: True 2, False 0, Unknown 20, Fiction 0. Yan Zeng: True 2, False 0, Unknown 20, Fiction 0. (Paper 102.)
+THE COUNT: 509 named researchers and six companies — 479
+across the 102 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -74508,10 +74883,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 109 checks stand run
+S002 and the long tail of Study S005. 110 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 099, 100 and 101, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101 and 102, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -144172,3 +144547,532 @@ due before Paper 102; the walk's
 next paper stands at queue rank 77
 (the Ferrari mention, Chapter 53's
 neighbour record).
+# Chapter 120 — Paper 102: Continuous Latent Diffusion Language Model (Guo et al.)
+
+Hongcan Guo, Qinyu Zhao, Yian
+Zhao, Shen Nie, Rui Zhu, Qiushan
+Guo, Feng Wang, Tao Yang,
+Hengshuang Zhao, Guoqiang Wei and
+Yan Zeng, 'Continuous Latent
+Diffusion Language Model' (Cola
+DLM), arXiv:2605.06548v1 [cs.CL],
+submitted 7 May 2026 — 99 pages,
+31 figures, 9 tables by the arXiv
+record's own comments. The
+authors' affiliations stand in the
+held text (ByteDance Seed; the
+University of Hong Kong; the
+Australian National University;
+Peking University; Renmin
+University of China). A Will-posted
+ingestion: the PDF link posted in
+the MOAT chat (2026-11-25), no
+blind seal, no queue rank — the
+queue is untouched by this filing.
+The text is held entire from
+arXiv's HTML (v1, the only
+version): the full text is publicly
+readable in the sanctioned arXiv
+form, and no partial-text clause
+applies. The paper proposes a
+hierarchical latent diffusion
+language model — a Text VAE, a
+block-causal DiT prior over its
+latent, a conditional decoder —
+whose diffusion performs latent
+prior transport rather than
+token-level observation recovery.
+Cluster AV's fifth paper (120.2.2).
+Thirteen concepts
+(1.2.1107–1.2.1119), no foundation,
+five questions (Q462–Q466), two
+state machines stated. The concept
+ledger reaches 1,119 — one short
+of the 1,120 line set by
+Restructuring Pass #52, which is
+NOT crossed.
+# 120.1.2 — The formal core: prior transport, the path view, and the burden
+
+Concepts filed: 1.2.1107 Cola DLM,
+the hierarchical construction
+entire; 1.2.1108 latent prior
+transport, its founding
+distinction; 1.2.1109 the Text
+VAE, the causal first stage
+(reconstruction, masking, KL);
+1.2.1110 the block-causal latent
+prior, the DiT's factorization and
+its flow-matching solver; 1.2.1111
+the unified Markov-path view, the
+frame that separates observation
+paths from prior paths; 1.2.1112
+the ELBO decomposition into
+reconstruction, information and
+prior matching; 1.2.1113 the total
+statistical burden and the unified
+criterion (Proposition 3.1);
+1.2.1114 the three governing
+curves, the applicability boundary;
+1.2.1115 the likelihood-generation
+gap; 1.2.1116 joint latent
+evolution, the RQ2 answer;
+1.2.1117 the optimal-timeshift
+drift, the RQ1 evidence; 1.2.1118
+clean condition repaint, the
+first-block conditioning result;
+1.2.1119 latent compression and
+its boundary failure. No foundation
+laid: flow matching stands at
+1.3.372, and the rate-distortion
+function files inside 1.2.1114.
+Two state machines are stated (the
+block-wise generation workflow;
+the probability-estimation
+procedure) — state machines stand
+at 370 held (333 stated, 37
+inferred, on the areas' drawing
+corrected at Pass #52). Five
+questions opened: Q462–Q466
+(120.1.5). No held concept revised:
+1.2.615, 1.2.612, 1.2.800, 1.2.801
+and 1.2.663 weighed and held
+(120.2.2).
+# 120.1.3 — The house check: the tables recompute, the scaling headline stands on a figure alone
+
+The house check ran at intake, in
+the pre-processed shape. The
+identification closes on the arXiv
+record itself: the posted link's
+identifier (2605.06548), the held
+HTML's own head (arXiv:2605.06548v1
+[cs.CL], 7 May 2026), the abstract
+page's submission line and its
+comments (99 pages, 31 figures, 9
+tables), and the eleven-author
+byline agree entire. Checks: 24
+declarations in the harness
+(moat-prep check) and the hand
+script's assertion groups, all
+PASS — the held files' SHA-256
+hashes measured and asserted in
+the hand script (the harness
+grammar carries no hash shape),
+the bibliography's 109 author-year
+headings counted on the held
+bytes, and the system terms at
+zero entire in the held text.
+Recomputed on the held bytes: all
+eighteen printed averages of
+Tables 2, 3, 5 and 6 close within
+print rounding — two at the
+one-decimal rounding the tables
+themselves use (Table 2's d=128
+average computes 11.83, printed
+11.8; Table 5's left-pad average
+computes 15.97, printed 16.0);
+Section 4.4.2's sequential-depth
+claim closes exactly (16 tokens
+per block at 8–10 denoising steps
+is 1.6–2.0x); the parameter
+accounting closes on the paper's
+own numbers (Cola: 0.5B VAE +
+1.8B DiT = 2.3B; the baselines:
+0.4B embedding + 1.8B backbone =
+2.2B — 'roughly 2B' both ways, as
+the text states). Frontier: 109
+bibliography entries; the refs leg
+returned 0 on the author-year
+dialect (backlog #1) and the
+frontier tool 0/0/0; the hand
+fallback, verified entire against
+the queue, the filed book and the
+would-be pool, corrects it to 2
+already filed, 1 in-queue and 106
+new (120.3.1). Owned items, all
+caught by the checks themselves:
+the first harness run failed one
+present declaration whose fragment
+is byte-identical to the held line
+('arXiv:2605.06548v1 [cs.CL] 07 May
+2026' stands at paper.txt line
+15) — the declaration was
+shortened to the held prefix
+'arXiv:2605.06548v1 [cs.CL]' and
+the date stands asserted from the
+abstract page and the line itself
+in the hand script; 24/24 on the
+re-run, no filed number resting
+on the longer fragment.
+# 120.1.4 — Caveats
+
+(1) The scaling headline stands on
+a figure alone: Section 4.5's
+claim — the best final Task
+Average under the unified
+generative protocol, at budgets to
+about 2000 EFLOPs — is carried by
+Figure 10 entire; the text prints
+no final numbers for the
+three-family comparison, so the
+claim files attributed, and the
+missing numbers stand as Q462.
+(2) The internal evidence (RQ1–RQ3)
+runs on three benchmarks only
+(LAMBADA, MMLU, SIQA), on sampled
+subsets of their test sets, under
+a strict-string-matching generative
+protocol whose absolute scores the
+paper itself calls low; figure-read
+values (the timeshift peaks, the
+CFG and step curves) file
+attributed, not recomputed. (3)
+The baselines are the authors' own
+retrainings under matched settings
+(the paper's stated protocol);
+no external checkpoint of AR or
+LLaDA is scored, and LLaDA's
+denoising length is set to the
+generation length by the protocol's
+own choice. (4) The multimodal
+extension (Section 5.5) is a
+preliminary prototype on internal
+data, qualitative only, by the
+paper's own statement; it files as
+the paper's direction, not as a
+result (Q466). (5) The held text
+is the arXiv v1 HTML; the crude
+tag-strip triples displayed
+formulas in TeX dress, and table
+cells were verified against the
+source rendering wherever a filed
+number rests on one (Tables 2, 3,
+5, 6 recompute entire — 120.1.3).
+(6) The paper's Afterword (Section
+8) argues a broader
+model-environment programme; the
+filing files the construction and
+its evidence, and the Afterword's
+programme stands as the authors'
+framing, not as filed claims.
+# 120.1.5 — Open questions Q462–Q466
+
+Q462: Section 4.5's scaling
+comparison prints no final numbers
+— the three families' Task
+Averages at the largest budget
+(about 2000 EFLOPs) stand only in
+Figure 10. What are they, and by
+what margin does Cola DLM lead?
+Q463: The applicability boundary
+(1.2.1114) rests on the
+rate-distortion curve D(R) of text
+being small at low rate — an
+assumption the paper states (3.34)
+but nowhere measures. Is D(R) for
+natural text actually measured,
+here or anywhere?
+Q464: Latent compression by patch
+size 2 collapses on odd-length
+prompts (1.2.1119). Can a patching
+scheme — variable grouping, a
+length-aware condition — keep the
+compression's doubled coverage
+without the parity failure?
+Q465: The chosen operating point
+(CFG scale 7, 16 denoising steps,
+schedule loc=1) comes from
+three-benchmark curves at about
+117 EFLOPs. Does it hold at the
+scaling study's budgets and at
+other latent dimensions?
+Q466: The unified text-image
+prototype of Section 5.5 is
+qualitative and on internal data.
+Does the shared-prior extension
+survive a public benchmark — and
+does the ELBO decomposition's
+restated form (Appendix 14) hold
+its terms when the modalities
+differ in kind?
+# 120.1.6 — Author check #110: all eleven authors new
+
+The check runs entire on all
+eleven names of the byline, on
+the standing form. The text's own
+occurrences: Hongcan Guo 1, Qinyu
+Zhao 1, Yian Zhao 1, Shen Nie 6,
+Rui Zhu 1, Qiushan Guo 1, Feng Wang
+1, Tao Yang 1, Hengshuang Zhao 2,
+Guoqiang Wei 1, Yan Zeng 2. In the
+entering book all eleven full
+names stand at 0 occurrences each
+(raw basis; the harness counts the
+three sampled names at 0 and the
+hand script asserts all eleven).
+The open record searched for all
+eleven (affiliations per the held
+text: ByteDance Seed; HKU; ANU;
+PKU; Renmin): no tie to phext, to
+the phext community, or to this
+house's record found for any of
+the eleven — Shen Nie stands as
+first author of the LLaDA paper in
+this paper's own bibliography
+(Nie et al. 2025, a frontier entry
+of this filing), a standing inside
+the literature, not inside this
+book. Result: NO EVIDENCE tying
+any author to phext — and all
+eleven names NEW to the book: each
+enters the researchers scroll with
+a vector drawn at this filing
+(120.1.2's researcher note).
+# 120.2.1 — Synthesis [synthesis]: the path moved from the sample to the prior
+
+Read against the book, Paper 102
+relocates the diffusion path. The
+book's diffusion country was built
+on recovery: LaDiR's trajectory
+denoises a latent thought toward a
+clean one; the CFG founding's
+trajectory forms an image from
+noise; Plaid, named in this
+paper's own table, recovers
+token-aligned embeddings. Cola
+DLM's path does none of these —
+it transports a prior, from a base
+Gaussian to the learned
+distribution of a semantic latent,
+and text appears only afterwards,
+at the decoder. The bookkeeping
+consequence the paper itself
+draws is the ELBO's third term:
+prior matching becomes a named,
+separately owned job, and its
+quality is measurable apart from
+reconstruction. The theoretical
+consequence is the burden
+criterion: a latent model is not
+an autoregressive model with an
+extra part — it is a different
+risk decomposition, and it wins
+only where the data's global
+structure is cheap to carry
+(1.2.1114). The empirical
+consequence the paper is honest
+about: the two smoothnesses come
+apart (1.2.1115), so the class
+must be judged on generation, not
+likelihood. Filed as the cluster's
+extension because the construction
+keeps AV's arrangement — learned
+latent space, flow path, decodable
+blocks — while changing the path's
+object; the change itself is filed
+as 1.2.1108, where a future paper
+can cite it without reopening the
+cluster call.
+# 120.2.2 — Cluster weighing: AV extends; AT and AW held apart; J declined a forty-ninth time
+
+CLUSTER AV EXTENDS to five papers.
+Weighed from the work's own
+construction: AV's arrangement,
+from its founding filings, is a
+sample formed from noise in a
+space learned for the purpose,
+each block decodable as it forms.
+Cola DLM meets the arrangement
+term for term — its latent space
+is learned for the purpose (the
+Text VAE, 1.2.1109); its blocks
+form from noise under the flow
+prior (1.2.1110); each block is
+realized by the conditional
+decoder as it forms. What differs
+from the founding filings is the
+path's object — prior transport,
+not observation recovery — and
+that difference files INSIDE the
+cluster as 1.2.1108, the same
+shape of internal difference the
+cluster already carries (Paper
+059's image-sampler path; Paper
+068's guided combination). AT HELD
+APART: no state is recomputed at
+growing depth anywhere in the
+construction; the block-causal
+factorization is a factorization
+of the prior, not a recurrence,
+and the denoising trajectory's
+kinship is AV's by the country's
+own definition. AW HELD APART:
+Cola DLM is a construction with
+experiments, not a survey of the
+field; its latent is a semantic
+prior space, not a reasoning
+space. A NEW CLUSTER DECLINED: the
+construction does not stand apart
+from AV's arrangement on any term
+the cluster's own definition
+names. J WEIGHED A FORTY-NINTH
+TIME, DECLINED: the paper's CFG
+spends a conditioning contrast to
+STEER the denoising (77.2.2's
+steering side of the line, as
+filed at Chapter 80 and in AV's
+guidance concepts); its CNF
+density evaluation scores a latent
+by the model's own density — no
+reference distinct from the judged
+object is consulted, and no
+verdict is spent inside a
+computation (Q323's shape not
+met; the boundary's locus stands
+where Chapter 84 put it).
+INFRASTRUCTURE FOUNDING DECLINED
+A THIRTY-THIRD TIME under Chapter
+84's restated condition: a
+research construction, not an
+apparatus for the field. REVISIONS
+WEIGHED AND HELD (0): 1.2.615 (the
+denoising trajectory — Cola's path
+transports a prior and files
+beside it as 1.2.1108; 615's
+statement stands as filed);
+1.2.612 (the learned latent
+thought space — a space learned
+for reasoning; Cola's semantic
+prior space files as its own
+concepts, 1.2.1109–1.2.1110);
+1.2.800 and 1.2.801 (the CFG
+founding and its
+implicit-classifier qualification
+— this paper spends CFG as an
+inference-time scale and files no
+construction of it); 1.2.663
+(continuous tokens — Cola's
+latents are never token-aligned;
+the distinction is the paper's
+own Table 1 point against Plaid).
+# 120.3.1 — References and the frontier
+
+The paper's bibliography runs to
+109 entries in author-year
+alphabetical form. The refs leg
+returned 0 on the unnumbered
+dialect (moat-prep backlog #1) and
+the frontier tool returned 0/0/0;
+the hand fallback, run entire
+against the queue, the filed book
+and the would-be pool, corrects it
+to: 2 ALREADY FILED — Hendrycks
+et al. 2020, 'Measuring massive
+multitask language understanding'
+(MMLU), filed as Paper 073; and
+Zellers et al. 2019, 'HellaSwag:
+can a machine really finish your
+sentence?', filed as Paper 077.
+1 IN-QUEUE — Chollet 2019, 'On the
+measure of intelligence', standing
+at queue rank 358 as a Chapter 49
+mention record whose title this
+bibliography completes. 0
+pool-standing. 106 NEW, entered at
+would-be ranks 890–995 in
+bibliography order: 890 Aishwarya
+et al. 2024; 891 Austin et al.
+2021; 892 Bachmann and Nagarajan
+2024; 893 Bandyopadhyay et al.
+2025; 894 Bank et al. 2023; 895
+Barrault et al. 2024; 896 Berglund
+et al. 2023; 897 Bowman et al.
+2016; 898 Brown et al. 2020; 899
+Campbell et al. 2022; 900
+Cannizzaro et al. 2023; 901
+Chandrasegaran et al. 2025; 902
+Chang et al. 2024; 903 Chen et al.
+2023; 904 Chen et al. 2025; 905
+Dalal et al. 2019; 906 Deng et al.
+2025; 907 Deng et al. 2026; 908
+Deschenaux and Gulcehre 2024; 909
+Dieleman et al. 2022; 910 Du et
+al. 2022; 911 Fu et al. 2024; 912
+Gao et al. 2024; 913 Gat et al.
+2024; 914 Goel et al. 2026; 915
+Gong et al. 2022; 916 Gong et al.
+2024; 917 Gulrajani and Hashimoto
+2023; 918 Guo et al. 2025; 919 Han
+et al. 2023; 920 Hashimoto et al.
+2019; 921 Holtzman et al. 2019;
+922 Huang et al. 2024; 923 Hurst
+et al. 2024; 924 Hutchins et al.
+2022; 925 Jang et al. 2016; 926
+Jarrett et al. 2025; 927 Jeoung et
+al. 2025; 928 Jo and Hwang 2025;
+929 Kang et al. 2025; 930
+Katharopoulos et al. 2020; 931
+Kingma and Welling 2013; 932
+Lahoti et al. 2023; 933 Lai et al.
+2017; 934 Li et al. 2020; 935 Li
+et al. 2022; 936 Lin et al. 2021;
+937 Lin et al. 2023; 938 Liu et
+al. 2025; 939 Lovelace et al. 2023;
+940 Mahabadi et al. 2024; 941
+Malach 2023; 942 Meister and
+Cotterell 2021; 943 Meng et al.
+2022; 944 Meshchaninov et al.
+2025; 945 Mihaylov et al. 2018;
+946 Minaee et al. 2024; 947 Mo et
+al. 2023; 948 Monea et al. 2023;
+949 Mostafazadeh et al. 2016; 950
+Nie et al. 2024; 951 Nie et al.
+2025; 952 OLMo et al. 2024; 953 Ou
+et al. 2024; 954 Pan and Li 2025;
+955 Paperno et al. 2016; 956 Park
+et al. 2024; 957 Peebles and Xie
+2023; 958 Radford et al. 2019; 959
+Rajpurkar et al. 2016; 960
+Richemond et al. 2022; 961 Sahoo
+et al. 2024; 962 Sahoo et al. 2025;
+963 Sap et al. 2019; 964 Semeniuta
+et al. 2017; 965 Shi et al. 2024;
+966 Song et al. 2020; 967 Srikanth
+et al. 2025; 968 Strudel et al.
+2022; 969 Sun et al. 2022; 970 Tae
+et al. 2025; 971 Takida et al.
+2022; 972 Team et al. 2026; 973
+Touvron et al. 2023; 974 Tu et al.
+2025; 975 Venkatraman et al. 2024;
+976 Von Rütte et al. 2025; 977 Wan
+et al. 2023; 978 Wang et al. 2023;
+979 Wu et al. 2025; 980 Xu et al.
+2024; 981 Xu et al. 2020; 982 Yang
+et al. 2025; 983 Yang et al. 2019;
+984 Ye et al. 2024; 985 You et al.
+2024; 986 You et al. 2025; 987 Yu
+et al. 2025; 988 Zhang et al.
+2020; 989 Zhang et al. 2023; 990
+Zhao et al. 2025; 991 Zhao et al.
+2023; 992 Zheng et al. 2024; 993
+Zheng et al. 2023; 994 Zhou et al.
+2024; 995 Zhu et al. 2024.
+Near-misses kept apart by hand:
+Austin et al. 2021 at would-be 891
+is the D3PM paper (structured
+denoising diffusion models in
+discrete state-spaces) — NOT Paper
+071's Austin et al. 2021 (program
+synthesis with large language
+models), same first author, same
+year, different work; Holtzman et
+al. 2019 at 921 is the
+neural-text-degeneration paper,
+not the HellaSwag filing where
+Holtzman stands as a co-author.
+Nie et al. 2025 at 951 is the
+LLaDA paper — this filing's own
+baseline, entered new. The walk
+continues at queue rank 77 (the
+Ferrari mention) when it resumes;
+the would-be pool now stands at
+995.
