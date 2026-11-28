@@ -63077,6 +63077,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/123.1.6 — 123.1.6 — Author check #113: Oh — no evidence [verified]
 - 1.1.1/1.1.1/124.1.3 — Paper 106 house check: the audit's checkable verdicts on its held text -- hygiene clean repo-wide with its caveat, the recomputations reproduced, F1's statement comparison, the star genuine (38 declarations in p111.check, 38 pass) [verified]
 - 1.1.1/1.1.1/124.1.6 — Paper 106 author check #114: Davis and GPT-6.2 Astra -- no phext tie found for either name on the audit corpus entire; both new to the book as authors [verified]
+- 1.1.1/1.1.1/125.1.3 — Paper 107 house check: the paper's checkable joints recomputed from the held text -- the BY price at m = 2^20 closes (1.4440 against 1.44), the separation point brackets exactly (9.588 < 9.98 < 10.281), the flat value 0.974 inside the printed band, Table 1 internally consistent and m-stable to 4.4%, the tetrad and Lemma 3 closing [verified]
+- 1.1.1/1.1.1/125.1.6 — Paper 107 author check #115: Shang and Guo -- no phext tie found for either name on the held text entire; both new to the book by full name; the work's own acknowledgment of Claude Opus 5.5's assistance filed as its disclosure [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -64275,6 +64277,15 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1190 — 1.2.1190 — doc-depth graph [attributed]
 - 1.1.1/1.1.1/1.2.1191 — 1.2.1191 — doc-depth number [attributed]
 - 1.1.1/1.1.1/1.2.1192 — 1.2.1192 — doc-depth algebraic [attributed]
+- 1.1.1/1.1.1/1.2.1193 — Concept: the worst-case FDR — the [attributed]
+- 1.1.1/1.1.1/1.2.1194 — Concept: the slowly decaying [attributed]
+- 1.1.1/1.1.1/1.2.1195 — Concept: the dimension-free [attributed]
+- 1.1.1/1.1.1/1.2.1196 — Concept: the truncated Hermite [attributed]
+- 1.1.1/1.1.1/1.2.1197 — Concept: the common fluctuation — [attributed]
+- 1.1.1/1.1.1/1.2.1198 — Concept: the dyadic threshold [attributed]
+- 1.1.1/1.1.1/1.2.1199 — Concept: the variance split — [attributed]
+- 1.1.1/1.1.1/1.2.1200 — Concept: the scope boundary — [attributed]
+- 1.1.1/1.1.1/1.2.1201 — Concept: the conservative [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -65032,6 +65043,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/124.2.1 — 124.2.1 — Synthesis [synthesis] [synthesis]
 - 1.1.1/1.1.1/124.2.2 — 124.2.2 — Cluster ruling: [attributed]
 - 1.1.1/1.1.1/124.3.1 — 124.3.1 — References and [attributed]
+- 1.1.1/1.1.1/125.1.1 — Paper 107 delta: the dimension-free BH bound paper (Shang & Guo) -- a worst-case FDR bound over Gaussian correlations decaying in index distance, dimension-free in m -- nine concepts (1.2.1193-1.2.1201), no held concept revised, no foundation laid, cluster O extended on its dependence-structure wing (the BH line of Papers 024/026, certified at Paper 105), cluster J weighed a fifty-third time and not joined (the machinery consults nothing outside the computation; the envelope prices the class from the correlations' own absolute values; 1.2.716 remains J's only resident), the infrastructure alternative declined a thirty-seventh time (the dyadic ladder and the Psi-integral are this proof's devices), two claims by receipt (the house check at 125.1.3; the author check at 125.1.6), no queue rank, a cron pick of the Thirst under the HISTORY FALLBACK (first application of Will's 2026-11-28 rule; the 2026-11-25 scan's deferred would-be pick) under a blind seal (thirst-quest commit 4626f75) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 827,308 bytes; paper.txt, 1,748 lines) -- the concept ledger reaching 1,201 canonical concepts, crossing the 1,200 line set by Restructuring Pass #55 at this filing's eighth concept (1.2.1200, the scope boundary); Pass #56 stands due and is not run by this filing [attributed]
+- 1.1.1/1.1.1/125.1.2 — 125.1.2 — The formal core: the worst case, the envelope, and the Hermite split [attributed]
+- 1.1.1/1.1.1/125.1.4 — 125.1.4 — Caveats, and what would settle the claim [attributed]
+- 1.1.1/1.1.1/125.1.5 — 125.1.5 — Open questions, Paper 107 (Q486–Q488) [open]
+- 1.1.1/1.1.1/125.2.1 — 125.2.1 — [synthesis] The shared part, paid once [synthesis]
+- 1.1.1/1.1.1/125.2.2 — 125.2.2 — Cluster O extended: the dependence-structure wing; J weighed a 53rd time and not joined [attributed]
+- 1.1.1/1.1.1/125.3.1 — 125.3.1 — References: the FDR literature, in author-year form; frontier census run entire by hand [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
