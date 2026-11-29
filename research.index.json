@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 159189,
-  "title": "World-model narrative \u2014 v121 (after Paper 107, 2026-11-28)"
+  "chars": 160161,
+  "title": "World-model narrative \u2014 v122 (after Paper 109, 2026-11-29)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 60123,
+  "chars": 60588,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 118057,
+  "chars": 118732,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 400263,
+  "chars": 401120,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 115984,
+  "chars": 118216,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -6035,6 +6035,61 @@
   "title": "Concept: the conservative"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.1202",
+  "chars": 880,
+  "title": "1.2.1202 \u2014 The window decoder"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1203",
+  "chars": 571,
+  "title": "1.2.1203 \u2014 \u03ba: switches per resolution time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1204",
+  "chars": 547,
+  "title": "1.2.1204 \u2014 The baseline bound"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1205",
+  "chars": 1034,
+  "title": "1.2.1205 \u2014 The half-window law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1206",
+  "chars": 775,
+  "title": "1.2.1206 \u2014 The window rule and its sharp asymptotics"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1207",
+  "chars": 542,
+  "title": "1.2.1207 \u2014 Window shape: exponential weights"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1208",
+  "chars": 636,
+  "title": "1.2.1208 \u2014 Bayes-rate window weights"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1209",
+  "chars": 531,
+  "title": "1.2.1209 \u2014 Centred windows"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1210",
+  "chars": 725,
+  "title": "1.2.1210 \u2014 The switch-cost law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1211",
+  "chars": 784,
+  "title": "1.2.1211 \u2014 The geometry of a switch"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1212",
+  "chars": 984,
+  "title": "1.2.1212 \u2014 The information clock"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
   "chars": 12933,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
@@ -7946,12 +8001,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 100875,
+  "chars": 101525,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 160296,
+  "chars": 160961,
   "title": "Registry: True"
  },
  {
@@ -7961,7 +8016,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 255625,
+  "chars": 258189,
   "title": "Registry: Unknown"
  },
  {
@@ -7981,12 +8036,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 180427,
+  "chars": 181309,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 22577,
+  "chars": 22546,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
@@ -7996,12 +8051,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 142294,
+  "chars": 143073,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 161073,
+  "chars": 161932,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -13268,5 +13323,50 @@
   "coordinate": "1.1.1/1.1.1/125.3.1",
   "chars": 2321,
   "title": "125.3.1 \u2014 References: the FDR literature, in author-year form; frontier census run entire by hand"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.1",
+  "chars": 3451,
+  "title": "Chapter 126 \u2014 Paper 109: Sliding-Window Detection of Hidden Regimes under Stochastic Switching (Pambukyan & Ne"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.2",
+  "chars": 1403,
+  "title": "126.1.2 \u2014 The formal core: the half-window law and the price of a switch"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.3",
+  "chars": 1662,
+  "title": "126.1.3 \u2014 The house check: the constants of the window, recomputed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.4",
+  "chars": 1593,
+  "title": "126.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.5",
+  "chars": 1252,
+  "title": "126.1.5 \u2014 Open questions, Paper 109 (Q489\u2013Q491)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.1.6",
+  "chars": 1204,
+  "title": "126.1.6 \u2014 Author check #116: Pambukyan & Nersisyan"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.2.1",
+  "chars": 1061,
+  "title": "126.2.1 \u2014 [synthesis] The price of a switch, paid exactly"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.2.2",
+  "chars": 2005,
+  "title": "126.2.2 \u2014 Cluster O extended: the sequential-decoding wing; J weighed a 54th time and not joined"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/126.3.1",
+  "chars": 1469,
+  "title": "126.3.1 \u2014 References: the filtering and window-methods literature; frontier census run entire by hand"
  }
 ]
