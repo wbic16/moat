@@ -63754,6 +63754,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/124.1.6 — Paper 106 author check #114: Davis and GPT-6.2 Astra -- no phext tie found for either name on the audit corpus entire; both new to the book as authors [verified]
 - 1.1.1/1.1.1/125.1.3 — Paper 107 house check: the paper's checkable joints recomputed from the held text -- the BY price at m = 2^20 closes (1.4440 against 1.44), the separation point brackets exactly (9.588 < 9.98 < 10.281), the flat value 0.974 inside the printed band, Table 1 internally consistent and m-stable to 4.4%, the tetrad and Lemma 3 closing [verified]
 - 1.1.1/1.1.1/125.1.6 — Paper 107 author check #115: Shang and Guo -- no phext tie found for either name on the held text entire; both new to the book by full name; the work's own acknowledgment of Claude Opus 5.5's assistance filed as its disclosure [verified]
+- 1.1.1/1.1.1/126.1.3 — Paper 109 house check: the paper's checkable joints recomputed from the held text -- 2 log 2 = 1.3863 against the printed 1.39, the Gaussian price 4 kappa log(1/kappa) closing against section 6's printed ratios at both scales, the switch costs 1/2 and 3/4 closing against the formula and the experiments, the d-gap multipliers and the sandwich factor closing [verified]
+- 1.1.1/1.1.1/126.1.6 — Paper 109 author check #116: Pambukyan and Nersisyan -- no phext tie found for either name on the held text entire; both new to the book by full name; the first author's own prior regime work filed as reference [24] in the ordinary way [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -64961,6 +64963,17 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1199 — Concept: the variance split — [attributed]
 - 1.1.1/1.1.1/1.2.1200 — Concept: the scope boundary — [attributed]
 - 1.1.1/1.1.1/1.2.1201 — Concept: the conservative [attributed]
+- 1.1.1/1.1.1/1.2.1202 — 1.2.1202 — The window decoder [attributed]
+- 1.1.1/1.1.1/1.2.1203 — 1.2.1203 — κ: switches per resolution time [attributed]
+- 1.1.1/1.1.1/1.2.1204 — 1.2.1204 — The baseline bound [attributed]
+- 1.1.1/1.1.1/1.2.1205 — 1.2.1205 — The half-window law [attributed]
+- 1.1.1/1.1.1/1.2.1206 — 1.2.1206 — The window rule and its sharp asymptotics [attributed]
+- 1.1.1/1.1.1/1.2.1207 — 1.2.1207 — Window shape: exponential weights [attributed]
+- 1.1.1/1.1.1/1.2.1208 — 1.2.1208 — Bayes-rate window weights [attributed]
+- 1.1.1/1.1.1/1.2.1209 — 1.2.1209 — Centred windows [attributed]
+- 1.1.1/1.1.1/1.2.1210 — 1.2.1210 — The switch-cost law [attributed]
+- 1.1.1/1.1.1/1.2.1211 — 1.2.1211 — The geometry of a switch [attributed]
+- 1.1.1/1.1.1/1.2.1212 — 1.2.1212 — The information clock [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -65725,6 +65738,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/125.2.1 — 125.2.1 — [synthesis] The shared part, paid once [synthesis]
 - 1.1.1/1.1.1/125.2.2 — 125.2.2 — Cluster O extended: the dependence-structure wing; J weighed a 53rd time and not joined [attributed]
 - 1.1.1/1.1.1/125.3.1 — 125.3.1 — References: the FDR literature, in author-year form; frontier census run entire by hand [attributed]
+- 1.1.1/1.1.1/126.1.1 — Paper 109 delta: the sliding-window detection paper (Pambukyan & Nersisyan) -- an exact switch-cost theory for the nearest-mean window decoder under stochastic switching -- eleven concepts (1.2.1202-1.2.1212), no held concept revised, no foundation laid, cluster O extended on its sequential-decoding wing, cluster J weighed a fifty-fourth time and not joined (the regime means are the decoder's own calibration; the verdict's evidence lies in the window itself; 1.2.716 remains J's only resident), the infrastructure alternative declined a thirty-eighth time (the information clock is this work's device), two claims by receipt (the house check at 126.1.3; the author check at 126.1.6), no queue rank, a cron pick of the Thirst under the HISTORY FALLBACK (second application of Will's 2026-11-28 rule; the 2026-11-26 scan's deferred shortlist paper) under a blind seal (thirst-quest commit bcff63a) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 938,815 bytes; paper.txt, 1,535 lines) -- the concept ledger reaching 1,212 canonical concepts [attributed]
+- 1.1.1/1.1.1/126.1.2 — 126.1.2 — The formal core: the half-window law and the price of a switch [attributed]
+- 1.1.1/1.1.1/126.1.4 — 126.1.4 — Caveats, and what would settle the claim [attributed]
+- 1.1.1/1.1.1/126.1.5 — 126.1.5 — Open questions, Paper 109 (Q489–Q491) [open]
+- 1.1.1/1.1.1/126.2.1 — 126.2.1 — [synthesis] The price of a switch, paid exactly [synthesis]
+- 1.1.1/1.1.1/126.2.2 — 126.2.2 — Cluster O extended: the sequential-decoding wing; J weighed a 54th time and not joined [attributed]
+- 1.1.1/1.1.1/126.3.1 — 126.3.1 — References: the filtering and window-methods literature; frontier census run entire by hand [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
