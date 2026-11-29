@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 75554,
-  "title": "World-model narrative \u2014 v55 (after Paper 041, 2026-11-24)"
+  "chars": 159189,
+  "title": "World-model narrative \u2014 v121 (after Paper 107, 2026-11-28)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 42813,
+  "chars": 60123,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 65422,
+  "chars": 118057,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 126548,
+  "chars": 400263,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 73037,
+  "chars": 115984,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2621,7 +2621,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.519",
-  "chars": 1015,
+  "chars": 2180,
   "title": "Concept: the RL feasibility index \u2014 one"
  },
  {
@@ -2641,7 +2641,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.523",
-  "chars": 779,
+  "chars": 1793,
   "title": "Concept: the looped Transformer \u2014 the"
  },
  {
@@ -2651,7 +2651,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.525",
-  "chars": 853,
+  "chars": 1667,
   "title": "Concept: contrastive decoding. A decoding"
  },
  {
@@ -2900,8 +2900,3143 @@
   "title": "Concept: the closed-loop campaign."
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.575",
+  "chars": 724,
+  "title": "Concept: LoopCoder-v2. A family of 7B"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.576",
+  "chars": 795,
+  "title": "Concept: the parallel loop Transformer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.577",
+  "chars": 703,
+  "title": "Concept: cross-loop parallelism (CLP)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.578",
+  "chars": 919,
+  "title": "Concept: shared-KV gated sliding-window"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.579",
+  "chars": 799,
+  "title": "Concept: the gain-cost view of loop"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.580",
+  "chars": 904,
+  "title": "Concept: the non-monotonic loop-count"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.581",
+  "chars": 897,
+  "title": "Concept: loop 2 as the principal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.582",
+  "chars": 1021,
+  "title": "Concept: the intrinsic offset cost."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.583",
+  "chars": 933,
+  "title": "Concept: effective-rank narrowing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.584",
+  "chars": 960,
+  "title": "Concept: oscillatory refinement. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.585",
+  "chars": 900,
+  "title": "Concept: per-loop diagnostic lenses."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.586",
+  "chars": 977,
+  "title": "Concept: the matched loop-count"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.587",
+  "chars": 1118,
+  "title": "Concept: latent-explicit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.588",
+  "chars": 761,
+  "title": "Concept: LOTUS (Looped Transformers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.589",
+  "chars": 723,
+  "title": "Concept: the latent-explicit gap at"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.590",
+  "chars": 803,
+  "title": "Concept: the padded latent prefix."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.591",
+  "chars": 834,
+  "title": "Concept: step-aligned parallel"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.592",
+  "chars": 886,
+  "title": "Concept: parallel chain likelihood"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.593",
+  "chars": 851,
+  "title": "Concept: coverage and selection. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.594",
+  "chars": 689,
+  "title": "Concept: the input-injected recurrence."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.595",
+  "chars": 829,
+  "title": "Concept: LOTUS-aux. Paper 043's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.596",
+  "chars": 760,
+  "title": "Concept: the supervision readout"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.597",
+  "chars": 723,
+  "title": "Concept: the gold-chain readout. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.598",
+  "chars": 707,
+  "title": "Concept: mass on unseen valid chains."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.599",
+  "chars": 804,
+  "title": "Concept: inference-time budget"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.600",
+  "chars": 993,
+  "title": "Concept: Latent Thinking Optimization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.601",
+  "chars": 890,
+  "title": "Concept: the latent reward model (LRM)."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.602",
+  "chars": 900,
+  "title": "Concept: correctness separability of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.603",
+  "chars": 823,
+  "title": "Concept: the reward-tilted latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.604",
+  "chars": 823,
+  "title": "Concept: acceptance by reward gap. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.605",
+  "chars": 855,
+  "title": "Concept: the reward-error bound on"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.606",
+  "chars": 855,
+  "title": "Concept: prefix probing of latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.607",
+  "chars": 835,
+  "title": "Concept: layer states read as a latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.608",
+  "chars": 820,
+  "title": "Concept: the generalist latent reward"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.609",
+  "chars": 861,
+  "title": "Concept: the selection ceiling. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.610",
+  "chars": 724,
+  "title": "Concept: latent-reward weighted voting."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.611",
+  "chars": 874,
+  "title": "Concept: LaDiR (Latent Diffusion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.612",
+  "chars": 787,
+  "title": "Concept: the learned latent thought"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.613",
+  "chars": 725,
+  "title": "Concept: the thought-token block. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.614",
+  "chars": 703,
+  "title": "Concept: block diffusion over thought"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.615",
+  "chars": 862,
+  "title": "Concept: the denoising trajectory. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.616",
+  "chars": 875,
+  "title": "Concept: self-correction along the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.617",
+  "chars": 743,
+  "title": "Concept: rollout training through the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.618",
+  "chars": 584,
+  "title": "Concept: predicted stopping. How LaDiR"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.619",
+  "chars": 892,
+  "title": "Concept: the repulsion field for"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.620",
+  "chars": 673,
+  "title": "Concept: noise scale as exploration."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.621",
+  "chars": 669,
+  "title": "Concept: adaptive test-time compute by"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.622",
+  "chars": 702,
+  "title": "Concept: decodable latent blocks. A"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.623",
+  "chars": 776,
+  "title": "Concept: LT-Tuning (Latent Thoughts"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.624",
+  "chars": 817,
+  "title": "Concept: context-prediction fusion."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.625",
+  "chars": 671,
+  "title": "Concept: the predictive component. In"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.626",
+  "chars": 767,
+  "title": "Concept: confidence-driven latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.627",
+  "chars": 824,
+  "title": "Concept: the thinking token as control"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.628",
+  "chars": 688,
+  "title": "Concept: interleaved latent and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.629",
+  "chars": 868,
+  "title": "Concept: feature collapse of latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.630",
+  "chars": 895,
+  "title": "Concept: the distribution mismatch."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.631",
+  "chars": 874,
+  "title": "Concept: the three-stage latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.632",
+  "chars": 897,
+  "title": "Concept: difficulty-adaptive latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.633",
+  "chars": 818,
+  "title": "Concept: the embedding-bridge"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.634",
+  "chars": 777,
+  "title": "Concept: latent tokens at test time."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.635",
+  "chars": 706,
+  "title": "Concept: RLTT (Reward Latent Thought"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.636",
+  "chars": 628,
+  "title": "Concept: the latent thought"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.637",
+  "chars": 694,
+  "title": "Concept: trajectory-level credit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.638",
+  "chars": 644,
+  "title": "Concept: terminal-only credit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.639",
+  "chars": 690,
+  "title": "Concept: loop weighting. Paper 047's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.640",
+  "chars": 592,
+  "title": "Concept: exit-probability weighting."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.641",
+  "chars": 700,
+  "title": "Concept: token-efficient reasoning"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.642",
+  "chars": 771,
+  "title": "Concept: uncertainty-cost dominance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.643",
+  "chars": 681,
+  "title": "Concept: gradient signal-to-noise at"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.644",
+  "chars": 611,
+  "title": "Concept: early-loop competence. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.645",
+  "chars": 663,
+  "title": "Concept: decode-budget robustness."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.646",
+  "chars": 653,
+  "title": "Concept: controlled confidence. Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.647",
+  "chars": 685,
+  "title": "Concept: Huginn. The first"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.648",
+  "chars": 619,
+  "title": "Concept: sampled-depth training. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.649",
+  "chars": 611,
+  "title": "Concept: the log-normal Poisson depth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.650",
+  "chars": 572,
+  "title": "Concept: truncated backpropagation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.651",
+  "chars": 696,
+  "title": "Concept: path independence. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.652",
+  "chars": 674,
+  "title": "Concept: recurrence collapse. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.653",
+  "chars": 636,
+  "title": "Concept: the convergence exit."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.654",
+  "chars": 570,
+  "title": "Concept: KV-cache sharing across"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.655",
+  "chars": 654,
+  "title": "Concept: state carryover. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.656",
+  "chars": 520,
+  "title": "Concept: self-speculative decoding by"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.657",
+  "chars": 626,
+  "title": "Concept: latent trajectory geometries."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.658",
+  "chars": 653,
+  "title": "Concept: materialized parameters. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.659",
+  "chars": 856,
+  "title": "Concept: latent chain-of-thought"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.660",
+  "chars": 676,
+  "title": "Concept: the four-perspective"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.661",
+  "chars": 710,
+  "title": "Concept: the horizontal\u2013vertical axis."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.662",
+  "chars": 679,
+  "title": "Concept: discrete latent tokens. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.663",
+  "chars": 645,
+  "title": "Concept: continuous tokens. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.664",
+  "chars": 697,
+  "title": "Concept: intrinsic and auxiliary"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.665",
+  "chars": 667,
+  "title": "Concept: structural CoT. The survey's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.666",
+  "chars": 676,
+  "title": "Concept: representational CoT. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.667",
+  "chars": 663,
+  "title": "Concept: shortcut mechanisms. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.668",
+  "chars": 744,
+  "title": "Concept: latent reasoning dynamics."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.669",
+  "chars": 637,
+  "title": "Concept: the evaluation gap. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.670",
+  "chars": 685,
+  "title": "Concept: the unsupervisable process."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.671",
+  "chars": 796,
+  "title": "1.2.671 \u2014 length generalization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.672",
+  "chars": 821,
+  "title": "1.2.672 \u2014 n-RASP-L"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.673",
+  "chars": 687,
+  "title": "1.2.673 \u2014 full-answer prediction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.674",
+  "chars": 695,
+  "title": "1.2.674 \u2014 step-dependent supervision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.675",
+  "chars": 747,
+  "title": "1.2.675 \u2014 supervision shared across depths"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.676",
+  "chars": 806,
+  "title": "1.2.676 \u2014 the adaptive loop count"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.677",
+  "chars": 747,
+  "title": "1.2.677 \u2014 the oracle step count"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.678",
+  "chars": 811,
+  "title": "1.2.678 \u2014 maximum-confidence stopping"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.679",
+  "chars": 677,
+  "title": "1.2.679 \u2014 emergent convergence of the loop"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.680",
+  "chars": 1093,
+  "title": "1.2.680 \u2014 input injection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.681",
+  "chars": 686,
+  "title": "1.2.681 \u2014 the length-independent step"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.682",
+  "chars": 632,
+  "title": "1.2.682 \u2014 sequential compute"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.683",
+  "chars": 1215,
+  "title": "1.2.683 \u2014 MLISP"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.684",
+  "chars": 1186,
+  "title": "1.2.684 \u2014 the raw string"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.685",
+  "chars": 1158,
+  "title": "1.2.685 \u2014 the nine commands"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.686",
+  "chars": 1259,
+  "title": "1.2.686 \u2014 definition by prefix string"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.687",
+  "chars": 1475,
+  "title": "1.2.687 \u2014 the arithmetic ladder"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.688",
+  "chars": 1170,
+  "title": "1.2.688 \u2014 finite by table, infinite by program"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.689",
+  "chars": 1326,
+  "title": "1.2.689 \u2014 the computational presentation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.690",
+  "chars": 1264,
+  "title": "1.2.690 \u2014 the structure as an equivalence class of presentations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.691",
+  "chars": 1281,
+  "title": "1.2.691 \u2014 the clone"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.692",
+  "chars": 1382,
+  "title": "1.2.692 \u2014 the observer's ladder of equivalences"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.693",
+  "chars": 1399,
+  "title": "1.2.693 \u2014 counting structures by canonical form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.694",
+  "chars": 1392,
+  "title": "1.2.694 \u2014 equivalence by saturation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.695",
+  "chars": 1385,
+  "title": "1.2.695 \u2014 mLISP's packing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.696",
+  "chars": 1374,
+  "title": "1.2.696 \u2014 the tree as a derived view"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.697",
+  "chars": 630,
+  "title": "1.2.697 \u2014 the benchmark artifact"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.698",
+  "chars": 607,
+  "title": "1.2.698 \u2014 the integer answer contract"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.699",
+  "chars": 609,
+  "title": "1.2.699 \u2014 the answer key"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.700",
+  "chars": 606,
+  "title": "1.2.700 \u2014 the exact-match verdict"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.701",
+  "chars": 592,
+  "title": "1.2.701 \u2014 the two sittings"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.702",
+  "chars": 582,
+  "title": "1.2.702 \u2014 the transcribed examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.703",
+  "chars": 645,
+  "title": "1.2.703 \u2014 the measure's half-life"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.704",
+  "chars": 601,
+  "title": "1.2.704 \u2014 the measure as training data"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.705",
+  "chars": 635,
+  "title": "1.2.705 \u2014 the thirty-problem grain"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.706",
+  "chars": 550,
+  "title": "1.2.706 \u2014 the bare row"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.707",
+  "chars": 673,
+  "title": "1.2.707 \u2014 the sitting order"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.708",
+  "chars": 632,
+  "title": "1.2.708 \u2014 the key's borrowed authority"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.709",
+  "chars": 685,
+  "title": "1.2.709 \u2014 the hybrid thinking model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.710",
+  "chars": 758,
+  "title": "1.2.710 \u2014 thinking mode fusion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.711",
+  "chars": 716,
+  "title": "1.2.711 \u2014 the thinking budget"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.712",
+  "chars": 753,
+  "title": "1.2.712 \u2014 the long-CoT cold start"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.713",
+  "chars": 652,
+  "title": "1.2.713 \u2014 the query\u2013verifier pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.714",
+  "chars": 713,
+  "title": "1.2.714 \u2014 strong-to-weak distillation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.715",
+  "chars": 737,
+  "title": "1.2.715 \u2014 on-policy distillation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.716",
+  "chars": 708,
+  "title": "1.2.716 \u2014 the reference-answer judge"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.717",
+  "chars": 660,
+  "title": "1.2.717 \u2014 the threefold reward"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.718",
+  "chars": 658,
+  "title": "1.2.718 \u2014 the instance-level mixture"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.719",
+  "chars": 735,
+  "title": "1.2.719 \u2014 the three-stage pre-training curriculum"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.720",
+  "chars": 698,
+  "title": "1.2.720 \u2014 the fine-grained MoE without shared experts"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.721",
+  "chars": 655,
+  "title": "1.2.721 \u2014 the template mode switch"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.722",
+  "chars": 854,
+  "title": "1.2.722 \u2014 self-contrast decoding"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.723",
+  "chars": 846,
+  "title": "1.2.723 \u2014 layer noise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.724",
+  "chars": 805,
+  "title": "1.2.724 \u2014 the optimal contrastive layer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.725",
+  "chars": 833,
+  "title": "1.2.725 \u2014 the quantification strategy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.726",
+  "chars": 644,
+  "title": "1.2.726 \u2014 the prompt\u2013layer database"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.727",
+  "chars": 843,
+  "title": "1.2.727 \u2014 the layer predictor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.728",
+  "chars": 712,
+  "title": "1.2.728 \u2014 the no-contrast label"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.729",
+  "chars": 819,
+  "title": "1.2.729 \u2014 similarity layer selection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.730",
+  "chars": 792,
+  "title": "1.2.730 \u2014 the hesitation point"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.731",
+  "chars": 734,
+  "title": "1.2.731 \u2014 the noisy half"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.732",
+  "chars": 716,
+  "title": "1.2.732 \u2014 the right answer on a wrong path"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.733",
+  "chars": 787,
+  "title": "1.2.733 \u2014 Ouro, the LoopLM family"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.734",
+  "chars": 927,
+  "title": "1.2.734 \u2014 the LoopLM scaling laws"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.735",
+  "chars": 902,
+  "title": "1.2.735 \u2014 the uniform depth prior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.736",
+  "chars": 873,
+  "title": "1.2.736 \u2014 the exit-gate distribution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.737",
+  "chars": 765,
+  "title": "1.2.737 \u2014 the Q-exit criterion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.738",
+  "chars": 989,
+  "title": "1.2.738 \u2014 improvement-matched gate training"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.739",
+  "chars": 864,
+  "title": "1.2.739 \u2014 knowledge-capacity invariance under looping"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.740",
+  "chars": 912,
+  "title": "1.2.740 \u2014 the knowledge-manipulation advantage"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.741",
+  "chars": 919,
+  "title": "1.2.741 \u2014 reachability by repeated squaring"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.742",
+  "chars": 883,
+  "title": "1.2.742 \u2014 the depth-extrapolation split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.743",
+  "chars": 997,
+  "title": "1.2.743 \u2014 cross-step revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.744",
+  "chars": 832,
+  "title": "1.2.744 \u2014 layer-stack upcycling"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.745",
+  "chars": 931,
+  "title": "1.2.745 \u2014 last-step KV reuse"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.746",
+  "chars": 735,
+  "title": "1.2.746 \u2014 DoLa, decoding by contrasting layers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.747",
+  "chars": 540,
+  "title": "1.2.747 \u2014 the premature layer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.748",
+  "chars": 597,
+  "title": "1.2.748 \u2014 dynamic premature layer selection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.749",
+  "chars": 512,
+  "title": "1.2.749 \u2014 the layer bucket"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.750",
+  "chars": 618,
+  "title": "1.2.750 \u2014 the late-injection pattern"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.751",
+  "chars": 560,
+  "title": "1.2.751 \u2014 the early-settling pattern"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.752",
+  "chars": 571,
+  "title": "1.2.752 \u2014 the plausibility set"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.753",
+  "chars": 593,
+  "title": "1.2.753 \u2014 DoLa-static"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.754",
+  "chars": 465,
+  "title": "1.2.754 \u2014 the random-layer control"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.755",
+  "chars": 552,
+  "title": "1.2.755 \u2014 the repetition cost of contrast"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.756",
+  "chars": 634,
+  "title": "1.2.756 \u2014 the internal-knowledge ceiling"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.757",
+  "chars": 781,
+  "title": "1.2.757 \u2014 OlympiadBench, the bilingual multimodal olympiad benchmark"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.758",
+  "chars": 696,
+  "title": "1.2.758 \u2014 the progressive problem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.759",
+  "chars": 792,
+  "title": "1.2.759 \u2014 the five-type answer contract"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.760",
+  "chars": 796,
+  "title": "1.2.760 \u2014 the automatic scoring pipeline"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.761",
+  "chars": 679,
+  "title": "1.2.761 \u2014 the expert solution annotation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.762",
+  "chars": 632,
+  "title": "1.2.762 \u2014 the bilingual split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.763",
+  "chars": 657,
+  "title": "1.2.763 \u2014 the difficulty gradient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.764",
+  "chars": 752,
+  "title": "1.2.764 \u2014 leakage minimization by transcription"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.765",
+  "chars": 792,
+  "title": "1.2.765 \u2014 embedding deduplication"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.766",
+  "chars": 692,
+  "title": "1.2.766 \u2014 the subfield annotation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.767",
+  "chars": 742,
+  "title": "1.2.767 \u2014 the unavailable-response removal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.768",
+  "chars": 688,
+  "title": "1.2.768 \u2014 incorrect judging"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.769",
+  "chars": 795,
+  "title": "1.2.769 \u2014 the derived benchmark"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.770",
+  "chars": 784,
+  "title": "1.2.770 \u2014 the solution-carrying row"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.771",
+  "chars": 779,
+  "title": "1.2.771 \u2014 the row's provenance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.772",
+  "chars": 858,
+  "title": "1.2.772 \u2014 the zero-padded key"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.773",
+  "chars": 832,
+  "title": "1.2.773 \u2014 the year pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.774",
+  "chars": 790,
+  "title": "1.2.774 \u2014 the validation set"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.775",
+  "chars": 755,
+  "title": "1.2.775 \u2014 the one-file sittings"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.776",
+  "chars": 1083,
+  "title": "1.2.776 \u2014 autoguidance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.777",
+  "chars": 1034,
+  "title": "1.2.777 \u2014 the bad version of itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.778",
+  "chars": 1120,
+  "title": "1.2.778 \u2014 the shared-error difference"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.779",
+  "chars": 1020,
+  "title": "1.2.779 \u2014 compatible degradations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.780",
+  "chars": 1124,
+  "title": "1.2.780 \u2014 the quality gap inside CFG"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.781",
+  "chars": 1076,
+  "title": "1.2.781 \u2014 disentangled guidance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.782",
+  "chars": 1056,
+  "title": "1.2.782 \u2014 guidance at every noise level"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.783",
+  "chars": 1104,
+  "title": "1.2.783 \u2014 the post-hoc EMA pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.784",
+  "chars": 1042,
+  "title": "1.2.784 \u2014 the learned learning algorithm"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.785",
+  "chars": 929,
+  "title": "1.2.785 \u2014 the truncated loss window"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.786",
+  "chars": 929,
+  "title": "1.2.786 \u2014 the fixed point past the training horizon"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.787",
+  "chars": 867,
+  "title": "1.2.787 \u2014 loop budget as a difficulty measure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.788",
+  "chars": 837,
+  "title": "1.2.788 \u2014 the loop's simplicity bias"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.789",
+  "chars": 834,
+  "title": "1.2.789 \u2014 monotone refinement of the iterate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.790",
+  "chars": 761,
+  "title": "1.2.790 \u2014 the iteration\u2013layer exchange rate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.791",
+  "chars": 999,
+  "title": "1.2.791 \u2014 context-aware decoding"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.792",
+  "chars": 743,
+  "title": "1.2.792 \u2014 the context-free prior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.793",
+  "chars": 647,
+  "title": "1.2.793 \u2014 the context\u2013token PMI"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.794",
+  "chars": 749,
+  "title": "1.2.794 \u2014 the adjustment level"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.795",
+  "chars": 659,
+  "title": "1.2.795 \u2014 the independence cancellation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.796",
+  "chars": 784,
+  "title": "1.2.796 \u2014 the knowledge conflict"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.797",
+  "chars": 720,
+  "title": "1.2.797 \u2014 the entity-swap test"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.798",
+  "chars": 659,
+  "title": "1.2.798 \u2014 the memorization trap"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.799",
+  "chars": 783,
+  "title": "1.2.799 \u2014 the trusted-context presumption"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.800",
+  "chars": 2046,
+  "title": "1.2.800 \u2014 classifier-free guidance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.801",
+  "chars": 1668,
+  "title": "1.2.801 \u2014 the implicit classifier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.802",
+  "chars": 761,
+  "title": "1.2.802 \u2014 the negative prompt"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.803",
+  "chars": 756,
+  "title": "1.2.803 \u2014 the dropped prefix"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.804",
+  "chars": 860,
+  "title": "1.2.804 \u2014 the doubling exchange"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.805",
+  "chars": 724,
+  "title": "1.2.805 \u2014 the validity\u2013quality split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.806",
+  "chars": 740,
+  "title": "1.2.806 \u2014 the zeroed tail"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.807",
+  "chars": 731,
+  "title": "1.2.807 \u2014 entropy without instruction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.808",
+  "chars": 997,
+  "title": "1.2.808 \u2014 contrastive decoding for reasoning"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.809",
+  "chars": 935,
+  "title": "1.2.809 \u2014 the logit-space reformulation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.810",
+  "chars": 843,
+  "title": "1.2.810 \u2014 the ratio form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.811",
+  "chars": 940,
+  "title": "1.2.811 \u2014 the expert\u2013amateur gap"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.812",
+  "chars": 895,
+  "title": "1.2.812 \u2014 the partially-trained amateur"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.813",
+  "chars": 958,
+  "title": "1.2.813 \u2014 the amateur as a prompt state"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.814",
+  "chars": 920,
+  "title": "1.2.814 \u2014 contrastive ranking"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.815",
+  "chars": 847,
+  "title": "1.2.815 \u2014 the error trade"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.816",
+  "chars": 829,
+  "title": "1.2.816 \u2014 the copying reduction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.817",
+  "chars": 1097,
+  "title": "1.2.817 \u2014 virtual logical depth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.818",
+  "chars": 1299,
+  "title": "1.2.818 \u2014 the reuse patterns"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.819",
+  "chars": 1309,
+  "title": "1.2.819 \u2014 the capacity\u2013reasoning split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.820",
+  "chars": 1219,
+  "title": "1.2.820 \u2014 the absorbed-entropy measure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.821",
+  "chars": 1317,
+  "title": "1.2.821 \u2014 the evaluation harness"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.822",
+  "chars": 1294,
+  "title": "1.2.822 \u2014 the task as configuration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.823",
+  "chars": 1281,
+  "title": "1.2.823 \u2014 the three requests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.824",
+  "chars": 1271,
+  "title": "1.2.824 \u2014 the length-normalized choice"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.825",
+  "chars": 1220,
+  "title": "1.2.825 \u2014 the seeded few-shot draw"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.826",
+  "chars": 1179,
+  "title": "1.2.826 \u2014 the decontamination pass"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.827",
+  "chars": 1207,
+  "title": "1.2.827 \u2014 the bootstrap error bar"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.828",
+  "chars": 1322,
+  "title": "1.2.828 \u2014 the differential oracle"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.829",
+  "chars": 1149,
+  "title": "1.2.829 \u2014 the model-written seed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.830",
+  "chars": 1039,
+  "title": "1.2.830 \u2014 type-aware mutation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.831",
+  "chars": 1080,
+  "title": "1.2.831 \u2014 the input contract"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.832",
+  "chars": 1136,
+  "title": "1.2.832 \u2014 the killing requirement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.833",
+  "chars": 1153,
+  "title": "1.2.833 \u2014 the distilled suite"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.834",
+  "chars": 1196,
+  "title": "1.2.834 \u2014 the fallible ground truth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.835",
+  "chars": 1238,
+  "title": "1.2.835 \u2014 the insufficiency reversal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.836",
+  "chars": 1208,
+  "title": "1.2.836 \u2014 the plausibility constraint"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.837",
+  "chars": 1193,
+  "title": "1.2.837 \u2014 the amateur"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.838",
+  "chars": 1109,
+  "title": "1.2.838 \u2014 the failure-mode mirror"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.839",
+  "chars": 1224,
+  "title": "1.2.839 \u2014 distinguishability"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.840",
+  "chars": 1226,
+  "title": "1.2.840 \u2014 the trained amateur"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.841",
+  "chars": 1189,
+  "title": "1.2.841 \u2014 the scale-gap law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.842",
+  "chars": 1119,
+  "title": "1.2.842 \u2014 the less-informed listener"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.843",
+  "chars": 1237,
+  "title": "1.2.843 \u2014 the likelihood trap"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.844",
+  "chars": 1174,
+  "title": "1.2.844 \u2014 conditioning dropout"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.845",
+  "chars": 1161,
+  "title": "1.2.845 \u2014 the missing potential"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.846",
+  "chars": 1151,
+  "title": "1.2.846 \u2014 the negative term"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.847",
+  "chars": 1301,
+  "title": "1.2.847 \u2014 the guidance tradeoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.848",
+  "chars": 1046,
+  "title": "1.2.848 \u2014 the small slice"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.849",
+  "chars": 1565,
+  "title": "1.2.849 \u2014 analog bits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.850",
+  "chars": 1481,
+  "title": "1.2.850 \u2014 self-conditioning"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.851",
+  "chars": 1430,
+  "title": "1.2.851 \u2014 asymmetric time intervals"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.852",
+  "chars": 1466,
+  "title": "1.2.852 \u2014 self-guidance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.853",
+  "chars": 1458,
+  "title": "1.2.853 \u2014 the priced order"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.854",
+  "chars": 1260,
+  "title": "1.2.854 \u2014 the executed verdict"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.855",
+  "chars": 1100,
+  "title": "1.2.855 \u2014 pass@k"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.856",
+  "chars": 1360,
+  "title": "1.2.856 \u2014 the hand-written examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.857",
+  "chars": 1122,
+  "title": "1.2.857 \u2014 the sandbox"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.858",
+  "chars": 1068,
+  "title": "1.2.858 \u2014 the oracle-free choice"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.859",
+  "chars": 1186,
+  "title": "1.2.859 \u2014 the chain decay"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.860",
+  "chars": 1150,
+  "title": "1.2.860 \u2014 the withheld capability"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.861",
+  "chars": 1362,
+  "title": "1.2.861 \u2014 the crowd-written examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.862",
+  "chars": 1324,
+  "title": "1.2.862 \u2014 the translated examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.863",
+  "chars": 1050,
+  "title": "1.2.863 \u2014 the assert diet"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.864",
+  "chars": 1102,
+  "title": "1.2.864 \u2014 the challenge tests"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.865",
+  "chars": 1071,
+  "title": "1.2.865 \u2014 the hard-coded pass"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.866",
+  "chars": 1067,
+  "title": "1.2.866 \u2014 the one-sentence repair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.867",
+  "chars": 1115,
+  "title": "1.2.867 \u2014 the execution gap"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.868",
+  "chars": 1599,
+  "title": "1.2.868 \u2014 the worked examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.869",
+  "chars": 1672,
+  "title": "1.2.869 \u2014 the trained verifier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.870",
+  "chars": 1532,
+  "title": "1.2.870 \u2014 the ranked selection"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.871",
+  "chars": 1522,
+  "title": "1.2.871 \u2014 the token-level judge"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.872",
+  "chars": 1459,
+  "title": "1.2.872 \u2014 the answer-only label"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.873",
+  "chars": 1507,
+  "title": "1.2.873 \u2014 the coverage collapse"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.874",
+  "chars": 1579,
+  "title": "1.2.874 \u2014 the calculator annotation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.875",
+  "chars": 1525,
+  "title": "1.2.875 \u2014 the breadth examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.876",
+  "chars": 1424,
+  "title": "1.2.876 \u2014 the pretraining examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.877",
+  "chars": 1390,
+  "title": "1.2.877 \u2014 the lopsided profile"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.878",
+  "chars": 1254,
+  "title": "1.2.878 \u2014 the chance floor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.879",
+  "chars": 1314,
+  "title": "1.2.879 \u2014 the expert line"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.880",
+  "chars": 1402,
+  "title": "1.2.880 \u2014 the unknowing examined"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.881",
+  "chars": 1392,
+  "title": "1.2.881 \u2014 the contamination audit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.882",
+  "chars": 1268,
+  "title": "1.2.882 \u2014 the paired examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.883",
+  "chars": 1326,
+  "title": "1.2.883 \u2014 the trick solution"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.884",
+  "chars": 3814,
+  "title": "1.2.884 \u2014 the adversarial filter"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.885",
+  "chars": 1339,
+  "title": "1.2.885 \u2014 reporting bias"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.886",
+  "chars": 1371,
+  "title": "1.2.886 \u2014 the matched surface"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.887",
+  "chars": 1296,
+  "title": "1.2.887 \u2014 the pivot word"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.888",
+  "chars": 1261,
+  "title": "1.2.888 \u2014 the convenience choice"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.889",
+  "chars": 1379,
+  "title": "1.2.889 \u2014 the twin schema"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.890",
+  "chars": 1285,
+  "title": "1.2.890 \u2014 the trigger word"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.891",
+  "chars": 1260,
+  "title": "1.2.891 \u2014 the broken twin"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.892",
+  "chars": 1351,
+  "title": "1.2.892 \u2014 the residue release"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.893",
+  "chars": 1441,
+  "title": "1.2.893 \u2014 the wrong-reasons score"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.894",
+  "chars": 1327,
+  "title": "1.2.894 \u2014 the seeded topic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.895",
+  "chars": 1448,
+  "title": "1.2.895 \u2014 the polarity pattern"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.896",
+  "chars": 1250,
+  "title": "1.2.896 \u2014 per-position halting"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.897",
+  "chars": 1048,
+  "title": "1.2.897 \u2014 the ponder time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.898",
+  "chars": 1018,
+  "title": "1.2.898 \u2014 the two-dimensional coordinate embedding"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.899",
+  "chars": 1201,
+  "title": "1.2.899 \u2014 the remainder-weighted state"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.900",
+  "chars": 1307,
+  "title": "1.2.900 \u2014 universality by scalable depth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.901",
+  "chars": 1134,
+  "title": "1.2.901 \u2014 the sharpening trajectory"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.902",
+  "chars": 1411,
+  "title": "1.2.902 \u2014 the Goldilocks zone"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.903",
+  "chars": 1187,
+  "title": "1.2.903 \u2014 the co-evolving benchmark"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.904",
+  "chars": 1166,
+  "title": "1.2.904 \u2014 the zero-shot category split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.905",
+  "chars": 1222,
+  "title": "1.2.905 \u2014 the context-free control"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.906",
+  "chars": 1209,
+  "title": "1.2.906 \u2014 adversarial transfer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.907",
+  "chars": 1187,
+  "title": "1.2.907 \u2014 the generated negative"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.908",
+  "chars": 1261,
+  "title": "1.2.908 \u2014 the failure partition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.909",
+  "chars": 1022,
+  "title": "1.2.909 \u2014 the harvested examination"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.910",
+  "chars": 1059,
+  "title": "1.2.910 \u2014 the tie-credit rubric"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.911",
+  "chars": 1064,
+  "title": "1.2.911 \u2014 the companion corpus"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.912",
+  "chars": 932,
+  "title": "1.2.912 \u2014 coverage without retrievability"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.913",
+  "chars": 1003,
+  "title": "1.2.913 \u2014 the entailment conversion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.914",
+  "chars": 1195,
+  "title": "1.2.914 \u2014 the loop as a dynamical system"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.915",
+  "chars": 1139,
+  "title": "1.2.915 \u2014 the negative diagonal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.916",
+  "chars": 1161,
+  "title": "1.2.916 \u2014 per-sequence depth sampling"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.917",
+  "chars": 1193,
+  "title": "1.2.917 \u2014 the faithful depth sample"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.918",
+  "chars": 1286,
+  "title": "1.2.918 \u2014 the tandem scaling laws"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.919",
+  "chars": 1162,
+  "title": "1.2.919 \u2014 the unified scaling law"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.920",
+  "chars": 1175,
+  "title": "1.2.920 \u2014 the prelude norm"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.921",
+  "chars": 1706,
+  "title": "1.2.921 \u2014 the eight-dimension rubric"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.922",
+  "chars": 1151,
+  "title": "1.2.922 \u2014 the physical feasibility gate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.923",
+  "chars": 1202,
+  "title": "1.2.923 \u2014 structured task reasoning"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.924",
+  "chars": 1409,
+  "title": "1.2.924 \u2014 learnability exposure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.925",
+  "chars": 1206,
+  "title": "1.2.925 \u2014 the gate-conditioned correlation collapse"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.926",
+  "chars": 1220,
+  "title": "1.2.926 \u2014 rank stability with level shift"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.927",
+  "chars": 1413,
+  "title": "1.2.927 \u2014 Pasteur's quadrant"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.928",
+  "chars": 1277,
+  "title": "1.2.928 \u2014 use-inspired basic research"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.929",
+  "chars": 1109,
+  "title": "1.2.929 \u2014 the linear model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.930",
+  "chars": 1094,
+  "title": "1.2.930 \u2014 the renewed compact"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.931",
+  "chars": 1085,
+  "title": "1.2.931 \u2014 The smooth Casselman-Jacquet functors"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.932",
+  "chars": 1012,
+  "title": "1.2.932 \u2014 Stability of the Casselman-Jacquet submodule"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.933",
+  "chars": 931,
+  "title": "1.2.933 \u2014 The seminorm family on the Casselman-Jacquet quotient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.934",
+  "chars": 1036,
+  "title": "1.2.934 \u2014 Surjectivity onto the Casselman-Jacquet quotient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.935",
+  "chars": 914,
+  "title": "1.2.935 \u2014 The Artin-Rees lemma for Casselman-Wallach representations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.936",
+  "chars": 1121,
+  "title": "1.2.936 \u2014 Globalization of the partial Casselman-Jacquet functors"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.937",
+  "chars": 984,
+  "title": "1.2.937 \u2014 Phi^- is Hausdorff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.938",
+  "chars": 1403,
+  "title": "1.2.938 \u2014 The real Bernstein-Zelevinsky filtration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.939",
+  "chars": 1202,
+  "title": "1.2.939 \u2014 The equivariant extension theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.940",
+  "chars": 980,
+  "title": "1.2.940 \u2014 The normal presentation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.941",
+  "chars": 976,
+  "title": "1.2.941 \u2014 Polynomial densities on the fibre"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.942",
+  "chars": 1088,
+  "title": "1.2.942 \u2014 The comparison factor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.943",
+  "chars": 967,
+  "title": "1.2.943 \u2014 Mellin continuation with Nash coefficients"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.944",
+  "chars": 1029,
+  "title": "1.2.944 \u2014 Good parameters"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.945",
+  "chars": 1006,
+  "title": "1.2.945 \u2014 Pole removal along the orbit filtration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.946",
+  "chars": 1007,
+  "title": "1.2.946 \u2014 Coefficient lifting with support"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.947",
+  "chars": 1553,
+  "title": "1.2.947 \u2014 Casselman's comparison theorem at the minimal parabolic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.948",
+  "chars": 1300,
+  "title": "1.2.948 \u2014 The closedness theorem: n^k V is closed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.949",
+  "chars": 1443,
+  "title": "1.2.949 \u2014 The Casselman-Jacquet module: the locally nilpotent part"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.950",
+  "chars": 1451,
+  "title": "1.2.950 \u2014 Exactness of the Casselman-Jacquet functor on the Bruhat sequences"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.951",
+  "chars": 1254,
+  "title": "1.2.951 \u2014 The regular-density form of the cell's Jacquet module"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.952",
+  "chars": 1748,
+  "title": "1.2.952 \u2014 The transversal degree filtration and the Bruhat filtration of I(sigma)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.953",
+  "chars": 1337,
+  "title": "1.2.953 \u2014 The scalar comparison on a nilpotent homogeneous space"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.954",
+  "chars": 1298,
+  "title": "1.2.954 \u2014 Schwartz homology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.955",
+  "chars": 1352,
+  "title": "1.2.955 \u2014 The coinvariant identity for Schwartz functions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.956",
+  "chars": 1647,
+  "title": "1.2.956 \u2014 The category Smod_G and its relatively projective representations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.957",
+  "chars": 1294,
+  "title": "1.2.957 \u2014 Shapiro's lemma for Schwartz homology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.958",
+  "chars": 1466,
+  "title": "1.2.958 \u2014 Tempered vector bundles and their Schwartz sections"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.959",
+  "chars": 1445,
+  "title": "1.2.959 \u2014 Borel's lemma for Schwartz sections"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.960",
+  "chars": 1800,
+  "title": "1.2.960 \u2014 The automatic extension theorems"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.961",
+  "chars": 1490,
+  "title": "1.2.961 \u2014 The vanishing criterion for finite-dimensional representations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.962",
+  "chars": 1197,
+  "title": "1.2.962 \u2014 The generalized Jacquet modules"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.963",
+  "chars": 1328,
+  "title": "1.2.963 \u2014 The Bruhat filtration by support"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.964",
+  "chars": 1272,
+  "title": "1.2.964 \u2014 The orbitwise model"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.965",
+  "chars": 1232,
+  "title": "1.2.965 \u2014 The pairing integral's meromorphic continuation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.966",
+  "chars": 1170,
+  "title": "1.2.966 \u2014 The deformation and pole removal"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.967",
+  "chars": 1175,
+  "title": "1.2.967 \u2014 The nonvanishing criterion"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.968",
+  "chars": 1078,
+  "title": "1.2.968 \u2014 The generalized twisting functor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.969",
+  "chars": 1142,
+  "title": "1.2.969 \u2014 The successive-quotient theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.970",
+  "chars": 1156,
+  "title": "1.2.970 \u2014 The dual transport"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.971",
+  "chars": 1173,
+  "title": "1.2.971 \u2014 The Whittaker dimension formulas"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.972",
+  "chars": 1208,
+  "title": "1.2.972 \u2014 The finite-dimensional collapse"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.973",
+  "chars": 1249,
+  "title": "1.2.973 \u2014 The polynomial-density characterization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.974",
+  "chars": 1318,
+  "title": "1.2.974 \u2014 Schwartz functions on a Nash manifold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.975",
+  "chars": 1259,
+  "title": "1.2.975 \u2014 Tempered functions on a Nash manifold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.976",
+  "chars": 1251,
+  "title": "1.2.976 \u2014 Generalized Schwartz functions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.977",
+  "chars": 1375,
+  "title": "1.2.977 \u2014 The restricted topology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.978",
+  "chars": 1321,
+  "title": "1.2.978 \u2014 Nash differential operators"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.979",
+  "chars": 1340,
+  "title": "1.2.979 \u2014 Extension by zero of Schwartz functions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.980",
+  "chars": 1360,
+  "title": "1.2.980 \u2014 The characterization of Schwartz functions on an open subset"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.981",
+  "chars": 1348,
+  "title": "1.2.981 \u2014 The tempered partition of unity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.982",
+  "chars": 1304,
+  "title": "1.2.982 \u2014 Extension from closed Nash submanifolds"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.983",
+  "chars": 1452,
+  "title": "1.2.983 \u2014 The filtration of supported generalized sections"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.984",
+  "chars": 1294,
+  "title": "1.2.984 \u2014 The Nash tubular neighborhood"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.985",
+  "chars": 1184,
+  "title": "1.2.985 \u2014 The four canonical globalizations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.986",
+  "chars": 1246,
+  "title": "1.2.986 \u2014 The unitarity problem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.987",
+  "chars": 1151,
+  "title": "1.2.987 \u2014 Casselman-Wallach norm canonicity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.988",
+  "chars": 1260,
+  "title": "1.2.988 \u2014 The sequence-space globalizations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.989",
+  "chars": 1103,
+  "title": "1.2.989 \u2014 Real parabolic induction in the compact picture"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.990",
+  "chars": 1208,
+  "title": "1.2.990 \u2014 The measurable complex partial flag variety"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.991",
+  "chars": 1088,
+  "title": "1.2.991 \u2014 The maximal Hausdorff quotient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.992",
+  "chars": 1199,
+  "title": "1.2.992 \u2014 Cohomological parabolic induction, the maximal form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.993",
+  "chars": 1229,
+  "title": "1.2.993 \u2014 The dominance transfer theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.994",
+  "chars": 1191,
+  "title": "1.2.994 \u2014 Serre duality for Dolbeault cohomology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.995",
+  "chars": 1218,
+  "title": "1.2.995 \u2014 Cohomological induction with compact supports, the minimal form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.996",
+  "chars": 1430,
+  "title": "1.2.996 \u2014 Invariant Hermitian forms as cohomology classes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.997",
+  "chars": 1239,
+  "title": "1.2.997 \u2014 The relative Schwartz space and tempered distributions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.998",
+  "chars": 1421,
+  "title": "1.2.998 \u2014 Tempered distributions supported on a submanifold, and the transversal degree"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.999",
+  "chars": 1271,
+  "title": "1.2.999 \u2014 The stratification filtration and its graded object"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1000",
+  "chars": 1242,
+  "title": "1.2.1000 \u2014 The Bruhat filtration of the smooth principal series"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1001",
+  "chars": 1182,
+  "title": "1.2.1001 \u2014 The graded pieces over a Bruhat cell"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1002",
+  "chars": 1290,
+  "title": "1.2.1002 \u2014 The twisted regular representation and its homology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1003",
+  "chars": 1136,
+  "title": "1.2.1003 \u2014 The dual vanishing and the one-dimensional Whittaker homology"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1004",
+  "chars": 1355,
+  "title": "1.2.1004 \u2014 Whittaker vectors for smooth principal series"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1005",
+  "chars": 1226,
+  "title": "1.2.1005 \u2014 The restriction isomorphism to the open cell"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1006",
+  "chars": 1236,
+  "title": "1.2.1006 \u2014 The sheaf of Whittaker vectors and the holomorphic continuation of Jacquet integrals"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1007",
+  "chars": 1229,
+  "title": "1.2.1007 \u2014 The Whittaker functor and its exactness"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1008",
+  "chars": 893,
+  "title": "Concept: Casselman's comparison theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1009",
+  "chars": 939,
+  "title": "Concept: the two canonical"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1010",
+  "chars": 881,
+  "title": "Concept: the minimal-globalization"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1011",
+  "chars": 824,
+  "title": "Concept: the reduction between"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1012",
+  "chars": 896,
+  "title": "Concept: the principal-series"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1013",
+  "chars": 855,
+  "title": "Concept: generalized principal series"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1014",
+  "chars": 884,
+  "title": "Concept: the u-homology as a"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1015",
+  "chars": 954,
+  "title": "Concept: the remark's scope \u2014 what"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1016",
+  "chars": 1053,
+  "title": "Concept: the unpublished theorem's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1017",
+  "chars": 1088,
+  "title": "Concept: the Casselman-Wallach"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1018",
+  "chars": 958,
+  "title": "Concept: the maximal globalization,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1019",
+  "chars": 1055,
+  "title": "Concept: the minimal globalization,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1020",
+  "chars": 1046,
+  "title": "Concept: goodness \u2014 the property of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1021",
+  "chars": 971,
+  "title": "Concept: the automatic continuity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1022",
+  "chars": 957,
+  "title": "Concept: moderate growth and the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1023",
+  "chars": 1036,
+  "title": "Concept: the theorem's nonlinear"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1024",
+  "chars": 989,
+  "title": "Concept: the theory of the leading"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1025",
+  "chars": 1125,
+  "title": "Concept: the Plancherel chapter and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1026",
+  "chars": 1025,
+  "title": "Concept: ordered exponential"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1027",
+  "chars": 974,
+  "title": "Concept: Malcev bases, strong and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1028",
+  "chars": 899,
+  "title": "Concept: the polynomial ring P(N) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1029",
+  "chars": 954,
+  "title": "Concept: Kirillov theory \u2014 the orbit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1030",
+  "chars": 892,
+  "title": "Concept: the parametrization of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1031",
+  "chars": 975,
+  "title": "Concept: rational structures and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1032",
+  "chars": 988,
+  "title": "Concept: the Plancherel formula and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1033",
+  "chars": 850,
+  "title": "Concept: the projected second volume"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1034",
+  "chars": 971,
+  "title": "Concept: moderate growth, the paper's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1035",
+  "chars": 971,
+  "title": "Concept: the Harish-Chandra"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1036",
+  "chars": 1146,
+  "title": "Concept: readability \u2014 a Harish-"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1037",
+  "chars": 1175,
+  "title": "Concept: the n-adic completion and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1038",
+  "chars": 1070,
+  "title": "Concept: the large G-extension \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1039",
+  "chars": 1090,
+  "title": "Concept: the small G-extension and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1040",
+  "chars": 1406,
+  "title": "Concept: Frobenius extensions \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1041",
+  "chars": 1050,
+  "title": "Concept: regularity \u2014 the predicate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1042",
+  "chars": 1742,
+  "title": "Concept: the main theorem \u2014 every"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1043",
+  "chars": 1247,
+  "title": "Concept: the matrix-coefficient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1044",
+  "chars": 1130,
+  "title": "Concept: the asymptotic expansion of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1045",
+  "chars": 1153,
+  "title": "Concept: a real reductive group, the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1046",
+  "chars": 1020,
+  "title": "Concept: norms on a real reductive"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1047",
+  "chars": 1092,
+  "title": "Concept: the Jacquet module of an"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1048",
+  "chars": 1128,
+  "title": "Concept: the embedding coresolution \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1049",
+  "chars": 1118,
+  "title": "Concept: the asymptotic arc of matrix"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1050",
+  "chars": 1120,
+  "title": "Concept: finite generation and finite"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1051",
+  "chars": 1115,
+  "title": "Concept: the duality properties of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1052",
+  "chars": 1136,
+  "title": "Concept: the Langlands classification"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1053",
+  "chars": 1102,
+  "title": "Concept: the fundamental series \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1054",
+  "chars": 1324,
+  "title": "Concept: the two-volume design \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1055",
+  "chars": 1473,
+  "title": "Concept: Osborne's conjecture \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1056",
+  "chars": 1322,
+  "title": "Concept: the vanishing theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1057",
+  "chars": 980,
+  "title": "Concept: the homology groups are"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1058",
+  "chars": 1191,
+  "title": "Concept: finite generation over"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1059",
+  "chars": 1237,
+  "title": "Concept: the [n]-part of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1060",
+  "chars": 1162,
+  "title": "Concept: Frobenius reciprocity \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1061",
+  "chars": 969,
+  "title": "Concept: the descent of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1062",
+  "chars": 1068,
+  "title": "Concept: coherent continuation \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1063",
+  "chars": 989,
+  "title": "Concept: the Cartan form of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1064",
+  "chars": 1199,
+  "title": "Concept: leading exponents"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1065",
+  "chars": 949,
+  "title": "Concept: property (n) for a pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1066",
+  "chars": 1461,
+  "title": "Concept: the Artin-Rees property"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1067",
+  "chars": 835,
+  "title": "Concept: the descent to small"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1068",
+  "chars": 913,
+  "title": "Concept: property (n) for"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1069",
+  "chars": 1172,
+  "title": "Concept: the restriction of an"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1070",
+  "chars": 1133,
+  "title": "Concept: the filtered ring \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1071",
+  "chars": 1210,
+  "title": "Concept: completion with respect"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1072",
+  "chars": 1089,
+  "title": "Concept: the associated graded"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1073",
+  "chars": 1002,
+  "title": "Concept: the Noetherian graded"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1074",
+  "chars": 1202,
+  "title": "Concept: finite generation over"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1075",
+  "chars": 1162,
+  "title": "Concept: the restriction to n \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1076",
+  "chars": 1151,
+  "title": "Concept: the k-roots \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1077",
+  "chars": 964,
+  "title": "Concept: the relative Weyl group \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1078",
+  "chars": 1133,
+  "title": "Concept: quasi-closed sets of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1079",
+  "chars": 947,
+  "title": "Concept: the product decomposition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1080",
+  "chars": 911,
+  "title": "Concept: Levi decompositions over"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1081",
+  "chars": 946,
+  "title": "Concept: conjugacy over k \u2014 Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1082",
+  "chars": 920,
+  "title": "Concept: the standard parabolic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1083",
+  "chars": 912,
+  "title": "Concept: the Bruhat decomposition"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1084",
+  "chars": 875,
+  "title": "Concept: the maximal split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1085",
+  "chars": 986,
+  "title": "Concept: the relative diagram"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1086",
+  "chars": 1318,
+  "title": "Concept: the algebraic complete"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1087",
+  "chars": 1282,
+  "title": "Concept: the globalization functor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1088",
+  "chars": 1115,
+  "title": "Concept: formal Verma modules and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1089",
+  "chars": 1485,
+  "title": "Concept: the homological"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1090",
+  "chars": 1234,
+  "title": "Concept: the comparison conjecture"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1091",
+  "chars": 1134,
+  "title": "Concept: the spectral"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1092",
+  "chars": 1463,
+  "title": "Concept: the canonical"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1093",
+  "chars": 1121,
+  "title": "Concept: exactness of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1094",
+  "chars": 1078,
+  "title": "Concept: the pairing on highest"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1095",
+  "chars": 1200,
+  "title": "Concept: homogeneity and the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1096",
+  "chars": 1173,
+  "title": "Concept: the twisted Jacquet"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1097",
+  "chars": 1180,
+  "title": "Concept: transitivity of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1098",
+  "chars": 1199,
+  "title": "Concept: the counter-example at"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1099",
+  "chars": 888,
+  "title": "Concept: the association of the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1100",
+  "chars": 977,
+  "title": "Concept: the association transfer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1101",
+  "chars": 743,
+  "title": "Concept: Newman's inequality \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1102",
+  "chars": 797,
+  "title": "Concept: the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1103",
+  "chars": 916,
+  "title": "Concept: ergodicity and the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1104",
+  "chars": 752,
+  "title": "Concept: the Poisson limit theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1105",
+  "chars": 868,
+  "title": "Concept: the first-order law of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1106",
+  "chars": 767,
+  "title": "Concept: the Airy_2 maximum bounds"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1107",
+  "chars": 851,
+  "title": "Concept: Cola DLM \u2014 the continuous"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1108",
+  "chars": 822,
+  "title": "Concept: latent prior transport \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1109",
+  "chars": 802,
+  "title": "Concept: the Text VAE \u2014 Paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1110",
+  "chars": 814,
+  "title": "Concept: the block-causal latent"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1111",
+  "chars": 874,
+  "title": "Concept: the unified Markov-path"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1112",
+  "chars": 872,
+  "title": "Concept: the ELBO decomposition \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1113",
+  "chars": 801,
+  "title": "Concept: the total statistical"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1114",
+  "chars": 901,
+  "title": "Concept: the three governing"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1115",
+  "chars": 883,
+  "title": "Concept: the likelihood-generation"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1116",
+  "chars": 860,
+  "title": "Concept: joint latent evolution \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1117",
+  "chars": 867,
+  "title": "Concept: the optimal-timeshift"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1118",
+  "chars": 821,
+  "title": "Concept: clean condition repaint \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1119",
+  "chars": 818,
+  "title": "Concept: latent compression and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1120",
+  "chars": 627,
+  "title": "Concept: the log-rank conjecture \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1121",
+  "chars": 752,
+  "title": "Concept: deterministic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1122",
+  "chars": 677,
+  "title": "Concept: monochromatic rectangle"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1123",
+  "chars": 856,
+  "title": "Concept: the square-root barrier \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1124",
+  "chars": 903,
+  "title": "Concept: the Rademacher stability"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1125",
+  "chars": 958,
+  "title": "Concept: biased KL-stable sign"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1126",
+  "chars": 866,
+  "title": "Concept: one-sided"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1127",
+  "chars": 970,
+  "title": "Concept: the distributional trace"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1128",
+  "chars": 1039,
+  "title": "Concept: the Boolean cubic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1129",
+  "chars": 1041,
+  "title": "Concept: bulk singular-vector"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1130",
+  "chars": 1055,
+  "title": "Concept: hollow quadratic slices \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1131",
+  "chars": 1084,
+  "title": "Concept: the degree-2 Gaussian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1132",
+  "chars": 638,
+  "title": "Concept: the null-cone reduced"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1133",
+  "chars": 620,
+  "title": "Concept: the gravitational clock"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1134",
+  "chars": 537,
+  "title": "Concept: the corner boost charge"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1135",
+  "chars": 586,
+  "title": "Concept: the reduced Hamiltonian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1136",
+  "chars": 576,
+  "title": "Concept: the algebra of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1137",
+  "chars": 615,
+  "title": "Concept: the type I factor \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1138",
+  "chars": 599,
+  "title": "Concept: absolute convergence of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1139",
+  "chars": 548,
+  "title": "Concept: the graviton pair"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1140",
+  "chars": 687,
+  "title": "Concept: finite-dimensionality"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1141",
+  "chars": 558,
+  "title": "Concept: the Lorentzian trace"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1142",
+  "chars": 640,
+  "title": "Concept: the logarithmic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1143",
+  "chars": 689,
+  "title": "Concept: null states and spatial"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1144",
+  "chars": 594,
+  "title": "Concept: the semiclassical"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1145",
+  "chars": 711,
+  "title": "Concept: the JT prologue contrast"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1146",
+  "chars": 700,
+  "title": "Concept: conditional separation \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1147",
+  "chars": 767,
+  "title": "Concept: the Gaussian sign"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1148",
+  "chars": 776,
+  "title": "Concept: certified routing. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1149",
+  "chars": 649,
+  "title": "Concept: residual contrasts \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1150",
+  "chars": 630,
+  "title": "Concept: paired differences \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1151",
+  "chars": 629,
+  "title": "Concept: one-sided Gaussian PRDS."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1152",
+  "chars": 653,
+  "title": "Concept: the boundary obstruction."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1153",
+  "chars": 640,
+  "title": "Concept: the minimax price of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1154",
+  "chars": 642,
+  "title": "Concept: direct weighted BH fails"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1155",
+  "chars": 635,
+  "title": "Concept: the exact-calibrated"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1156",
+  "chars": 591,
+  "title": "1.2.1156 \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1157",
+  "chars": 553,
+  "title": "1.2.1157 \u2014 the Lean-status"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1158",
+  "chars": 612,
+  "title": "1.2.1158 \u2014 the publication"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1159",
+  "chars": 594,
+  "title": "1.2.1159 \u2014 the three-column"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1160",
+  "chars": 567,
+  "title": "1.2.1160 \u2014 provisional Lean"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1161",
+  "chars": 561,
+  "title": "1.2.1161 \u2014 the Steinke\u2013"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1162",
+  "chars": 617,
+  "title": "1.2.1162 \u2014 N\u00e9meth\u2013Seberry\u2013Shu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1163",
+  "chars": 655,
+  "title": "1.2.1163 \u2014 the Erd\u0151s 607 line"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1164",
+  "chars": 611,
+  "title": "1.2.1164 \u2014 Johnson's Pfaffian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1165",
+  "chars": 580,
+  "title": "1.2.1165 \u2014 the Kauers\u2013"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1166",
+  "chars": 582,
+  "title": "1.2.1166 \u2014 Burstein's A218225"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1167",
+  "chars": 714,
+  "title": "1.2.1167 \u2014 Li's coefficient"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1168",
+  "chars": 541,
+  "title": "1.2.1168 \u2014 Spivey's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1169",
+  "chars": 586,
+  "title": "1.2.1169 \u2014 Batista's Egyptian"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1170",
+  "chars": 669,
+  "title": "1.2.1170 \u2014 Nathanson's Sidon"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1171",
+  "chars": 738,
+  "title": "1.2.1171 \u2014 Graffiti.pc 318:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1172",
+  "chars": 624,
+  "title": "1.2.1172 \u2014 the agnostic VC"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1173",
+  "chars": 641,
+  "title": "1.2.1173 \u2014 the permanent-graph"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1174",
+  "chars": 599,
+  "title": "1.2.1174 \u2014 the bounded-"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1175",
+  "chars": 516,
+  "title": "1.2.1175 \u2014 the Erd\u0151s\u2013Sauer"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1176",
+  "chars": 507,
+  "title": "1.2.1176 \u2014 the Bollob\u00e1s\u2013"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1177",
+  "chars": 446,
+  "title": "1.2.1177 \u2014 the Erd\u0151s"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1178",
+  "chars": 411,
+  "title": "1.2.1178 \u2014 the Erd\u0151s\u2013Oler log"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1179",
+  "chars": 775,
+  "title": "1.2.1179 \u2014 the lonely-runner"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1180",
+  "chars": 413,
+  "title": "1.2.1180 \u2014 the L\u00fcroth family"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1181",
+  "chars": 433,
+  "title": "1.2.1181 \u2014 the D'Arcais"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1182",
+  "chars": 402,
+  "title": "1.2.1182 \u2014 the Pantone\u2013B\u00f3na"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1183",
+  "chars": 395,
+  "title": "1.2.1183 \u2014 the Ferreira\u2013Simon"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1184",
+  "chars": 491,
+  "title": "1.2.1184 \u2014 the circular-"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1185",
+  "chars": 360,
+  "title": "1.2.1185 \u2014 the Athanasiadis\u2013"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1186",
+  "chars": 343,
+  "title": "1.2.1186 \u2014 the Alexandersson"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1187",
+  "chars": 385,
+  "title": "1.2.1187 \u2014 the Gawron\u2013Ulas"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1188",
+  "chars": 275,
+  "title": "1.2.1188 \u2014 the CUT family"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1189",
+  "chars": 468,
+  "title": "1.2.1189 \u2014 the Ferroni-school"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1190",
+  "chars": 767,
+  "title": "1.2.1190 \u2014 doc-depth graph"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1191",
+  "chars": 680,
+  "title": "1.2.1191 \u2014 doc-depth number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1192",
+  "chars": 599,
+  "title": "1.2.1192 \u2014 doc-depth algebraic"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1193",
+  "chars": 837,
+  "title": "Concept: the worst-case FDR \u2014 the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1194",
+  "chars": 919,
+  "title": "Concept: the slowly decaying"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1195",
+  "chars": 1042,
+  "title": "Concept: the dimension-free"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1196",
+  "chars": 1050,
+  "title": "Concept: the truncated Hermite"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1197",
+  "chars": 987,
+  "title": "Concept: the common fluctuation \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1198",
+  "chars": 879,
+  "title": "Concept: the dyadic threshold"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1199",
+  "chars": 1105,
+  "title": "Concept: the variance split \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1200",
+  "chars": 1075,
+  "title": "Concept: the scope boundary \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1201",
+  "chars": 1012,
+  "title": "Concept: the conservative"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
-  "chars": 7246,
+  "chars": 12933,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
  },
  {
@@ -4750,13 +7885,73 @@
   "title": "Foundation: property-based testing. A"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.3.371",
+  "chars": 837,
+  "title": "Foundation: the Kullback-Leibler"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.372",
+  "chars": 743,
+  "title": "Foundation: flow matching. A way of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.373",
+  "chars": 530,
+  "title": "Defined word: de-linguistified. The"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.374",
+  "chars": 850,
+  "title": "1.3.374 \u2014 RASP-L"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.375",
+  "chars": 934,
+  "title": "1.3.375 \u2014 first strings"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.376",
+  "chars": 757,
+  "title": "1.3.376 \u2014 fixed-point iteration"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.377",
+  "chars": 521,
+  "title": "1.3.377 \u2014 pointwise mutual information"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.378",
+  "chars": 578,
+  "title": "1.3.378 \u2014 Bayes' rule"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.379",
+  "chars": 784,
+  "title": "1.3.379 \u2014 set cover"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.380",
+  "chars": 1116,
+  "title": "1.3.380 \u2014 the score"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.381",
+  "chars": 993,
+  "title": "1.3.381 \u2014 the bit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.3.382",
+  "chars": 1117,
+  "title": "1.3.382 \u2014 association"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 52519,
+  "chars": 100875,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 68493,
+  "chars": 160296,
   "title": "Registry: True"
  },
  {
@@ -4766,7 +7961,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 90366,
+  "chars": 255625,
   "title": "Registry: Unknown"
  },
  {
@@ -4786,27 +7981,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 115622,
+  "chars": 180427,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 21809,
+  "chars": 22577,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.4",
-  "chars": 14525,
+  "chars": 46170,
   "title": "Area: Reference material \u2014 foundations, defined words, standoff companions"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 52803,
+  "chars": 142294,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 69209,
+  "chars": 161073,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -7103,5 +10298,2975 @@
   "coordinate": "1.1.1/1.1.1/59.3.1",
   "chars": 1348,
   "title": "Standoff references \u2014 Paper 041 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.1",
+  "chars": 4329,
+  "title": "Chapter 60 \u2014 Paper 042: LoopCoder-v2 \u2014 Only Loop Once (Yang et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.2",
+  "chars": 3043,
+  "title": "THE WORK. Jian Yang, Shawn Guo, Wei"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.3",
+  "chars": 2228,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.4",
+  "chars": 2259,
+  "title": "CAVEATS ON THIS FILING. (i) The R = 4"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.5",
+  "chars": 2353,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.1.6",
+  "chars": 1662,
+  "title": "AUTHOR CHECK 50 (charter rule 15) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.2.1",
+  "chars": 1867,
+  "title": "The standoff \u2014 Paper 042 (Chapter 60) against the book"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.2.2",
+  "chars": 1695,
+  "title": "Neighbours weighed and held apart, as"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/60.3.1",
+  "chars": 1432,
+  "title": "Standoff references \u2014 Paper 042 stands on these foundations"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.1",
+  "chars": 4786,
+  "title": "Chapter 61 \u2014 Paper 043: Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers (Fan, "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.2",
+  "chars": 3077,
+  "title": "THE WORK. Ying Fan (University of"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.3",
+  "chars": 2232,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.4",
+  "chars": 1776,
+  "title": "CAVEATS ON THIS FILING. (i) Table 3's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.5",
+  "chars": 2328,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.1.6",
+  "chars": 2198,
+  "title": "AUTHOR CHECK 51 (charter rule 15) \u2014"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.2.1",
+  "chars": 1895,
+  "title": "61.2.1 \u2014 The standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.2.2",
+  "chars": 1552,
+  "title": "61.2.2 \u2014 Neighbouring claims, held apart"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/61.3.1",
+  "chars": 1129,
+  "title": "61.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.1",
+  "chars": 5649,
+  "title": "Chapter 62 \u2014 Paper 044: Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Re"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.2",
+  "chars": 4237,
+  "title": "THE WORK. Hanwen Du, Yuxin Dong and Xia"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.3",
+  "chars": 2209,
+  "title": "THE HOUSE CHECK (run by Emise"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.4",
+  "chars": 1992,
+  "title": "CAVEATS ON THIS FILING. (i) Appendix"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.5",
+  "chars": 2213,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER. Q210:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.1.6",
+  "chars": 1755,
+  "title": "AUTHOR CHECK 52 (charter rule 15) \u2014 Du,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.2.1",
+  "chars": 1942,
+  "title": "62.2.1 \u2014 The standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.2.2",
+  "chars": 2324,
+  "title": "62.2.2 \u2014 Neighbouring claims, held apart"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/62.3.1",
+  "chars": 1449,
+  "title": "62.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.1",
+  "chars": 3626,
+  "title": "Chapter 63 \u2014 Paper 045: LaDiR (Kang, Zhang, Kuang, Majamaki, Jaitly, Ma & Qin)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.2",
+  "chars": 4765,
+  "title": "THE WORK. Haoqiang Kang, Yizhe Zhang,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.3",
+  "chars": 1724,
+  "title": "THE HOUSE CHECK (charter rule 10: check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.4",
+  "chars": 2978,
+  "title": "CAVEATS ON THIS FILING. (i) Table 1's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.5",
+  "chars": 2427,
+  "title": "QUESTIONS OPENED AT THIS CHAPTER. Q214:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.1.6",
+  "chars": 1450,
+  "title": "AUTHOR CHECK 53 (charter rule 15: check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.2.1",
+  "chars": 1742,
+  "title": "63.2.1 \u2014 The standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.2.2",
+  "chars": 2868,
+  "title": "NEIGHBOURING CLAIMS HELD APART."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/63.3.1",
+  "chars": 1621,
+  "title": "63.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.1",
+  "chars": 3959,
+  "title": "Chapter 64 \u2014 Paper 046: LT-Tuning (Liu, Min & Cheng)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.2",
+  "chars": 4925,
+  "title": "THE WORK. Weihao Liu, Dehai Min and Lu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.3",
+  "chars": 2138,
+  "title": "THE HOUSE CHECK \u2014 the paper's printed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.4",
+  "chars": 2894,
+  "title": "CAVEATS. (i) Table 1's 3B Soft-Thinking"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.5",
+  "chars": 2130,
+  "title": "QUESTIONS. Q218, the placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.1.6",
+  "chars": 1791,
+  "title": "AUTHOR CHECK #54 \u2014 NO EVIDENCE FOUND."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.2.1",
+  "chars": 1502,
+  "title": "64.2.1 \u2014 The standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.2.2",
+  "chars": 2385,
+  "title": "NEIGHBOURING CLAIMS HELD APART."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/64.3.1",
+  "chars": 1227,
+  "title": "64.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.1",
+  "chars": 4116,
+  "title": "Chapter 65 \u2014 Paper 047: RLTT (Williams & Tureci)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.2",
+  "chars": 4627,
+  "title": "THE WORK. Jonathan Williams and Esin"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.3",
+  "chars": 1757,
+  "title": "THE HOUSE CHECK \u2014 the paper's printed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.4",
+  "chars": 2959,
+  "title": "CAVEATS. (i) Appendix A.6's prose"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.5",
+  "chars": 2251,
+  "title": "QUESTIONS. Q222, the credit-truth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.1.6",
+  "chars": 1866,
+  "title": "AUTHOR CHECK #55 \u2014 NO EVIDENCE FOUND."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.2.1",
+  "chars": 1631,
+  "title": "65.2.1 \u2014 The standoff"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.2.2",
+  "chars": 2473,
+  "title": "NEIGHBOURING CLAIMS HELD APART."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/65.3.1",
+  "chars": 1224,
+  "title": "65.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.1",
+  "chars": 4146,
+  "title": "Chapter 66 \u2014 Paper 048: Scaling up Test-Time Compute with Latent Reasoning (Geiping et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.2",
+  "chars": 1667,
+  "title": "66.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.3",
+  "chars": 2656,
+  "title": "THE HOUSE CHECK \u2014 the paper's printed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.4",
+  "chars": 2462,
+  "title": "66.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.5",
+  "chars": 2682,
+  "title": "QUESTIONS. Q226, the halting-truth"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.1.6",
+  "chars": 1652,
+  "title": "AUTHOR CHECK #56 \u2014 NO EVIDENCE FOUND."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.2.1",
+  "chars": 1524,
+  "title": "66.2.1 \u2014 The ground arrives last"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.2.2",
+  "chars": 3745,
+  "title": "66.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/66.3.1",
+  "chars": 1496,
+  "title": "66.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.1",
+  "chars": 2727,
+  "title": "Chapter 67 \u2014 Paper 049: Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.2",
+  "chars": 1624,
+  "title": "67.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.3",
+  "chars": 1583,
+  "title": "THE HOUSE CHECK \u2014 the survey's printed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.4",
+  "chars": 1529,
+  "title": "67.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.5",
+  "chars": 2512,
+  "title": "QUESTIONS. Q230, the taxonomy"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.1.6",
+  "chars": 1675,
+  "title": "AUTHOR CHECK #57 \u2014 NO EVIDENCE FOUND."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.2.1",
+  "chars": 2127,
+  "title": "67.2.1 \u2014 The map is older than the territory"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.2.2",
+  "chars": 2633,
+  "title": "67.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/67.3.1",
+  "chars": 1329,
+  "title": "67.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.1",
+  "chars": 3066,
+  "title": "Chapter 68 \u2014 Paper 050: Looped Transformers for Length Generalization (Fan et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.2",
+  "chars": 1532,
+  "title": "68.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.3",
+  "chars": 2288,
+  "title": "THE HOUSE CHECK \u2014 the paper's printed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.4",
+  "chars": 1732,
+  "title": "68.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.5",
+  "chars": 1746,
+  "title": "QUESTIONS. Q234, the confidence-without-"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.1.6",
+  "chars": 1823,
+  "title": "AUTHOR CHECK #58 \u2014 NO EVIDENCE FOUND OF"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.2.1",
+  "chars": 1587,
+  "title": "68.2.1 \u2014 The ancestor filed after the descendant"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.2.2",
+  "chars": 2224,
+  "title": "68.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/68.3.1",
+  "chars": 1176,
+  "title": "68.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.1",
+  "chars": 3031,
+  "title": "Chapter 69 \u2014 Paper 051: Defining the mathematical family tree with a minimal programming language (Tegmark)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.2",
+  "chars": 2102,
+  "title": "69.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.3",
+  "chars": 3013,
+  "title": "THE HOUSE CHECK \u2014 the strings executed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.4",
+  "chars": 2835,
+  "title": "69.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.5",
+  "chars": 1743,
+  "title": "QUESTIONS. Q238, the normal-form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.1.6",
+  "chars": 1819,
+  "title": "AUTHOR CHECK #59 \u2014 NO EVIDENCE FOUND."
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.2.1",
+  "chars": 1495,
+  "title": "69.2.1 \u2014 The map compiled from the territory"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.2.2",
+  "chars": 2366,
+  "title": "69.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/69.3.1",
+  "chars": 1560,
+  "title": "69.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.1",
+  "chars": 2821,
+  "title": "Chapter 70 \u2014 Paper 052: AIME 2025 (OpenCompass)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.2",
+  "chars": 1473,
+  "title": "70.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.3",
+  "chars": 3310,
+  "title": "70.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.4",
+  "chars": 1874,
+  "title": "70.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.5",
+  "chars": 2307,
+  "title": "70.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.1.6",
+  "chars": 1492,
+  "title": "70.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.2.1",
+  "chars": 1609,
+  "title": "70.2.1 \u2014 The instrument filed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.2.2",
+  "chars": 3183,
+  "title": "70.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/70.3.1",
+  "chars": 1445,
+  "title": "70.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.1",
+  "chars": 3146,
+  "title": "Chapter 71 \u2014 Paper 053: Qwen3 Technical Report (Qwen Team)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.2",
+  "chars": 1509,
+  "title": "71.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.3",
+  "chars": 3229,
+  "title": "71.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.4",
+  "chars": 3197,
+  "title": "71.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.5",
+  "chars": 2600,
+  "title": "71.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.1.6",
+  "chars": 1538,
+  "title": "71.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.2.1",
+  "chars": 2209,
+  "title": "71.2.1 \u2014 The substrate describing itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.2.2",
+  "chars": 4481,
+  "title": "71.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/71.3.1",
+  "chars": 1265,
+  "title": "71.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.1",
+  "chars": 3385,
+  "title": "Chapter 72 \u2014 Paper 054: ALW: Adaptive Layer-Wise Contrastive Decoding (Zhou, Zhou, Zhang, Li & Zhang)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.2",
+  "chars": 1888,
+  "title": "72.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.3",
+  "chars": 3147,
+  "title": "72.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.4",
+  "chars": 3240,
+  "title": "72.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.5",
+  "chars": 3012,
+  "title": "72.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.1.6",
+  "chars": 1330,
+  "title": "72.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.2.1",
+  "chars": 2609,
+  "title": "72.2.1 \u2014 The axis rotates"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.2.2",
+  "chars": 3817,
+  "title": "72.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/72.3.1",
+  "chars": 1618,
+  "title": "72.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.1",
+  "chars": 3746,
+  "title": "Chapter 73 \u2014 Paper 055: Scaling Latent Reasoning via Looped Language Models (Zhu, Wang, Hua, Zhang, Li, Que, W"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.2",
+  "chars": 2830,
+  "title": "73.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.3",
+  "chars": 2700,
+  "title": "73.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.4",
+  "chars": 3644,
+  "title": "73.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.5",
+  "chars": 5754,
+  "title": "73.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.1.6",
+  "chars": 1313,
+  "title": "73.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.2.1",
+  "chars": 2218,
+  "title": "73.2.1 \u2014 The axis gets its instruments"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.2.2",
+  "chars": 3803,
+  "title": "73.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/73.3.1",
+  "chars": 2808,
+  "title": "73.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.1",
+  "chars": 3827,
+  "title": "Chapter 74 \u2014 Paper 056: DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models (Chu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.2",
+  "chars": 1721,
+  "title": "74.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.3",
+  "chars": 2896,
+  "title": "74.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.4",
+  "chars": 2527,
+  "title": "74.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.5",
+  "chars": 2789,
+  "title": "74.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.1.6",
+  "chars": 1322,
+  "title": "74.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.2.1",
+  "chars": 1585,
+  "title": "74.2.1 \u2014 The amateur, found inside"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.2.2",
+  "chars": 1644,
+  "title": "74.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/74.3.1",
+  "chars": 3150,
+  "title": "74.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.1",
+  "chars": 3139,
+  "title": "Chapter 75 \u2014 Paper 057: OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.2",
+  "chars": 2947,
+  "title": "75.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.3",
+  "chars": 3782,
+  "title": "75.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.4",
+  "chars": 3236,
+  "title": "75.1.4 \u2014 Caveats and the state of the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.5",
+  "chars": 3199,
+  "title": "75.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.1.6",
+  "chars": 1796,
+  "title": "75.1.6 \u2014 Author check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.2.1",
+  "chars": 1780,
+  "title": "75.2.1 \u2014 The table that shows its work"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.2.2",
+  "chars": 2519,
+  "title": "75.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/75.3.1",
+  "chars": 4162,
+  "title": "75.3.1 \u2014 References and imports"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.1",
+  "chars": 2838,
+  "title": "Chapter 76 \u2014 Paper 058: AIME 2024 (HuggingFaceH4)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.2",
+  "chars": 1924,
+  "title": "76.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.3",
+  "chars": 5724,
+  "title": "76.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.4",
+  "chars": 2446,
+  "title": "76.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.5",
+  "chars": 2738,
+  "title": "76.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.1.6",
+  "chars": 1509,
+  "title": "76.1.6 \u2014 Author check #66"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.2.1",
+  "chars": 2129,
+  "title": "76.2.1 \u2014 Synthesis: the pair on the table"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.2.2",
+  "chars": 1747,
+  "title": "76.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/76.3.1",
+  "chars": 1877,
+  "title": "76.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.1",
+  "chars": 3547,
+  "title": "Chapter 77 \u2014 Paper 059: Autoguidance (Karras, Aittala, Kynk\u00e4\u00e4nniemi, Lehtinen, Aila & Laine)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.2",
+  "chars": 2064,
+  "title": "77.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.3",
+  "chars": 2582,
+  "title": "77.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.4",
+  "chars": 2261,
+  "title": "77.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.5",
+  "chars": 3321,
+  "title": "77.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.1.6",
+  "chars": 1775,
+  "title": "77.1.6 \u2014 Author check #67"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.2.1",
+  "chars": 2220,
+  "title": "77.2.1 \u2014 Synthesis: the contrast family, whole"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.2.2",
+  "chars": 3247,
+  "title": "77.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/77.3.1",
+  "chars": 2187,
+  "title": "77.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.1",
+  "chars": 4089,
+  "title": "Chapter 78 \u2014 Paper 060: Learning Learning Algorithms (Yang, Lee, Nowak & Papailiopoulos)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.2",
+  "chars": 1833,
+  "title": "78.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.3",
+  "chars": 2297,
+  "title": "78.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.4",
+  "chars": 2392,
+  "title": "78.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.5",
+  "chars": 3351,
+  "title": "78.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.1.6",
+  "chars": 2179,
+  "title": "78.1.6 \u2014 Author check #68"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.2.1",
+  "chars": 2103,
+  "title": "78.2.1 \u2014 Synthesis: the ancestor, read whole"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.2.2",
+  "chars": 2713,
+  "title": "78.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/78.3.1",
+  "chars": 2134,
+  "title": "78.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.1",
+  "chars": 3629,
+  "title": "Chapter 79 \u2014 Paper 061: Trusting Your Evidence (Shi, Han, Lewis, Tsvetkov, Zettlemoyer & Yih)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.2",
+  "chars": 1762,
+  "title": "79.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.3",
+  "chars": 1914,
+  "title": "79.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.4",
+  "chars": 2675,
+  "title": "79.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.5",
+  "chars": 3150,
+  "title": "79.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.1.6",
+  "chars": 1667,
+  "title": "79.1.6 \u2014 Author check #69"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.2.1",
+  "chars": 2243,
+  "title": "79.2.1 \u2014 Synthesis: the reference, withheld"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.2.2",
+  "chars": 3099,
+  "title": "79.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/79.3.1",
+  "chars": 2646,
+  "title": "79.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.1",
+  "chars": 4175,
+  "title": "Chapter 80 \u2014 Paper 062: Stay on Topic with Classifier-Free Guidance (Sanchez, Fan, Spangher, Levi, Ammanamanch"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.2",
+  "chars": 2016,
+  "title": "80.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.3",
+  "chars": 2558,
+  "title": "80.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.4",
+  "chars": 3175,
+  "title": "80.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.5",
+  "chars": 3170,
+  "title": "80.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.1.6",
+  "chars": 1692,
+  "title": "80.1.6 \u2014 Author check #70"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.2.1",
+  "chars": 1825,
+  "title": "80.2.1 \u2014 Synthesis: the ancestor, filed last"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.2.2",
+  "chars": 2669,
+  "title": "80.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/80.3.1",
+  "chars": 3458,
+  "title": "80.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.1",
+  "chars": 4066,
+  "title": "Chapter 81 \u2014 Paper 063: Contrastive Decoding Improves Reasoning in Large Language Models (O'Brien & Lewis)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.2",
+  "chars": 2579,
+  "title": "81.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.3",
+  "chars": 2887,
+  "title": "81.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.4",
+  "chars": 3329,
+  "title": "81.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.5",
+  "chars": 3395,
+  "title": "81.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.1.6",
+  "chars": 1713,
+  "title": "81.1.6 \u2014 Author check #71"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.2.1",
+  "chars": 1767,
+  "title": "81.2.1 \u2014 Synthesis: the gap is the device"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.2.2",
+  "chars": 2345,
+  "title": "81.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/81.3.1",
+  "chars": 2677,
+  "title": "81.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.1",
+  "chars": 3953,
+  "title": "Chapter 82 \u2014 Paper 064: Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws (Zhu et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.2",
+  "chars": 2627,
+  "title": "82.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.3",
+  "chars": 3266,
+  "title": "82.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.4",
+  "chars": 3162,
+  "title": "82.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.5",
+  "chars": 3936,
+  "title": "82.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.1.6",
+  "chars": 1493,
+  "title": "82.1.6 \u2014 Author check #72"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.2.1",
+  "chars": 1609,
+  "title": "82.2.1 \u2014 Synthesis: what the loop buys"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.2.2",
+  "chars": 2072,
+  "title": "82.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/82.3.1",
+  "chars": 3397,
+  "title": "82.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.1",
+  "chars": 4385,
+  "title": "Chapter 83 \u2014 Paper 065: A Framework for Few-Shot Language Model Evaluation (Gao et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.2",
+  "chars": 2790,
+  "title": "83.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.3",
+  "chars": 3278,
+  "title": "83.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.4",
+  "chars": 2267,
+  "title": "83.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.5",
+  "chars": 5455,
+  "title": "83.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.1.6",
+  "chars": 1943,
+  "title": "83.1.6 \u2014 Author check #73"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.2.1",
+  "chars": 1668,
+  "title": "83.2.1 \u2014 Synthesis: the instrument steps into the book"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.2.2",
+  "chars": 2720,
+  "title": "83.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/83.3.1",
+  "chars": 2466,
+  "title": "83.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.1",
+  "chars": 4120,
+  "title": "Chapter 84 \u2014 Paper 066: Is Your Code Generated by ChatGPT Really Correct? (Liu, Xia, Wang & Zhang)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.2",
+  "chars": 3025,
+  "title": "84.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.3",
+  "chars": 3638,
+  "title": "84.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.4",
+  "chars": 3638,
+  "title": "84.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.5",
+  "chars": 3459,
+  "title": "84.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.1.6",
+  "chars": 1473,
+  "title": "84.1.6 \u2014 Author check #74"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.2.1",
+  "chars": 2308,
+  "title": "84.2.1 \u2014 Synthesis: the examination audits itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.2.2",
+  "chars": 4112,
+  "title": "84.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/84.3.1",
+  "chars": 2515,
+  "title": "84.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.1",
+  "chars": 4692,
+  "title": "Chapter 85 \u2014 Paper 067: Contrastive Decoding: Open-ended Text Generation as Optimization (Li, Holtzman, Fried,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.2",
+  "chars": 2467,
+  "title": "85.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.3",
+  "chars": 2330,
+  "title": "85.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.4",
+  "chars": 2192,
+  "title": "85.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.5",
+  "chars": 4101,
+  "title": "85.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.1.6",
+  "chars": 1567,
+  "title": "85.1.6 \u2014 Author check #75"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.2.1",
+  "chars": 2929,
+  "title": "85.2.1 \u2014 Synthesis: the ancestor corrects its descendants"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.2.2",
+  "chars": 3003,
+  "title": "85.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/85.3.1",
+  "chars": 2160,
+  "title": "85.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.1",
+  "chars": 4639,
+  "title": "Chapter 86 \u2014 Paper 068: Classifier-Free Diffusion Guidance (Ho & Salimans)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.2",
+  "chars": 1632,
+  "title": "86.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.3",
+  "chars": 2369,
+  "title": "86.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.4",
+  "chars": 2618,
+  "title": "86.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.5",
+  "chars": 3717,
+  "title": "86.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.1.6",
+  "chars": 1548,
+  "title": "86.1.6 \u2014 Author check #76"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.2.1",
+  "chars": 2292,
+  "title": "86.2.1 \u2014 Synthesis: the root corrects the portrait"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.2.2",
+  "chars": 3699,
+  "title": "86.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/86.3.1",
+  "chars": 2022,
+  "title": "86.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.1",
+  "chars": 3806,
+  "title": "Chapter 87 \u2014 Paper 069: Analog Bits (Chen, Zhang & Hinton)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.2",
+  "chars": 2145,
+  "title": "87.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.3",
+  "chars": 3151,
+  "title": "87.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.4",
+  "chars": 3086,
+  "title": "87.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.5",
+  "chars": 4147,
+  "title": "87.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.1.6",
+  "chars": 1819,
+  "title": "87.1.6 \u2014 Author check #77"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.2.1",
+  "chars": 2340,
+  "title": "87.2.1 \u2014 Synthesis: the trajectory learns new cargo"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.2.2",
+  "chars": 3544,
+  "title": "87.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/87.3.1",
+  "chars": 2331,
+  "title": "87.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.1",
+  "chars": 4397,
+  "title": "Chapter 88 \u2014 Paper 070: Evaluating Large Language Models Trained on Code (Chen et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.2",
+  "chars": 2898,
+  "title": "88.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.3",
+  "chars": 2675,
+  "title": "88.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.4",
+  "chars": 2472,
+  "title": "88.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.5",
+  "chars": 7562,
+  "title": "88.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.1.6",
+  "chars": 1537,
+  "title": "88.1.6 \u2014 Author check #78"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.2.1",
+  "chars": 1763,
+  "title": "88.2.1 \u2014 Synthesis: the founding filed after the audit"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.2.2",
+  "chars": 3635,
+  "title": "88.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/88.3.1",
+  "chars": 2888,
+  "title": "88.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.1",
+  "chars": 3486,
+  "title": "Chapter 89 \u2014 Paper 071: Program Synthesis with Large Language Models (Austin et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.2",
+  "chars": 2089,
+  "title": "89.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.3",
+  "chars": 3236,
+  "title": "89.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.4",
+  "chars": 2659,
+  "title": "89.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.5",
+  "chars": 3820,
+  "title": "89.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.1.6",
+  "chars": 2101,
+  "title": "89.1.6 \u2014 Author check #79"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.2.1",
+  "chars": 1869,
+  "title": "89.2.1 \u2014 Synthesis: the sibling filed second"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.2.2",
+  "chars": 3754,
+  "title": "89.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/89.3.1",
+  "chars": 1850,
+  "title": "89.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.1",
+  "chars": 1476,
+  "title": "Chapter 90 \u2014 Paper 072: Training Verifiers to Solve Math Word Problems (Cobbe et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.2",
+  "chars": 1742,
+  "title": "90.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.3",
+  "chars": 2745,
+  "title": "90.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.4",
+  "chars": 2044,
+  "title": "90.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.5",
+  "chars": 2977,
+  "title": "90.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.1.6",
+  "chars": 1869,
+  "title": "90.1.6 \u2014 Author check #80"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.2.1",
+  "chars": 1819,
+  "title": "90.2.1 \u2014 Synthesis: the key that teaches a judge"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.2.2",
+  "chars": 4509,
+  "title": "90.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/90.3.1",
+  "chars": 1963,
+  "title": "90.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.1",
+  "chars": 1573,
+  "title": "Chapter 91 \u2014 Paper 073: Measuring Massive Multitask Language Understanding (Hendrycks et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.2",
+  "chars": 1773,
+  "title": "91.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.3",
+  "chars": 2122,
+  "title": "91.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.4",
+  "chars": 2191,
+  "title": "91.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.5",
+  "chars": 2741,
+  "title": "91.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.1.6",
+  "chars": 1816,
+  "title": "91.1.6 \u2014 Author check #81"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.2.1",
+  "chars": 1870,
+  "title": "91.2.1 \u2014 Synthesis: the whole curriculum, sat unprepared"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.2.2",
+  "chars": 3337,
+  "title": "91.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/91.3.1",
+  "chars": 2105,
+  "title": "91.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.1",
+  "chars": 1637,
+  "title": "Chapter 92 \u2014 Paper 074: PIQA: Reasoning about Physical Commonsense in Natural Language (Bisk et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.2",
+  "chars": 1996,
+  "title": "92.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.3",
+  "chars": 2178,
+  "title": "92.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.4",
+  "chars": 1561,
+  "title": "92.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.5",
+  "chars": 2579,
+  "title": "92.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.1.6",
+  "chars": 1418,
+  "title": "92.1.6 \u2014 Author check #82"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.2.1",
+  "chars": 1938,
+  "title": "92.2.1 \u2014 Synthesis: the way that works, and the way that almost does"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.2.2",
+  "chars": 3252,
+  "title": "92.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/92.3.1",
+  "chars": 2195,
+  "title": "92.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.1",
+  "chars": 1743,
+  "title": "Chapter 93 \u2014 Paper 075: WinoGrande: An Adversarial Winograd Schema Challenge at Scale (Sakaguchi et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.2",
+  "chars": 3056,
+  "title": "93.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.3",
+  "chars": 2495,
+  "title": "93.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.4",
+  "chars": 2457,
+  "title": "93.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.5",
+  "chars": 3180,
+  "title": "93.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.1.6",
+  "chars": 1468,
+  "title": "93.1.6 \u2014 Author check #83"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.2.1",
+  "chars": 1779,
+  "title": "93.2.1 \u2014 Synthesis: the pair that cancels itself"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.2.2",
+  "chars": 3461,
+  "title": "93.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/93.3.1",
+  "chars": 2284,
+  "title": "93.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.1",
+  "chars": 2067,
+  "title": "Chapter 94 \u2014 Paper 076: Universal Transformers (Dehghani et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.2",
+  "chars": 2613,
+  "title": "94.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.3",
+  "chars": 2718,
+  "title": "94.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.4",
+  "chars": 2643,
+  "title": "94.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.5",
+  "chars": 3060,
+  "title": "94.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.1.6",
+  "chars": 2024,
+  "title": "94.1.6 \u2014 Author check #84"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.2.1",
+  "chars": 1913,
+  "title": "94.2.1 \u2014 Synthesis: the ancestor at the head of the line"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.2.2",
+  "chars": 3555,
+  "title": "94.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/94.3.1",
+  "chars": 2176,
+  "title": "94.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.1",
+  "chars": 1924,
+  "title": "Chapter 95 \u2014 Paper 077: HellaSwag: Can a Machine Really Finish Your Sentence? (Zellers et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.2",
+  "chars": 3425,
+  "title": "95.1.2 \u2014 State machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.3",
+  "chars": 2514,
+  "title": "95.1.3 \u2014 The house check"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.4",
+  "chars": 1706,
+  "title": "95.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.5",
+  "chars": 2750,
+  "title": "95.1.5 \u2014 Open questions, novelty"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.1.6",
+  "chars": 1648,
+  "title": "95.1.6 \u2014 Author check #85"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.2.1",
+  "chars": 2264,
+  "title": "95.2.1 \u2014 Synthesis: the examination rebuilt against its solver"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.2.2",
+  "chars": 3998,
+  "title": "95.2.2 \u2014 Cluster placement"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/95.3.1",
+  "chars": 3441,
+  "title": "95.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.1",
+  "chars": 2168,
+  "title": "Chapter 96 \u2014 Paper 078: Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge (Clark "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.2",
+  "chars": 1609,
+  "title": "State machines stated in the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.3",
+  "chars": 2551,
+  "title": "The house check, run against"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.4",
+  "chars": 1434,
+  "title": "Caveats, standing on the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.5",
+  "chars": 1841,
+  "title": "Open questions filed by this"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.1.6",
+  "chars": 1308,
+  "title": "Author check #86 \u2014 Clark,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.2.1",
+  "chars": 1772,
+  "title": "96.2.1 \u2014 Synthesis: the examination founded on failure"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.2.2",
+  "chars": 2591,
+  "title": "Cluster placement: cluster AY"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/96.3.1",
+  "chars": 3283,
+  "title": "96.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.1",
+  "chars": 2445,
+  "title": "Chapter 97 \u2014 Paper 079: Parcae: Scaling Laws For Stable Looped Language Models (Prairie et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.2",
+  "chars": 1589,
+  "title": "State machines stated in the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.3",
+  "chars": 3571,
+  "title": "The house check, run against"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.4",
+  "chars": 1908,
+  "title": "Caveats, standing on the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.5",
+  "chars": 2115,
+  "title": "Open questions filed by this"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.1.6",
+  "chars": 1257,
+  "title": "Author check #87 \u2014 Prairie,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.2.1",
+  "chars": 1909,
+  "title": "97.2.1 \u2014 Synthesis: the trajectory, steadied and priced"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.2.2",
+  "chars": 2419,
+  "title": "Cluster placement: cluster AT"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/97.3.1",
+  "chars": 5801,
+  "title": "97.3.1 \u2014 References"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.1",
+  "chars": 2382,
+  "title": "Chapter 98 \u2014 Paper 080: What Jobs Can AI Learn? Measuring Exposure by Reinforcement Learning (Moreira Tomei & "
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.2",
+  "chars": 2415,
+  "title": "98.1.2 \u2014 The formal core: five stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.3",
+  "chars": 3007,
+  "title": "98.1.3 \u2014 House check: the numbers that close"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.4",
+  "chars": 2118,
+  "title": "98.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.5",
+  "chars": 2402,
+  "title": "98.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.1.6",
+  "chars": 1742,
+  "title": "98.1.6 \u2014 Author check #88: Moreira Tomei and Klein Teeselink"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.2.1",
+  "chars": 2014,
+  "title": "98.2.1 \u2014 Synthesis: the instrument comes home [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.2.2",
+  "chars": 2603,
+  "title": "98.2.2 \u2014 Cluster placement: AS extended; J weighed a twenty-seventh time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/98.3.1",
+  "chars": 2427,
+  "title": "98.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.1",
+  "chars": 2384,
+  "title": "Chapter 99 \u2014 Paper 081: Pasteur's Quadrant: Basic Science and Technological Innovation (Stokes)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.2",
+  "chars": 2326,
+  "title": "99.1.2 \u2014 The formal core: three stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.3",
+  "chars": 2534,
+  "title": "99.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.4",
+  "chars": 1991,
+  "title": "99.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.5",
+  "chars": 1623,
+  "title": "99.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.1.6",
+  "chars": 2080,
+  "title": "99.1.6 \u2014 Author check #89: Stokes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.2.1",
+  "chars": 1644,
+  "title": "99.2.1 \u2014 Synthesis: the source of the borrowed clause [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.2.2",
+  "chars": 2807,
+  "title": "99.2.2 \u2014 Cluster placement: AS extended; J weighed a twenty-eighth time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/99.3.1",
+  "chars": 1858,
+  "title": "99.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.1",
+  "chars": 2584,
+  "title": "Chapter 100 \u2014 Paper 082: Stability of the smooth Casselman-Jacquet functor (Chan, Wu, Yu & Zhang)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.2",
+  "chars": 3565,
+  "title": "100.1.2 \u2014 The formal core: four stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.3",
+  "chars": 2885,
+  "title": "100.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.4",
+  "chars": 1825,
+  "title": "100.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.5",
+  "chars": 2665,
+  "title": "100.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.1.6",
+  "chars": 1700,
+  "title": "100.1.6 \u2014 Author check #90: Chan, Wu, Yu & Zhang"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.2.1",
+  "chars": 1467,
+  "title": "100.2.1 \u2014 Synthesis: the spent theorem, filed at its source [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.2.2",
+  "chars": 3335,
+  "title": "100.2.2 \u2014 Cluster placement: AR extended; J weighed a twenty-ninth time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/100.3.1",
+  "chars": 3695,
+  "title": "100.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.1",
+  "chars": 2872,
+  "title": "Chapter 101 \u2014 Paper 083: Equivariant extension of I_N-finite tempered distributions on real flag varieties (Xi"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.2",
+  "chars": 3046,
+  "title": "101.1.2 \u2014 The formal core: four stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.3",
+  "chars": 3224,
+  "title": "101.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.4",
+  "chars": 2299,
+  "title": "101.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.5",
+  "chars": 2685,
+  "title": "101.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.1.6",
+  "chars": 2050,
+  "title": "101.1.6 \u2014 Author check #91: Xiao"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.2.1",
+  "chars": 1531,
+  "title": "101.2.1 \u2014 Synthesis: the cited manuscript, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.2.2",
+  "chars": 3329,
+  "title": "101.2.2 \u2014 Cluster placement: AR extended; J weighed a thirtieth time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/101.3.1",
+  "chars": 3593,
+  "title": "101.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.1",
+  "chars": 3206,
+  "title": "Chapter 102 \u2014 Paper 084: A proof of Casselman's comparison theorem (Li, Liu & Yu)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.2",
+  "chars": 3802,
+  "title": "102.1.2 \u2014 The formal core: four stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.3",
+  "chars": 3303,
+  "title": "102.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.4",
+  "chars": 2393,
+  "title": "102.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.5",
+  "chars": 2784,
+  "title": "102.1.5 \u2014 Open questions, and novelty by author"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.1.6",
+  "chars": 2245,
+  "title": "102.1.6 \u2014 Author check #92: Li, Liu & Yu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.2.1",
+  "chars": 1423,
+  "title": "102.2.1 \u2014 Synthesis: the prior case, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.2.2",
+  "chars": 3885,
+  "title": "102.2.2 \u2014 Cluster placement: AR extended; J weighed a thirty-first time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/102.3.1",
+  "chars": 4523,
+  "title": "102.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.1",
+  "chars": 3006,
+  "title": "Chapter 103 \u2014 Paper 085: Schwartz homologies of representations of almost linear Nash groups (Chen & Sun)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.2",
+  "chars": 4611,
+  "title": "103.1.2 \u2014 The formal core: five stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.3",
+  "chars": 3535,
+  "title": "103.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.4",
+  "chars": 2914,
+  "title": "103.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.5",
+  "chars": 2909,
+  "title": "103.1.5 \u2014 Open questions from this paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.1.6",
+  "chars": 1835,
+  "title": "103.1.6 \u2014 Author check #93: Yangyang Chen and Binyong Sun (charter rule 11)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.2.1",
+  "chars": 2577,
+  "title": "103.2.1 \u2014 Synthesis: the cluster's homological substrate, held at its source, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.2.2",
+  "chars": 3141,
+  "title": "103.2.2 \u2014 Cluster placement: AR extended; J weighed a thirty-second time, not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/103.3.1",
+  "chars": 6036,
+  "title": "103.3.1 \u2014 References (32) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.1",
+  "chars": 3424,
+  "title": "Chapter 104 \u2014 Paper 086: Generalized Jacquet modules of parabolically induced representations (Abe)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.2",
+  "chars": 5280,
+  "title": "104.1.2 \u2014 The formal core: six stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.3",
+  "chars": 3847,
+  "title": "104.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.4",
+  "chars": 2639,
+  "title": "104.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.5",
+  "chars": 3569,
+  "title": "104.1.5 \u2014 Open questions from this paper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.1.6",
+  "chars": 2051,
+  "title": "104.1.6 \u2014 Author check #94: Noriyuki Abe (charter rule 11)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.2.1",
+  "chars": 2250,
+  "title": "104.2.1 \u2014 Synthesis: the orbitwise anatomy, held at its source, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.2.2",
+  "chars": 3105,
+  "title": "104.2.2 \u2014 Cluster placement: AR extended; J weighed a thirty-third time, not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/104.3.1",
+  "chars": 5300,
+  "title": "104.3.1 \u2014 References (20) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.1",
+  "chars": 2278,
+  "title": "Chapter 105 \u2014 Paper 087: Schwartz functions on Nash manifolds (Aizenbud & Gourevitch)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.2",
+  "chars": 4439,
+  "title": "105.1.2 \u2014 The formal core: five stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.3",
+  "chars": 3264,
+  "title": "105.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.4",
+  "chars": 1779,
+  "title": "105.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.5",
+  "chars": 2832,
+  "title": "105.1.5 \u2014 Open questions left by Paper 087"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.1.6",
+  "chars": 1217,
+  "title": "105.1.6 \u2014 Author check #95: Aizenbud and Gourevitch \u2014 NO EVIDENCE"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.2.1",
+  "chars": 2044,
+  "title": "105.2.1 \u2014 Synthesis: the substrate the cluster stands on, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.2.2",
+  "chars": 2981,
+  "title": "105.2.2 \u2014 Cluster placement: AR extended; J weighed a thirty-fourth time, not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/105.3.1",
+  "chars": 3276,
+  "title": "105.3.1 \u2014 References (13) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.1",
+  "chars": 2313,
+  "title": "Chapter 106 \u2014 Paper 088: Unitary representations and complex analysis (Vogan)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.2",
+  "chars": 4945,
+  "title": "106.1.2 \u2014 The formal core: five stated machines"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.3",
+  "chars": 3576,
+  "title": "106.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.4",
+  "chars": 2252,
+  "title": "106.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.5",
+  "chars": 4660,
+  "title": "106.1.5 \u2014 Open questions left by Paper 088"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.1.6",
+  "chars": 1758,
+  "title": "106.1.6 \u2014 Author check #96: Vogan \u2014 NO EVIDENCE"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.2.1",
+  "chars": 1996,
+  "title": "106.2.1 \u2014 Synthesis: the theory of completions, filed [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.2.2",
+  "chars": 3060,
+  "title": "106.2.2 \u2014 Cluster placement: AR extended; J weighed a thirty-fifth time, not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/106.3.1",
+  "chars": 5401,
+  "title": "106.3.1 \u2014 References (24) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.1",
+  "chars": 2728,
+  "title": "Chapter 107 \u2014 Paper 089: Bruhat filtrations and Whittaker vectors for real groups (Casselman, Hecht and Milici"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.2",
+  "chars": 3505,
+  "title": "107.1.2 \u2014 The formal core: filtrations, vanishing, and the Whittaker functor"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.3",
+  "chars": 3865,
+  "title": "107.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.4",
+  "chars": 1907,
+  "title": "107.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.5",
+  "chars": 3191,
+  "title": "107.1.5 \u2014 Open questions left by Paper 089"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.1.6",
+  "chars": 1935,
+  "title": "107.1.6 \u2014 Author check #97: Casselman, Hecht and Milicic against the record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.2.1",
+  "chars": 1725,
+  "title": "107.2.1 \u2014 Synthesis: the filtration at its source [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.2.2",
+  "chars": 2642,
+  "title": "107.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/107.3.1",
+  "chars": 7407,
+  "title": "107.3.1 \u2014 References (30) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.1",
+  "chars": 2070,
+  "title": "Chapter 108 \u2014 Paper 090: A remark on Casselman's comparison theorem (Hecht and Taylor)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.2",
+  "chars": 834,
+  "title": "108.1.2 \u2014 The formal core: two globalizations, one reduction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.3",
+  "chars": 2297,
+  "title": "108.1.3 \u2014 House check: what the held text closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.4",
+  "chars": 2070,
+  "title": "108.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.5",
+  "chars": 2418,
+  "title": "108.1.5 \u2014 Open questions left by Paper 090"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.1.6",
+  "chars": 1781,
+  "title": "108.1.6 \u2014 Author check #98: Hecht and Taylor against the record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.2.1",
+  "chars": 1441,
+  "title": "108.2.1 \u2014 Synthesis: the deduction at its source [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.2.2",
+  "chars": 3479,
+  "title": "108.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/108.3.1",
+  "chars": 2935,
+  "title": "108.3.1 \u2014 References (8) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.1",
+  "chars": 2555,
+  "title": "Chapter 109 \u2014 Paper 091: Real Reductive Groups II (Wallach)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.2",
+  "chars": 838,
+  "title": "109.1.2 \u2014 The formal core: one theorem, two completions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.3",
+  "chars": 3085,
+  "title": "109.1.3 \u2014 House check: what the held record closes"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.4",
+  "chars": 2429,
+  "title": "109.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.5",
+  "chars": 2580,
+  "title": "109.1.5 \u2014 Open questions left by Paper 091"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.1.6",
+  "chars": 1938,
+  "title": "109.1.6 \u2014 Author check #99: Wallach against the record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.2.1",
+  "chars": 1781,
+  "title": "109.2.1 \u2014 Synthesis: the theorem at its source [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.2.2",
+  "chars": 3669,
+  "title": "109.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/109.3.1",
+  "chars": 3784,
+  "title": "109.3.1 \u2014 References (15) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.1",
+  "chars": 2745,
+  "title": "Chapter 110 \u2014 Paper 092: Representations of Nilpotent Lie Groups and Their Applications (Corwin & Greenleaf)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.2",
+  "chars": 772,
+  "title": "110.1.2 \u2014 The formal core: the nilpotent ground"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.3",
+  "chars": 3078,
+  "title": "110.1.3 \u2014 House check: the identification closes on witnesses; the spends close by theorem number"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.4",
+  "chars": 2220,
+  "title": "110.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.5",
+  "chars": 2515,
+  "title": "110.1.5 \u2014 Open questions left by Paper 092"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.1.6",
+  "chars": 2448,
+  "title": "110.1.6 \u2014 Author check #100: Corwin and Greenleaf"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.2.1",
+  "chars": 2075,
+  "title": "110.2.1 \u2014 Synthesis: the ground beneath the ground [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.2.2",
+  "chars": 3224,
+  "title": "110.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/110.3.1",
+  "chars": 2778,
+  "title": "110.3.1 \u2014 References (4) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.1",
+  "chars": 2109,
+  "title": "Chapter 111 \u2014 Paper 093: Canonical Extensions of Harish-Chandra Modules to Representations of G (Casselman)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.2",
+  "chars": 946,
+  "title": "111.1.2 \u2014 The formal core: the globalization at its source"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.3",
+  "chars": 2994,
+  "title": "111.1.3 \u2014 House check: the identification closes on the citing records; the theorem stands in the text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.4",
+  "chars": 1650,
+  "title": "111.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.5",
+  "chars": 1786,
+  "title": "111.1.5 \u2014 Open questions left by Paper 093"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.1.6",
+  "chars": 1619,
+  "title": "111.1.6 \u2014 Author check #101: Casselman"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.2.1",
+  "chars": 1786,
+  "title": "111.2.1 \u2014 Synthesis: the theorem its citers spend in a clause [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.2.2",
+  "chars": 1811,
+  "title": "111.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/111.3.1",
+  "chars": 4391,
+  "title": "111.3.1 \u2014 References (40) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.1",
+  "chars": 2307,
+  "title": "Chapter 112 \u2014 Paper 094: Real Reductive Groups I (Wallach)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.2",
+  "chars": 971,
+  "title": "112.1.2 \u2014 The formal core: the groundwork at its source"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.3",
+  "chars": 2358,
+  "title": "112.1.3 \u2014 The house check: identification, spends, scope"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.4",
+  "chars": 2084,
+  "title": "112.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.5",
+  "chars": 1895,
+  "title": "112.1.5 \u2014 Open questions left by Paper 094"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.1.6",
+  "chars": 1757,
+  "title": "112.1.6 \u2014 Author check #102: Wallach"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.2.1",
+  "chars": 1429,
+  "title": "112.2.1 \u2014 Synthesis: the ground floor, filed last [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.2.2",
+  "chars": 2014,
+  "title": "112.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/112.3.1",
+  "chars": 2561,
+  "title": "112.3.1 \u2014 References (5) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.1",
+  "chars": 2184,
+  "title": "Chapter 113 \u2014 Paper 095: Characters, asymptotics and n-homology of Harish-Chandra modules (Hecht & Schmid)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.2",
+  "chars": 1041,
+  "title": "113.1.2 \u2014 The formal core: the character identity at its source"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.3",
+  "chars": 2095,
+  "title": "113.1.3 \u2014 The house check: identification, spends, the held text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.4",
+  "chars": 1829,
+  "title": "113.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.5",
+  "chars": 1850,
+  "title": "113.1.5 \u2014 Open questions left by Paper 095"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.1.6",
+  "chars": 2142,
+  "title": "113.1.6 \u2014 Author check #103: Hecht & Schmid"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.2.1",
+  "chars": 1760,
+  "title": "113.2.1 \u2014 Synthesis: the engine room, filed fifteenth [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.2.2",
+  "chars": 2452,
+  "title": "113.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/113.3.1",
+  "chars": 5857,
+  "title": "113.3.1 \u2014 References (43) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.1",
+  "chars": 2493,
+  "title": "Chapter 114 \u2014 Paper 096: The restriction of admissible modules to parabolic subalgebras (Stafford & Wallach)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.2",
+  "chars": 708,
+  "title": "114.1.2 \u2014 The formal core: property (n) and the algebraic subrepresentation theorem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.3",
+  "chars": 2623,
+  "title": "114.1.3 \u2014 The house check: identification, spends, the held record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.4",
+  "chars": 2030,
+  "title": "114.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.5",
+  "chars": 2164,
+  "title": "114.1.5 \u2014 Open questions left by Paper 096"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.1.6",
+  "chars": 2172,
+  "title": "114.1.6 \u2014 Author check #104: Stafford & Wallach"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.2.1",
+  "chars": 1803,
+  "title": "114.2.1 \u2014 Synthesis: the algebra under the analysis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.2.2",
+  "chars": 2434,
+  "title": "114.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/114.3.1",
+  "chars": 3496,
+  "title": "114.3.1 \u2014 References (10) and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.1",
+  "chars": 2395,
+  "title": "Chapter 115 \u2014 Paper 097: Graded and Filtered Rings and Modules (Nastasescu & Van Oystaeyen)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.2",
+  "chars": 610,
+  "title": "115.1.2 \u2014 The formal core: filtrations, completion, the graded passage"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.3",
+  "chars": 2678,
+  "title": "115.1.3 \u2014 The house check: identification, the spend, the held record"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.4",
+  "chars": 2162,
+  "title": "115.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.5",
+  "chars": 2035,
+  "title": "115.1.5 \u2014 Open questions left by Paper 097"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.1.6",
+  "chars": 2257,
+  "title": "115.1.6 \u2014 Author check #105: Nastasescu & Van Oystaeyen"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.2.1",
+  "chars": 1659,
+  "title": "115.2.1 \u2014 Synthesis: the treatise under the proof [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.2.2",
+  "chars": 2313,
+  "title": "115.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/115.3.1",
+  "chars": 1842,
+  "title": "115.3.1 \u2014 References and the frontier: the bibliography unheld"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.1",
+  "chars": 2301,
+  "title": "Chapter 116 \u2014 Paper 098: The restriction of admissible representations to n (Casselman & Osborne)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.2",
+  "chars": 494,
+  "title": "116.1.2 \u2014 The formal core: the restriction, and finite generation over U(n)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.3",
+  "chars": 2122,
+  "title": "116.1.3 \u2014 The house check: the identification closes on held records entire, the spends close on the held byte"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.4",
+  "chars": 2366,
+  "title": "116.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.5",
+  "chars": 1944,
+  "title": "116.1.5 \u2014 Open questions left by Paper 098"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.1.6",
+  "chars": 2543,
+  "title": "116.1.6 \u2014 Author check #106: Casselman & Osborne"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.2.1",
+  "chars": 1504,
+  "title": "116.2.1 \u2014 Synthesis: the third leg of the sentence [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.2.2",
+  "chars": 2481,
+  "title": "116.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/116.3.1",
+  "chars": 1992,
+  "title": "116.3.1 \u2014 References and the frontier: the bibliography unheld"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.1",
+  "chars": 1894,
+  "title": "Chapter 117 \u2014 Paper 099: Groupes r\u00e9ductifs (Borel & Tits)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.2",
+  "chars": 764,
+  "title": "117.1.2 \u2014 The formal core: the relative theory"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.3",
+  "chars": 2126,
+  "title": "117.1.3 \u2014 The house check: the identification closes on held records entire, the spends close on the held byte"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.4",
+  "chars": 2358,
+  "title": "117.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.5",
+  "chars": 2066,
+  "title": "117.1.5 \u2014 Open questions left by Paper 099"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.1.6",
+  "chars": 2389,
+  "title": "117.1.6 \u2014 Author check #107: Borel & Tits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.2.1",
+  "chars": 1445,
+  "title": "117.2.1 \u2014 Synthesis: the water the cluster swims in [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.2.2",
+  "chars": 2654,
+  "title": "117.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/117.3.1",
+  "chars": 2534,
+  "title": "117.3.1 \u2014 References and the frontier: forty entries, all new to the walk"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.1",
+  "chars": 1832,
+  "title": "Chapter 118 \u2014 Paper 100: Canonical Bernstein-Zelevinsky Filtration and Casselman's Comparison Conjecture (Wu &"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.2",
+  "chars": 1076,
+  "title": "118.1.2 \u2014 The formal core: the complete categories and the comparison"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.3",
+  "chars": 2077,
+  "title": "118.1.3 \u2014 The house check: the identification closes on held records entire, the spends close on the held byte"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.4",
+  "chars": 2037,
+  "title": "118.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.5",
+  "chars": 2659,
+  "title": "118.1.5 \u2014 Open questions left by Paper 100"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.1.6",
+  "chars": 2205,
+  "title": "118.1.6 \u2014 Author check #108: Wu & Yu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.2.1",
+  "chars": 1693,
+  "title": "118.2.1 \u2014 Synthesis: the descendant that answers [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.2.2",
+  "chars": 3596,
+  "title": "118.2.2 \u2014 Cluster placement: AR extended; J weighed and not joined; Q180 testimony filed; no revision"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/118.3.1",
+  "chars": 3711,
+  "title": "118.3.1 \u2014 References and the frontier: thirty-five entries \u2014 eight filed, eleven standing, sixteen new"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.1",
+  "chars": 1526,
+  "title": "Chapter 119 \u2014 Paper 101: Ergodicity, CLT and asymptotic maximum of the Airy_1 process (Pu)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.2",
+  "chars": 1105,
+  "title": "119.1.2 \u2014 The formal core: association, the two inequalities, and the four limit laws"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.3",
+  "chars": 2655,
+  "title": "119.1.3 \u2014 The house check: the identification closes on held records, the spends close on the citing chapter's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.4",
+  "chars": 1384,
+  "title": "119.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.5",
+  "chars": 1177,
+  "title": "119.1.5 \u2014 Open questions Q458-Q461"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.1.6",
+  "chars": 1651,
+  "title": "119.1.6 \u2014 Author check #109: Fei Pu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.2.1",
+  "chars": 1456,
+  "title": "119.2.1 \u2014 Synthesis: the ground under the fluctuation [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.2.2",
+  "chars": 1739,
+  "title": "119.2.2 \u2014 Cluster placement and the standing weighings"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/119.3.1",
+  "chars": 2617,
+  "title": "119.3.1 \u2014 References and the frontier: thirty-five entries \u2014 six standing in the queue under four records, twe"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.1",
+  "chars": 1385,
+  "title": "Chapter 120 \u2014 Paper 102: Continuous Latent Diffusion Language Model (Guo et al.)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.2",
+  "chars": 1448,
+  "title": "120.1.2 \u2014 The formal core: prior transport, the path view, and the burden"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.3",
+  "chars": 2145,
+  "title": "120.1.3 \u2014 The house check: the tables recompute, the scaling headline stands on a figure alone"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.4",
+  "chars": 1595,
+  "title": "120.1.4 \u2014 Caveats"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.5",
+  "chars": 1200,
+  "title": "120.1.5 \u2014 Open questions Q462\u2013Q466"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.1.6",
+  "chars": 1073,
+  "title": "120.1.6 \u2014 Author check #110: all eleven authors new"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.2.1",
+  "chars": 1434,
+  "title": "120.2.1 \u2014 Synthesis [synthesis]: the path moved from the sample to the prior"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.2.2",
+  "chars": 2599,
+  "title": "120.2.2 \u2014 Cluster weighing: AV extends; AT and AW held apart; J declined a forty-ninth time"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/120.3.1",
+  "chars": 3916,
+  "title": "120.3.1 \u2014 References and the frontier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.1",
+  "chars": 1992,
+  "title": "Chapter 121 \u2014 Paper 103: Breaking the Square-Root Barrier for the Log-Rank Conjecture (Cogentic)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.2",
+  "chars": 2524,
+  "title": "121.1.2 \u2014 The formal core: the claim, the reduction, and the cubic identity"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.3",
+  "chars": 4211,
+  "title": "121.1.3 \u2014 The house check: the reduction layer recomputes; the core stands unchecked, and says so"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.4",
+  "chars": 2622,
+  "title": "121.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.5",
+  "chars": 2785,
+  "title": "121.1.5 \u2014 Open questions, Paper 103 (Q467\u2013Q471)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.1.6",
+  "chars": 1860,
+  "title": "121.1.6 \u2014 Author check #111: Cogentic \u2014 no byline, no tie; the author is the system"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.2.1",
+  "chars": 1752,
+  "title": "121.2.1 \u2014 [synthesis] A proof the house cannot finish checking, filed in two layers"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.2.2",
+  "chars": 2109,
+  "title": "121.2.2 \u2014 Cluster BA founded: communication against rank; J weighed a fiftieth time and declined; infrastructu"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/121.3.1",
+  "chars": 2459,
+  "title": "121.3.1 \u2014 References (19): the classical record, and a frontier of nineteen new"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.1",
+  "chars": 2055,
+  "title": "Chapter 122 \u2014 Paper 104: An algebraic quantization of gravity from the null cone (Chandrasekaran)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.2",
+  "chars": 2845,
+  "title": "122.1.2 \u2014 The formal core: the null-cone phase space, the algebra, and the trace"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.3",
+  "chars": 4388,
+  "title": "122.1.3 \u2014 The house check: the Sen coefficient agrees exact; the joints recompute; the core stands attributed,"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.4",
+  "chars": 2271,
+  "title": "122.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.5",
+  "chars": 2762,
+  "title": "122.1.5 \u2014 Open questions, Paper 104 (Q472\u2013Q477)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.1.6",
+  "chars": 1679,
+  "title": "122.1.6 \u2014 Author check #112: Chandrasekaran \u2014 no tie; the field's own lineage"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.2.1",
+  "chars": 1371,
+  "title": "122.2.1 \u2014 [synthesis] A quantization that counts its states with a clock inside the region"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.2.2",
+  "chars": 2216,
+  "title": "122.2.2 \u2014 Cluster BB founded: the null cone; J weighed a fifty-first time and declined; infrastructure decline"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/122.3.1",
+  "chars": 2674,
+  "title": "122.3.1 \u2014 References (84): the gravity literature entire, and a frontier of eighty-four new"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.1",
+  "chars": 2891,
+  "title": "Chapter 123 \u2014 Paper 105: Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control ("
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.2",
+  "chars": 1435,
+  "title": "123.1.2 \u2014 The formal core: separation, the certificate, and the routed guarantee"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.3",
+  "chars": 1954,
+  "title": "123.1.3 \u2014 The house check: Example 4.5 recomputes to the printed digits; the budget identity and the sample-si"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.4",
+  "chars": 1457,
+  "title": "123.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.5",
+  "chars": 1478,
+  "title": "123.1.5 \u2014 Open questions, Paper 105 (Q478\u2013Q481)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.1.6",
+  "chars": 1060,
+  "title": "123.1.6 \u2014 Author check #113: Oh \u2014 no evidence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.2.1",
+  "chars": 749,
+  "title": "123.2.1 \u2014 [synthesis] A gate that prices its own eyesight"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.2.2",
+  "chars": 1091,
+  "title": "123.2.2 \u2014 Cluster O extended: certification joins pricing; no new cluster, no axis"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/123.3.1",
+  "chars": 1327,
+  "title": "123.3.1 \u2014 References: the multiple-testing literature, in author-year form"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.1",
+  "chars": 2635,
+  "title": "124.1.1 \u2014 Paper 106: the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.2",
+  "chars": 2569,
+  "title": "124.1.2 \u2014 The collection's"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.3",
+  "chars": 2440,
+  "title": "124.1.3 \u2014 House check: the"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.4",
+  "chars": 2442,
+  "title": "124.1.4 \u2014 Caveats and limits"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.5",
+  "chars": 1168,
+  "title": "124.1.5 \u2014 Open questions"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.1.6",
+  "chars": 1698,
+  "title": "124.1.6 \u2014 Author check #114:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.2.1",
+  "chars": 1537,
+  "title": "124.2.1 \u2014 Synthesis [synthesis]"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.2.2",
+  "chars": 1961,
+  "title": "124.2.2 \u2014 Cluster ruling:"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/124.3.1",
+  "chars": 1475,
+  "title": "124.3.1 \u2014 References and"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.1",
+  "chars": 3326,
+  "title": "Chapter 125 \u2014 Paper 107: A Dimension-Free Bound on the FDR of the Benjamini-Hochberg Procedure under Slowly De"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.2",
+  "chars": 1479,
+  "title": "125.1.2 \u2014 The formal core: the worst case, the envelope, and the Hermite split"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.3",
+  "chars": 2478,
+  "title": "125.1.3 \u2014 The house check: the separation point, the BY price, and Table 1 recompute from the held text"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.4",
+  "chars": 1932,
+  "title": "125.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.5",
+  "chars": 1694,
+  "title": "125.1.5 \u2014 Open questions, Paper 107 (Q486\u2013Q488)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.1.6",
+  "chars": 1454,
+  "title": "125.1.6 \u2014 Author check #115: Shang & Guo \u2014 no evidence"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.2.1",
+  "chars": 1091,
+  "title": "125.2.1 \u2014 [synthesis] The shared part, paid once"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.2.2",
+  "chars": 1950,
+  "title": "125.2.2 \u2014 Cluster O extended: the dependence-structure wing; J weighed a 53rd time and not joined"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/125.3.1",
+  "chars": 2321,
+  "title": "125.3.1 \u2014 References: the FDR literature, in author-year form; frontier census run entire by hand"
  }
 ]

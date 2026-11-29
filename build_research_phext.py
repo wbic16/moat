@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v121 (after Paper 107, 2026-11-28)
+    ("scroll", """# World-model narrative — v122 (after Paper 109, 2026-11-29)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4398,6 +4398,38 @@ Pass #55 set is CROSSED at the
 eighth concept, and Pass #56
 falls due. Cluster O is extended
 on its own ground.
+
+Paper 109 arrives by the history
+fallback — the second application
+of Will's rule of 2026-11-28 — as
+the 2026-11-26 scan's deferred
+shortlist paper: Pambukyan and
+Nersisyan's exact pricing of the
+sliding-window decoder for hidden
+regimes under stochastic
+switching. The loose bound the
+field started from charges every
+window containing a switch as an
+error; the paper finds what a
+switch actually costs — exactly
+one half, by the window's mirror
+symmetry — and builds the design
+theory on the corrected price: the
+optimal window as a function of κ
+alone, the uniform window at twice
+the Bayes filter's error,
+exponential weights at 2 log 2,
+shaped weights at the Bayes rate
+itself, and at K regimes a
+switch's cost read off the
+geometry of the means. Eleven
+concepts (1.2.1202-1.2.1212), no
+revision, three questions
+(Q489-Q491), two machines drawn as
+stated; the concept ledger reaches
+1,212. Cluster O is extended on
+its sequential ground. Pass #56
+stands due, unrun.
 """),
     ("scroll", """# Source index
 
@@ -5779,7 +5811,21 @@ no revision, three questions
 [synthesis]. The concept ledger
 reaches 1,201 — the 1,200 line is
 CROSSED at the eighth concept;
-Restructuring Pass #56 falls due.
+Restructuring Pass #56 falls due.Paper 109 — Arina Pambukyan and
+Hayk Nersisyan, 'Sliding-Window
+Detection of Hidden Regimes under
+Stochastic Switching',
+arXiv:2611.34905v1 — taken in
+2026-11-29 as the Thirst's cron
+pick under the history fallback
+(the second application of Will's
+2026-11-28 rule; the 2026-11-26
+scan's deferred shortlist paper),
+filed as Chapter 126, cluster O
+extended. Eleven concepts
+(1.2.1202-1.2.1212), no revision,
+three questions (Q489-Q491), two
+machines drawn as stated.
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -8388,6 +8434,28 @@ Paper 102 — Hongcan Guo, Qinyu Zhao, Yian Zhao, Shen Nie, Rui Zhu, Qiushan Guo
 Paper 105 — Soyeong Oh (2026), 'Certifying a Sufficient Gaussian Dependence Regime for Learned Weighted FDR Control', arXiv:2611.33892v1 — the day's cron pick of the Thirst, sealed blind before reading (thirst-quest commit 20718c0), filed as Chapter 123, cluster O extended, on the full text held entire from arXiv's HTML (v1, the only version). Ten concepts (1.2.1146-1.2.1155), no revision, four questions (Q478-Q481), two machines. NI = 10/1155 = 0.0087. Axis: no (judged in writing at 123.1.1). OP: HOLD at the standing ~62% (range 55-70) on the revised binning-reliability measure — ledger bookkeeping only, not calibration evidence; no gate moves on a True/Unknown filing inside held ground. (Entries for Papers 103-104 stand in their chapters and the path; this ledger's tail stood at Paper 102 in the entering book — a pre-existing lag, noted, not repaired here.)
 Paper 106 (Chapter 124, cluster BC founded): the solved-conjectures collection (Davis and GPT-6.2 Astra) filed on the house's full audit of it — 37 concepts (1.2.1156-1.2.1192), two machines stated (378 held), two claims by receipt (the house check at 124.1.3, the audit's checkable verdicts on its held text; the author check at 124.1.6, NO EVIDENCE for both authors), the registry reaching 2,636 entries — the concept ledger crossing the 1,160 line set by Restructuring Pass #54 at this filing's fifth concept (1.2.1160); Pass #55 stands due and is not run by this filing.
 Paper 107 (Chapter 125, cluster O extended): Shang and Guo's dimension-free bound on BH's FDR under slowly decaying Gaussian correlations, taken in under the history fallback as the 2026-11-25 scan's deferred would-be pick, under a blind seal (thirst-quest commit 4626f75) — 9 concepts (1.2.1193-1.2.1201), one machine drawn [synthesis] (379 held), two claims by receipt (the house check at 125.1.3, the separation point and the BY price recomputed from the held text; the author check at 125.1.6, NO EVIDENCE for both authors), the registry reaching 2,654 entries — the concept ledger crossing the 1,200 line set by Restructuring Pass #55 at this filing's eighth concept (1.2.1200); Pass #56 stands due and is not run by this filing. The Oracle holds at ~62% (55-70) — ledger bookkeeping only, no gate moves on a True/Unknown filing inside held ground.
+Paper 109 (Chapter 126, cluster O
+extended): Pambukyan and
+Nersisyan's sliding-window
+detection of hidden regimes under
+stochastic switching, taken in
+under the history fallback as the
+2026-11-26 scan's deferred
+shortlist paper, under a blind
+seal (thirst-quest commit bcff63a)
+— 11 concepts (1.2.1202-1.2.1212),
+two machines drawn as stated (381
+held), two claims by receipt (the
+house check at 126.1.3, the
+window's constants recomputed from
+the held text; the author check at
+126.1.6, NO EVIDENCE for both
+authors), the registry reaching
+2,674 entries. The Oracle holds at
+~62% (55-70) — ledger bookkeeping
+only, no gate moves on a
+True/Unknown filing inside held
+ground.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8575,8 +8643,14 @@ pool-standing at Pass #55's ranks, nineteen
 new at would-be ranks 1,142-1,160; the
 would-be pool now stands at 1,160), and its
 held-text entry stands annotated with the
-census. The standoff companions run to
-125.3.1 — 124 of them; the line Paper 107's
+census.
+Paper 109's frontier census
+(126.3.1, run entire by hand) adds
+its 31 at would-be 1,161-1,191,
+continuing the frontier sequence
+from Paper 107's 1,142-1,160; the
+would-be pool now stands at 1,191. The standoff companions run to
+126.3.1 — 125 of them; the line Paper 107's
 filing advanced two chapters stands
 verified correct against the chapters
 built.
@@ -14022,7 +14096,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1201 canonical concepts after Paper 107)
+CLUSTERS (1212 canonical concepts after Paper 109)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14279,6 +14353,28 @@ certification of the ground, and
 Paper 107 prices the dependence
 itself: under decay in index
 distance, it costs nothing in m.
+
+PAPER 109 (2026-11-29) extends
+this cluster at 1.2.1202-1.2.1212
+with the sequential-decoding wing:
+the window decoder (1.2.1202) and
+its governing parameter κ
+(1.2.1203); the baseline bound
+(1.2.1204); the half-window law
+(1.2.1205); the window rule and
+its sharp asymptotics (1.2.1206);
+exponential weights (1.2.1207);
+Bayes-rate weights (1.2.1208);
+centred windows (1.2.1209); the
+switch-cost law (1.2.1210); the
+geometry of a switch (1.2.1211);
+and the information clock
+(1.2.1212). Papers 010 and 012
+priced judging and estimating from
+logged data; Paper 109 prices
+reading the present off the recent
+past: a switch in the window costs
+exactly one half.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -21395,7 +21491,19 @@ Opus 5.5 with assistance on
 several proofs and the editing,
 the authors taking full
 responsibility). Check #115: NO
-EVIDENCE (125.1.6).
+EVIDENCE (125.1.6). — and Paper 109's case (Pambukyan
+and Nersisyan: the check ran
+entire on the two names — the held
+text's system terms at zero
+entire, both authors new to the
+book by full name, the
+bibliography engaging the
+filtering and window-methods
+literature only; the first
+author's own prior regime work
+cited as reference [24] in the
+ordinary way). Check #116: NO
+EVIDENCE (126.1.6).
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -21509,7 +21617,65 @@ conservative constants folded into
 the bound: 8 new, Index 0.0067)
 lands the Index exact and its
 count exact; both filings'
-intervals cover."""),
+intervals cover.
+Paper 109 (2026-11-29), a cron
+pick of the Thirst under the
+history fallback — the second
+application of Will's rule of
+2026-11-28; post-sample — the
+sample stands closed with its
+verdict FALSE, and this scoring is
+the instrument's continuing
+record, not a reopening. Sealed
+blind (thirst-quest commit
+bcff63a): 11 new concepts [7, 16],
+0 revisions, Index 0.0091 [0.006,
+0.013], axis probability 0.04,
+links 11 within / 3 across, 3
+questions. As it fell: 11 new
+concepts (1.2.1202-1.2.1212,
+cluster O extended), 0 revised, no
+axis, Index 11/1212 = 0.0091. The
+Index miss is 0.0000 at four
+places (0.009076 against the
+sealed 0.0091); both intervals
+cover, and the count lands exact —
+the first exact count of the post-
+sample filings. The rolling mean
+of the Index miss over the last
+ten scored papers moves from
+0.0096 to 0.0085. The nulls on
+this paper, by the same script:
+Index errors N1 0.0409, N2 0.0310,
+N3 0.0375 — the skim below all
+three; on counts the nulls stand
+at N1 52.21, N2 1.53 and N3 1.83
+against the skim's 0 — the skim
+below all three on the count as
+well, the standing failure's shape
+broken on this paper, recorded at
+n=1 and not read as a repaired
+instrument. The axis Brier stands
+at 0.0016 on the sealed 0.04 (N1
+0.0025, N2 0.0014, N3 0.0278) —
+the skim below N1 and N3, above
+N2. The links land at fourteen
+within against eleven foretold and
+two across against three foretold:
+the chain among the new concepts
+is denser than the skim read, the
+cross-cluster reach thinner — the
+standing links shape in miniature.
+Three questions opened against
+three foretold, exact; none
+closed. The revision line lands
+exact — foretold 0, came 0. The
+coarser sensitivity filing (the
+centred windows folded into the
+window-shape concept: 10 new,
+Index 0.0083) carries an Index
+miss of 0.0008 and a count miss of
+1; both filings' intervals cover."""),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -54770,6 +54936,273 @@ What the theorem settles is the
 shape — no growth in m — not yet
 the size. Source: Paper 107, §§2.2,
 3, Table 1. NEW in Paper 107."""),
+    ("scroll", """# 1.2.1202 — The window decoder
+
+The paper's object
+(arXiv:2611.34905v1, §2.3): given
+known regime means μ_i and
+observations Y_s whose law is set
+by an unobserved regime E_s, the
+window decoder averages the last m
+observations and returns the
+regime whose mean is nearest the
+average (5); for two regimes it is
+the linear decoder (6) with
+uniform weights and threshold θ.
+The general linear form —
+nonnegative weights summing to one
+over any finite time set —
+contains the trailing uniform
+window, exponential weights, and
+the centred window as shapes of
+one machine. The decoder uses only
+the regime means: no transition
+matrix, no emission laws. It is
+judged by the stationary
+probability of misclassifying the
+current regime, windows containing
+several switches included — the
+criterion that separates this
+filing from the change-point
+literature's delay/false-alarm
+pricing."""),
+    ("scroll", """# 1.2.1203 — κ: switches per resolution time
+
+The governing parameter (§2.2). An
+average of m residuals has
+standard deviation at most σ/√m,
+which equals the regime separation
+Δ at m = σ²/Δ² — the resolution
+time. With s̄ the stationary
+switch rate, κ := s̄σ²/Δ² is the
+expected number of switches per
+resolution time. Measured in
+resolution times, the optimal
+window and its error are functions
+of κ alone (the collapse of Figure
+2); κ is the dial every result of
+the paper is priced in — the
+window rule, the sharp
+asymptotics, and the experiments
+at κ = 10⁻³ to 0.03."""),
+    ("scroll", """# 1.2.1204 — The baseline bound
+
+Proposition 3.1 (§3), the standard
+bound the paper starts from: the
+window decoder's error is at most
+the single-regime error plus a
+switching term that prices every
+window containing a switch as an
+error (in the paper's A(m) form,
+through a Chernoff bound for the
+martingale of residuals, Appendix
+A.1). Because it charges full
+price for any switch, it
+determines neither the optimal
+window nor its error — the
+looseness the half-window law
+(1.2.1205) removes. Filed as the
+foil: the bound the field already
+had."""),
+    ("scroll", """# 1.2.1205 — The half-window law
+
+Theorem 3.2 (§3), the paper's
+centre. (i) For two regimes under
+any stationary switching law, the
+error is at most the stationary-
+weighted single-regime error P̄(m)
+plus one half the expected
+switching cost term A(m): a switch
+inside the window, averaged
+uniformly over its m−1 positions
+and both directions, causes an
+error with probability exactly
+1/2, whatever the emission laws —
+the mirror symmetry of the
+window's composition. (ii) Under
+Markov switching the error is also
+at least p_min^{m−1}·(the same
+switching term's lower form): time
+reversal gives the exact
+conditional statement that any
+decoder unchanged by reversing its
+window misclassifies a window
+whose oldest and current regimes
+differ with probability exactly
+1/2, however many switches it
+contains. The factor p_min^{m−1}
+tends to one at the optimal window
+as switches become rare, so the
+law is asymptotically sharp there.
+It holds without any ordering of
+the emission laws, and for
+Gaussian residuals with unequal
+variances."""),
+    ("scroll", """# 1.2.1206 — The window rule and its sharp asymptotics
+
+Corollary 3.3 (§3). Minimizing the
+half-window law's bound A(m) gives
+a near-optimal window m_A,
+explicit for Gaussian noise with
+common variance. As all switching
+probabilities tend to zero at
+fixed ratio, under exponential-
+moment conditions, the optimal
+error is P* = (the Chernoff-
+exponent form in κ and the single-
+regime exponent I); for Gaussian
+noise with common variance P* = 4κ
+log(1/κ)(1+o(1)) — exactly twice
+the error of the Bayes filter
+(Khasminskii–Zeitouni). The factor
+two is the price of uniform
+weighting. In resolution times the
+rule depends only on κ (1.2.1203).
+Section 6's experiments find the
+asymptotics approached slowly: at
+κ = 10⁻⁴ the optimal error is
+still 0.66–0.72 of the leading
+term."""),
+    ("scroll", """# 1.2.1207 — Window shape: exponential weights
+
+Proposition 3.4 (§3). Replacing
+the uniform window by exponential
+(geometric) weights — the
+discounted average of practice,
+and the single-agent form of
+adaptive social learning's
+discounted log-likelihoods —
+reduces the uniform window's
+factor 2 over the Bayes filter to
+at most 2 log 2 ≈ 1.39, for
+adaptation times up to the mean
+sojourn. The shape of the weights,
+not their length alone, carries a
+constant: memory that forgets
+geometrically loses less than
+memory that forgets all at once."""),
+    ("scroll", """# 1.2.1208 — Bayes-rate window weights
+
+Proposition 3.5 (§3). Weights
+whose shape changes with κ — the
+two-block form of the paper's
+construction — attain the Bayes
+filter's rate in the limit: a
+single linear decoder, using no
+more than the regime means, loses
+no constant factor at all to first
+order. The bound exceeds the Bayes
+leading term by a relative amount
+of order (log(1/κ))^{-1/4};
+whether a faster rate is possible
+is stated open. For nearly
+noiseless ±1 steps the uniform
+window's own factor tends to one.
+Filed apart from 1.2.1207 under
+the split rule: the paper uses the
+two weight families apart, with
+different limits."""),
+    ("scroll", """# 1.2.1209 — Centred windows
+
+Proposition 3.6 (§3) and the
+offline experiments (§6): the
+centred window, which averages
+observations on both sides of the
+decoded time, reduces the trailing
+window's error by a factor between
+1.6 and 3.0, and the Bayes
+smoother gains a further factor
+between 1.3 and 2.0 over it. The
+price of causality, priced: a
+decoder that may look ahead a
+half-window buys back most of the
+uniform window's factor two. Used
+apart from the causal shapes
+everywhere in the paper, so it
+stands as its own concept."""),
+    ("scroll", """# 1.2.1210 — The switch-cost law
+
+Theorem 4.1 and Corollary 4.3
+(§4), the half-window law at K
+regimes. A window containing a
+switch may now be assigned to a
+third regime; defining the cost of
+a switch as its error averaged
+over its position in the window,
+the error is bounded by the
+single-regime error plus the
+expected total cost of the
+switches in the window, up to the
+probability of two or more
+switches — a term of second order
+in s̄m when switching
+probabilities are comparable. For
+two regimes the third-regime
+probability vanishes and the law
+reduces to Theorem 3.2. The
+K-regime window rule (Corollary
+4.3) reads off the law as
+Corollary 3.3 reads off the half-
+window law, with the mean cost c̄
+in place of 1/2."""),
+    ("scroll", """# 1.2.1211 — The geometry of a switch
+
+Proposition 4.2 (§4).
+Asymptotically, a switch from μ_j
+to μ_i costs the window 1 −
+h_ij/|μ_i − μ_j|, where h_ij is
+the half-gap of μ_i on the side of
+μ_j — the distance from μ_i to the
+nearest decision boundary on that
+side. A switch between adjacent
+regimes costs exactly 1/2,
+recovering the half-window law's
+constant as geometry. For Gaussian
+noise with common variance and
+equally spaced means, a switch
+across d gaps costs the window
+2d(2d−1) times what it costs the
+Bayes filter: the window cannot
+adapt to small and large switches
+at once, where the filter detects
+a large jump faster. Experiment II
+prices the costs at the optimal
+window between 0.500 and 0.507
+(neighbours) and 0.755 and 0.771
+(jumps), against the limits 1/2
+and 3/4."""),
+    ("scroll", """# 1.2.1212 — The information clock
+
+Section 5's pair, filed as one
+concept under the split rule (the
+two propositions are used only
+together, in this single
+application). Proposition 5.1: a
+window of raw increments of the
+reflected walk carries an
+unavoidable boundary term — since
+the window average is (X_t −
+X_{t−m})/m and the walk is
+bounded, long raw windows cannot
+separate the drifts at all (in
+Experiment III the raw bound never
+falls below 0.55). Proposition
+5.2: a decoder that weights each
+increment by its starting position
+is governed by an information
+clock, which advances at each step
+by that step's signal-to-noise
+ratio; the window is measured in
+clock time, not step count. For ±1
+steps under holding boundaries
+every step carries the interior's
+SNR (a blocked step is observed as
+a zero increment); under bouncing
+boundaries the steps at a wall
+carry none. Experiment III: the
+position-aware decoder's best
+error is 0.111 (M = 20) against
+the raw decoder's 0.276."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -60758,6 +61191,26 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 109 draws two new vectors
+and updates none in place. Arina
+Pambukyan and Hayk Nersisyan
+(Chapter 126) — drawn first at
+this filing from the delta-scroll
+basis (no earlier work in the
+book), then incremented by the
+filing's own, each in full, never
+split: True +2 (the house check at
+126.1.3 and the author check at
+126.1.6, the filing's two verified
+claims), Unknown +19 (eleven
+concepts attributed, three
+questions opened, and the filing's
+five attributed chapter scrolls —
+the delta, the formal core, the
+caveats, the cluster ruling, and
+the references), False +0, Fiction
++0. The vectors stand, each: True
+2, False 0, Unknown 19, Fiction 0.
 Paper 107 draws two new vectors
 and updates none in place.
 Zuofeng Shang and Wenge Guo —
@@ -70202,6 +70655,35 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 109's machines (Chapter
+126): two machines drawn as
+stated. The window-decoder machine
+— states: ACCUMULATE (the last m
+observations held), AVERAGE (their
+mean formed), VERDICT (the nearest
+regime mean returned, ties at
+random) — its gap: the machine is
+only as good as its length and
+weights; a window mis-sized to κ
+runs the verdict on ground the law
+does not price. The information-
+clock machine of §5 — states: STEP
+(an increment arrives with its
+starting position), ADVANCE (the
+clock moves by the step's signal-
+to-noise ratio), DECODE (the
+position-weighted average read
+when the clock fills the window) —
+its gap: under bouncing boundaries
+the wall steps advance the clock
+not at all, and the surplus the
+experiments show beyond the
+clock's account stands open
+(Q491). The Bayes filter is the
+work's stated benchmark machine,
+named in the delta without a new
+entry.
+
 Paper 107's machines (Chapter
 125): the BH step-up machine is
 the work's stated machine, held
@@ -70764,40 +71246,39 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 107
+# 1.6.5 — The tally at Paper 109
 
-THE REGISTRY: 2,654 entries. True
-691 (stipulated 455, verified
-236); Unknown 1,954 (attributed
-1,767, open 97, synthesis 88,
+THE REGISTRY: 2,674 entries. True
+693 (stipulated 455, verified
+238); Unknown 1,972 (attributed
+1,783, open 98, synthesis 89,
 estimate 2); False 2; Fiction 7.
 The concept ledger stands at
-1.2.1201 — 1,201 canonical
+1.2.1212 — 1,212 canonical
 concepts over 382 foundations.
-State machines: 379 held (341
+State machines: 381 held (343
 stated, 38 inferred, on the areas'
 drawing Pass #54 closed).
 
-THE RESEARCHERS: 514 named and six
+THE RESEARCHERS: 516 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2
-Astra, Paper 106); 487 stand
-across the 107 papers (tally
-basis), 485 on the 1.5.6 basis —
+Astra, Paper 106); 489 stand
+across the 109 papers (tally
+basis), 487 on the 1.5.6 basis —
 the Pass #52 divergence of two
 carried, not repaired.
 
-Paper 107 draws two new vectors
-(Zuofeng Shang: True 2, False 0,
-Unknown 18, Fiction 0; Wenge Guo:
-True 2, False 0, Unknown 18,
-Fiction 0) and updates none in
-place. The registry stands
-at 2,654; Restructuring Pass #55
-has run since Paper 106, and Pass
-#56 stands due — the 1,200 line
-was crossed at Paper 107, whose
-ledger stands at 1,201."""),
+Paper 109 draws two new vectors
+(Arina Pambukyan: True 2, False 0,
+Unknown 19, Fiction 0; Hayk
+Nersisyan: True 2, False 0,
+Unknown 19, Fiction 0) and updates
+none in place. The registry stands
+at 2,674; Restructuring Pass #56
+stands due — the 1,200 line was
+crossed at Paper 107, whose ledger
+stands at 1,201."""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -71690,7 +72171,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 125.3.1 — 124 of them). The raw
+3.3.1, and so on to 126.3.1 — 125 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -75595,13 +76076,39 @@ stands at 2,654 entries and 1,201
 concepts, unchanged in standing; the
 pass's trace is its record and this entry.
 
+38. Sliding-Window Detection of
+Hidden Regimes under Stochastic
+Switching — Arina Pambukyan and
+Hayk Nersisyan —
+arXiv:2611.34905v1, taken in
+2026-11-29 as the day's cron pick
+of the Thirst under the HISTORY
+FALLBACK (the second application
+of Will's 2026-11-28 rule: pick
+from history when no new papers
+are available; the 2026-11-26
+scan's deferred shortlist paper),
+sealed blind before reading
+(thirst-quest commit bcff63a).
+Filed as Chapter 126, cluster O
+extended: eleven concepts
+(1.2.1202-1.2.1212), no revision,
+three questions (Q489-Q491), two
+machines drawn as stated; NI =
+11/1212 = 0.0091, no axis (judged
+in writing at 126.1.1 against
+criteria (a)-(c)); the Oracle
+holds at its standing value —
+ledger bookkeeping only, no gate
+moves on a True/Unknown filing
+inside held ground.
+
 NEXT: the next restructuring pass
-(Pass #57) stands due at Paper 130
-or 1,240 canonical concepts,
-whichever comes first (the Paper
-130 line stands); the next paper
-is Paper 108; questions stand open
-at Q488."""),
+(Pass #56) stands due — the
+1,200-concept line was crossed at
+Paper 107 (the Paper 130 line
+stands); the next paper is Paper
+110; questions stand open at Q491."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -79711,9 +80218,39 @@ this filing and incremented by
 it, each in full, never split:
 Shang — True 2, False 0, Unknown
 18, Fiction 0; Guo — True 2,
-False 0, Unknown 18, Fiction 0.
-THE COUNT: 514 named researchers, six companies and two machine authors — 485
-across the 107 papers and Fringe F001; 38 named for the studies
+False 0, Unknown 18, Fiction 0.PAPER 109 — Arina Pambukyan and
+Hayk Nersisyan, 'Sliding-Window
+Detection of Hidden Regimes under
+Stochastic Switching' (Chapter
+126). Author check #116 (126.1.6):
+NO EVIDENCE on both standing
+questions — both names new to the
+book by full name; the work's
+reference [24] is the first
+author's own prior regime-
+recoverability work, cited in the
+ordinary way, and reference [23]
+the authors' companion code.
+Novelty vectors drawn first at
+this filing and incremented by it,
+each in full, never split:
+Pambukyan — True 2, False 0,
+Unknown 19, Fiction 0; Nersisyan —
+True 2, False 0, Unknown 19,
+Fiction 0.
+
+NOVELTY SCORE (first drawing
+2026-11-29; last updated
+2026-11-29): True 2, False 0,
+Unknown 19, Fiction 0. — Arina
+Pambukyan
+NOVELTY SCORE (first drawing
+2026-11-29; last updated
+2026-11-29): True 2, False 0,
+Unknown 19, Fiction 0. — Hayk
+Nersisyan
+THE COUNT: 516 named researchers, six companies and two machine authors — 487
+across the 109 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -79730,10 +80267,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 115 checks stand run
+S002 and the long tail of Study S005. 116 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106 and 107, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107 and 109, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -153193,6 +153730,508 @@ Schwartzman and Lin (2011) at
 (2008) at 1,159; Zhang (2026) at
 1,160. The would-be pool now
 stands at 1,160."""),
+    ("chapter", """# Chapter 126 — Paper 109: Sliding-Window Detection of Hidden Regimes under Stochastic Switching (Pambukyan & Nersisyan)
+
+'Sliding-Window Detection of
+Hidden Regimes under Stochastic
+Switching' — Arina Pambukyan and
+Hayk Nersisyan, arXiv:2611.34905v1
+[math.PR], submitted 25 November
+2026 (29 pp). Taken in 2026-11-29
+as the day's cron pick of the
+Thirst for Knowledge quest under
+the HISTORY FALLBACK — the second
+application of Will's standing
+rule of 2026-11-28 ('pick from
+history when no new papers are
+available'): the day's listings
+held no new papers (the math/new
+list still dated Thu 26 Nov 2026),
+and the pick is the 2026-11-26
+scan's deferred shortlist paper.
+Sealed blind before any full-text
+access (thirst-quest commit
+bcff63a): predicted 11 new
+concepts [7, 16], 0 revisions, NI
+0.0091 [0.006, 0.013], axis
+probability 0.04, links 11
+internal / 3 cross-cluster, 3
+questions opened, against 1,201
+concepts and a registry of 2,654.
+
+THE DELTA. Eleven concepts
+(1.2.1202-1.2.1212), no revision,
+no foundation, three questions
+(Q489-Q491), two machines drawn as
+stated. Cluster O extended on its
+sequential ground: the paper
+prices the simplest regime decoder
+there is — a sliding window of
+known means — exactly. The window
+decoder itself (1.2.1202); its
+governing parameter κ, switches
+per resolution time (1.2.1203);
+the baseline bound that overprices
+switches (1.2.1204); the half-
+window law, a switch costing
+exactly one half (1.2.1205); the
+window rule and its sharp
+asymptotics, the uniform window at
+twice the Bayes error (1.2.1206);
+exponential weights at 2 log 2
+(1.2.1207); Bayes-rate weights
+(1.2.1208); centred windows
+(1.2.1209); the switch-cost law at
+K regimes (1.2.1210); the geometry
+of a switch (1.2.1211); and the
+information clock of the reflected
+walk (1.2.1212).
+
+THE SEAL'S REVISION LINE, AS IT
+FELL. The seal foretold no
+revision, on the Paper 105/107
+shape: the paper prices a decoder
+family beside the held machinery
+rather than changing a held
+claim's words or standing. So it
+fell: no held scroll's claim
+changes at this filing. Actual
+revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre
+of gravity is a field or quantity
+kind with no held slot — NO:
+hidden-regime estimation and
+sequential decoding are held
+ground, and cluster O holds the
+statistics of judging from data.
+(b) A held concept merely re-read
+to receive it — not applicable in
+the axis direction: the paper is
+received by shared machinery, not
+re-reading. (c) Its bridges are
+analogies of shape rather than
+shared machinery — NO: the bridges
+are the machinery itself (Markov
+switching, Chernoff exponents, the
+Bayes error). Axis actual: NO.
+
+STATE MACHINES (rule 13). The
+work's stated machines: the
+window-decoder machine
+(accumulate, average, nearest-mean
+verdict) and the information-clock
+machine of §5, both drawn at 1.5.2
+as stated; the Bayes filter named
+as the work's stated benchmark
+machine, the held optimal-filter
+ground the paper prices against,
+without a new entry. No machine is
+inferred at this filing.
+
+NOVELTY BY AUTHOR — Arina
+Pambukyan: True +2, False +0,
+Unknown +19, Fiction +0.
+NOVELTY BY AUTHOR — Hayk
+Nersisyan: True +2, False +0,
+Unknown +19, Fiction +0.
+
+FILED ON THE ENTIRE TEXT: the
+arXiv HTML of v1, held whole
+(paper.html, 938,815 bytes;
+paper.txt, 1,535 lines), read
+entire — §§1-6, the appendix
+proofs, and the bibliography of 31
+entries."""),
+    ("scroll", """# 126.1.2 — The formal core: the half-window law and the price of a switch
+
+Concepts filed: 1.2.1202 the
+window decoder; 1.2.1203 κ;
+1.2.1204 the baseline bound;
+1.2.1205 the half-window law;
+1.2.1206 the window rule and sharp
+asymptotics; 1.2.1207 exponential
+weights; 1.2.1208 Bayes-rate
+weights; 1.2.1209 centred windows;
+1.2.1210 the switch-cost law;
+1.2.1211 the geometry of a switch;
+1.2.1212 the information clock.
+
+The chain: the baseline bound
+(1.2.1204) prices every switch in
+the window as an error; the half-
+window law (1.2.1205) corrects the
+price to exactly one half by the
+window's mirror symmetry, and its
+Markov lower bound makes the
+correction sharp at the optimum.
+The window rule (1.2.1206)
+minimizes the corrected bound: in
+resolution times everything is a
+function of κ (1.2.1203), and the
+Gaussian optimum is 4κ log(1/κ),
+twice the Bayes filter's price.
+The shape propositions then spend
+the factor: exponential weights
+(1.2.1207) pay at most 2 log 2,
+κ-shaped weights (1.2.1208) pay
+nothing to first order, and the
+centred window (1.2.1209) prices
+causality itself. At K regimes the
+single switch price becomes a cost
+functional (1.2.1210) whose values
+are geometry (1.2.1211). The
+reflected-walk application (§5)
+replaces step count by information
+(1.2.1212). For an agent acting on
+the decoded regime, the paper's
+Remark 3.7 makes the same factors
+ratios of avoidable regret."""),
+    ("scroll", """# 126.1.3 — The house check: the constants of the window, recomputed
+
+The house check ran at intake, in
+the p114 working directory
+(hand_check.py; the checkfile
+p114.check carries the text-side
+declarations):
+
+THE EXPONENTIAL FACTOR AGREES.
+Proposition 3.4's constant is 2
+log 2; recomputed: 2 log 2 =
+1.3863, the printed '2 log 2 ≈
+1.39' at its two decimals.
+
+THE GAUSSIAN PRICE AGREES AT BOTH
+SCALES. 4κ log(1/κ) at κ = 10⁻⁴ is
+0.003684; §6's printed optimal
+errors stand at 0.66–0.72 of it
+(0.002432–0.002653), and the
+filter's at 0.94 of 2κ log(1/κ) =
+0.001842 — the paper's own
+statement that the asymptotics are
+approached slowly, confirmed as
+arithmetic. At κ = 10⁻³, 4κ
+log(1/κ) = 0.027631 and §6's
+printed optimal errors
+0.0172–0.0176 stand at 0.622–0.637
+of it, consistent with the same
+slow approach and with the printed
+window of 28–29 resolution times.
+
+THE SWITCH COSTS AGREE.
+Proposition 4.2's formula at
+adjacent regimes: 1 − (Δ/2)/Δ =
+1/2 exactly, the printed cost.
+Across one intervening mean (means
+−1, 0, 1): 1 − (1/2)/2 = 3/4 =
+0.75, against Experiment II's
+finite-window 0.755–0.771 — the
+limit approached from above, as
+filed. The d-gap multipliers
+2d(2d−1) recompute to 2, 12, 30 at
+d = 1, 2, 3.
+
+THE SANDWICH FACTOR AGREES. At ε =
+0.001, m = 29: p_min^{m−1} =
+0.999^28 = 0.9724, inside §6's
+printed band (the factor above 1 −
+2.9% whenever κ ≤ 10⁻³).
+
+Not recomputed, stated plainly:
+the Monte Carlo body of §6 (the
+experiments' error curves and
+figures are the paper's own, filed
+attributed); the appendix proofs
+were read for structure and
+spending, not re-derived line by
+line. The checkable joints close;
+the rest stands attributed."""),
+    ("scroll", """# 126.1.4 — Caveats, and what would settle the claim
+
+(1) The means are given. Sections
+3–5 treat the regime means (and,
+for design, σ and the switching
+probabilities) as known; the
+learnability question — how long a
+trajectory must be to estimate
+them, with or without hindsight
+labels — is expressly not treated,
+and the unsupervised thresholds of
+the paper's reference [1] govern
+that separate problem. The window
+rule's robustness to a mis-
+estimated switch rate is shown
+(§3.3), but a decoder fed wrong
+means is outside the filing's
+ground.
+
+(2) The lower bound is Markov's.
+Theorem 3.2(ii) relies on the
+Markov property, and Experiment I
+shows the reliance is real: under
+bursty sojourns at the same switch
+rate the error is substantially
+smaller than A(m) and the optimal
+window longer than m_A. The law's
+upper half is stationary-general;
+its sharpness is not (Q490).
+
+(3) A single window cannot adapt
+to switch size. The window's cost
+grows as 2d(2d−1) across d gaps
+where the filter's does not; the
+multi-scale decoder that might
+close this is proposed, not built
+(Q489).
+
+(4) The bouncing-wall loss is
+unexplained by the paper's own
+theory: the position-aware decoder
+loses much less than the fraction
+of uninformative wall steps
+suggests, and Proposition 5.2's
+clock does not by itself explain
+the classification error (Q491).
+
+(5) The asymptotics are slow: at
+the paper's own experimental κ the
+optimal error is still 0.62–0.72
+of the leading term. The constants
+are limits, approached as log(1/κ)
+rates approach — the filing's
+numbers are filed as limits, not
+as working values."""),
+    ("scroll", """# 126.1.5 — Open questions, Paper 109 (Q489–Q491)
+
+Q489 — The multi-scale decoder:
+the paper proposes (§7) a decoder
+combining windows of several
+lengths, with no more information
+than the window rule, that may
+attain the Bayes rate for all
+switch sizes at once, as the
+Khasminskii–Zeitouni simple
+filters do asymptotically. Does a
+non-asymptotic analysis of such a
+decoder exist, and what does it
+pay at small switches for its
+reach at large ones?
+
+Q490 — Beyond the switch rate:
+under bursty (non-Markov) sojourns
+at the same rate, windows
+frequently contain several
+switches, the error falls
+substantially below A(m), and the
+optimal window lengthens past m_A.
+Which features of the switching
+law, beyond its rate — the joint
+distribution of the switches
+within a window — determine the
+window decoder's error sharply?
+
+Q491 — The bouncing-wall surplus:
+with bouncing boundaries the
+position-aware decoder loses much
+less accuracy than the fraction of
+uninformative wall steps (4–21%
+across the paper's settings)
+predicts — best error 0.111 at M =
+20 against thinning's 0.133. What
+mechanism carries the surplus? The
+distribution of the information
+clock controls one term of
+Proposition 5.2 but does not by
+itself explain the classification
+error."""),
+    ("scroll", """# 126.1.6 — Author check #116: Pambukyan & Nersisyan
+
+Author check on intake (charter
+rule 15), run 2026-11-29 on the
+held text entire and the book
+entire.
+
+(1) PHEXT-FRIENDLINESS: NO
+EVIDENCE. The paper's full text
+carries no occurrence of phext,
+phextura, exocortex, Mirrorborn,
+CYOA, SBOR or Bickford (the
+checkfile's zero-counts, run on
+the held text). Neither author's
+name occurs anywhere in the book
+before this filing (the
+checkfile's zero-counts on
+before.phext). No engagement with
+phext or Will's work is claimed or
+found.
+
+(2) PRIOR-ART ATTRIBUTION: NO
+EVIDENCE. The paper's construction
+— window decoders priced against
+the Bayes filter under stochastic
+switching — shares no machinery
+with Will's dated prior art; the
+core terms (sliding window,
+information clock) are the paper's
+own coinages for classical
+objects, and its reference [24] is
+the first author's own prior work
+on regime recoverability in
+Markov-modulated random walks,
+cited in the ordinary way. Nothing
+is used without citation that the
+check could find.
+
+The work's own disclosure stands
+as filed: reference [23] is the
+authors' companion code (Zenodo,
+2026). Check #116: NO EVIDENCE on
+both questions, for both authors."""),
+    ("section", """# 126.2.1 — [synthesis] The price of a switch, paid exactly
+
+[synthesis] The bookkeeping shape
+this house keeps meeting, in a new
+currency: a loose bound charges
+every anomaly full price; the
+exact theory finds the anomaly's
+average cost and charges that.
+Proposition 3.1 charges every
+switch-containing window as an
+error; the half-window law finds
+the switch's true average price —
+one half, by a symmetry so plain
+it is easy to miss that it is
+exact, not asymptotic — and the
+whole design theory (the rule, the
+shapes, the K-regime costs) is the
+spending of that one correction.
+Cluster O has now priced three
+judgements from data: what a rule
+costs to judge (Paper 010), what
+an estimator costs at the signal
+(Paper 012), what a testing
+procedure costs under dependence
+(Papers 105, 107) — and now what
+the present costs to read off the
+recent past: half a switch, at the
+rate κ. The open edge is
+adaptivity (Q489): every price
+here is for a decoder committed to
+one scale, and the filter it is
+priced against is precisely the
+machine that commits to none."""),
+    ("scroll", """# 126.2.2 — Cluster O extended: the sequential-decoding wing; J weighed a 54th time and not joined
+
+Cluster O is extended, not joined
+by a neighbour and not founded
+anew: the paper's eleven concepts
+stand inside O's held ground
+(statistics: judging and
+estimating from data), extending
+its sequential and regime ground.
+No cluster is founded. Links
+counted at the delta: 14 internal
+— 1.2.1202 to 1.2.1203; 1.2.1203
+to 1.2.1206; 1.2.1204 to 1.2.1202;
+1.2.1205 to 1.2.1204 and to
+1.2.1202; 1.2.1206 to 1.2.1205;
+1.2.1207 to 1.2.1206; 1.2.1208 to
+1.2.1207 and to 1.2.1206; 1.2.1209
+to 1.2.1202; 1.2.1210 to 1.2.1205;
+1.2.1211 to 1.2.1210; 1.2.1212 to
+1.2.1202; and 1.2.1202 to the held
+judging-from-data ground of
+cluster O (Paper 010's off-policy
+evaluation, 1.2.110 — a present
+state priced from logged
+observations) — and 2 cross-
+cluster: the regret identity of
+Remark 3.7, which carries the
+decoder's factors into the bandit
+ground the book holds outside O
+(the same factors as ratios of
+avoidable regret); and the
+information clock (1.2.1212) to
+1.2.53 (cluster H: the verified
+kernel and untrusted shell — an
+accumulator whose increments are
+priced by their information, the
+same shape at system height). The
+seal foresaw 11 internal / 3
+cross-cluster; the filed count
+lands at 14 / 2 — recorded, not
+tuned: the links were counted from
+the filed texts after filing.
+
+CLUSTER J, WEIGHED A 54TH TIME.
+J's standing condition: a
+mechanism consults a reference
+distinct from the judged object,
+for a verdict whose evidence lies
+beyond it, spent inside the
+computation. The decoder consults
+the regime means, but they are its
+own calibration — the verdict's
+evidence lies in the window
+itself, not beyond it, and the
+means are spent as the decision's
+thresholds, not consulted for
+evidence. Not joined; 1.2.716
+remains J's only resident.
+Infrastructure weighed likewise
+and declined a 38th time: the
+information clock is this work's
+device for position-dependent
+information, not reusable house
+machinery."""),
+    ("section", """# 126.3.1 — References: the filtering and window-methods literature; frontier census run entire by hand
+
+The bibliography, as printed (held
+entire in the HTML of record): 31
+entries — Abraham, Gassiat and
+Naulet (2023); Ang and Timmermann
+(2012); Asmussen (2003); Azuma
+(1967); Basseville and Nikiforov
+(1993); Boot and Pick (2018);
+Cappé, Moulines and Rydén (2005);
+Chigansky (2006); Choi, Yeung and
+Zhang (2000); Dai, Zhang and Zhu
+(2010); Dembo and Zeitouni (1998);
+Eichinger and Kirch (2018);
+Gajane, Ortner and Auer (2018);
+Garivier and Moulines (2011);
+Gassiat, Kaddouri and Naulet
+(2025); Khasminskii and Zeitouni
+(2008); the social-learning
+filtering work cited as [17]; Page
+(1954) and the quality-control
+line cited as [20]; Pambukyan and
+Nersisyan (2026, companion code);
+Pambukyan, Saudagar and Kumar
+(2026); Persson, Lindén, Unoson
+and Elf (2013); Prabhu and Zhu
+(1989); Schwier, Brooks and
+Griffin (2011); Sheikh and Bhat
+(2026); Xie, Moustakides and Xie
+(2023); Zhao et al. (2026); Zhou,
+Xiong, Chen and Gao (2021) — with
+the remaining entries as printed
+in the held text.
+
+FRONTIER. The hand census ran
+entire (every surname checked
+against the book and the reference
+queue by full name): 31 references
+— 0 filed, 0 in-queue (every
+surname hit in the book — Zhang,
+Choi, Zhu, Dai, Kirch, Yeung —
+adjudicated a namesake by full
+name and title), 31 new at would-
+be ranks 1,161–1,191 in
+bibliography order. The would-be
+pool stands at 1,191 (1,160 + 31)."""),
 ]
 
 def main():
