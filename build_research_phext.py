@@ -65061,6 +65061,8 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1210 — 1.2.1210 — The switch-cost law [attributed]
 - 1.1.1/1.1.1/1.2.1211 — 1.2.1211 — The geometry of a switch [attributed]
 - 1.1.1/1.1.1/1.2.1212 — 1.2.1212 — The information clock [attributed]
+- 1.1.1/1.1.1/1.2.1213 — 1.2.1213 — The convergence of the twenty-seven papers on six laws, as claimed [attributed]
+- 1.1.1/1.1.1/1.2.1214 — 1.2.1214 — The ceilings of GEB and the cleaner, faster, self-improving successor, as claimed [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
