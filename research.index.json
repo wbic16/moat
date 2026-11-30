@@ -6,27 +6,27 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.2",
-  "chars": 160161,
-  "title": "World-model narrative \u2014 v122 (after Paper 109, 2026-11-29)"
+  "chars": 161460,
+  "title": "World-model narrative \u2014 v123 (after Paper 111, 2026-11-30)"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.3",
-  "chars": 60588,
+  "chars": 61007,
   "title": "Source index"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.4",
-  "chars": 118732,
+  "chars": 119501,
   "title": "Research Oracle \u2014 definition, metric, ledger"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.5",
-  "chars": 401120,
+  "chars": 403043,
   "title": "Concept map and restructuring log"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.1.6",
-  "chars": 118216,
+  "chars": 120482,
   "title": "Research Oracle \u2014 detection list"
  },
  {
@@ -2315,21 +2315,6 @@
   "title": "Concept: compression as a measure of"
  },
  {
-  "coordinate": "1.1.1/1.1.1/1.2.458",
-  "chars": 858,
-  "title": "Concept: the Riemann Hypothesis \u2014 the"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.2.459",
-  "chars": 825,
-  "title": "Concept: the Generalized Riemann Hypothesis,"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.2.460",
-  "chars": 1590,
-  "title": "Concept: the Riemann Hypothesis, proved in"
- },
- {
   "coordinate": "1.1.1/1.1.1/1.2.461",
   "chars": 706,
   "title": "Concept: multiplicity over the integers \u2014 the"
@@ -2343,11 +2328,6 @@
   "coordinate": "1.1.1/1.1.1/1.2.463",
   "chars": 881,
   "title": "Concept: announcement before mastery \u2014 the"
- },
- {
-  "coordinate": "1.1.1/1.1.1/1.2.464",
-  "chars": 1210,
-  "title": "Concept: the Generalized Riemann Hypothesis,"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.2.465",
@@ -6090,6 +6070,101 @@
   "title": "1.2.1212 \u2014 The information clock"
  },
  {
+  "coordinate": "1.1.1/1.1.1/1.2.1213",
+  "chars": 1071,
+  "title": "1.2.1213 \u2014 The convergence of the twenty-seven papers on six laws, as claimed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1214",
+  "chars": 888,
+  "title": "1.2.1214 \u2014 The ceilings of GEB and the cleaner, faster, self-improving successor, as claimed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1215",
+  "chars": 785,
+  "title": "1.2.1215 \u2014 The tail-budget recovery problem"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1216",
+  "chars": 905,
+  "title": "1.2.1216 \u2014 The criticality barrier"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1217",
+  "chars": 869,
+  "title": "1.2.1217 \u2014 The conformal taper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1218",
+  "chars": 708,
+  "title": "1.2.1218 \u2014 The rational taper"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1219",
+  "chars": 1035,
+  "title": "1.2.1219 \u2014 The sharp Mehler rate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1220",
+  "chars": 904,
+  "title": "1.2.1220 \u2014 Dimension-uniform recovery"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1221",
+  "chars": 858,
+  "title": "1.2.1221 \u2014 The one-dimensional exact order"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1222",
+  "chars": 808,
+  "title": "1.2.1222 \u2014 Recovery from a noisier response"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1223",
+  "chars": 887,
+  "title": "1.2.1223 \u2014 Thinned cells and the profile"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1224",
+  "chars": 1046,
+  "title": "1.2.1224 \u2014 Thinned tensor trains"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1225",
+  "chars": 960,
+  "title": "1.2.1225 \u2014 The anchored reduction"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1226",
+  "chars": 1002,
+  "title": "1.2.1226 \u2014 The clipped pair test"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1227",
+  "chars": 832,
+  "title": "1.2.1227 \u2014 The weight-adaptive cover"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1228",
+  "chars": 927,
+  "title": "1.2.1228 \u2014 The constant leak variance"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1229",
+  "chars": 1600,
+  "title": "1.2.1229 \u2014 The polynomial learner"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1230",
+  "chars": 1172,
+  "title": "1.2.1230 \u2014 Posterior centroids and the observable certificate"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/1.2.1231",
+  "chars": 1154,
+  "title": "1.2.1231 \u2014 Positive reconstruction and the visible cumulant order"
+ },
+ {
   "coordinate": "1.1.1/1.1.1/1.3.1",
   "chars": 12933,
   "title": "Foundations \u2014 the level-zero layer (charter rule 9)"
@@ -8001,12 +8076,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.1",
-  "chars": 101525,
+  "chars": 102174,
   "title": "The epistemic registry \u2014 what this phext holds, and how surely"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.2",
-  "chars": 160961,
+  "chars": 161335,
   "title": "Registry: True"
  },
  {
@@ -8016,7 +8091,7 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.4.4",
-  "chars": 258189,
+  "chars": 261154,
   "title": "Registry: Unknown"
  },
  {
@@ -8036,12 +8111,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.2",
-  "chars": 181309,
+  "chars": 183069,
   "title": "Area: State machines"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.3",
-  "chars": 22546,
+  "chars": 22789,
   "title": "Area: Statements \u2014 the standing record and how to walk it"
  },
  {
@@ -8051,12 +8126,12 @@
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.5",
-  "chars": 143073,
+  "chars": 144597,
   "title": "Area: The path \u2014 the order the work was submitted"
  },
  {
   "coordinate": "1.1.1/1.1.1/1.5.6",
-  "chars": 161932,
+  "chars": 162751,
   "title": "Area: Researchers \u2014 the people behind the works"
  },
  {
@@ -9898,56 +9973,6 @@
   "coordinate": "1.1.1/1.1.1/49.3.1",
   "chars": 1981,
   "title": "Standoff references \u2014 Paper 031 stands on these foundations"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.1",
-  "chars": 2817,
-  "title": "Paper 032 \u2014 a remark on a proof of the Riemann Hypothesis (Alp\u00f6ge)"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.2",
-  "chars": 3529,
-  "title": "Paper 032 \u2014 the formal core: the artifact's statements, and the machines the piece names"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.3",
-  "chars": 3849,
-  "title": "Paper 032 \u2014 the house's verification record"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.4",
-  "chars": 3187,
-  "title": "Paper 032 \u2014 the timeline the piece gives, and the day it landed on"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.5",
-  "chars": 4325,
-  "title": "Paper 032 \u2014 the delta: what the model takes in"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.6",
-  "chars": 2028,
-  "title": "Paper 032 \u2014 author check"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.1.7",
-  "chars": 3322,
-  "title": "Paper 032 \u2014 addendum: the step for 1.2.460, tightened (2026-11-24)"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.2.1",
-  "chars": 4083,
-  "title": "Paper 032 \u2014 synthesis: the claim that prices itself [synthesis]"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.2.2",
-  "chars": 1975,
-  "title": "Paper 032 \u2014 Open questions Q163-Q166"
- },
- {
-  "coordinate": "1.1.1/1.1.1/50.3.1",
-  "chars": 1951,
-  "title": "Standoff references \u2014 Paper 032 stands on these foundations"
  },
  {
   "coordinate": "1.1.1/1.1.1/51.1.1",
@@ -13368,5 +13393,50 @@
   "coordinate": "1.1.1/1.1.1/126.3.1",
   "chars": 1469,
   "title": "126.3.1 \u2014 References: the filtering and window-methods literature; frontier census run entire by hand"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.1",
+  "chars": 4445,
+  "title": "Chapter 127 \u2014 Paper 111: Optimal recovery from moments and polynomial-time density estimation for Gaussian loc"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.2",
+  "chars": 1956,
+  "title": "127.1.2 \u2014 The formal core: the recovery frontier and the learner's chain"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.3",
+  "chars": 2233,
+  "title": "127.1.3 \u2014 The house check: the paper's constants, recomputed"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.4",
+  "chars": 1992,
+  "title": "127.1.4 \u2014 Caveats, and what would settle the claim"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.5",
+  "chars": 1764,
+  "title": "127.1.5 \u2014 Open questions, Paper 111 (Q492\u2013Q495)"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.1.6",
+  "chars": 1258,
+  "title": "127.1.6 \u2014 Author check #117: Tuan & Hiep"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.2.1",
+  "chars": 1320,
+  "title": "127.2.1 \u2014 [synthesis] Two prices for one mixture, and the constant where they meet"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.2.2",
+  "chars": 2299,
+  "title": "127.2.2 \u2014 Cluster O extended: the mixture wing; J weighed a 55th time and not joined"
+ },
+ {
+  "coordinate": "1.1.1/1.1.1/127.3.1",
+  "chars": 2173,
+  "title": "127.3.1 \u2014 References: the mixture-learning and optimal-recovery literature; frontier census run entire"
  }
 ]
