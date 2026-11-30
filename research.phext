@@ -317,7 +317,7 @@ papers, one silent and one counting — and the axis
 calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
-# World-model narrative — v122 (after Paper 109, 2026-11-29)
+# World-model narrative — v123 (after Paper 111, 2026-11-30)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4407,6 +4407,44 @@ stated; the concept ledger reaches
 1,212. Cluster O is extended on
 its sequential ground. Pass #56
 stands due, unrun.
+
+Paper 111 arrives from the live
+listings as the day's cron pick: Tuan
+and Hiep's two-sided pricing of the
+Gaussian location mixture. From the
+information side, the paper finds what
+finitely many moments can see of a
+mixing law under an exponential tail
+budget — nothing, if the
+reconstruction is Hermite truncation,
+whose worst-case error diverges for
+s>1; everything, at an exact
+exponential rate, if the
+reconstruction is the Mehler expansion
+of the channel, whose base √(s/(s+2))
+the tail budget pays for exactly. From
+the computation side, it builds the
+first learner at cost polynomial in
+dimension, component count and inverse
+accuracy together, where the best
+previous bound without separation was
+quasi-polynomial — the step being a
+cover whose radius follows each
+component's weight, so that every cell
+leaks at one constant variance, v_* =
+90, and a conformal taper sums the
+local Hermite series at a degree
+logarithmic in the accuracy. The
+polynomial's exponent is explicit,
+above 10¹¹, and named by the paper as
+its main open problem. Seventeen
+concepts (1.2.1215-1.2.1231), no
+revision, four questions (Q492-Q495),
+three machines drawn as stated; the
+concept ledger reaches 1,231. Cluster
+O is extended on its mixture ground.
+Pass #57 stands due at Paper 130 or
+1,240 concepts, unrun.
 # Source index
 
 Paper 001 — arXiv:2611.05417
@@ -5801,7 +5839,18 @@ filed as Chapter 126, cluster O
 extended. Eleven concepts
 (1.2.1202-1.2.1212), no revision,
 three questions (Q489-Q491), two
-machines drawn as stated.
+machines drawn as stated.Paper 111 — Do Ngoc Tuan and Dao Quang
+Hiep, 'Optimal recovery from moments
+and polynomial-time density estimation
+for Gaussian location mixtures',
+arXiv:2611.36890v1 — taken in
+2026-11-30 as the Thirst's cron pick
+from the live listings (Monday 30
+November 2026), filed as Chapter 127,
+cluster O extended. Seventeen concepts
+(1.2.1215-1.2.1231), no revision, four
+questions (Q492-Q495), three machines
+drawn as stated.
 # Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
 
@@ -8431,6 +8480,28 @@ authors), the registry reaching
 only, no gate moves on a
 True/Unknown filing inside held
 ground.
+Paper 111 (Chapter 127, cluster O
+extended): Tuan and Hiep's optimal
+recovery from moments and polynomial-
+time density estimation for Gaussian
+location mixtures, taken in from the
+live listings as the day's cron pick,
+under a blind seal (thirst-quest
+commit 5a5b808) — 17 concepts
+(1.2.1215-1.2.1231), three machines
+drawn as stated (384 held), two claims
+by receipt (the house check at
+127.1.3, the recovery base, the
+uniform base, the leak variance, the
+taper degree and Remark 9.2's exponent
+recomputed from the held text, the
+exponent to the unit; the author check
+at 127.1.6, NO EVIDENCE for both
+authors), the registry reaching 2,702
+entries. The Oracle holds at ~62%
+(55-70) — ledger bookkeeping only, no
+gate moves on a True/Unknown filing
+inside held ground.
 # Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
 concepts of Section 2 (1.2.x) into clusters so the model can be
@@ -8618,6 +8689,11 @@ new at would-be ranks 1,142-1,160; the
 would-be pool now stands at 1,160), and its
 held-text entry stands annotated with the
 census.
+Paper 111's frontier census (127.3.1,
+run entire) adds its 46 at would-be
+1,192-1,237, continuing the frontier
+sequence from Paper 109's 1,161-1,191;
+the would-be pool now stands at 1,237.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14070,7 +14146,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1214 canonical concepts after the claim filing of 2026-11-29)
+CLUSTERS (1231 canonical concepts after Paper 111)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14349,6 +14425,36 @@ logged data; Paper 109 prices
 reading the present off the recent
 past: a switch in the window costs
 exactly one half.
+
+PAPER 111 (2026-11-30) extends this
+cluster at 1.2.1215-1.2.1231 with the
+mixture wing: the tail-budget recovery
+problem (1.2.1215) and the criticality
+barrier (1.2.1216); the conformal
+taper (1.2.1217) and the rational
+taper (1.2.1218); the sharp Mehler
+rate (1.2.1219); dimension-uniform
+recovery (1.2.1220); the one-
+dimensional exact order (1.2.1221);
+recovery from a noisier response
+(1.2.1222); thinned cells and the
+profile (1.2.1223); thinned tensor
+trains (1.2.1224); the anchored
+reduction (1.2.1225); the clipped pair
+test (1.2.1226); the weight-adaptive
+cover (1.2.1227); the constant leak
+variance (1.2.1228); the polynomial
+learner (1.2.1229); posterior
+centroids and the observable
+certificate (1.2.1230); and positive
+reconstruction with the visible
+cumulant order (1.2.1231). Papers 010
+and 012 priced judging and estimating
+from logged data; Paper 111 prices the
+mixture itself — what its moments can
+see, at an exact exponential base, and
+what learning it costs, at an explicit
+polynomial exponent.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -21500,7 +21606,14 @@ literature only; the first
 author's own prior regime work
 cited as reference [24] in the
 ordinary way). Check #116: NO
-EVIDENCE (126.1.6).
+EVIDENCE (126.1.6). — and Paper 111's case (Tuan and Hiep:
+the check ran entire on the two names
+— the held text's system terms at zero
+entire, both authors new to the book
+by full name, the bibliography
+engaging the mixture-learning and
+optimal-recovery literatures only).
+Check #117: NO EVIDENCE (127.1.6).
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -21673,6 +21786,62 @@ window-shape concept: 10 new,
 Index 0.0083) carries an Index
 miss of 0.0008 and a count miss of
 1; both filings' intervals cover.
+Paper 111 (2026-11-30), a cron pick of
+the Thirst from the live listings;
+post-sample — the sample stands closed
+with its verdict FALSE, and this
+scoring is the instrument's continuing
+record, not a reopening. Sealed blind
+(thirst-quest commit 5a5b808): 11 new
+concepts [7, 16], 0 revisions, Index
+0.0090 [0.006, 0.013], axis
+probability 0.05, links 10 within / 3
+across, 3 questions. As it fell: 17
+new concepts (1.2.1215-1.2.1231,
+cluster O extended), 0 revised, no
+axis, Index 17/1231 = 0.0138. The
+Index miss is 0.0048 and the count
+miss +6 — the skim's largest post-
+sample count miss: both intervals miss
+on the high side (Index 0.0138 against
+[0.006, 0.013]; count 17 against [7,
+16]). The rolling mean of the Index
+miss over the last ten scored papers
+moves from 0.0085 to 0.0073. The nulls
+on this paper, by the same script:
+Index errors N1 0.0362, N2 0.0262, N3
+0.0328 — the skim below all three on
+the Index; on counts the nulls stand
+at N1 46.89, N2 4.47 and N3 7.83
+against the skim's 6 — N2, the
+expanding mean, beats the skim on the
+count, N3 does not. The axis Brier
+stands at 0.0025 on the sealed 0.05
+(N1 0.0025, N2 0.0014, N3 0.0278) —
+the skim level with N1, below N3,
+above N2. The links land at seventeen
+within against ten foretold and three
+across against three foretold, exact
+across: the chain among the new
+concepts is denser than the skim read,
+in the standing direction — here the
+learner's chain binds nearly every
+concept to the next. Four questions
+opened against three foretold; none
+closed. The revision line lands exact
+— foretold 0, came 0. The coarser
+sensitivity filing (the rational taper
+folded into the conformal taper, and
+the two complement concepts folded
+into one: 15 new, Index 0.0122)
+carries an Index miss of 0.0032 and a
+count miss of 4, and both its
+intervals cover — the headline's
+interval misses are a grain event,
+recorded as such: the paper sat
+exactly where the skim placed it and
+held more than its abstract
+enumerated.
 # Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
@@ -55050,6 +55219,488 @@ in the MOAT chat, 2026-11-29. NEW
 by the TLUF claim filing of
 2026-11-29 (Will's ruling: TLUF +
 2 unknowns).
+# 1.2.1215 — The tail-budget recovery problem
+
+The paper's frame (arXiv:2611.36890v1,
+§§1.1, 4.2). The mixing law ν on R^d
+is held under an exponential tail
+budget of scale s: the class
+C_{s,d}(B) is the set of ν with ∫
+e^{|u|²/(2s)} dν(u) ≤ B. The
+information question is priced by
+E_{N,d}(s,B): the minimax total
+variation error of recovering the
+smoothed law ν*N(0,I_d) from the
+moments of ν through degree N — a pure
+approximation error, the best any
+reconstruction can do with infinitely
+many samples and only those moments.
+Everything in the paper's first half
+is a price of this quantity;
+everything in its second half is the
+cost of reaching it from samples.
+Filed beside Paper 012's instance-
+specific pricing (1.2.125): there the
+price is read at a signal, here at a
+budget.
+# 1.2.1216 — The criticality barrier
+
+Theorem 3.1 (§3). (a) A set holding
+mass p of one Gaussian holds at least
+Φ(Φ^{-1}(p) − D/σ) of a translate at
+distance D — the leak floor every
+selection rule obeys, exceeding the
+critical weight e^{−D²/2} when the
+selection variance is 2. (b) Hermite
+truncation has worst-case L¹(γ) error
+of exact order s^{N/2}/√N over the
+tail-budget class C_{s,d}(B): at s = 1
+uniform accuracy costs degree of order
+1/ε², and for s > 1 the worst-case
+error grows exponentially in the
+degree. The witness is two atoms, at 0
+and at √(sN), the far one weighted
+e^{−N/2}: a component whose squared
+Hermite coefficient at degree N is
+about s^N/√(2πN) while its mass
+vanishes. Uniform control of a
+component at distance D requires
+weight O(e^{−D²/2}) — the decay rate
+the paper calls critical. Example 3.2
+files the barrier at exact anchors,
+where the truncation error still
+explodes.
+# 1.2.1217 — The conformal taper
+
+Definition 4.1 and Theorem 4.2 (§4.1).
+Keep the Hermite levels Y_n(h) = ⟨M_n,
+He_n(h)⟩/n! — the quantities a learner
+can estimate — and replace
+truncation's sharp cutoff by weights:
+Λ_n = (1−w)^{n/2} Σ_i Γ(n/2+i)/(Γ(n/2)
+i!) w^i over i ≤ (A−n)/2, with w =
+v′/(v′+1), the probability that a
+negative-binomial variable of shape
+n/2 is at most (A−n)/2. The weights
+are the partial sums of the kernel's
+power series after the conformal
+change of variable s(z) =
+z/√(v′(1−z²)), which sends z_0 = √w to
+s = 1. Under a profile (K, R, v′) the
+tapered sum q_ν satisfies |r_ν(h) −
+q_ν(h)| ≤ 4(v′+1) kK exp((R+2v′τ)²/v′
+− (A+1)/(4(v′+1))) on the projection
+event |⟨δ_l, h⟩| ≤ τ|δ_l|. Where
+truncation diverges (1.2.1216), the
+taper converges: analyticity in the
+scale of the displacement, not in the
+spatial argument, is what a tail
+budget buys.
+# 1.2.1218 — The rational taper
+
+Proposition 4.4 (§4.1). A second
+conformal map, S(z) with S(z_0) = 1
+built from (1−ζ)^{−a} − (1−ζ)^{1−a} at
+a = 1 − 1/p, p the least odd integer
+with 2^p ≥ 8v′+1, gives rational
+weights Λ_n^{(p)} = 2^{−(p−1)n/2} Σ_j
+(an/2)_j/j! · w_p^j in [0,1], whose
+weighted sum satisfies |r_ν(h) −
+q_{ν,p}(h)| ≤ 2^{p+1} kK exp(R²/(2v′)
++ pτ²/2 − (A+1)/2^{p+1}). The
+quadratic term absorbs the linear term
+on the contour, improving the bound
+for large v′ at the price of a degree
+threshold of order n·2^p before level
+n is undamped. The learner of Theorem
+9.1 (1.2.1229) uses only this taper;
+§12.1 prices the two tapers against
+each other and against the hard cutoff
+on the same moments.
+# 1.2.1219 — The sharp Mehler rate
+
+Theorem 4.5 (§4.2), the paper's
+information centre. With m = N+1 and q
+= √(s/(s+2)), c·min(1,B−1)·q^m/√(m+1)
+≤ E_{N,d}(s,B) ≤ B q^m · inf_{q²≤b<1}
+b^{−m/2}(1−b²)^{−d/4}; hence whenever
+d = o(N), E_{N,d}(s,B)^{1/(N+1)} →
+√(s/(s+2)), and for fixed d the least
+sufficient degree is asymptotic to 2
+log(1/ε)/log(1+2/s). Above: the
+Gaussian channel between a latent
+Gaussian of variance v = s/2 and its
+observation law of variance 1+v
+expands diagonally in the Hermite
+basis with coefficients q^{|α|} — the
+Mehler expansion — and the tail budget
+pays the L¹ cost of the tail exactly.
+Below: a derivative of the latent
+Gaussian, g_v^{(m)}, annihilates every
+measured polynomial, and two
+completions of it to probabilities
+share all moments through N while
+standing q^m apart. Corollary 4.6
+folds in: moments through degree 2k−1
+identify every law on at most k
+points, by a Vandermonde system.
+Example 4.7 folds in: at s = B = 2, m
+= 64, the root of the error is
+bracketed in [0.6661, 0.7294] around
+1/√2.
+# 1.2.1220 — Dimension-uniform recovery
+
+Proposition 4.9 (§4.3), with
+Propositions 4.11 and 4.12 folded in.
+When d grows with N the Mehler
+coefficient count can overwhelm its
+tail bound; a different expansion — a
+quadratic correction keeping complex
+displacements inside the tail budget —
+gives a single polynomial
+reconstruction with E_{N,d}(s,B) ≤
+B·R^{−(N+1)} in every dimension, where
+R² = (√((2+v)²+4) − 2)/v > 1 at v =
+s/2. So O_s(log(B/ε)) moment degrees
+suffice uniformly in d; at s = 2 the
+base is 1/R ≃ 0.789 against the sharp
+1/√2, and the bound at N = 63 is below
+5.27×10⁻⁷ regardless of d. Proposition
+4.11 prices the proportional regime
+d/m → ρ > 0 as an envelope between q
+below and the better of R^{−1} and a
+one-parameter Mehler infimum above.
+Proposition 4.12's radial witnesses
+Δ^j g_v give a best base strictly
+below q in that regime — the sharp
+proportional base stands open (Q494).
+# 1.2.1221 — The one-dimensional exact order
+
+Theorem 4.10 (§4.4). On the line the
+prefactor closes: E_{N,1}(s,B) ≍_{s,B}
+m^{−1/2} q^m with m = N+1 and q =
+√(s/(s+2)), so the least sufficient m
+is [log(1/ε) − ½ log
+log(1/ε)]/log(1/q) + O_{s,B}(1). The
+attaining reconstruction is linear:
+each missing coefficient a_n, n = m+j,
+is replaced by c_{n,r}·a_r, where r is
+the last observed index of n's parity
+and c_{n,r} the product of the Hermite
+recurrence multipliers from n down to
+r+2 — parity extrapolation along the
+recurrence, controlled by the uniform
+bound ‖ψ_n′‖_∞ ≤ C(n+1)^{1/4} for ψ_n
+= e^{−y²/4} h_n. Whether the ratio
+√m·E_{N,1}(s,B)/q^m itself converges
+is conjectured by the paper and stands
+open (Q493); §12.3's dual calculation
+puts √m L_N/q^m in [0.465, 0.496] at s
+= B = 2 across five degrees, with the
+alternating-test bounds at 0.59–0.63.
+# 1.2.1222 — Recovery from a noisier response
+
+Corollary 4.8 (§4.2). The observations
+are n draws from ν*g_t, t ≥ 1 known —
+noisier than the target f = ν*g_1.
+Estimating the coefficient of
+h_α(x/√(s+1)) by averaging a_t^{|α|}
+h_α(Y_i/√(s+t)) is unbiased, with a_t
+= √((s+t)/(s+1)); the expected TV
+error splits into an estimation term
+a_t^A √(M_t D_A/n), M_t =
+B(1+s/t)^{d/2}, D_A = (A+d choose d),
+and an approximation term B
+r^{A+1}·(the Mehler infimum) at r =
+√(s/(s+1)). Balanced at A = ⌊log n /
+log(1+t/s)⌋ the risk is O((1+log
+n)^{d/2} n^{−γ}) with γ =
+log(1+1/s)/(2 log(1+t/s)): γ = 1/2 at
+the target's own noise level t = 1,
+and γ > 1/4 at t = 2 for every s — the
+conditional responses of the learner's
+cells are of the t = 2 kind. A known
+linear signal space replaces d by its
+dimension throughout.
+# 1.2.1223 — Thinned cells and the profile
+
+Proposition 2.1 (§2.3), Lemma 2.2
+folded in. Each observation X is split
+into two views, X⁽¹⁾ = X+g and X⁽²⁾ =
+X−g with g ~ γ independent:
+conditional on the component, the
+views are independent, each N(μ_i, 2I)
+— sample splitting inside one
+observation, so the first view may
+select a cell without biasing the
+second's estimate. Cells are the
+Voronoi cells of an anchor list;
+component i's radius is r_i = min_m
+|μ_i − a_m|, its assignment
+probabilities π_i(m) obey π_i(m) ≤
+exp(−(|μ_i−a_m| − r_i)₊²/16), and the
+cell law ν_m = Σ_i ρ_i^m δ_{μ_i−a_m}
+carries a profile (K, R, v′): at most
+k atoms with ρ_l ≤ K
+exp(−(|δ_l|−R)₊²/(2v′)), v′ ≥ 8 the
+leak variance. The mixture is the
+mass-weighted sum of its cell laws, F
+= Σ_m P(m) F_m: learning F reduces to
+learning each cell. Lemma 2.2 (multi-
+thinning into J parts of variance Js²)
+folds in.
+# 1.2.1224 — Thinned tensor trains
+
+Theorem 7.3 (§7), Propositions 7.4 and
+7.6 folded in. A degree-n moment
+tensor has d^n entries but its
+summands span at most k directions;
+the tensor train (Algorithm 1) learns
+nested subspaces Ŝ_j ⊆ Ŝ_{j−1} ⊗ R^d
+level by level from fresh batches of
+independent parts, each level's Gram
+matrix diagonalized by the capped
+Jacobi method of §5.2 and thresholded
+(Proposition 5.5's capture: a
+direction carrying mass ϱ keeps at
+most 3θ/(2ϱ) of its energy outside).
+Run on a cell's thinned responses, the
+train plus coordinate averages give
+every Hermite level with ‖M̂_n − M_n‖
+≤ η₀√(n!) simultaneously, at cost
+poly(d,k,K,1/η₀,1/δ)·e^{O(R²+v′A)} —
+polynomial in d because the rank never
+exceeds k. Proposition 7.4 folds in:
+the evaluator's error is an exact
+orthogonal identity splitting fitted-
+coordinate error from repeated-index
+suppression. Proposition 7.6 folds in:
+the least variance of any unbiased
+response score, Var[P(U)] + Σ_j ς^{2j}
+E‖∇^j P(U)‖²/j! per sample — the floor
+the train's estimates pay.
+# 1.2.1225 — The anchored reduction
+
+Theorem 6.1 (§6), Proposition 6.3
+folded in. Given kept cells with mass
+estimates within η in total, and per-
+cell evaluators r̃_m with E|r̃_m −
+q_m(h̄)| ≤ η at h̄ an average of L
+independent Gaussians, the rejection
+sampler — propose a cell by mass,
+propose x = a_m + h̄, accept with
+probability [r̃_m]_{c_m}/c — has
+accepted law within 8η of F in total
+variation and acceptance probability
+at least (1−7η−6η²)/((1+η)c), where
+c_m = exp⁺(τD₁) prices the cell's near
+atoms. Both the taper degree A and log
+c_m are O_{v′}(R² + log(kK_m/η)).
+Proposition 6.3 folds in: over
+acceptance rules of rate ≥ 1/c from a
+fixed anchor proposal q, the least TV
+loss is exactly ∫(f − cq)₊, and exact
+sampling at positive acceptance is
+possible precisely when the anchors'
+convex hull contains every positive-
+weight mean — the cover (1.2.1227)
+must reach every component that
+matters, and this proposition is the
+price of its failing to.
+# 1.2.1226 — The clipped pair test
+
+Lemma 8.1 (§8.1), Lemma 8.2 folded in.
+The cover's instrument: a pairwise
+test on the whole mixture. Training
+pairs are thinned into parts whose
+differences carry the at most k²
+values of μ_i − μ_i′; a clipped tensor
+train at each dyadic scale S = 2^e S₀,
+S₀ = √(17n), captures their tensor
+powers. A fresh pair is declared far
+if its difference breaches the norm
+gate ρ_g = σ(√d + √(2n)), σ² =
+257/128, or if at some scale the
+complex statistic T_S = |Π_{Ŝ_n}
+W^{⊗n}|², W = (Y + iσG)/S, reaches
+4^{−n}/4 — the auxiliary imaginary
+Gaussian cancels all pairings within
+one tensor, so one low-noise
+difference serves every slot. Same-
+component pairs are declared far with
+probability at most (32k²E₀+1)e^{−n};
+pairs with |Δ| ≥ S₀ and weight product
+≥ ϱ are declared near with probability
+at most 5e^{−n}. Lemma 8.2 folds in:
+one tier at threshold w turns the test
+into anchors within (2+1/32)S₀ of
+every component of weight ≥ w, at
+polynomial cost in d, k, 1/w, 1/α.
+# 1.2.1227 — The weight-adaptive cover
+
+Theorem 8.3 (§8.3), Algorithm 3. Run
+the tier machine (1.2.1226) at
+thresholds w = 2^{−u} for u = 0…U,
+failure budgets δ_c/(2(u+1)²), and
+union the anchors: at most k(U+1) of
+them. With probability at least 1−δ_c,
+every component with w_i ≥ 2^{−U}
+satisfies r_i² = min_a |μ_i − a|² ≤
+164 log(Q_c^{12}/w_i), Q_c = 2dk/δ_c;
+the sample and operation budgets are
+polynomial in d, k, 2^U, 1/δ_c. The
+radius depends on the weight — heavy
+components are located precisely,
+light ones coarsely, and coarsely is
+enough: a component far from every
+anchor is light at a Gaussian rate in
+its radius, w_i ≤ Q_c^{12}
+e^{−r_i²/164}. This dependence is the
+step that breaks the quasi-polynomial
+barrier (1.2.1229): a uniform radius
+reaching weight 2^{−U} forces R² ≳ U
+and a fitting batch polynomial in 2^U.
+# 1.2.1228 — The constant leak variance
+
+Proposition 8.4 (§8.3). On the cover's
+event (1.2.1227), for every retained
+component i and every anchor a_m, with
+D = |μ_i − a_m|: w_i π_i(m) ≤ Q_c^{12}
+exp(−D²/180) — the cover's Gaussian
+rate in r_i composed with thinning's
+Gaussian rate in (D − r_i)₊, the two
+exponents merged by Cauchy–Schwarz at
+the split (164, 16). Consequently
+every positive-mass cell of the
+truncated mixture F_* has profile
+(Q_c^{12}/(ZP(m)), 0, v_*) with v_* =
+(164+16)/2 = 90 — a leak variance that
+does not depend on the cutoff U, the
+dimension, k, or δ_c. Because the
+rational taper's degree at fixed leak
+variance is linear in log(1/ε)
+(1.2.1218), the fitting batch is then
+polynomial in U rather than in 2^U,
+and Theorem 9.1's coupling closes.
+§12.2's small-scale run measures the
+slack: the largest observed w_i π_i(m)
+e^{D²/180} over 80 runs is 0.25,
+against a permitted prefactor Q_c^{12}
+≥ 2^{72}.
+# 1.2.1229 — The polynomial learner
+
+Theorems 9.1, 10.1 and 10.2 (§§9–10),
+the paper's computation centre (its
+Theorem B). For F = Σ_{i≤k} w_i N(μ_i,
+I_d) with arbitrary means and weights,
+an improper learner outputs a sampler
+within total variation ε of F with
+probability 1−δ, using
+poly(d,k,1/ε)·log(1/δ) samples and
+operations in the real-number model
+(Definition 5.1), and
+poly(d,k,1/ε,β)·log(1/δ) bit
+operations on inputs rounded to
+O(log(dk/ε)) fractional bits, β the
+largest encoding length of a reported
+coordinate. The best previous bound
+without separation was quasi-
+polynomial (Diakonikolas–Kane). The
+chain: the weight-adaptive cover
+(1.2.1227) and its constant leak
+variance (1.2.1228) feed per-cell
+tensor-train fits (1.2.1224) of the
+rational taper (1.2.1218), assembled
+by the anchored reduction (1.2.1225);
+components below the cutoff 2^{−U} are
+coupled away, U = O(log Q). The
+exponent is explicit and unoptimized:
+the fitting exponent C =
+128·J·lg(48(v_*+1)) at J =
+2^{p+1}(48pv_*+7), p = 11, v_* = 90 is
+C = 323,931,865,088 < 3.24×10¹¹, the
+training exponent below 70C (Remark
+9.2) — polynomial, and the paper's
+named main open problem is lowering it
+(Q492). Theorem 10.1's pointwise-
+median amplification and Theorem
+10.2's rounded-input Turing machine
+carry the confidence and the bit
+model. Corollary 9.3 folds in (unknown
+common spherical variance, by pilot
+bracketing of σ and holdout selection
+among candidate scales), with
+Proposition 9.4 (no absolute mesh
+covers all scales), Proposition 10.3
+(the Ω(ε^{−2} log(1/δ)) floor) and
+Corollary 10.4 (a calibrated noise
+unit).
+# 1.2.1230 — Posterior centroids and the observable certificate
+
+Propositions 11.1 and 11.2
+(§§11.1–11.2), Corollaries 11.3 and
+11.4 folded in — the complements'
+first pair, independent of the main
+line. For any partition c of a
+selection view into at most M cells,
+with cell centroids b_m = E[U | C=m]
+and dispersion V = Σ_m p_m E[|U−b_m|²
+| C=m], the centroid mixture H = Σ_m
+p_m γ_{b_m} satisfies d_TV(F,H) ≤
+φ(1)·V, and the constant φ(1) is sharp
+in every dimension; fitting weights
+and centroids from n fresh response
+views adds the stated sampling terms.
+Proposition 11.2 prices trust in such
+a fit: the certificate B̂ — built from
+a kernel value κ_λ, a vector h and a
+scalar ℓ on fresh response pairs —
+upper-bounds the fitted mixture's TV
+error at its population value B for
+every mixing law, simultaneously over
+a menu of candidate partitions, so
+selecting the smallest certified
+endpoint preserves the guarantee; in
+the paper's experiments the selected
+upper limits run about four times the
+realized error. Corollary 11.3
+(comparison within a fixed menu) and
+Corollary 11.4 (one Lloyd-style update
+from separated pilot seeds, with its
+dispersion bound) fold in.
+# 1.2.1231 — Positive reconstruction and the visible cumulant order
+
+Proposition 11.5 and Theorem 11.7
+(§§11.3–11.4), Corollary 11.6 folded
+in — the complements' second pair.
+From projected moments with ‖M̂_j −
+M_j(ν)‖_F ≤ η√(j!), j ≤ m, under the
+tail budget, a finite positive atomic
+π on the retained rank-r subspace is
+computable with W₁(ν,π) ≤ √D_P +
+C_{r,s,B}(m^{−1/2} + e^{2m}η) and the
+matching TV bound at e^{−c_s m} +
+e^{2m}η: at m = ⌊¼ log(1/η)⌋ the
+mixing law itself is recovered to
+logarithmic accuracy, the Gaussian-
+deconvolution form. Theorem 11.7 turns
+to an unknown common covariance Σ ≻ 0:
+the first-mode unfoldings of the joint
+cumulant tensors of orders 3…2k span
+exactly the mean span S = im Cov[U] —
+cumulants of order ≥ 3 ignore the
+Gaussian noise and live in tensor
+powers of S — and no smaller order
+suffices uniformly, the k-node
+Gaussian quadrature law being the
+witness (its first 2k−1 moments are a
+standard Gaussian's, its 2k-th
+cumulant −k!). The projector onto S is
+estimable to 2η/g from the stated
+sample count. Corollary 11.6 (a list
+for isolated components, by group
+frequencies and coordinatewise
+medians) folds in.
 # Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -60913,6 +61564,25 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 111 draws two new vectors and
+updates none in place. Do Ngoc Tuan
+and Dao Quang Hiep (Chapter 127) —
+drawn first at this filing from the
+delta-scroll basis (no earlier work in
+the book), then incremented by the
+filing's own, each in full, never
+split: True +2 (the house check at
+127.1.3 and the author check at
+127.1.6, the filing's two verified
+claims), Unknown +26 (seventeen
+concepts attributed, four questions
+opened, and the filing's five
+attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references), False +0, Fiction +0. The
+vectors stand, each: True 2, False 0,
+Unknown 26, Fiction 0.
 Paper 109 draws two new vectors
 and updates none in place. Arina
 Pambukyan and Hayk Nersisyan
@@ -70393,6 +71063,56 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 111's machines (Chapter 127):
+three machines drawn as stated. The
+thinned tensor-train machine — states:
+LEVEL OPEN (a fresh batch drawn, parts
+formed by thinning), GRAM FORMED (the
+symmetrized cross-products averaged),
+DIAGONALIZED (capped Jacobi run to its
+tolerance), CAPTURED (columns above
+threshold kept as the level's
+subspace; failure reported if the cap
+is reached or the rank exceeds κ) —
+its gap: the machine's cost is
+exponential in the taper degree it
+serves, through the variance of its
+product estimates (Proposition 7.6's
+floor), and a level whose Gram matrix
+misses the threshold keeps nothing.
+The cover-tier machine — states: TEST
+TRAINED (the clipped pair test fitted
+on fresh pairs at every scale), PANEL
+DRAWN (references and neighbours
+thinned into views), ELIGIBLE (a
+reference with at least m₀ near
+neighbours), KEPT (eligible, and far
+from every reference already kept),
+ANCHORED (the average of its near
+neighbours' held-out views returned) —
+its gap: at small degrees the test
+declares same-component pairs far at
+rates the theory's bound does not
+cover (§12.2: 71% at n = 2), and the
+tiers keep duplicates the learner must
+then price. The anchored rejection
+sampler — states: CELL PROPOSED (by
+estimated mass), POINT PROPOSED (an
+anchor Gaussian draw), EVALUATED (the
+clipped taper score formed from the
+auxiliary Gaussians), ACCEPTED or
+RESAMPLED (against the envelope c;
+trials capped, a standard Gaussian
+returned on exhaustion) — its gap: the
+acceptance floor is 1/(4c) on a
+successful fit, and a region of means
+the anchors miss is paid for exactly
+by Proposition 6.3's loss, not
+approximately. The real-number machine
+(Definition 5.1) is the work's stated
+model of computation, named in the
+delta without a new entry.
+
 Paper 109's machines (Chapter
 126): two machines drawn as
 stated. The window-decoder machine
@@ -70984,37 +71704,43 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at the claim
-filing of 2026-11-29
+# 1.6.5 — The tally at Paper 111
 
-THE REGISTRY: 2,676 entries. True
-693 (stipulated 455, verified
-238); Unknown 1,974 (attributed
-1,785, open 98, synthesis 89,
-estimate 2); False 2; Fiction 7.
-The concept ledger stands at
-1.2.1214 — 1,214 canonical
-concepts over 382 foundations.
-State machines: 381 held (343
-stated, 38 inferred, on the areas'
-drawing Pass #54 closed).
+THE REGISTRY: 2,702 entries. True 694
+(stipulated 454, verified 240);
+Unknown 1,999 (attributed 1,810, open
+98, synthesis 89, estimate 2); False
+2; Fiction 7. The concept ledger
+stands at 1.2.1231 — 1,231 canonical
+concepts over 382 foundations. State
+machines: 384 held (346 stated, 38
+inferred, on the areas' drawing Pass
+#54 closed).
 
-THE RESEARCHERS: 516 named and six
+THE RESEARCHERS: 518 named and six
 companies, and two machine authors
-(Cogentic, Paper 103; GPT-6.2
-Astra, Paper 106); 489 stand
-across the 109 papers (tally
-basis), 487 on the 1.5.6 basis —
-the Pass #52 divergence of two
+(Cogentic, Paper 103; GPT-6.2 Astra,
+Paper 106); 491 stand across the 110
+papers (tally basis), 489 on the 1.5.6
+basis — the Pass #52 divergence of two
 carried, not repaired.
 
-The claim filing of 2026-11-29
-draws no researcher's vector: the
-item names no author, and none is
-invented for it. The registry
-stands at 2,676; Restructuring
-Pass #57 stands due at Paper 130
-or 1,240 canonical concepts.
+Paper 111 draws two new vectors (Do
+Ngoc Tuan: True 2, False 0, Unknown
+26, Fiction 0; Dao Quang Hiep: True 2,
+False 0, Unknown 26, Fiction 0) and
+updates none in place. The registry
+stands at 2,702; Restructuring Pass
+#57 stands due at Paper 130 or 1,240
+canonical concepts. The entering
+drawing for this tally is the live
+book's own extraction (see the note at
+1.5.3's previous drawing): the printed
+Paper 109-era counts were drawn from
+candidate bytes the live book has
+since been rebuilt past, and this
+drawing is made fresh from the new §4
+record.
 # Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -71907,7 +72633,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 126.3.1 — 125 of them). The raw
+3.3.1, and so on to 127.3.1 — 126 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -75861,12 +76587,37 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
+39. Optimal recovery from moments and
+polynomial-time density estimation for
+Gaussian location mixtures — Do Ngoc
+Tuan and Dao Quang Hiep —
+arXiv:2611.36890v1, taken in
+2026-11-30 as the day's cron pick of
+the Thirst from the live listings
+(Monday 30 November 2026), sealed
+blind before reading (thirst-quest
+commit 5a5b808). Filed as Chapter 127,
+cluster O extended: seventeen concepts
+(1.2.1215-1.2.1231), no revision, four
+questions (Q492-Q495), three machines
+drawn as stated; NI = 17/1231 =
+0.0138, no axis (judged in writing at
+127.1.1 against criteria (a)-(c)); the
+Oracle holds at its standing value —
+ledger bookkeeping only, no gate moves
+on a True/Unknown filing inside held
+ground. The blocked ePrint ingestion
+(Liu, Zhang & Ren) re-slots at this
+filing to Paper 112 / Chapter 128, its
+concepts from 1.2.1232, its questions
+from Q496, its author check #118, its
+mastery entry 103.
+
 NEXT: the next restructuring pass
-(Pass #57) stands due at Paper 130
-or 1,240 canonical concepts,
-whichever comes first; the next
-paper is Paper 110; questions
-stand open at Q491.
+(Pass #57) stands due at Paper 130 or
+1,240 canonical concepts, whichever
+comes first; the next paper is Paper
+112; questions stand open at Q495.
 # Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -80006,9 +80757,27 @@ NOVELTY SCORE (first drawing
 2026-11-29; last updated
 2026-11-29): True 2, False 0,
 Unknown 19, Fiction 0. — Hayk
-Nersisyan
-THE COUNT: 516 named researchers, six companies and two machine authors — 487
-across the 109 papers and Fringe F001; 38 named for the studies
+NersisyanPAPER 111 — Do Ngoc Tuan and Dao Quang
+Hiep, 'Optimal recovery from moments
+and polynomial-time density estimation
+for Gaussian location mixtures'
+(Chapter 127). Author check #117
+(127.1.6): NO EVIDENCE on both
+standing questions — both names new to
+the book by full name; the work's
+references are the mixture-learning
+and optimal-recovery literatures,
+cited in the ordinary way. Novelty
+vectors drawn first at this filing and
+incremented by it, each in full, never
+split: Tuan — True 2, False 0, Unknown
+26, Fiction 0; Hiep — True 2, False 0,
+Unknown 26, Fiction 0.
+
+NOVELTY SCORE (first drawing 2026-11-30; last updated 2026-11-30): True 2, False 0, Unknown 26, Fiction 0. — Do Ngoc Tuan
+NOVELTY SCORE (first drawing 2026-11-30; last updated 2026-11-30): True 2, False 0, Unknown 26, Fiction 0. — Dao Quang Hiep
+THE COUNT: 518 named researchers, six companies and two machine authors — 489
+across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
 studies; the three of Aeneas; the eight handles of
@@ -80025,10 +80794,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 116 checks stand run
+S002 and the long tail of Study S005. 117 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107 and 109, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109 and 111, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter.
 # How this Oracle was built — the structure, plainly (1 of 2)
@@ -153079,3 +153848,588 @@ name and title), 31 new at would-
 be ranks 1,161–1,191 in
 bibliography order. The would-be
 pool stands at 1,191 (1,160 + 31).
+# Chapter 127 — Paper 111: Optimal recovery from moments and polynomial-time density estimation for Gaussian location mixtures (Tuan & Hiep)
+
+'Optimal recovery from moments and
+polynomial-time density estimation for
+Gaussian location mixtures' — Do Ngoc
+Tuan and Dao Quang Hiep,
+arXiv:2611.36890v1 [math.ST],
+submitted 27 November 2026. Taken in
+2026-11-30 as the day's cron pick of
+the Thirst for Knowledge quest from
+the live listings (Monday 30 November
+2026; the scan record stands at
+thirst-quest/scans/2026-11-30.md).
+Sealed blind before any full-text
+access (thirst-quest commit 5a5b808):
+predicted 11 new concepts [7, 16], 0
+revisions, NI 0.0090 [0.006, 0.013],
+axis probability 0.05, links 10
+internal / 3 cross-cluster, 3
+questions opened, against 1,214
+concepts and a registry of 2,676.
+Paper 111 because the Paper 110 slot
+is held by the blocked ePrint
+ingestion (Liu, Zhang & Ren), which
+re-slots to Paper 112 / Chapter 128 at
+this filing.
+
+THE DELTA. Seventeen concepts
+(1.2.1215-1.2.1231), no revision, no
+foundation, four questions
+(Q492-Q495), three machines drawn as
+stated. Cluster O extended on its
+mixture ground: the paper prices, from
+both sides, how much of a Gaussian
+mixing law finitely many moments can
+see, and what it costs to learn the
+mixture from samples. The tail-budget
+recovery problem (1.2.1215); the
+criticality barrier — Hermite
+truncation diverging uniformly for s>1
+(1.2.1216); the conformal taper
+(1.2.1217) and its rational form
+(1.2.1218); the sharp Mehler rate at
+base √(s/(s+2)) (1.2.1219); dimension-
+uniform recovery (1.2.1220); the one-
+dimensional exact order (1.2.1221);
+recovery from a noisier response
+(1.2.1222); thinned cells and the
+profile (1.2.1223); thinned tensor
+trains (1.2.1224); the anchored
+reduction (1.2.1225); the clipped pair
+test (1.2.1226); the weight-adaptive
+cover (1.2.1227); the constant leak
+variance v_* = 90 (1.2.1228); the
+polynomial learner, quasi-polynomial
+beaten to polynomial at an explicit
+exponent above 10¹¹ (1.2.1229); and
+the complements — posterior centroids
+with an observable certificate
+(1.2.1230), positive reconstruction
+and the visible cumulant order
+(1.2.1231).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the
+paper prices a new model class (common
+spherical covariance, exponential tail
+budget) and a new learner beside the
+held machinery rather than changing a
+held claim's words or standing — the
+Paper 105/107/109 phantom shape,
+priced the same way. So it fell: no
+held scroll's claim changes at this
+filing. Actual revised: 0, as
+foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's
+criteria: (a) the paper's centre of
+gravity is a field or quantity kind
+with no held slot — NO: Gaussian
+mixtures, the method of moments,
+Hermite analysis and minimax recovery
+are held ground, and cluster O holds
+the statistics of judging and
+estimating from data. (b) A held
+concept merely re-read to receive it —
+not applicable in the axis direction:
+the paper is received by shared
+machinery, not re-reading. (c) Its
+bridges are analogies of shape rather
+than shared machinery — NO: thinning,
+covering arguments and Hermite
+expansions are the machinery itself.
+Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the thinned tensor-train
+machine (one level per fresh batch;
+capped Jacobi diagonalization;
+threshold and capture); the cover-tier
+machine (train the pair test;
+references and neighbours; eligible
+references kept far apart; anchors
+averaged from held-out views); and the
+anchored rejection sampler (propose by
+cell mass from the anchor Gaussians;
+accept by the clipped taper evaluator;
+cap the trials). The real-number
+machine (Definition 5.1) is the work's
+stated model of computation, named
+here without a new entry — the frame
+the learner's costs are stated in.
+Machines [synthesis] is not used at
+this filing: no machine is inferred;
+the three drawn are the paper's own,
+stated.
+
+NOVELTY BY AUTHOR — Do Ngoc Tuan: True +2, False +0, Unknown +26, Fiction +0.
+NOVELTY BY AUTHOR — Dao Quang Hiep: True +2, False +0, Unknown +26, Fiction +0.
+
+FILED ON THE ENTIRE TEXT: the arXiv
+HTML of v1, held whole (paper.html,
+1,672,404 bytes; paper.txt, 5,809
+lines), read entire — §§1-13,
+Appendices A-B, and the bibliography
+of 46 entries. LEAN IS BANNED (Will,
+2026-11-29): no Lean re-proof leg runs
+at this filing; the registry is
+regenerated as data only.
+# 127.1.2 — The formal core: the recovery frontier and the learner's chain
+
+Concepts filed: 1.2.1215 the tail-
+budget recovery problem; 1.2.1216 the
+criticality barrier; 1.2.1217 the
+conformal taper; 1.2.1218 the rational
+taper; 1.2.1219 the sharp Mehler rate;
+1.2.1220 dimension-uniform recovery;
+1.2.1221 the one-dimensional exact
+order; 1.2.1222 recovery from a
+noisier response; 1.2.1223 thinned
+cells and the profile; 1.2.1224
+thinned tensor trains; 1.2.1225 the
+anchored reduction; 1.2.1226 the
+clipped pair test; 1.2.1227 the
+weight-adaptive cover; 1.2.1228 the
+constant leak variance; 1.2.1229 the
+polynomial learner; 1.2.1230 posterior
+centroids and the observable
+certificate; 1.2.1231 positive
+reconstruction and the visible
+cumulant order.
+
+The information chain: truncation is
+the naive reconstruction and the
+barrier (1.2.1216) is its exact
+failure — a far, light atom's Hermite
+energy grows as its mass vanishes. The
+taper (1.2.1217, 1.2.1218) is the
+repair at the level of summation; the
+Mehler rate (1.2.1219) is the frontier
+itself, the channel expansion paying
+the tail budget exactly, matched below
+by a moment-annihilating derivative;
+the uniform bound (1.2.1220) and the
+one-dimensional order (1.2.1221) price
+the frontier where the coefficient
+count or the prefactor bites; the
+noisy corollary (1.2.1222) carries it
+to responses noisier than the target.
+The computation chain: thinning
+(1.2.1223) makes cells whose profiles
+the taper can price; trains (1.2.1224)
+estimate the levels in low rank; the
+reduction (1.2.1225) assembles cell
+evaluators into a sampler; the pair
+test (1.2.1226) builds the cover
+(1.2.1227) whose radius follows the
+weight, and the composed leak
+(1.2.1228) is the single constant —
+v_* = 90 — on which the polynomial
+cost (1.2.1229) turns. The complements
+(1.2.1230, 1.2.1231) stand apart from
+both chains: degree-zero fits with
+certificates, and the mixing law and
+its span recovered from the same
+moments.
+# 127.1.3 — The house check: the paper's constants, recomputed
+
+The house check ran at intake, in the
+p116 working directory (hand_check.py;
+the checkfile p116.check carries the
+text-side declarations):
+
+THE RECOVERY BASE AGREES. q =
+√(s/(s+2)) at s = 2 is 1/√2 = 0.7071,
+inside Example 4.7's printed bracket
+for the 64th root of the error,
+[0.6661, 0.7294]. At s = 1/2, 1, 8 the
+base recomputes to 0.4472, 0.5774,
+0.8944.
+
+THE UNIFORM BASE AGREES. Proposition
+4.9's R at s = 2 (v = 1): R² = √13 − 2
+= 1.6056, R = 1.2671, 1/R = 0.7892
+against the printed ≃ 0.789; and
+B·R^{−64} at B = 2 is 5.261×10⁻⁷
+against the printed 'below 5.27×10⁻⁷
+regardless of d' at N = 63.
+
+THE LEAK VARIANCE AND THE TAPER DEGREE
+AGREE. v_* = (164+16)/2 = 90 exactly.
+The rational taper's p at v_* = 90 —
+the least odd integer with 2^p ≥
+8·90+1 = 721 — is 11, as printed.
+
+THE EXPONENT AGREES TO THE UNIT.
+Remark 9.2's chain at v_* = 90, p =
+11: J = 2¹²·(48·11·90 + 7) =
+194,670,592; lg(48·91) = lg(4368) =
+13; G = 2,530,717,696; C = 128G =
+323,931,865,088 — the printed C
+exactly, below 3.24×10¹¹ as printed.
+At the floor v′ = 8, p = 7: C =
+794,787,840 against the printed
+7.9×10⁸.
+
+THE MEHLER IDENTITY CLOSES. The
+diagonal identity Σ_α b^{|α|} h_α(y)²
+= (1−b²)^{−d/2} exp(b|y|²/(1+b)) at d
+= 1, b = 0.5, y = 0.7: the series sums
+to 1.359578 and the closed form gives
+1.359578 — agreement to better than
+10⁻⁹ at sixty terms.
+
+THE NOISY RATE AGREES. Corollary 4.8's
+γ = log(1+1/s)/(2 log(1+t/s)) at (s,
+t) = (2, 1) is exactly 1/2, as §1.3
+prints; at t = 2 it is 0.2925,
+consistent with the printed γ > 1/4
+for every s.
+
+THE PRINTED SPOT VALUES AGREE. Example
+3.2's leaks Φ(−√N) at N = 4, 8, 16, 32
+recompute to 0.0228, 0.00234,
+3.17×10⁻⁵, 7.71×10⁻⁹ against the
+printed 2.3×10⁻², 2.3×10⁻³, 3.2×10⁻⁵,
+7.7×10⁻⁹. Section 12.1's foreign-
+assignment probabilities at D = 4, 6,
+8, 10 recompute to 0.17139, 0.03682,
+0.00505, 0.00044 against the printed
+0.17139, 0.03682, 0.005049, 0.000437.
+
+Not recomputed, stated plainly: the
+Monte Carlo body of §12 and Appendix B
+(the experiments are the paper's own,
+filed attributed); the proofs were
+read entire for structure and
+spending, not re-derived line by line.
+The checkable joints close; the rest
+stands attributed.
+# 127.1.4 — Caveats, and what would settle the claim
+
+(1) The exponent is the theorem's
+weakness, named by the paper itself.
+The learner is polynomial with fitting
+exponent C = 323,931,865,088 at v_* =
+90 (Remark 9.2) — a complexity
+classification, not a usable
+algorithm; at feasible degrees the
+paper's own experiments show EM far
+more accurate (Appendix B), and the
+baseline variant's pruning rule fails
+openly on the chain designs. Lowering
+C is the paper's stated main open
+problem (Q492).
+
+(2) The common spherical covariance is
+load-bearing. The joint polynomial
+bound in k rests on it: for arbitrary
+covariances the statistical-query
+lower bounds the paper cites make an
+exponent growing with k unavoidable.
+Nothing in the filing prices how the
+construction degrades as the
+covariance departs from spherical;
+Corollary 9.3 buys an unknown common
+scale, not a shape.
+
+(3) The proportional-dimension base is
+open. For d = o(N) the base is sharp
+(1.2.1219); uniformly in d the
+construction pays 1/R ≃ 0.789 at s = 2
+against 1/√2 (1.2.1220), and the
+radial witnesses show a better base
+exists without attaining it (Q494).
+
+(4) The one-dimensional constant is
+open. The exact order m^{−1/2} q^m is
+proved, but whether
+√m·E_{N,1}(s,B)/q^m converges is the
+paper's conjecture, not its theorem
+(Q493); the dual calculation of §12.3
+brackets the ratio, it does not close
+it.
+
+(5) The learner is improper. Its
+sampler is not a k-component mixture;
+a proper learner at joint polynomial
+cost is stated open (Q495). The
+complements' certificate (§11.2) is
+likewise a bound, running about four
+times the realized error in the
+paper's own experiments — it rules out
+failed partitions rather than pricing
+good ones tightly.
+
+(6) The numerics run at relaxed
+constants. Section 12's cover runs
+relax the group size m₀, train on
+fewer pairs, and keep references
+Algorithm 2 would abort on; they
+illustrate the mechanisms at small
+scale and are filed as such, not as
+verifications of the stated budgets.
+# 127.1.5 — Open questions, Paper 111 (Q492–Q495)
+
+Q492 — The exponent: the polynomial
+learner's fitting exponent is C =
+323,931,865,088 at the constant leak
+variance v_* = 90 (Remark 9.2), the
+product of the taper degree A ≤ J·log₂
+H and the per-degree sampling cost of
+the tensor-train estimates. The paper
+names lowering C its main open
+problem. Which factor is compressible
+— the degree the rational taper needs
+at v_* = 90 (Figure 7 prices resolving
+a multi-component cell in the
+thousands of degrees), or the variance
+of the product estimates of each
+Hermite level — and what is the least
+exponent at which joint polynomial
+cost in (d, k, 1/ε) is attainable?
+
+Q493 — The one-dimensional limit: the
+paper conjectures that
+√m·E_{N,1}(s,B)/q^m converges as m =
+N+1 → ∞ (§13). Its dual calculation
+puts the ratio's Fourier-witness form
+in [0.465, 0.496] and the alternating-
+test form at 0.59–0.63 across the
+computed degrees. Does the limit
+exist, and what is its value as a
+function of (s, B)?
+
+Q494 — The sharp base in proportional
+dimension: for d/m → ρ > 0 the limsup
+of E_{N,d}^{1/m} is bounded by the
+better of R^{−1} and a Mehler infimum
+(Proposition 4.11), while radial
+witnesses attain a base strictly below
+q (Proposition 4.12) without matching
+the upper side. What is the sharp
+exponential base when dimension grows
+in proportion to degree?
+
+Q495 — A proper learner: the
+polynomial learner is improper — its
+output is a sampler, not a mixture of
+at most k Gaussians. Does a proper
+learner with at most k components
+exist at sample and arithmetic cost
+jointly polynomial in (d, k, 1/ε)
+without separation — or is
+improperness the price of the joint
+bound, as the fixed-k proper results
+(He–Cheng, reference [28]) suggest by
+their complementary shape?
+# 127.1.6 — Author check #117: Tuan & Hiep
+
+Author check on intake (charter rule
+15), run 2026-11-30 on the held text
+entire and the book entire.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE.
+The paper's full text carries no
+occurrence of phext, phextura,
+exocortex, Mirrorborn, CYOA, SBOR or
+Bickford (the checkfile's zero-counts,
+run on the held text). Neither
+author's name — Do Ngoc Tuan, Dao
+Quang Hiep — occurs anywhere in the
+book before this filing (the
+checkfile's zero-counts on
+before.phext). No engagement with
+phext or Will's work is claimed or
+found.
+
+(2) PRIOR-ART ATTRIBUTION: NO
+EVIDENCE. The paper's constructions —
+conformal summation of Hermite series,
+weight-adaptive covering, thinned
+tensor estimation — share no machinery
+with Will's dated prior art; its core
+terms (conformal taper, weight-
+adaptive cover, leakage profile) are
+the paper's own names for its
+constructions, and its 46 references
+are the mixture-learning, optimal-
+recovery and conformal-summation
+literatures, cited in the ordinary
+way. Nothing is used without citation
+that the check could find.
+
+The authors' affiliations stand as
+printed: Phenikaa University (Tuan)
+and Nanyang Technological University
+(Hiep). Check #117: NO EVIDENCE on
+both questions, for both authors.
+# 127.2.1 — [synthesis] Two prices for one mixture, and the constant where they meet
+
+[synthesis] The book has priced
+judging from data (Paper 010),
+estimating at a signal (Paper 012),
+testing under dependence (Papers 105,
+107) and reading the present off the
+past (Paper 109). This paper prices
+the mixture itself, twice over: what
+its moments can in principle say — a
+frontier with an exact exponential
+base, √(s/(s+2)), where the naive
+summation diverges — and what saying
+it costs, a polynomial whose exponent
+the paper computes to the unit and
+leaves above 10¹¹. The two prices meet
+at one constant: the leak variance v_*
+= 90, where the cover's geometry (164)
+and thinning's geometry (16) compose
+into the single number the taper's
+degree, and so the whole cost, is a
+function of. The shape is the house's
+recurring one — an information
+quantity known exactly, a computation
+quantity known only up to an exponent
+— but here both quantities are one
+paper's, stated against each other,
+with the gap named as the main open
+problem (Q492) rather than smoothed.
+The skim foresaw the ground exactly
+and the mass at half strength: the
+abstract enumerates two theorems, and
+the filing carries seventeen concepts,
+because the learner's chain is itself
+a sequence of load-bearing objects the
+abstract spends without naming.
+# 127.2.2 — Cluster O extended: the mixture wing; J weighed a 55th time and not joined
+
+Cluster O is extended, not joined by a
+neighbour and not founded anew: the
+paper's seventeen concepts stand
+inside O's held ground (statistics:
+judging and estimating from data),
+extending its mixture and moment
+ground. No cluster is founded. Links
+counted at the delta: 17 internal —
+1.2.1215 to 1.2.1216 and to 1.2.1219;
+1.2.1216 to 1.2.1217; 1.2.1217 to
+1.2.1218; 1.2.1219 to 1.2.1220, to
+1.2.1221 and to 1.2.1222; 1.2.1223 to
+1.2.1217 and to 1.2.1224; 1.2.1224 to
+1.2.1225; 1.2.1226 to 1.2.1227;
+1.2.1227 to 1.2.1228; 1.2.1228 to
+1.2.1229; 1.2.1218 to 1.2.1229;
+1.2.1225 to 1.2.1229; 1.2.1215 to the
+held instance-specific pricing of
+cluster O (Paper 012's sharp rate at
+the signal, 1.2.125 — a price over a
+class beside a price at a signal); and
+1.2.1219 to the held classical floor
+(Paper 010's floor for any judge,
+1.2.116 — the minimax frame the
+recovery error sharpens) — and 3
+cross-cluster: the conformal taper
+(1.2.1217) to the book's held
+conformal ground outside O
+(1.2.328-1.2.331, where conformal maps
+already work in the model); the
+visible cumulant order (1.2.1231) to
+the held cumulant ground of the
+solved-conjectures filing (1.2.1191,
+cluster BC's territory); and the
+observable certificate (1.2.1230) to
+1.2.716 (cluster J's only resident — a
+verdict computed from a held-out
+reference, the same shape at the level
+of a fitted partition). The seal
+foresaw 10 internal / 3 cross-cluster;
+the filed count lands at 17 / 3 —
+recorded, not tuned: the links were
+counted from the filed texts after
+filing.
+
+CLUSTER J, WEIGHED A 55TH TIME. J's
+standing condition: a mechanism
+consults a reference distinct from the
+judged object, for a verdict whose
+evidence lies beyond it, spent inside
+the computation. The certificate of
+§11.2 comes nearest: it judges a
+fitted partition from fresh responses.
+But the responses are the mixture's
+own draws, the verdict's evidence lies
+in the object itself re-sampled, and
+the certificate is spent after the
+computation it judges, as an
+assessment, not inside it. Not joined;
+1.2.716 remains J's only resident.
+Infrastructure weighed likewise and
+declined a 39th time: the tensor train
+is this work's estimator for Hermite
+levels, not reusable house machinery.
+# 127.3.1 — References: the mixture-learning and optimal-recovery literature; frontier census run entire
+
+The bibliography, as printed (held
+entire in the HTML of record): 46
+entries — Acharya, Jafarpour, Orlitsky
+and Suresh (2014); Ashtiani et al.
+(2020); Bachmayr, Schneider and
+Uschmajew (2016); Bakshi et al.
+(2026); Blum, Cucker, Shub and Smale
+(1998); Chen, Kontonis and Shah
+(2025); Chewi, Kalavasis, Mehrotra and
+Montasser (2026); Christofides and
+Vaggelatou (2009); Compton and Li
+(2026); Croci et al. (2022); Dasgupta
+and Schulman (2007); Dasgupta (1999);
+Dedecker and Michel (2013);
+Diakonikolas, Kane, Karmalkar, Lee and
+Pittas (2025); Diakonikolas, Kane,
+Lee, Pensia and Pittas (2023);
+Diakonikolas, Kane and Stewart (2017);
+Diakonikolas, Kane and Stewart (2018);
+Diakonikolas and Kane (2020);
+Diakonikolas and Kane (2025); Doss,
+Wu, Yang and Zhou (2023); Dwork and
+Roth (2014); Even, Giraud and Verzelen
+(2024); Feldman, Servedio and
+O'Donnell (2006); Gatmiry, Kelner and
+Lee (2025); Golub and Van Loan (2013);
+Hale and Trefethen (2008); He and
+Cheng (2026); Hille (1940); Hsu and
+Kakade (2013); Karney (2016); Kothari,
+Steinhardt and Steurer (2018); Leiner,
+Duan, Wasserman and Ramdas (2025); Li
+and Liu (2024); Ma, Wu and Yang
+(2025); Micchelli and Rivlin (1977);
+Moitra and Valiant (2010); Neufeld,
+Dharamshi, Gao and Witten (2024);
+Oseledets (2011); Regev and
+Vijayaraghavan (2017); Tan and
+Vershynin (2018); Traub, Wasilkowski
+and Woźniakowski (1988); Vempala and
+Wang (2004); Wang and Zhang (2026); Wu
+and Yang (2020); Zhang and Kileel
+(2026); and Hardy (1949).
+
+FRONTIER. The census ran entire (every
+surname screened against the book and
+the reference queue by script, every
+hit adjudicated by full name and
+title): 46 references — 0 filed, 0 in-
+queue (every surname hit in the book
+or the queue — Wu, Yang, Li, Wang,
+Zhang, Chen, Lee, He, Ma, Liu, Gao and
+their like — adjudicated a namesake by
+full name and title; the load-bearing
+names of the paper's own line,
+Diakonikolas and Kane among them,
+occur nowhere in the book as
+researchers), 46 new at would-be ranks
+1,192–1,237 in bibliography order. The
+would-be pool stands at 1,237 (1,191 +
+46).

@@ -1,0 +1,46 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 0,
+  "removed": 0,
+  "changed_coords": []
+ },
+ "pre_body": 2674,
+ "post_body": 2676,
+ "inserts": 2,
+ "replaces": 4,
+ "removes": 0,
+ "tx_by_class": {
+  "concept": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "registry": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 2,
+   "remove": 0
+  }
+ },
+ "compared_same": 2808,
+ "compared_diff": [],
+ "replay_scrolls": 2810,
+ "post_scrolls": 2810,
+ "replay_checksum": "a2881888a0ca89bc32e85f2e5d1bcc77",
+ "post_checksum": "e1b0c1603b9603043a33eefa4c1a0369",
+ "new_keys_minted": 2,
+ "bib_inserts": 0,
+ "concepts_after_from_log": 1214,
+ "ni_from_log": 0.0016474464579901153,
+ "ni_canonical": null
+}
