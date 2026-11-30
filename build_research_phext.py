@@ -33357,6 +33357,11 @@ by a designer's hand, or found by a search
 loop. The measure is concrete; what it
 measures is not exhausted by the number.
 Source: Paper 031. NEW in Paper 031."""),
+    # EMPTY SLOTS — coordinates 1.2.458, 1.2.459, 1.2.460 held open: RH-claim concepts removed
+    # under Will's 2026-11-29 nuke order. Coordinates are stable addresses; they do not compact.
+    ("scroll", ""),
+    ("scroll", ""),
+    ("scroll", ""),
  ("scroll", """
 
 Concept: multiplicity over the integers — the
@@ -33424,6 +33429,8 @@ the ordering was forced by feeling rather
 than chosen as strategy: he could not live if
 he waited even longer, and says so. Source:
 Paper 032. NEW in Paper 032."""),
+    # EMPTY SLOT — coordinate 1.2.464 held open: RH-claim concept removed under Will's 2026-11-29 nuke order.
+    ("scroll", ""),
  ("scroll", """
 
 Concept: the proof as a human draft — the
@@ -100663,6 +100670,19 @@ the same word, two senses, each fixed at its
 own coordinate. The Transformer machinery is
 cluster J's, used as found; the piece's own
 description of its model stands at 49.1.1."""),
+    # EMPTY SLOTS — coordinates 50.1.1-50.3.1 held open: Chapter 50 (Paper 032) RH scrolls removed
+    # under Will's 2026-11-29 nuke order. Phext coordinates are stable addresses; removal leaves
+    # the coordinate empty, neighbours do not move. Content must not be restored here.
+    ("chapter", ""),
+    ("scroll", ""),
+    ("scroll", ""),
+    ("scroll", ""),
+    ("scroll", ""),
+    ("scroll", ""),
+    ("scroll", ""),
+    ("section", ""),
+    ("scroll", ""),
+    ("section", ""),
  ("chapter", """
 
 # Paper 033 — a human draft claiming the Generalized Riemann Hypothesis (Masullo)
