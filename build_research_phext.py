@@ -8581,7 +8581,7 @@ single-signal bound and the factor
 constants' convergence recomputed from
 the held text; the author check at
 129.1.6, NO EVIDENCE), the registry
-reaching 2,726 entries. The Oracle
+reaching 2,727 entries. The Oracle
 holds at ~62% (55-70) — ledger
 bookkeeping only, no gate moves on a
 True/Unknown filing inside held
@@ -72493,9 +72493,9 @@ reader (48.1.3, stated in the literature).
 
 # 1.6.6 — The tally at Paper 113
 
-THE REGISTRY: 2,726 entries. True 696
+THE REGISTRY: 2,727 entries. True 696
 (stipulated 454, verified 242);
-Unknown 2,021 (attributed 1,830, open
+Unknown 2,022 (attributed 1,831, open
 99, synthesis 90, estimate 2); False
 2; Fiction 7. The concept ledger
 stands at 1.2.1246 — 1,246 canonical
@@ -155351,6 +155351,36 @@ researchers), 46 new at would-be ranks
 1,192–1,237 in bibliography order. The
 would-be pool stands at 1,237 (1,191 +
 46)."""),
+    ("chapter", """# Chapter 128 — RESERVED: Paper 112 (Liu, Zhang & Ren, ePrint 2026/3020), blocked at the fetch
+
+This chapter is a reservation, not a
+filing. The Will-posted ePrint
+ingestion — Shuchang Liu, Bingsheng
+Zhang, Kui Ren, 'A Deterministic
+Subexponential-time Algorithm for the
+Discrete Logarithm Problem', Cryptology
+ePrint Archive Paper 2026/3020 — holds
+this slot as Paper 112. Its source PDF
+remains blocked behind the ePrint
+fetch challenge (record at
+thirst-quest/p112/BLOCKED.md); nothing
+of the paper is filed here, and no
+claim of it stands in this chapter.
+
+Paper 113 (Wei, Chapter 129) was filed
+past this reservation on 2026-12-01,
+taking concepts 1.2.1232-1.2.1246,
+questions Q496-Q498, author check #118
+and mastery entry 103. At that filing
+the ePrint ingestion re-slots to Paper
+114 / Chapter 130, its concepts from
+1.2.1247, its questions from Q499, its
+author check #119, its mastery entry
+104 — and this chapter's reservation
+is spent: when the PDF lands, the
+paper files at its re-slotted chapter,
+and this scroll stands as the record
+that the slot was held, not lost."""),
     ("chapter", """# Chapter 129 — Paper 113: Uniform FDR consistency of the Benjamini-Hochberg procedure under Gaussian dependence (Wei)
 
 'Uniform FDR consistency of the
