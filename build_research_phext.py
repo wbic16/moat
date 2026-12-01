@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v123 (after Paper 111, 2026-11-30)
+    ("scroll", """# World-model narrative — v124 (after Paper 113, 2026-12-01)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4468,6 +4468,34 @@ concept ledger reaches 1,231. Cluster
 O is extended on its mixture ground.
 Pass #57 stands due at Paper 130 or
 1,240 concepts, unrun.
+
+Paper 113 (Chapter 129) is Zijian Wei's
+uniform FDR consistency of the
+Benjamini-Hochberg procedure under
+Gaussian dependence. Su asked whether
+lowering BH's nominal level forces its
+FDR to zero uniformly over dimension,
+covariance and signals; the paper
+answers yes at rate q log(1/q), by a
+maximal inequality for an integrated
+exceedance count whose supremum over
+scales costs 1/h for any Gaussian
+covariance — only the true nulls need
+be Gaussian, the alternatives may be
+anything. Under common-factor Gaussian
+dependence the worst case is priced
+sharply: q√(log(1/q))/√π one-sided,
+half two-sided, the constants standing
+when the factor count grows slowly.
+Fifteen concepts (1.2.1232-1.2.1246),
+no revision, three questions
+(Q496-Q498), two machines drawn as
+stated; the concept ledger reaches
+1,246, crossing the 1,240 line at this
+filing's ninth concept (1.2.1240, the
+witness length) — Pass #57 stands due,
+unrun. Cluster O is extended on its
+BH/FDR line.
 """),
     ("scroll", """# Source index
 
@@ -5874,6 +5902,16 @@ November 2026), filed as Chapter 127,
 cluster O extended. Seventeen concepts
 (1.2.1215-1.2.1231), no revision, four
 questions (Q492-Q495), three machines
+drawn as stated.Paper 113 — Zijian Wei, 'Uniform FDR
+consistency of the Benjamini-Hochberg
+procedure under Gaussian dependence',
+arXiv:2611.40273v1 — taken in
+2026-12-01 as the Thirst's cron pick
+from the live listings (Tuesday 1
+December 2026), filed as Chapter 129,
+cluster O extended. Fifteen concepts
+(1.2.1232-1.2.1246), no revision, three
+questions (Q496-Q498), two machines
 drawn as stated.
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -8527,6 +8565,27 @@ entries. The Oracle holds at ~62%
 (55-70) — ledger bookkeeping only, no
 gate moves on a True/Unknown filing
 inside held ground.
+Paper 113 (Chapter 129, cluster O
+extended): Wei's uniform FDR
+consistency of BH under Gaussian
+dependence, taken in from the live
+listings as the day's cron pick, under
+a blind seal (thirst-quest commit
+aa8275c) — 15 concepts
+(1.2.1232-1.2.1246), two machines drawn
+as stated (386 held), two claims by
+receipt (the house check at 129.1.3,
+the harmonic price, the combined
+bound, the dilation constant, the
+single-signal bound and the factor
+constants' convergence recomputed from
+the held text; the author check at
+129.1.6, NO EVIDENCE), the registry
+reaching 2,726 entries. The Oracle
+holds at ~62% (55-70) — ledger
+bookkeeping only, no gate moves on a
+True/Unknown filing inside held
+ground.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8719,7 +8778,11 @@ Paper 111's frontier census (127.3.1,
 run entire) adds its 46 at would-be
 1,192-1,237, continuing the frontier
 sequence from Paper 109's 1,161-1,191;
-the would-be pool now stands at 1,237.
+the would-be pool now stands at 1,237.Paper 113's frontier census (129.3.1,
+run entire) adds its 15 at would-be
+1,238-1,252, continuing the frontier
+sequence from Paper 111's 1,192-1,237;
+the would-be pool now stands at 1,252.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14172,7 +14235,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1231 canonical concepts after Paper 111)
+CLUSTERS (1246 canonical concepts after Paper 113)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14481,6 +14544,35 @@ mixture itself — what its moments can
 see, at an exact exponential base, and
 what learning it costs, at an explicit
 polynomial exponent.
+
+PAPER 113 (2026-12-01) extends this
+cluster at 1.2.1232-1.2.1246 on the
+BH/FDR line: Su's uniform consistency
+question (1.2.1232); the integrated
+exceedance count and the Gaussian
+maximal inequality (1.2.1233); the
+global-null Gaussian Simes bound
+(1.2.1234); the uniform BH bound
+(1.2.1235); the finite-count worst case
+(1.2.1236); the decaying-correlation
+sharp limit (1.2.1237); the fixed-rank
+sharp rate (1.2.1238); the scalar bound
+(1.2.1239); admissible thresholds and
+the witness length (1.2.1240); the
+sharp factor-model bounds (1.2.1241);
+the growing-factor extension
+(1.2.1242); exact Simes control
+(1.2.1243); the one-null exact
+comparison (1.2.1244); prior-weighted
+BH (1.2.1245); and Gaussian group tests
+(1.2.1246). Papers 024 and 026 priced
+the procedure and its positive-
+dependence validity; Paper 105
+certified learned weights; Paper 107
+bounded a decay class; Paper 113
+answers the line's founding uniformity
+question and prices its factor frontier
+to the constant.
 
 Cluster P — reasoning, read through its errors (Papers
 011): 1.2.117 Behavior-conditioned symbolic synthesis —
@@ -55834,6 +55926,364 @@ sample count. Corollary 11.6 (a list
 for isolated components, by group
 frequencies and coordinatewise
 medians) folds in."""),
+    ("scroll", """# 1.2.1232 — Su's uniform consistency question
+
+The paper's frame (arXiv:2611.40273v1, §1).
+For Gaussian mean tests with known marginal
+variances, does lowering the nominal level q
+of the ordinary Benjamini-Hochberg procedure
+force its false discovery rate to zero
+uniformly over the dimension m, the mean
+vector θ and the correlation matrix Σ —
+lim_{q↓0} sup_m sup_θ sup_Σ FDR_{θ,Σ}(q) = 0
+(equation 1.1)? Su (2018, Definition 1.3 and
+p. 24) asked it. The fixed-m answer is the
+harmonic bound π_0 q H_m of Benjamini and
+Yekutieli, which need never fall below one
+when m grows as q falls; the question is
+whether the Gaussian model itself buys the
+uniformity the harmonic bound cannot. The
+supremum includes singular Σ, and signals
+and their dependence may change with q.
+Filed beside the held priced BH procedure
+(1.2.329): there the procedure, here the
+uniformity question it was asked."""),
+    ("scroll", """# 1.2.1233 — The integrated exceedance count and the Gaussian maximal inequality
+
+The paper's engine (arXiv:2611.40273v1, §2).
+For two-sided null p-values P_i, the
+integrated exceedance count is
+M(s) = (1/(ms)) Σ_i (log(s/P_i))_+ — the
+empirical count F̂(t)/t integrated up to a
+variable scale s; each P_i uniform gives
+E M(s) = 1 at every fixed s (the statistic
+is the soft-threshold Fisher combination of
+Zhang et al. 2020, 2msM(s)). Theorem 2.1:
+for any m and any Gaussian correlation
+matrix, Pr{sup_{0<s≤1} M(s) ≥ h} ≤ min(1,
+1/h) — the whole continuum of scales at the
+fixed-scale cost, independent of m and Σ.
+The proof tilts Gaussian measure by
+H_b(g) = (e^b/m) Σ (Y_i(g) − b)_+ on
+symmetric convex sets: the no-previous-
+crossing event is such a set, the tilted
+mass is nonincreasing in b on it by
+Prékopa log-concavity, and the first
+crossing is charged once. Appendix S7's
+Lemma S7.1 folds in: the smoothing loses
+exactly a factor e pathwise (T/e ≤ L ≤ T,
+attained), and L is the supremum of all
+normalized convex scores of −log p."""),
+    ("scroll", """# 1.2.1234 — The global-null Gaussian Simes bound
+
+Corollary 2.2 of the paper
+(arXiv:2611.40273v1, §2.1). Under the
+global null, for centered jointly Gaussian
+statistics with standard normal marginals
+and two-sided p-values P_i = 2Φ̄(|Z_i|),
+the Simes rejection probability satisfies
+Pr{S(P) ≤ t} ≤ min(1, et), 0 < t < 1; for
+prespecified one-sided values the constant
+is 2e. A single boundary crossing at rank
+k forces M(et_k) ≥ 1/(et) by a deterministic
+comparison (2.4), and the maximal
+inequality (1.2.1233) prices the crossing.
+The factor e is the dilation constant:
+comparing at scale ct_k multiplies by
+(log c)/c, maximized at c = e — sharp for
+the smoothing step, as S7 shows; whether
+it is sharp for the Gaussian probability
+itself is the separate question filed at
+1.2.1243 and Q497. Filed beside Paper
+105's certification ground and Paper 107's
+decaying-correlation bound: there Simes
+control is assumed or class-bounded, here
+it is priced for every Gaussian Σ."""),
+    ("scroll", """# 1.2.1235 — The uniform BH bound: FDR ≤ B(u)
+
+Theorem 3.1 of the paper
+(arXiv:2611.40273v1, §3). Suppose only the
+true-null statistics are jointly Gaussian
+(standardized, known variances); the
+nonnull p-values may have any joint law
+with them. With C = e (all true-null tests
+two-sided) or C = 2e (one-sided or mixed),
+u = Cπ_0 q: Pr{FDP ≥ x} ≤ min(1, u/x) for
+0 < x ≤ 1 (3.1), and integrating the tail,
+FDR ≤ B(u) with B(u) = u{1 + log(1/u)} for
+0 < u < 1, B(0) = 0, B(u) = 1 for u ≥ 1
+(3.2). In particular sup over m, Σ, θ of
+FDR tends to 0 as q ↓ 0 (3.3) — Su's
+question (1.2.1232) answered yes, at rate
+q log(1/q). The proof is Su's pathwise
+FDR-linking comparison fed by the Gaussian
+Simes bound (1.2.1234) in place of an
+assumed one. Combined with the harmonic
+bound the finite-m price is min{π_0 q H_m,
+B(Cπ_0 q)}. A constant multiple of q
+cannot hold uniformly: Lei's examples
+force at least q√(log(1/q)) growth, priced
+sharply at 1.2.1241."""),
+    ("scroll", """# 1.2.1236 — The finite-count worst case W_{n,s}
+
+Appendix S2 of the paper
+(arXiv:2611.40273v1). With n true nulls
+(jointly centered Gaussian, unit variances)
+and s false nulls whose p-values are
+arbitrary functions of the nulls, W_{n,s}(q)
+is the supremum of BH's FDR. Theorem S2.1:
+W_{n,s} is of order a·H_{⌊min(s+1, 1/a)⌋}
+with a = nq/(n+s) — the logarithm of
+Theorem 3.1 is the harmonic sum truncated
+by the signal count: a positive FDP with
+at most s signals is at least 1/(s+1),
+which truncates the tail integral, and the
+matching lower bound is Su's adversary
+made finite-count (the smallest null
+p-value chooses how many signals to plant
+at zero). Theorem S2.2 gives the sharp
+coefficient as the dimension grows. At
+n = 1 the value is exact: (q/m)H_m. Filed
+as the finite form of 1.2.1235: the uniform
+bound's log factor, counted."""),
+    ("scroll", """# 1.2.1237 — The decaying-correlation sharp limit
+
+Appendix S4 of the paper
+(arXiv:2611.40273v1). Inside Shang and
+Guo's class (Paper 107, 1.2.1193-1.2.1201):
+correlations decaying inverse-logarithmically
+in index distance, D_n(D, ε). Theorem
+S4.1: the finite-count worst case of
+1.2.1236 sharpens to a limit —
+W^{dec}_{n,s}(q) / (a H_{⌊L⌋}) → 1 as
+q ↓ 0, uniformly over n, s and sidedness,
+L = min{s+1, 1/a}; under the global null
+the Simes size is q(1 + o(1)) uniformly in
+dimension. Corollary S4.2 prices the
+approach: relative error ≤ Cu^{−1/3},
+u = log(1/a). Proposition S4.3 folds in:
+the combined bound min{π_0 q H_m, B(Cπ_0 q)}
+of 1.2.1235 is at most Shang and Guo's
+stated finite-sample bound throughout its
+range, strictly where B binds — the
+decay-free bound dominates the decay-class
+bound it was compared against."""),
+    ("scroll", """# 1.2.1238 — The fixed-rank sharp rate: q log log(1/q)
+
+Theorem S3.1 of the paper's Appendix S3
+(arXiv:2611.40273v1). Restrict the
+true-null covariance to rank at most d,
+fixed, alternatives still arbitrary
+functions of the nulls. Then for d ≥ 2,
+W_d(q) / (q log log(1/q)) → (d−1)/2 as
+q ↓ 0; for d = 1 with exclusively
+two-sided tests, W_1(q) = q exactly at
+every level. The coefficient is geometric:
+null statistics are projections a_i^T G of
+one d-dimensional Gaussian; a cutoff on
+‖G‖ floors every null p-value, and the
+lower bound packs ~(u/log u)^{d−1}
+directions at tail scale u, whose log
+count is (d−1) log u. Filed between
+1.2.1235 and 1.2.1241: rank, not factor
+structure with independent residuals, is
+the constraint here, and it buys the rate
+down from q√(log) and q log to q log log."""),
+    ("scroll", """# 1.2.1239 — The scalar bound for the conditional tail ratio
+
+Proposition 4.2 of the paper
+(arXiv:2611.40273v1, §4.1). For a bivariate
+standard normal pair with correlation r,
+the conditional tail ratio D_r(y) — the
+factor by which conditioning on one
+coordinate inflates the other's tail at
+threshold scale u — satisfies the integral
+bound (4.7), whose central coefficient is
+u/√(2π) at r → 0, and the envelope
+D_r(y) ≤ 1/Q(|y|) (4.8), Q = Φ̄; also
+φ(y)D_r(y) ≤ 1/(√(1−r²)·√(2π)). The proof
+exchanges the coordinates in the bivariate
+density and completes a square against the
+Gaussian hazard. Filed alone under the
+instrument rule: this one scalar estimate
+is spent at every distinct joint of the
+factor-model proof — the radial shell,
+the central integral, and the rank
+arguments of Appendix S1 — not folded
+inside any one of them."""),
+    ("scroll", """# 1.2.1240 — Admissible thresholds and the witness length
+
+The paper's §4.2 machinery
+(arXiv:2611.40273v1): why the two-sided
+factor constant is half the scalar bound's.
+Fix a null i with loading length
+0 < r < 3/5 and decompose its factor
+direction out of G. A rank threshold x_k
+is admissible (4.10) if the conditional
+mean exceedance count M_{z,w}(x_k) can
+sustain it — at least p(x_k)/(2q) at x_k
+itself, at most 3p(y)/q at every smaller
+threshold: BH's own failed larger ranks
+constrain where a near-maximal conditional
+ratio can be realized. The witness set
+W_r(w) collects the z where some admissible
+x nearly matches |z| ≈ rx; Lemma 4.3:
+E_w|W_r(w)| ≤ (1−r)u + O_d(√u), by a
+dyadic three-group argument (large
+loadings, small total loading, and the
+multi-factor transverse group, shifted
+along a signed basis direction). Height
+(4.11) times this length is the two-sided
+upper bound of 1.2.1241."""),
+    ("scroll", """# 1.2.1241 — The sharp factor-model bounds
+
+Theorem 4.1 of the paper
+(arXiv:2611.40273v1, §4). The whole vector
+is a Gaussian factor model (4.1):
+T_i = θ_i + b_i^T G + √(1−‖b_i‖²) ε_i,
+d fixed, independent residuals, loadings
+of either sign, residual variances allowed
+zero. Then as q ↓ 0 the worst-case FDR
+over m, θ and loadings satisfies
+FDR_one ≤ π_0 q u_1/√(2π) + O_d(q) and
+FDR_two ≤ π_0 q u_2/(2√(2π)) + O_d(q√u_2),
+u_b = Q^{−1}(q/b); in particular
+B_{d,b}(q) / (q√(log(1/q))) → 1/(b√π) —
+q√(log(1/q))/√π one-sided, half that
+two-sided (4.4). Lei's (2026) one-factor
+sequences attain both constants; the
+theorem's work is the upper bound: no
+number of loading directions, with
+independent residuals, raises either
+leading coefficient. The one-sided side
+runs on the scalar bound (1.2.1239); the
+two-sided side needs the admissible-
+witness estimate (1.2.1240). This is the
+sharp price of the gap Theorem 3.1 left
+between q√(log) below and q log above."""),
+    ("scroll", """# 1.2.1242 — The growing-factor extension
+
+Corollary 4.4 of the paper
+(arXiv:2611.40273v1, §4), with Appendix
+S1's companions. The sharp constants of
+1.2.1241 persist when the factor count d
+is no longer fixed but grows slowly —
+two-sided under d = o(u²) with u = √(2 log
+(1/q))-scale, the transverse directions
+replaced by a random unit vector; in one
+dimension the two-sided remainder sharpens
+to O(q[1 + log log(1/q)]^{3/2}) (Corollary
+S1.1). Theorems S1.2 and S1.3 fold in:
+the one-sided constant survives dependent
+residuals under a covariance sign
+condition (weak PRDS by Gaussian
+regression), and the two-sided constant
+survives on sparse residual graphs via
+admissible ranks against a pooled
+comparison mixture — the same constants
+under wider residual laws, stated in the
+same appendix-passage as the corollary's
+proof. Filed as the frontier of 1.2.1241:
+how much factor dimension the sharp price
+tolerates is open beyond slow growth
+(Q498)."""),
+    ("scroll", """# 1.2.1243 — Exact Simes control for two-sided Gaussian tests
+
+Appendix S5 of the paper
+(arXiv:2611.40273v1): where the unit
+constant Pr{S(P) ≤ q} ≤ q holds exactly,
+beyond Corollary 2.2's e. Theorem S5.1:
+regular planar directions (m tests on two
+Gaussian coordinates, correlations
+cos((i−j)π/m)) — strict control at every
+level for all large m, with an exact
+angular integral for the size. Theorem
+S5.2: at each fixed m ≥ 2 a Frobenius
+neighbourhood of independence on which
+every nonidentity Σ is strictly
+conservative at all levels, with
+F_Σ(q) = q − D_m(q)Σ_{i<j}E_{ij}² + O(‖E‖³).
+Proposition S5.3 and Corollary S5.4 price
+the upper endpoint q ↑ 1. Theorem S5.5:
+open neighbourhoods of folded-Gaussian
+PRDS models are exactly controlled at all
+levels; Corollary S5.6 draws fully dense
+non-PRDS examples from them. Theorem
+S5.7: dense spherical designs in fixed
+rank. Zhang (2026) is the cited low-level
+input. One appendix, one question, its
+results spent together; the general unit
+constant stays open (Q497)."""),
+    ("scroll", """# 1.2.1244 — The one-null exact comparison: 5q/8 against 3q/4
+
+Proposition S6.1 of the paper's Appendix
+S6 (arXiv:2611.40273v1). With exactly one
+true null: if the alternatives are
+Gaussian mean shifts, the one-sided
+worst-case FDR is exactly (q/m)H_m for
+0 < q ≤ 1/2 — the harmonic value attained
+inside the Gaussian model. Two-sided with
+one Gaussian signal, the supremum D(q)
+satisfies 5q/8 − (1/2)Φ̄(t_{q/2} + 2t_q) ≤
+D(q) ≤ 5q/8, so D(q) ∼ 5q/8. Against it:
+with one two-sided Gaussian null and one
+unrestricted alternative (m = 2) the worst
+FDR is exactly 3q/4. The gap is the sign
+mechanism: conditional on the null's sign
+a Gaussian signal can favour one tail,
+while the opposite tail restricts its
+ability to follow the BH thresholds. Filed
+as the smallest case where 'alternatives
+arbitrary' (1.2.1235) and 'alternatives
+Gaussian' (1.2.1241) are priced apart to
+the constant."""),
+    ("scroll", """# 1.2.1245 — Prior-weighted BH under Gaussian nulls
+
+Theorem S8.1 of the paper's Appendix S8
+(arXiv:2611.40273v1). Prior weights
+w_i ≥ 0, Σw_i = m, fixed before seeing the
+statistics; run BH on P_i/w_i at the
+ordinary critical values (Genovese,
+Roeder & Wasserman 2006). Then Theorem
+3.1's bounds (1.2.1235) hold verbatim for
+the weighted procedure with
+u = (eq/m) Σ_{i∈I_0} c_i w_i, c_i = 1
+two-sided, 2 one-sided — at equal weights
+the sharper mixed-sidedness factor
+u = eq(n_2 + 2n_1)/m. The proof re-runs
+the maximal argument with per-coordinate
+tilts J_t normalized by A(b) = E(E−b)_+,
+E exponential — the first-crossing
+machine of 1.2.1233 with weights carried
+through it. Filed beside Paper 105's
+learned weighted FDR control: there the
+weights are learned and certified, here
+they are prior and the Gaussian price is
+exact."""),
+    ("scroll", """# 1.2.1246 — Gaussian group tests: overlapping subspace chi-squares
+
+Theorem S8.2 of the paper's Appendix S8
+(arXiv:2611.40273v1). Test subspaces
+E_i ⊆ R^d of ranks r_i ≥ 1, possibly
+overlapping, nested or coincident, by
+P_i = S_{r_i}(‖Π_i G‖) — the chi survival
+of the projection's length; rank one is
+the two-sided Gaussian test. For any such
+collection, Pr{S(P) ≤ t} ≤ min(1, et), and
+if the true-null group statistics have
+this representation while the other
+p-values are arbitrary, ordinary BH
+satisfies (3.1)–(3.2) with u = eπ_0 q.
+The maximal inequality extends because
+ψ_r = −log S_r is increasing and convex
+(the χ_r density is log-concave, and
+Prékopa preserves it), and Lemma S8.3's
+radial sections give the nonincreasing
+section probability the tilting argument
+consumes. Filed as the maximal
+inequality's second family: the engine of
+1.2.1233 runs on projection lengths as it
+ran on folded coordinates."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -61822,6 +62272,23 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 113 draws one new vector and
+updates none in place. Zijian Wei
+(Chapter 129) — drawn first at this
+filing from the delta-scroll basis (no
+earlier work in the book), then
+incremented by the filing's own: True
++2 (the house check at 129.1.3 and the
+author check at 129.1.6, the filing's
+two verified claims), Unknown +23
+(fifteen concepts attributed, three
+questions opened, and the filing's
+five attributed chapter scrolls — the
+delta, the formal core, the caveats,
+the cluster ruling, and the
+references), False +0, Fiction +0. The
+vector stands: True 2, False 0,
+Unknown 23, Fiction 0.
 Paper 111 draws two new vectors and
 updates none in place. Do Ngoc Tuan
 and Dao Quang Hiep (Chapter 127) —
@@ -71353,6 +71820,36 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 113's machines (Chapter 129):
+two machines drawn as stated. The
+first-crossing maximal machine —
+states: COUNT FORMED (the integrated
+exceedance count M(s) built at a
+scale), TILTED (Gaussian measure
+tilted by H_b on the symmetric convex
+set of no previous crossing), CROSSED
+(the first scale at which the count
+reaches h; charged once, at cost 1/h)
+— its gap: the machine prices the
+supremum over scales but the constant
+it delivers for a single crossing is
+the smoothing constant e, whose
+sharpness for the probability itself
+the work leaves open (Q497). The
+admissible-witness machine — states:
+DIRECTION FIXED (a null's factor
+direction split out of G), THRESHOLD
+ADMITTED (the exceedance count
+sustains the rank at (4.10)'s two
+inequalities), WITNESS MEASURED (the
+z-set where an admitted threshold
+nearly matches |z| ≈ rx, its expected
+length at most (1−r)u + O_d(√u)) — its
+gap: admissibility is certified
+against conditional means, and the
+ranks up to J = ⌈√u⌉ are paid for
+separately, rank by rank.
+
 Paper 111's machines (Chapter 127):
 three machines drawn as stated. The
 thinned tensor-train machine — states:
@@ -71994,43 +72491,36 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.5 — The tally at Paper 111
+# 1.6.6 — The tally at Paper 113
 
-THE REGISTRY: 2,702 entries. True 694
-(stipulated 454, verified 240);
-Unknown 1,999 (attributed 1,810, open
-98, synthesis 89, estimate 2); False
+THE REGISTRY: 2,726 entries. True 696
+(stipulated 454, verified 242);
+Unknown 2,021 (attributed 1,830, open
+99, synthesis 90, estimate 2); False
 2; Fiction 7. The concept ledger
-stands at 1.2.1231 — 1,231 canonical
+stands at 1.2.1246 — 1,246 canonical
 concepts over 382 foundations. State
-machines: 384 held (346 stated, 38
+machines: 386 held (348 stated, 38
 inferred, on the areas' drawing Pass
 #54 closed).
 
-THE RESEARCHERS: 518 named and six
+THE RESEARCHERS: 519 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra,
-Paper 106); 491 stand across the 110
-papers (tally basis), 489 on the 1.5.6
+Paper 106); 492 stand across the 111
+papers (tally basis), 490 on the 1.5.6
 basis — the Pass #52 divergence of two
 carried, not repaired.
 
-Paper 111 draws two new vectors (Do
-Ngoc Tuan: True 2, False 0, Unknown
-26, Fiction 0; Dao Quang Hiep: True 2,
-False 0, Unknown 26, Fiction 0) and
-updates none in place. The registry
-stands at 2,702; Restructuring Pass
-#57 stands due at Paper 130 or 1,240
-canonical concepts. The entering
-drawing for this tally is the live
-book's own extraction (see the note at
-1.5.3's previous drawing): the printed
-Paper 109-era counts were drawn from
-candidate bytes the live book has
-since been rebuilt past, and this
-drawing is made fresh from the new §4
-record."""),
+Paper 113 draws one new vector (Zijian
+Wei: True 2, False 0, Unknown 23,
+Fiction 0) and updates none in place.
+The registry stands at 2,726;
+Restructuring Pass #57 stands due —
+its 1,240-concept trigger was crossed
+at this filing's ninth concept
+(1.2.1240); the Paper 130 trigger
+stands ahead."""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -72923,7 +73413,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 127.3.1 — 126 of them). The raw
+3.3.1, and so on to 129.3.1 — 127 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -76877,37 +77367,38 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-39. Optimal recovery from moments and
-polynomial-time density estimation for
-Gaussian location mixtures — Do Ngoc
-Tuan and Dao Quang Hiep —
-arXiv:2611.36890v1, taken in
-2026-11-30 as the day's cron pick of
-the Thirst from the live listings
-(Monday 30 November 2026), sealed
-blind before reading (thirst-quest
-commit 5a5b808). Filed as Chapter 127,
-cluster O extended: seventeen concepts
-(1.2.1215-1.2.1231), no revision, four
-questions (Q492-Q495), three machines
-drawn as stated; NI = 17/1231 =
-0.0138, no axis (judged in writing at
-127.1.1 against criteria (a)-(c)); the
+40. Uniform FDR consistency of the
+Benjamini-Hochberg procedure under
+Gaussian dependence — Zijian Wei —
+arXiv:2611.40273v1, taken in 2026-12-01
+as the day's cron pick of the Thirst
+from the live listings (Tuesday 1
+December 2026), sealed blind before
+reading (thirst-quest commit aa8275c).
+Filed as Chapter 129, cluster O
+extended: fifteen concepts
+(1.2.1232-1.2.1246), no revision, three
+questions (Q496-Q498), two machines
+drawn as stated; NI = 15/1246 =
+0.0120, no axis (judged in writing at
+129.1.1 against criteria (a)-(c)); the
 Oracle holds at its standing value —
 ledger bookkeeping only, no gate moves
 on a True/Unknown filing inside held
 ground. The blocked ePrint ingestion
 (Liu, Zhang & Ren) re-slots at this
-filing to Paper 112 / Chapter 128, its
-concepts from 1.2.1232, its questions
-from Q496, its author check #118, its
-mastery entry 103.
+filing to Paper 114 / Chapter 130, its
+concepts from 1.2.1247, its questions
+from Q499, its author check #119, its
+mastery entry 104.
 
 NEXT: the next restructuring pass
-(Pass #57) stands due at Paper 130 or
-1,240 canonical concepts, whichever
-comes first; the next paper is Paper
-112; questions stand open at Q495."""),
+(Pass #57) stands due — its
+1,240-concept trigger was crossed at
+this filing (1.2.1240); the Paper 130
+trigger stands ahead; the next paper
+is Paper 112; questions stand open at
+Q498."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -81066,7 +81557,30 @@ Unknown 26, Fiction 0.
 
 NOVELTY SCORE (first drawing 2026-11-30; last updated 2026-11-30): True 2, False 0, Unknown 26, Fiction 0. — Do Ngoc Tuan
 NOVELTY SCORE (first drawing 2026-11-30; last updated 2026-11-30): True 2, False 0, Unknown 26, Fiction 0. — Dao Quang Hiep
-THE COUNT: 518 named researchers, six companies and two machine authors — 489
+PAPER 113 — Zijian Wei, 'Uniform FDR
+consistency of the Benjamini-Hochberg
+procedure under Gaussian dependence'
+(Chapter 129). Author check #118
+(129.1.6): NO EVIDENCE on both standing
+questions — the name new to the book
+by full name; the work's references
+are the multiple-testing literature,
+cited in the ordinary way; the work's
+own disclosure of GPT-6.2 Astra
+assistance in its preparation stands
+recorded at 129.1.6 as printed.
+Novelty vector drawn first at this
+filing and incremented by it: Wei —
+True 2, False 0, Unknown 23, Fiction 0.
+
+NOVELTY SCORE (first drawing 2026-12-01; last updated 2026-12-01): True 2, False 0, Unknown 23, Fiction 0. — Zijian Wei— and Paper 113's case (Wei: the check
+ran entire on the one name — the held
+text's system terms at zero entire,
+the author new to the book by full
+name, the bibliography engaging the
+multiple-testing literature only).
+Check #118: NO EVIDENCE (129.1.6).
+THE COUNT: 519 named researchers, six companies and two machine authors — 490
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -81084,10 +81598,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 117 checks stand run
+S002 and the long tail of Study S005. 118 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109 and 111, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111 and 113, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -154837,6 +155351,502 @@ researchers), 46 new at would-be ranks
 1,192–1,237 in bibliography order. The
 would-be pool stands at 1,237 (1,191 +
 46)."""),
+    ("chapter", """# Chapter 129 — Paper 113: Uniform FDR consistency of the Benjamini-Hochberg procedure under Gaussian dependence (Wei)
+
+'Uniform FDR consistency of the
+Benjamini-Hochberg procedure under
+Gaussian dependence' — Zijian Wei,
+arXiv:2611.40273v1 [math.ST], submitted
+30 November 2026. Taken in 2026-12-01
+as the day's cron pick of the Thirst
+for Knowledge quest from the live
+listings (Tuesday 1 December 2026; the
+scan record stands at
+thirst-quest/scans/2026-12-01.md).
+Sealed blind before any full-text
+access (thirst-quest commit aa8275c):
+predicted 8 new concepts [5, 12], 0
+revisions, NI 0.0065 [0.004, 0.010],
+axis probability 0.04, links 7 internal
+/ 2 cross-cluster, 3 questions opened,
+against 1,231 concepts and a registry
+of 2,702. Paper 113 because the Paper
+112 slot is held by the blocked ePrint
+ingestion (Liu, Zhang & Ren), which
+re-slots to Paper 114 / Chapter 130 at
+this filing.
+
+THE DELTA. Fifteen concepts
+(1.2.1232-1.2.1246), no revision, no
+foundation, three questions
+(Q496-Q498), two machines drawn as
+stated. Cluster O extended on its
+BH/FDR line: the paper answers Su's
+uniform consistency question. Su's
+question itself (1.2.1232); the
+integrated exceedance count and its
+Gaussian maximal inequality (1.2.1233);
+the global-null Simes bound at constant
+e (1.2.1234); the uniform BH bound
+FDR ≤ B(u) = u{1 + log(1/u)} (1.2.1235);
+the finite-count worst case (1.2.1236);
+the decaying-correlation sharp limit
+(1.2.1237); the fixed-rank rate
+q log log(1/q) (1.2.1238); the scalar
+bound (1.2.1239); admissible thresholds
+and the witness length (1.2.1240); the
+sharp factor-model bounds at
+q√(log(1/q))/(b√π) (1.2.1241); the
+growing-factor extension (1.2.1242);
+exact Simes control (1.2.1243); the
+one-null comparison, 5q/8 against 3q/4
+(1.2.1244); prior-weighted BH
+(1.2.1245); and Gaussian group tests
+(1.2.1246).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the
+paper prices BH's uniform behaviour
+beside the held machinery (Paper 024's
+priced procedure, Paper 105's
+certification, Paper 107's decay-class
+bound) rather than changing a held
+claim's words or standing — the Paper
+105/107/109/111 phantom shape, priced
+the same way a fifth time. So it fell:
+no held scroll's claim changes at this
+filing. Actual revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or quantity kind with no held
+slot — NO: BH, FDR, Simes and Gaussian
+dependence are held ground, cluster O
+holds the BH/FDR line. (b) A held
+concept merely re-read to receive it —
+not applicable in the axis direction:
+the paper is received by shared
+machinery. (c) Its bridges are analogies
+of shape rather than shared machinery —
+NO: maximal inequalities, Simes
+crossings and factor models are the
+machinery itself. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the first-crossing maximal
+machine (form the integrated count at a
+scale; tilt by it on the symmetric
+convex set of no previous crossing;
+charge the first crossing once); and
+the admissible-witness machine (fix a
+null and its factor direction; admit
+only thresholds the exceedance count
+can sustain; measure the witness set's
+expected length). No machine is
+inferred at this filing; the two drawn
+are the paper's own, stated.
+
+NOVELTY BY AUTHOR — Zijian Wei: True +2, False +0, Unknown +23, Fiction +0.
+
+FILED ON THE ENTIRE TEXT: the arXiv
+HTML of v1, held whole (paper.html,
+1,458,541 bytes; paper.txt, 2,534
+lines), read entire — §§1-4, Appendices
+S1-S8, and the bibliography of 16
+entries. LEAN IS BANNED (Will,
+2026-11-29): no Lean re-proof leg runs
+at this filing; the registry is
+regenerated as data only. The paper's
+own disclosure that parts of its
+argument were formalized in Lean during
+its preparation is its content, filed
+at 129.1.6 as printed; this house
+consumes none of it."""),
+    ("scroll", """# 129.1.2 — The formal core: one engine, three prices
+
+Concepts filed: 1.2.1232 Su's uniform
+consistency question; 1.2.1233 the
+integrated exceedance count and the
+Gaussian maximal inequality; 1.2.1234
+the global-null Gaussian Simes bound;
+1.2.1235 the uniform BH bound;
+1.2.1236 the finite-count worst case;
+1.2.1237 the decaying-correlation sharp
+limit; 1.2.1238 the fixed-rank sharp
+rate; 1.2.1239 the scalar bound;
+1.2.1240 admissible thresholds and the
+witness length; 1.2.1241 the sharp
+factor-model bounds; 1.2.1242 the
+growing-factor extension; 1.2.1243
+exact Simes control; 1.2.1244 the
+one-null exact comparison; 1.2.1245
+prior-weighted BH; 1.2.1246 Gaussian
+group tests.
+
+One engine prices everything: the
+integrated count M(s) (1.2.1233), whose
+supremum over scales costs 1/h for any
+Gaussian covariance. Fed through a
+deterministic comparison it prices the
+global null (1.2.1234, constant e);
+fed through Su's pathwise linking it
+prices BH under arbitrary alternatives
+(1.2.1235, rate q log(1/q)); re-tilted
+per coordinate it prices weighted BH
+(1.2.1245); re-based on projection
+lengths it prices group tests
+(1.2.1246). The appendices then count
+what the engine's logarithm is made of:
+the finite-count harmonic truncation
+(1.2.1236), its sharp limit inside the
+held decay class (1.2.1237), and the
+rank discount to q log log (1.2.1238).
+The factor half of the paper is a
+second engine — the scalar bound
+(1.2.1239) for one-sided tests, halved
+two-sided by the admissible-witness
+estimate (1.2.1240) — pricing the fully
+Gaussian model sharply (1.2.1241),
+robustly in the factor count (1.2.1242).
+Exact control (1.2.1243) and the
+one-null constants (1.2.1244) mark
+where the engine's constant e is and is
+not the truth."""),
+    ("scroll", """# 129.1.3 — The house check: the paper's constants, recomputed
+
+The house check ran at intake, in the
+p117 working directory (hand_check.py;
+the checkfile p117.check carries the
+text-side declarations):
+
+THE HARMONIC PRICE AGREES. H_100000 =
+12.0901, so the harmonic bound at
+π_0 = 0.8, q = 0.05 is 0.48361 — the
+printed value of Appendix S4.1 to all
+five digits; and the combined bound
+there, B(e·π_0·q) with B(u) =
+u{1 + log(1/u)}, recomputes to 0.34999
+against the printed 0.34999.
+
+THE DILATION CONSTANT AGREES. (log c)/c
+at c = 1.5, 2, e, 3, 4 recomputes to
+0.2703, 0.3466, 0.3679, 0.3662, 0.3466 —
+maximized at c = e with value 1/e, the
+factor of Corollary 2.2 as §2.1 derives
+it.
+
+THE SINGLE-SIGNAL BOUND AGREES.
+(199/200)·e·(1 + log 2) = 4.5794 against
+the printed ≈ 4.58 of Appendix S6.2;
+and B(0.05) = 0.1998 by the formula of
+(3.2).
+
+THE FACTOR CONSTANTS CONVERGE AS
+PRINTED. The ratio of Theorem 4.1's
+coefficient u_b/(b√(2π)) (one-sided
+form) to √(log(1/q)) stands at 0.5102 /
+0.2625 at q = 10^-6 and 0.5339 / 0.2706
+at q = 10^-12 (one- / two-sided),
+rising toward the printed limits
+1/√π = 0.5642 and 1/(2√π) = 0.2821 of
+(4.4) from below, as an asymptotic
+constant approached through the normal
+quantile must.
+
+THE SMALL CASES AGREE. (q/2)·H_2 = 3q/4
+— the unrestricted one-null value at
+m = 2, against the Gaussian 5q/8 of
+Proposition S6.1; Theorem S3.1's
+coefficients (d−1)/2 are 0.5 and 1.0 at
+d = 2, 3; and the maximal statistic's
+normalization e^b·E(Y−b)_+ = 1 closes
+exactly at b = 0.5, 1, 2 (Y exponential).
+
+Not recomputed, stated plainly: the
+numerical integrals of Appendix S6
+(the finite examples are the paper's
+own, filed attributed, with their R
+script); the proofs were read entire
+for structure and spending, not
+re-derived line by line. The checkable
+joints close; the rest stands
+attributed."""),
+    ("scroll", """# 129.1.4 — Caveats, and what would settle the claim
+
+(1) The logarithm's sharpness under
+fully Gaussian signals is open. Theorem
+3.1 allows arbitrary alternatives and
+pays q log(1/q); Theorem 4.1 restricts
+to factor models with independent
+residuals and pays q√(log(1/q)). A
+general Gaussian vector — sparse block
+models already force factor dimension
+≥ K for K independent blocks, §4's own
+example — sits between the two prices,
+and neither side is known to be sharp
+there (Q496).
+
+(2) The Simes constant e is a smoothing
+constant. Appendix S7 proves the factor
+e is attained pathwise by the smoothing
+step and explicitly not thereby shown
+sharp for the Gaussian rejection
+probability; Appendix S5 proves the
+unit constant on islands (planar,
+near-independence, PRDS neighbourhoods,
+spherical designs). The general
+two-sided unit-constant question is
+open (Q497).
+
+(3) The growing-factor frontier is a
+condition, not a boundary. Corollary
+4.4's d = o(u²) is what the random-
+direction argument spends; whether the
+constants survive at larger d, or fail,
+is not priced (Q498).
+
+(4) The paper discloses machine
+assistance and its own formalization.
+Its preparation used GPT-6.2 Astra
+(disclosed in the text, recorded at
+129.1.6) and its finite-scale maximal
+argument, Simes bounds and BH bounds
+were formalized in Lean during
+preparation — the paper's claim about
+itself, filed attributed. Under this
+house's LEAN ban no verification leg
+of ours touches that formalization,
+and the house check above is
+independent recomputation, not a
+reading of it.
+
+(5) Known variances are load-bearing.
+Every price is for Gaussian mean tests
+with known marginal variances; nothing
+in the filing prices estimated
+variances, and the weighted and group
+extensions inherit the same frame."""),
+    ("scroll", """# 129.1.5 — Open questions, Paper 113 (Q496–Q498)
+
+Q496 — The sharp rate for a fully
+Gaussian vector: with arbitrary
+alternatives the worst FDR is of order
+q log(1/q) (Theorem 3.1, matched by the
+finite-count construction of Appendix
+S2); inside factor models with
+independent residuals it is
+q√(log(1/q)) with sharp constants
+(Theorem 4.1). For an unrestricted
+Gaussian mean vector — where §4's block
+example shows factor dimension can be
+forced to grow with the number of
+blocks — which rate is the truth, and
+can signals that are themselves
+Gaussian mean shifts approach the
+arbitrary-alternative logarithm?
+
+Q497 — The unit-constant two-sided
+Simes problem: is Pr{S(P) ≤ q} ≤ q true
+for every centered Gaussian vector with
+unit marginals and every dimension?
+Corollary 2.2 gives eq; Zhang (2026)
+gives the unit constant at fixed
+dimension and small levels, and
+Appendix S5 on its islands. A general
+affirmative answer would still leave
+Theorem 3.1's rate at q log(1/q) by
+Su's linking alone — the question is
+about the nulls themselves, not the
+FDR rate.
+
+Q498 — Factor dimension beyond slow
+growth: Corollary 4.4 keeps both sharp
+constants while d = o(u²),
+u ~ √(2 log(1/q)). At what growth of d
+do the constants of (4.4) first fail —
+or do they hold for every d, making the
+factor restriction itself irrelevant to
+the leading term?"""),
+    ("scroll", """# 129.1.6 — Author check #118: Wei
+
+Author check on intake (charter rule
+15), run 2026-12-01 on the held text
+entire and the book entire.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE.
+The paper's full text carries no
+occurrence of phext, phextura,
+exocortex, Mirrorborn, CYOA, SBOR,
+Bickford or scroll (the checkfile's
+zero-counts, run on the held text).
+The author's full name — Zijian Wei —
+occurs nowhere in the book before this
+filing (the checkfile's zero-count on
+before.phext); the book's three held
+'Zijian' hits are Zijian Ding, a
+different person, adjudicated by full
+name. No engagement with phext or
+Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO
+EVIDENCE. The paper's constructions —
+integrated exceedance counts, tilting
+on symmetric convex sets, admissible
+thresholds — share no machinery with
+Will's dated prior art; its core terms
+are the multiple-testing literature's
+own (BH, Simes, FDR-linking), and its
+16 references are that literature,
+cited in the ordinary way. Nothing is
+used without citation that the check
+could find.
+
+RECORDED AS PRINTED: the paper carries
+a disclosure that its preparation used
+OpenAI's GPT-6.2 Astra (through ChatGPT
+and Codex) in developing and revising
+arguments, literature search, the Lean
+formalization, R code and drafting —
+the Paper 106/107 disclosure shape,
+filed as the work's own statement, not
+as a check finding. The author's
+affiliation stands as printed: School
+of Mathematical Sciences, Shanghai Jiao
+Tong University. Check #118: NO
+EVIDENCE on both questions."""),
+    ("section", """# 129.2.1 — [synthesis] The BH line closes its uniformity frontier
+
+[synthesis] The book's BH/FDR line has
+been built in layers: the priced
+procedure itself (Paper 024), validity
+under positive dependence (Paper 026),
+a certificate for learned weights under
+Gaussian dependence (Paper 105), and a
+dimension-free bound inside a decaying-
+correlation class (Paper 107). Each
+layer priced a regime. This paper
+prices the question the layers were
+circling — Su's: whether the plain
+procedure, at a lowered level, is
+uniformly reliable over the whole
+Gaussian model — and answers it with a
+single engine whose constant (e) it
+locates exactly, in a smoothing step,
+and whose sharpness it then honestly
+splits: sharp for factor models to the
+constant 1/(b√π), open in general,
+with the gap between q√(log) and
+q log named as the remaining question
+rather than smoothed (Q496). The shape
+is the house's recurring one — a held
+line completed by the paper that asks
+its founding question last — and the
+skim foresaw the ground exactly: it
+named this the uniformity frontier of
+the BH line before the download, and
+so it fell. What it under-priced was
+the appendices: five of the paper's
+eight appendices carry stated results
+at the grain the filing rules count,
+and the count came to fifteen against
+eight foretold."""),
+    ("scroll", """# 129.2.2 — Cluster O extended: the BH/FDR line; J weighed a 56th time and not joined
+
+Cluster O is extended, not joined by a
+neighbour and not founded anew: the
+paper's fifteen concepts stand inside
+O's held ground (statistics: judging
+and estimating from data), on its
+BH/FDR line. No cluster is founded.
+Links counted at the delta: 11 internal
+— 1.2.1232 to 1.2.1235; 1.2.1233 to
+1.2.1234; 1.2.1234 to 1.2.1235; 1.2.1235
+to 1.2.1236; 1.2.1236 to 1.2.1237;
+1.2.1233 to 1.2.1245; 1.2.1233 to
+1.2.1246; 1.2.1239 to 1.2.1241; 1.2.1240
+to 1.2.1241; 1.2.1241 to 1.2.1242;
+1.2.1235 to 1.2.1238 — and 3
+cross-cluster: 1.2.1235 to the held
+priced Benjamini-Hochberg procedure
+(1.2.329, Paper 024 — the procedure
+whose uniform behaviour this paper
+prices, held as O's founding BH scroll
+and counted across the delta's edge to
+held ground); 1.2.1237 to Paper 107's
+decaying-correlation concepts
+(1.2.1193-1.2.1201 — the class whose
+bound this filing's Proposition S4.3
+dominates); and 1.2.1245 to Paper 105's
+Gaussian certification concepts
+(1.2.1146-1.2.1155 — learned weights
+certified there, prior weights priced
+exactly here).
+
+CLUSTER J, WEIGHED A 56TH TIME AND NOT
+JOINED. The candidate shape is the
+certificate shape again: a verdict
+(the Simes bound) spent inside a
+judged computation (BH's FDR). It does
+not meet J's condition — the bound is
+proved from the nulls' own Gaussian
+law and spent before any verdict about
+data; no reference outside the tested
+computation is consulted for a verdict
+inside it, and no testimony is taken.
+1.2.716 remains J's only resident. The
+infrastructure alternative is declined
+a 40th time: the maximal statistic is
+this proof's device, not a substrate
+the book's other work runs on."""),
+    ("section", """# 129.3.1 — References: the multiple-testing literature, and the frontier
+
+The paper's bibliography (16 entries),
+censused entire at filing against the
+book and the queue:
+
+FILED (1): Shang and Guo (2026), 'A
+dimension-free bound on the FDR of the
+Benjamini-Hochberg procedure under
+slowly decaying Gaussian correlations'
+— Paper 107 of this book (Chapter 125),
+the work whose decay class Appendix S4
+sharpens and whose stated bound its
+Proposition S4.3 dominates.
+
+IN QUEUE (0): no entry stands in the
+reference queue; surname hits against
+the book (Su, Lei, Zhang, Roquain) are
+the frontier pool's own entries and
+citations inside held chapters,
+adjudicated by full name and title —
+none is this bibliography's entry
+already queued as itself.
+
+NEW AT WOULD-BE RANKS 1,238-1,252 (15):
+Benjamini and Hochberg (1995), the BH
+procedure itself; Benjamini and
+Yekutieli (2001), the harmonic bound;
+Simes (1986); Su (2018), the FDR-linking
+theorem and the question; Dobriban
+(2026), the correlated counterexample;
+Lei (2026), the factor lower bounds;
+Lyu and Wang (2026), one-sided Gaussian
+FDR; Zhang (2026), exact Simes
+inequalities; Zhang, Tong, Landers and
+Wu (2020), the TFisher combination
+behind M(s); Prékopa (1973),
+log-concavity; Roquain and Villers
+(2011), exact FDP calculations;
+Blanchard and Roquain (2008),
+self-consistent rules; Genovese, Roeder
+and Wasserman (2006), p-value weighting;
+Royen (2026), MTP2 convolutions; Sarkar
+(1998), the Simes conjecture for MTP2.
+
+The frontier pool stands at 1,252
+(1,237 entering + 15 new)."""),
 ]
 
 def main():
