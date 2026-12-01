@@ -64874,6 +64874,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/126.1.6 — Paper 109 author check #116: Pambukyan and Nersisyan -- no phext tie found for either name on the held text entire; both new to the book by full name; the first author's own prior regime work filed as reference [24] in the ordinary way [verified]
 - 1.1.1/1.1.1/127.1.3 — Paper 111 house check: the paper's checkable joints recomputed from the held text -- the recovery base inside Example 4.7's bracket, the uniform base and its N = 63 bound, v_* = 90, the taper degree p = 11, Remark 9.2's exponent C = 323931865088 to the unit, the Mehler identity closing, the noisy-response gamma, and the printed spot values of Example 3.2 and section 12.1 [verified]
 - 1.1.1/1.1.1/127.1.6 — Paper 111 author check #117: Tuan and Hiep -- no phext tie found for either name on the held text entire; both new to the book by full name [verified]
+- 1.1.1/1.1.1/129.1.3 — Paper 113 house check: the paper's checkable joints recomputed from the held text -- H_100000 = 12.0901 giving the harmonic price 0.48361 and the combined bound 0.34999 of Appendix S4.1, the dilation constant (log c)/c maximized at c = e, the single-signal bound 4.5794 against the printed 4.58, the factor constants' ratios converging to 1/sqrt(pi) and 1/(2 sqrt(pi)) from below, (q/2) H_2 = 3q/4, and the maximal statistic's normalization closing [verified]
+- 1.1.1/1.1.1/129.1.6 — Paper 113 author check #118: Wei -- no phext tie found for the name on the held text entire; the author new to the book by full name (the held Zijian hits are Zijian Ding, a different person); the work's own GPT-6.2 Astra disclosure recorded as printed [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -66111,6 +66113,21 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1229 — 1.2.1229 — The polynomial learner [attributed]
 - 1.1.1/1.1.1/1.2.1230 — 1.2.1230 — Posterior centroids and the observable certificate [attributed]
 - 1.1.1/1.1.1/1.2.1231 — 1.2.1231 — Positive reconstruction and the visible cumulant order [attributed]
+- 1.1.1/1.1.1/1.2.1232 — 1.2.1232 — Su's uniform consistency question [attributed]
+- 1.1.1/1.1.1/1.2.1233 — 1.2.1233 — The integrated exceedance count and the Gaussian maximal inequality [attributed]
+- 1.1.1/1.1.1/1.2.1234 — 1.2.1234 — The global-null Gaussian Simes bound [attributed]
+- 1.1.1/1.1.1/1.2.1235 — 1.2.1235 — The uniform BH bound: FDR ≤ B(u) [attributed]
+- 1.1.1/1.1.1/1.2.1236 — 1.2.1236 — The finite-count worst case W_{n,s} [attributed]
+- 1.1.1/1.1.1/1.2.1237 — 1.2.1237 — The decaying-correlation sharp limit [attributed]
+- 1.1.1/1.1.1/1.2.1238 — 1.2.1238 — The fixed-rank sharp rate: q log log(1/q) [attributed]
+- 1.1.1/1.1.1/1.2.1239 — 1.2.1239 — The scalar bound for the conditional tail ratio [attributed]
+- 1.1.1/1.1.1/1.2.1240 — 1.2.1240 — Admissible thresholds and the witness length [attributed]
+- 1.1.1/1.1.1/1.2.1241 — 1.2.1241 — The sharp factor-model bounds [attributed]
+- 1.1.1/1.1.1/1.2.1242 — 1.2.1242 — The growing-factor extension [attributed]
+- 1.1.1/1.1.1/1.2.1243 — 1.2.1243 — Exact Simes control for two-sided Gaussian tests [attributed]
+- 1.1.1/1.1.1/1.2.1244 — 1.2.1244 — The one-null exact comparison: 5q/8 against 3q/4 [attributed]
+- 1.1.1/1.1.1/1.2.1245 — 1.2.1245 — Prior-weighted BH under Gaussian nulls [attributed]
+- 1.1.1/1.1.1/1.2.1246 — 1.2.1246 — Gaussian group tests: overlapping subspace chi-squares [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -66890,6 +66907,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/127.2.1 — 127.2.1 — [synthesis] Two prices for one mixture, and the constant where they meet [synthesis]
 - 1.1.1/1.1.1/127.2.2 — 127.2.2 — Cluster O extended: the mixture wing; J weighed a 55th time and not joined [attributed]
 - 1.1.1/1.1.1/127.3.1 — 127.3.1 — References: the mixture-learning and optimal-recovery literature; frontier census run entire [attributed]
+- 1.1.1/1.1.1/128.1.1 — Chapter 128 reservation: Paper 112 (Liu, Zhang & Ren, ePrint 2026/3020) blocked at the fetch — the slot held, nothing filed; Paper 113 filed past it at Chapter 129 and the ePrint ingestion re-slots to Paper 114 / Chapter 130 [attributed]
+- 1.1.1/1.1.1/129.1.1 — Paper 113 delta: the uniform FDR consistency paper (Wei) -- Su's question answered at rate q log(1/q) by a Gaussian maximal inequality for integrated exceedance counts, and the sharp factor-model constants q sqrt(log(1/q))/(b sqrt(pi)) -- fifteen concepts (1.2.1232-1.2.1246), no held concept revised, no foundation laid, cluster O extended on its BH/FDR line, cluster J weighed a fifty-sixth time and not joined (the Simes bound is proved from the nulls' own Gaussian law and spent before any verdict about data; no reference outside the tested computation is consulted; 1.2.716 remains J's only resident), the infrastructure alternative declined a fortieth time (the maximal statistic is this proof's device), two claims by receipt (the house check at 129.1.3; the author check at 129.1.6), no queue rank, a cron pick of the Thirst from the live listings under a blind seal (thirst-quest commit aa8275c) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 1,458,541 bytes; paper.txt, 2,534 lines) -- the concept ledger reaching 1,246 canonical concepts, crossing the 1,240 line set by Restructuring Pass #57 at this filing's ninth concept (1.2.1240, the witness length); Pass #57 stands due and is not run by this filing [attributed]
+- 1.1.1/1.1.1/129.1.2 — 129.1.2 — The formal core: one engine, three prices [attributed]
+- 1.1.1/1.1.1/129.1.4 — 129.1.4 — Caveats, and what would settle the claim [attributed]
+- 1.1.1/1.1.1/129.1.5 — 129.1.5 — Open questions, Paper 113 (Q496–Q498) [open]
+- 1.1.1/1.1.1/129.2.1 — 129.2.1 — [synthesis] The BH line closes its uniformity frontier [synthesis]
+- 1.1.1/1.1.1/129.2.2 — 129.2.2 — Cluster O extended: the BH/FDR line; J weighed a 56th time and not joined [attributed]
+- 1.1.1/1.1.1/129.3.1 — 129.3.1 — References: the multiple-testing literature, and the frontier [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
