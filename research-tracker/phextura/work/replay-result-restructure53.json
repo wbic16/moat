@@ -1,0 +1,41 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 0,
+  "removed": 0,
+  "changed_coords": []
+ },
+ "pre_body": 2548,
+ "post_body": 2548,
+ "inserts": 0,
+ "replaces": 3,
+ "removes": 0,
+ "changed_coords": [
+  "1.1.1/1.1.1/1.1.5",
+  "1.1.1/1.1.1/1.5.4",
+  "1.1.1/1.1.1/1.5.5"
+ ],
+ "tx_by_class": {
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 2,
+   "remove": 0
+  }
+ },
+ "compared_same": 2675,
+ "compared_diff": [],
+ "replay_scrolls": 2677,
+ "post_scrolls": 2677,
+ "replay_checksum": "a2791862d5d6b6419efe5d46c149953a",
+ "post_checksum": "b5635fb73e2d1d0be435f093fe32b67e",
+ "new_keys_minted": 0,
+ "bib_inserts": 0,
+ "concepts_after_from_log": 1131,
+ "ni_from_log": null,
+ "ni_note": "no filing; a restructure carries no NI"
+}

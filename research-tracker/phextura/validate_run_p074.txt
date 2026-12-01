@@ -1,0 +1,36 @@
+{
+ "scrolls_total": 2143,
+ "scrolls_by_collection": {
+  "1": 2043,
+  "2": 91,
+  "3": 1,
+  "4": 1,
+  "5": 2,
+  "6": 5
+ },
+ "content_accounted": 2043,
+ "content_bad": [],
+ "char_delta": 233436,
+ "expected_char_delta": 233436,
+ "char_accounting_ok": true,
+ "l1_refs": 21830,
+ "l1_dangling": [],
+ "l1_dangling_count": 0,
+ "object_table_entries": 1565,
+ "key_lines": 1565,
+ "key_dupes": [],
+ "table_matches_keys": true,
+ "l2_refs": 907,
+ "l2_failed": [],
+ "l2_failed_count": 0,
+ "warrant_edges": {
+  "stipulation": 454,
+  "citation": 1514,
+  "measurement": 2,
+  "fiction-device": 7
+ },
+ "warrant_bad_targets": [],
+ "checksum_declared": "23e8af8b14d4a599c6f57192610a5ed0",
+ "checksum_recomputed": "23e8af8b14d4a599c6f57192610a5ed0",
+ "checksum_ok": true
+}

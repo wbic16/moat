@@ -1,0 +1,8 @@
+  "measurement": 2,
+  "fiction-device": 7
+ },
+ "warrant_bad_targets": [],
+ "checksum_declared": "015402042cb6610df112329a7e69e033",
+ "checksum_recomputed": "015402042cb6610df112329a7e69e033",
+ "checksum_ok": true
+}

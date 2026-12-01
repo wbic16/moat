@@ -1,0 +1,116 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 14,
+  "removed": 24,
+  "changed_coords": [
+   "1.1.1/1.1.1/1.1.2",
+   "1.1.1/1.1.1/1.1.3",
+   "1.1.1/1.1.1/1.1.4",
+   "1.1.1/1.1.1/1.1.5",
+   "1.1.1/1.1.1/1.1.6",
+   "1.1.1/1.1.1/1.3.1",
+   "1.1.1/1.1.1/1.4.1",
+   "1.1.1/1.1.1/1.4.2",
+   "1.1.1/1.1.1/1.4.4",
+   "1.1.1/1.1.1/1.5.2",
+   "1.1.1/1.1.1/1.5.3",
+   "1.1.1/1.1.1/1.5.4",
+   "1.1.1/1.1.1/1.5.5",
+   "1.1.1/1.1.1/1.5.6"
+  ]
+ },
+ "pre_body": 1397,
+ "post_body": 1443,
+ "inserts": 46,
+ "replaces": 14,
+ "removes": 0,
+ "tx_by_class": {
+  "concept": {
+   "insert": 27,
+   "replace": 0,
+   "remove": 0
+  },
+  "foundation": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "chapter-record": {
+   "insert": 10,
+   "replace": 0,
+   "remove": 0
+  },
+  "author-check": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "synthesis": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "questions": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "standoff": {
+   "insert": 2,
+   "replace": 0,
+   "remove": 0
+  },
+  "narrative": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "source-index": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "oracle-ledger": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "detection-list": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "foundation-layer": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "registry": {
+   "insert": 0,
+   "replace": 3,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 5,
+   "remove": 0
+  }
+ },
+ "compared_same": 1509,
+ "compared_diff": [],
+ "replay_scrolls": 1511,
+ "post_scrolls": 1511,
+ "replay_checksum": "59121c9962be3b7193483dd6a175d8c0",
+ "post_checksum": "0b94aae62149a56b00efd979577f1787",
+ "new_keys_minted": 32,
+ "bib_inserts": 2,
+ "concepts_after_from_log": 587,
+ "ni_from_log_combined": 0.04599659284497445,
+ "ni_canonical_p042": 0.022146507666098807
+}

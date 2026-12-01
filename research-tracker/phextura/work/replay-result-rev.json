@@ -1,0 +1,38 @@
+{
+ "base_sync": {
+  "added": 0,
+  "changed": 0,
+  "removed": 0
+ },
+ "pre_body": 793,
+ "post_body": 793,
+ "inserts": 0,
+ "replaces": 2,
+ "removes": 0,
+ "changed_coords": [
+  "1.1.1/1.1.1/1.1.4",
+  "1.1.1/1.1.1/1.1.6"
+ ],
+ "tx_by_class": {
+  "oracle-ledger": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "detection-list": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  }
+ },
+ "compared_same": 832,
+ "compared_diff": [],
+ "replay_scrolls": 834,
+ "post_scrolls": 834,
+ "replay_checksum": "3880fc1e1cb98b05e902cd830c23b6b1",
+ "post_checksum": "08d602a1e96a1124b5d9a9d4b0efbb13",
+ "new_keys_minted": 0,
+ "bib_inserts": 0,
+ "ni_note": "not an ingestion \u2014 a ledger-semantics revision; no NI arises and none is reconciled",
+ "oracle_after": "about 62% (range 55-70) on the revised measure (binning reliability)"
+}

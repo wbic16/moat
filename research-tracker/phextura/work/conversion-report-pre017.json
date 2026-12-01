@@ -1,0 +1,3688 @@
+{
+ "source": "/home/hatch/workspace/p017-temp/research-pre017.phext",
+ "source_sha256": "dc45b50dd2d4eb0ab86e9a3b28377722ad238a42eae33ffb256e7014a6aff0cf",
+ "per_scroll": {
+  "1.1.1/1.1.1/1.1.1": {
+   "cls": "charter",
+   "src_chars": 17811,
+   "rewrites": 104,
+   "key": "section:charter"
+  },
+  "1.1.1/1.1.1/1.1.2": {
+   "cls": "narrative",
+   "src_chars": 35568,
+   "rewrites": 23,
+   "key": "section:narrative"
+  },
+  "1.1.1/1.1.1/1.1.3": {
+   "cls": "source-index",
+   "src_chars": 16979,
+   "rewrites": 95,
+   "key": "section:source-index"
+  },
+  "1.1.1/1.1.1/1.1.4": {
+   "cls": "oracle-ledger",
+   "src_chars": 23444,
+   "rewrites": 20,
+   "key": "section:oracle-ledger"
+  },
+  "1.1.1/1.1.1/1.1.5": {
+   "cls": "concept-map",
+   "src_chars": 46935,
+   "rewrites": 511,
+   "key": "section:concept-map"
+  },
+  "1.1.1/1.1.1/1.1.6": {
+   "cls": "detection-list",
+   "src_chars": 21042,
+   "rewrites": 12,
+   "key": "section:detection-list"
+  },
+  "1.1.1/1.1.1/1.2.1": {
+   "cls": "concept",
+   "src_chars": 444,
+   "rewrites": 0,
+   "key": "concept:intelligence-economic-definition"
+  },
+  "1.1.1/1.1.1/1.2.2": {
+   "cls": "concept",
+   "src_chars": 1003,
+   "rewrites": 1,
+   "key": "concept:competence"
+  },
+  "1.1.1/1.1.1/1.2.3": {
+   "cls": "concept",
+   "src_chars": 1127,
+   "rewrites": 3,
+   "key": "concept:coordination"
+  },
+  "1.1.1/1.1.1/1.2.4": {
+   "cls": "concept",
+   "src_chars": 3428,
+   "rewrites": 5,
+   "key": "concept:capability-profile-capability-envelope-mosaic-intelligence"
+  },
+  "1.1.1/1.1.1/1.2.5": {
+   "cls": "concept",
+   "src_chars": 687,
+   "rewrites": 4,
+   "key": "concept:being-able-to-be-copied-again-vs-fixed-supply-scarcity-rents"
+  },
+  "1.1.1/1.1.1/1.2.6": {
+   "cls": "concept",
+   "src_chars": 723,
+   "rewrites": 0,
+   "key": "concept:preferred-size-and-the-coasean-ceiling"
+  },
+  "1.1.1/1.1.1/1.2.7": {
+   "cls": "concept",
+   "src_chars": 1123,
+   "rewrites": 0,
+   "key": "concept:supercooperation-threshold-and-the-concentration-phase"
+  },
+  "1.1.1/1.1.1/1.2.8": {
+   "cls": "concept",
+   "src_chars": 828,
+   "rewrites": 0,
+   "key": "concept:the-size-amplifier"
+  },
+  "1.1.1/1.1.1/1.2.9": {
+   "cls": "concept",
+   "src_chars": 854,
+   "rewrites": 1,
+   "key": "concept:firm-composition-patterns-mixed-vs-separate-human-vs-ai-only"
+  },
+  "1.1.1/1.1.1/1.2.10": {
+   "cls": "concept",
+   "src_chars": 1344,
+   "rewrites": 0,
+   "key": "concept:step-by-step-vs-sudden-displacement"
+  },
+  "1.1.1/1.1.1/1.2.11": {
+   "cls": "concept",
+   "src_chars": 1247,
+   "rewrites": 0,
+   "key": "concept:wages-as-bids-shadow-value-and-sorting"
+  },
+  "1.1.1/1.1.1/1.2.12": {
+   "cls": "concept",
+   "src_chars": 1133,
+   "rewrites": 0,
+   "key": "concept:technology-effect-vs-re-organization-effect-wage-decomposition"
+  },
+  "1.1.1/1.1.1/1.2.13": {
+   "cls": "concept",
+   "src_chars": 1541,
+   "rewrites": 0,
+   "key": "concept:ai-capability-patterns"
+  },
+  "1.1.1/1.1.1/1.2.14": {
+   "cls": "concept",
+   "src_chars": 3185,
+   "rewrites": 6,
+   "key": "concept:measurement-agenda-what-to-track-instead-of-benchmark-scores"
+  },
+  "1.1.1/1.1.1/1.2.15": {
+   "cls": "concept",
+   "src_chars": 843,
+   "rewrites": 0,
+   "key": "concept:harness-and-harness-policy"
+  },
+  "1.1.1/1.1.1/1.2.16": {
+   "cls": "concept",
+   "src_chars": 986,
+   "rewrites": 0,
+   "key": "concept:runtime-self-improvement-the-collapsed-optimization-loop"
+  },
+  "1.1.1/1.1.1/1.2.17": {
+   "cls": "concept",
+   "src_chars": 954,
+   "rewrites": 1,
+   "key": "concept:optimizer-symmetry-and-being-written-in-the-same-stuff-it-works"
+  },
+  "1.1.1/1.1.1/1.2.18": {
+   "cls": "concept",
+   "src_chars": 1067,
+   "rewrites": 1,
+   "key": "concept:policy-mechanism-partition-protected-mechanism-layer"
+  },
+  "1.1.1/1.1.1/1.2.19": {
+   "cls": "concept",
+   "src_chars": 1301,
+   "rewrites": 0,
+   "key": "concept:state-and-replacement-contracts-the-guardian-independent"
+  },
+  "1.1.1/1.1.1/1.2.20": {
+   "cls": "concept",
+   "src_chars": 909,
+   "rewrites": 0,
+   "key": "concept:internal-legibility-cost-annotated-history-as-reward-signal"
+  },
+  "1.1.1/1.1.1/1.2.21": {
+   "cls": "concept",
+   "src_chars": 920,
+   "rewrites": 1,
+   "key": "concept:specialization-cost-and-spreading-of-the-cost-by-reuse"
+  },
+  "1.1.1/1.1.1/1.2.22": {
+   "cls": "concept",
+   "src_chars": 813,
+   "rewrites": 1,
+   "key": "concept:intelligence-floor-for-self-improvement"
+  },
+  "1.1.1/1.1.1/1.2.23": {
+   "cls": "concept",
+   "src_chars": 1648,
+   "rewrites": 2,
+   "key": "concept:transfer-of-learned-policy-specialization-as-portable-artifact"
+  },
+  "1.1.1/1.1.1/1.2.24": {
+   "cls": "concept",
+   "src_chars": 1147,
+   "rewrites": 0,
+   "key": "concept:discourse-level-narrative-features-vs-surface-style"
+  },
+  "1.1.1/1.1.1/1.2.25": {
+   "cls": "concept",
+   "src_chars": 1104,
+   "rewrites": 2,
+   "key": "concept:narrative-space-ai-convergence-human-dispersion"
+  },
+  "1.1.1/1.1.1/1.2.26": {
+   "cls": "concept",
+   "src_chars": 1276,
+   "rewrites": 0,
+   "key": "concept:core-features-vs-fingerprint-features"
+  },
+  "1.1.1/1.1.1/1.2.27": {
+   "cls": "concept",
+   "src_chars": 1039,
+   "rewrites": 0,
+   "key": "concept:rarity-as-an-originality-proxy"
+  },
+  "1.1.1/1.1.1/1.2.28": {
+   "cls": "concept",
+   "src_chars": 1856,
+   "rewrites": 1,
+   "key": "concept:induced-that-can-be-read-with-sense-feature-space-comparative"
+  },
+  "1.1.1/1.1.1/1.2.29": {
+   "cls": "concept",
+   "src_chars": 1954,
+   "rewrites": 2,
+   "key": "concept:mixture-of-experts-gating-as-learned-routing-over-specialists"
+  },
+  "1.1.1/1.1.1/1.2.30": {
+   "cls": "concept",
+   "src_chars": 1379,
+   "rewrites": 0,
+   "key": "concept:hierarchical-multi-granularity-mixture-of-experts"
+  },
+  "1.1.1/1.1.1/1.2.31": {
+   "cls": "concept",
+   "src_chars": 1568,
+   "rewrites": 1,
+   "key": "concept:expert-polarization-mode-collapse-of-a-mixture-and-its-steps"
+  },
+  "1.1.1/1.1.1/1.2.32": {
+   "cls": "concept",
+   "src_chars": 1397,
+   "rewrites": 1,
+   "key": "concept:domain-generalization-via-shared-substructures-routing-not"
+  },
+  "1.1.1/1.1.1/1.2.33": {
+   "cls": "concept",
+   "src_chars": 1092,
+   "rewrites": 1,
+   "key": "concept:surrogate-prediction-for-expensive-design-spaces"
+  },
+  "1.1.1/1.1.1/1.2.34": {
+   "cls": "concept",
+   "src_chars": 1852,
+   "rewrites": 4,
+   "key": "concept:fake-quadrics-same-rational-invariants-different-manifold"
+  },
+  "1.1.1/1.1.1/1.2.35": {
+   "cls": "concept",
+   "src_chars": 1188,
+   "rewrites": 0,
+   "key": "concept:cyclic-braided-multisection-of-a-ruled-surface"
+  },
+  "1.1.1/1.1.1/1.2.36": {
+   "cls": "concept",
+   "src_chars": 1119,
+   "rewrites": 2,
+   "key": "concept:multisection-complement-and-its-handlebody-decomposition"
+  },
+  "1.1.1/1.1.1/1.2.37": {
+   "cls": "concept",
+   "src_chars": 1384,
+   "rewrites": 2,
+   "key": "concept:symplectic-sum-along-a-surface-and-gluing-data-as-real-data"
+  },
+  "1.1.1/1.1.1/1.2.38": {
+   "cls": "concept",
+   "src_chars": 1299,
+   "rewrites": 0,
+   "key": "concept:integral-homology-and-torsion-as-the-distinguishing-invariants"
+  },
+  "1.1.1/1.1.1/1.2.39": {
+   "cls": "concept",
+   "src_chars": 1307,
+   "rewrites": 0,
+   "key": "concept:aspherical-sums-and-automatic-symplectic-being-minimal"
+  },
+  "1.1.1/1.1.1/1.2.40": {
+   "cls": "concept",
+   "src_chars": 681,
+   "rewrites": 0,
+   "key": "concept:propositions-as-types-proofs-are-programs"
+  },
+  "1.1.1/1.1.1/1.2.41": {
+   "cls": "concept",
+   "src_chars": 896,
+   "rewrites": 1,
+   "key": "concept:the-proof-kernel-one-small-trusted-checker"
+  },
+  "1.1.1/1.1.1/1.2.42": {
+   "cls": "concept",
+   "src_chars": 940,
+   "rewrites": 2,
+   "key": "concept:typing-rules-and-the-judgment"
+  },
+  "1.1.1/1.1.1/1.2.43": {
+   "cls": "concept",
+   "src_chars": 1029,
+   "rewrites": 3,
+   "key": "concept:the-two-equalities-by-computation-and-as-a-claim"
+  },
+  "1.1.1/1.1.1/1.2.44": {
+   "cls": "concept",
+   "src_chars": 1199,
+   "rewrites": 2,
+   "key": "concept:inductive-types-and-recursors"
+  },
+  "1.1.1/1.1.1/1.2.45": {
+   "cls": "concept",
+   "src_chars": 723,
+   "rewrites": 1,
+   "key": "concept:strict-positivity-a-type-may-not-eat-itself"
+  },
+  "1.1.1/1.1.1/1.2.46": {
+   "cls": "concept",
+   "src_chars": 1024,
+   "rewrites": 2,
+   "key": "concept:universes-and-imax-every-type-lives-one-floor-up"
+  },
+  "1.1.1/1.1.1/1.2.47": {
+   "cls": "concept",
+   "src_chars": 1056,
+   "rewrites": 0,
+   "key": "concept:consistency-the-empty-claim-stays-empty"
+  },
+  "1.1.1/1.1.1/1.2.48": {
+   "cls": "concept",
+   "src_chars": 1067,
+   "rewrites": 3,
+   "key": "concept:verification-by-translation-prove-the-model-and-the-translator"
+  },
+  "1.1.1/1.1.1/1.2.49": {
+   "cls": "concept",
+   "src_chars": 1007,
+   "rewrites": 1,
+   "key": "concept:backward-functions-a-borrow-handed-back-is-a-value-plus-a-put"
+  },
+  "1.1.1/1.1.1/1.2.50": {
+   "cls": "concept",
+   "src_chars": 926,
+   "rewrites": 1,
+   "key": "concept:llbc-a-borrow-calculus-with-no-memory-in-it"
+  },
+  "1.1.1/1.1.1/1.2.51": {
+   "cls": "concept",
+   "src_chars": 780,
+   "rewrites": 0,
+   "key": "concept:failure-as-a-value-ok-fail-div"
+  },
+  "1.1.1/1.1.1/1.2.52": {
+   "cls": "concept",
+   "src_chars": 896,
+   "rewrites": 1,
+   "key": "concept:symbolic-execution-as-a-borrow-checker"
+  },
+  "1.1.1/1.1.1/1.2.53": {
+   "cls": "concept",
+   "src_chars": 984,
+   "rewrites": 2,
+   "key": "concept:the-verified-kernel-and-its-untrusted-shell-at-framework-scale"
+  },
+  "1.1.1/1.1.1/1.2.54": {
+   "cls": "concept",
+   "src_chars": 913,
+   "rewrites": 1,
+   "key": "concept:receipt-before-bytes-the-record-is-written-before-the-act"
+  },
+  "1.1.1/1.1.1/1.2.55": {
+   "cls": "concept",
+   "src_chars": 823,
+   "rewrites": 0,
+   "key": "concept:mutation-tested-proofs-and-the-assumption-ledger"
+  },
+  "1.1.1/1.1.1/1.2.56": {
+   "cls": "concept",
+   "src_chars": 695,
+   "rewrites": 1,
+   "key": "concept:fail-closed-boxes-for-agents"
+  },
+  "1.1.1/1.1.1/1.2.57": {
+   "cls": "concept",
+   "src_chars": 959,
+   "rewrites": 3,
+   "key": "concept:skeleton-program-structure-given-as-a-specification"
+  },
+  "1.1.1/1.1.1/1.2.58": {
+   "cls": "concept",
+   "src_chars": 1489,
+   "rewrites": 1,
+   "key": "concept:how-many-tests-are-needed-is-a-property-of-the-structure-not"
+  },
+  "1.1.1/1.1.1/1.2.59": {
+   "cls": "concept",
+   "src_chars": 1086,
+   "rewrites": 1,
+   "key": "concept:interfaces-make-the-middle-of-a-program-visible-to-tests"
+  },
+  "1.1.1/1.1.1/1.2.60": {
+   "cls": "concept",
+   "src_chars": 901,
+   "rewrites": 1,
+   "key": "concept:some-requirements-no-output-test-can-see"
+  },
+  "1.1.1/1.1.1/1.2.61": {
+   "cls": "concept",
+   "src_chars": 1196,
+   "rewrites": 0,
+   "key": "concept:the-cost-of-pinning-a-program-down-splits-three-ways"
+  },
+  "1.1.1/1.1.1/1.2.62": {
+   "cls": "concept",
+   "src_chars": 1112,
+   "rewrites": 3,
+   "key": "concept:prompting-is-not-conditioning"
+  },
+  "1.1.1/1.1.1/1.2.63": {
+   "cls": "concept",
+   "src_chars": 1386,
+   "rewrites": 1,
+   "key": "concept:checking-part-by-part-turns-a-product-into-a-sum"
+  },
+  "1.1.1/1.1.1/1.2.64": {
+   "cls": "concept",
+   "src_chars": 1215,
+   "rewrites": 1,
+   "key": "concept:code-erosion-complexity-mass-piling-into-the-hardest-functions"
+  },
+  "1.1.1/1.1.1/1.2.65": {
+   "cls": "concept",
+   "src_chars": 989,
+   "rewrites": 1,
+   "key": "concept:the-keys-a-query-needs-grow-slower-than-the-context"
+  },
+  "1.1.1/1.1.1/1.2.66": {
+   "cls": "concept",
+   "src_chars": 914,
+   "rewrites": 1,
+   "key": "concept:sparse-for-one-query-whole-over-all-queries-so-nothing-can-be"
+  },
+  "1.1.1/1.1.1/1.2.67": {
+   "cls": "concept",
+   "src_chars": 901,
+   "rewrites": 5,
+   "key": "concept:a-tree-of-summaries-over-the-cache-the-hierarchical-indexer"
+  },
+  "1.1.1/1.1.1/1.2.68": {
+   "cls": "concept",
+   "src_chars": 1077,
+   "rewrites": 2,
+   "key": "concept:a-summary-built-from-tangents-at-reference-queries"
+  },
+  "1.1.1/1.1.1/1.2.69": {
+   "cls": "concept",
+   "src_chars": 1091,
+   "rewrites": 3,
+   "key": "concept:reference-queries-the-only-trained-part-distilled-into-a-frozen"
+  },
+  "1.1.1/1.1.1/1.2.70": {
+   "cls": "concept",
+   "src_chars": 1049,
+   "rewrites": 0,
+   "key": "concept:top-p-at-every-level-the-budget-follows-the-mass"
+  },
+  "1.1.1/1.1.1/1.2.71": {
+   "cls": "concept",
+   "src_chars": 1120,
+   "rewrites": 1,
+   "key": "concept:growing-the-depth-is-what-makes-the-cost-grow-slower-than-the"
+  },
+  "1.1.1/1.1.1/1.2.72": {
+   "cls": "concept",
+   "src_chars": 996,
+   "rewrites": 3,
+   "key": "concept:the-effective-p-trap-depth-taxes-the-threshold"
+  },
+  "1.1.1/1.1.1/1.2.73": {
+   "cls": "concept",
+   "src_chars": 872,
+   "rewrites": 0,
+   "key": "concept:the-process-in-memory-text-data-and-stack"
+  },
+  "1.1.1/1.1.1/1.2.74": {
+   "cls": "concept",
+   "src_chars": 816,
+   "rewrites": 1,
+   "key": "concept:the-stack-frame-one-record-for-each-live-call"
+  },
+  "1.1.1/1.1.1/1.2.75": {
+   "cls": "concept",
+   "src_chars": 887,
+   "rewrites": 0,
+   "key": "concept:the-frame-ceremony-prolog-and-closing-code"
+  },
+  "1.1.1/1.1.1/1.2.76": {
+   "cls": "concept",
+   "src_chars": 932,
+   "rewrites": 1,
+   "key": "concept:the-overflow-a-write-past-the-end-of-a-buffer"
+  },
+  "1.1.1/1.1.1/1.2.77": {
+   "cls": "concept",
+   "src_chars": 1064,
+   "rewrites": 1,
+   "key": "concept:the-return-address-as-data-that-becomes-control"
+  },
+  "1.1.1/1.1.1/1.2.78": {
+   "cls": "concept",
+   "src_chars": 1043,
+   "rewrites": 1,
+   "key": "concept:shellcode-code-delivered-as-data"
+  },
+  "1.1.1/1.1.1/1.2.79": {
+   "cls": "concept",
+   "src_chars": 1029,
+   "rewrites": 1,
+   "key": "concept:guessing-the-address-the-stack-starts-at-the-same-place"
+  },
+  "1.1.1/1.1.1/1.2.80": {
+   "cls": "concept",
+   "src_chars": 1144,
+   "rewrites": 1,
+   "key": "concept:the-wide-landing-sled-egg-and-the-price-of-a-guess"
+  },
+  "1.1.1/1.1.1/1.2.81": {
+   "cls": "concept",
+   "src_chars": 950,
+   "rewrites": 1,
+   "key": "concept:a-design-system-one-shared-set-of-parts-and-rules"
+  },
+  "1.1.1/1.1.1/1.2.82": {
+   "cls": "concept",
+   "src_chars": 872,
+   "rewrites": 1,
+   "key": "concept:the-document-beside-the-part-machine-readable-docs-as-part-of"
+  },
+  "1.1.1/1.1.1/1.2.83": {
+   "cls": "concept",
+   "src_chars": 1095,
+   "rewrites": 0,
+   "key": "concept:one-surface-for-people-and-machines-the-command-line-as-the"
+  },
+  "1.1.1/1.1.1/1.2.84": {
+   "cls": "concept",
+   "src_chars": 1001,
+   "rewrites": 1,
+   "key": "concept:a-theme-is-data-the-look-as-a-set-of-named-values"
+  },
+  "1.1.1/1.1.1/1.2.85": {
+   "cls": "concept",
+   "src_chars": 1018,
+   "rewrites": 1,
+   "key": "concept:swizzle-owning-the-source-as-the-way-out"
+  },
+  "1.1.1/1.1.1/1.2.86": {
+   "cls": "concept",
+   "src_chars": 933,
+   "rewrites": 1,
+   "key": "concept:conventions-a-tool-can-check-rules-with-tests-and-a-ratchet"
+  },
+  "1.1.1/1.1.1/1.2.87": {
+   "cls": "concept",
+   "src_chars": 1065,
+   "rewrites": 0,
+   "key": "concept:records-that-govern-standing-by-approval-draft-current-set-aside"
+  },
+  "1.1.1/1.1.1/1.2.88": {
+   "cls": "concept",
+   "src_chars": 1123,
+   "rewrites": 0,
+   "key": "concept:the-vibe-tests-a-system-measured-by-what-a-fresh-agent-can"
+  },
+  "1.1.1/1.1.1/1.2.89": {
+   "cls": "concept",
+   "src_chars": 912,
+   "rewrites": 1,
+   "key": "concept:build-to-learn-the-artifact-made-by-hand-is-the-lesson"
+  },
+  "1.1.1/1.1.1/1.2.90": {
+   "cls": "concept",
+   "src_chars": 895,
+   "rewrites": 0,
+   "key": "concept:the-built-stack-each-layer-of-the-framework-made-on-the-one"
+  },
+  "1.1.1/1.1.1/1.2.91": {
+   "cls": "concept",
+   "src_chars": 1290,
+   "rewrites": 0,
+   "key": "concept:core-and-scaffold-the-written-part-and-the-given-part-split-by"
+  },
+  "1.1.1/1.1.1/1.2.92": {
+   "cls": "concept",
+   "src_chars": 1124,
+   "rewrites": 0,
+   "key": "concept:assessment-by-reconstruction-the-landmarks-of-the-field-rebuilt"
+  },
+  "1.1.1/1.1.1/1.2.93": {
+   "cls": "concept",
+   "src_chars": 1106,
+   "rewrites": 1,
+   "key": "concept:the-progress-ledger-and-the-gate-completion-as-a-record-not-a"
+  },
+  "1.1.1/1.1.1/1.2.94": {
+   "cls": "concept",
+   "src_chars": 1103,
+   "rewrites": 0,
+   "key": "concept:the-update-preservation-partition-the-students-work-stands"
+  },
+  "1.1.1/1.1.1/1.2.95": {
+   "cls": "concept",
+   "src_chars": 1205,
+   "rewrites": 0,
+   "key": "concept:the-autograd-tape-operations-recorded-then-walked-back"
+  },
+  "1.1.1/1.1.1/1.2.96": {
+   "cls": "concept",
+   "src_chars": 1120,
+   "rewrites": 0,
+   "key": "concept:answers-in-the-open-a-course-that-does-not-rest-on-hiding-its"
+  },
+  "1.1.1/1.1.1/1.2.97": {
+   "cls": "concept",
+   "src_chars": 943,
+   "rewrites": 0,
+   "key": "concept:measure-then-change-the-order-of-the-optimization-modules"
+  },
+  "1.1.1/1.1.1/1.2.98": {
+   "cls": "concept",
+   "src_chars": 1686,
+   "rewrites": 4,
+   "key": "concept:the-arnold-number-and-the-strong-arnold-conjecture"
+  },
+  "1.1.1/1.1.1/1.2.99": {
+   "cls": "concept",
+   "src_chars": 1173,
+   "rewrites": 4,
+   "key": "concept:clean-maps-and-the-perturbation-bound-arn-m-at-most-crit-of-the"
+  },
+  "1.1.1/1.1.1/1.2.100": {
+   "cls": "concept",
+   "src_chars": 1111,
+   "rewrites": 5,
+   "key": "concept:the-arnold-number-of-a-group-clean-group-actions-as-a-source-of"
+  },
+  "1.1.1/1.1.1/1.2.101": {
+   "cls": "concept",
+   "src_chars": 1504,
+   "rewrites": 2,
+   "key": "concept:stretching-films-the-move-that-lowers-crit-fix-g"
+  },
+  "1.1.1/1.1.1/1.2.102": {
+   "cls": "concept",
+   "src_chars": 1432,
+   "rewrites": 3,
+   "key": "concept:flag-varieties-and-crit-m-dim-1"
+  },
+  "1.1.1/1.1.1/1.2.103": {
+   "cls": "concept",
+   "src_chars": 1193,
+   "rewrites": 3,
+   "key": "concept:the-floor-that-stands-lower-bounds-from-the-minimal-chern-number"
+  },
+  "1.1.1/1.1.1/1.2.104": {
+   "cls": "concept",
+   "src_chars": 1386,
+   "rewrites": 2,
+   "key": "concept:the-straight-segment-problem-gravity-from-a-line-not-a-point"
+  },
+  "1.1.1/1.1.1/1.2.105": {
+   "cls": "concept",
+   "src_chars": 1125,
+   "rewrites": 2,
+   "key": "concept:the-logarithmic-wall-the-pull-of-a-segment-deepens-only-like-a"
+  },
+  "1.1.1/1.1.1/1.2.106": {
+   "cls": "concept",
+   "src_chars": 1183,
+   "rewrites": 2,
+   "key": "concept:every-singularity-is-an-approach"
+  },
+  "1.1.1/1.1.1/1.2.107": {
+   "cls": "concept",
+   "src_chars": 1243,
+   "rewrites": 2,
+   "key": "concept:the-angular-momentum-barrier-every-approach-lies-in-a-plane"
+  },
+  "1.1.1/1.1.1/1.2.108": {
+   "cls": "concept",
+   "src_chars": 1062,
+   "rewrites": 2,
+   "key": "concept:approach-is-collision-the-endings-classified"
+  },
+  "1.1.1/1.1.1/1.2.109": {
+   "cls": "concept",
+   "src_chars": 2071,
+   "rewrites": 0,
+   "key": "concept:the-angular-cone-a-test-that-promises-collision-with-a-clock"
+  },
+  "1.1.1/1.1.1/1.2.110": {
+   "cls": "concept",
+   "src_chars": 1892,
+   "rewrites": 3,
+   "key": "concept:off-policy-evaluation-pricing-a-rule-you-did-not-run"
+  },
+  "1.1.1/1.1.1/1.2.111": {
+   "cls": "concept",
+   "src_chars": 1835,
+   "rewrites": 1,
+   "key": "concept:the-held-out-flaw-judged-on-less-chosen-for-all"
+  },
+  "1.1.1/1.1.1/1.2.112": {
+   "cls": "concept",
+   "src_chars": 2179,
+   "rewrites": 0,
+   "key": "concept:the-own-observation-effect-a-model-graded-on-its-own-homework"
+  },
+  "1.1.1/1.1.1/1.2.113": {
+   "cls": "concept",
+   "src_chars": 2168,
+   "rewrites": 2,
+   "key": "concept:the-onsager-correction-subtracting-a-models-memory-of-its-own"
+  },
+  "1.1.1/1.1.1/1.2.114": {
+   "cls": "concept",
+   "src_chars": 1929,
+   "rewrites": 2,
+   "key": "concept:the-corrected-criterion-stopping-the-full-data-walk-by-its-own"
+  },
+  "1.1.1/1.1.1/1.2.115": {
+   "cls": "concept",
+   "src_chars": 2180,
+   "rewrites": 2,
+   "key": "concept:the-corrected-doubly-robust-estimators-adm-and-adr"
+  },
+  "1.1.1/1.1.1/1.2.116": {
+   "cls": "concept",
+   "src_chars": 2636,
+   "rewrites": 2,
+   "key": "concept:the-oracle-price-of-judging-the-floor-every-estimator-pays"
+  },
+  "1.1.1/1.1.1/1.2.117": {
+   "cls": "concept",
+   "src_chars": 1859,
+   "rewrites": 6,
+   "key": "concept:behavior-conditioned-symbolic-synthesis-a-program-that"
+  },
+  "1.1.1/1.1.1/1.2.118": {
+   "cls": "concept",
+   "src_chars": 1695,
+   "rewrites": 0,
+   "key": "concept:errors-live-near-the-rule-wrong-answers-crowd-around-the-right"
+  },
+  "1.1.1/1.1.1/1.2.119": {
+   "cls": "concept",
+   "src_chars": 1642,
+   "rewrites": 1,
+   "key": "concept:the-simplicity-signature-the-wrong-rule-is-a-smaller-rule"
+  },
+  "1.1.1/1.1.1/1.2.120": {
+   "cls": "concept",
+   "src_chars": 1709,
+   "rewrites": 3,
+   "key": "concept:partial-fits-rules-that-explain-some-of-the-evidence"
+  },
+  "1.1.1/1.1.1/1.2.121": {
+   "cls": "concept",
+   "src_chars": 1693,
+   "rewrites": 1,
+   "key": "concept:the-kinds-of-deviation-a-small-set-of-ways-to-be-wrong"
+  },
+  "1.1.1/1.1.1/1.2.122": {
+   "cls": "concept",
+   "src_chars": 2065,
+   "rewrites": 3,
+   "key": "concept:shared-signatures-separate-ground-people-and-machines-failing"
+  },
+  "1.1.1/1.1.1/1.2.123": {
+   "cls": "concept",
+   "src_chars": 1629,
+   "rewrites": 2,
+   "key": "concept:program-aliasing-many-programs-make-one-behavior"
+  },
+  "1.1.1/1.1.1/1.2.124": {
+   "cls": "concept",
+   "src_chars": 1185,
+   "rewrites": 5,
+   "key": "concept:the-sequence-model-and-the-constrained-least-squares-estimator"
+  },
+  "1.1.1/1.1.1/1.2.125": {
+   "cls": "concept",
+   "src_chars": 1467,
+   "rewrites": 4,
+   "key": "concept:the-instance-specific-sharp-rate-the-price-at-the-signal-not"
+  },
+  "1.1.1/1.1.1/1.2.126": {
+   "cls": "concept",
+   "src_chars": 1321,
+   "rewrites": 4,
+   "key": "concept:chatterjees-variational-characterization-and-the-offset"
+  },
+  "1.1.1/1.1.1/1.2.127": {
+   "cls": "concept",
+   "src_chars": 2151,
+   "rewrites": 5,
+   "key": "concept:self-regularization-lambda-self-the-surrogate-estimator-and"
+  },
+  "1.1.1/1.1.1/1.2.128": {
+   "cls": "concept",
+   "src_chars": 2227,
+   "rewrites": 4,
+   "key": "concept:error-has-exactly-two-sources"
+  },
+  "1.1.1/1.1.1/1.2.129": {
+   "cls": "concept",
+   "src_chars": 2069,
+   "rewrites": 3,
+   "key": "concept:local-variation-is-the-price"
+  },
+  "1.1.1/1.1.1/1.2.130": {
+   "cls": "concept",
+   "src_chars": 1285,
+   "rewrites": 2,
+   "key": "concept:hans-reduction-effective-noise-and-the-transfer-from-the"
+  },
+  "1.1.1/1.1.1/1.2.131": {
+   "cls": "concept",
+   "src_chars": 2207,
+   "rewrites": 5,
+   "key": "concept:role-weights-the-two-shares-of-one-observation"
+  },
+  "1.1.1/1.1.1/1.2.132": {
+   "cls": "concept",
+   "src_chars": 2311,
+   "rewrites": 4,
+   "key": "concept:the-two-influences-what-one-observation-moves-in-each-role"
+  },
+  "1.1.1/1.1.1/1.2.133": {
+   "cls": "concept",
+   "src_chars": 2783,
+   "rewrites": 6,
+   "key": "concept:the-variance-identity-the-price-of-a-judging-exactly"
+  },
+  "1.1.1/1.1.1/1.2.134": {
+   "cls": "concept",
+   "src_chars": 2256,
+   "rewrites": 2,
+   "key": "concept:sampling-variance-and-split-noise-the-two-parts-of-the-price"
+  },
+  "1.1.1/1.1.1/1.2.135": {
+   "cls": "concept",
+   "src_chars": 2496,
+   "rewrites": 4,
+   "key": "concept:the-imbalance-penalty-uneven-weights-are-variance"
+  },
+  "1.1.1/1.1.1/1.2.136": {
+   "cls": "concept",
+   "src_chars": 2343,
+   "rewrites": 4,
+   "key": "concept:fold-counts-the-count-of-folds-is-not-the-price"
+  },
+  "1.1.1/1.1.1/1.2.137": {
+   "cls": "concept",
+   "src_chars": 2372,
+   "rewrites": 4,
+   "key": "concept:pair-metrics-when-the-unit-of-judging-is-a-pair"
+  },
+  "1.1.1/1.1.1/1.2.138": {
+   "cls": "concept",
+   "src_chars": 3173,
+   "rewrites": 7,
+   "key": "concept:the-bell-limit-and-the-audit-of-variance-estimators-what-an"
+  },
+  "1.1.1/1.1.1/1.2.139": {
+   "cls": "concept",
+   "src_chars": 1128,
+   "rewrites": 5,
+   "key": "concept:monte-carlo-graph-search-the-search-that-folds-its-own-tree"
+  },
+  "1.1.1/1.1.1/1.2.140": {
+   "cls": "concept",
+   "src_chars": 1477,
+   "rewrites": 3,
+   "key": "concept:when-two-proof-states-count-as-one-sameness-and-the-folding-it"
+  },
+  "1.1.1/1.1.1/1.2.141": {
+   "cls": "concept",
+   "src_chars": 1213,
+   "rewrites": 2,
+   "key": "concept:the-and-or-law-of-proof-search-one-success-proves-a-state-all"
+  },
+  "1.1.1/1.1.1/1.2.142": {
+   "cls": "concept",
+   "src_chars": 1425,
+   "rewrites": 1,
+   "key": "concept:choosing-where-to-search-confidence-bounds-a-prior-from-samples"
+  },
+  "1.1.1/1.1.1/1.2.143": {
+   "cls": "concept",
+   "src_chars": 1035,
+   "rewrites": 1,
+   "key": "concept:one-model-two-jobs-the-same-network-as-policy-and-as-value"
+  },
+  "1.1.1/1.1.1/1.2.144": {
+   "cls": "concept",
+   "src_chars": 1141,
+   "rewrites": 2,
+   "key": "concept:informal-comments-the-visible-memory-a-search-leaves-inside-its"
+  },
+  "1.1.1/1.1.1/1.2.145": {
+   "cls": "concept",
+   "src_chars": 1098,
+   "rewrites": 2,
+   "key": "concept:the-hidden-chain-of-thought-and-a-thinking-budget-that-is-set"
+  },
+  "1.1.1/1.1.1/1.2.146": {
+   "cls": "concept",
+   "src_chars": 1070,
+   "rewrites": 2,
+   "key": "concept:a-proof-is-an-acyclic-subgraph-what-the-search-hands-back"
+  },
+  "1.1.1/1.1.1/1.2.147": {
+   "cls": "concept",
+   "src_chars": 1438,
+   "rewrites": 2,
+   "key": "concept:expert-iteration-the-prover-trains-on-the-proofs-its-own-search"
+  },
+  "1.1.1/1.1.1/1.2.148": {
+   "cls": "concept",
+   "src_chars": 1340,
+   "rewrites": 4,
+   "key": "concept:autoformalization-at-scale-statements-formalized-judged-and"
+  },
+  "1.1.1/1.1.1/1.2.149": {
+   "cls": "concept",
+   "src_chars": 1336,
+   "rewrites": 2,
+   "key": "concept:test-time-training-the-prover-trains-again-on-its-own-attempts"
+  },
+  "1.1.1/1.1.1/1.2.150": {
+   "cls": "concept",
+   "src_chars": 1392,
+   "rewrites": 2,
+   "key": "concept:the-lemma-pipeline-an-informal-proof-broken-into-lemmas-short"
+  },
+  "1.1.1/1.1.1/1.2.151": {
+   "cls": "concept",
+   "src_chars": 1217,
+   "rewrites": 3,
+   "key": "concept:lemma-revision-the-chain-is-re-cut-under-the-answer-of-the"
+  },
+  "1.1.1/1.1.1/1.2.152": {
+   "cls": "concept",
+   "src_chars": 1291,
+   "rewrites": 2,
+   "key": "concept:formalization-as-error-repair-the-formal-draft-catches-what-the"
+  },
+  "1.1.1/1.1.1/1.2.153": {
+   "cls": "concept",
+   "src_chars": 1196,
+   "rewrites": 1,
+   "key": "concept:invented-auxiliary-objects-the-prover-mints-the-thing-the-proof"
+  },
+  "1.1.1/1.1.1/1.2.154": {
+   "cls": "concept",
+   "src_chars": 1720,
+   "rewrites": 0,
+   "key": "concept:yuclid-a-geometry-engine-of-deduction-over-a-diagram"
+  },
+  "1.1.1/1.1.1/1.2.155": {
+   "cls": "concept",
+   "src_chars": 1304,
+   "rewrites": 2,
+   "key": "concept:algebraic-tables-for-geometry-square-lengths-and-equations-that"
+  },
+  "1.1.1/1.1.1/1.2.156": {
+   "cls": "concept",
+   "src_chars": 1360,
+   "rewrites": 3,
+   "key": "concept:the-stateless-engine-room-lean-checking-as-a-service-that-holds"
+  },
+  "1.1.1/1.1.1/1.2.157": {
+   "cls": "concept",
+   "src_chars": 1437,
+   "rewrites": 4,
+   "key": "concept:solved-means-kernel-complete-the-standard-a-machine-proof-is"
+  },
+  "1.1.1/1.1.1/1.2.158": {
+   "cls": "concept",
+   "src_chars": 1234,
+   "rewrites": 3,
+   "key": "concept:scaling-a-prover-three-axes-and-a-claim-that-stands-unmeasured"
+  },
+  "1.1.1/1.1.1/1.2.159": {
+   "cls": "concept",
+   "src_chars": 962,
+   "rewrites": 2,
+   "key": "concept:the-word-thermalization-hypothesis-a-book-comes-to-rest-like-a"
+  },
+  "1.1.1/1.1.1/1.2.160": {
+   "cls": "concept",
+   "src_chars": 1124,
+   "rewrites": 2,
+   "key": "concept:words-particles-households-one-quantity-in-three-tongues"
+  },
+  "1.1.1/1.1.1/1.2.161": {
+   "cls": "concept",
+   "src_chars": 1134,
+   "rewrites": 4,
+   "key": "concept:two-conservation-laws-one-equilibrium-the-rayleigh-jeans-law"
+  },
+  "1.1.1/1.1.1/1.2.162": {
+   "cls": "concept",
+   "src_chars": 959,
+   "rewrites": 2,
+   "key": "concept:rayleigh-jeans-condensation-the-pile-at-the-ground"
+  },
+  "1.1.1/1.1.1/1.2.163": {
+   "cls": "concept",
+   "src_chars": 925,
+   "rewrites": 2,
+   "key": "concept:constraint-driven-condensation-the-genus-of-the-pile"
+  },
+  "1.1.1/1.1.1/1.2.164": {
+   "cls": "concept",
+   "src_chars": 909,
+   "rewrites": 2,
+   "key": "concept:the-reduced-frequency-putting-the-once-used-word-at-zero"
+  },
+  "1.1.1/1.1.1/1.2.165": {
+   "cls": "concept",
+   "src_chars": 1192,
+   "rewrites": 2,
+   "key": "concept:the-rare-word-condensate-what-the-sixteen-works-show"
+  },
+  "1.1.1/1.1.1/1.2.166": {
+   "cls": "concept",
+   "src_chars": 987,
+   "rewrites": 1,
+   "key": "concept:the-density-of-states-is-the-models-free-shape-rjs-and-rje"
+  },
+  "1.1.1/1.1.1/1.2.167": {
+   "cls": "concept",
+   "src_chars": 993,
+   "rewrites": 3,
+   "key": "concept:a-fit-anchored-to-inequality-the-gini-match-then-no-more-hands"
+  },
+  "1.1.1/1.1.1/1.2.168": {
+   "cls": "concept",
+   "src_chars": 1067,
+   "rewrites": 1,
+   "key": "concept:three-curves-one-distribution-lorenz-pareto-zipf"
+  },
+  "1.1.1/1.1.1/1.2.169": {
+   "cls": "concept",
+   "src_chars": 966,
+   "rewrites": 1,
+   "key": "concept:the-zipf-window-a-power-law-with-edges"
+  },
+  "1.1.1/1.1.1/1.2.170": {
+   "cls": "concept",
+   "src_chars": 1122,
+   "rewrites": 2,
+   "key": "concept:wealth-thermalization-the-sibling-the-words-inherit"
+  },
+  "1.1.1/1.1.1/1.2.171": {
+   "cls": "concept",
+   "src_chars": 1713,
+   "rewrites": 6,
+   "key": "concept:a-logic-read-in-a-category-claims-as-things-proofs-as-ways"
+  },
+  "1.1.1/1.1.1/1.2.172": {
+   "cls": "concept",
+   "src_chars": 1126,
+   "rewrites": 1,
+   "key": "concept:axiom-k-the-box-is-a-functor"
+  },
+  "1.1.1/1.1.1/1.2.173": {
+   "cls": "concept",
+   "src_chars": 1719,
+   "rewrites": 1,
+   "key": "concept:a-logic-read-in-a-space-the-box-as-the-interior"
+  },
+  "1.1.1/1.1.1/1.2.174": {
+   "cls": "concept",
+   "src_chars": 1416,
+   "rewrites": 3,
+   "key": "concept:the-reach-of-a-family-of-models-what-a-semantics-cannot-say"
+  },
+  "1.1.1/1.1.1/1.2.175": {
+   "cls": "concept",
+   "src_chars": 1763,
+   "rewrites": 2,
+   "key": "concept:policies-as-modal-claims-integrity-of-context-written-in-tenses"
+  },
+  "1.1.1/1.1.1/1.2.176": {
+   "cls": "concept",
+   "src_chars": 2031,
+   "rewrites": 8,
+   "key": "concept:the-geometrical-trinity-of-gravity-one-theory-three-geometries"
+  },
+  "1.1.1/1.1.1/1.2.177": {
+   "cls": "concept",
+   "src_chars": 2138,
+   "rewrites": 6,
+   "key": "concept:the-affine-stage-a-metric-and-a-connection-held-apart-source"
+  },
+  "1.1.1/1.1.1/1.2.178": {
+   "cls": "concept",
+   "src_chars": 1837,
+   "rewrites": 4,
+   "key": "concept:gravity-as-curvature-the-first-leg-and-its-boundary-debt-source"
+  },
+  "1.1.1/1.1.1/1.2.179": {
+   "cls": "concept",
+   "src_chars": 1837,
+   "rewrites": 5,
+   "key": "concept:gravity-as-torsion-the-second-leg-flat-and-twisting-source"
+  },
+  "1.1.1/1.1.1/1.2.180": {
+   "cls": "concept",
+   "src_chars": 1921,
+   "rewrites": 5,
+   "key": "concept:gravity-as-non-metricity-the-third-leg-and-the-coincident-gauge"
+  },
+  "1.1.1/1.1.1/1.2.181": {
+   "cls": "concept",
+   "src_chars": 2099,
+   "rewrites": 5,
+   "key": "concept:equivalence-by-boundary-terms-the-three-actions-differ-at-the"
+  },
+  "1.1.1/1.1.1/1.2.182": {
+   "cls": "concept",
+   "src_chars": 2112,
+   "rewrites": 5,
+   "key": "concept:symmetries-up-to-a-total-derivative-the-gauge-groups-that-hold"
+  },
+  "1.1.1/1.1.1/1.2.183": {
+   "cls": "concept",
+   "src_chars": 2097,
+   "rewrites": 4,
+   "key": "concept:extensions-of-the-torsion-leg-freeing-the-weights-bending-the"
+  },
+  "1.1.1/1.1.1/1.2.184": {
+   "cls": "concept",
+   "src_chars": 2644,
+   "rewrites": 3,
+   "key": "concept:extensions-of-the-non-metricity-leg-the-general-quadratic"
+  },
+  "1.1.1/1.1.1/1.2.185": {
+   "cls": "concept",
+   "src_chars": 2405,
+   "rewrites": 3,
+   "key": "concept:matter-coupling-tells-the-dresses-apart-hypermomentum-and-the"
+  },
+  "1.1.1/1.1.1/1.2.186": {
+   "cls": "concept",
+   "src_chars": 1383,
+   "rewrites": 0,
+   "key": "concept:the-reset-relative-measure-learning-priced-against-a-wiped-twin"
+  },
+  "1.1.1/1.1.1/1.2.187": {
+   "cls": "concept",
+   "src_chars": 1058,
+   "rewrites": 2,
+   "key": "concept:the-lifelong-stream-tasks-in-spells-with-dormancy-between"
+  },
+  "1.1.1/1.1.1/1.2.188": {
+   "cls": "concept",
+   "src_chars": 999,
+   "rewrites": 0,
+   "key": "concept:the-feedback-budget-the-cost-of-an-instance-counted-in-feedback"
+  },
+  "1.1.1/1.1.1/1.2.189": {
+   "cls": "concept",
+   "src_chars": 1056,
+   "rewrites": 3,
+   "key": "concept:the-frozen-tests-one-frozen-state-read-as-memory-and-as-reach"
+  },
+  "1.1.1/1.1.1/1.2.190": {
+   "cls": "concept",
+   "src_chars": 1003,
+   "rewrites": 1,
+   "key": "concept:the-round-contract-carried-state-may-change-only-as-a-round-ends"
+  },
+  "1.1.1/1.1.1/1.2.191": {
+   "cls": "concept",
+   "src_chars": 1191,
+   "rewrites": 0,
+   "key": "concept:the-one-state-of-a-team-copies-out-as-a-round-begins-a-settled"
+  },
+  "1.1.1/1.1.1/1.2.192": {
+   "cls": "concept",
+   "src_chars": 1534,
+   "rewrites": 1,
+   "key": "concept:persistence-that-is-never-read-the-three-broken-joints-of-a"
+  },
+  "1.1.1/1.1.1/1.2.193": {
+   "cls": "concept",
+   "src_chars": 1138,
+   "rewrites": 1,
+   "key": "concept:the-program-library-one-tested-program-per-task-run-before-the"
+  },
+  "1.1.1/1.1.1/1.2.194": {
+   "cls": "concept",
+   "src_chars": 1029,
+   "rewrites": 2,
+   "key": "concept:the-demonstration-cache-the-floor-that-prices-plain-keeping"
+  },
+  "1.1.1/1.1.1/1.2.195": {
+   "cls": "concept",
+   "src_chars": 1185,
+   "rewrites": 0,
+   "key": "concept:learning-into-the-weights-the-one-road-that-carried-over-to"
+  },
+  "1.1.1/1.1.1/1.2.196": {
+   "cls": "concept",
+   "src_chars": 1092,
+   "rewrites": 0,
+   "key": "concept:the-aliased-task-each-run-knows-its-tasks-by-names-drawn-for-it"
+  },
+  "1.1.1/1.1.1/1.2.197": {
+   "cls": "concept",
+   "src_chars": 1102,
+   "rewrites": 0,
+   "key": "concept:the-promotion-gate-that-never-fired-a-store-whose-key-is-held"
+  },
+  "1.1.1/1.1.1/1.2.198": {
+   "cls": "concept",
+   "src_chars": 860,
+   "rewrites": 3,
+   "key": "concept:the-crafting-game-deduction-taught-as-making"
+  },
+  "1.1.1/1.1.1/1.2.199": {
+   "cls": "concept",
+   "src_chars": 880,
+   "rewrites": 2,
+   "key": "concept:the-position-is-a-partial-proof-the-state-of-the-game"
+  },
+  "1.1.1/1.1.1/1.2.200": {
+   "cls": "concept",
+   "src_chars": 999,
+   "rewrites": 0,
+   "key": "concept:recipes-that-carry-the-names-of-lean"
+  },
+  "1.1.1/1.1.1/1.2.201": {
+   "cls": "concept",
+   "src_chars": 927,
+   "rewrites": 0,
+   "key": "concept:the-live-proof-one-state-rendered-as-it-stands"
+  },
+  "1.1.1/1.1.1/1.2.202": {
+   "cls": "concept",
+   "src_chars": 857,
+   "rewrites": 1,
+   "key": "concept:the-room-an-assumption-opens-work-inside-seal-at-the-door"
+  },
+  "1.1.1/1.1.1/1.2.203": {
+   "cls": "concept",
+   "src_chars": 880,
+   "rewrites": 1,
+   "key": "concept:a-lemma-that-becomes-a-recipe-proved-once-used-as-a-move-after"
+  },
+  "1.1.1/1.1.1/1.2.204": {
+   "cls": "concept",
+   "src_chars": 1095,
+   "rewrites": 1,
+   "key": "concept:the-bench-that-offers-only-legal-moves-kept-legal-by-what-is"
+  },
+  "1.1.1/1.1.1/1.2.205": {
+   "cls": "concept",
+   "src_chars": 813,
+   "rewrites": 0,
+   "key": "concept:the-fantasy-skin-the-same-machine-in-another-dress"
+  },
+  "1.1.1/1.1.1/1.3.1": {
+   "cls": "foundation-layer",
+   "src_chars": 2747,
+   "rewrites": 23,
+   "key": "section:foundations-layer"
+  },
+  "1.1.1/1.1.1/1.3.2": {
+   "cls": "foundation",
+   "src_chars": 583,
+   "rewrites": 0,
+   "key": "foundation:function-variable-input-output"
+  },
+  "1.1.1/1.1.1/1.3.3": {
+   "cls": "foundation",
+   "src_chars": 449,
+   "rewrites": 0,
+   "key": "foundation:set-and-element"
+  },
+  "1.1.1/1.1.1/1.3.4": {
+   "cls": "foundation",
+   "src_chars": 882,
+   "rewrites": 1,
+   "key": "foundation:the-same-equal-isomorphic-homeomorphic-diffeomorphic"
+  },
+  "1.1.1/1.1.1/1.3.5": {
+   "cls": "foundation",
+   "src_chars": 571,
+   "rewrites": 2,
+   "key": "foundation:invariant"
+  },
+  "1.1.1/1.1.1/1.3.6": {
+   "cls": "foundation",
+   "src_chars": 741,
+   "rewrites": 2,
+   "key": "foundation:integers-fractions-finite-infinite"
+  },
+  "1.1.1/1.1.1/1.3.7": {
+   "cls": "foundation",
+   "src_chars": 619,
+   "rewrites": 2,
+   "key": "foundation:vector-and-distance"
+  },
+  "1.1.1/1.1.1/1.3.8": {
+   "cls": "foundation",
+   "src_chars": 622,
+   "rewrites": 0,
+   "key": "foundation:average-spread-percentile-distribution"
+  },
+  "1.1.1/1.1.1/1.3.9": {
+   "cls": "foundation",
+   "src_chars": 757,
+   "rewrites": 4,
+   "key": "foundation:dimension-and-manifold"
+  },
+  "1.1.1/1.1.1/1.3.10": {
+   "cls": "foundation",
+   "src_chars": 630,
+   "rewrites": 3,
+   "key": "foundation:sphere-surface-genus-torus"
+  },
+  "1.1.1/1.1.1/1.3.11": {
+   "cls": "foundation",
+   "src_chars": 786,
+   "rewrites": 3,
+   "key": "foundation:group"
+  },
+  "1.1.1/1.1.1/1.3.12": {
+   "cls": "foundation",
+   "src_chars": 1003,
+   "rewrites": 3,
+   "key": "foundation:loops-fundamental-group-universal-cover-contractible"
+  },
+  "1.1.1/1.1.1/1.3.13": {
+   "cls": "foundation",
+   "src_chars": 965,
+   "rewrites": 3,
+   "key": "foundation:homology-holes-counted-by-algebra-torsion"
+  },
+  "1.1.1/1.1.1/1.3.14": {
+   "cls": "foundation",
+   "src_chars": 811,
+   "rewrites": 2,
+   "key": "foundation:cohomology-and-ring"
+  },
+  "1.1.1/1.1.1/1.3.15": {
+   "cls": "foundation",
+   "src_chars": 887,
+   "rewrites": 2,
+   "key": "foundation:euler-characteristic-and-signature-two-summary-numbers"
+  },
+  "1.1.1/1.1.1/1.3.16": {
+   "cls": "foundation",
+   "src_chars": 895,
+   "rewrites": 3,
+   "key": "foundation:maps-between-spaces-continuous-embedding-diffeomorphism"
+  },
+  "1.1.1/1.1.1/1.3.17": {
+   "cls": "foundation",
+   "src_chars": 868,
+   "rewrites": 4,
+   "key": "foundation:neighborhood-tubular-neighborhood-normal-direction"
+  },
+  "1.1.1/1.1.1/1.3.18": {
+   "cls": "foundation",
+   "src_chars": 788,
+   "rewrites": 2,
+   "key": "foundation:bundle-fiber-section"
+  },
+  "1.1.1/1.1.1/1.3.19": {
+   "cls": "foundation",
+   "src_chars": 824,
+   "rewrites": 2,
+   "key": "foundation:covering-space-and-sheets"
+  },
+  "1.1.1/1.1.1/1.3.20": {
+   "cls": "foundation",
+   "src_chars": 804,
+   "rewrites": 3,
+   "key": "foundation:handle-and-handlebody-decomposition"
+  },
+  "1.1.1/1.1.1/1.3.21": {
+   "cls": "foundation",
+   "src_chars": 899,
+   "rewrites": 5,
+   "key": "foundation:chain-complex-the-arithmetic-under-homology"
+  },
+  "1.1.1/1.1.1/1.3.22": {
+   "cls": "foundation",
+   "src_chars": 1008,
+   "rewrites": 4,
+   "key": "foundation:symplectic-geometry-with-an-area-rule-the-symplectic-sum"
+  },
+  "1.1.1/1.1.1/1.3.23": {
+   "cls": "foundation",
+   "src_chars": 852,
+   "rewrites": 5,
+   "key": "foundation:boundary-of-a-manifold-gluing-along-a-boundary"
+  },
+  "1.1.1/1.1.1/1.3.24": {
+   "cls": "foundation",
+   "src_chars": 840,
+   "rewrites": 4,
+   "key": "foundation:aspherical-exceptional-spheres-and-being-minimal"
+  },
+  "1.1.1/1.1.1/1.3.25": {
+   "cls": "foundation",
+   "src_chars": 862,
+   "rewrites": 2,
+   "key": "foundation:gluing-groups-amalgamated-product-and-trees-of-spaces"
+  },
+  "1.1.1/1.1.1/1.3.26": {
+   "cls": "foundation",
+   "src_chars": 771,
+   "rewrites": 2,
+   "key": "foundation:two-computing-tools-mayer-vietoris-and-poincare-duality"
+  },
+  "1.1.1/1.1.1/1.3.27": {
+   "cls": "foundation",
+   "src_chars": 786,
+   "rewrites": 4,
+   "key": "foundation:contact-manifold-and-stein-filling-brief"
+  },
+  "1.1.1/1.1.1/1.3.28": {
+   "cls": "foundation",
+   "src_chars": 666,
+   "rewrites": 2,
+   "key": "foundation:firm-worker-wage-outside-option"
+  },
+  "1.1.1/1.1.1/1.3.29": {
+   "cls": "foundation",
+   "src_chars": 693,
+   "rewrites": 1,
+   "key": "foundation:equilibrium"
+  },
+  "1.1.1/1.1.1/1.3.30": {
+   "cls": "foundation",
+   "src_chars": 723,
+   "rewrites": 3,
+   "key": "foundation:mixing-and-the-convex-hull"
+  },
+  "1.1.1/1.1.1/1.3.31": {
+   "cls": "foundation",
+   "src_chars": 835,
+   "rewrites": 1,
+   "key": "foundation:scarcity-rent-and-the-cost-of-a-copy"
+  },
+  "1.1.1/1.1.1/1.3.32": {
+   "cls": "foundation",
+   "src_chars": 682,
+   "rewrites": 1,
+   "key": "foundation:threshold-and-phase-transition"
+  },
+  "1.1.1/1.1.1/1.3.33": {
+   "cls": "foundation",
+   "src_chars": 608,
+   "rewrites": 1,
+   "key": "foundation:program-runtime-state"
+  },
+  "1.1.1/1.1.1/1.3.34": {
+   "cls": "foundation",
+   "src_chars": 620,
+   "rewrites": 1,
+   "key": "foundation:policy-and-mechanism"
+  },
+  "1.1.1/1.1.1/1.3.35": {
+   "cls": "foundation",
+   "src_chars": 681,
+   "rewrites": 1,
+   "key": "foundation:sandbox-version-rollback-append-only"
+  },
+  "1.1.1/1.1.1/1.3.36": {
+   "cls": "foundation",
+   "src_chars": 832,
+   "rewrites": 2,
+   "key": "foundation:token-context-cache-how-a-language-model-reads"
+  },
+  "1.1.1/1.1.1/1.3.37": {
+   "cls": "foundation",
+   "src_chars": 661,
+   "rewrites": 4,
+   "key": "foundation:corpus-prompt-feature"
+  },
+  "1.1.1/1.1.1/1.3.38": {
+   "cls": "foundation",
+   "src_chars": 744,
+   "rewrites": 2,
+   "key": "foundation:classifier-and-its-report-card-accuracy-f1"
+  },
+  "1.1.1/1.1.1/1.3.39": {
+   "cls": "foundation",
+   "src_chars": 664,
+   "rewrites": 4,
+   "key": "foundation:nearest-neighbors-distance-rarity"
+  },
+  "1.1.1/1.1.1/1.3.40": {
+   "cls": "foundation",
+   "src_chars": 817,
+   "rewrites": 3,
+   "key": "foundation:neural-network-weights-training"
+  },
+  "1.1.1/1.1.1/1.3.41": {
+   "cls": "foundation",
+   "src_chars": 733,
+   "rewrites": 3,
+   "key": "foundation:graph-nodes-edges-and-program-graphs"
+  },
+  "1.1.1/1.1.1/1.3.42": {
+   "cls": "foundation",
+   "src_chars": 781,
+   "rewrites": 2,
+   "key": "foundation:generalization-and-domain-shift"
+  },
+  "1.1.1/1.1.1/1.3.43": {
+   "cls": "foundation",
+   "src_chars": 723,
+   "rewrites": 2,
+   "key": "foundation:surrogate-model"
+  },
+  "1.1.1/1.1.1/1.3.44": {
+   "cls": "foundation",
+   "src_chars": 1021,
+   "rewrites": 3,
+   "key": "foundation:fpga-kernel-pragma-latency-the-high-level-synthesis-stage"
+  },
+  "1.1.1/1.1.1/1.3.45": {
+   "cls": "foundation",
+   "src_chars": 756,
+   "rewrites": 3,
+   "key": "foundation:regularization-and-fine-tuning-two-training-habits"
+  },
+  "1.1.1/1.1.1/1.3.46": {
+   "cls": "defined-words-register",
+   "src_chars": 829,
+   "rewrites": 1,
+   "key": "section:defined-words-register"
+  },
+  "1.1.1/1.1.1/1.3.47": {
+   "cls": "defined-word",
+   "src_chars": 451,
+   "rewrites": 0,
+   "key": "word:homology"
+  },
+  "1.1.1/1.1.1/1.3.48": {
+   "cls": "defined-word",
+   "src_chars": 401,
+   "rewrites": 0,
+   "key": "word:cohomology"
+  },
+  "1.1.1/1.1.1/1.3.49": {
+   "cls": "defined-word",
+   "src_chars": 481,
+   "rewrites": 0,
+   "key": "word:symplectic"
+  },
+  "1.1.1/1.1.1/1.3.50": {
+   "cls": "defined-word",
+   "src_chars": 257,
+   "rewrites": 0,
+   "key": "word:aspherical"
+  },
+  "1.1.1/1.1.1/1.3.51": {
+   "cls": "defined-word",
+   "src_chars": 258,
+   "rewrites": 0,
+   "key": "word:genus"
+  },
+  "1.1.1/1.1.1/1.3.52": {
+   "cls": "defined-word",
+   "src_chars": 315,
+   "rewrites": 0,
+   "key": "word:quadric"
+  },
+  "1.1.1/1.1.1/1.3.53": {
+   "cls": "defined-word",
+   "src_chars": 396,
+   "rewrites": 0,
+   "key": "word:multisection"
+  },
+  "1.1.1/1.1.1/1.3.54": {
+   "cls": "defined-word",
+   "src_chars": 423,
+   "rewrites": 0,
+   "key": "word:handlebody"
+  },
+  "1.1.1/1.1.1/1.3.55": {
+   "cls": "defined-word",
+   "src_chars": 286,
+   "rewrites": 0,
+   "key": "word:gluing"
+  },
+  "1.1.1/1.1.1/1.3.56": {
+   "cls": "defined-word",
+   "src_chars": 283,
+   "rewrites": 0,
+   "key": "word:diffeomorphism"
+  },
+  "1.1.1/1.1.1/1.3.57": {
+   "cls": "defined-word",
+   "src_chars": 201,
+   "rewrites": 0,
+   "key": "word:diffeomorphic"
+  },
+  "1.1.1/1.1.1/1.3.58": {
+   "cls": "defined-word",
+   "src_chars": 275,
+   "rewrites": 0,
+   "key": "word:homeomorphic"
+  },
+  "1.1.1/1.1.1/1.3.59": {
+   "cls": "defined-word",
+   "src_chars": 212,
+   "rewrites": 0,
+   "key": "word:contractible"
+  },
+  "1.1.1/1.1.1/1.3.60": {
+   "cls": "defined-word",
+   "src_chars": 265,
+   "rewrites": 0,
+   "key": "word:hull"
+  },
+  "1.1.1/1.1.1/1.3.61": {
+   "cls": "defined-word",
+   "src_chars": 232,
+   "rewrites": 0,
+   "key": "word:centroid"
+  },
+  "1.1.1/1.1.1/1.3.62": {
+   "cls": "defined-word",
+   "src_chars": 241,
+   "rewrites": 0,
+   "key": "word:seam"
+  },
+  "1.1.1/1.1.1/1.3.63": {
+   "cls": "defined-word",
+   "src_chars": 270,
+   "rewrites": 0,
+   "key": "word:framing"
+  },
+  "1.1.1/1.1.1/1.3.64": {
+   "cls": "defined-word",
+   "src_chars": 288,
+   "rewrites": 0,
+   "key": "word:gating"
+  },
+  "1.1.1/1.1.1/1.3.65": {
+   "cls": "defined-word",
+   "src_chars": 348,
+   "rewrites": 0,
+   "key": "word:polarization"
+  },
+  "1.1.1/1.1.1/1.3.66": {
+   "cls": "defined-word",
+   "src_chars": 310,
+   "rewrites": 0,
+   "key": "word:supercooperation"
+  },
+  "1.1.1/1.1.1/1.3.67": {
+   "cls": "defined-word",
+   "src_chars": 309,
+   "rewrites": 0,
+   "key": "word:substructure"
+  },
+  "1.1.1/1.1.1/1.3.68": {
+   "cls": "defined-word",
+   "src_chars": 313,
+   "rewrites": 0,
+   "key": "word:granularity"
+  },
+  "1.1.1/1.1.1/1.3.69": {
+   "cls": "defined-word",
+   "src_chars": 313,
+   "rewrites": 0,
+   "key": "word:jagged"
+  },
+  "1.1.1/1.1.1/1.3.70": {
+   "cls": "defined-word",
+   "src_chars": 218,
+   "rewrites": 0,
+   "key": "word:coasean"
+  },
+  "1.1.1/1.1.1/1.3.71": {
+   "cls": "defined-word",
+   "src_chars": 241,
+   "rewrites": 0,
+   "key": "word:ricardian"
+  },
+  "1.1.1/1.1.1/1.3.72": {
+   "cls": "defined-word",
+   "src_chars": 280,
+   "rewrites": 0,
+   "key": "word:amalgamated"
+  },
+  "1.1.1/1.1.1/1.3.73": {
+   "cls": "foundation",
+   "src_chars": 724,
+   "rewrites": 3,
+   "key": "foundation:types-and-terms"
+  },
+  "1.1.1/1.1.1/1.3.74": {
+   "cls": "foundation",
+   "src_chars": 424,
+   "rewrites": 2,
+   "key": "foundation:context-and-judgment"
+  },
+  "1.1.1/1.1.1/1.3.75": {
+   "cls": "foundation",
+   "src_chars": 852,
+   "rewrites": 3,
+   "key": "foundation:computation-steps-and-still-forms"
+  },
+  "1.1.1/1.1.1/1.3.76": {
+   "cls": "foundation",
+   "src_chars": 685,
+   "rewrites": 3,
+   "key": "foundation:paradox"
+  },
+  "1.1.1/1.1.1/1.3.77": {
+   "cls": "foundation",
+   "src_chars": 583,
+   "rewrites": 2,
+   "key": "foundation:universes-floors-of-types"
+  },
+  "1.1.1/1.1.1/1.3.78": {
+   "cls": "foundation",
+   "src_chars": 874,
+   "rewrites": 2,
+   "key": "foundation:tactics-and-goals"
+  },
+  "1.1.1/1.1.1/1.3.79": {
+   "cls": "defined-word",
+   "src_chars": 418,
+   "rewrites": 0,
+   "key": "word:recursor"
+  },
+  "1.1.1/1.1.1/1.3.80": {
+   "cls": "defined-word",
+   "src_chars": 380,
+   "rewrites": 0,
+   "key": "word:impredicative"
+  },
+  "1.1.1/1.1.1/1.3.81": {
+   "cls": "foundation",
+   "src_chars": 651,
+   "rewrites": 2,
+   "key": "foundation:ownership-and-borrowing"
+  },
+  "1.1.1/1.1.1/1.3.82": {
+   "cls": "foundation",
+   "src_chars": 579,
+   "rewrites": 3,
+   "key": "foundation:symbolic-execution-running-on-stand-ins"
+  },
+  "1.1.1/1.1.1/1.3.83": {
+   "cls": "foundation",
+   "src_chars": 470,
+   "rewrites": 2,
+   "key": "foundation:a-tenant"
+  },
+  "1.1.1/1.1.1/1.3.84": {
+   "cls": "defined-word",
+   "src_chars": 382,
+   "rewrites": 0,
+   "key": "word:tenant"
+  },
+  "1.1.1/1.1.1/1.3.85": {
+   "cls": "foundation",
+   "src_chars": 1191,
+   "rewrites": 3,
+   "key": "foundation:state-machine"
+  },
+  "1.1.1/1.1.1/1.3.86": {
+   "cls": "defined-word",
+   "src_chars": 325,
+   "rewrites": 1,
+   "key": "word:refuted"
+  },
+  "1.1.1/1.1.1/1.3.87": {
+   "cls": "foundation",
+   "src_chars": 679,
+   "rewrites": 3,
+   "key": "foundation:specification-and-test"
+  },
+  "1.1.1/1.1.1/1.3.88": {
+   "cls": "foundation",
+   "src_chars": 657,
+   "rewrites": 2,
+   "key": "foundation:candidate-class-and-goal-set"
+  },
+  "1.1.1/1.1.1/1.3.89": {
+   "cls": "foundation",
+   "src_chars": 676,
+   "rewrites": 2,
+   "key": "foundation:prior-and-conditioning"
+  },
+  "1.1.1/1.1.1/1.3.90": {
+   "cls": "foundation",
+   "src_chars": 762,
+   "rewrites": 4,
+   "key": "foundation:contract-promises-at-a-boundary"
+  },
+  "1.1.1/1.1.1/1.3.91": {
+   "cls": "foundation",
+   "src_chars": 685,
+   "rewrites": 2,
+   "key": "foundation:interface-and-observability"
+  },
+  "1.1.1/1.1.1/1.3.92": {
+   "cls": "foundation",
+   "src_chars": 1115,
+   "rewrites": 4,
+   "key": "foundation:attention-how-a-model-weighs-what-it-has-read"
+  },
+  "1.1.1/1.1.1/1.3.93": {
+   "cls": "foundation",
+   "src_chars": 791,
+   "rewrites": 4,
+   "key": "foundation:growth-rates-straight-line-square-and-power-laws"
+  },
+  "1.1.1/1.1.1/1.3.94": {
+   "cls": "foundation",
+   "src_chars": 657,
+   "rewrites": 3,
+   "key": "foundation:the-top-p-set-the-few-keys-that-carry-the-mass"
+  },
+  "1.1.1/1.1.1/1.3.95": {
+   "cls": "foundation",
+   "src_chars": 666,
+   "rewrites": 2,
+   "key": "foundation:tree-groups-inside-groups"
+  },
+  "1.1.1/1.1.1/1.3.96": {
+   "cls": "foundation",
+   "src_chars": 569,
+   "rewrites": 3,
+   "key": "foundation:a-summary-that-stands-for-a-group"
+  },
+  "1.1.1/1.1.1/1.3.97": {
+   "cls": "foundation",
+   "src_chars": 802,
+   "rewrites": 3,
+   "key": "foundation:the-tangent-a-straight-line-that-touches-a-curve"
+  },
+  "1.1.1/1.1.1/1.3.98": {
+   "cls": "foundation",
+   "src_chars": 704,
+   "rewrites": 2,
+   "key": "foundation:distillation-teaching-a-part-to-copy-a-whole"
+  },
+  "1.1.1/1.1.1/1.3.99": {
+   "cls": "foundation",
+   "src_chars": 839,
+   "rewrites": 2,
+   "key": "foundation:roofline-a-reckoning-of-speed-from-two-ceilings"
+  },
+  "1.1.1/1.1.1/1.3.100": {
+   "cls": "defined-word",
+   "src_chars": 294,
+   "rewrites": 0,
+   "key": "word:sublinear"
+  },
+  "1.1.1/1.1.1/1.3.101": {
+   "cls": "defined-word",
+   "src_chars": 308,
+   "rewrites": 0,
+   "key": "word:subquadratic"
+  },
+  "1.1.1/1.1.1/1.3.102": {
+   "cls": "foundation",
+   "src_chars": 680,
+   "rewrites": 1,
+   "key": "foundation:memory-and-address"
+  },
+  "1.1.1/1.1.1/1.3.103": {
+   "cls": "foundation",
+   "src_chars": 771,
+   "rewrites": 1,
+   "key": "foundation:register-and-pointer"
+  },
+  "1.1.1/1.1.1/1.3.104": {
+   "cls": "foundation",
+   "src_chars": 779,
+   "rewrites": 5,
+   "key": "foundation:the-stack"
+  },
+  "1.1.1/1.1.1/1.3.105": {
+   "cls": "foundation",
+   "src_chars": 650,
+   "rewrites": 1,
+   "key": "foundation:buffer-and-bounds"
+  },
+  "1.1.1/1.1.1/1.3.106": {
+   "cls": "defined-word",
+   "src_chars": 483,
+   "rewrites": 0,
+   "key": "word:shellcode"
+  },
+  "1.1.1/1.1.1/1.3.107": {
+   "cls": "foundation",
+   "src_chars": 403,
+   "rewrites": 2,
+   "key": "foundation:design-token-a-named-value-held-once"
+  },
+  "1.1.1/1.1.1/1.3.108": {
+   "cls": "foundation",
+   "src_chars": 556,
+   "rewrites": 1,
+   "key": "foundation:custom-property-and-layer-values-a-page-carries-and-the-order"
+  },
+  "1.1.1/1.1.1/1.3.109": {
+   "cls": "foundation",
+   "src_chars": 389,
+   "rewrites": 1,
+   "key": "foundation:module-graph-who-reads-whom"
+  },
+  "1.1.1/1.1.1/1.3.110": {
+   "cls": "foundation",
+   "src_chars": 492,
+   "rewrites": 2,
+   "key": "foundation:rule-checker-a-tool-that-reads-code-against-stated-rules"
+  },
+  "1.1.1/1.1.1/1.3.111": {
+   "cls": "defined-word",
+   "src_chars": 330,
+   "rewrites": 0,
+   "key": "word:swizzle"
+  },
+  "1.1.1/1.1.1/1.3.112": {
+   "cls": "defined-word",
+   "src_chars": 252,
+   "rewrites": 1,
+   "key": "word:lint"
+  },
+  "1.1.1/1.1.1/1.3.113": {
+   "cls": "foundation",
+   "src_chars": 762,
+   "rewrites": 3,
+   "key": "foundation:tensor-a-number-field-of-many-axes"
+  },
+  "1.1.1/1.1.1/1.3.114": {
+   "cls": "foundation",
+   "src_chars": 926,
+   "rewrites": 2,
+   "key": "foundation:gradient-and-autograd-the-slope-of-the-loss-found-by-walking"
+  },
+  "1.1.1/1.1.1/1.3.115": {
+   "cls": "foundation",
+   "src_chars": 801,
+   "rewrites": 3,
+   "key": "foundation:training-loop-the-four-moves-made-until-the-loss-falls"
+  },
+  "1.1.1/1.1.1/1.3.116": {
+   "cls": "foundation",
+   "src_chars": 880,
+   "rewrites": 3,
+   "key": "foundation:kernel-in-the-machine-learning-sense-the-small-hot-piece-of-work"
+  },
+  "1.1.1/1.1.1/1.3.117": {
+   "cls": "defined-word",
+   "src_chars": 280,
+   "rewrites": 0,
+   "key": "word:immediacy"
+  },
+  "1.1.1/1.1.1/1.3.118": {
+   "cls": "foundation",
+   "src_chars": 721,
+   "rewrites": 5,
+   "key": "foundation:fixed-point-and-a-hamiltonian-diffeomorphism"
+  },
+  "1.1.1/1.1.1/1.3.119": {
+   "cls": "foundation",
+   "src_chars": 756,
+   "rewrites": 2,
+   "key": "foundation:critical-point-of-a-function-where-the-slope-rests"
+  },
+  "1.1.1/1.1.1/1.3.120": {
+   "cls": "foundation",
+   "src_chars": 740,
+   "rewrites": 3,
+   "key": "foundation:flag-grassmannian-spaces-whose-points-are-subspaces"
+  },
+  "1.1.1/1.1.1/1.3.121": {
+   "cls": "foundation",
+   "src_chars": 679,
+   "rewrites": 2,
+   "key": "foundation:eigenvalue-the-directions-a-map-does-not-turn"
+  },
+  "1.1.1/1.1.1/1.3.122": {
+   "cls": "defined-word",
+   "src_chars": 241,
+   "rewrites": 1,
+   "key": "word:subspace"
+  },
+  "1.1.1/1.1.1/1.3.123": {
+   "cls": "defined-word",
+   "src_chars": 285,
+   "rewrites": 1,
+   "key": "word:perturbation"
+  },
+  "1.1.1/1.1.1/1.3.124": {
+   "cls": "foundation",
+   "src_chars": 966,
+   "rewrites": 0,
+   "key": "foundation:flow-trajectory-and-the-end-of-a-road"
+  },
+  "1.1.1/1.1.1/1.3.125": {
+   "cls": "foundation",
+   "src_chars": 964,
+   "rewrites": 2,
+   "key": "foundation:gravitational-potential-the-field-as-a-height"
+  },
+  "1.1.1/1.1.1/1.3.126": {
+   "cls": "foundation",
+   "src_chars": 985,
+   "rewrites": 0,
+   "key": "foundation:angular-momentum-the-kept-turn"
+  },
+  "1.1.1/1.1.1/1.3.127": {
+   "cls": "foundation",
+   "src_chars": 894,
+   "rewrites": 1,
+   "key": "foundation:cone-all-the-rays-through-a-set"
+  },
+  "1.1.1/1.1.1/1.3.128": {
+   "cls": "defined-word",
+   "src_chars": 620,
+   "rewrites": 0,
+   "key": "word:lemma"
+  },
+  "1.1.1/1.1.1/1.3.129": {
+   "cls": "foundation",
+   "src_chars": 866,
+   "rewrites": 2,
+   "key": "foundation:chance-and-probability-a-rule-for-what-comes"
+  },
+  "1.1.1/1.1.1/1.3.130": {
+   "cls": "foundation",
+   "src_chars": 1036,
+   "rewrites": 1,
+   "key": "foundation:a-sample-and-independence-draws-that-do-not-lean-on-each-other"
+  },
+  "1.1.1/1.1.1/1.3.131": {
+   "cls": "foundation",
+   "src_chars": 761,
+   "rewrites": 4,
+   "key": "foundation:expectation-the-average-a-distribution-promises"
+  },
+  "1.1.1/1.1.1/1.3.132": {
+   "cls": "foundation",
+   "src_chars": 744,
+   "rewrites": 1,
+   "key": "foundation:risk-the-loss-a-rule-expects"
+  },
+  "1.1.1/1.1.1/1.3.133": {
+   "cls": "foundation",
+   "src_chars": 1032,
+   "rewrites": 3,
+   "key": "foundation:estimator-and-consistency-naming-a-number-you-cannot-see"
+  },
+  "1.1.1/1.1.1/1.3.134": {
+   "cls": "foundation",
+   "src_chars": 1155,
+   "rewrites": 2,
+   "key": "foundation:context-action-reward-the-bandit-table-and-its-two-rules"
+  },
+  "1.1.1/1.1.1/1.3.135": {
+   "cls": "foundation",
+   "src_chars": 994,
+   "rewrites": 3,
+   "key": "foundation:the-importance-weight-pricing-a-record-again-by-the-ratio-of"
+  },
+  "1.1.1/1.1.1/1.3.136": {
+   "cls": "foundation",
+   "src_chars": 977,
+   "rewrites": 3,
+   "key": "foundation:gradient-descent-walking-downhill-by-the-slope-one-step-at-a"
+  },
+  "1.1.1/1.1.1/1.3.137": {
+   "cls": "foundation",
+   "src_chars": 1066,
+   "rewrites": 2,
+   "key": "foundation:growing-together-when-two-sizes-rise-in-step"
+  },
+  "1.1.1/1.1.1/1.3.138": {
+   "cls": "foundation",
+   "src_chars": 964,
+   "rewrites": 2,
+   "key": "foundation:the-bell-law-the-gaussian-distribution"
+  },
+  "1.1.1/1.1.1/1.3.139": {
+   "cls": "foundation",
+   "src_chars": 1132,
+   "rewrites": 2,
+   "key": "foundation:an-index-many-numbers-read-through-a-few-directions"
+  },
+  "1.1.1/1.1.1/1.3.140": {
+   "cls": "defined-word",
+   "src_chars": 321,
+   "rewrites": 0,
+   "key": "word:criterion"
+  },
+  "1.1.1/1.1.1/1.3.141": {
+   "cls": "foundation",
+   "src_chars": 884,
+   "rewrites": 2,
+   "key": "foundation:induction-a-rule-guessed-from-examples"
+  },
+  "1.1.1/1.1.1/1.3.142": {
+   "cls": "foundation",
+   "src_chars": 932,
+   "rewrites": 1,
+   "key": "foundation:a-small-language-made-for-one-field"
+  },
+  "1.1.1/1.1.1/1.3.143": {
+   "cls": "foundation",
+   "src_chars": 872,
+   "rewrites": 4,
+   "key": "foundation:pooling-groups-lending-each-other-strength"
+  },
+  "1.1.1/1.1.1/1.3.144": {
+   "cls": "defined-word",
+   "src_chars": 376,
+   "rewrites": 0,
+   "key": "word:satisficing"
+  },
+  "1.1.1/1.1.1/1.3.145": {
+   "cls": "foundation",
+   "src_chars": 891,
+   "rewrites": 7,
+   "key": "foundation:the-sequence-model-a-signal-plus-noise-place-by-place"
+  },
+  "1.1.1/1.1.1/1.3.146": {
+   "cls": "foundation",
+   "src_chars": 731,
+   "rewrites": 5,
+   "key": "foundation:projection-onto-a-convex-set-the-closest-point-of-the-set"
+  },
+  "1.1.1/1.1.1/1.3.147": {
+   "cls": "foundation",
+   "src_chars": 723,
+   "rewrites": 3,
+   "key": "foundation:a-sharp-rate-a-price-matched-up-to-constants"
+  },
+  "1.1.1/1.1.1/1.3.148": {
+   "cls": "foundation",
+   "src_chars": 988,
+   "rewrites": 5,
+   "key": "foundation:the-proximal-step-and-the-moreau-envelope-the-nearest-point"
+  },
+  "1.1.1/1.1.1/1.3.149": {
+   "cls": "foundation",
+   "src_chars": 733,
+   "rewrites": 4,
+   "key": "foundation:the-poincare-inequality-a-spread-bound-from-a-slope-bound"
+  },
+  "1.1.1/1.1.1/1.3.150": {
+   "cls": "foundation",
+   "src_chars": 908,
+   "rewrites": 5,
+   "key": "foundation:tangent-cone-and-statistical-dimension-the-width-of-a-set-at-a"
+  },
+  "1.1.1/1.1.1/1.3.151": {
+   "cls": "foundation",
+   "src_chars": 755,
+   "rewrites": 5,
+   "key": "foundation:the-monotone-cone-a-set-cut-out-by-an-order"
+  },
+  "1.1.1/1.1.1/1.3.152": {
+   "cls": "defined-word",
+   "src_chars": 393,
+   "rewrites": 0,
+   "key": "word:proximal"
+  },
+  "1.1.1/1.1.1/1.3.153": {
+   "cls": "defined-word",
+   "src_chars": 321,
+   "rewrites": 0,
+   "key": "word:isotonic"
+  },
+  "1.1.1/1.1.1/1.3.154": {
+   "cls": "defined-word",
+   "src_chars": 369,
+   "rewrites": 0,
+   "key": "word:ellipsoid"
+  },
+  "1.1.1/1.1.1/1.3.155": {
+   "cls": "defined-word",
+   "src_chars": 395,
+   "rewrites": 0,
+   "key": "word:variational"
+  },
+  "1.1.1/1.1.1/1.3.156": {
+   "cls": "foundation",
+   "src_chars": 788,
+   "rewrites": 2,
+   "key": "foundation:cross-validation-judging-a-fit-on-cases-it-did-not-train-on"
+  },
+  "1.1.1/1.1.1/1.3.157": {
+   "cls": "foundation",
+   "src_chars": 945,
+   "rewrites": 3,
+   "key": "foundation:a-split-a-fold-and-a-partition-the-dealing-of-the-turns"
+  },
+  "1.1.1/1.1.1/1.3.158": {
+   "cls": "foundation",
+   "src_chars": 913,
+   "rewrites": 2,
+   "key": "foundation:influence-how-much-one-case-moves-a-number"
+  },
+  "1.1.1/1.1.1/1.3.159": {
+   "cls": "foundation",
+   "src_chars": 965,
+   "rewrites": 2,
+   "key": "foundation:joint-effects-split-by-the-sets-that-carry-them"
+  },
+  "1.1.1/1.1.1/1.3.160": {
+   "cls": "foundation",
+   "src_chars": 872,
+   "rewrites": 2,
+   "key": "foundation:pair-scores-judging-by-the-order-of-two-cases"
+  },
+  "1.1.1/1.1.1/1.3.161": {
+   "cls": "foundation",
+   "src_chars": 864,
+   "rewrites": 3,
+   "key": "foundation:the-bell-limit-an-average-ends-at-the-bell-law"
+  },
+  "1.1.1/1.1.1/1.3.162": {
+   "cls": "foundation",
+   "src_chars": 855,
+   "rewrites": 3,
+   "key": "foundation:a-proof-state-and-a-tactic-the-working-surface-of-a-formal-proof"
+  },
+  "1.1.1/1.1.1/1.3.163": {
+   "cls": "foundation",
+   "src_chars": 833,
+   "rewrites": 2,
+   "key": "foundation:monte-carlo-search-choosing-by-sampled-tries"
+  },
+  "1.1.1/1.1.1/1.3.164": {
+   "cls": "foundation",
+   "src_chars": 894,
+   "rewrites": 0,
+   "key": "foundation:an-olympiad-contest-problems-as-a-measuring-stick"
+  },
+  "1.1.1/1.1.1/1.3.165": {
+   "cls": "foundation",
+   "src_chars": 906,
+   "rewrites": 1,
+   "key": "foundation:a-deductive-database-a-store-that-closes-itself-under-its-rules"
+  },
+  "1.1.1/1.1.1/1.3.166": {
+   "cls": "foundation",
+   "src_chars": 885,
+   "rewrites": 1,
+   "key": "foundation:sameness-when-two-things-count-as-one"
+  },
+  "1.1.1/1.1.1/1.3.167": {
+   "cls": "defined-word",
+   "src_chars": 644,
+   "rewrites": 0,
+   "key": "word:autoformalization"
+  },
+  "1.1.1/1.1.1/1.3.168": {
+   "cls": "defined-word",
+   "src_chars": 472,
+   "rewrites": 0,
+   "key": "word:counterexample"
+  },
+  "1.1.1/1.1.1/1.3.169": {
+   "cls": "defined-word",
+   "src_chars": 397,
+   "rewrites": 0,
+   "key": "word:derangement"
+  },
+  "1.1.1/1.1.1/1.3.170": {
+   "cls": "defined-word",
+   "src_chars": 348,
+   "rewrites": 0,
+   "key": "word:subgraph"
+  },
+  "1.1.1/1.1.1/1.3.171": {
+   "cls": "defined-word",
+   "src_chars": 544,
+   "rewrites": 0,
+   "key": "word:contamination"
+  },
+  "1.1.1/1.1.1/1.3.172": {
+   "cls": "defined-word",
+   "src_chars": 435,
+   "rewrites": 0,
+   "key": "word:divisor"
+  },
+  "1.1.1/1.1.1/1.3.173": {
+   "cls": "foundation",
+   "src_chars": 716,
+   "rewrites": 1,
+   "key": "foundation:oscillator-and-mode-a-holder-at-a-level"
+  },
+  "1.1.1/1.1.1/1.3.174": {
+   "cls": "foundation",
+   "src_chars": 653,
+   "rewrites": 3,
+   "key": "foundation:occupation-how-much-stands-at-a-level"
+  },
+  "1.1.1/1.1.1/1.3.175": {
+   "cls": "foundation",
+   "src_chars": 822,
+   "rewrites": 6,
+   "key": "foundation:thermal-equilibrium-settled-under-fixed-quantities"
+  },
+  "1.1.1/1.1.1/1.3.176": {
+   "cls": "foundation",
+   "src_chars": 855,
+   "rewrites": 3,
+   "key": "foundation:temperature-and-chemical-potential-the-two-prices-of-an"
+  },
+  "1.1.1/1.1.1/1.3.177": {
+   "cls": "foundation",
+   "src_chars": 885,
+   "rewrites": 3,
+   "key": "foundation:the-rayleigh-jeans-law-the-classical-equilibrium-occupation"
+  },
+  "1.1.1/1.1.1/1.3.178": {
+   "cls": "foundation",
+   "src_chars": 815,
+   "rewrites": 3,
+   "key": "foundation:condensation-a-finite-share-at-the-ground"
+  },
+  "1.1.1/1.1.1/1.3.179": {
+   "cls": "foundation",
+   "src_chars": 677,
+   "rewrites": 3,
+   "key": "foundation:density-of-states-how-crowded-the-ladder-is"
+  },
+  "1.1.1/1.1.1/1.3.180": {
+   "cls": "foundation",
+   "src_chars": 849,
+   "rewrites": 1,
+   "key": "foundation:the-lorenz-curve-and-the-gini-coefficient-inequality-as-one"
+  },
+  "1.1.1/1.1.1/1.3.181": {
+   "cls": "foundation",
+   "src_chars": 701,
+   "rewrites": 3,
+   "key": "foundation:the-pareto-distribution-the-count-above-a-size"
+  },
+  "1.1.1/1.1.1/1.3.182": {
+   "cls": "foundation",
+   "src_chars": 763,
+   "rewrites": 3,
+   "key": "foundation:zipfs-law-frequency-falls-like-one-over-rank"
+  },
+  "1.1.1/1.1.1/1.3.183": {
+   "cls": "defined-word",
+   "src_chars": 393,
+   "rewrites": 2,
+   "key": "word:thermalization"
+  },
+  "1.1.1/1.1.1/1.3.184": {
+   "cls": "defined-word",
+   "src_chars": 413,
+   "rewrites": 2,
+   "key": "word:hapax"
+  },
+  "1.1.1/1.1.1/1.3.185": {
+   "cls": "foundation",
+   "src_chars": 934,
+   "rewrites": 4,
+   "key": "foundation:category-things-ways-and-the-following-of-ways"
+  },
+  "1.1.1/1.1.1/1.3.186": {
+   "cls": "foundation",
+   "src_chars": 844,
+   "rewrites": 2,
+   "key": "foundation:topology-the-open-sets-of-a-space-and-its-interior-and-closure"
+  },
+  "1.1.1/1.1.1/1.3.187": {
+   "cls": "foundation",
+   "src_chars": 1052,
+   "rewrites": 5,
+   "key": "foundation:modal-logic-must-and-may-the-box-and-the-diamond"
+  },
+  "1.1.1/1.1.1/1.3.188": {
+   "cls": "foundation",
+   "src_chars": 693,
+   "rewrites": 3,
+   "key": "foundation:the-tenses-henceforth-eventually-historically-once"
+  },
+  "1.1.1/1.1.1/1.3.189": {
+   "cls": "defined-word",
+   "src_chars": 431,
+   "rewrites": 1,
+   "key": "word:morphism"
+  },
+  "1.1.1/1.1.1/1.3.190": {
+   "cls": "defined-word",
+   "src_chars": 511,
+   "rewrites": 1,
+   "key": "word:functor"
+  },
+  "1.1.1/1.1.1/1.3.191": {
+   "cls": "defined-word",
+   "src_chars": 486,
+   "rewrites": 1,
+   "key": "word:coproduct"
+  },
+  "1.1.1/1.1.1/1.3.192": {
+   "cls": "defined-word",
+   "src_chars": 416,
+   "rewrites": 1,
+   "key": "word:intuitionistic"
+  },
+  "1.1.1/1.1.1/1.3.193": {
+   "cls": "defined-word",
+   "src_chars": 419,
+   "rewrites": 1,
+   "key": "word:bicartesian"
+  },
+  "1.1.1/1.1.1/1.3.194": {
+   "cls": "foundation",
+   "src_chars": 1123,
+   "rewrites": 5,
+   "key": "foundation:affine-connection-the-rule-for-carrying-a-vector-builds-on"
+  },
+  "1.1.1/1.1.1/1.3.195": {
+   "cls": "foundation",
+   "src_chars": 854,
+   "rewrites": 1,
+   "key": "foundation:curvature-the-turning-of-a-carried-vector-around-a-loop-builds"
+  },
+  "1.1.1/1.1.1/1.3.196": {
+   "cls": "foundation",
+   "src_chars": 929,
+   "rewrites": 2,
+   "key": "foundation:torsion-the-gap-of-a-carried-parallelogram-builds-on-affine"
+  },
+  "1.1.1/1.1.1/1.3.197": {
+   "cls": "foundation",
+   "src_chars": 869,
+   "rewrites": 2,
+   "key": "foundation:non-metricity-the-growth-of-a-carried-vector-builds-on-affine"
+  },
+  "1.1.1/1.1.1/1.3.198": {
+   "cls": "foundation",
+   "src_chars": 961,
+   "rewrites": 3,
+   "key": "foundation:frame-a-set-of-axes-at-every-point-builds-on-dimension-and"
+  },
+  "1.1.1/1.1.1/1.3.199": {
+   "cls": "foundation",
+   "src_chars": 1181,
+   "rewrites": 2,
+   "key": "foundation:boundary-term-the-part-of-an-action-that-lives-at-the-edge"
+  },
+  "1.1.1/1.1.1/1.3.200": {
+   "cls": "foundation",
+   "src_chars": 1143,
+   "rewrites": 3,
+   "key": "foundation:gauge-freedom-a-choice-the-physics-does-not-see-builds-on"
+  },
+  "1.1.1/1.1.1/1.3.201": {
+   "cls": "foundation",
+   "src_chars": 1085,
+   "rewrites": 2,
+   "key": "foundation:degrees-of-freedom-how-many-motions-a-field-truly-has-builds-on"
+  },
+  "1.1.1/1.1.1/1.3.202": {
+   "cls": "foundation",
+   "src_chars": 926,
+   "rewrites": 3,
+   "key": "foundation:fermion-and-boson-the-two-kinds-of-matter-field-builds-on"
+  },
+  "1.1.1/1.1.1/1.3.203": {
+   "cls": "defined-word",
+   "src_chars": 695,
+   "rewrites": 3,
+   "key": "word:teleparallel"
+  },
+  "1.1.1/1.1.1/1.3.204": {
+   "cls": "defined-word",
+   "src_chars": 543,
+   "rewrites": 1,
+   "key": "word:vierbein"
+  },
+  "1.1.1/1.1.1/1.3.205": {
+   "cls": "defined-word",
+   "src_chars": 621,
+   "rewrites": 3,
+   "key": "word:contortion-the-contortion-is-the-part-of-a-connection-that-is"
+  },
+  "1.1.1/1.1.1/1.3.206": {
+   "cls": "defined-word",
+   "src_chars": 642,
+   "rewrites": 3,
+   "key": "word:disformation-the-disformation-is-the-part-of-a-connection-that"
+  },
+  "1.1.1/1.1.1/1.3.207": {
+   "cls": "defined-word",
+   "src_chars": 633,
+   "rewrites": 1,
+   "key": "word:coincident-coincident-in-the-field-of-paper-016-names-a-gauge"
+  },
+  "1.1.1/1.1.1/1.3.208": {
+   "cls": "defined-word",
+   "src_chars": 632,
+   "rewrites": 2,
+   "key": "word:hypermomentum-the-hypermomentum-of-a-matter-field-is-the-answer"
+  },
+  "1.1.1/1.1.1/1.3.209": {
+   "cls": "defined-word",
+   "src_chars": 466,
+   "rewrites": 1,
+   "key": "word:aliased-aliased-in-the-work-of-study-s008-names-a-task-as-a"
+  },
+  "1.1.1/1.1.1/1.3.210": {
+   "cls": "defined-word",
+   "src_chars": 489,
+   "rewrites": 1,
+   "key": "word:dormancy-dormancy-is-the-resting-of-a-task-between-its-spells"
+  },
+  "1.1.1/1.1.1/1.3.211": {
+   "cls": "foundation",
+   "src_chars": 650,
+   "rewrites": 4,
+   "key": "foundation:natural-deduction-proof-built-forward-from-what-is-in-hand"
+  },
+  "1.1.1/1.1.1/1.4.1": {
+   "cls": "registry",
+   "src_chars": 19760,
+   "rewrites": 86,
+   "key": "section:registry-framing"
+  },
+  "1.1.1/1.1.1/1.4.2": {
+   "cls": "registry",
+   "src_chars": 34853,
+   "rewrites": 873,
+   "key": "section:registry-true"
+  },
+  "1.1.1/1.1.1/1.4.3": {
+   "cls": "registry",
+   "src_chars": 307,
+   "rewrites": 0,
+   "key": "section:registry-false"
+  },
+  "1.1.1/1.1.1/1.4.4": {
+   "cls": "registry",
+   "src_chars": 35115,
+   "rewrites": 991,
+   "key": "section:registry-unknown"
+  },
+  "1.1.1/1.1.1/1.4.5": {
+   "cls": "registry",
+   "src_chars": 347,
+   "rewrites": 0,
+   "key": "section:registry-fiction"
+  },
+  "1.1.1/1.1.1/1.4.6": {
+   "cls": "registry",
+   "src_chars": 20994,
+   "rewrites": 132,
+   "key": "section:registry-transitions"
+  },
+  "1.1.1/1.1.1/1.5.1": {
+   "cls": "area",
+   "src_chars": 1968,
+   "rewrites": 7,
+   "key": "section:area-map"
+  },
+  "1.1.1/1.1.1/1.5.2": {
+   "cls": "area",
+   "src_chars": 42155,
+   "rewrites": 104,
+   "key": "section:area-state-machines"
+  },
+  "1.1.1/1.1.1/1.5.3": {
+   "cls": "area",
+   "src_chars": 10606,
+   "rewrites": 10,
+   "key": "section:area-statements"
+  },
+  "1.1.1/1.1.1/1.5.4": {
+   "cls": "area",
+   "src_chars": 5726,
+   "rewrites": 59,
+   "key": "section:area-reference"
+  },
+  "1.1.1/1.1.1/1.5.5": {
+   "cls": "area",
+   "src_chars": 14760,
+   "rewrites": 46,
+   "key": "section:area-path"
+  },
+  "1.1.1/1.1.1/1.5.6": {
+   "cls": "area",
+   "src_chars": 15445,
+   "rewrites": 13,
+   "key": "section:area-researchers"
+  },
+  "1.1.1/1.1.1/1.5.7": {
+   "cls": "area",
+   "src_chars": 2740,
+   "rewrites": 4,
+   "key": "section:oracle-build-1"
+  },
+  "1.1.1/1.1.1/1.5.8": {
+   "cls": "area",
+   "src_chars": 3403,
+   "rewrites": 4,
+   "key": "section:oracle-build-2"
+  },
+  "1.1.1/1.1.1/2.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1021,
+   "rewrites": 2,
+   "key": "section:chapter-2"
+  },
+  "1.1.1/1.1.1/2.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1064,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1554,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 1327,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 1005,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.1.6": {
+   "cls": "chapter-record",
+   "src_chars": 2184,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1705,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.2.2": {
+   "cls": "questions",
+   "src_chars": 1142,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/2.3.1": {
+   "cls": "standoff",
+   "src_chars": 497,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1167,
+   "rewrites": 5,
+   "key": "section:chapter-3"
+  },
+  "1.1.1/1.1.1/3.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 988,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1591,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 1365,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1646,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.2.2": {
+   "cls": "questions",
+   "src_chars": 1606,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/3.3.1": {
+   "cls": "standoff",
+   "src_chars": 457,
+   "rewrites": 10,
+   "key": null
+  },
+  "1.1.1/1.1.1/4.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1095,
+   "rewrites": 6,
+   "key": "section:chapter-4"
+  },
+  "1.1.1/1.1.1/4.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1954,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/4.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1564,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/4.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1628,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/4.2.2": {
+   "cls": "questions",
+   "src_chars": 1290,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/4.3.1": {
+   "cls": "standoff",
+   "src_chars": 449,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/5.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1049,
+   "rewrites": 8,
+   "key": "section:chapter-5"
+  },
+  "1.1.1/1.1.1/5.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2121,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/5.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1534,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/5.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1895,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/5.2.2": {
+   "cls": "questions",
+   "src_chars": 1107,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/5.3.1": {
+   "cls": "standoff",
+   "src_chars": 541,
+   "rewrites": 11,
+   "key": null
+  },
+  "1.1.1/1.1.1/6.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1226,
+   "rewrites": 2,
+   "key": "section:chapter-6"
+  },
+  "1.1.1/1.1.1/6.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2036,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/6.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1127,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/6.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1684,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/6.2.2": {
+   "cls": "questions",
+   "src_chars": 2211,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/6.3.1": {
+   "cls": "standoff",
+   "src_chars": 938,
+   "rewrites": 22,
+   "key": null
+  },
+  "1.1.1/1.1.1/7.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1377,
+   "rewrites": 0,
+   "key": "section:chapter-7"
+  },
+  "1.1.1/1.1.1/7.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1697,
+   "rewrites": 12,
+   "key": null
+  },
+  "1.1.1/1.1.1/7.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1386,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/7.3.1": {
+   "cls": "standoff",
+   "src_chars": 491,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/8.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1293,
+   "rewrites": 1,
+   "key": "section:chapter-8"
+  },
+  "1.1.1/1.1.1/8.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1582,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/8.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1461,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/8.3.1": {
+   "cls": "standoff",
+   "src_chars": 350,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/9.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1368,
+   "rewrites": 4,
+   "key": "section:chapter-9"
+  },
+  "1.1.1/1.1.1/9.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1675,
+   "rewrites": 8,
+   "key": null
+  },
+  "1.1.1/1.1.1/9.2.1": {
+   "cls": "synthesis",
+   "src_chars": 1302,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/9.3.1": {
+   "cls": "standoff",
+   "src_chars": 330,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2684,
+   "rewrites": 17,
+   "key": "section:chapter-10"
+  },
+  "1.1.1/1.1.1/10.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 5844,
+   "rewrites": 14,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2693,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 3773,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 3172,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.1.6": {
+   "cls": "author-check",
+   "src_chars": 1839,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.2.1": {
+   "cls": "synthesis",
+   "src_chars": 3073,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.2.2": {
+   "cls": "questions",
+   "src_chars": 2676,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/10.3.1": {
+   "cls": "standoff",
+   "src_chars": 502,
+   "rewrites": 12,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 4353,
+   "rewrites": 22,
+   "key": "section:chapter-11"
+  },
+  "1.1.1/1.1.1/11.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 4856,
+   "rewrites": 11,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2123,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2326,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 2801,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.1.6": {
+   "cls": "author-check",
+   "src_chars": 1906,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.2.1": {
+   "cls": "synthesis",
+   "src_chars": 3940,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.2.2": {
+   "cls": "questions",
+   "src_chars": 2381,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/11.3.1": {
+   "cls": "standoff",
+   "src_chars": 791,
+   "rewrites": 18,
+   "key": null
+  },
+  "1.1.1/1.1.1/12.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1402,
+   "rewrites": 0,
+   "key": "section:chapter-12"
+  },
+  "1.1.1/1.1.1/12.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2249,
+   "rewrites": 13,
+   "key": null
+  },
+  "1.1.1/1.1.1/12.1.3": {
+   "cls": "author-check",
+   "src_chars": 2170,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/12.2.1": {
+   "cls": "synthesis",
+   "src_chars": 4813,
+   "rewrites": 13,
+   "key": null
+  },
+  "1.1.1/1.1.1/12.3.1": {
+   "cls": "standoff",
+   "src_chars": 401,
+   "rewrites": 8,
+   "key": null
+  },
+  "1.1.1/1.1.1/13.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2516,
+   "rewrites": 0,
+   "key": "section:chapter-13"
+  },
+  "1.1.1/1.1.1/13.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2615,
+   "rewrites": 15,
+   "key": null
+  },
+  "1.1.1/1.1.1/13.1.3": {
+   "cls": "author-check",
+   "src_chars": 1505,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/13.2.1": {
+   "cls": "synthesis",
+   "src_chars": 5864,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/13.3.1": {
+   "cls": "standoff",
+   "src_chars": 522,
+   "rewrites": 8,
+   "key": null
+  },
+  "1.1.1/1.1.1/14.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1743,
+   "rewrites": 1,
+   "key": "section:chapter-14"
+  },
+  "1.1.1/1.1.1/14.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2566,
+   "rewrites": 14,
+   "key": null
+  },
+  "1.1.1/1.1.1/14.1.3": {
+   "cls": "author-check",
+   "src_chars": 1711,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/14.2.1": {
+   "cls": "synthesis",
+   "src_chars": 6183,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/14.3.1": {
+   "cls": "standoff",
+   "src_chars": 630,
+   "rewrites": 10,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1611,
+   "rewrites": 7,
+   "key": "section:chapter-15"
+  },
+  "1.1.1/1.1.1/15.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 3090,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1481,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 1894,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 3037,
+   "rewrites": 11,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.1.6": {
+   "cls": "author-check",
+   "src_chars": 2035,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2620,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.2.2": {
+   "cls": "questions",
+   "src_chars": 1832,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/15.3.1": {
+   "cls": "standoff",
+   "src_chars": 656,
+   "rewrites": 16,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2333,
+   "rewrites": 5,
+   "key": "section:chapter-16"
+  },
+  "1.1.1/1.1.1/16.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 3028,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1574,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 1354,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 3033,
+   "rewrites": 11,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.1.6": {
+   "cls": "author-check",
+   "src_chars": 1529,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2314,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.2.2": {
+   "cls": "questions",
+   "src_chars": 2186,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/16.3.1": {
+   "cls": "standoff",
+   "src_chars": 823,
+   "rewrites": 12,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 3053,
+   "rewrites": 7,
+   "key": "section:chapter-17"
+  },
+  "1.1.1/1.1.1/17.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 6256,
+   "rewrites": 13,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 3544,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2031,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 4318,
+   "rewrites": 26,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.1.6": {
+   "cls": "author-check",
+   "src_chars": 2278,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2821,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.2.2": {
+   "cls": "questions",
+   "src_chars": 2365,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/17.3.1": {
+   "cls": "standoff",
+   "src_chars": 1102,
+   "rewrites": 15,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2456,
+   "rewrites": 13,
+   "key": "section:chapter-18"
+  },
+  "1.1.1/1.1.1/18.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 5912,
+   "rewrites": 12,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 4158,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2315,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 5733,
+   "rewrites": 33,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.1.6": {
+   "cls": "author-check",
+   "src_chars": 2661,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.2.1": {
+   "cls": "synthesis",
+   "src_chars": 3025,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.2.2": {
+   "cls": "questions",
+   "src_chars": 2392,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/18.3.1": {
+   "cls": "standoff",
+   "src_chars": 1235,
+   "rewrites": 16,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2026,
+   "rewrites": 12,
+   "key": "section:chapter-19"
+  },
+  "1.1.1/1.1.1/19.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 5506,
+   "rewrites": 12,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2285,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2104,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 4846,
+   "rewrites": 33,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.1.6": {
+   "cls": "author-check",
+   "src_chars": 2217,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2116,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.2.2": {
+   "cls": "questions",
+   "src_chars": 2321,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/19.3.1": {
+   "cls": "standoff",
+   "src_chars": 1639,
+   "rewrites": 22,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2405,
+   "rewrites": 15,
+   "key": "section:chapter-20"
+  },
+  "1.1.1/1.1.1/20.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 5769,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 3775,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2603,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 4634,
+   "rewrites": 32,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.1.6": {
+   "cls": "author-check",
+   "src_chars": 2285,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2759,
+   "rewrites": 5,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.2.2": {
+   "cls": "questions",
+   "src_chars": 2567,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/20.3.1": {
+   "cls": "standoff",
+   "src_chars": 1249,
+   "rewrites": 20,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 3313,
+   "rewrites": 19,
+   "key": "section:chapter-21"
+  },
+  "1.1.1/1.1.1/21.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 6984,
+   "rewrites": 29,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 3488,
+   "rewrites": 10,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2451,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 2931,
+   "rewrites": 10,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.1.6": {
+   "cls": "author-check",
+   "src_chars": 2701,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2480,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.2.2": {
+   "cls": "questions",
+   "src_chars": 2159,
+   "rewrites": 4,
+   "key": null
+  },
+  "1.1.1/1.1.1/21.3.1": {
+   "cls": "standoff",
+   "src_chars": 1179,
+   "rewrites": 20,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2769,
+   "rewrites": 5,
+   "key": "section:chapter-22"
+  },
+  "1.1.1/1.1.1/22.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 4990,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2121,
+   "rewrites": 1,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 2315,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 3089,
+   "rewrites": 37,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.1.6": {
+   "cls": "author-check",
+   "src_chars": 2766,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.2.1": {
+   "cls": "synthesis",
+   "src_chars": 2036,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.2.2": {
+   "cls": "questions",
+   "src_chars": 1624,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/22.3.1": {
+   "cls": "standoff",
+   "src_chars": 1783,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/23.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 1266,
+   "rewrites": 0,
+   "key": "section:chapter-23"
+  },
+  "1.1.1/1.1.1/23.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 1814,
+   "rewrites": 20,
+   "key": null
+  },
+  "1.1.1/1.1.1/23.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 1552,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/23.2.1": {
+   "cls": "synthesis",
+   "src_chars": 7178,
+   "rewrites": 21,
+   "key": null
+  },
+  "1.1.1/1.1.1/23.3.1": {
+   "cls": "standoff",
+   "src_chars": 2018,
+   "rewrites": 16,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 3151,
+   "rewrites": 3,
+   "key": "section:chapter-24"
+  },
+  "1.1.1/1.1.1/24.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 6273,
+   "rewrites": 15,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 3332,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.1.4": {
+   "cls": "chapter-record",
+   "src_chars": 3555,
+   "rewrites": 9,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.1.5": {
+   "cls": "chapter-record",
+   "src_chars": 3989,
+   "rewrites": 6,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.1.6": {
+   "cls": "author-check",
+   "src_chars": 2420,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.2.1": {
+   "cls": "synthesis",
+   "src_chars": 3428,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.2.2": {
+   "cls": "questions",
+   "src_chars": 2416,
+   "rewrites": 3,
+   "key": null
+  },
+  "1.1.1/1.1.1/24.3.1": {
+   "cls": "standoff",
+   "src_chars": 2394,
+   "rewrites": 2,
+   "key": null
+  },
+  "1.1.1/1.1.1/25.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2329,
+   "rewrites": 1,
+   "key": "section:chapter-25"
+  },
+  "1.1.1/1.1.1/25.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 3961,
+   "rewrites": 20,
+   "key": null
+  },
+  "1.1.1/1.1.1/25.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2306,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/25.2.1": {
+   "cls": "synthesis",
+   "src_chars": 4743,
+   "rewrites": 8,
+   "key": null
+  },
+  "1.1.1/1.1.1/25.3.1": {
+   "cls": "standoff",
+   "src_chars": 1943,
+   "rewrites": 10,
+   "key": null
+  },
+  "1.1.1/1.1.1/26.1.1": {
+   "cls": "chapter-record",
+   "src_chars": 2382,
+   "rewrites": 0,
+   "key": "section:chapter-26"
+  },
+  "1.1.1/1.1.1/26.1.2": {
+   "cls": "chapter-record",
+   "src_chars": 2422,
+   "rewrites": 14,
+   "key": null
+  },
+  "1.1.1/1.1.1/26.1.3": {
+   "cls": "chapter-record",
+   "src_chars": 2188,
+   "rewrites": 0,
+   "key": null
+  },
+  "1.1.1/1.1.1/26.2.1": {
+   "cls": "synthesis",
+   "src_chars": 4701,
+   "rewrites": 7,
+   "key": null
+  },
+  "1.1.1/1.1.1/26.3.1": {
+   "cls": "standoff",
+   "src_chars": 1801,
+   "rewrites": 13,
+   "key": null
+  }
+ },
+ "edges": {
+  "stipulation": 250,
+  "citation": 343,
+  "measurement": 2
+ },
+ "rewrites": 5052,
+ "out": "work/research-pre017.phextura",
+ "out_sha256": "6661671a2fbe8de1d0dbeb169edd22dd2d51bf57cb9e3cb44e2bfbf6f3905be1",
+ "out_bytes": 1585390,
+ "out_scrolls": 645,
+ "body_scrolls": 611,
+ "bibentries": 25,
+ "keyed_objects": 570,
+ "questions_keyed": 84,
+ "questions_missing": [],
+ "seconds": 0.44
+}

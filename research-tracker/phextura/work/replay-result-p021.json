@@ -1,0 +1,100 @@
+{
+ "base_sync_note": "pre-ingestion canonical converted at this pass; Body delta vs the p020 replay state is empty \u2014 the shadow stood exact at the Paper 020 close, no carried replace in this transaction",
+ "pre_body": 751,
+ "post_body": 780,
+ "inserts": 29,
+ "replaces": 15,
+ "removes": 0,
+ "tx_by_class": {
+  "concept": {
+   "insert": 10,
+   "replace": 0,
+   "remove": 0
+  },
+  "foundation": {
+   "insert": 3,
+   "replace": 0,
+   "remove": 0
+  },
+  "defined-word": {
+   "insert": 7,
+   "replace": 0,
+   "remove": 0
+  },
+  "chapter-record": {
+   "insert": 5,
+   "replace": 0,
+   "remove": 0
+  },
+  "author-check": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "synthesis": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "questions": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "standoff": {
+   "insert": 1,
+   "replace": 0,
+   "remove": 0
+  },
+  "narrative": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "source-index": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "oracle-ledger": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "concept-map": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "detection-list": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "foundation-layer": {
+   "insert": 0,
+   "replace": 1,
+   "remove": 0
+  },
+  "registry": {
+   "insert": 0,
+   "replace": 4,
+   "remove": 0
+  },
+  "area": {
+   "insert": 0,
+   "replace": 5,
+   "remove": 0
+  }
+ },
+ "compared_same": 818,
+ "compared_diff": [],
+ "replay_scrolls": 820,
+ "post_scrolls": 820,
+ "replay_checksum": "5b6128082bd2e82b865204aa320b5b3a",
+ "post_checksum": "f263adf8478118c48b7bf4720b012109",
+ "new_keys_minted": 22,
+ "bib_inserts": 1,
+ "ni_from_log": 0.03717472118959108,
+ "ni_canonical": 0.03717472118959108
+}
