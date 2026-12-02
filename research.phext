@@ -65089,6 +65089,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/127.1.6 — Paper 111 author check #117: Tuan and Hiep -- no phext tie found for either name on the held text entire; both new to the book by full name [verified]
 - 1.1.1/1.1.1/129.1.3 — Paper 113 house check: the paper's checkable joints recomputed from the held text -- H_100000 = 12.0901 giving the harmonic price 0.48361 and the combined bound 0.34999 of Appendix S4.1, the dilation constant (log c)/c maximized at c = e, the single-signal bound 4.5794 against the printed 4.58, the factor constants' ratios converging to 1/sqrt(pi) and 1/(2 sqrt(pi)) from below, (q/2) H_2 = 3q/4, and the maximal statistic's normalization closing [verified]
 - 1.1.1/1.1.1/129.1.6 — Paper 113 author check #118: Wei -- no phext tie found for the name on the held text entire; the author new to the book by full name (the held Zijian hits are Zijian Ding, a different person); the work's own GPT-6.2 Astra disclosure recorded as printed [verified]
+- 1.1.1/1.1.1/130.1.3 — Paper 114 house check: the paper's checkable joints recomputed from the held text -- Table 1's budget sums and its 84% reduction, the cost frontier's 8.7% and its 18.7x/11.5x multiples, Table 2's 78%/77% step-cost cuts and the 61% time cut, the 27B gains of 13.5 and 16.9 points, Proposition 1's implied k, the retention ratio, the remainder ablation, and Table 3's ActGRA means, all closing (19/19) [verified]
+- 1.1.1/1.1.1/130.1.6 — Paper 114 author check #119: Chung & Du -- no phext tie found for either name on the held text entire; both authors new to the book by full name; the work's own Section 6 rStation disclosure recorded as printed [verified]
 # Registry: False
 
 Found against, and kept. No entry stands here at the first writing
@@ -66339,6 +66341,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1244 — 1.2.1244 — The one-null exact comparison: 5q/8 against 3q/4 [attributed]
 - 1.1.1/1.1.1/1.2.1245 — 1.2.1245 — Prior-weighted BH under Gaussian nulls [attributed]
 - 1.1.1/1.1.1/1.2.1246 — 1.2.1246 — Gaussian group tests: overlapping subspace chi-squares [attributed]
+- 1.1.1/1.1.1/1.2.1247 — 1.2.1247 — ActGRA: the gradient projected on a basis fitted to the layer's own activations [attributed]
+- 1.1.1/1.1.1/1.2.1248 — 1.2.1248 — The retention ratio and the random-basis price [attributed]
+- 1.1.1/1.1.1/1.2.1249 — 1.2.1249 — The fitted-basis retention bound [attributed]
+- 1.1.1/1.1.1/1.2.1250 — 1.2.1250 — The isotropic retention identity [attributed]
+- 1.1.1/1.1.1/1.2.1251 — 1.2.1251 — Compressed-space Adam: the projected moments and the lifted update [attributed]
+- 1.1.1/1.1.1/1.2.1252 — 1.2.1252 — Basis refitting and momentum transport [attributed]
+- 1.1.1/1.1.1/1.2.1253 — 1.2.1253 — The quantized rounding remainder: half a byte that keeps small updates alive [attributed]
+- 1.1.1/1.1.1/1.2.1254 — 1.2.1254 — The one-byte remainder variant spent at 1.5B [attributed]
+- 1.1.1/1.1.1/1.2.1255 — 1.2.1255 — Shared training and inference weights [attributed]
+- 1.1.1/1.1.1/1.2.1256 — 1.2.1256 — The PocketRL memory budget: 113 GiB to 18 GiB [attributed]
+- 1.1.1/1.1.1/1.2.1257 — 1.2.1257 — The single-consumer-GPU RLVR regime [attributed]
+- 1.1.1/1.1.1/1.2.1258 — 1.2.1258 — The released-model cost frontier: a competitive 7B for $4.71 [attributed]
+- 1.1.1/1.1.1/1.2.1259 — 1.2.1259 — Activation concentration and the retention correlation [attributed]
+- 1.1.1/1.1.1/1.2.1260 — 1.2.1260 — Low-rank restriction as a regularizer (the paper's stated hypothesis) [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -67126,6 +67142,13 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/129.2.1 — 129.2.1 — [synthesis] The BH line closes its uniformity frontier [synthesis]
 - 1.1.1/1.1.1/129.2.2 — 129.2.2 — Cluster O extended: the BH/FDR line; J weighed a 56th time and not joined [attributed]
 - 1.1.1/1.1.1/129.3.1 — 129.3.1 — References: the multiple-testing literature, and the frontier [attributed]
+- 1.1.1/1.1.1/130.1.1 — Paper 114 delta: PocketRL (Chung & Du) -- RLVR's memory priced and cut: ActGRA projects each layer's gradient and optimizer state onto a basis fitted to the layer's own input activations by QR factorisation (45.5% of the gradient retained at rank 128 against a random basis's 7.3%), and a four-bit rounding remainder beside each BF16 weight keeps small updates alive so the FP32 master copy and the separate inference copy are both deleted -- persistent memory 113 GiB to 18 GiB, a competitive 7B trained on one RTX 5090 for $4.71 -- fourteen concepts (1.2.1247-1.2.1260), no held concept revised, no foundation laid, cluster AT extended on its training-time line, cluster J weighed a fifty-seventh time and not joined (the fitted basis is the judged layer's own activations, a reference inside the judged object, spent on the object's own update; 1.2.716 remains J's only resident), the infrastructure alternative declined a forty-first time, two claims by receipt (the house check at 130.1.3; the author check at 130.1.6), no queue rank, a Will-posted paper under a blind seal (thirst-quest commit 51a9d0a) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 326,537 bytes; paper.txt, 1,077 lines) -- the concept ledger reaching 1,260 canonical concepts; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/130.1.2 — 130.1.2 — Formal core: the projection, the retention bounds, the compressed optimizer, the remainder [attributed]
+- 1.1.1/1.1.1/130.1.4 — 130.1.4 — Caveats: what this filing does not hold [attributed]
+- 1.1.1/1.1.1/130.1.5 — 130.1.5 — Open questions, Paper 114 (Q499–Q501) [open]
+- 1.1.1/1.1.1/130.2.1 — 130.2.1 — Synthesis: the memory wall, priced [synthesis] [synthesis]
+- 1.1.1/1.1.1/130.2.2 — 130.2.2 — Cluster ruling: AT extended; J weighed a fifty-seventh time, not joined; infrastructure declined [attributed]
+- 1.1.1/1.1.1/130.3.1 — 130.3.1 — References (36) and the frontier [attributed]
 # Registry: Fiction
 
 Made on purpose, held as made. No entry stands here at the first writing
