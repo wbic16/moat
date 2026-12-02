@@ -65755,6 +65755,8 @@ Settled claims. Basis by definition (stipulation) or by checking receipt
 - 1.1.1/1.1.1/129.1.6 — Paper 113 author check #118: Wei -- no phext tie found for the name on the held text entire; the author new to the book by full name (the held Zijian hits are Zijian Ding, a different person); the work's own GPT-6.2 Astra disclosure recorded as printed [verified]
 - 1.1.1/1.1.1/130.1.3 — Paper 114 house check: the paper's checkable joints recomputed from the held text -- Table 1's budget sums and its 84% reduction, the cost frontier's 8.7% and its 18.7x/11.5x multiples, Table 2's 78%/77% step-cost cuts and the 61% time cut, the 27B gains of 13.5 and 16.9 points, Proposition 1's implied k, the retention ratio, the remainder ablation, and Table 3's ActGRA means, all closing (19/19) [verified]
 - 1.1.1/1.1.1/130.1.6 — Paper 114 author check #119: Chung & Du -- no phext tie found for either name on the held text entire; both authors new to the book by full name; the work's own Section 6 rStation disclosure recorded as printed [verified]
+- 1.1.1/1.1.1/132.1.3 — Paper 116 house check: the paper's checkable joints recomputed from the held text -- the cell census and Euler characteristics, |GL(2,3)| = 48, chi(Gamma) = -23/48, Theorem 4.3's wedge formulas giving 24 circles and 23 two-spheres with their consistency checks, m = kn at both groups, and sigma_Gamma's length and exponent sums, all closing (21/21) [verified]
+- 1.1.1/1.1.1/132.1.6 — Paper 116 author check #120: Ivanov -- no phext tie found on the held text entire; the author new to the book by name entire; the work's printed acknowledgment of substantial AI help (Claude and ChatGPT) recorded as printed [verified]
 """),
     ("scroll", """# Registry: False
 
@@ -67021,6 +67023,20 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/1.2.1258 — 1.2.1258 — The released-model cost frontier: a competitive 7B for $4.71 [attributed]
 - 1.1.1/1.1.1/1.2.1259 — 1.2.1259 — Activation concentration and the retention correlation [attributed]
 - 1.1.1/1.1.1/1.2.1260 — 1.2.1260 — Low-rank restriction as a regularizer (the paper's stated hypothesis) [attributed]
+- 1.1.1/1.1.1/1.2.1261 — 1.2.1261 — Wall's D(2) problem and condition D(2) [attributed]
+- 1.1.1/1.1.1/1.2.1262 — 1.2.1262 — the six-cell complex X_Gamma [attributed]
+- 1.1.1/1.1.1/1.2.1263 — 1.2.1263 — minimality at six cells [attributed]
+- 1.1.1/1.1.1/1.2.1264 — 1.2.1264 — the construction scheme (A1)-(A3) and Theorem B [attributed]
+- 1.1.1/1.1.1/1.2.1265 — 1.2.1265 — the group Gamma — HNN extension of GL(2,3) [attributed]
+- 1.1.1/1.1.1/1.2.1266 — 1.2.1266 — the relation gap of the presentation <h,t | S_Gamma, h^6> [attributed]
+- 1.1.1/1.1.1/1.2.1267 — 1.2.1267 — Howie's obstruction — torsion outside perfect subgroups [attributed]
+- 1.1.1/1.1.1/1.2.1268 — 1.2.1268 — the covers family — X(d) and X(infinity) as counterexamples [attributed]
+- 1.1.1/1.1.1/1.2.1269 — 1.2.1269 — the degree-48 dichotomy — torsion-free covers are wedges [attributed]
+- 1.1.1/1.1.1/1.2.1270 — 1.2.1270 — the blindness of the local-systems criterion [attributed]
+- 1.1.1/1.1.1/1.2.1271 — 1.2.1271 — persistence of the obstruction — amalgams and wedges [attributed]
+- 1.1.1/1.1.1/1.2.1272 — 1.2.1272 — the Whitehead alternative [attributed]
+- 1.1.1/1.1.1/1.2.1273 — 1.2.1273 — the second group G_1 — the undecided case [attributed]
+- 1.1.1/1.1.1/1.2.1274 — 1.2.1274 — the search of Remark 7.1 [attributed]
 - 1.1.1/1.1.1/2.1.1 — Paper 001 record and distillation: 'Organizing Intelligence' -- intelligence matters economically through organizations [attributed]
 - 1.1.1/1.1.1/2.1.2 — Paper 001 — Formal core [attributed]
 - 1.1.1/1.1.1/2.1.3 — Paper 001's own worked example (its section 2): the 14-human toy economy and its firm-formation numbers, as reported by the paper [attributed]
@@ -67815,6 +67831,14 @@ weighed estimate (estimate).
 - 1.1.1/1.1.1/130.2.1 — 130.2.1 — Synthesis: the memory wall, priced [synthesis] [synthesis]
 - 1.1.1/1.1.1/130.2.2 — 130.2.2 — Cluster ruling: AT extended; J weighed a fifty-seventh time, not joined; infrastructure declined [attributed]
 - 1.1.1/1.1.1/130.3.1 — 130.3.1 — References (36) and the frontier [attributed]
+- 1.1.1/1.1.1/131.1.1 — Chapter 131 reservation: Paper 115 (Liu, Zhang & Ren, ePrint 2026/3020) blocked at the fetch — the slot held, nothing filed; Paper 116 filed past it at Chapter 132 and the ePrint ingestion re-slots to Paper 117 / Chapter 133 [attributed]
+- 1.1.1/1.1.1/132.1.1 — Paper 116 delta: Ivanov's six-cell counterexample to Wall's D(2) problem -- a CW complex with one 0-cell, two 1-cells, two 2-cells and one 3-cell, the homology of a circle, satisfying D(2), not homotopy equivalent to any 2-complex, and minimal (no counterexample with fewer than six cells); its group Gamma an HNN extension of GL(2,3) built by a general (A1)-(A3) construction with a relation gap; Howie's theorem on torsion in perfect subgroups the obstruction; the cyclic coverings counterexamples at every degree while the torsion-free coverings are wedges (at degree 48, 24 circles and 23 two-spheres against the cyclic covering of the same degree); the local-systems criterion proved blind; the obstruction persistent under amalgams and wedges; a Whitehead alternative with the second group G_1 (order-240 stock) undecided -- fourteen concepts (1.2.1261-1.2.1274), no held concept revised, no foundation laid, cluster E extended on its second line, two claims by receipt (the house check at 132.1.3; the author check at 132.1.6), no queue rank, a cron listings pick under a blind seal (thirst-quest commit 6ef92ae) -- FILED ON THE ENTIRE TEXT: the arXiv HTML of v1 held whole (paper.html, 961,913 bytes; paper.txt, 17,226 lines) -- the concept ledger reaching 1,274 canonical concepts; Restructuring Pass #57 stands due (triggered at Paper 113) and is not run by this filing [attributed]
+- 1.1.1/1.1.1/132.1.2 — 132.1.2 — Formal core, Paper 116 [attributed]
+- 1.1.1/1.1.1/132.1.4 — 132.1.4 — Caveats, Paper 116 [attributed]
+- 1.1.1/1.1.1/132.1.5 — 132.1.5 — Open questions, Paper 116 (Q502-Q504) [open]
+- 1.1.1/1.1.1/132.2.1 — 132.2.1 — Synthesis: six cells, and the annex grows a second line [synthesis] [synthesis]
+- 1.1.1/1.1.1/132.2.2 — 132.2.2 — Cluster ruling, Paper 116 [attributed]
+- 1.1.1/1.1.1/132.3.1 — 132.3.1 — References (24) and the frontier [attributed]
 """),
     ("scroll", """# Registry: Fiction
 
