@@ -22127,7 +22127,38 @@ the headline's interval misses are a
 grain event, recorded as such: the
 paper sat exactly where the skim
 placed it and its appendices held
-more than its abstract enumerated."""),
+more than its abstract enumerated.
+Paper 114 (2026-12-01), a Will-posted
+paper in the MOAT chat; post-sample —
+the sample stands closed with its
+verdict FALSE, and this scoring is the
+instrument's continuing record, not a
+reopening. Sealed blind (thirst-quest
+commit 51a9d0a): 9 new concepts [6, 13],
+0 revisions, Index 0.0072 [0.0048,
+0.0104], axis probability 0.05, links 8
+within / 3 across, 3 questions. As it
+fell: 14 new concepts
+(1.2.1247-1.2.1260, cluster AT
+extended), 0 revised, no axis, Index
+14/1260 = 0.0111. The Index miss is
+0.0039 and the count miss +5 — both
+intervals miss on the high side (Index
+0.0111 against [0.0048, 0.0104]; count
+14 against [6, 13]). The rolling mean of
+the Index miss over the last ten scored
+papers moves from 0.0055 to 0.0051. The
+nulls on this paper, by the same script:
+Index errors N1 0.0389, N2 0.0289 (the
+skim beats both); N3 is not computable
+on the paired log, which holds no AT
+paper. Count errors N1 51.58, N2 1.47
+(N2 beats the skim's 5). The coarser
+sensitivity filing (11 new, Index
+0.0088) covers both sealed intervals:
+the miss is grain, not distance — the
+abstract states two ideas and the
+appendices spend their joints apart."""),
     ("section", """# Concept: Intelligence (economic definition)
 Source: Paper 001, §1, after Legg & Hutter (2007).
 
