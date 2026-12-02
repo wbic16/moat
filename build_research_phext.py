@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v124 (after Paper 113, 2026-12-01)
+    ("scroll", """# World-model narrative — v125 (after Paper 114, 2026-12-01)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4496,6 +4496,34 @@ filing's ninth concept (1.2.1240, the
 witness length) — Pass #57 stands due,
 unrun. Cluster O is extended on its
 BH/FDR line.
+
+Paper 114 (Chapter 130) is Stephen Chung
+and Wenyu Du's PocketRL: RLVR training
+priced down to one consumer GPU. The
+memory of an RLVR run sits in two places
+— Adam's optimizer state, several times
+the weights, and the 32-bit master
+weights that keep small updates from
+rounding away. ActGRA projects each
+layer's gradient and optimizer state
+onto a small basis fitted to the layer's
+own input activations by QR
+factorisation, retaining 45.5% of the
+gradient at rank 128 where a random
+projection retains 7.3%; a four-bit
+rounding remainder carried beside each
+16-bit weight keeps the small updates
+the master copy existed to save, and the
+same 16-bit weights serve inference.
+Persistent memory falls from 113 GiB to
+18 GiB; a competitive 7B trains in under
+8 hours on one RTX 5090 for $4.71.
+Fourteen concepts (1.2.1247-1.2.1260),
+no revision, three questions
+(Q499-Q501), two machines drawn as
+stated; the concept ledger reaches
+1,260. Cluster AT is extended on its
+training-time line.
 """),
     ("scroll", """# Source index
 
@@ -5912,6 +5940,15 @@ December 2026), filed as Chapter 129,
 cluster O extended. Fifteen concepts
 (1.2.1232-1.2.1246), no revision, three
 questions (Q496-Q498), two machines
+drawn as stated.Paper 114 — Stephen Chung and Wenyu Du,
+'PocketRL: Training a 7B Language Model
+with Reinforcement Learning on One RTX
+5090', arXiv:2611.37942v1 — taken in
+2026-12-01 on Will's posting in the MOAT
+chat, filed as Chapter 130, cluster AT
+extended. Fourteen concepts
+(1.2.1247-1.2.1260), no revision, three
+questions (Q499-Q501), two machines
 drawn as stated.
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
@@ -8586,6 +8623,23 @@ holds at ~62% (55-70) — ledger
 bookkeeping only, no gate moves on a
 True/Unknown filing inside held
 ground.
+Paper 114 (Chapter 130, cluster AT
+extended): Chung and Du's PocketRL,
+taken in on Will's posting in the MOAT
+chat, under a blind seal (thirst-quest
+commit 51a9d0a) — 14 concepts
+(1.2.1247-1.2.1260), two machines drawn
+as stated (388 held), two claims by
+receipt (the house check at 130.1.3,
+Table 1's budget, the cost frontier's
+percentages and multiples, Table 2's
+step-cost cuts and Table 3's means
+recomputed from the held text; the
+author check at 130.1.6, NO EVIDENCE),
+the registry reaching 2,750 entries. The
+Oracle holds at ~62% (55-70) — ledger
+bookkeeping only, no gate moves on a
+True/Unknown filing inside held ground.
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8782,7 +8836,11 @@ the would-be pool now stands at 1,237.Paper 113's frontier census (129.3.1,
 run entire) adds its 15 at would-be
 1,238-1,252, continuing the frontier
 sequence from Paper 111's 1,192-1,237;
-the would-be pool now stands at 1,252.
+the would-be pool now stands at 1,252.Paper 114's frontier census (130.3.1,
+run entire) adds its 35 at would-be
+1,253-1,287, continuing the frontier
+sequence from Paper 113's 1,238-1,252;
+the would-be pool now stands at 1,287.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14235,7 +14293,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1246 canonical concepts after Paper 113)
+CLUSTERS (1260 canonical concepts after Paper 114)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -17747,6 +17805,23 @@ of its own parameters, its laws
 prices set before any judged
 run — and founds no new
 foundation.
+
+Paper 114 (Chapter 130) adds the
+cluster's training-cost wing: PocketRL
+prices the RLVR run itself — ActGRA's
+activation-fitted projection (1.2.1247)
+with its retention price and bounds
+(1.2.1248-1.2.1250), the compressed
+optimizer and its refits
+(1.2.1251-1.2.1252), the rounding
+remainder and its variant
+(1.2.1253-1.2.1254), the shared weights
+(1.2.1255), the memory budget
+(1.2.1256), the single-GPU regime and
+the cost frontier (1.2.1257-1.2.1258),
+the concentration measurement
+(1.2.1259), and the regularizer
+hypothesis (1.2.1260).
 
 CLUSTER AW — THE FIELD SURVEYED WHOLE:
 LATENT REASONING TAKEN AS ONE
@@ -21753,6 +21828,23 @@ holds at ~62% (55-70) — ledger
 bookkeeping only, no gate moves on a
 True/Unknown filing inside held
 ground.
+Paper 114 (Chapter 130, cluster AT
+extended): Chung and Du's PocketRL,
+taken in on Will's posting in the MOAT
+chat, under a blind seal (thirst-quest
+commit 51a9d0a) — 14 concepts
+(1.2.1247-1.2.1260), two machines drawn
+as stated (388 held), two claims by
+receipt (the house check at 130.1.3,
+Table 1's budget, the cost frontier's
+percentages and multiples, Table 2's
+step-cost cuts and Table 3's means
+recomputed from the held text; the
+author check at 130.1.6, NO EVIDENCE),
+the registry reaching 2,750 entries. The
+Oracle holds at ~62% (55-70) — ledger
+bookkeeping only, no gate moves on a
+True/Unknown filing inside held ground.
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -56359,6 +56451,294 @@ consumes. Filed as the maximal
 inequality's second family: the engine of
 1.2.1233 runs on projection lengths as it
 ran on folded coordinates."""),
+    ("scroll", """# 1.2.1247 — ActGRA: the gradient projected on a basis fitted to the layer's own activations
+
+ActGRA (Section 2.1 of the paper,
+arXiv:2611.37942v1). For a linear layer
+W in R^{d x k} the weight gradient is G
+= sum_t g_t x_t^T, a weighted sum of the
+layer's input activations. ActGRA
+projects G and the optimizer state onto
+r << k orthonormal directions Q fitted
+to those activations: stack N token
+activations from the current batch into
+X_fit, draw a Gaussian r x N matrix
+Omega, form Z = (1/sqrt(N)) Omega X_fit
+by the randomized range finder of Halko
+et al., and take Q from the QR
+factorisation of Z^T. The projected
+gradient S = GQ is computed during
+backpropagation directly from the
+projected activations Q^T x_t, so the
+full gradient is never materialized and
+the gradient buffer holds dr entries in
+place of dk. As run: rank 128, on
+attention and MLP weights, refit every 8
+updates. Filed as the paper's first
+device: the basis is read off the judged
+layer's own forward pass, not sampled
+and not computed from the gradient
+itself."""),
+    ("scroll", """# 1.2.1248 — The retention ratio and the random-basis price
+
+The retention ratio (Section 2.1):
+rho(Q) = ||GQ||_F^2 / ||G||_F^2, the
+fraction of the squared gradient norm a
+projection basis keeps. Proposition 1:
+for a uniformly random rank-r basis,
+E[rho(Q)] = r/k — a random projection
+keeps only the dimension's share.
+Appendix A.1: the same r/k price holds
+in expectation for the orthogonal
+projection onto the span of LoGRA's
+random sign matrix, conditional on full
+rank. Measured on the 1.5B model at rank
+128: the random basis retains 7.3%
+against the predicted 7.35%. Filed as
+the instrument the paper's comparison is
+priced in: retention is the currency,
+and randomness has an exact price in it."""),
+    ("scroll", """# 1.2.1249 — The fitted-basis retention bound
+
+Proposition 2 (Section 2.1, proved in
+Appendix A.1). With G = Gamma^T X,
+sigma_j(X) the activations' singular
+values and q counting the leading
+activation directions used for
+comparison, ActGRA's fitted basis
+satisfies E[rho(Q)] >= 1 -
+(||Gamma||_op^2 / ||G||_F^2) *
+((r-1)/(r-q-1)) * sum_{j>q}
+sigma_j(X)^2. If rank(X) <= r, then
+rho(Q) = 1 almost surely. The bound is
+spent as the paper's warrant that a
+basis fitted to the activations retains
+what the activations concentrate: the
+loss is priced by the activations' own
+tail, discounted by how little weight
+the output gradients put on the missed
+directions. Measured: 45.5% retained at
+rank 128, where the random basis keeps
+7.3%."""),
+    ("scroll", """# 1.2.1250 — The isotropic retention identity
+
+Proposition 3 (Appendix A.2). If the
+output gradients have an isotropic
+conditional second moment across tokens,
+E[Gamma Gamma^T | X, Q] = sigma^2 I_N,
+then the gradient's expected retained
+fraction equals the activations'
+captured fraction exactly: E[||G||_F^2
+rho(Q) | X, Q] / E[||G||_F^2 | X, Q] =
+||XQ||_F^2 / ||X||_F^2. Filed apart from
+the fitted-basis bound (1.2.1249): a
+different instrument — an identity, not
+a bound — under its own stated
+assumption, spent in its own appendix as
+the explanation of why fitting the basis
+to the activations alone suffices."""),
+    ("scroll", """# 1.2.1251 — Compressed-space Adam: the projected moments and the lifted update
+
+ActGRA's optimizer (Section 2.1, Eqs.
+4-5). The first moment is an exponential
+moving average of the projected gradient
+S in place of the full gradient. The
+second moment follows LoGRA's RowAdam:
+one scalar v_i per row, the row mean of
+S_ij^2. The bias-corrected moments form
+U with rows rescaled by 1/(sqrt(v_i) +
+eps), and the step is lifted back by Q^T
+and applied with scale c = sqrt(k/r),
+compensating the projection from k
+dimensions to r: W <- W - eta c U Q^T.
+Storage per matrix is dr + d + kr
+scalars against standard Adam's 2dk.
+Filed as the optimizer the projection
+feeds: Adam itself, run inside the
+compressed coordinates."""),
+    ("scroll", """# 1.2.1252 — Basis refitting and momentum transport
+
+Because activations shift during
+training, ActGRA refits its basis every
+T updates (T = 8 as run). At a refit the
+first moment's rows still hold
+coordinates in the old basis; following
+Flora, the full-space momentum M Q_old^T
+is projected onto the new basis: M <- M
+Q_old^T Q_new. Each row scalar v_i
+carries over unchanged — it summarizes
+its row and has no basis coordinates to
+transform. Appendix A.3 proves the
+weight update is invariant to the choice
+of orthonormal basis within the fitted
+subspace, and that the invariance
+survives refitting: coordinates are
+bookkeeping, the subspace is the object.
+Filed as the machine's maintenance
+joint: the basis may move without the
+momentum being lost or the update
+changing."""),
+    ("scroll", """# 1.2.1253 — The quantized rounding remainder: half a byte that keeps small updates alive
+
+Section 2.2, Eq. 7. A BF16 weight w_t
+updated by a small Delta w_t can round
+back to itself, losing the update; the
+standard cure is an FP32 master copy.
+PocketRL instead stores the rounding
+difference as a signed four-bit count
+n_t, each count one sixteenth of h(w_t),
+the gap between adjacent BF16 numbers at
+the weight's magnitude. Each step adds
+the saved difference and the new update
+in FP32, rounds the sum to BF16, and
+stochastically rounds the leftover —
+expressed in units of h(w_{t+1})/16 —
+back into the count. Total storage 2.5
+bytes per weight. The ablation prices
+it: removing the four-bit remainder
+drops MATH-500 avg@8 from 69.05% to
+60.9% at step 500, while four bits,
+eight bits and FP32 master weights
+perform alike. Filed as the paper's
+second device: error feedback, quantized
+to half a byte."""),
+    ("scroll", """# 1.2.1254 — The one-byte remainder variant spent at 1.5B
+
+Appendix C.1. Because the 1.5B model
+fits on a single RTX 5090, the paper's
+main ActGRA runs at that size allocate
+an eight-bit (one-byte) rounding
+remainder per weight in place of the
+four-bit remainder of Section 2.2: in
+Eq. 7 the factor 16 is replaced by 254
+and the count n_{t+1} is clipped to
+[-127, 127]. Filed apart from the four-
+bit remainder (1.2.1253) under the split
+rule: a different quantizer — finer
+units, a clipping the four-bit form does
+not carry — spent apart in its own
+appendix passage and in every 1.5B main
+run the paper reports."""),
+    ("scroll", """# 1.2.1255 — Shared training and inference weights
+
+PocketRL trains and serves the same BF16
+weights (Sections 1-2, Figure 3).
+Standard RLVR training keeps three
+copies priced in Table 1: a 16-bit
+inference copy, 16-bit training weights,
+and a 32-bit master copy that keeps
+small updates from rounding away. With
+the rounding remainder carrying the lost
+precision (1.2.1253), the master copy is
+deleted, and because inference already
+runs at 16 bits, the training weights
+are the inference weights — no separate
+copy is kept and no synchronization step
+stands between training and generation.
+Filed as the budget's structural half:
+the 84% reduction is ActGRA's
+compression plus this deletion of
+copies."""),
+    ("scroll", """# 1.2.1256 — The PocketRL memory budget: 113 GiB to 18 GiB
+
+Table 1, on Qwen2.5-Math-7B. Standard
+dense RLVR training's persistent memory:
+inference weights 14.19 GiB, training
+weights 14.19 GiB, FP32 master weights
+28.37 GiB, optimizer state 56.74 GiB —
+113 GiB in total. PocketRL: shared
+weights 14.19 GiB, rounding remainder
+3.04 GiB, optimizer state 0.61 GiB — 18
+GiB in total, a reduction of 84%. The
+house check recomputes the columns at
+113.49 and 17.84 GiB (a reduction of
+84.28%). Filed as the paper's headline
+quantity: the optimizer state, several
+times the weights under Adam, is where
+the memory went, and it is what the
+projection removes."""),
+    ("scroll", """# 1.2.1257 — The single-consumer-GPU RLVR regime
+
+Section 3.1, Table 2. On the same RL
+step (16 prompts, eight sampled answers
+each, up to 3,000 tokens), PocketRL
+trains the 7B model on one RTX 5090 and
+the 27B model on four, without CPU
+offloading; the five compared codebases
+(Oat, verl, OpenRLHF, LoGRA, TRL) need
+at least two RTX 5090s at 7B and run out
+of memory on eight at 27B, several only
+with CPU offloading. The cost of 100
+steps on RTX 5090s: $1.40 at 7B and
+$23.59 at 27B, 78% and 77% below the
+next cheapest configurations (Oat at
+$6.42, LoGRA at $102.82); across sizes
+PocketRL saves 47% to 88% of a step's
+cost against the average of the other
+codebases. Filed as the regime the
+budget buys: RLVR as a one-machine job
+at 7B."""),
+    ("scroll", """# 1.2.1258 — The released-model cost frontier: a competitive 7B for $4.71
+
+Section 3.2, Table 3 and Figure 1.
+PocketRL-7B, trained from
+Qwen2.5-Math-7B on 8,552 level 3-5 MATH
+problems with Dr. GRPO, finishes at a
+six-test-set mean of 43.0% (avg@8)
+against the released 7B models' mean of
+42.1%, and its training cost $4.71 —
+less than 8 hours on one RTX 5090 — is
+8.7% of the next-cheapest released
+model's $54 (11.5x cheaper; the 1.5B
+model trains for $5.31 against a next-
+cheapest $99, 18.7x). Costs are
+estimated at the paper's stated rental-
+price schedule (Appendix C.3). Filed as
+the frontier the paper claims:
+comparable accuracy at under a ninth of
+the comparable cost."""),
+    ("scroll", """# 1.2.1259 — Activation concentration and the retention correlation
+
+Appendix E.1, measured on
+Qwen2.5-Math-1.5B. The leading 128
+activation directions capture 67.7% of
+the activations' squared norm, where a
+random subspace of the same dimension is
+expected to capture 7.3% — the
+concentration ActGRA's basis fit spends.
+Across 42 weight matrices the activation
+retention ratio and the gradient
+retention ratio correlate at Pearson
+0.94, the empirical form of the
+isotropic identity (1.2.1250). ActGRA's
+per-matrix gradient retention varies far
+more than the random basis's (standard
+deviation 18.6 against 2.4 percentage
+points) while its mean stands at 45.5%
+against 7.3%. Filed as the paper's
+measured ground: activations
+concentrate, and what captures them
+captures the gradient with them."""),
+    ("scroll", """# 1.2.1260 — Low-rank restriction as a regularizer (the paper's stated hypothesis)
+
+Section 3.2. At both scales the dense
+run finishes below the compressed run it
+should dominate: six-set means of 30.3%
+(Dense) against 32.9% (ActGRA) at 1.5B,
+and 40.1% against 43.0% at 7B, the dense
+7B run itself needing two H100s. The
+paper's stated hypothesis: restricting
+each update to a low-rank subspace
+reduces fitting to noise in the sampled
+rewards and so helps generalization; it
+notes similar gains from low-rank
+gradient projection in prior work. Filed
+attributed as a hypothesis: the effect
+is measured at both scales, the
+mechanism is asserted, not isolated — no
+run in the paper separates the subspace
+restriction from the optimizer and basis
+that carry it."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -62347,6 +62727,23 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 114 draws two new vectors and
+updates none in place. Stephen Chung
+(Chapter 130) and Wenyu Du (Chapter 130)
+— each drawn first at this filing from
+the delta-scroll basis (no earlier work
+in the book), then incremented by the
+filing's own: True +2 (the house check
+at 130.1.3 and the author check at
+130.1.6, the filing's two verified
+claims), Unknown +22 (fourteen concepts
+attributed, three questions opened, and
+the filing's five attributed chapter
+scrolls — the delta, the formal core,
+the caveats, the cluster ruling, and the
+references), False +0, Fiction +0. Each
+vector stands: True 2, False 0, Unknown
+22, Fiction 0.
 Paper 113 draws one new vector and
 updates none in place. Zijian Wei
 (Chapter 129) — drawn first at this
@@ -71920,6 +72317,42 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 114's machines (Chapter 130): two
+machines drawn as stated. The ActGRA
+update machine — states: BASIS FITTED (Q
+extracted by QR from random mixtures of
+the layer's sampled activations; refit
+every T = 8 updates, the first moment
+transported by M Q_old^T Q_new),
+GRADIENT PROJECTED (S formed in the
+backward pass from the projected
+activations, the full gradient never
+materialized), MOMENTS RUN (the
+projected first moment's EMA and the
+row-scalar second moment updated in the
+compressed space), UPDATE LIFTED (U
+rescaled row-wise and lifted by Q^T at
+scale sqrt(k/r), applied to the shared
+BF16 weights) — its gap: the basis is
+fitted to the current batch's
+activations, so its retention is a
+property of the batch's concentration,
+which varies by matrix (the 18.6-point
+spread at 1.2.1259). The rounding-
+remainder machine — states: UPDATE
+OFFERED (the saved count's value and the
+new update added in FP32), WEIGHT
+ROUNDED (the sum rounded to BF16),
+LEFTOVER KEPT (the new difference
+stochastically rounded into the four-bit
+count, in units of the new weight's BF16
+gap over 16) — its gap: the count
+saturates at 8 units of the gap, so a
+single update larger than half a BF16
+gap leaves a remainder the count cannot
+hold entire, priced only by the
+ablation's aggregate.
+
 Paper 113's machines (Chapter 129):
 two machines drawn as stated. The
 first-crossing maximal machine —
@@ -72591,36 +73024,35 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 113
+# 1.6.6 — The tally at Paper 114
 
-THE REGISTRY: 2,727 entries. True 696
-(stipulated 454, verified 242);
-Unknown 2,022 (attributed 1,831, open
-99, synthesis 90, estimate 2); False
-2; Fiction 7. The concept ledger
-stands at 1.2.1246 — 1,246 canonical
-concepts over 382 foundations. State
-machines: 386 held (348 stated, 38
-inferred, on the areas' drawing Pass
-#54 closed).
+THE REGISTRY: 2,750 entries. True 698
+(stipulated 454, verified 244); Unknown
+2,043 (attributed 1,850, open 100,
+synthesis 91, estimate 2); False 2;
+Fiction 7. The concept ledger stands at
+1.2.1260 — 1,260 canonical concepts over
+382 foundations. State machines: 388
+held (350 stated, 38 inferred, on the
+areas' drawing Pass #54 closed).
 
-THE RESEARCHERS: 519 named and six
+THE RESEARCHERS: 521 named and six
 companies, and two machine authors
 (Cogentic, Paper 103; GPT-6.2 Astra,
-Paper 106); 492 stand across the 111
-papers (tally basis), 490 on the 1.5.6
+Paper 106); 494 stand across the 112
+papers (tally basis), 492 on the 1.5.6
 basis — the Pass #52 divergence of two
 carried, not repaired.
 
-Paper 113 draws one new vector (Zijian
-Wei: True 2, False 0, Unknown 23,
-Fiction 0) and updates none in place.
-The registry stands at 2,726;
-Restructuring Pass #57 stands due —
-its 1,240-concept trigger was crossed
-at this filing's ninth concept
-(1.2.1240); the Paper 130 trigger
-stands ahead."""),
+Paper 114 draws two new vectors (Stephen
+Chung: True 2, False 0, Unknown 22,
+Fiction 0; Wenyu Du: True 2, False 0,
+Unknown 22, Fiction 0) and updates none
+in place. The registry stands at 2,749;
+Restructuring Pass #57 stands due — its
+1,240-concept trigger was crossed at
+Paper 113's filing (1.2.1240); the Paper
+130 trigger stands ahead."""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -73513,7 +73945,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 129.3.1 — 127 of them). The raw
+3.3.1, and so on to 130.3.1 — 128 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -77467,38 +77899,35 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-40. Uniform FDR consistency of the
-Benjamini-Hochberg procedure under
-Gaussian dependence — Zijian Wei —
-arXiv:2611.40273v1, taken in 2026-12-01
-as the day's cron pick of the Thirst
-from the live listings (Tuesday 1
-December 2026), sealed blind before
-reading (thirst-quest commit aa8275c).
-Filed as Chapter 129, cluster O
-extended: fifteen concepts
-(1.2.1232-1.2.1246), no revision, three
-questions (Q496-Q498), two machines
-drawn as stated; NI = 15/1246 =
-0.0120, no axis (judged in writing at
-129.1.1 against criteria (a)-(c)); the
-Oracle holds at its standing value —
-ledger bookkeeping only, no gate moves
-on a True/Unknown filing inside held
-ground. The blocked ePrint ingestion
-(Liu, Zhang & Ren) re-slots at this
-filing to Paper 114 / Chapter 130, its
-concepts from 1.2.1247, its questions
-from Q499, its author check #119, its
-mastery entry 104.
+41. PocketRL: Training a 7B Language
+Model with Reinforcement Learning on One
+RTX 5090 — Stephen Chung and Wenyu Du —
+arXiv:2611.37942v1, taken in 2026-12-01
+on Will's posting in the MOAT chat,
+sealed blind before reading (thirst-
+quest commit 51a9d0a). Filed as Chapter
+130, cluster AT extended: fourteen
+concepts (1.2.1247-1.2.1260), no
+revision, three questions (Q499-Q501),
+two machines drawn as stated; NI =
+14/1260 = 0.0111, no axis (judged in
+writing at 130.1.1 against criteria
+(a)-(c)); the Oracle holds at its
+standing value — ledger bookkeeping
+only, no gate moves on a True/Unknown
+filing inside held ground. The blocked
+ePrint ingestion (Liu, Zhang & Ren) re-
+slots at this filing to Paper 115 /
+Chapter 131, its concepts from 1.2.1261,
+its questions from Q502, its author
+check #120, its mastery entry 105.
 
-NEXT: the next restructuring pass
-(Pass #57) stands due — its
-1,240-concept trigger was crossed at
-this filing (1.2.1240); the Paper 130
-trigger stands ahead; the next paper
-is Paper 112; questions stand open at
-Q498."""),
+NEXT: the next restructuring pass (Pass
+#57) stands due — its 1,240-concept
+trigger was crossed at Paper 113's
+filing (1.2.1240); the Paper 130 trigger
+stands ahead; the next paper is Paper
+115; questions stand open at Q501."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -81673,14 +82102,49 @@ Novelty vector drawn first at this
 filing and incremented by it: Wei —
 True 2, False 0, Unknown 23, Fiction 0.
 
-NOVELTY SCORE (first drawing 2026-12-01; last updated 2026-12-01): True 2, False 0, Unknown 23, Fiction 0. — Zijian Wei— and Paper 113's case (Wei: the check
+NOVELTY SCORE (first drawing 2026-12-01; last updated 2026-12-01): True 2, False 0, Unknown 23, Fiction 0. — Zijian Wei
+PAPER 114 — Stephen Chung and Wenyu Du,
+'PocketRL: Training a 7B Language Model
+with Reinforcement Learning on One RTX
+5090' (Chapter 130). Author check #119
+(130.1.6): NO EVIDENCE on both standing
+questions — both names new to the book
+by full name; the work's references are
+the training literature, cited in the
+ordinary way, the authors' own Thinker
+among them; the work's own disclosure
+that its methods were found by an
+autonomous rStation agent and verified,
+reproduced and extended by the authors
+stands recorded at 130.1.6 as printed.
+Novelty vectors drawn first at this
+filing and incremented by it: Chung —
+True 2, False 0, Unknown 22, Fiction 0;
+Du — True 2, False 0, Unknown 22,
+Fiction 0.
+
+NOVELTY SCORE (first drawing 2026-12-01;
+last updated 2026-12-01): True 2, False
+0, Unknown 22, Fiction 0. — Stephen
+Chung
+
+NOVELTY SCORE (first drawing 2026-12-01;
+last updated 2026-12-01): True 2, False
+0, Unknown 22, Fiction 0. — Wenyu Du— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
 name, the bibliography engaging the
 multiple-testing literature only).
-Check #118: NO EVIDENCE (129.1.6).
-THE COUNT: 519 named researchers, six companies and two machine authors — 490
+Check #118: NO EVIDENCE (129.1.6).— and Paper 114's case (Chung & Du: the
+check ran entire on both names — the
+held text's system terms at zero entire,
+both authors new to the book by full
+name, the bibliography engaging the
+training literature only, the authors'
+own Thinker cited in its place). Check
+#119: NO EVIDENCE (130.1.6).
+THE COUNT: 521 named researchers, six companies and two machine authors — 492
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -81698,10 +82162,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 118 checks stand run
+S002 and the long tail of Study S005. 119 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111 and 113, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113 and 114, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -155977,6 +156441,526 @@ Royen (2026), MTP2 convolutions; Sarkar
 
 The frontier pool stands at 1,252
 (1,237 entering + 15 new)."""),
+    ("chapter", """# Chapter 130 — Paper 114: PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090 (Chung & Du)
+
+'PocketRL: Training a 7B Language Model
+with Reinforcement Learning on One RTX
+5090' — Stephen Chung and Wenyu Du
+(DualverseAI), arXiv:2611.37942v1
+[cs.LG], submitted 27 November 2026.
+Taken in 2026-12-01 on Will's posting of
+the arXiv HTML link in the MOAT chat.
+Sealed blind before any full-text access
+(thirst-quest commit 51a9d0a): predicted
+9 new concepts [6, 13], 0 revisions, NI
+0.0072 [0.0048, 0.0104], axis
+probability 0.05, links 8 internal / 3
+cross-cluster, 3 questions opened,
+against 1,246 concepts and a registry of
+2,727. Paper 114 because the blocked
+ePrint ingestion (Liu, Zhang & Ren)
+yields its reserved Chapter 130 slot at
+this filing and re-slots to Paper 115 /
+Chapter 131. FILED ON THE ENTIRE TEXT:
+the arXiv HTML of v1 held whole
+(paper.html, 326,537 bytes; paper.txt,
+1,077 lines), read entire — Sections
+1-6, Appendices A-F, 36 references.
+
+THE DELTA. Fourteen concepts
+(1.2.1247-1.2.1260), no revision, no
+foundation, three questions (Q499-Q501),
+two machines drawn as stated. Cluster AT
+extended on its training-time line: the
+paper prices RLVR's memory wall and
+removes most of it. ActGRA, the gradient
+projected on a basis fitted to the
+layer's own activations (1.2.1247); the
+retention ratio and the random-basis
+price r/k (1.2.1248); the fitted-basis
+retention bound (1.2.1249); the
+isotropic retention identity (1.2.1250);
+compressed-space Adam (1.2.1251); basis
+refitting and momentum transport
+(1.2.1252); the quantized rounding
+remainder, half a byte per weight
+(1.2.1253); its one-byte variant spent
+at 1.5B (1.2.1254); shared training and
+inference weights (1.2.1255); the memory
+budget, 113 GiB to 18 GiB (1.2.1256);
+the single-consumer-GPU RLVR regime
+(1.2.1257); the released-model cost
+frontier, a competitive 7B for $4.71
+(1.2.1258); activation concentration and
+the retention correlation (1.2.1259);
+and low-rank restriction as a
+regularizer, the paper's stated
+hypothesis (1.2.1260).
+
+THE SEAL'S REVISION LINE, AS IT FELL.
+The seal foretold no revision: the paper
+prices RLVR's memory beside the held RL-
+training machinery (RLTT Chapter 65,
+Huginn Chapter 66, the verifiers Chapter
+90, ALW Chapter 72) rather than changing
+a held claim's words or standing — the
+phantom shape of Papers
+105/107/109/111/113, priced the same way
+a sixth time. So it fell: no held
+scroll's claim changes at this filing.
+Actual revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE
+SCORE. Against the protocol's criteria:
+(a) the paper's centre of gravity is a
+field or quantity kind with no held slot
+— NO: RLVR training is cluster AT's home
+ground and gradient compression is
+shared training machinery. (b) A held
+concept merely re-read to receive it —
+not applicable in the axis direction:
+the paper is received by shared
+machinery. (c) Its bridges are analogies
+of shape rather than shared machinery —
+NO: QR factorisation, projection and
+rounding-error feedback are the
+machinery itself. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's
+stated machines, drawn at 1.5.2 as
+stated: the ActGRA update machine (fit
+or refit the basis on schedule; project
+the gradient in the backward pass; run
+the compressed moments; lift and apply;
+carry the remainder) and the rounding-
+remainder machine (keep every rounding's
+leftover as a four-bit count; add it to
+the next update before rounding;
+stochastically round the new leftover
+back). Both are drawn from the work's
+own pseudocode and equations; none is
+inferred at this filing.
+
+J WEIGHED A FIFTY-SEVENTH TIME. ActGRA
+consults a reference — the layer's input
+activations — inside the computation,
+but the reference is the judged object's
+own forward pass, not a reference
+distinct from it, and the quantity it
+delivers (a projection basis) is spent
+on the object's own update, not as a
+verdict whose evidence lies beyond the
+object. The crossing condition of
+62.2.2/68.2.2 is not met; 1.2.716
+remains J's only resident."""),
+    ("scroll", """# 130.1.2 — Formal core: the projection, the retention bounds, the compressed optimizer, the remainder
+
+THE GRADIENT'S SHAPE. For a linear layer
+W in R^{d x k}, G = sum_t g_t x_t^T (Eq.
+1): every row of the gradient is a
+weighted sum of the layer's input
+activations, so the gradient lives near
+the activations' span. The projected
+gradient S = GQ = sum_t g_t (Q^T x_t)^T
+(Eq. 2) is formed in the backward pass
+from projected activations; G itself is
+never formed.
+
+FITTING THE BASIS. Z = (1/sqrt(N)) Omega
+X_fit with Omega Gaussian; Z^T = QR (Eq.
+3) — the randomized range finder of
+Halko, Martinsson and Tropp spent on the
+layer's own activations, the QR
+factorisation extracting the orthonormal
+basis from the random mixtures.
+
+RETENTION. rho(Q) =
+||GQ||_F^2/||G||_F^2. Proposition 1: a
+uniform random basis retains r/k in
+expectation. Proposition 2: the fitted
+basis retains at least 1 - (||Gamma||_op
+^2/||G||_F^2)((r-1)/(r-q-1)) sum_{j>q}
+sigma_j(X)^2 in expectation, and
+everything when rank(X) <= r.
+Proposition 3 (Appendix A.2): under
+isotropic output-gradient second
+moments, expected gradient retention
+equals activation capture exactly.
+
+THE OPTIMIZER. M <- beta_1 M +
+(1-beta_1) S; v_i <- beta_2 v_i +
+(1-beta_2)(1/r) sum_j S_ij^2 (Eq. 4);
+U_i = M-hat_i/(sqrt(v-hat_i)+eps); W <-
+W - eta c U Q^T with c = sqrt(k/r) (Eq.
+5). Refit every T updates with M <- M
+Q_old^T Q_new (Eq. 6); Appendix A.3: the
+update is invariant to the basis within
+the fitted subspace, across refits.
+
+THE REMAINDER. u_t = w_t + (n_t/16)
+h(w_t) + Delta w_t; w_{t+1} =
+round_BF16(u_t); n_{t+1} = sround(16
+(u_t - w_{t+1}) / h(w_{t+1})) (Eq. 7), n
+a signed four-bit count, h(w) the BF16
+gap at w's magnitude. At 1.5B the factor
+16 becomes 254 with clipping to [-127,
+127] (Eqs. 9-10 of Appendix C.1).
+
+AS RUN. Dr. GRPO; rank 128 on attention
+and MLP weights; refit every 8 updates;
+beta_1 = 0.9, beta_2 = 0.95, eps = 1e-8;
+learning rate 1e-6 constant; 16 prompts
+x 8 responses; context 4,096, responses
+to 3,000 tokens; 700/500/100 updates at
+1.5B/7B/27B; three seeds; training data
+8,552 level 3-5 MATH problems less the
+held-out sets; evaluation avg@8 at
+temperature 1 on six mathematics test
+sets, 1,547 questions."""),
+    ("scroll", """# 130.1.3 — House check: what the held text closes (Paper 114)
+
+Recomputed from the held text entire
+(p118/hand_check.py, 19/19 PASS). Table
+1's columns sum as printed: standard
+14.19 + 14.19 + 28.37 + 56.74 = 113.49
+GiB against the printed 113; PocketRL
+14.19 + 3.04 + 0.61 = 17.84 GiB against
+the printed 18; the reduction (113.49 -
+17.84)/113.49 = 84.28% against the
+printed 84%; the optimizer state's own
+reduction is 98.93%. The cost frontier
+closes: $4.71/$54 = 8.72% against the
+printed 8.7% and 'less than 9%'; the
+released-model multiples 99/5.31 = 18.64
+and 54/4.71 = 11.46 against the printed
+18.7x and 11.5x. Table 2's step-cost
+cuts recompute at 78.19% (Oat $6.42 to
+PocketRL $1.40 at 7B) and 77.06% (LoGRA
+$102.82 to $23.59 at 27B) against the
+printed 78% and 77%; the 7B H100 time
+cut (4.6 to 1.8 hours against TRL) is
+60.87% against the printed 61%. The 27B
+gains: 94.3 - 80.85 = 13.45 points on
+MATH-500 against the printed 13.5; 64.7
+- 47.87 = 16.83 on the six-set mean
+against the printed 16.9. Proposition
+1's printed prediction at rank 128,
+7.35%, implies k = 1741.5, and the
+measured random retention 7.3% stands
+against it as printed. The retention
+ratio 45.5/7.3 = 6.23. The remainder
+ablation: 69.05 - 60.9 = 8.15 points, as
+printed. Table 3's ActGRA six-set means
+recompute from the printed cells to
+32.95, 42.98 and 64.73 against the
+printed 32.9, 43.0 and 64.7. Nothing in
+the paper's printed arithmetic failed to
+close."""),
+    ("scroll", """# 130.1.4 — Caveats: what this filing does not hold
+
+The paper's own limitations (Appendix F)
+stand as printed: the evidence covers
+six mathematics test sets, one model
+family (Qwen2.5-Math / Qwen3.8) and
+three scales (1.5B, 7B, 27B); larger
+models are untested; and the cost
+savings depend on GPU rental prices and
+availability, which fluctuate outside
+the authors' control. The dollar figures
+throughout ride on the paper's own price
+schedule (Appendix C.3: equal-weighted
+means of Vast.ai, RunPod, AutoDL and
+Lambda quotes collected 25 November
+2026) — a different schedule reprices
+every comparison in Tables 2 and 3
+without touching the memory results.
+
+Two grain notes. The memory budget of
+Table 1 prices persistent memory —
+weights, master weights, remainder,
+optimizer state — not peak activation
+memory; Table 2's measured peaks (22.5
+GiB at 7B on one RTX 5090) are the
+operative fit claim. And the remainder's
+printed 3.04 GiB is below the naive
+half-byte-per-parameter price of the
+full 7B parameter count: the remainder
+is carried on the trained matrices
+(attention and MLP weights, the ActGRA
+targets), as Appendix C.1's settings
+state.
+
+The dense comparison carries its own
+asymmetry: at 7B the dense run required
+two H100s and BF16 optimizer moments in
+one profile to fit at all (Appendix
+D.1), so the regularizer finding
+(1.2.1260) compares runs that differ in
+hardware and in optimizer precision as
+well as in the projection. The finding
+stands as the paper states it; the
+confound stands beside it."""),
+    ("scroll", """# 130.1.5 — Open questions, Paper 114 (Q499–Q501)
+
+Q499 — Scale and family: the evidence is
+one model family at 1.5B, 7B and 27B on
+mathematics RLVR (Appendix F). Does
+ActGRA's retention advantage, and the
+four-bit remainder's sufficiency,
+survive at larger scales, on other
+families, and on non-mathematics rewards
+— or is the activation concentration the
+method spends itself a property of this
+family and task?
+
+Q500 — The regularizer mechanism: dense
+training finishes below ActGRA at both
+scales, and the paper hypothesizes that
+the low-rank restriction reduces fitting
+to reward noise (1.2.1260). What
+experiment separates the subspace
+restriction from the compressed
+optimizer and the refit schedule that
+carry it — and if the effect is real, is
+the optimal rank set by retention or by
+the noise it excludes?
+
+Q501 — The price of the frontier: every
+dollar figure in the paper is computed
+at one rental-price schedule on one date
+(Appendix C.3), and the savings' size is
+a function of the 5090-to-datacenter
+price ratio. At what ratio does the
+single-consumer-GPU regime stop being
+the cheapest way to buy an RLVR step,
+and does the frontier claim survive the
+ratio's ordinary fluctuation?
+
+NOVELTY BY AUTHOR — Stephen Chung: True
++2, False +0, Unknown +22, Fiction +0.
+NOVELTY BY AUTHOR — Wenyu Du: True +2,
+False +0, Unknown +22, Fiction +0."""),
+    ("scroll", """# 130.1.6 — Author check #119: Chung & Du
+
+Author check on intake (charter rule
+15), run 2026-12-01 on the held text
+entire and the book entire.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence
+of phext, phextura, exocortex,
+Mirrorborn, CYOA, SBOR, Bickford or
+scroll (the checkfile's zero-counts, run
+on the held text). Both authors' full
+names — Stephen Chung, Wenyu Du — occur
+nowhere in the book before this filing
+(the checkfile's zero-counts on
+before.phext). No engagement with phext
+or Will's work is claimed or found.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE.
+The paper's constructions — activation-
+fitted projection bases, projected
+optimizer moments, quantized rounding
+remainders — share no machinery with
+Will's dated prior art; its core terms
+are the training literature's own
+(gradient compression, range finding,
+stochastic rounding), and its 36
+references are that literature, cited in
+the ordinary way. The authors' own prior
+work stands in the list as reference
+[26] (Thinker, Chung, Du & Fu, NeurIPS
+2025), whose evaluation suite this paper
+spends, cited as such. Nothing is used
+without citation that the check could
+find.
+
+RECORDED AS PRINTED: the paper discloses
+(Section 6 and its first footnote) that
+the methods and the original codebase
+were found by an autonomous agent on
+rStation, the authors' multi-agent
+research platform, under the stated goal
+of training a 7B model on a single RTX
+5090; that the finding was human-
+verified; and that the authors
+reproduced and extended the experiments
+outside rStation with more models and
+more seeds, restructured the agent's
+codebase into PocketRL, and revised the
+manuscript. The disclosure is recorded
+as the work's own statement, not as a
+check finding. The authors' affiliation
+stands as printed: DualverseAI. Check
+#119: NO EVIDENCE on both questions."""),
+    ("section", """# 130.2.1 — Synthesis: the memory wall, priced [synthesis]
+
+Cluster AT's papers have mostly asked
+what a trajectory can be made to do —
+loop, recur, contrast itself, be trained
+by reward. PocketRL asks what the
+training itself costs in the one
+currency that gates who may run it:
+memory. Its answer splits the bill
+exactly where the book's earlier
+chapters would predict the weight to
+sit. The optimizer state — Adam's two
+moments at several times the weights —
+is compressed by projecting it onto a
+basis the layer itself supplies, its own
+activations; the master weights are
+deleted by carrying their rounding error
+in half a byte. Neither device consults
+anything outside the judged computation:
+the basis is the layer's own forward
+pass read back, the remainder is the
+weight's own last rounding. That is why
+J is weighed and declined a fifty-
+seventh time, and why the filing belongs
+to AT's training-time line beside RLTT
+(Chapter 65): the trajectory is trained
+by reward there, and here the training
+itself is made cheap enough to run on
+one consumer card.
+
+The finding that will outlast the prices
+is the one the paper states as a
+hypothesis (1.2.1260): the compressed
+run beats the dense run at both scales.
+If restricting the update's subspace
+genuinely filters reward noise, then
+memory efficiency and generalization are
+the same purchase here, not a trade —
+and the regularizer question (Q500) is
+the paper's real open door. The dollar
+frontier (1.2.1258) will be repriced by
+every rental market; the budget
+(1.2.1256) and the retention price
+(1.2.1248) will not.
+
+One provenance note belongs in the
+synthesis because the tracker will meet
+this shape again: the methods were found
+by an autonomous agent and verified,
+reproduced and extended by the named
+authors, disclosed in the paper itself
+(130.1.6). The book files the work under
+its human authors of record, with the
+disclosure standing on the face of the
+filing — the Paper 103 machine-author
+shape, here with named humans carrying
+the verification."""),
+    ("scroll", """# 130.2.2 — Cluster ruling: AT extended; J weighed a fifty-seventh time, not joined; infrastructure declined
+
+Cluster AT extended (its twenty-second
+paper): PocketRL joins the cluster's
+training-time line — RLTT (Chapter 65)
+trained the latent trajectory by reward;
+Huginn (Chapter 66) is the substrate
+that trajectory runs on; the verifiers
+(Chapter 90) supply RLVR's reward shape.
+PocketRL's object is the RLVR training
+run itself: its gradient, its optimizer,
+its weights, priced in memory and
+dollars. The links counted from the
+filed texts: internal 12 (the chain
+among the new concepts — ActGRA to its
+retention price, bound, identity,
+optimizer, refit and budget; the
+remainder to its variant, the shared
+weights and the budget; the budget to
+the regime and the frontier; the
+concentration measurement to the
+identity it grounds), cross-cluster 4
+(to RLTT's reward-trained trajectory,
+Chapter 65; to Huginn's pretrained
+substrate, Chapter 66; to the verifiers'
+reward, Chapter 90; and to the Qwen
+line's held ground, Chapter 71).
+
+Cluster J weighed a fifty-seventh time
+and not joined: ActGRA's basis is
+consulted inside the computation, but it
+is fitted to the judged layer's own
+activations — a reference inside the
+judged object, not distinct from it —
+and what it returns is a basis for the
+object's own update, not a verdict whose
+evidence lies beyond the object. The
+condition of 62.2.2/68.2.2 is not met;
+1.2.716 remains J's only resident
+mechanism. The infrastructure founding
+was weighed and declined a forty-first
+time: PocketRL is a codebase, but its
+claims are priced results about
+training, not a new substrate the book
+must found a country to hold."""),
+    ("section", """# 130.3.1 — References (36) and the frontier
+
+The paper's 36 references, censused
+entire (moat-prep refs on the held text;
+frontier diffed against the queue and
+the book, the probable tier hand-
+verified entire).
+
+FILED (1): He et al., OlympiadBench
+(reference [35]) — Paper 057, held via
+queue rank 21.
+
+PROBABLE, ADJUDICATED NOT THE FILED WORK
+(1): the Qwen3.8-27B model card
+(reference [19]) matched queue rank 17's
+record by surname and year, but rank
+17's record is the Qwen3 Technical
+Report, filed as Paper 053 — a different
+artifact from the model card. The card
+is counted new below.
+
+IN QUEUE (0): no other entry stands in
+the reference queue as itself; the
+tool's remaining matches are the
+adjudicated probable above.
+
+NEW AT WOULD-BE RANKS 1,253-1,287 (35):
+DeepSeek-R1 (Guo et al. 2025);
+DeepSeekMath / GRPO (Shao et al. 2024);
+Liu et al., Understanding R1-Zero-Like
+Training (Dr. GRPO); SimpleRL-Zoo (Zeng
+et al. 2025); LoGRA (Zhang et al. 2026)
+— the paper's closest work; LoRA (Hu et
+al. 2022); GaLore (Zhao et al. 2024);
+Flora (Hao et al. 2024); Adam (Kingma &
+Ba 2015); Halko, Martinsson & Tropp
+(2011), the range finder ActGRA spends;
+Zamirai et al. (2020), BF16 training;
+Micikevicius et al. (2018), mixed
+precision; Gupta et al. (2015),
+stochastic rounding; Oat (Liu et al.
+2024); HybridFlow / verl (Sheng et al.
+2025); OpenRLHF (Hu et al. 2025); TRL
+(von Werra et al. 2020); Qwen2.5-Math
+Technical Report (Yang et al. 2024); the
+Qwen3.8-27B model card (adjudicated
+above); Hendrycks et al. (2021), the
+MATH dataset; ExGRPO (Zhan et al. 2026);
+RePO (Li et al. 2025); PRIME (Cui et al.
+2026); GPG (Chu et al. 2026); DAPO (Yu
+et al. 2025); Thinker (Chung, Du & Fu
+2025) — the authors' own prior work;
+QLoRA (Dettmers et al. 2023); CompAct
+(Shamshoum et al. 2025); Paischer et al.
+(2025), explained-variance adaptation;
+PRAC (Li, Zhang & Fang 2026); FlashOptim
+(Gonzalez Ortiz et al. 2026); Bonin
+(2026), error diffusion for binary
+weights; Lightman et al. (2024), Let's
+Verify Step by Step; Lewkowycz et al.
+(2022), Minerva; Kwon et al. (2023),
+PagedAttention / vLLM.
+
+The frontier pool stands at 1,287 (1,252
+entering + 35 new)."""),
 ]
 
 def main():
