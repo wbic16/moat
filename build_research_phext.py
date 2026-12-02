@@ -340,7 +340,7 @@ calls stand ten for ten, the tenth being the first
 no-axis call, landed like the nine axis calls before
 it.
 """),
-    ("scroll", """# World-model narrative — v125 (after Paper 114, 2026-12-01)
+    ("scroll", """# World-model narrative — v126 (after Paper 116, 2026-12-02)
 
 The economically relevant unit of intelligence is not the isolated agent
 but the organization. A lone benchmark score says how well one agent does
@@ -4524,6 +4524,29 @@ no revision, three questions
 stated; the concept ledger reaches
 1,260. Cluster AT is extended on its
 training-time line.
+
+Paper 116 (Chapter 132) is S. V. Ivanov's
+six-cell counterexample to Wall's D(2)
+problem: a complex with six cells — one
+0-cell, two 1-cells, two 2-cells, one 3-cell
+— that has the homology of a circle and
+satisfies D(2), yet is homotopy equivalent
+to no 2-complex, and no counterexample has
+fewer cells. Its fundamental group is an HNN
+extension of GL(2,3), built by a general
+construction whose obstruction is Howie's
+theorem on torsion and perfect subgroups;
+its cyclic coverings are counterexamples at
+every degree, while its torsion-free
+coverings collapse to wedges of circles and
+spheres — at degree 48, 24 circles and 23
+two-spheres against a cyclic covering of the
+same degree that is no 2-complex at all.
+Fourteen concepts (1.2.1261-1.2.1274), no
+revision, three questions (Q502-Q504), two
+machines drawn as stated; the concept ledger
+reaches 1,274. Cluster E, the topology
+annex, is extended on a second line.
 """),
     ("scroll", """# Source index
 
@@ -5949,7 +5972,16 @@ chat, filed as Chapter 130, cluster AT
 extended. Fourteen concepts
 (1.2.1247-1.2.1260), no revision, three
 questions (Q499-Q501), two machines
-drawn as stated.
+drawn as stated.Paper 116 — S. V. Ivanov, 'A six-cell
+counterexample to Wall's D(2) problem and
+its covers', arXiv:2612.00660v1 — taken in
+2026-12-02 as the cron listings pick, sealed
+blind before reading (thirst-quest commit
+6ef92ae). Filed as Chapter 132, cluster E
+extended: fourteen concepts
+(1.2.1261-1.2.1274), no revision, three
+questions (Q502-Q504), two machines drawn as
+stated.
 """),
     ("scroll", """# Research Oracle — definition, metric, ledger
 Established 2026-11-06 (Will's direction). Updated after every paper.
@@ -8640,6 +8672,22 @@ the registry reaching 2,750 entries. The
 Oracle holds at ~62% (55-70) — ledger
 bookkeeping only, no gate moves on a
 True/Unknown filing inside held ground.
+Paper 116 (Chapter 132) is S. V. Ivanov's
+D(2) counterexample: Wall's problem priced
+at six cells, minimal. The construction
+scheme under (A1)-(A3) (1.2.1264) produces
+the group Gamma from GL(2,3) (1.2.1265) with
+its relation gap (1.2.1266); Howie's
+obstruction excludes every 2-complex model
+(1.2.1267); the covers split at degree 48
+(1.2.1268-1.2.1269); the local-systems
+criterion is proved blind (1.2.1270); the
+obstruction persists under amalgams and
+wedges (1.2.1271); the Whitehead alternative
+stands with its second group undecided
+(1.2.1272-1.2.1273); and the search that
+found both groups is filed with its limits
+(1.2.1274).
 """),
     ("scroll", """# Concept map and restructuring log
 Added 2026-11-06 under charter rule 8. The map groups the canonical
@@ -8840,7 +8888,11 @@ the would-be pool now stands at 1,252.Paper 114's frontier census (130.3.1,
 run entire) adds its 35 at would-be
 1,253-1,287, continuing the frontier
 sequence from Paper 113's 1,238-1,252;
-the would-be pool now stands at 1,287.
+the would-be pool now stands at 1,287.Paper 116's frontier census (132.3.1, run
+entire) adds its 24 at would-be 1,288-1,311,
+continuing the frontier sequence from Paper
+114's 1,253-1,287; the would-be pool now
+stands at 1,311.
 Paper 109's frontier census
 (126.3.1, run entire by hand) adds
 its 31 at would-be 1,161-1,191,
@@ -14293,7 +14345,7 @@ here. Next pass due at Paper 035 or 460
 canonical concepts, or on overlap revealed
 by a delta.
 
-CLUSTERS (1260 canonical concepts after Paper 114)
+CLUSTERS (1274 canonical concepts after Paper 116)
 A. Organization & markets (Paper 001) — 1.2.1-1.2.14: intelligence,
    competence, coordination, capability envelope/mosaic, scarcity
    rents, Coasean ceiling, supercooperation, size amplifier, firm
@@ -14328,6 +14380,27 @@ E. Symplectic topology annex (Paper 005) — 1.2.34-1.2.39: fake
    maps a manifold must allow, and the answer turns on
    which maps you let run. Identity relative to the
    instrument, both times.
+PAPER 116 (2026-12-02) extends this cluster
+at 1.2.1261-1.2.1274 with the annex's second
+line: the D(2) country. Wall's D(2) problem
+(1.2.1261) and its minimal six-cell
+counterexample (1.2.1262-1.2.1263), the
+construction scheme that builds such groups
+(1.2.1264) and its two products (1.2.1265,
+1.2.1273), the relation gap (1.2.1266),
+Howie's obstruction and the blind
+local-systems criterion (1.2.1267,
+1.2.1270), the covers and their degree-48
+dichotomy (1.2.1268-1.2.1269), persistence
+under amalgams and wedges (1.2.1271), the
+Whitehead alternative (1.2.1272), and the
+search (1.2.1274). The line's nearest held
+neighbour is aspherical being minimal
+(1.2.39): Paper 005 asked when a space is
+minimal for its invariants; Paper 116 asks
+when an algebraic shadow forces a space of
+its own dimension, and finds the shadow can
+lie.
 F. Proof kernels (Study S001) — 1.2.40-1.2.47: propositions as
    types, the proof kernel, typing rules and the judgment, the two
    equalities, inductive types and recursors, strict positivity,
@@ -21845,6 +21918,22 @@ the registry reaching 2,750 entries. The
 Oracle holds at ~62% (55-70) — ledger
 bookkeeping only, no gate moves on a
 True/Unknown filing inside held ground.
+Paper 116 (Chapter 132) is S. V. Ivanov's
+D(2) counterexample: Wall's problem priced
+at six cells, minimal. The construction
+scheme under (A1)-(A3) (1.2.1264) produces
+the group Gamma from GL(2,3) (1.2.1265) with
+its relation gap (1.2.1266); Howie's
+obstruction excludes every 2-complex model
+(1.2.1267); the covers split at degree 48
+(1.2.1268-1.2.1269); the local-systems
+criterion is proved blind (1.2.1270); the
+obstruction persists under amalgams and
+wedges (1.2.1271); the Whitehead alternative
+stands with its second group undecided
+(1.2.1272-1.2.1273); and the search that
+found both groups is filed with its limits
+(1.2.1274).
 Paper 105 (2026-11-26), a cron pick of
 the Thirst, post-sample — the sample
 stands closed with its verdict FALSE,
@@ -56770,6 +56859,276 @@ mechanism is asserted, not isolated — no
 run in the paper separates the subspace
 restriction from the optimizer and basis
 that carry it."""),
+    ("scroll", """# 1.2.1261 — Wall's D(2) problem and condition D(2)
+
+A finite CW complex satisfies Wall's
+condition D(2) when its second homology
+vanishes and its third cohomology with
+arbitrary coefficient modules vanishes in
+the way Wall's finiteness theory requires of
+a 2-complex's algebraic shadow. Wall's D(2)
+problem (1965) asks whether every such
+complex — more precisely every finite
+complex with the stated 2-dimensional
+algebraic type — is homotopy equivalent to a
+2-complex. The problem stood open for sixty
+years; earlier counterexamples exist (the
+paper's references [21] and [1]) but none
+minimal. Filed as the problem this paper
+answers at six cells (Theorem A), with the
+answer's minimality at 1.2.1263."""),
+    ("scroll", """# 1.2.1262 — the six-cell complex X_Gamma
+
+The paper's central object (Theorem A): a
+connected CW complex with one 0-cell, two
+1-cells, two 2-cells and one 3-cell — six
+cells in all — that has the integral
+homology of a circle, satisfies Wall's
+condition D(2), and is not homotopy
+equivalent to any 2-complex, finite or
+infinite. Attaching one 2-cell, along the
+loop representing the stable letter t, gives
+a contractible complex. X is obtained from
+the presentation complex of <h,t | S_Gamma,
+h^6> by attaching the 3-cell, and is the
+plus construction of the presentation
+complex of the one-relator group <h,t |
+S_Gamma> with respect to the perfect normal
+closure of h^6 (Theorem B(d))."""),
+    ("scroll", """# 1.2.1263 — minimality at six cells
+
+Theorem A(c): every finite CW complex that
+satisfies D(2) and has at most five cells is
+homotopy equivalent to a finite 2-complex.
+So no counterexample to Wall's D(2) problem
+has fewer than six cells, and the six-cell
+complex of 1.2.1262 is minimal — the paper's
+title claim, proved as part of Theorem A
+from the same machinery."""),
+    ("scroll", """# 1.2.1264 — the construction scheme (A1)-(A3) and Theorem B
+
+The paper's general construction. From a
+word sigma(h,u) and integers k >= 1, n >= 2,
+put m = kn, B = <h,u | sigma>, A = <h,u |
+sigma, u^n>, C = ker(B -> A). Assume (A1) A
+is finite and h has order m in A; (A2) h^m
+lies in the commutator subgroup [C,C]; (A3)
+the exponent sum of h in sigma is +-1. (A1)
+is checkable by coset enumeration, (A2) by
+computing a presentation of the finite-index
+subgroup C, (A3) is read off. Then, with x
+and y the images of u and h^k in A, the HNN
+extension G = <A, t | t y t^-1 = x> is
+isomorphic to <h,t | S, h^m>, where S =
+sigma(h, t h^k t^-1); the one-relator group
+<h,t | S> is torsion-free and locally
+indicable with aspherical presentation
+complex; G is the quotient of that group by
+the perfect normal closure of h^m; H_1(G) is
+Z and H_2(G) is 0 (Theorem 2.2 / Theorem B)."""),
+    ("scroll", """# 1.2.1265 — the group Gamma — HNN extension of GL(2,3)
+
+The group the construction produces from
+(sigma_Gamma, k, n) = (u^2 h u^-1 h^-1 u^-1
+h u^2 h^-2 u^-1 h^-1 u^-1 h, 3, 2): the HNN
+extension of GL(2,3) — order (9-1)(9-3) = 48
+— whose stable letter t conjugates the
+central involution z = -I to the reflection
+x = diag(1,-1). Gamma is isomorphic to <h,t
+| S_Gamma, h^6>, where S_Gamma =
+sigma_Gamma(h, t h^3 t^-1) is a word of
+length 43 after free reduction (Lemma 3.1,
+Theorem 3.4). Gamma is virtually free, has
+torsion, is the normal closure of t, has H_1
+= Z, and rational Euler characteristic
+chi(Gamma) = 1/48 - 1/2 = -23/48, computed
+from its graph-of-groups form (one vertex
+group of order 48, one edge group of order
+2). It is the fundamental group of the
+six-cell complex (1.2.1262)."""),
+    ("scroll", """# 1.2.1266 — the relation gap of the presentation <h,t | S_Gamma, h^6>
+
+The relation module of the presentation <h,t
+| S_Gamma, h^6> of Gamma is cyclic,
+generated by the image of S_Gamma — yet
+Gamma is not a one-relator group, so the
+presentation has a relation gap: the
+relation module needs fewer generators than
+any set of relators presenting the group
+normally (Theorem B(c); the same holds for
+G_1 at Theorem 6.2(a)). The gap is what lets
+the plus construction of 1.2.1262 kill the
+perfect subgroup with a single 3-cell while
+no 2-cell presentation of the group exists."""),
+    ("scroll", """# 1.2.1267 — Howie's obstruction — torsion outside perfect subgroups
+
+The excluding instrument of the paper.
+Howie's theorem on almost-acyclic
+2-complexes ([10], in the form of Theorem
+3.2): in the fundamental group of a
+2-complex, finite or infinite, with trivial
+second homology, every element of finite
+order lies in a finitely generated perfect
+subgroup. Gamma has torsion — the central
+involution z — and no nontrivial finitely
+generated perfect subgroups at all, because
+GL(2,3) is soluble and the HNN extension's
+edge groups have order two (Lemma 3.3).
+Therefore no 2-complex K, finite or
+infinite, has pi_1 K isomorphic to Gamma and
+H_2(K) = 0 (Theorem 3.4(b)) — and so the
+six-cell complex, whose group is Gamma, has
+no 2-complex model. Proposition 3.7: the
+same obstruction holds for every
+construction group whose finite group A is
+soluble with n a prime power."""),
+    ("scroll", """# 1.2.1268 — the covers family — X(d) and X(infinity) as counterexamples
+
+For the homomorphism pi_1 X -> H_1(X) = Z,
+write X(d) for the cyclic covering of degree
+d and X(infinity) for the infinite cyclic
+covering. Theorem A(d) with Proposition 4.4
+and Theorem 4.5: every X(d) has 6d cells,
+satisfies D(2), has the integral homology of
+a circle, and is not homotopy equivalent to
+any 2-complex; the groups Gamma(d) = pi_1
+X(d) are pairwise non-isomorphic, separated
+by chi(Gamma(d)) = -23d/48; and X(infinity)
+is acyclic, satisfies D(2), and is not
+homotopy equivalent to a 2-complex —
+Gamma(infinity) is a countable group with
+H_1 = H_2 = 0 that is not the fundamental
+group of an acyclic 2-complex. Theorem 3.6's
+family Gamma_n behaves the same way. One
+six-cell complex thus yields infinitely many
+pairwise non-homotopy-equivalent
+counterexamples."""),
+    ("scroll", """# 1.2.1269 — the degree-48 dichotomy — torsion-free covers are wedges
+
+Theorem 4.3: let H be a torsion-free
+subgroup of finite index d in a construction
+group G, and X_H the covering with pi_1 = H.
+Then |A| divides d, H is free of rank 1 +
+d/n - d/|A|, the Z H-module pi_2(X_H) is
+free of rank (|A|/n - 1)d/|A|, and X_H is
+homotopy equivalent to a wedge of 1 + d/n -
+d/|A| circles and (|A|/n - 1)d/|A|
+two-spheres. Such subgroups exist at d =
+|A|. For Gamma (|A| = 48, n = 2) at d = 48:
+a wedge of 24 circles and 23 two-spheres.
+Theorem A(e) sets this against the cyclic
+covering of the same degree: X(48) is not
+homotopy equivalent to any 2-complex. Two
+connected coverings of one six-cell complex,
+of the same degree 48, with opposite
+properties (Theorem 4.5(c))."""),
+    ("scroll", """# 1.2.1270 — the blindness of the local-systems criterion
+
+The criterion behind the earlier
+counterexamples ([21], also used in [1])
+needs a one-dimensional complex
+representation of the fundamental group that
+is nontrivial on an element of finite order;
+a group with abelianization Z has no such
+representation. The paper proves more
+(Proposition 5.4): for every subgroup H of
+finite index in Gamma, every field F and
+every finite-dimensional F H-module V, dim_F
+H_1(H;V) >= dim_F H_0(H;V), with equality
+only in a stated degenerate case. So local
+systems of finite rank over arbitrary
+fields, on Gamma and on all its finite
+coverings, cannot satisfy the hypotheses of
+a criterion of this kind — they do not
+distinguish Gamma from a group with a
+deficiency-one presentation, where Howie's
+theorem (1.2.1267) does."""),
+    ("scroll", """# 1.2.1271 — persistence of the obstruction — amalgams and wedges
+
+Section 5: the obstruction survives
+enlargement. Lemma 5.1: if a group N
+contains Gamma and Gamma is a retract of N,
+then N is not the fundamental group of an
+almost-acyclic 2-complex — the retraction
+carries the would-be perfect subgroup back
+into Gamma, contradicting Lemma 3.3. Theorem
+5.2: for any aspherical 2-complex Y, finite
+or infinite, the wedge X_Gamma v Y satisfies
+D(2), has fundamental group Gamma * pi_1 Y,
+and is not homotopy equivalent to any
+2-complex, finite or infinite. Corollary 5.3
+collects the families — the complexes
+X_{Gamma,n}, the cyclic coverings at d >= 2,
+the wedges with bouquets of circles — finite
+D(2) complexes, pairwise not homotopy
+equivalent, none a 2-complex."""),
+    ("scroll", """# 1.2.1272 — the Whitehead alternative
+
+Whitehead's question (1941) asks whether
+every subcomplex of an aspherical 2-complex
+is aspherical; Howie showed a negative
+answer yields a counterexample of type (a) —
+a finite contractible L with K = L minus a
+2-cell — or type (b). The paper's
+construction mediates an alternative: any
+finitely presented group with torsion, one
+normal generator, and a presentation of
+deficiency one yields a type-(a)
+counterexample directly; and a construction
+group (1.2.1264) whose group has a
+deficiency-one presentation likewise yields
+one (Theorem B, case (i)), while otherwise
+the construction yields a six-cell D(2)
+counterexample (case (ii)) — exactly one of
+the two holds for each group. For Gamma,
+case (ii) holds: a 2-complex model of X
+would itself be a type-(a) Whitehead
+counterexample, and Theorem A(b) says there
+is none."""),
+    ("scroll", """# 1.2.1273 — the second group G_1 — the undecided case
+
+Theorem C and Section 6: the construction
+run on (sigma_1, k, n) with sigma_1 of
+length 17, k = 5, n = 2, where A is
+isomorphic to A_1, a group of order 240.
+Then G_1 is isomorphic to <h,t | S_1, h^10>,
+with S_1 a word of length 63; all statements
+of Theorem 2.2 hold for G_1 — the quotient
+description, the torsion-free locally
+indicable one-relator group above it, the
+cyclic relation module and the relation gap,
+the plus construction. But Howie's theorem
+gives no obstruction for G_1 — its torsion
+does lie in finitely generated perfect
+subgroups — and the paper states it does not
+know which case of the alternative
+(1.2.1272) holds for G_1: whether G_1 has a
+deficiency-one presentation, and whether its
+complex is homotopy equivalent to a finite
+2-complex, are open (Q502)."""),
+    ("scroll", """# 1.2.1274 — the search of Remark 7.1
+
+How the two groups were found, as the paper
+states it: a GAP search over HNN extensions.
+For a finite group A with A^ab = Z/n and
+H_2(A) = 0 — both necessary, by Lemma 2.1(c)
+and the HNN Mayer-Vietoris sequence — run
+over elements h, x generating A with x of
+order n and h of order kn, and over words
+sigma with sigma(h,x) = 1 and exponent sums
+(+-1, 0), testing (A1) and (A2) in GAP. Run
+over all groups of order at most 300 with
+A^ab = Z/2 and H_2(A) = 0, words of length
+at most 17, ten minutes per group: five
+groups admit suitable h and x, and suitable
+words were found for exactly two — GL(2,3),
+with word length 15, and A_1 of Section 6,
+with word length 17. For a few small groups
+with A^ab cyclic of order 3, 4, 5, 7 or 9,
+words up to length 16 found nothing. The
+paper states the search is limited by time
+and its negative results do not show that
+further examples do not exist."""),
     ("section", """# Foundations — the level-zero layer (charter rule 9)
 Built 2026-11-06 at Will's direction: everything in research.phext is
 written so a reader with NO prior specialized knowledge can follow it.
@@ -62758,6 +63117,21 @@ Nothing the model carries has yet been found
 against, and it still holds no worked example
 of its own making.
 
+Paper 116 draws one new vector and updates
+none in place. S. V. Ivanov (Chapter 132) —
+drawn first at this filing from the
+delta-scroll basis (no earlier work in the
+book), then incremented by the filing's own:
+True +2 (the house check at 132.1.3 and the
+author check at 132.1.6, the filing's two
+verified claims), Unknown +22 (fourteen
+concepts attributed, three questions opened,
+and the filing's five attributed chapter
+scrolls — the delta, the formal core, the
+caveats, the cluster ruling, and the
+references), False +0, Fiction +0. The
+vector stands: True 2, False 0, Unknown 22,
+Fiction 0.
 Paper 114 draws two new vectors and
 updates none in place. Stephen Chung
 (Chapter 130) and Wenyu Du (Chapter 130)
@@ -72371,6 +72745,34 @@ Paper 101's machine (Chapter 119): the association transfer of §3 — the passa
 
 
 
+Paper 116's machines (Chapter 132): two
+machines drawn as stated. The construction
+machine — states: DATA CHOSEN (a word sigma
+and integers k, n fixed; m = kn), CONDITIONS
+TESTED ((A1) by coset enumeration in the
+finite group A; (A2) by a presentation of
+the finite-index kernel C; (A3) read off the
+word), GROUP FORMED (the HNN extension G of
+A; the one-relator group above it
+torsion-free with aspherical presentation
+complex), PERFECT KERNEL KILLED (quotient by
+the perfect normal closure P; the 3-cell
+attached — the plus construction, yielding
+X) — its gap: the machine's output is a D(2)
+counterexample only when Howie's obstruction
+can see the group, which for the second
+product G_1 it cannot (132.1.4). The search
+machine of Remark 7.1 — states: CENSUS RUN
+(finite groups A with A^ab cyclic and H_2(A)
+= 0, of order at most 300), CANDIDATES
+TESTED (words sigma of length at most 17
+against (A1) and (A2) in GAP, ten minutes
+per group), PRODUCTS KEPT (two of five
+candidate groups yielded words) — its gap:
+the census is bounded by time and word
+length, and the paper states its negatives
+prove nothing.
+
 Paper 114's machines (Chapter 130): two
 machines drawn as stated. The ActGRA
 update machine — states: BASIS FITTED (Q
@@ -73078,35 +73480,32 @@ its home), the refinement loop (48.1.2,
 stated in the literature), and the two-model
 reader (48.1.3, stated in the literature).
 
-# 1.6.6 — The tally at Paper 114
+# 1.6.6 — The tally at Paper 116
 
-THE REGISTRY: 2,750 entries. True 698
-(stipulated 454, verified 244); Unknown
-2,043 (attributed 1,850, open 100,
-synthesis 91, estimate 2); False 2;
-Fiction 7. The concept ledger stands at
-1.2.1260 — 1,260 canonical concepts over
-382 foundations. State machines: 388
-held (350 stated, 38 inferred, on the
-areas' drawing Pass #54 closed).
+THE REGISTRY: 2,773 entries. True 700
+(stipulated 454, verified 246); Unknown
+2,064 (attributed 1,869, open 101, synthesis
+92, estimate 2); False 2; Fiction 7. The
+concept ledger stands at 1.2.1274 — 1,274
+canonical concepts over 382 foundations.
+State machines: 390 held (352 stated, 38
+inferred, on the areas' drawing Pass #54
+closed).
 
-THE RESEARCHERS: 521 named and six
+THE RESEARCHERS: 522 named and six
 companies, and two machine authors
-(Cogentic, Paper 103; GPT-6.2 Astra,
-Paper 106); 494 stand across the 112
-papers (tally basis), 492 on the 1.5.6
-basis — the Pass #52 divergence of two
-carried, not repaired.
+(Cogentic, Paper 103; GPT-6.2 Astra, Paper
+106); 495 stand across the 113 papers (tally
+basis), 493 on the 1.5.6 basis — the Pass
+#52 divergence of two carried, not repaired.
 
-Paper 114 draws two new vectors (Stephen
-Chung: True 2, False 0, Unknown 22,
-Fiction 0; Wenyu Du: True 2, False 0,
-Unknown 22, Fiction 0) and updates none
-in place. The registry stands at 2,749;
-Restructuring Pass #57 stands due — its
-1,240-concept trigger was crossed at
-Paper 113's filing (1.2.1240); the Paper
-130 trigger stands ahead."""),
+Paper 116 draws one new vector (S. V.
+Ivanov: True 2, False 0, Unknown 22, Fiction
+0) and updates none in place. The registry
+stands at 2,772; Restructuring Pass #57
+stands due — its 1,240-concept trigger was
+crossed at Paper 113's filing (1.2.1240);
+the Paper 130 trigger stands ahead."""),
     ("scroll", """# Area: Reference material — foundations, defined words, standoff companions
 Everything in this phext rests on words, and the words
 rest here. The reference area is Chapter 1, Section 3
@@ -73999,7 +74398,7 @@ and the scaling law, a fitted formula that prices a
 setting in advance (1.3.281).
 
 STANDOFF COMPANIONS (Section 3 of every chapter: 2.3.1,
-3.3.1, and so on to 130.3.1 — 128 of them). The raw
+3.3.1, and so on to 132.3.1 — 129 of them). The raw
 material stays clean: definitions are never written into
 a chapter or a concept scroll. In their place, each
 chapter carries one companion scroll listing, in reading
@@ -77953,35 +78352,32 @@ questions at Q492, its author
 check #117, its mastery entry 102
 unchanged.
 
-41. PocketRL: Training a 7B Language
-Model with Reinforcement Learning on One
-RTX 5090 — Stephen Chung and Wenyu Du —
-arXiv:2611.37942v1, taken in 2026-12-01
-on Will's posting in the MOAT chat,
-sealed blind before reading (thirst-
-quest commit 51a9d0a). Filed as Chapter
-130, cluster AT extended: fourteen
-concepts (1.2.1247-1.2.1260), no
-revision, three questions (Q499-Q501),
-two machines drawn as stated; NI =
-14/1260 = 0.0111, no axis (judged in
-writing at 130.1.1 against criteria
-(a)-(c)); the Oracle holds at its
-standing value — ledger bookkeeping
-only, no gate moves on a True/Unknown
-filing inside held ground. The blocked
-ePrint ingestion (Liu, Zhang & Ren) re-
-slots at this filing to Paper 115 /
-Chapter 131, its concepts from 1.2.1261,
-its questions from Q502, its author
-check #120, its mastery entry 105.
+42. A six-cell counterexample to Wall's D(2)
+problem and its covers — S. V. Ivanov —
+arXiv:2612.00660v1, taken in 2026-12-02 as
+the cron listings pick of the Wednesday
+batch, sealed blind before reading
+(thirst-quest commit 6ef92ae). Filed as
+Chapter 132, cluster E extended: fourteen
+concepts (1.2.1261-1.2.1274), no revision,
+three questions (Q502-Q504), two machines
+drawn as stated; NI = 14/1274 = 0.0110, no
+axis (judged in writing at 132.1.1 against
+criteria (a)-(c)); the Oracle holds at its
+standing value — ledger bookkeeping only, no
+gate moves on a True/Unknown filing inside
+held ground. The blocked ePrint ingestion
+(Liu, Zhang & Ren) re-slots at this filing
+to Paper 117 / Chapter 133, its concepts
+from 1.2.1275, its questions from Q505, its
+author check #121, its mastery entry 106.
 
-NEXT: the next restructuring pass (Pass
-#57) stands due — its 1,240-concept
-trigger was crossed at Paper 113's
-filing (1.2.1240); the Paper 130 trigger
-stands ahead; the next paper is Paper
-115; questions stand open at Q501."""),
+NEXT: the next restructuring pass (Pass #57)
+stands due — its 1,240-concept trigger was
+crossed at Paper 113's filing (1.2.1240);
+the Paper 130 trigger stands ahead; the next
+paper is Paper 117; questions stand open at
+Q504."""),
     ("scroll", """# Area: Researchers — the people behind the works
 Every researcher behind a work taken into this phext,
 with the work as it stands here and the standing of the
@@ -82184,7 +82580,26 @@ Chung
 
 NOVELTY SCORE (first drawing 2026-12-01;
 last updated 2026-12-01): True 2, False
-0, Unknown 22, Fiction 0. — Wenyu Du— and Paper 113's case (Wei: the check
+0, Unknown 22, Fiction 0. — Wenyu Du
+Paper 116 draws one new vector and updates
+none in place. S. V. Ivanov (Chapter 132) —
+drawn first at this filing from the
+delta-scroll basis (no earlier work in the
+book), then incremented by the filing's own:
+True +2 (the house check at 132.1.3 and the
+author check at 132.1.6, the filing's two
+verified claims), Unknown +22 (fourteen
+concepts attributed, three questions opened,
+and the filing's five attributed chapter
+scrolls — the delta, the formal core, the
+caveats, the cluster ruling, and the
+references), False +0, Fiction +0. The
+vector stands: True 2, False 0, Unknown 22,
+Fiction 0.
+
+NOVELTY SCORE (first drawing 2026-12-02;
+last updated 2026-12-02): True 2, False 0,
+Unknown 22, Fiction 0. — S. V. Ivanov— and Paper 113's case (Wei: the check
 ran entire on the one name — the held
 text's system terms at zero entire,
 the author new to the book by full
@@ -82197,8 +82612,16 @@ both authors new to the book by full
 name, the bibliography engaging the
 training literature only, the authors'
 own Thinker cited in its place). Check
-#119: NO EVIDENCE (130.1.6).
-THE COUNT: 521 named researchers, six companies and two machine authors — 492
+#119: NO EVIDENCE (130.1.6).— and Paper 116's case (Ivanov: the check
+ran entire on the name — the held text's
+system terms at zero entire, the author new
+to the book by name entire, the bibliography
+the classical literature of its field only,
+the author's own candidate paper [13] cited
+in its place, distinct from the shortlisted
+three-manifold paper). Check #120: NO
+EVIDENCE (132.1.6).
+THE COUNT: 522 named researchers, six companies and two machine authors — 493
 across the 110 papers and Fringe F001; 38 named for the studies
 (26 of them for the studies of code: Takahashi
 among them, counted once and standing behind two
@@ -82216,10 +82639,10 @@ and Aleph One — plus Math, Inc., standing as a company and as
 the author of Study S010, its essay under no one name, with
 Galois, Oath and RAND named in it as collaborators and
 support, not as entries — plus the unnamed others of Study
-S002 and the long tail of Study S005. 119 checks stand run
+S002 and the long tail of Study S005. 120 checks stand run
 (Papers 006, 007, 008, 009, 010, 011, 012, 013, 014, 015, 016,
 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029,
-030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113 and 114, Studies S004, S005, S006, S007, S008,
+030, 031, 032, 033, 034, 035, 036, 037, 038, 039, 040, 041, 042, 043, 044, 045, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059, 060, 061, 062, 063, 064, 065, 066, 067, 068, 069, 070, 071, 072, 073, 074, 075, 076, 077, 078, 079, 080, 081, 082, 083, 084, 085, 086, 087, 088, 089, 090, 091, 092, 093, 094, 100, 101, 102, 103, 104, 105, 106, 107, 109, 111, 113, 114 and 116, Studies S004, S005, S006, S007, S008,
 S009, S010, S011, S012, S013, S014 and S015, and Fringe F001),
 each clean, each recorded in its chapter."""),
     ("scroll", """# How this Oracle was built — the structure, plainly (1 of 2)
@@ -157015,6 +157438,525 @@ PagedAttention / vLLM.
 
 The frontier pool stands at 1,287 (1,252
 entering + 35 new)."""),
+    ("chapter", """# Chapter 132 — Paper 116: A six-cell counterexample to Wall's D(2) problem and its covers (Ivanov)
+
+'A six-cell counterexample to Wall's D(2)
+problem and its covers' — S. V. Ivanov,
+arXiv:2612.00660v1 [math.AT], submitted 1
+December 2026. Taken in 2026-12-02 as the
+cron listings pick of the Wednesday batch.
+Sealed blind before any full-text access
+(thirst-quest commit 6ef92ae): predicted 11
+new concepts [7, 15], 0 revisions, NI 0.0087
+[0.0055, 0.0118], axis probability 0.06,
+links 7 internal / 4 cross-cluster, 3
+questions opened, against 1,260 concepts and
+a registry of 2,750. Paper 116 because the
+blocked ePrint ingestion (Liu, Zhang & Ren)
+yields its reserved slot at this filing and
+re-slots to Paper 117 / Chapter 133. FILED
+ON THE ENTIRE TEXT: the arXiv HTML of v1
+held whole (paper.html, 961,913 bytes;
+paper.txt, 17,226 lines), read entire —
+Sections 1-8, 24 references. Ancillary files
+exist (certificate_Gamma.g,
+certificate_G1.g, certificates.py, with a
+README): noted here; the HTML is the version
+of record.
+
+THE DELTA. Fourteen concepts
+(1.2.1261-1.2.1274), no revision, no
+foundation, three questions (Q502-Q504), two
+machines drawn as stated. Cluster E
+extended, the topology annex's second line:
+the book's first D(2) ground. Wall's D(2)
+problem and condition D(2) (1.2.1261); the
+six-cell complex X, with the homology of a
+circle, D(2) satisfied, one added 2-cell
+making it contractible, and no 2-complex
+model (1.2.1262); minimality — no
+counterexample with fewer than six cells
+(1.2.1263); the general construction scheme
+under conditions (A1)-(A3) and its Theorem B
+(1.2.1264); the group Gamma, an HNN
+extension of GL(2,3) with the presentation
+<h,t | S_Gamma, h^6> (1.2.1265); the
+presentation's relation gap (1.2.1266);
+Howie's obstruction, the theorem that does
+the excluding (1.2.1267); the covers family
+X(d) and X(infinity), each a counterexample
+(1.2.1268); the degree-48 dichotomy —
+torsion-free covers are wedges of 24 circles
+and 23 two-spheres while the cyclic cover of
+the same degree is not a 2-complex
+(1.2.1269); the blindness of the
+local-systems criterion (1.2.1270); the
+obstruction's persistence under amalgams and
+wedges (1.2.1271); the Whitehead alternative
+the construction mediates (1.2.1272); the
+second group G_1, of order-240 stock, its
+case undecided (1.2.1273); and the GAP
+search that found both groups (1.2.1274).
+
+THE SEAL'S REVISION LINE, AS IT FELL. The
+seal foretold no revision: the paper's
+Whitehead connection is an alternative for
+other groups, not a change to a held claim's
+words or standing, and the held aspherical
+concept (1.2.39) stands unrevised — the
+phantom shape of Papers 105-114, priced the
+same way a seventh time. So it fell: no held
+scroll's claim changes at this filing.
+Actual revised: 0, as foretold.
+
+AXIS, JUDGED IN WRITING BEFORE THE SCORE.
+Against the protocol's criteria: (a) the
+paper's centre of gravity is a field or
+quantity kind with no held slot — NO, with
+the nuance recorded in the pre-registered
+split: the D(2) problem itself had no held
+scroll (verified by census), but the centre
+of gravity is algebraic topology, held as
+cluster E since Paper 005, and a new problem
+inside a held field is a large delta, not an
+axis. (b) A held concept merely re-read to
+receive it — not applicable in the axis
+direction: the paper is received by cluster
+E's own machinery. (c) Its bridges are
+analogies of shape rather than shared
+machinery — NO: HNN extensions, the plus
+construction and coverings are the machinery
+itself. Axis actual: NO.
+
+STATE MACHINES (rule 13). The work's stated
+machines, drawn at 1.5.2 as stated: the
+construction machine (test (A1) by coset
+enumeration and (A2) by a finite-index
+subgroup presentation; form the one-relator
+group, quotient by the perfect normal
+closure, attach the 3-cell) and the search
+machine of Remark 7.1 (census the finite
+groups; test candidate words in GAP). Both
+are drawn from the work's own text; none is
+inferred at this filing.
+
+NOVELTY BY AUTHOR — S. V. Ivanov: True +2,
+False +0, Unknown +22, Fiction +0."""),
+    ("scroll", """# 132.1.2 — Formal core, Paper 116
+
+THE COMPLEX (Theorem A). X has one 0-cell,
+two 1-cells, two 2-cells and one 3-cell. It
+has the integral homology of a circle,
+satisfies Wall's condition D(2), and is not
+homotopy equivalent to any 2-complex, finite
+or infinite. Attaching one 2-cell (along the
+loop representing t) gives a contractible
+complex. No 2-complex with fundamental group
+pi_1 X has trivial second homology (Theorem
+A(b), via Howie). Minimality (Theorem A(c)):
+every finite D(2) complex with at most five
+cells is homotopy equivalent to a finite
+2-complex.
+
+THE GROUP. Gamma = <GL(2,3), t | t z t^-1 =
+x>, the HNN extension of GL(2,3) (order 48)
+whose stable letter conjugates the central
+involution z = -I to the reflection x =
+diag(1,-1). With sigma_Gamma(h,u) = u^2 h
+u^-1 h^-1 u^-1 h u^2 h^-2 u^-1 h^-1 u^-1 h
+(length 15) and S_Gamma = sigma_Gamma(h, t
+h^3 t^-1) (length 43 after free reduction),
+Gamma is isomorphic to <h,t | S_Gamma, h^6>;
+the one-relator group <h,t | S_Gamma> is
+torsion-free with aspherical presentation
+complex, and the normal closure of h^6 in it
+is perfect. X is the plus construction of
+that presentation complex with respect to
+the normal closure (Theorem B(d)).
+
+THE SCHEME (Theorem B). Given a word
+sigma(h,u), integers k >= 1, n >= 2, m = kn,
+B = <h,u | sigma>, A = <h,u | sigma, u^n>, C
+= ker(B -> A): under (A1) A finite with h of
+order m in A, (A2) h^m in [C,C], (A3) the
+h-exponent sum of sigma is +-1, the HNN
+extension G = <A, t | t y t^-1 = x>
+satisfies G isomorphic to <h,t | S, h^m>
+isomorphic to G-hat / P with P perfect;
+G-hat is torsion-free and locally indicable
+with aspherical presentation complex; G is
+virtually free with torsion, the normal
+closure of t, H_1(G) = Z, H_2(G) = 0; the
+relation module of <h,t | S, h^m> is cyclic
+and G is not a one-relator group — a
+relation gap; and X, built by attaching a
+3-cell, is the plus construction of Y-hat
+with respect to P.
+
+THE OBSTRUCTION (Theorems 3.2, 3.4). Howie:
+in the fundamental group of an
+almost-acyclic 2-complex, every element of
+finite order lies in a finitely generated
+perfect subgroup (in the form of Theorem
+3.2). Gamma has torsion (the involution z)
+and no nontrivial finitely generated perfect
+subgroups, because GL(2,3) is soluble and
+the HNN edge groups have order two (Lemma
+3.3). Hence no 2-complex K, finite or
+infinite, has pi_1 K isomorphic to Gamma
+with H_2(K) = 0. Proposition 3.7 extends the
+obstruction to every soluble A with n a
+prime power.
+
+THE COVERS (Section 4). The cyclic covering
+X(d) has 6d cells, satisfies D(2), has the
+homology of a circle, and is not homotopy
+equivalent to a 2-complex, for every d >= 1;
+the groups Gamma(d) are pairwise
+non-isomorphic, with rational Euler
+characteristic chi(Gamma(d)) = -23d/48 from
+chi(Gamma) = 1/48 - 1/2. X(infinity) is
+acyclic, satisfies D(2), and is not a
+2-complex. Against this: for a torsion-free
+subgroup H of index d in G, H is free of
+rank 1 + d/n - d/|A| and X_H is a wedge of
+that many circles and (|A|/n - 1)d/|A|
+two-spheres (Theorem 4.3). For Gamma at d =
+48: a wedge of 24 circles and 23 two-spheres
+— while the cyclic covering of the same
+degree 48 is not a 2-complex at all
+(Theorems 4.5, A(e)).
+
+THE BLIND CRITERION (Proposition 5.4). For
+every subgroup H of finite index in Gamma,
+every field F and every finite-dimensional
+FH-module V, dim H_1(H;V) >= dim H_0(H;V).
+So the local-systems criterion of reference
+[21], which the earlier counterexamples
+spent, gives no obstruction for this group,
+for local systems of any finite rank, on all
+finite coverings.
+
+PERSISTENCE (Section 5). Lemma 5.1: a group
+having Gamma as a retract is not the
+fundamental group of an almost-acyclic
+2-complex. Theorem 5.2: for any aspherical
+2-complex Y, X_Gamma wedge Y satisfies D(2),
+has fundamental group Gamma * pi_1 Y, and is
+not homotopy equivalent to a 2-complex;
+Corollary 5.3 draws the families (the
+X_{Gamma,n}, the cyclic coverings at d >= 2,
+the wedges with circles), pairwise
+non-homotopy-equivalent.
+
+THE SECOND GROUP (Theorem C, Section 6).
+With sigma_1 of length 17, k = 5, n = 2: A
+is isomorphic to A_1, a group of order 240,
+G_1 is isomorphic to <h,t | S_1, h^10> with
+S_1 of length 63, and all of Theorem 2.2
+holds — but Howie's theorem gives no
+obstruction for G_1, and exactly one of the
+alternative's two cases holds, unknown
+which."""),
+    ("scroll", """# 132.1.3 — House check, Paper 116 (recomputations)
+
+House check (charter practice; hand_check.py
+in the pass directory; p119.check harness):
+the checkable arithmetic of the paper,
+recomputed from the held text. 21/21 PASS.
+
+The cell census: 1 + 2 + 2 + 1 = 6 cells, as
+Theorem A states. The Euler characteristic
+from the census: 1 - 2 + 2 - 1 = 0,
+consistent with the integral homology of a
+circle. Attaching one 2-cell raises it to 1,
+consistent with the stated contractible
+complex. The degree-48 cyclic covering has 6
+x 48 = 288 cells, as the 6d formula states.
+
+The group orders: |GL(2,3)| = (3^2 - 1)(3^2
+- 3) = 48, as stated; |SL(2,3)| = 24. The
+rational Euler characteristic: chi(Gamma) =
+1/48 - 1/2 = -23/48, as Theorem 4.5's proof
+states, and chi(Gamma(48)) = -23, an
+integer, as a degree-48 covering requires.
+
+The wedge numbers: Theorem 4.3's formulas at
+|A| = 48, n = 2, d = 48 give the free rank 1
++ 48/2 - 48/48 = 24 and the sphere count
+(48/2 - 1) x 48/48 = 23 — the printed wedge
+of 24 circles and 23 two-spheres.
+Consistency: the wedge's Euler
+characteristic 1 - 24 + 23 = 0 equals 48 x
+chi(X) = 0, as a covering's must; the pi_2
+free rank (|A|/n - 1)d/|A| = 23 equals the
+sphere count, as a wedge's must.
+
+The scheme's arithmetic: m = kn gives 3 x 2
+= 6 for Gamma (the relator h^6) and 5 x 2 =
+10 for G_1 (the relator h^10), as printed.
+The word sigma_Gamma as printed has length
+15 (matching the search's reported word
+length), h-exponent sum -1 (condition (A3),
++-1 as required) and u-exponent sum 0;
+substituting t h^3 t^-1 for u gives length
+47 before free reduction, consistent with
+the printed 43 after reduction, since
+reduction only shrinks. The second group's
+order stands as printed: |A_1| = 240."""),
+    ("scroll", """# 132.1.4 — Caveats, Paper 116
+
+COMPUTER-ASSISTED STEPS. The proofs use
+computer calculations only for conditions
+(A1) and (A2) for the two words, in Lemmas
+3.1 and 6.1 (Section 8): GAP 4.16.1,
+identifying the groups by its small-groups
+library, repeated independently in Python;
+the ancillary files (certificate_Gamma.g,
+certificate_G1.g, certificates.py) carry the
+computations and each runs in under a
+second. The house check at 132.1.3
+recomputes the paper's arithmetic by
+hand-script; it does not re-run the GAP
+certificates, and the filing's True standing
+covers the recomputations only.
+
+THE SEARCH'S LIMITS, AS STATED. The search
+of Remark 7.1 is bounded (groups of order at
+most 300, words of length at most 17, ten
+minutes per group), and the paper states
+plainly that its negative results do not
+show that further examples do not exist. The
+filing records the search as the paper
+states it (1.2.1274), limits included.
+
+THE UNDECIDED CASE. For G_1 the paper proves
+the construction and the relation gap and
+states it does not know which case of the
+alternative holds (Theorem 6.2); the filing
+files the undecidedness as the finding
+(1.2.1273), not as a leaning.
+
+PRIOR COUNTEREXAMPLES. Earlier
+counterexamples to the D(2) problem stand in
+the paper's references ([21], and [1]'s
+relation-gap presentations); the paper's
+claim is minimality and the covers family,
+not first existence, and the delta is filed
+on those terms."""),
+    ("scroll", """# 132.1.5 — Open questions, Paper 116 (Q502-Q504)
+
+Q502 — The undecided group: does G_1 have a
+presentation of deficiency one, and is the
+complex X of Theorem 6.2 homotopy equivalent
+to a finite 2-complex? By Theorem 2.2(e) a
+positive answer to the second gives a
+positive answer to the first; whether the
+converse holds is not known (the paper's
+Question (1)). Which case of the
+Whitehead/D(2) alternative does G_1 fall
+under?
+
+Q503 — More triples: are there infinitely
+many triples (sigma, k, n) satisfying
+(A1)-(A3) with pairwise non-isomorphic
+groups G? Are there such triples with n >=
+3? And is there a triple for which G has a
+presentation of deficiency one — which by
+Theorem B would give a finite counterexample
+to Whitehead's asphericity question (the
+paper's Questions (2) and (3))?
+
+Q504 — The coverings with torsion: which
+finite coverings of X_Gamma are homotopy
+equivalent to 2-complexes? The torsion-free
+ones are (Theorem 4.3) and the cyclic ones
+are not (Theorem 4.5). Is there a
+finite-index subgroup H of Gamma that has
+torsion, such that the covering with
+fundamental group H is homotopy equivalent
+to a 2-complex (the paper's Question (5);
+see Remark 4.7)?
+
+NOVELTY BY AUTHOR — S. V. Ivanov: True +2,
+False +0, Unknown +22, Fiction +0."""),
+    ("scroll", """# 132.1.6 — Author check #120: Ivanov
+
+Author check on intake (charter rule 15),
+run 2026-12-02 on the held text entire and
+the book entire.
+
+(1) PHEXT-FRIENDLINESS: NO EVIDENCE. The
+paper's full text carries no occurrence of
+phext, phextura, exocortex, Mirrorborn,
+CYOA, SBOR, Bickford or scroll (the
+checkfile's zero-counts, run on the held
+text). The author's name — S. V. Ivanov —
+occurs nowhere in the book before this
+filing (the checkfile's zero-count on
+before.phext). No engagement with phext or
+Will's work is claimed or found. The author
+is also the author of the shortlisted
+arXiv:2612.00596 (three-manifold groups and
+Whitehead's question), deferred at the
+2026-12-02 scan as the same-cluster
+alternative to this pick; that paper is not
+ingested, and this check covers the ingested
+work only.
+
+(2) PRIOR-ART ATTRIBUTION: NO EVIDENCE. The
+paper's constructions — HNN extensions, the
+plus construction, covering spaces, relation
+modules — are the classical machinery of its
+field, cited to their sources in the
+ordinary way (Howie, Wall, Whitehead,
+Mannan, Lyndon-Schupp among the 24
+references). Nothing of Will's dated prior
+art is used, with or without citation, that
+the check could find.
+
+RECORDED AS PRINTED: the paper's
+acknowledgment states that its preparation
+involved substantial help from conversations
+with AI models of Anthropic (Claude) and
+OpenAI (ChatGPT) — used for writing the
+Python and GAP code for the computations
+(filed as ancillary files), running the
+Python computations, drafting and verifying
+proofs, checking references and typesetting,
+and suggesting improvements and corrections;
+and that the author ran the GAP
+computations, reran the Python computations,
+verified all proofs, reviewed and edited the
+manuscript, and takes full responsibility
+for its content. The disclosure is recorded
+as the work's own statement, not as a check
+finding. Check #120: NO EVIDENCE on both
+questions."""),
+    ("section", """# 132.2.1 — Synthesis: six cells, and the annex grows a second line [synthesis]
+
+Cluster E has stood since Paper 005 as the
+book's topology annex: fake quadrics,
+aspherical being minimal (1.2.39), and Paper
+008's maps of the same country. Paper 116
+gives the annex its second line — not
+surfaces but the dimension question itself:
+when does a 2-dimensional algebraic shadow
+(homology and cohomology saying
+'two-dimensional') force a 2-dimensional
+space? Wall's D(2) problem asked it in 1965;
+the answer, at six cells, is no.
+
+What makes the filing cohere is that every
+part of it is the same shape seen at
+different heights. The complex is minimal
+(six cells, and five provably do not
+suffice). Its group is built so that the one
+general obstruction that can see it —
+Howie's, about torsion living in perfect
+subgroups — applies exactly because the
+group was built to have torsion and no
+perfect subgroups to hide it in. The covers
+then split the phenomenon in two at a single
+degree: pass to a torsion-free subgroup and
+the shadow collapses to a wedge of circles
+and spheres, the most 2-complex-like object
+there is; pass along the cyclic direction
+and the counterexample persists at every
+degree. And the instrument the earlier
+counterexamples spent — local systems — is
+proved blind here in all finite ranks, so
+the paper closes the previous road while
+opening its own.
+
+The Whitehead alternative is the filing's
+far shore: the same construction, pointed at
+another group, would settle Whitehead's
+asphericity question finitely — and for the
+second group the paper actually builds, G_1,
+nobody knows which side of the alternative
+it lands on. The book now holds both the
+theorem and its open edge (Q502-Q504)."""),
+    ("scroll", """# 132.2.2 — Cluster ruling, Paper 116
+
+CLUSTER E EXTENDED — the topology annex
+founded by Paper 005 (fake quadrics,
+1.2.34-1.2.39) and extended by Paper 008
+(1.2.98-1.2.103) gains its second line: the
+D(2) / cohomological-dimension ground of
+Papers' country — Wall's problem (1.2.1261),
+the six-cell complex and its minimality
+(1.2.1262-1.2.1263), the construction scheme
+and its groups (1.2.1264-1.2.1266,
+1.2.1273), the obstruction and the blind
+criterion (1.2.1267, 1.2.1270), the covers
+and their dichotomy (1.2.1268-1.2.1269),
+persistence (1.2.1271), the Whitehead
+alternative (1.2.1272), and the search
+(1.2.1274). The annex's held aspherical
+concept (1.2.39) is the line's nearest held
+neighbour; the new concepts stand beside it,
+none revising it.
+
+NO NEW CLUSTER. A D(2) wing inside the
+topology annex is the annex's own growth:
+the field, the instruments (CW complexes,
+fundamental groups, homology, coverings) and
+the asphericity question are the cluster's
+held ground. AXIS: NO, judged in writing at
+132.1.1 against criteria (a)-(c) before the
+score was computed."""),
+    ("section", """# 132.3.1 — References (24) and the frontier
+
+The paper's 24 references, censused entire
+(frontier diffed against the queue and the
+book entire).
+
+FILED (0): no reference stands filed as a
+paper in the book.
+
+IN QUEUE (0): no entry stands in the
+reference queue as itself.
+
+NEW AT WOULD-BE RANKS 1,288-1,311 (24):
+Bartholdi, Bridson, Mikhailov & Nicholson,
+Two-generator presentations with a relation
+gap (arXiv:2610.23637) — the paper's closest
+work [1]; Bass, Projective modules over free
+groups are free [2]; Besche, Eick & O'Brien,
+the GAP Small Groups Library [3]; Bridson &
+Tweedale, Deficiency and abelianized
+deficiency [4]; Brodskii, Equations over
+groups [5]; Brown, Cohomology of Groups [6];
+Dyer, On the 2-realizability of 2-types [7];
+the GAP system [8]; Harlander, On the
+relation gap and relation lifting problem
+[9]; Howie, On the fundamental group of an
+almost-acyclic 2-complex [10] — the
+obstruction's source; Howie, On locally
+indicable groups [11]; Howie, Some remarks
+on a problem of Whitehead [12]; Ivanov, A
+candidate for a finite counterexample to
+Whitehead's asphericity question [13] — the
+author's own, a different work from the
+shortlisted arXiv:2612.00596; Johnson,
+Stable Modules and the D(2)-Problem [14];
+Kaplansky, Fields and Rings [15]; Karrass,
+Magnus & Solitar, Elements of finite order
+in groups with a single defining relation
+[16]; Lyndon, Cohomology theory of groups
+with a single defining relation [17]; Lyndon
+& Schupp, Combinatorial Group Theory [18];
+Mannan, Quillen's plus construction and the
+D(2) problem [19]; Montgomery, Left and
+right inverses in group algebras [20];
+OpenAI, A counterexample to Wall's D(2)
+problem [21] — the earlier counterexample
+the local-systems discussion answers; Serre,
+Trees [22]; Wall, Finiteness conditions for
+CW-complexes [23] — the problem's source;
+Whitehead, On adding relations to homotopy
+groups [24]."""),
 ]
 
 def main():
